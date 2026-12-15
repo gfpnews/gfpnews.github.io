@@ -1581,9 +1581,53 @@
    ]
   }
  ],
- "edition": "2026-12-16 08:11 JST",
+ "edition": "2026-12-16 08:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "india-eu-fta-signing-dec16",
+   "region": "Asia",
+   "place": "India / Brussels",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India and EU set to sign 'mother of all deals' FTA on Dec. 16",
+    "ja": "インドとEU、12月16日に大型FTA署名へ",
+    "hi": "भारत और EU 16 दिसंबर को बड़े FTA पर हस्ताक्षर करेंगे"
+   },
+   "summary": {
+    "en": "India and the 27-nation EU were set to sign a free trade agreement in Brussels on Dec. 16 in Prime Minister Narendra Modi's presence, covering a market of about 2 billion people. Reports said 93% of Indian shipments would get duty-free access, with preferential access for over 99% of Indian exports by value; entry into force was expected in March-April 2027 after European Parliament consent.",
+    "ja": "インドとEU27カ国は12月16日、モディ首相出席のもとブリュッセルで自由貿易協定に署名する予定で、対象市場は約20億人規模とされる。インド輸出品の93％が無税、金額ベースで99％超が優遇対象となり、発効は欧州議会同意後の2027年3〜4月が見込まれる。"
+   },
+   "sources": [
+    "Business Standard",
+    "Gulf News",
+    "Free Press Journal"
+   ]
+  },
+  {
+   "id": "sk-hynix-miyagi-packaging-plant",
+   "region": "Asia",
+   "place": "Miyagi, Japan",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "SK hynix reported to plan chip packaging plant in Miyagi; company says nothing decided",
+    "ja": "SKハイニックス、宮城に後工程工場計画と報道　会社は「確定なし」",
+    "ko": "SK하이닉스, 미야기 후공정 공장 계획 보도…회사 '확정된 것 없다'"
+   },
+   "summary": {
+    "en": "Nikkei reported Dec. 15 that SK hynix plans a semiconductor back-end assembly and testing plant in Miyagi, aiming to announce the plan in 2027 after coordination with the Japanese and South Korean governments, at a cost of several hundred billion yen. SK hynix said nothing has been decided, so site, investment and timing remain unconfirmed.",
+    "ja": "日経は12月15日、SKハイニックスが宮城県に半導体後工程工場を新設し、2027年中の計画発表を目指して日韓両政府と調整していると報じ、投資額は数千億円規模とされた。会社側は「確定した事項はない」としており、立地・投資額・時期は未確定である。"
+   },
+   "sources": [
+    "Nikkei via TECH+",
+    "Tomiya Times",
+    "Asia Business Daily"
+   ]
+  },
   {
    "id": "japan-openai-cyber-memo",
    "region": "Asia",
