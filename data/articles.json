@@ -1,6 +1,66 @@
 {
  "briefs": [
   {
+   "id": "bangladesh-measles",
+   "place": "Bangladesh",
+   "region": "Asia",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bangladesh: 5 more children die with measles-like symptoms in 24h; cumulative deaths 1,461 since March",
+    "ja": "バングラデシュ、麻疹様症状で子ども5人死亡（24時間）　3月以降の累計死者1,461人"
+   },
+   "sources": [
+    "DGHS via bdnews24",
+    "Dhaka Tribune"
+   ]
+  },
+  {
+   "id": "us-farm-bill",
+   "place": "United States",
+   "region": "Americas",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate advances five-year farm bill 83-6; SNAP cost-sharing delayed two years, final vote expected this week",
+    "ja": "米上院、5年農業法案を83対6で前進　SNAP費用分担は2年延期、最終採決は今週の見通し"
+   },
+   "sources": [
+    "The Hill",
+    "Agri-Pulse"
+   ]
+  },
+  {
+   "id": "poland-cpi",
+   "place": "Poland",
+   "region": "Europe",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland November inflation confirmed at 3.1% year on year, down from 3.5% in October",
+    "ja": "ポーランド11月インフレ率、前年比3.1%で確定　10月の3.5%から低下"
+   },
+   "sources": [
+    "Statistics Poland (GUS)",
+    "ING"
+   ]
+  },
+  {
+   "id": "eu-organised-crime-sanctions",
+   "place": "European Union",
+   "region": "Europe",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU establishes sanctions regime against organised crime from outside the EU; no listings yet",
+    "ja": "EU、域外発の組織犯罪への制裁制度を新設　対象指定はまだなし"
+   },
+   "sources": [
+    "Council of the EU",
+    "European Commission"
+   ]
+  },
+  {
    "id": "kenya-fuel-cuts",
    "region": "Africa",
    "place": "Kenya",
@@ -357,15 +417,16 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "India Chinakuri mine rescue continues; trapped count disputed at 48–57, deaths 1–2",
-    "ja": "インド・チナクリ炭鉱の救助続く　閉じ込め人数は48〜57人と食い違い、死者1〜2人"
+    "en": "India Chinakuri mine rescue continues; trapped count still disputed at 50-58, 2 operator officials arrested",
+    "ja": "インド・チナクリ炭鉱の救助続く　閉じ込め人数は50〜58人と食い違い、運営会社幹部2人を逮捕"
    },
    "id": "india-mine",
    "place": "India",
    "region": "Asia",
    "sources": [
-    "The Hindu",
-    "Channel NewsAsia"
+    "Hindi Oneindia",
+    "Jagran",
+    "The Hindu"
    ],
    "tag": "ONGOING"
   },
@@ -462,9 +523,113 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 21:11 JST",
+ "edition": "2026-12-15 21:41 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "colombia-inza-explosion",
+   "region": "Americas",
+   "place": "Colombia",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "REPORTED / ONGOING",
+   "headline": {
+    "en": "Explosion at festival in Colombia's Inzá wounds at least 52, 10 critically; no deaths confirmed",
+    "ja": "コロンビア・インサの祭りで爆発、少なくとも52人負傷・10人重体　死者は未確認",
+    "es": "Explosión en fiestas de Inzá, Colombia: al menos 52 heridos, 10 críticos; sin muertes confirmadas"
+   },
+   "summary": {
+    "en": "A device exploded in the early hours of Dec 15 in the central plaza of Inzá, Cauca, during the closing of the 62nd Feria Agrocultural y Deportiva. Mayor Delio Trujillo reported about 52 civilian wounded, 10 of them critical, with 8 transferred to hospitals in Popayán and La Plata. No deaths have been confirmed; a police-source claim of deaths is unverified. The cause is unconfirmed, with drone-dropped explosive and motorcycle bomb both hypothesised. It came about a day after the Padilla massacre in the same department.",
+    "ja": "12月15日未明、カウカ県インサの中央広場で第62回農業・スポーツ祭りの閉会行事中に爆発物が爆発した。デリオ・トルヒージョ町長によると民間人約52人が負傷し、うち10人が重体、8人がポパヤンとラプラタの病院へ搬送された。死者は確認されておらず、警察筋の死者情報は未検証である。原因は未確認で、ドローン投下とバイク爆弾の両説がある。同県パディーヤの虐殺から約1日後の出来事である。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "La FM",
+    "Semana"
+   ]
+  },
+  {
+   "id": "germany-bgh-mask",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Law",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Germany's top civil court rules for government in €2.6bn Covid mask-contract dispute",
+    "ja": "ドイツ連邦通常裁判所、26億ユーロのコロナ・マスク契約紛争で政府側勝訴"
+   },
+   "summary": {
+    "en": "The Federal Court of Justice (BGH) ruled on Dec 15 for the federal government in the Covid mask-contract dispute, overturning Cologne Higher Regional Court rulings that had favoured mask dealers and remanding the cases for detailed checks. About 90 related proceedings remain, with a total dispute value of €2.6 billion.",
+    "ja": "連邦通常裁判所（BGH）は12月15日、コロナ禍のマスク契約紛争で連邦政府側の主張を認め、マスク業者側に有利だったケルン高等地方裁判所の判決を破棄して詳細審査のため差し戻した。関連訴訟は約90件残り、紛争総額は26億ユーロに上る。"
+   },
+   "sources": [
+    "dpa via central-news.de",
+    "europecrime.com"
+   ]
+  },
+  {
+   "id": "serbia-eu-visit",
+   "region": "Europe",
+   "place": "Serbia / EU",
+   "field": "Disaster",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL / REPORTED",
+   "headline": {
+    "en": "EU chief to visit Serbia Dec 17 after explosives-plant blasts killed 14, injured over 1,700",
+    "ja": "EU委員長、爆薬工場爆発で14人死亡・1,700人超負傷のセルビアを17日に訪問へ"
+   },
+   "summary": {
+    "en": "European Commission President Ursula von der Leyen announced on Dec 15 she will visit Serbia on Thursday Dec 17 after blasts at the Prva Iskra explosives plant in Barič on Dec 12 killed 14 people and injured or treated more than 1,700. Serbia activated the EU Civil Protection Mechanism on Dec 14, enabling EU experts and mobile laboratories; smoke was still rising on Dec 15, the fourth day.",
+    "ja": "欧州委員会のフォン・デア・ライエン委員長は12月15日、12月12日にバリチのプルヴァ・イスクラ爆薬工場で起きた爆発（死者14人、負傷・治療1,700人超）を受け、17日木曜にセルビアを訪問すると発表した。セルビアは14日にEU市民保護メカニズムを発動し、EUの専門家と移動実験室の支援を受ける。15日も4日目となる煙が上がり続けていた。"
+   },
+   "sources": [
+    "AP",
+    "vreme.com",
+    "European Western Balkans"
+   ]
+  },
+  {
+   "id": "sudan-nyala-claim",
+   "region": "Africa",
+   "place": "Sudan",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "CLAIM / REPORTED",
+   "headline": {
+    "en": "Sudan army claims Nyala strike killed at least 150 RSF; UNICEF counts 137,000+ displaced in Blue Nile",
+    "ja": "スーダン軍、ニャラ空爆でRSF少なくとも150人死亡と主張　UNICEFは青ナイル州の避難民13.7万人超と発表"
+   },
+   "summary": {
+    "en": "A senior Sudanese army source told Al Jazeera the army bombed an RSF headquarters in Nyala late on Dec 14, claiming at least 150 RSF fighters killed; other Sudanese reports cite 163 killed or over 50, the toll is not independently verified and the RSF has not commented. Separately UNICEF said at least 10 children have been killed in Blue Nile since mid-October, more than 137,000 people were displaced between Oct 15 and Nov 25, and over 257,000 since the start of 2026, about half of them children.",
+    "ja": "スーダン軍高官はアルジャジーラに対し、14日夜にニャラのRSF（即応支援部隊）司令部を爆撃し少なくとも150人を殺害したと主張した。スーダン国内の他の報道は死者163人、あるいは50人超としており、独立した裏付けはなくRSFはコメントしていない。一方UNICEFは、青ナイル州では10月中旬以降少なくとも子ども10人が死亡し、10月15日〜11月25日に13万7,000人超、2026年に入ってからは25万7,000人超（約半数が子ども）が避難したと発表した。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Addis Standard / UNICEF"
+   ]
+  },
+  {
+   "id": "egypt-imf",
+   "region": "Africa",
+   "place": "Egypt",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Egypt's IMF programme expires after final reviews clear about $2.3bn; no new programme sought",
+    "ja": "エジプトのIMFプログラム、最終審査で約23億ドル承認され満了　新規プログラムは求めず"
+   },
+   "summary": {
+    "en": "Egypt's IMF arrangements expired on Dec 15 after the Executive Board completed final reviews on Dec 11, clearing about $2.3 billion (about $1.5 billion under the Extended Fund Facility and about $800 million under the Resilience and Sustainability Facility), taking the total under both to about $9.5 billion. The government says it will not seek a new IMF programme and will present a national programme for 2027-2030 on Dec 24. Industrial natural-gas prices rise 12.9-14.8% from Dec 16, and November inflation was 14.3% year on year.",
+    "ja": "エジプトのIMF取り決めは、理事会が11日に最終審査を完了して約23億ドル（拡大信用供与約15億ドル、強靱性・持続可能性ファシリティ約8億ドル、両枠の総額約95億ドル）の支出を承認した後、15日に満了した。政府は新たなIMFプログラムは求めず、24日に2027〜2030年の国家プログラムを発表するとしている。産業用天然ガス価格は16日から12.9〜14.8%引き上げられ、11月のインフレ率は前年比14.3%だった。"
+   },
+   "sources": [
+    "Arab News",
+    "investoregy.com",
+    "banker.news"
+   ]
+  },
   {
    "id": "nvidia-china-halt",
    "region": "Asia",
@@ -1520,21 +1685,19 @@
    "date": "2026-12-15",
    "field": "Labour",
    "headline": {
-    "en": "Brazil court vote on 5x2 work week stands at 4-0, closes Dec 15 night; hours would fall 44 to 42, then 40",
-    "ja": "ブラジル最高裁、週5日勤務制の投票は4対0　15日夜締切、労働時間は週44時間から42時間、後に40時間へ",
-    "pt": "Votação do STF sobre escala 5x2 está 4 a 0 e fecha na noite de 15 de dezembro; jornada cairia de 44 para 42 e depois 40 horas",
-    "es": "La votación del Supremo de Brasil sobre la semana 5x2 va 4-0 y cierra la noche del 15 de diciembre"
+    "en": "Brazil court forms majority 5-0 for 5x2 work week; vote closes Dec 15 night, hours fall 44 to 42, then 40",
+    "ja": "ブラジル最高裁、週5日勤務制で5対0の過半数形成　15日夜締切、労働時間は週44時間から42時間、後に40時間へ"
    },
    "id": "brazil-stf",
    "place": "Brazil",
    "region": "Americas",
    "sources": [
     "UOL Noticias",
-    "O Estado de S.Paulo"
+    "Municipios News"
    ],
    "summary": {
-    "en": "Four of 10 sitting justices have voted to keep the 5x2 work-week transition starting Dec 16, cutting maximum weekly hours from 44 to 42 and then to 40 in Dec 2027 under Constitutional Amendment 141/2026, with no salary cut. Five votes are needed for a majority; the virtual plenary closes at 23:59 BRT on Dec 15. A separate vote on the Dosimetria sentencing law, already 6-0, closes at the same time and is a different case.",
-    "ja": "在任判事10人のうち4人が、12月16日開始の週5日勤務制への移行維持に賛成票を投じた。憲法修正141/2026により週の上限労働時間は44時間から42時間へ、2027年12月に40時間へ減り、給与削減はない。過半数には5票が必要で、バーチャル本会議は12月15日23時59分（ブラジリア時間）に締め切られる。量刑再計算法（ドジメトリア）をめぐる別の投票も6対0で同時刻に締め切られるが、こちらは別事件である。"
+    "en": "Five justices have now voted to keep the 5x2 work-week transition starting Dec 16, forming a majority after Cristiano Zanin joined rapporteur Flávio Dino early on Dec 15. Maximum weekly hours fall from 44 to 42, then to 40 in Dec 2027, with two paid rest days and no salary cut. The virtual session closes at 23:59 BRT on Dec 15; five justices were still to vote. A separate Dosimetria sentencing-law vote, standing 6-0, closes at the same time.",
+    "ja": "12月16日開始の週5日勤務制への移行維持に賛成する判事が、15日朝にクリスチアーノ・ザニンが報告判事フラヴィオ・ジノに加わって5人となり、過半数が形成された。週の上限労働時間は44時間から42時間へ、2027年12月に40時間へ減り、有給休日は2日、給与削減はない。バーチャル審理は15日23時59分（ブラジリア時間）に締め切られ、残り5人の投票が残っていた。量刑再計算法（ドジメトリア）をめぐる別投票も6対0で同時刻に締め切られる。"
    },
    "tag": "ONGOING"
   }
