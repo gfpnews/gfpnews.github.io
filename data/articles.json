@@ -569,9 +569,93 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 23:11 JST",
+ "edition": "2026-12-15 23:41 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "canada-brazil-fta",
+   "region": "Americas",
+   "place": "Canada / Brazil",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada to open FTA talks with Brazil as US trade talks stall",
+    "ja": "カナダ、ブラジルとFTA交渉開始へ　対米交渉は停滞"
+   },
+   "summary": {
+    "en": "Prime Minister Carney said at the G20 on Dec 15 that Canada will not accept a bad trade deal with the United States, where talks are at a standstill, and will initiate free-trade negotiations with Brazil as agreed with President Lula, outside the slow Mercosur track. Carney, Lula and Mexico's Sheinbaum also met trilaterally.",
+    "ja": "カーニー首相は12月15日のG20で、停滞する対米交渉で悪い取引は受け入れないと述べ、ルーラ大統領と合意したブラジルとの自由貿易協定交渉を、遅いメルコスール経路の外で開始すると発表した。カーニー、ルーラ、メキシコのシェインバウムの3者会談も行われた。"
+   },
+   "sources": [
+    "Anadolu",
+    "NDTV Profit / Bloomberg",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "spain-pensions-2027",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Spain decrees 2027 pensions up 3.5%, minimums up to 14.2%",
+    "ja": "スペイン、2027年年金3.5%引き上げを閣議決定　最低年金は最大14.2%"
+   },
+   "summary": {
+    "en": "Spain's caretaker Council of Ministers approved a decree-law raising 2027 pensions generally by 3.5% from Jan 1, with minimum, non-contributory pensions and the minimum vital income up 8.8-14.2%. Self-employed contribution tables are extended through 2027 and the MEI rises from 0.9% to 1.0%. A validation vote is set for Dec 22.",
+    "ja": "スペインの暫定閣僚会議は、2027年1月1日から年金を一般に3.5%引き上げ、最低年金・無拠出年金・最低生活保障を8.8〜14.2%引き上げる政令法を承認した。自営業者の拠出表は2027年まで延長され、MEIは0.9%から1.0%へ上がる。承認投票は12月22日である。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "El Conciso",
+    "Laboral-Social"
+   ]
+  },
+  {
+   "id": "germany-zew-dec",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "German ZEW expectations fall 11.6 points to +24.0 in December",
+    "ja": "ドイツZEW期待指数、12月は11.6ポイント低下し+24.0"
+   },
+   "summary": {
+    "en": "The ZEW indicator of economic expectations for Germany fell 11.6 points to +24.0 in December, from +35.6 in November and below the 30.8 poll, while current conditions stood at -38.1. Eurozone expectations were +21.6.",
+    "ja": "ドイツのZEW景気期待指数は12月に11.6ポイント低下して+24.0となり、11月の+35.6と予想30.8を下回った。現況指数は-38.1、ユーロ圏の期待指数は+21.6だった。"
+   },
+   "sources": [
+    "ZEW",
+    "Reuters",
+    "dpa-AFX"
+   ]
+  },
+  {
+   "id": "sudan-blue-nile-displaced",
+   "region": "Africa",
+   "place": "Sudan",
+   "field": "Humanitarian",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UNICEF: over 257,000 displaced in Sudan's Blue Nile in 2026",
+    "ja": "ユニセフ、スーダン青ナイル州で2026年に25万7,000人超が避難"
+   },
+   "summary": {
+    "en": "UNICEF says more than 137,000 people were displaced in Sudan's Blue Nile state between Oct 15 and Nov 25, and over 257,000 in 2026, about half of them children. At least 10 children have been killed since mid-October, four health facilities were destroyed by drones, and acute malnutrition affected 26.4% of screened under-fives.",
+    "ja": "ユニセフによると、スーダンの青ナイル州では10月15日から11月25日に13万7,000人超、2026年通年で25万7,000人超が避難し、約半数が子どもである。10月中旬以降少なくとも子ども10人が死亡し、医療施設4か所がドローンで破壊され、検査を受けた5歳未満の26.4%が急性栄養不良だった。"
+   },
+   "sources": [
+    "UNICEF via Addis Standard",
+    "Sudan Tribune",
+    "Anadolu / UN News"
+   ]
+  },
   {
    "id": "ecuador-villavicencio-trial",
    "region": "Americas",
