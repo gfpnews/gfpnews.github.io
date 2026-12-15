@@ -1,6 +1,99 @@
 {
  "briefs": [
   {
+   "id": "kenya-fuel-cuts",
+   "region": "Africa",
+   "place": "Kenya",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Kenya cuts fuel prices to Jan 14: Nairobi petrol KSh223.96, kerosene down KSh24.63",
+    "ja": "ケニア、燃料価格を1月14日まで引き下げ　ナイロビのガソリン223.96シリング、灯油は24.63シリング安"
+   },
+   "sources": [
+    "EPRA via Daily Mirror Kenya",
+    "People Daily"
+   ]
+  },
+  {
+   "id": "us-health-extenders",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US House passes health extenders 358-6, blocking 2.3% Medicare doctor cut through 2027",
+    "ja": "米下院、医療延長法案を358対6で可決　メディケア医師報酬2.3%削減を2027年まで阻止"
+   },
+   "sources": [
+    "HFMA",
+    "Capitol Brief News",
+    "QNC"
+   ]
+  },
+  {
+   "id": "brazil-rs-storms",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Storms in Brazil's Rio Grande do Sul affect 75,072 people in 60 municipalities",
+    "ja": "ブラジル南部リオグランデ・ド・スル州の嵐、60自治体で7万5,072人に影響"
+   },
+   "sources": [
+    "Defesa Civil RS via O Bairrista",
+    "EloViral"
+   ]
+  },
+  {
+   "id": "ecuador-elnino-emergency",
+   "region": "Americas",
+   "place": "Ecuador",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ecuador 90-day national El Nino emergency: 63 dead, 234,838 affected",
+    "ja": "エクアドル、エルニーニョで90日間の国家緊急事態　63人死亡、23万4,838人に影響"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Infobae",
+    "La Republica EC"
+   ]
+  },
+  {
+   "id": "mexico-us-tariff-talks",
+   "region": "Americas",
+   "place": "Mexico / United States",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "No US tariff deal for Mexico at G20; talks continue, bilateral trade over $870bn",
+    "ja": "メキシコ、G20で米関税合意なし　協議継続、二国間貿易は8,700億ドル超"
+   },
+   "sources": [
+    "El Pais",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "spain-vox-handover",
+   "region": "Europe",
+   "place": "Spain",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vox joins power handover from Sanchez caretaker government; Congress constitutes Dec 23",
+    "ja": "スペイン、Voxがサンチェス暫定政権からの政権移行に参加　議会は12月23日に構成"
+   },
+   "sources": [
+    "businessmagazine.es",
+    "AFP via lado.mx",
+    "superdeporte.es"
+   ]
+  },
+  {
    "id": "brazil-dosimetria",
    "region": "Americas",
    "place": "Brazil",
@@ -249,18 +342,17 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Spain 2027 pension rise (+3.5%, minima up to +14.2%) still awaiting cabinet approval; convalidation vote Dec 22",
-    "ja": "スペイン2027年年金引き上げ（+3.5%、最低額は最大+14.2%）、閣議承認待ち　12月22日に追認投票"
+    "en": "Spain cabinet approves 2027 pension rise: contributory +3.5%, minima +8.8-14.2%, about 9.6m people",
+    "ja": "スペイン閣議、2027年年金引き上げを承認　拠出制+3.5%、最低額+8.8〜14.2%、約960万人"
    },
    "id": "spain-pension",
    "place": "Spain",
    "region": "Europe",
    "sources": [
-    "El Pais",
-    "Cadena SER",
-    "EFE"
+    "EFE via Infobae",
+    "Infobae / Europa Press"
    ],
-   "tag": "ONGOING"
+   "tag": "OFFICIAL"
   },
   {
    "date": "2026-12-15",
@@ -325,53 +417,6 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Bangkok rail fare scheme registration opens: 17–45 baht a ride across 8 lines",
-    "ja": "バンコク鉄道運賃制度の登録開始　8路線で1回17〜45バーツ"
-   },
-   "id": "thailand-fares",
-   "place": "Thailand",
-   "region": "Asia",
-   "sources": [
-    "Thai PBS",
-    "Thairath",
-    "PRD Thailand"
-   ],
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-14",
-   "headline": {
-    "en": "Sri Lanka passes 2027 budget 160–61",
-    "ja": "スリランカ、2027年予算を160対61で可決"
-   },
-   "id": "sri-lanka-budget",
-   "place": "Sri Lanka",
-   "region": "Asia",
-   "sources": [
-    "The Island",
-    "Morning Telegraph"
-   ],
-   "tag": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-14",
-   "headline": {
-    "en": "Mexico extends 4,275,605 voter credentials expiring Dec 31 to June 2027 election day",
-    "ja": "メキシコ、12月31日期限の有権者証427万5,605件を2027年6月の選挙日まで延長"
-   },
-   "id": "mexico-ine",
-   "place": "Mexico",
-   "region": "Americas",
-   "sources": [
-    "Expansión Política",
-    "La Jornada",
-    "El Economista"
-   ],
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-15",
-   "headline": {
     "en": "Australia State of the Climate 2026: land +1.59°C since 1910, sea surface +1.08°C since 1900",
     "ja": "豪2026年気候報告　陸地は1910年以降+1.59度、海面は1900年以降+1.08度"
    },
@@ -382,37 +427,6 @@
     "CSIRO / Bureau of Meteorology via AAP"
    ],
    "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-15",
-   "headline": {
-    "en": "South Korea cabinet approves ₩201.5tn Future Response Fund for 2027",
-    "ja": "韓国閣議、2027年未来対応基金201兆5,000億ウォンを承認"
-   },
-   "id": "korea-fund",
-   "place": "South Korea",
-   "region": "Asia",
-   "sources": [
-    "Yonhap",
-    "Digital Times"
-   ],
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-15",
-   "headline": {
-    "en": "Japan government proposes examining nuclear-powered submarines; coalition not yet agreed",
-    "ja": "日本政府、原子力潜水艦の検討を提示　与党合意は未了"
-   },
-   "id": "japan-subs",
-   "place": "Japan",
-   "region": "Asia",
-   "sources": [
-    "47NEWS",
-    "KFB",
-    "Yamagata Shimbun"
-   ],
-   "tag": "REPORTED"
   },
   {
    "date": "2026-12-15",
@@ -433,23 +447,189 @@
   {
    "date": "2026-12-14",
    "headline": {
-    "en": "ECOWAS extends dialogue with Sahel states; mediation mandate to June 2027",
-    "ja": "ECOWAS、サヘル諸国との対話を延長　仲介委任は2027年6月まで"
+    "en": "ECOWAS drops return demand for Sahel states, coexistence framework by May 2027; Eco currency 2027-2030",
+    "ja": "ECOWAS、サヘル諸国への復帰要求を取り下げ　2027年5月までに共存枠組み、共通通貨エコは2027〜2030年"
    },
    "id": "ecowas-sahel",
    "place": "West Africa",
    "region": "Africa",
    "sources": [
-    "Le360 Afrique",
-    "Ndarinfo",
-    "Vent d'Afrique"
+    "ActuNiger",
+    "Burkina24",
+    "Erem News",
+    "USAfrica"
    ],
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 20:11 JST",
+ "edition": "2026-12-15 21:11 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "nvidia-china-halt",
+   "region": "Asia",
+   "place": "China / United States",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nvidia reportedly halts China shipments of export-rule-compliant AI chips",
+    "ja": "エヌビディア、中国向け輸出規制適合AIチップの出荷を停止か"
+   },
+   "summary": {
+    "en": "Nvidia has halted shipments to China of AI chips designed to comply with US export rules (L20, RTX Pro 5000/6000D), and a December RTX Pro 5500 launch was cancelled, Reuters and CNA reported citing anonymous sources. ByteDance, Alibaba and Tencent had ordered more than 3 million 5500 cards worth over $35 billion. Nvidia's China/Hong Kong revenue was $11.05 billion in the quarter ended Oct 25. The reason and duration were not stated.",
+    "ja": "エヌビディアが米輸出規制に適合するよう設計したAIチップ（L20、RTX Pro 5000/6000D）の中国向け出荷を停止し、12月予定のRTX Pro 5500も中止されたと、匿名筋を引いてロイターとCNAが報じた。バイトダンス、アリババ、テンセントは5500を300万枚超、350億ドル超分発注していた。エヌビディアの中国・香港売上は10月25日までの四半期で110.5億ドル。理由と期間は示されていない。"
+   },
+   "sources": [
+    "Reuters",
+    "CNA"
+   ]
+  },
+  {
+   "id": "niger-refugees-yobe",
+   "region": "Africa",
+   "place": "Niger / Nigeria",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "About 13,000 Mahamid Arabs expelled from Niger seek refuge in Nigeria's Yobe",
+    "ja": "ニジェールから追放されたマハミド系アラブ人約1万3,000人、ナイジェリアのヨベ州へ避難"
+   },
+   "summary": {
+    "en": "About 13,000 Mahamid Arabs expelled from Niger have sought refuge in Yobe State, Nigeria: 12,998 people in 1,878 households counted by Dec 14. Niger ordered the group to leave Diffa and Zinder by Dec 31.",
+    "ja": "ニジェールから追放されたマハミド系アラブ人約1万3,000人がナイジェリアのヨベ州へ避難した。12月14日時点で1,878世帯・12,998人が数えられている。ニジェールはディッファとザンデルからの12月31日までの退去を命じていた。"
+   },
+   "sources": [
+    "Reuters",
+    "Sudan Times"
+   ]
+  },
+  {
+   "id": "kuwait-iran-strike",
+   "region": "Middle East",
+   "place": "Kuwait / Iran",
+   "field": "Politics",
+   "date": "2026-12-14",
+   "tag": "CLAIM / OFFICIAL",
+   "headline": {
+    "en": "Iran claims strike on US drone centre in Kuwait; Kuwait condemns attacks",
+    "ja": "イラン、クウェートの米無人機通信拠点への攻撃を主張　クウェートは非難"
+   },
+   "summary": {
+    "en": "Iran claimed a drone and missile strike on a US drone communications centre at Ali Al Salem airbase in Kuwait. Kuwait condemned repeated Iranian attacks and reserved the right of self-defence. It was the first reported strike on Kuwait since Nov 27.",
+    "ja": "イランは、クウェートのアリ・アル・サレム空軍基地にある米無人機通信拠点へ無人機とミサイルで攻撃したと主張した。クウェートはイランの攻撃の繰り返しを非難し、自衛権を留保した。クウェートへの攻撃の報道は11月27日以来初めて。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Dawn",
+    "WAM / KUNA"
+   ]
+  },
+  {
+   "id": "hungary-budget-2027",
+   "region": "Europe",
+   "place": "Hungary",
+   "field": "Politics",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Hungary adopts 2027 budget 137-48, first under Magyar government",
+    "ja": "ハンガリー、2027年予算を137対48で可決　マジャル政権で初"
+   },
+   "summary": {
+    "en": "Hungary's parliament adopted the 2027 budget by 137 votes to 48, the first under the Magyar government. The deficit is HUF 5,102.7 billion with a target of 4.9% of GDP; government figures cite tax cuts for about 2.5 million people and HUF 500 billion more for health.",
+    "ja": "ハンガリー議会は2027年予算を賛成137、反対48で可決した。マジャル政権下で初の予算。財政赤字は5兆1,027億フォリント、対GDP比4.9%が目標。政府発表では約250万人への減税と医療への5,000億フォリント増額を含む。"
+   },
+   "sources": [
+    "kormany.hu",
+    "orszaggyuleskarzat.hu",
+    "CDS News"
+   ]
+  },
+  {
+   "id": "colombia-padilla-massacre",
+   "region": "Americas",
+   "place": "Colombia",
+   "field": "Society",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Padilla massacre in Colombia's Cauca: 14 dead, 7 wounded officially",
+    "ja": "コロンビア・カウカ県パディージャで虐殺　公式14人死亡、7人負傷"
+   },
+   "summary": {
+    "en": "Officials put the toll of the Padilla, Cauca massacre at 14 dead and 7 wounded, with victims mostly aged 18-23 and a reward of up to 100 million pesos offered. The government hypothesis is retaliation by FARC dissidents of the Dagoberto Ramos front. Indepaz counts it as the 119th massacre of 2026, with 462 deaths; hospital reports suggest the toll may rise.",
+    "ja": "コロンビア・カウカ県パディージャの虐殺について、当局は14人死亡、7人負傷とし、被害者は主に18〜23歳、最大1億ペソの懸賞金が提示された。政府はFARC離反派ダゴベルト・ラモス戦線の報復との見方を示す。インデパスは2026年119件目の虐殺で死者462人と数える。病院側の報告では死傷者が増える可能性もある。"
+   },
+   "sources": [
+    "El Pais America",
+    "El Heraldo",
+    "La FM"
+   ]
+  },
+  {
+   "id": "ecuador-state-exception",
+   "region": "Americas",
+   "place": "Ecuador",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ecuador declares 60-day state of exception in 7 coastal provinces",
+    "ja": "エクアドル、沿岸7県に60日間の非常事態を宣言"
+   },
+   "summary": {
+    "en": "Ecuador's 60-day state of exception in seven coastal provinces (Decree 558, no curfew) took effect Dec 15. In those provinces from Nov 15 to Dec 7 there were 404 homicides, 51 multi-victim episodes with 125 dead, 27 explosive attacks and 553 kidnapping or extortion emergencies.",
+    "ja": "エクアドルの沿岸7県に対する60日間の非常事態（政令558号、夜間外出禁止なし）が12月15日に発効した。同地域では11月15日〜12月7日に殺人404件、複数被害事件51件で125人死亡、爆発物攻撃27件、誘拐・恐喝の緊急事案553件が起きていた。"
+   },
+   "sources": [
+    "Primicias",
+    "La Republica EC",
+    "Xinhua"
+   ]
+  },
+  {
+   "id": "sudan-blue-nile-warning",
+   "region": "Africa",
+   "place": "Sudan / Ethiopia",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL / CLAIM",
+   "headline": {
+    "en": "Eight countries warn over Blue Nile escalation; Sudan accuses Ethiopia over RSF",
+    "ja": "8カ国、青ナイル情勢の悪化に警告　スーダンはエチオピアのRSF支援を非難"
+   },
+   "summary": {
+    "en": "Eight countries — Saudi Arabia, Egypt, Kuwait, Oman, Pakistan, Somalia, Qatar and Turkiye — warned over escalation around the Blue Nile. Sudan accuses Ethiopia of supporting the RSF near Gedaref; Ethiopia has previously denied such accusations.",
+    "ja": "サウジアラビア、エジプト、クウェート、オマーン、パキスタン、ソマリア、カタール、トルコの8カ国が青ナイル周辺の情勢悪化に警告した。スーダンはゲダレフ近郊でエチオピアがRSFを支援していると非難する。エチオピアは従来こうした非難を否定している。"
+   },
+   "sources": [
+    "Al Arabiya",
+    "Addis Standard",
+    "Geo TV"
+   ]
+  },
+  {
+   "id": "uk-pay-inflation",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UK regular pay growth slows to 3.4%, inflation above pay for first time since 2023",
+    "ja": "英賃金上昇率3.4%に鈍化　インフレが賃金を上回るのは2023年以来"
+   },
+   "summary": {
+    "en": "UK regular pay growth slowed to 3.4% in the three months to October, from 3.6%, with total pay up 3.3% and real pay down 0.1% — inflation above pay for the first time since June 2023, ONS data showed. Unemployment was 4.7%. The Bank of England decides on Dec 17 with Bank Rate at 4%.",
+    "ja": "英国の定期賃金上昇率は10月までの3カ月で3.4%と、前回の3.6%から鈍化し、総賃金は3.3%増、実質賃金は0.1%減だった。インフレが賃金を上回るのは2023年6月以来初めて（ONS）。失業率は4.7%。イングランド銀行は12月17日に政策金利4%の判断を行う。"
+   },
+   "sources": [
+    "ONS via The Times",
+    "Dow Jones via Morningstar"
+   ]
+  },
   {
    "id": "us-comey",
    "region": "Americas",
@@ -1028,22 +1208,22 @@
    "tag": "CONFIRMED"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "field": "Politics",
    "headline": {
-    "en": "Venezuela pardons over 1,000 people; more than 100 released the same night",
-    "ja": "ベネズエラ、1,000人超に恩赦　同夜100人超釈放"
+    "en": "Venezuela pardon: 141 political prisoners freed overnight, Foro Penal says",
+    "ja": "ベネズエラ恩赦、政治犯141人が一夜で釈放とフォロ・ペナル"
    },
    "id": "venezuela-pardon",
    "place": "Venezuela",
    "region": "Americas",
    "sources": [
-    "Infobae / EFE",
-    "El Tribuno"
+    "La Nacion / AP",
+    "ABC Color / EFE"
    ],
    "summary": {
-    "en": "A presidential pardon covers over 1,000 people, about 1,200 including 200 additional measures. Foro Penal reported more than 100 released the same night, about 50 from El Rodeo prison; the name list has not been published.",
-    "ja": "大統領恩赦の対象は1,000人超、追加措置200人を含め約1,200人。フォロ・ペナルによると同夜100人超が釈放され、うち約50人はエル・ロデオ刑務所から。名簿は未公表。"
+    "en": "Foro Penal said 141 political prisoners were freed overnight, 103 of them confirmed by 23:00 local time Monday, after a pardon covering more than 1,000 people. Perkins Rocha regained full liberty; the full name list is still awaited.",
+    "ja": "フォロ・ペナルによると、1,000人超を対象とする恩赦の後、政治犯141人が一夜で釈放され、うち103人は月曜23時（現地時間）までに確認された。ペルキンス・ロチャ氏は完全な自由を回復。名簿全体はなお未公表。"
    },
    "tag": "OFFICIAL / REPORTED"
   },
@@ -1296,26 +1476,6 @@
    "tag": "OFFICIAL"
   },
   {
-   "date": "2026-12-14",
-   "field": "Economy",
-   "headline": {
-    "en": "Malawi opens Kangankunde rare-earths mine, first shipment due January 2027",
-    "ja": "マラウイ、カンガンクンデ希土類鉱山を開山　初出荷は2027年1月予定"
-   },
-   "id": "malawi-rare-earth",
-   "place": "Malawi",
-   "region": "Africa",
-   "sources": [
-    "Reuters",
-    "PR Newswire / Lindian"
-   ],
-   "summary": {
-    "en": "The Kangankunde rare-earths mine in Balaka officially opened on Dec 14, with first monazite concentrate produced Dec 7 and phase-one output of 20,000 tonnes a year. The first commercial shipment is due in January 2027 via Nacala in Mozambique; phase two targets 120,000 tonnes a year.",
-    "ja": "バラカのカンガンクンデ希土類鉱山が12月14日に正式開山。モナザイト精鉱の初生産は12月7日、第1期生産量は年2万トン。初商業出荷は2027年1月にモザンビークのナカラ経由の予定で、第2期は年12万トンを目指す。"
-   },
-   "tag": "CONFIRMED"
-  },
-  {
    "date": "2026-12-15",
    "field": "Society",
    "headline": {
@@ -1332,47 +1492,6 @@
    "summary": {
     "en": "Royal cremation ceremonies for Queen Sirikit, who died on Oct 24, 2025 aged 93, run Dec 15–19 in Bangkok, with Dec 16 a special holiday and the urn moved to Sanam Luang. Flower sites number 93 in Bangkok and 880 in the provinces.",
     "ja": "2025年10月24日に93歳で死去したシリキット王太后の王室火葬式典が12月15〜19日にバンコクで実施。16日は特別休日で、遺骨壺はサナーム・ルアンへ移される。献花所はバンコク93か所、地方880か所。"
-   },
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Culture",
-   "headline": {
-    "en": "ECB picks 'rivers and birds' design for third euro banknote series",
-    "ja": "ECB、第3次ユーロ紙幣のデザインに「川と鳥」を選定"
-   },
-   "id": "ecb-notes",
-   "place": "Euro area",
-   "region": "Europe",
-   "sources": [
-    "Le Monde",
-    "RTS"
-   ],
-   "summary": {
-    "en": "The ECB chose a 'rivers and birds' design for the third euro banknote series: birds on the front and EU institutions on the back across six denominations from €5 to €200, after about 9.96 million survey responses. Circulation is expected around 2030 and the design is not final.",
-    "ja": "ECBは第3次ユーロ紙幣のデザインに「川と鳥」を選定。5〜200ユーロの6券種で表面に鳥、裏面にEU機関を描く。調査回答は約996万件。流通は2030年頃の見通しで、デザインは未確定。"
-   },
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Security",
-   "headline": {
-    "en": "Argentina formally registers six organisations as terrorist groups; PCC and Comando Vermelho pending",
-    "ja": "アルゼンチン、6組織をテロ組織に正式登録　PCCとコマンド・ベルメーリョは手続き中"
-   },
-   "id": "argentina-designations",
-   "place": "Argentina",
-   "region": "Americas",
-   "sources": [
-    "Diario de Cuyo",
-    "Infobae México",
-    "El Financiero"
-   ],
-   "summary": {
-    "en": "Six organisations were formally registered in Argentina's gazette on Dec 14 (signed Dec 11): Cartel del Golfo, Cartel del Noreste, MS-13, Segunda Marquetalia, Clan del Golfo and the Muslim Brotherhood's Sudan branch. PCC and Comando Vermelho were in the presidential announcement of eight but their separate resolution was still pending formalisation.",
-    "ja": "12月14日の官報で6組織が正式登録された（署名は12月11日）。ゴルフォ・カルテル、ノレステ・カルテル、MS-13、セグンダ・マルケタリア、クラン・デル・ゴルフォ、ムスリム同胞団スーダン支部。大統領発表の8組織に含まれたPCCとコマンド・ベルメーリョは別決議の正式化待ち。"
    },
    "tag": "OFFICIAL"
   },
@@ -1396,48 +1515,6 @@
     "ja": "イスラエル内閣は10月7日事件に関する国家調査委員会を全会一致で承認。委員5人、対象期間は2014年8月26日〜2026年1月26日、中間報告1年以内・最終報告2年以内。予算額は出典間で食い違うためここでは省く。"
    },
    "tag": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Energy",
-   "headline": {
-    "en": "Libya's NOC: forced pipeline closure cost 634,392 barrels, about $56.8m",
-    "ja": "リビア国営石油会社、パイプライン強制閉鎖の損失63万4,392バレル・約5,680万ドル"
-   },
-   "id": "libya-noc",
-   "place": "Libya",
-   "region": "Africa",
-   "sources": [
-    "NOC Libya",
-    "Reuters Arabic",
-    "Al Wasat"
-   ],
-   "summary": {
-    "en": "Libya's National Oil Corporation said a forced valve closure at the Hamada field since Oct 31 — 44 days — lost 634,392 barrels worth about $56.8m, roughly 14,418 barrels a day. Wider shutdowns cost about $434.5m to Nov 30.",
-    "ja": "リビア国営石油会社によると、ハマダ油田のバルブ強制閉鎖（10月31日から44日間）で63万4,392バレル、約5,680万ドル（1日約14,418バレル）を失った。より広い停止全体の損失は11月30日まで約4億3,450万ドル。"
-   },
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Society",
-   "headline": {
-    "en": "France's under-15 social-media ban needs no EU postponement, Commission says",
-    "ja": "フランスの15歳未満SNS禁止法案、EUの延期手続き不要と欧州委"
-   },
-   "id": "france-social-ban",
-   "place": "France",
-   "region": "Europe",
-   "sources": [
-    "Boursorama / AFP",
-    "HuffPost France",
-    "Senspo"
-   ],
-   "summary": {
-    "en": "The European Commission said no postponement is required for France's under-15 social-media ban bill, notified on Sep 14 with the window ending Dec 15. It is not law yet: parliament must still pass it, reportedly before February 2027, with parental consent for ages 13–15 in the revised text.",
-    "ja": "欧州委員会は、9月14日に通知され12月15日に期限を迎えるフランスの15歳未満SNS禁止法案について延期手続きは不要とした。まだ法律ではなく議会の可決が必要で、2027年2月前の成立が見込まれ、修正案では13〜15歳に親の同意が要る。"
-   },
-   "tag": "REPORTED"
   },
   {
    "date": "2026-12-15",
