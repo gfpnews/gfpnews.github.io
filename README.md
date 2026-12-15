@@ -1,7 +1,7 @@
 # THE GLOBAL FRONT PAGE
 
 Trending stories from every country, in your language.
-Published at https://matumoto114514i-hash.github.io/moka-blog/
+Published at https://moka1121jp.github.io/global-front-page/
 
 ## How it updates (every 30 minutes, no manual approval)
 
