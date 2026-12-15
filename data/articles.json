@@ -1430,11 +1430,96 @@
     "USAfrica"
    ],
    "tag": "REPORTED"
+  },
+  {
+   "id": "thailand-growth-target-2030",
+   "region": "Asia",
+   "place": "Thailand",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand targets 3%+ GDP growth by 2030 through seven industries; 5.374 trillion baht sought",
+    "ja": "タイ、7産業で2030年までにGDP成長3%超目標　5兆3740億バーツ規模"
+   },
+   "sources": [
+    "Bangkok Biz News",
+    "Real News Thailand"
+   ]
+  },
+  {
+   "id": "unicef-latam-child-homicide",
+   "region": "Americas",
+   "place": "Latin America",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UNICEF: child homicide rate in Latin America 7.1 per 100,000, versus 2.1 globally",
+    "ja": "ユニセフ：中南米の子ども殺人率、10万人当たり7.1人　世界平均2.1人"
+   },
+   "sources": [
+    "UN News"
+   ]
+  },
+  {
+   "id": "un-colombia-attacks-displacement",
+   "region": "Americas",
+   "place": "Colombia",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN counts 149 attacks in Colombia in two months, 128,000 displaced",
+    "ja": "国連：コロンビアで2か月に攻撃149件、12万8000人が避難"
+   },
+   "sources": [
+    "UN News"
+   ]
   }
  ],
- "edition": "2026-12-16 06:41 JST",
+ "edition": "2026-12-16 07:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "korea-future-response-fund",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea cabinet approves Future Response Fund using excess and semiconductor tax revenue",
+    "ja": "韓国閣議、超過・半導体関連税収を使う「未来対応基金」を承認",
+    "ko": "국무회의, 초과·반도체 세수 활용 미래대응기금 승인"
+   },
+   "summary": {
+    "en": "South Korea's cabinet approved a Future Response Fund financed from excess tax revenue, including semiconductor-related receipts, on Dec 15. It also raised the property-tax deduction for resident owners of one home from 1.2 billion won to 1.4 billion won, while leaving the deduction for non-residents unchanged.",
+    "ja": "韓国政府は12月15日の閣議で、半導体関連を含む超過税収を財源とする「未来対応基金」を承認した。あわせて、居住する1住宅所有者向けの不動産税控除を12億ウォンから14億ウォンへ引き上げ、非居住者向け控除は据え置いた。"
+   },
+   "sources": [
+    "Yonhap News TV",
+    "Dailian"
+   ]
+  },
+  {
+   "id": "vietnam-citigroup-bond",
+   "region": "Asia",
+   "place": "Vietnam",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam asks Citigroup to advise on possible international bond issuance",
+    "ja": "ベトナム、国際債発行の可能性でシティグループに助言要請",
+    "vi": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế"
+   },
+   "summary": {
+    "en": "Vietnam has asked Citigroup to advise on a possible international bond issuance, reported Dec 15. The government estimates social investment needs for 2026-30 at about US$1.48 trillion, roughly 40% of GDP and more than 2.2 times the previous period.",
+    "ja": "ベトナムは国際債発行の可能性についてシティグループに助言を求めた。12月15日に報じられた。政府は2026〜30年の社会投資需要を約1兆4800億ドル、GDPの約40%で前期の2.2倍超と見積もっている。"
+   },
+   "sources": [
+    "VnExpress",
+    "VietnamBiz"
+   ]
+  },
   {
    "id": "korea-lee-sangmin-sentence",
    "region": "Asia",
