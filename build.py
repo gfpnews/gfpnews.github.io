@@ -159,6 +159,29 @@ def build():
     out = os.path.join(HERE, "index.html")
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(page)
+    base = "https://moka1121jp.github.io/global-front-page/"
+    items = []
+    for st in stories:
+        hl = (st.get("headline") or {}).get("en", "")
+        sm = (st.get("summary") or {}).get("en", "")
+        link = base + "#story-" + str(st.get("id", ""))
+        items.append("<item><title>" + esc(hl) + "</title><link>" + esc(link) +
+                     "</link><guid>" + esc(link) + "</guid><description>" +
+                     esc(sm) + "</description><category>" + esc(st.get("region", "")) +
+                     "</category></item>")
+    feed = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            "<title>THE GLOBAL FRONT PAGE</title><link>" + base + "</link>"
+            "<description>Trending stories from every country, translated into your language.</description>"
+            + "".join(items) + "</channel></rss>\n")
+    with open(os.path.join(HERE, "feed.xml"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(feed)
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+               "<url><loc>" + base + "</loc><changefreq>hourly</changefreq></url></urlset>\n")
+    with open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(sitemap)
+    with open(os.path.join(HERE, "robots.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("User-agent: *\nAllow: /\nSitemap: " + base + "sitemap.xml\n")
     print(f"index.html written: {len(stories)} stories, {len(briefs)} briefs, "
           f"{len(regions)} regions, {len(LANGS)} languages, edition {data.get('edition','')}")
 
@@ -170,6 +193,16 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>THE GLOBAL FRONT PAGE — World news, in your language</title>
 <meta name="description" content="Trending stories from every country, translated into your language. Sources and confidence tags on every story.">
+<link rel="canonical" href="https://moka1121jp.github.io/global-front-page/">
+<link rel="alternate" type="application/rss+xml" title="THE GLOBAL FRONT PAGE" href="https://moka1121jp.github.io/global-front-page/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE GLOBAL FRONT PAGE">
+<meta property="og:title" content="THE GLOBAL FRONT PAGE — World news, in your language">
+<meta property="og:description" content="Trending stories from every country, translated into your language. Sources and confidence tags on every story.">
+<meta property="og:url" content="https://moka1121jp.github.io/global-front-page/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="THE GLOBAL FRONT PAGE — World news, in your language">
+<meta name="twitter:description" content="Trending stories from every country, translated into your language. Sources and confidence tags on every story.">
 <style>
 :root{--ink:#14161c;--paper:#f7f4ec;--accent:#b3231b;--navy:#1a2340;--muted:#5b5f6a;--card:#fffdf7;--line:#ddd6c4}
 *{box-sizing:border-box}
@@ -288,6 +321,7 @@ function render(){
   DATA.stories.filter(function(s){ return !region || s.region === region; }).forEach(function(s){
     const d = document.createElement('article');
     d.className = 'card';
+    d.id = 'story-' + s.id;
     d.style.borderTopColor = DATA.regionColors[s.region] || '#1a2340';
     d.innerHTML = '<div class="meta"><span class="region"></span><span class="place"></span>' +
       '<span class="date"></span><span class="tag"></span></div><h2></h2><p></p>' +
