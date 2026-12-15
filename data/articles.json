@@ -1,6 +1,36 @@
 {
  "briefs": [
   {
+   "id": "iraq-pmf-brigades-disband",
+   "region": "Middle East",
+   "place": "Iraq",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Iraq PM Ali al-Zaidi orders disbandment of three PMF brigades linked to Kataib Hezbollah",
+    "ja": "イラク首相、カタイブ・ヒズボラ系の民兵部隊3個旅団の解散を命令"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Intel Mapper"
+   ]
+  },
+  {
+   "id": "kospi-close-dec15",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "KOSPI closes down 2.36% at 5,010.04 after dipping below 4,900; foreign net selling about 2.8 trillion won",
+    "ja": "韓国KOSPI、2.36%安の5,010.04で終了　一時4,900割れ、外国人売り越し約2.8兆ウォン"
+   },
+   "sources": [
+    "eToday",
+    "VibeTimes"
+   ]
+  },
+  {
    "id": "japan-tama-wolf-escape",
    "region": "Asia",
    "place": "Japan",
@@ -1475,9 +1505,75 @@
    ]
   }
  ],
- "edition": "2026-12-16 07:11 JST",
+ "edition": "2026-12-16 07:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "vietnam-us-trade-statement",
+   "region": "Asia",
+   "place": "Vietnam / United States",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam and US sign joint statement concluding fair, reciprocal trade agreement negotiations",
+    "ja": "ベトナムと米国、公正で相互的な貿易協定の交渉終結で共同声明に署名",
+    "vi": "Việt Nam và Hoa Kỳ ký tuyên bố chung kết thúc đàm phán thỏa thuận thương mại công bằng, có đi có lại"
+   },
+   "summary": {
+    "en": "Vietnamese leader To Lam and US President Donald Trump signed a joint statement in Miami on Dec 14 concluding negotiations on a fair, reciprocal and balanced Vietnam-US trade agreement, reported Dec 15. The reports found did not state tariff terms.",
+    "ja": "ベトナムのトー・ラム書記長と米国のトランプ大統領は12月14日、マイアミで公正で相互的かつ均衡の取れたベトナム・米国貿易協定の交渉終結に関する共同声明に署名したと12月15日に報じられた。確認できた報道に関税条件の記載はなかった。"
+   },
+   "sources": [
+    "Tien Phong",
+    "VietnamPlus"
+   ]
+  },
+  {
+   "id": "japan-nuclear-submarine-wording",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan revises security-document wording to examine nuclear-powered submarines, ruling parties still split",
+    "ja": "政府、安保文書に原子力潜水艦の導入検討を明記へ　与党協議は決着せず",
+    "ko": "일본 정부, 안보 문서에 핵추진 잠수함 도입 검토 명기 추진…여당 협의는 계속"
+   },
+   "summary": {
+    "en": "Japan's government revised draft security-document wording on Dec 15 to state it will examine introducing nuclear-powered submarines and reach a conclusion swiftly, Kyodo reported. The LDP and Ishin did not agree on the wording, talks continue on Dec 16, and a cabinet decision is targeted for Dec 18. Single-wire report carried by regional papers; not yet independently confirmed.",
+    "ja": "政府は12月15日、安全保障関連文書の改定案に、原子力潜水艦の導入を検討し速やかに結論を得る旨を明記する方向で文案を修正したと共同通信が報じた。自民党と日本維新の会は文言で合意できず協議は12月16日も続き、閣議決定は12月18日を目指す。地方紙に掲載された単一通信社の報道で、独立確認はまだ取れていない。"
+   },
+   "sources": [
+    "Kyodo via Kobe Shimbun",
+    "Kyodo via Sakigake",
+    "Kyodo via Iwate Nippo"
+   ]
+  },
+  {
+   "id": "hormuz-ukmto-tankers-dec14",
+   "region": "Middle East",
+   "place": "Strait of Hormuz / Oman",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UKMTO: three vessels hit by projectiles near Khasab on Dec 14; LNG tanker Al Kharsaah caught fire",
+    "ja": "英UKMTO、12月14日にオマーン沖で船舶3隻が飛翔体の命中を受けたと発表　LNG船は火災",
+    "es": "UKMTO: tres buques alcanzados por proyectiles cerca de Khasab el 14 de diciembre; el metanero Al Kharsaah se incendió",
+    "ar": "UKMTO: إصابة ثلاث سفن بمقذوفات قرب خصب في 14 ديسمبر واندلاع حريق في ناقلة الغاز المسال الخرسعة"
+   },
+   "summary": {
+    "en": "The UK Maritime Trade Operations centre issued warnings 244-26, 245-26 and 247-26 for three separate hits near Khasab, Oman, on Dec 14, reported Dec 15. An outbound LNG tanker was struck 11 nautical miles west of Khasab at 17:00 UTC, sparking an engine-room fire with the crew safe; Nakilat confirmed the vessel was Al Kharsaah. A bulk carrier was hit 17 nautical miles northeast of Khasab with crew status unconfirmed, and a third tanker near Khasab took no significant damage and continued its voyage. Iran separately claimed tankers had hit mines, which was not independently verified.",
+    "ja": "英国海上貿易作戦センター（UKMTO）は12月15日、オマーンのハサブ沖で12月14日に船舶3隻が別々に飛翔体の命中を受けたとして警告244-26、245-26、247-26を出した。出航中のLNGタンカーはハサブ西方11海里で17時（UTC）に命中し機関室で火災が発生、乗組員は無事で、ナキラート社は船名をアル・ハルサーと確認した。ばら積み船はハサブ北東17海里で命中し乗組員の状態は未確認、3隻目のタンカーは大きな損傷なく航行を続けた。イランは別途、タンカーが機雷に触れたと主張したが独立確認は取れていない。"
+   },
+   "sources": [
+    "UKMTO via Anadolu",
+    "Al Jazeera",
+    "Arab News/Reuters"
+   ]
+  },
   {
    "id": "korea-future-response-fund",
    "region": "Asia",
