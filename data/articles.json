@@ -1,6 +1,36 @@
 {
  "briefs": [
   {
+   "id": "netherlands-uwv-queue",
+   "region": "Europe",
+   "place": "Netherlands",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Dutch cabinet intervenes at UWV as disability-assessment queue reaches 13,600 waiting over six months",
+    "ja": "蘭政府、障害判定の滞留1万3600人でUWVに介入　政府委員を任命へ"
+   },
+   "sources": [
+    "Rijksoverheid",
+    "Nederlands Dagblad"
+   ]
+  },
+  {
+   "id": "spain-puigdemont-amnesty-close",
+   "region": "Europe",
+   "place": "Spain",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain's Constitutional Court closes amnesty file for Puigdemont, Puig and Comín",
+    "ja": "スペイン憲法裁、プチデモン氏ら3人の恩赦訴訟を終結　訴えを全会一致で却下"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "El Folio"
+   ]
+  },
+  {
    "id": "saxony-anhalt-afd",
    "region": "Europe",
    "place": "Germany",
@@ -809,9 +839,132 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 00:41 JST",
+ "edition": "2026-12-16 01:11 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "ukraine-russia-prisoner-swap",
+   "region": "Europe",
+   "place": "Belarus",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Russia and Ukraine swap 500 prisoners each in first stage of war's largest exchange",
+    "ja": "ロシア・ウクライナ、捕虜500人ずつ交換　戦争最大規模の第1段階"
+   },
+   "summary": {
+    "en": "Russia and Ukraine each released 500 prisoners of war on Dec 15 in Belarus, the first stage of a US- and UAE-mediated exchange that President Trump said will total 1,702 from each side. Both defence authorities confirmed the 500-for-500 first stage; the final total is to be announced after the second day, Dec 16.",
+    "ja": "ロシアとウクライナは12月15日、ベラルーシで捕虜を500人ずつ交換した。米国とUAEが仲介し、トランプ大統領によれば最終的には双方1,702人ずつとなる戦争最大規模の交換の第1段階で、双方の国防当局が500対500を確認した。最終総数は12月16日の第2段階後に発表される。"
+   },
+   "sources": [
+    "Reuters via The Print",
+    "CNN",
+    "Anadolu Agency"
+   ]
+  },
+  {
+   "id": "france-meta-fine",
+   "region": "Europe",
+   "place": "France",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France fines Meta €275 million for abusing dominance in online advertising",
+    "ja": "仏競争当局、Metaに2億7500万ユーロの制裁金　オンライン広告で支配的地位乱用"
+   },
+   "summary": {
+    "en": "France's competition authority fined Meta €275 million ($295 million) on Dec 15 for imposing unfair access conditions on independent ad-verification firms and discriminatorily refusing French firm Adloox, which complained in October 2022. The authority put Meta at about 60% of French social-media advertising, a market estimated at €4.18 billion in 2025, and said the practices lasted almost six years.",
+    "ja": "フランス競争当局は12月15日、独立系広告検証企業に不当なアクセス条件を課し、2022年10月に申告した仏Adloox社を差別的に拒んだとして、Metaに2億7500万ユーロ（2億9500万ドル）の制裁金を科した。当局はMetaの仏SNS広告シェアを約60％（2025年市場規模推計41億8000万ユーロ）とし、行為はほぼ6年間続いたと述べた。"
+   },
+   "sources": [
+    "Reuters",
+    "AFP via Boursorama"
+   ]
+  },
+  {
+   "id": "eu-ecb-president-endorsement",
+   "region": "Europe",
+   "place": "European Union",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "MEPs endorse Pablo Hernández de Cos as next ECB president, 477 to 89",
+    "ja": "欧州議会、次期ECB総裁にエルナンデス・デ・コス氏を477対89で承認"
+   },
+   "summary": {
+    "en": "In a secret ballot on Dec 15, MEPs backed former Bank of Spain governor Pablo Hernández de Cos 477-89, with 37 abstentions, to succeed Christine Lagarde, who steps down in February 2027. Parliament's opinion is consultative; formal appointment rests with the European Council.",
+    "ja": "欧州議会は12月15日の秘密投票で、2027年2月に退任するラガルド総裁の後任として、スペイン中央銀行前総裁パブロ・エルナンデス・デ・コス氏を賛成477・反対89・棄権37で承認した。議会の意見は諮問的で、正式任命は欧州理事会が行う。"
+   },
+   "sources": [
+    "European Parliament",
+    "Anadolu Agency"
+   ]
+  },
+  {
+   "id": "slovakia-roma-cjeu",
+   "region": "Europe",
+   "place": "Slovakia",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EU court rules Slovakia systematically discriminated against Roma children in special schools",
+    "ja": "EU司法裁判所、スロバキアのロマ児童「特別学校」振り分けを組織的差別と認定"
+   },
+   "summary": {
+    "en": "In case C-799/23 on Dec 15, the Court of Justice of the EU found Slovakia systematically breached the Racial Equality Directive by placing a disproportionate number of Roma children in special schools for children with intellectual disabilities via apparently neutral assessment criteria. It rejected a second claim on mainstream-school segregation for insufficient evidence; the judgment sets no specific remedy or deadline.",
+    "ja": "EU司法裁判所は12月15日、C-799/23事件で、スロバキアが中立に見える評価基準によりロマ児童を知的障害児向け特別学校へ不釣り合いに振り分け、人種平等指令に組織的に違反したと認定した。通常学校での分離に関する第2の主張は証拠不足で退けられ、判決は具体的な救済策や期限を示していない。"
+   },
+   "sources": [
+    "Reuters",
+    "Amnesty International / ERRC"
+   ]
+  },
+  {
+   "id": "us-turkey-f35-claim",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Trump tells Erdogan Turkey's F-35s and F-16s are 'all set to go'",
+    "ja": "トランプ氏、トルコへのF-35引き渡し「準備完了」　機数・時期は示さず"
+   },
+   "summary": {
+    "en": "At a G20 signing ceremony in Florida on Dec 15, President Trump told Turkish President Erdogan he 'fully qualifies' and F-35 and F-16 jets will be delivered quickly, a day after saying Turkey had agreed to get rid of its Russian S-400 systems, which since 2019 have legally barred F-35 sales to Ankara. No aircraft number, signed deal or delivery date was announced.",
+    "ja": "トランプ大統領は12月15日、フロリダのG20署名式でトルコのエルドアン大統領に「完全に資格がある」と述べ、F-35とF-16を速やかに引き渡すと語った。前日にはトルコがロシア製S-400の処分に同意したと述べていた。S-400は2019年以来、トルコへのF-35売却を法的に阻んできた。機数、署名済み合意、引き渡し時期はいずれも示されていない。"
+   },
+   "sources": [
+    "Reuters",
+    "USA Today",
+    "Jerusalem Post"
+   ]
+  },
+  {
+   "id": "south-korea-joint-command",
+   "region": "Asia-Pacific",
+   "place": "South Korea",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea weighs new joint operations command as wartime control talks with US advance",
+    "ja": "韓国、新たな統合作戦司令部を検討　米との戦時作戦統制権移管協議で"
+   },
+   "summary": {
+    "en": "South Korea's Defence Ministry said on Dec 15 it is reviewing restructuring proposals, including a new joint operations command that would lead South Korean forces in peacetime and combined forces in wartime, amid talks with Washington on transferring wartime operational control before President Lee Jae Myung's term ends in 2030. No decision has been taken, and the Blue House denied seeking to dismantle the Combined Forces Command.",
+    "ja": "韓国国防部は12月15日、平時は韓国軍、戦時は連合軍を指揮する新たな統合作戦司令部を含む改編案を検討中だと述べた。2030年の李在明大統領任期終了前を目標とする米韓の戦時作戦統制権移管協議の一環で、決定はまだなく、大統領府は連合軍司令部の解体を目指すものではないと否定した。"
+   },
+   "sources": [
+    "Reuters",
+    "Herald Corp",
+    "Straits Times via Yonhap"
+   ]
+  },
   {
    "id": "uk-fca-motor-finance",
    "region": "Europe",
