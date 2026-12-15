@@ -1,6 +1,52 @@
 {
  "briefs": [
   {
+   "id": "spain-melilla-vox",
+   "region": "Europe",
+   "place": "Spain",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vox sues over Melilla election result after electoral board rejects challenge",
+    "ja": "スペインVox、メリリャ選挙結果を最高裁へ提訴　選管は異議却下済み"
+   },
+   "sources": [
+    "El Pais",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "uk-ai-plan",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UK previews AI plan: notice and appeal rights, up to £100m Scotland cluster",
+    "ja": "英、AI方針を事前公表　通知・異議申立ての権利、スコットランドに最大1億ポンド"
+   },
+   "sources": [
+    "The Register",
+    "Evening Standard"
+   ]
+  },
+  {
+   "id": "nigeria-plateau-arrests",
+   "region": "Africa",
+   "place": "Nigeria",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nigeria: 7 arrested over Plateau attacks; toll disputed, at least 80-98 dead",
+    "ja": "ナイジェリア、プラトー州襲撃で7人逮捕　死者数は80〜98人以上で食い違い"
+   },
+   "sources": [
+    "Punch",
+    "Vanguard",
+    "The Nation"
+   ]
+  },
+  {
    "id": "bangladesh-measles",
    "place": "Bangladesh",
    "region": "Asia",
@@ -523,9 +569,131 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 22:41 JST",
+ "edition": "2026-12-15 23:11 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "ecuador-villavicencio-trial",
+   "region": "Americas",
+   "place": "Ecuador",
+   "field": "Justice",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Ecuador opens Villavicencio murder trial of 4 alleged intellectual authors",
+    "ja": "エクアドル、ビジャビセンシオ氏殺害事件で首謀者とされる4人の裁判開始"
+   },
+   "summary": {
+    "en": "The trial opened in Quito on Dec 15 against 4 of 7 people called to trial as alleged intellectual authors, with hearings set for Dec 15-18, 88 prosecution witnesses and 66 experts. The other 3 cannot be tried in absentia. The judge rejected a recusal request filed Dec 14; the allegations are unproven.",
+    "ja": "キトで12月15日、首謀者とされる7人のうち4人に対する裁判が始まった。審理は15〜18日、検察側証人は88人、専門家は66人。残る3人は欠席裁判ができない。判事は14日提出の忌避申立てを却下した。嫌疑は未証明である。"
+   },
+   "sources": [
+    "El Universo",
+    "Vistazo",
+    "Primicias / EFE"
+   ]
+  },
+  {
+   "id": "china-nov-data",
+   "region": "Asia",
+   "place": "China",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China November: industrial output +4.6%, retail +0.5%, property investment -22.1%",
+    "ja": "中国11月、工業生産4.6%増・小売0.5%増、不動産投資は22.1%減"
+   },
+   "summary": {
+    "en": "China's industrial value added rose 4.6% year on year in November, down from 4.8% in October, with high-tech manufacturing up 18.3%. Retail sales rose 0.5% to 4.41 trillion yuan. January-November fixed-asset investment fell 8.9% and real-estate development investment 22.1%.",
+    "ja": "中国の11月工業付加価値は前年比4.6%増で、10月の4.8%から鈍化した。ハイテク製造は18.3%増。小売売上高は0.5%増の4.41兆元。1〜11月の固定資産投資は8.9%減、不動産開発投資は22.1%減だった。"
+   },
+   "sources": [
+    "National Bureau of Statistics via People's Daily",
+    "Nikkei Asia"
+   ]
+  },
+  {
+   "id": "zambia-imf-ecf",
+   "region": "Africa",
+   "place": "Zambia",
+   "field": "Economy",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "IMF approves new $1.43bn Zambia programme, $205m immediate",
+    "ja": "IMF、ザンビアに14.3億ドルの新融資枠を承認　即時2.05億ドル"
+   },
+   "summary": {
+    "en": "The IMF board approved on Dec 14 a 36-month Extended Credit Facility for Zambia of about $1.43bn (110% of quota), with about $205m disbursed immediately, half of each disbursement on-lent for the budget. The IMF projects 2026 growth of 5.6% and end-2026 inflation of 7%.",
+    "ja": "IMF理事会は12月14日、ザンビア向け36か月の拡大信用供与枠約14.3億ドル（割当額の110%）を承認し、約2.05億ドルを即時融資する。各融資の半分は予算向けに転貸される。IMFは2026年成長率5.6%、年末インフレ率7%と予測する。"
+   },
+   "sources": [
+    "IMF PR 26/411",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "drc-ebola-dec15",
+   "region": "Africa",
+   "place": "DR Congo",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "DR Congo Ebola: 13,278 confirmed cases, 6,635 deaths in Dec 15 report",
+    "ja": "コンゴ民主共和国エボラ、確認症例1万3,278件・死者6,635人（12月15日報告）"
+   },
+   "summary": {
+    "en": "A situation report released Dec 15, with data as of Dec 13, put DR Congo's Ebola outbreak at 13,278 confirmed cases and 6,635 deaths, a fatality rate near 50%, across 69 health zones in 8 provinces. Ituri and North Kivu account for 94.3% of cases.",
+    "ja": "12月15日に公表された状況報告（13日時点のデータ）では、コンゴ民主共和国のエボラは確認症例1万3,278件、死者6,635人、致死率約50%で、8州69保健区に及ぶ。イトゥリと北キブが症例の94.3%を占める。"
+   },
+   "sources": [
+    "Xinhua via NDTV",
+    "Premium Times citing Africa CDC"
+   ]
+  },
+  {
+   "id": "colombia-minimum-wage",
+   "region": "Americas",
+   "place": "Colombia",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Colombia minimum-wage talks hit first deadline: offers 8.86% vs 14.4%",
+    "ja": "コロンビア最低賃金交渉、最初の期限到来　使用者8.86%対労組14.4%"
+   },
+   "summary": {
+    "en": "Colombia's minimum-wage negotiation reached its first legal deadline on Dec 15 with no agreement: employers raised their offer to 8.86%, unions lowered their demand to 14.4%, a gap of about 97,000 pesos. Talks resume Dec 21-23; the government must decree by Dec 30 if there is no consensus.",
+    "ja": "コロンビアの最低賃金交渉は12月15日に最初の法定期限を迎えたが合意に至らなかった。使用者は8.86%へ引き上げ、労組は14.4%へ引き下げ、差は約9万7,000ペソ。交渉は21〜23日に再開され、合意がなければ政府が30日までに布告する。"
+   },
+   "sources": [
+    "La Republica",
+    "La FM",
+    "Noticias Caracol"
+   ]
+  },
+  {
+   "id": "israel-oct7-inquiry",
+   "region": "Middle East",
+   "place": "Israel",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Israel Oct 7 inquiry: Supreme Court president begins consultations",
+    "ja": "イスラエル10月7日調査委員会、最高裁長官が協議開始"
+   },
+   "summary": {
+    "en": "After the cabinet unanimously approved a state commission of inquiry on Dec 14, Supreme Court President Isaac Amit began consultations on Dec 15 with the president and Knesset speaker. The 5-member commission covers Aug 26, 2014 to Jan 26, 2026, with interim findings within a year and final findings within two.",
+    "ja": "内閣が12月14日に国家調査委員会を全会一致で承認した後、最高裁のアミト長官は15日に大統領と国会議長との協議を始めた。5人委員会の対象期間は2014年8月26日から2026年1月26日までで、中間報告は1年以内、最終報告は2年以内とされる。"
+   },
+   "sources": [
+    "Times of Israel",
+    "Jerusalem Post"
+   ]
+  },
   {
    "id": "usa-ppi-nov",
    "region": "Americas",
@@ -1571,14 +1739,15 @@
    "place": "Venezuela",
    "region": "Americas",
    "sources": [
-    "La Nacion / AP",
-    "ABC Color / EFE"
+    "Reuters via La Nacion",
+    "El Cronista",
+    "Clarin"
    ],
    "summary": {
-    "en": "Foro Penal said 141 political prisoners were freed overnight, 103 of them confirmed by 23:00 local time Monday, after a pardon covering more than 1,000 people. Perkins Rocha regained full liberty; the full name list is still awaited.",
-    "ja": "フォロ・ペナルによると、1,000人超を対象とする恩赦の後、政治犯141人が一夜で釈放され、うち103人は月曜23時（現地時間）までに確認された。ペルキンス・ロチャ氏は完全な自由を回復。名簿全体はなお未公表。"
+    "en": "Foro Penal verified 141 political prisoners released by 01:00 on Dec 15, up from 103 confirmed by 23:00 the night before, after a pardon covering more than 1,000 people. About 321 political detainees remained by its conservative count; no official beneficiary list has been published.",
+    "ja": "フォロ・ペナルは12月15日01時までに政治犯141人の釈放を確認した。前夜23時時点の103人から増えた。恩赦対象は1,000人超。同団体の保守的な集計では政治的被拘束者は約321人残り、公式名簿は未公表である。"
    },
-   "tag": "OFFICIAL / REPORTED"
+   "tag": "REPORTED"
   },
   {
    "date": "2026-12-14",
