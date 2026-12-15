@@ -1,6 +1,82 @@
 {
  "briefs": [
   {
+   "id": "ecowas-anti-terror-force",
+   "region": "Africa",
+   "place": "West Africa",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "ECOWAS pledges US$8.2m for counter-terrorism brigade; 1,650-strong initial force, HQ in Nigeria, target start July 2027",
+    "ja": "ECOWAS、対テロ旅団に820万ドル拠出表明　初期部隊1,650人、司令部はナイジェリア、2027年7月稼働目標"
+   },
+   "sources": [
+    "Ghana News Online",
+    "The National (Nigeria)"
+   ]
+  },
+  {
+   "id": "sudan-irc-watchlist",
+   "region": "Africa",
+   "place": "Sudan",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "IRC emergency watchlist ranks Sudan worst humanitarian crisis for fourth straight year",
+    "ja": "IRC緊急ウォッチリスト、スーダンが4年連続で最悪の人道危機に"
+   },
+   "sources": [
+    "Daily Sabah",
+    "Anadolu"
+   ]
+  },
+  {
+   "id": "korea-cho-heedae-hearing",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Constitutional Court sets first preparatory hearing in Chief Justice Cho Hee-dae impeachment trial for Dec 29",
+    "ja": "韓国憲法裁、チョ・ヒデ大法院長弾劾審判の初回準備期日を12月29日に設定",
+    "ko": "헌법재판소, 조희대 대법원장 탄핵심판 첫 준비기일 12월 29일 지정"
+   },
+   "sources": [
+    "Yonhap",
+    "JoongAng Ilbo"
+   ]
+  },
+  {
+   "id": "vietnam-fuel-decree",
+   "region": "Asia",
+   "place": "Vietnam",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam to issue new fuel-trading decree in December, replacing Decree 83/2014 (single reporting chain)",
+    "ja": "ベトナム、12月中に燃料取引の新政令を発布へ　2014年政令83号を置換（単独報道系統）",
+    "vi": "Việt Nam sẽ ban hành nghị định mới về kinh doanh xăng dầu trong tháng 12"
+   },
+   "sources": [
+    "Dan Tri (chinhphu.vn)"
+   ]
+  },
+  {
+   "id": "nigeria-atiku-convoy-claim",
+   "region": "Africa",
+   "place": "Nigeria",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Opposition ADC claims two supporters killed in attack on Atiku convoy in Rivers State; police say no report received",
+    "ja": "ナイジェリア野党ADC、アティク候補車列襲撃で支持者2人死亡と主張　警察は「届出なし」"
+   },
+   "sources": [
+    "Punch",
+    "Checkwire News"
+   ]
+  },
+  {
    "id": "iraq-pmf-brigades-disband",
    "region": "Middle East",
    "place": "Iraq",
@@ -1505,9 +1581,114 @@
    ]
   }
  ],
- "edition": "2026-12-16 07:41 JST",
+ "edition": "2026-12-16 08:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "japan-openai-cyber-memo",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan signs cyber-defence cooperation memorandum with OpenAI; US$5m fund for regional banks and hospitals",
+    "ja": "日本、OpenAIとサイバー防衛協力の覚書　地銀・病院向けに500万ドル基金"
+   },
+   "summary": {
+    "en": "Japan's National Cyber Office and OpenAI agreed on Dec 15 to share AI-threat and zero-day vulnerability information, exchange training and experts, and pass findings to government and critical-infrastructure operators. A US$5 million fund will support regional financial and medical institutions, expanding to local governments from 2027.",
+    "ja": "国家サイバー統括室とOpenAIは12月15日、AI脅威やゼロデイ脆弱性の情報共有、人材育成・専門家交流、政府や重要インフラ事業者への知見共有で合意した。500万ドル（約8億円）の基金で地域の金融機関・医療機関を支援し、2027年から自治体にも広げる。"
+   },
+   "sources": [
+    "Nikkei",
+    "Sankei",
+    "Yomiuri"
+   ]
+  },
+  {
+   "id": "canada-us-trade-stall",
+   "region": "Americas",
+   "place": "Canada / United States",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Carney: US trade talks made no progress at G20; Canada will not accept a 'bad deal' despite threatened 50% auto tariff",
+    "ja": "カーニー首相、G20で米国との貿易協議進展なし　50%自動車関税の脅しにも「悪い合意はしない」",
+    "fr": "Carney : aucun progrès des négociations commerciales avec les États-Unis au G20"
+   },
+   "summary": {
+    "en": "Prime Minister Mark Carney said on Dec 15 that Canada-US trade talks made no progress at the G20 and more negotiating rounds are needed, despite a threatened 50% US auto tariff in January. The US still bought about 70% of Canadian goods exports in September.",
+    "ja": "カーニー首相は12月15日、G20で米国との貿易協議に進展はなく、さらなる交渉ラウンドが必要だと述べた。米国は1月に50%の自動車関税をちらつかせている。9月時点でカナダの財輸出の約70%は米国向けだった。"
+   },
+   "sources": [
+    "AP",
+    "Anadolu"
+   ]
+  },
+  {
+   "id": "west-bank-settlements-2688",
+   "region": "Middle East",
+   "place": "West Bank",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli planning council to weigh 2,688 new settlement homes in West Bank on Dec 16",
+    "ja": "イスラエル高等計画評議会、西岸の入植地住宅2,688戸を16日に審議へ",
+    "ar": "المجلس الأعلى للتخطيط الإسرائيلي يناقش 2688 وحدة استيطانية في الضفة الغربية"
+   },
+   "summary": {
+    "en": "Israel's Higher Planning Council is to discuss plans for 2,688 housing units in West Bank settlements on Dec 16, including a new Talmon neighbourhood of 1,065 units and retroactive legalisation of several outposts, Haaretz and Peace Now reported on Dec 15. Peace Now counts 16,011 units advanced in 2026, the second-highest annual figure on record. The plans are not yet approved.",
+    "ja": "イスラエルの高等計画評議会は12月16日、西岸入植地の住宅2,688戸の計画を審議する。タルモンの新地区1,065戸や複数の仮設地区の遡及合法化を含むと、ハアレツとピース・ナウが15日に報じた。ピース・ナウの集計では2026年の推進計画は16,011戸で記録上2番目に多い。承認はまだされていない。"
+   },
+   "sources": [
+    "Haaretz",
+    "Peace Now"
+   ]
+  },
+  {
+   "id": "beirut-blast-summons-30",
+   "region": "Middle East",
+   "place": "Lebanon",
+   "field": "Courts",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Beirut port blast judge summons 30 former officials, including ex-PM Diab, for Dec 21",
+    "ja": "ベイルート港爆発の捜査判事、ディアブ元首相ら元高官30人を21日に召喚",
+    "ar": "قاضي انفجار مرفأ بيروت يستدعي 30 مسؤولاً سابقاً بينهم رئيس الوزراء الأسبق دياب"
+   },
+   "summary": {
+    "en": "Judge Tarek Bitar ordered 30 former officials, including ex-prime minister Hassan Diab and former ministers and security chiefs, to appear on Dec 21 to be notified of detention or release decisions in the 2020 Beirut port explosion case, which killed more than 220 people and injured over 6,000. An indictment decision is expected within weeks.",
+    "ja": "タレク・ビタール判事は、ディアブ元首相や元閣僚・治安高官ら30人に対し、2020年のベイルート港爆発（死者220人超、負傷6,000人超）事件で拘束か釈放かの決定を通告するため12月21日の出頭を命じた。起訴決定は数週間以内の見通し。"
+   },
+   "sources": [
+    "MTV Lebanon",
+    "The National (AFP)"
+   ]
+  },
+  {
+   "id": "bukavu-building-collapse",
+   "region": "Africa",
+   "place": "DR Congo",
+   "field": "Disaster",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Building collapse in Bukavu kills at least 22; 15 survivors pulled from construction site",
+    "ja": "コンゴ民主共和国ブカヴで建設中ビル崩壊、死者少なくとも22人　生存者15人",
+    "fr": "Effondrement d'un immeuble en construction à Bukavu : au moins 22 morts"
+   },
+   "summary": {
+    "en": "A four-to-five-storey building under construction collapsed during slab pouring in Bukavu's Nyalukemba district on Dec 13, with about 50 people on site. The confirmed toll rose to at least 22 dead by Dec 15, with 15 survivors (12 hospitalised); a single report of 24 dead is unconfirmed.",
+    "ja": "ブカヴのンヤルケンバ地区で12月13日、スラブ打設中の4〜5階建てビルが崩壊し、現場には約50人がいた。死者は15日までに少なくとも22人と確認され、生存者は15人（12人入院）。24人とする単独報道は未確認。"
+   },
+   "sources": [
+    "MediaCongo",
+    "Libre Grand Lac"
+   ]
+  },
   {
    "id": "vietnam-us-trade-statement",
    "region": "Asia",
@@ -3158,7 +3339,7 @@
    "headline": {
     "en": "Brazil Supreme Court forms 6-0 majority to start 5-day workweek transition Dec 16",
     "ja": "ブラジル最高裁、週5日勤務への移行を16日開始で6対0の過半数",
-    "pt": "STF forma 5 a 0 para manter transição da escala 5x2 a partir de 16 de dezembro"
+    "pt": "STF forma 6 a 0 para manter transição da escala 5x2 a partir de 16 de dezembro"
    },
    "summary": {
     "en": "The STF reached 6-0 in virtual session on Dec 15 to keep the transition ending the 6x1 schedule, rejecting business groups' request to delay. From Dec 16 the maximum week falls from 44 to 42 hours with two paid rest days and no salary cut; the definitive 40-hour cap arrives in December 2027.",
