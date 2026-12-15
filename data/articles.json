@@ -1,6 +1,126 @@
 {
  "briefs": [
   {
+   "id": "saxony-anhalt-afd",
+   "region": "Europe",
+   "place": "Germany",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saxony-Anhalt's AfD premier gives first government statement, vows 'Remigration' office and zero party-foundation funding",
+    "ja": "ザクセン＝アンハルト州のAfD州首相が初の政府声明　「再移住」調整室と政党財団助成ゼロを表明"
+   },
+   "sources": [
+    "Süddeutsche Zeitung",
+    "NZZ"
+   ]
+  },
+  {
+   "id": "canada-carney-deal",
+   "region": "Americas",
+   "place": "Canada",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Canada's Carney says no 'bad deal' with US as auto tariffs threaten to rise 25% to 50% on Jan 1, 2027",
+    "ja": "カナダ首相「悪い取引はしない」　米自動車関税は2027年1月1日に25％から50％へ引き上げの恐れ"
+   },
+   "sources": [
+    "Reuters via Times of India",
+    "Anadolu Agency/TRT World"
+   ]
+  },
+  {
+   "id": "gaza-toll-update",
+   "region": "Middle East",
+   "place": "Gaza",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Gaza health ministry: 2 dead, 11 injured in 24 hours; post-ceasefire toll 1,785 dead, 6,443 injured",
+    "ja": "ガザ保健省：24時間で死者2人・負傷11人、停戦後の死者は1,785人・負傷6,443人に"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Alresalah News"
+   ]
+  },
+  {
+   "id": "brazil-copom-minutes",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil central bank minutes: Selic held at 13.75%, supply shock pressuring inflation",
+    "ja": "ブラジル中銀議事要旨：政策金利13.75％据え置き、供給ショックがインフレ圧力"
+   },
+   "sources": [
+    "Banco do Brasil Investalk",
+    "XP Investimentos"
+   ]
+  },
+  {
+   "id": "france-takata-deal",
+   "region": "Europe",
+   "place": "France",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Stellantis Takata 'stop drive' deal: €120-€580 per month of immobilisation over 15 days",
+    "ja": "ステランティス、タカタ製エアバッグ「運転停止」補償で合意　15日超の不動期間に月120〜580ユーロ"
+   },
+   "sources": [
+    "AFP via Fortuneo",
+    "JournalAuto"
+   ]
+  },
+  {
+   "id": "spain-goya-nominations",
+   "region": "Europe",
+   "place": "Spain",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "'La bola negra' gets 20 Goya nominations, tying the record; ceremony Feb 6, 2027 in Pamplona",
+    "ja": "「ラ・ボラ・ネグラ」がゴヤ賞20部門ノミネートで最多記録に並ぶ　授賞式は2027年2月6日パンプローナ"
+   },
+   "sources": [
+    "El País",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "jerusalem-tower-fire",
+   "region": "Middle East",
+   "place": "Jerusalem",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "53 people rescued from fire in Jerusalem's 20-storey Migdal Ha'ir tower, no fire permit since 2016",
+    "ja": "エルサレム20階建てビル火災で53人を救助　2016年から消防許可なし"
+   },
+   "sources": [
+    "Arab48",
+    "Ashams"
+   ]
+  },
+  {
+   "id": "cote-divoire-cocoa",
+   "region": "Africa",
+   "place": "Côte d'Ivoire",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Côte d'Ivoire cocoa producers set Jan 20, 2027 deadline to clear residual stocks",
+    "ja": "コートジボワールのカカオ生産者、残留在庫の処理期限を2027年1月20日に設定"
+   },
+   "sources": [
+    "Soir Info",
+    "La Voie originale"
+   ]
+  },
+  {
    "id": "eu-corporate-fleets",
    "region": "Europe",
    "place": "European Union",
@@ -689,9 +809,129 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 00:11 JST",
+ "edition": "2026-12-16 00:41 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "uk-fca-motor-finance",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK regulator drops defence of £9.1bn motor-finance compensation scheme after data errors",
+    "ja": "英金融規制当局、91億ポンドの自動車ローン補償案の擁護を断念　データ誤りで"
+   },
+   "summary": {
+    "en": "The Financial Conduct Authority on Dec 15 abandoned defending its £9.1bn motor-finance compensation scheme (£7.5bn redress plus £1.6bn implementation, covering 12.1m agreements at a planned £830 average payout) after further data errors, and sought a litigation stay until Feb 16, 2027.",
+    "ja": "英金融行為監督機構（FCA）は12月15日、さらなるデータ誤りを受け、91億ポンド規模の自動車ローン補償案（補償75億ポンド＋実施費用16億ポンド、対象1210万件、平均830ポンドの支払いを計画）の擁護を断念し、2027年2月16日までの訴訟手続き停止を求めた。"
+   },
+   "sources": [
+    "Reuters",
+    "The Times"
+   ]
+  },
+  {
+   "id": "spain-kitchen-sentence",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Crime & Courts",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Spain's ex-interior minister sentenced to 12 years 3 months in 'Kitchen' spying case",
+    "ja": "スペイン元内相に懲役12年3月　「キッチン」違法盗聴事件で判決"
+   },
+   "summary": {
+    "en": "Spain's Audiencia Nacional on Dec 15 sentenced former interior minister Jorge Fernández Díaz and ex-security secretary Francisco Martínez to 12 years 3 months each in the 'Kitchen' illegal-spying case, with three police officials receiving 11 years 11 months. The sentence can be appealed.",
+    "ja": "スペイン全国管区裁判所は12月15日、「キッチン」と呼ばれる違法盗聴事件で、ホルヘ・フェルナンデス・ディアス元内相とフランシスコ・マルティネス元治安担当次官にそれぞれ懲役12年3月、警察幹部3人に懲役11年11月を言い渡した。判決は上訴可能。"
+   },
+   "sources": [
+    "EFE via ABC Paraguay",
+    "Europa Press via Infobae"
+   ]
+  },
+  {
+   "id": "south-africa-rape-law",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Justice",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Africa's top court strikes down rape-law consent loophole",
+    "ja": "南ア憲法裁、レイプ法の「同意の誤信」抜け穴を違憲と判断"
+   },
+   "summary": {
+    "en": "South Africa's Constitutional Court on Dec 15 ruled the rape-law loophole for a genuine but unreasonable belief in consent unconstitutional, suspending invalidity for 24 months for Parliament to amend the law. Police recorded 9,908 rapes in July-September.",
+    "ja": "南アフリカ憲法裁判所は12月15日、同意があったとの「真摯だが不合理な誤信」を認めるレイプ法の抜け穴を違憲と判断し、国会が法改正できるよう無効化を24カ月間停止した。警察の記録では7〜9月に9,908件のレイプが報告されている。"
+   },
+   "sources": [
+    "Reuters",
+    "GroundUp"
+   ]
+  },
+  {
+   "id": "angola-budget-2027",
+   "region": "Africa",
+   "place": "Angola",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Angola parliament approves 2027 budget of 37.34 trillion kwanzas, 117 votes in favour",
+    "ja": "アンゴラ議会、2027年予算37.34兆クワンザを承認　賛成117票"
+   },
+   "summary": {
+    "en": "Angola's National Assembly on Dec 15 approved the 2027 state budget of 37.34 trillion kwanzas with 117 votes in favour, assuming 5.5% growth and 7.27% inflation.",
+    "ja": "アンゴラ国民議会は12月15日、37.34兆クワンザの2027年国家予算を賛成117票で承認した。成長率5.5％、インフレ率7.27％を前提としている。"
+   },
+   "sources": [
+    "RNA",
+    "Expansão"
+   ]
+  },
+  {
+   "id": "paraguay-storm-toll",
+   "region": "Americas",
+   "place": "Paraguay",
+   "field": "Disaster",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Paraguay storm death toll rises to 17, about 121,000 people affected",
+    "ja": "パラグアイ豪雨の死者17人に　被災者は約12万1千人"
+   },
+   "summary": {
+    "en": "Paraguay's El Niño storm death toll rose to 17 on Dec 15 after a man was trapped in a vehicle in Caaguazú. About 121,000 people are affected and 24,300 families evacuated; the Paraguay River reached 7.1 m in Asunción against a 5.50 m alert level, with the emergency extended to 7 of 17 regions.",
+    "ja": "パラグアイのエルニーニョ豪雨による死者は12月15日、カアグアスで車内に閉じ込められた男性が死亡し17人となった。被災者は約12万1千人、避難は2万4,300世帯。アスンシオンのパラグアイ川は警戒水位5.50mに対し7.1mに達し、非常事態は17地域中7地域に拡大した。"
+   },
+   "sources": [
+    "EFE via ABC Color/Infobae",
+    "Extra/ADN Digital"
+   ]
+  },
+  {
+   "id": "germany-rigaer-clearing",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Berlin police clear 8 flats at Rigaer Straße 94 with over 2,000 officers planned",
+    "ja": "ベルリン警察、リガアー通り94番地の8住戸を強制退去　警官2千人超を投入計画"
+   },
+   "summary": {
+    "en": "Berlin police on Dec 15 began clearing 8 flats at Rigaer Straße 94 (about 30 flats in total, 9 people affected) shortly after 06:00, with more than 2,000 officers planned in shifts; 34 arrests and 500-1,000 protesters were reported.",
+    "ja": "ベルリン警察は12月15日午前6時過ぎ、リガアー通り94番地（全約30住戸、対象9人）の8住戸の強制退去を開始した。交代制で2,000人超の警官投入が計画され、34人が逮捕、抗議者は500〜1,000人と報じられた。"
+   },
+   "sources": [
+    "dpa via Ostdeutsche Allgemeine",
+    "Berlin Spectator"
+   ]
+  },
   {
    "id": "tunisia-ghannouchi-appeal",
    "region": "Africa",
