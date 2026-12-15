@@ -1,6 +1,114 @@
 {
  "briefs": [
   {
+   "id": "thailand-tradein",
+   "region": "Asia",
+   "place": "Thailand",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand cabinet approves 12.8bn-baht old-car and motorcycle trade-in scheme for 550,000 people from Jan 4",
+    "ja": "タイ閣議、旧車・バイク買い替え支援128億バーツを承認　55万人分、1月4日から"
+   },
+   "sources": [
+    "Royal Thai Government",
+    "TNN"
+   ]
+  },
+  {
+   "id": "greece-budget-vote",
+   "region": "Europe",
+   "place": "Greece",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Greece votes on 2027 budget on Dec 15 evening amid public-sector stoppage and 24-hour taxi strike; result pending",
+    "ja": "ギリシャ、15日夜に2027年予算を採決　公務員ストとタクシー24時間ストの中、結果待ち"
+   },
+   "sources": [
+    "BankingNews.gr",
+    "SKAI / ERT via Reportairs"
+   ]
+  },
+  {
+   "id": "ukraine-eu-clusters",
+   "region": "Europe",
+   "place": "Ukraine / EU",
+   "date": "2026-12-15",
+   "tag": "REPORTED / ONGOING",
+   "headline": {
+    "en": "Hungary signals no veto on opening Ukraine's final two EU accession clusters; decision due Dec 15 afternoon",
+    "ja": "ハンガリー、ウクライナEU加盟交渉の最後の2分野開始に拒否権を行使しない意向　15日午後に決定"
+   },
+   "sources": [
+    "European Pravda",
+    "Kyiv Post"
+   ]
+  },
+  {
+   "id": "germany-reforms",
+   "region": "Europe",
+   "place": "Germany",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German coalition delays income-tax and labour reforms; pension decision pushed to next year",
+    "ja": "ドイツ連立、所得税・労働改革を先送り　年金改革の決定は来年へ"
+   },
+   "sources": [
+    "dpa-AFX",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "chile-kast",
+   "region": "Americas",
+   "place": "Chile",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED / REPORTED",
+   "headline": {
+    "en": "Chile's Kast admits public 'disillusionment' a year after election win; reported approval 22%",
+    "ja": "チリのカスト大統領、選挙勝利1年で国民の「幻滅」を認める　支持率は22%と報道",
+    "es": "Kast admite la 'desilusión' ciudadana a un año de su victoria electoral; aprobación reportada de 22%"
+   },
+   "sources": [
+    "T13 (Chile)",
+    "Cooperativa",
+    "La Tercera / Cadem via Periodismo2"
+   ]
+  },
+  {
+   "id": "urupabol",
+   "region": "Americas",
+   "place": "Bolivia / Uruguay / Paraguay",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bolivia, Uruguay and Paraguay relaunch Urupabol bloc with six Tarija agreements",
+    "ja": "ボリビア・ウルグアイ・パラグアイ、ウルパボル再始動　タリハ宣言で6協定",
+    "es": "Bolivia, Uruguay y Paraguay relanzan Urupabol con seis acuerdos en Tarija"
+   },
+   "sources": [
+    "Presidency of Uruguay",
+    "Red Uno",
+    "El Deber"
+   ]
+  },
+  {
+   "id": "jakarta-flood",
+   "region": "Asia",
+   "place": "Indonesia",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL / ONGOING",
+   "headline": {
+    "en": "Ciliwung River flooding submerges 35 Jakarta neighbourhoods, water up to 1.4 metres",
+    "ja": "ジャカルタ、チリウン川氾濫で35地区が浸水　水深最大1.4メートル"
+   },
+   "sources": [
+    "BPBD DKI Jakarta via NTV News"
+   ]
+  },
+  {
    "date": "2026-12-14",
    "headline": {
     "en": "Khartoum drone attack kills one woman; Sudan claims launch from Ethiopia, Ethiopia denies support",
@@ -35,32 +143,31 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Dutch Senate votes on Box 3 wealth-tax reform; result due Dec 16 morning JST",
-    "ja": "オランダ上院、ボックス3資産課税改革を採決　結果は日本時間12月16日朝"
+    "en": "Dutch Senate votes Dec 15 on 2027 tax package and Box 3 wealth-tax reform; results due Dec 16 morning JST",
+    "ja": "オランダ上院、15日に2027年税制法案とボックス3資産課税改革を採決　結果は日本時間12月16日朝"
    },
    "id": "netherlands-box3",
    "place": "Netherlands",
    "region": "Europe",
    "sources": [
-    "Particle News",
-    "Devector",
-    "Headliner"
+    "Eerste Kamer (official agenda)",
+    "Salaris van Morgen"
    ],
    "tag": "ONGOING"
   },
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Spain's 2027 pension rise (+3.5%) still awaiting cabinet approval announcement",
-    "ja": "スペイン2027年年金引き上げ（+3.5%）、閣議承認の発表待ち"
+    "en": "Spain 2027 pension rise (+3.5%, minima up to +14.2%) still awaiting cabinet approval announcement; validation Dec 22",
+    "ja": "スペイン2027年年金引き上げ（+3.5%、最低年金は最大+14.2%）、閣議承認の発表待ち　22日に検証手続き"
    },
    "id": "spain-pension",
    "place": "Spain",
    "region": "Europe",
    "sources": [
+    "El Pais",
     "Cadena SER",
-    "Infobae España",
-    "El País"
+    "Infobae Espana"
    ],
    "tag": "ONGOING"
   },
@@ -249,9 +356,141 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 19:11 JST",
+ "edition": "2026-12-15 19:41 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "korea-ict-exports",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Economy",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea's November ICT exports hit record $77.89bn; semiconductors over half of all exports",
+    "ja": "韓国の11月ICT輸出、過去最高778.9億ドル　半導体が輸出全体の半分超",
+    "ko": "한국 11월 ICT 수출 778.9억 달러 사상 최대… 반도체가 전체 수출의 절반 넘어",
+    "es": "Las exportaciones TIC de Corea del Sur alcanzan un récord de 77.890 millones de dólares en noviembre"
+   },
+   "summary": {
+    "en": "ICT exports rose 206.2% year on year to a record $77.89bn in November. Semiconductor exports rose 264.9% to $63.0bn, the first month above $60bn and 51.8% of South Korea's total exports of $121.6bn. ICT imports were $22.86bn, leaving a $55.03bn ICT surplus.",
+    "ja": "11月のICT輸出は前年同月比206.2%増の778.9億ドルで過去最高となった。半導体輸出は264.9%増の630億ドルと初めて600億ドルを超え、韓国全体の輸出1,216億ドルの51.8%を占めた。ICT輸入は228.6億ドルで、ICT収支は550.3億ドルの黒字だった。"
+   },
+   "sources": [
+    "Ministry of Trade, Industry and Resources (South Korea)",
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "taiwan-drones",
+   "region": "Asia",
+   "place": "Taiwan",
+   "field": "Defence",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan opens NT$32.19bn tender for 2,299 drone systems, barring Chinese components",
+    "ja": "台湾、ドローン2,299セット321.9億台湾ドルの入札開始　中国製部品を排除",
+    "zh": "台灣開出321.9億新台幣標案採購2,299套無人機系統，排除中國零組件"
+   },
+   "summary": {
+    "en": "The defence ministry tender, with bids opening on Jan 15, 2027, covers 2,299 sets across five types, from 680 FPV systems to 710 coastal surveillance systems; attack types account for over 80% of the NT$32.19bn (about $0.97bn) budget. Chinese firms, Chinese-invested firms and Chinese-made or branded components are barred, and systems must be made or assembled in Taiwan. A vendor briefing is set for Dec 23.",
+    "ja": "国防部の入札は2027年1月15日に開札され、FPV680セットから沿岸監視710セットまで5種2,299セットが対象で、攻撃型が予算321.9億台湾ドル（約9.7億ドル）の8割超を占める。中国企業・中国資本企業・中国製／中国ブランド部品は排除され、台湾での製造・組立が条件。業者説明会は12月23日。"
+   },
+   "sources": [
+    "Commercial Times (Taiwan)",
+    "Liberty Times",
+    "Taipei Times"
+   ]
+  },
+  {
+   "id": "india-inflation-deficit",
+   "region": "Asia",
+   "place": "India",
+   "field": "Economy",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India inflation rises to 6.17% as November trade deficit hits record $49.63bn",
+    "ja": "インド物価上昇率6.17%に　11月の貿易赤字は過去最大496.3億ドル",
+    "hi": "भारत में महंगाई 6.17% पर, नवंबर का व्यापार घाटा रिकॉर्ड 49.63 अरब डॉलर"
+   },
+   "summary": {
+    "en": "November consumer inflation rose to 6.17% from 6.09% in October, above the central bank's 6% upper tolerance limit for a second month; food inflation was 9.04%. Merchandise exports rose 11.2% to $42.08bn but imports jumped 45.64% to $91.71bn, widening the merchandise deficit to a record $49.63bn from $39.88bn in October.",
+    "ja": "11月の消費者物価上昇率は10月の6.09%から6.17%へ上がり、中央銀行の許容上限6%を2か月連続で上回った。食品は9.04%。商品輸出は11.2%増の420.8億ドルだったが輸入が45.64%増の917.1億ドルとなり、商品貿易赤字は10月の398.8億ドルから過去最大の496.3億ドルへ拡大した。"
+   },
+   "sources": [
+    "Deccan Herald / PTI",
+    "CNBC-TV18",
+    "ICIS"
+   ]
+  },
+  {
+   "id": "vietnam-us-trade",
+   "region": "Asia",
+   "place": "Vietnam / US",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam and US conclude reciprocal trade negotiations; tariff details not yet published",
+    "ja": "ベトナムと米国、相互貿易交渉を終結　関税の詳細は未公表"
+   },
+   "summary": {
+    "en": "Vietnam and the United States signed a joint statement on the sidelines of the Miami G20 summit concluding negotiations on a reciprocal, fair and balanced trade agreement, after seven formal rounds since April 2025. Both sides will complete domestic procedures toward signing and implementation; tariff details had not been published by Vietnam's industry and trade ministry as of Dec 15.",
+    "ja": "ベトナムと米国はマイアミG20の傍らで、2025年4月以来7回の公式交渉を経た相互・公正・均衡貿易協定の交渉終結を宣言する共同声明に署名した。双方は署名・実施に向けた国内手続きを進めるが、関税の詳細は12月15日時点でベトナム商工省から公表されていない。"
+   },
+   "sources": [
+    "VTV (Vietnam)",
+    "Tuoi Tre",
+    "VnExpress"
+   ]
+  },
+  {
+   "id": "us-ten-commandments",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Law",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Supreme Court lets Texas and Louisiana Ten Commandments classroom laws stand",
+    "ja": "米最高裁、テキサス・ルイジアナ両州の十戒掲示法を維持",
+    "es": "La Corte Suprema de EE. UU. deja en pie las leyes de Texas y Luisiana sobre los Diez Mandamientos en aulas"
+   },
+   "summary": {
+    "en": "On Dec 14 the Supreme Court declined without explanation or noted dissents to hear challenges to Louisiana's 2024 law and Texas's 2025 law requiring Ten Commandments displays in public schools, leaving appeals-court rulings in effect for Louisiana, Mississippi and Texas only. The decision sets no nationwide precedent.",
+    "ja": "米連邦最高裁は12月14日、公立学校への十戒掲示を義務づけるルイジアナ州（2024年）とテキサス州（2025年）の法律への異議申立てを、説明も反対意見の明記もなく退けた。これにより控訴裁判断がルイジアナ、ミシシッピ、テキサスの3州でのみ効力を持ち、全国的な判例にはならない。"
+   },
+   "sources": [
+    "Reuters",
+    "Wall Street Journal",
+    "Associated Press"
+   ]
+  },
+  {
+   "id": "guatemala-siege",
+   "region": "Americas",
+   "place": "Guatemala",
+   "field": "Security",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Guatemala extends state of siege 30 days and expands it to new regions",
+    "ja": "グアテマラ、戒厳状態を30日延長し対象地域を拡大",
+    "es": "Guatemala prorroga 30 días el estado de sitio y lo amplía a nuevas regiones"
+   },
+   "summary": {
+    "en": "The government extended the state of siege in Zacapa and Izabal for 30 more days from Dec 14 and expanded it to Escuintla department and the Ixchiguan and Tajumulco municipalities in San Marcos. Authorities reported 168 captures in Izabal and Zacapa between Nov 15 and Dec 9; Congress must still ratify the decree, with a plenary session reported for Dec 17.",
+    "ja": "政府はサカパ県とイサバル県の戒厳状態を12月14日からさらに30日延長し、エスクイントラ県とサン・マルコス県のイシュチグアン、タフムルコ両自治体へ拡大した。当局は11月15日〜12月9日にイサバル・サカパで168人を拘束したと発表。議会の承認がなお必要で、12月17日に本会議が予定されると報じられている。"
+   },
+   "sources": [
+    "Ministry of the Interior (Guatemala)",
+    "Diario de Centro America",
+    "EFE via Swissinfo",
+    "Prensa Libre"
+   ]
+  },
   {
    "id": "houthi-riyadh",
    "region": "Middle East",
