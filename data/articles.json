@@ -1,6 +1,70 @@
 {
  "briefs": [
   {
+   "id": "cuba-economy-un-warning",
+   "region": "North America",
+   "place": "Cuba",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UN warns Cuba economy to shrink over 10% in 2026, about 900,000 need food aid",
+    "ja": "国連、キューバ経済は2026年に10%超縮小と警告　約90万人が食料支援必要",
+    "es": "La ONU advierte que la economía de Cuba caerá más del 10% en 2026; unas 900.000 personas necesitan ayuda alimentaria"
+   },
+   "sources": [
+    "UN News"
+   ]
+  },
+  {
+   "id": "sheinbaum-no-trump-bilateral",
+   "region": "North America",
+   "place": "Mexico / United States (G20)",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sheinbaum leaves G20 without Trump bilateral or tariff deal; talks resume week of Dec 21",
+    "ja": "シェインバウム大統領、トランプ氏との二国間会談も関税合意もなくG20を離脱　協議は12月21日の週に再開",
+    "es": "Sheinbaum se va del G20 sin bilateral con Trump ni acuerdo arancelario; las negociaciones se reanudan la semana del 21 de diciembre"
+   },
+   "sources": [
+    "Infobae",
+    "El Informador",
+    "Lente Público"
+   ]
+  },
+  {
+   "id": "colombia-china-toy-protest",
+   "region": "South America",
+   "place": "Colombia / China",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia protests to China over earthquake toy donation delivered via ex-president Petro",
+    "ja": "コロンビア、ペトロ前大統領経由の地震被災児向け玩具寄付で中国に抗議",
+    "es": "Colombia protesta ante China por la donación de juguetes para víctimas del terremoto entregada vía el expresidente Petro"
+   },
+   "sources": [
+    "AFP via Swissinfo"
+   ]
+  },
+  {
+   "id": "india-fog-cold-wave",
+   "region": "Asia",
+   "place": "India",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Dense fog and cold wave grip northern India; Sikar falls to 1°C, Delhi records season-low 6.7°C",
+    "ja": "インド北部に濃霧と寒波　シカル1℃、デリーは今季最低6.7℃",
+    "hi": "उत्तर भारत में घना कोहरा और शीतलहर; सीकर 1°C, दिल्ली में मौसम का सबसे कम 6.7°C"
+   },
+   "sources": [
+    "IMD via News18 Hindi",
+    "News Nation",
+    "Aaj Tak"
+   ]
+  },
+  {
    "id": "switzerland-budget-2027",
    "region": "Europe",
    "place": "Switzerland",
@@ -1308,9 +1372,56 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 05:11 JST",
+ "edition": "2026-12-16 05:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "g20-doral-declaration",
+   "region": "North America",
+   "place": "United States (Doral)",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "G20 adopts Doral Declaration, hands presidency to Britain for 2027; Brazil reported not to have signed",
+    "ja": "G20、ドラル宣言を採択し議長国を2027年の英国へ　ブラジルは署名せずとの報道",
+    "es": "El G20 adopta la Declaración de Doral y entrega la presidencia al Reino Unido para 2027"
+   },
+   "summary": {
+    "en": "Leaders endorsed sovereign choice of energy mix, national governance of emerging technologies, safe passage through Hormuz, Bab al-Mandab and the Black Sea, and welcomed over $2.5bn in pledges against Ebola in DR Congo and other affected countries. Anadolu reported endorsement by 19 members and 17 guest nations; Le Temps reported Brazil did not sign and the text makes no mention of the Ukraine war. Future hosts: UK 2027, South Korea 2028, Mexico 2029, Saudi Arabia 2030.",
+    "ja": "首脳らはエネルギー構成の主権的選択、新興技術の国家統治、ホルムズ海峡・バブ・エル・マンデブ海峡・黒海の安全航行を支持し、コンゴ民主共和国などのエボラ対策への25億ドル超の拠出表明を歓迎した。アナドル通信は加盟19カ国と招待17カ国の支持を報じ、ル・タンはブラジルが署名せず、ウクライナ戦争への言及がないと伝えた。今後の議長国は2027年英国、2028年韓国、2029年メキシコ、2030年サウジアラビア。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "White House text via GSM Global News",
+    "Le Temps",
+    "Trend"
+   ]
+  },
+  {
+   "id": "haiti-carrefour-operation",
+   "region": "North America",
+   "place": "Haiti",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN: 297 killed, 150 wounded in nine-day anti-gang operation near Port-au-Prince",
+    "ja": "国連：ポルトープランス近郊の9日間のギャング掃討作戦で297人死亡、150人負傷",
+    "es": "ONU: 297 muertos y 150 heridos en una operación de nueve días contra pandillas cerca de Puerto Príncipe",
+    "fr": "ONU : 297 morts et 150 blessés lors d'une opération de neuf jours contre les gangs près de Port-au-Prince"
+   },
+   "summary": {
+    "en": "UN human-rights chief Volker Türk said the Dec 2-10 operation in Carrefour by Haitian security forces, supported by Salvadoran troops and a private security firm, killed at least 297 people and wounded 150, with the real toll possibly higher. More than 16,000 people had fled Carrefour by Dec 13.",
+    "ja": "国連人権高等弁務官フォルカー・テュルク氏は、エルサルバドル軍と民間警備会社の支援を受けたハイチ治安部隊が12月2〜10日にカルフールで実施した作戦で少なくとも297人が死亡、150人が負傷し、実際の犠牲者はさらに多い可能性があると述べた。12月13日までに1万6000人超がカルフールを逃れた。"
+   },
+   "sources": [
+    "UN News",
+    "Infobae/EFE",
+    "El Nuevo Día",
+    "Hoy (Dominican Republic)"
+   ]
+  },
   {
    "id": "japan-elderly-copay",
    "region": "Asia",
@@ -3940,20 +4051,20 @@
    "date": "2026-12-15",
    "field": "Politics",
    "headline": {
-    "en": "Venezuela frees at least 148 prisoners after pardon for more than 1,000",
-    "ja": "ベネズエラ、1000人超への恩赦で少なくとも148人を釈放"
+    "en": "Venezuela frees at least 182 prisoners after pardon for more than 1,000",
+    "ja": "ベネズエラ、1000人超への恩赦で少なくとも182人を釈放"
    },
    "id": "venezuela-pardon",
    "place": "Venezuela",
    "region": "Americas",
    "sources": [
-    "Reuters via La Nacion",
-    "El Cronista",
-    "Clarin"
+    "Foro Penal via ABC Paraguay",
+    "Swissinfo/EFE",
+    "Reuters via La Nacion"
    ],
    "summary": {
-    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal said 148 people had been released by early Dec 15, up from 141 overnight; counts of those still held differ between reports and no official beneficiary list had been published.",
-    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力などをめぐり起訴・有罪となった1000人超を対象とする恩赦に署名し、うち300人超が拘束中だった。人権団体フォロ・ペナルは15日未明までに148人の釈放を確認した。残る拘束者数は報道により異なり、政府の対象者名簿は未公表。"
+    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 182 releases by Dec 15 afternoon, up from 148 earlier that day, including Capt. Juan Carlos Caguaripano after nine years; no official beneficiary list had been published.",
+    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力などをめぐり起訴・有罪となった1000人超を対象とする恩赦に署名し、うち300人超が拘束中だった。人権団体フォロ・ペナルは15日午後までに182人の釈放を確認した（同日早朝148人から増加）。9年拘束されたフアン・カルロス・カグアリパノ大尉も含まれる。政府の対象者名簿は未公表。"
    },
    "tag": "ONGOING"
   },
