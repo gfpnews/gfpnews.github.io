@@ -1,6 +1,82 @@
 {
  "briefs": [
   {
+   "id": "ep-child-abuse-directive",
+   "region": "Europe",
+   "place": "EU",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "MEPs approve revised EU child sexual abuse directive 637–2; Council approval still required",
+    "ja": "欧州議会、児童性的虐待指令の改正案を637対2で承認　理事会承認はこれから"
+   },
+   "sources": [
+    "European Parliament via 2EU Brussels",
+    "ECPAT International"
+   ]
+  },
+  {
+   "id": "brazil-stf-5x2",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Supreme Court 4–0 so far to keep 5x2 workweek transition from Dec 16; voting closes 23:59 BRT",
+    "ja": "ブラジル最高裁、週5日勤務への移行維持に4対0　投票は15日23時59分締切"
+   },
+   "sources": [
+    "Contábeis",
+    "Viva (Estadão)",
+    "XP Investimentos"
+   ]
+  },
+  {
+   "id": "spain-feijoo-vox-handover",
+   "region": "Europe",
+   "place": "Spain",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Feijóo brings Vox into Spain's power handover; Congress to be constituted Dec 23",
+    "ja": "スペイン・フェイホー氏、政権移行にVoxを参加させる　議会構成は12月23日"
+   },
+   "sources": [
+    "El Economista",
+    "Lado.mx"
+   ]
+  },
+  {
+   "id": "korea-snow-dec16",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Korea forecast: nationwide rain Dec 16, 15cm more snow for Gangwon mountains already at 1.5m",
+    "ja": "韓国、16日は全国で雨　積雪1.5mの江原道山間部にさらに15cmの雪予報"
+   },
+   "sources": [
+    "Segye Ilbo",
+    "JoongAng Ilbo"
+   ]
+  },
+  {
+   "id": "mexico-motorcycle-accidents",
+   "region": "Americas",
+   "place": "Mexico",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico: motorcycle accidents up from 10,000 in 2018 to 72,000 in 2025; 11.67m flu vaccines applied",
+    "ja": "メキシコ、二輪事故が2018年1万件から2025年7万2000件に　インフル接種1167万回"
+   },
+   "sources": [
+    "24 Horas",
+    "Excélsior"
+   ]
+  },
+  {
    "id": "rajasthan-ucc",
    "region": "Asia",
    "place": "India",
@@ -1066,9 +1142,93 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 02:41 JST",
+ "edition": "2026-12-16 03:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "france-nis2-law",
+   "region": "Europe",
+   "place": "France",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France finally adopts NIS2 cybersecurity law, Senate voting 342–1",
+    "ja": "フランス、NIS2サイバーセキュリティ法をようやく採択　上院342対1"
+   },
+   "summary": {
+    "en": "Parliament definitively adopted the 'Resilience' law transposing the EU NIS2 directive (plus REC/DORA) on Dec 15, after the National Assembly approved the compromise 230–58 on Dec 14 and the Senate voted 342–1. Transposition was due Oct 17, 2024; about 18,000 French organisations face new cybersecurity obligations, with promulgation and implementing decrees still to come.",
+    "ja": "フランス議会は12月15日、EUのNIS2指令（REC/DORA含む）を国内法化する「レジリエンス」法を最終採択した。下院は14日に230対58で妥協案を承認、上院は342対1だった。国内法化の期限は2024年10月17日で、約1万8000のフランスの組織に新たなサイバーセキュリティ義務が課される。公布と施行令はこれから。"
+   },
+   "sources": [
+    "Silicon.fr",
+    "Cyberattaque.org",
+    "Ouitec"
+   ]
+  },
+  {
+   "id": "ethiopia-eurobond-exchange",
+   "region": "Africa",
+   "place": "Ethiopia",
+   "field": "Economy",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ethiopia wins 98.46% backing for $1 billion Eurobond exchange",
+    "ja": "エチオピア、10億ドル・ユーロ債交換に98.46%の支持"
+   },
+   "summary": {
+    "en": "The finance ministry said holders of 98.4582% ($984.582m) of the defaulted $1bn 6.625% notes approved the exchange, far above the 75% threshold to bind all holders. Each $1,000 becomes $880 in new 6.15% notes due July 15, 2029 — a 12% principal cut — with settlement expected Dec 18.",
+    "ja": "財務省によると、債務不履行中の10億ドル・利率6.625%債の保有者の98.4582%（9億8458万ドル）が交換に同意し、全保有者を拘束する75%の基準を大きく上回った。額面1000ドルは2029年7月15日償還・利率6.15%の新債880ドル（元本12%削減）となり、決済は12月18日見込み。"
+   },
+   "sources": [
+    "Addis Standard",
+    "The Reporter Ethiopia",
+    "Capital Ethiopia"
+   ]
+  },
+  {
+   "id": "korea-han-donghoon-attack",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Independent lawmaker Han Dong-hoon knocked down at university rally; woman in her 70s questioned",
+    "ja": "韓国・韓東勲議員、大学集会で倒される　70代女性を事情聴取"
+   },
+   "summary": {
+    "en": "Han Dong-hoon was hit in the face by an object — reported as an eco-bag swung by a participant — at about 17:55 on Dec 15 outside Yeungnam University in Gyeongsan during a rally against impeaching Chief Justice Jo Hee-dae; he fell, then got up with no visible external injury. Police took a woman in her 70s in for questioning on assault allegations at about 19:30.",
+    "ja": "無所属の韓東勲議員は12月15日17時55分ごろ、慶山の嶺南大学前で曺喜大最高裁長官の弾劾反対集会中に参加者が振ったエコバッグとみられる物が顔に当たり倒れたが、目立つ外傷なく立ち上がった。警察は19時30分ごろ、暴行容疑で70代女性を事情聴取した。"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis",
+    "Chosun Biz"
+   ]
+  },
+  {
+   "id": "trump-xi-ai-guardrails",
+   "region": "Americas",
+   "place": "USA",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump says US will discuss AI guardrails with China's Xi, rejects global AI regulation",
+    "ja": "トランプ氏、中国・習氏とAIの「ガードレール」を協議へ　国際規制は拒否"
+   },
+   "summary": {
+    "en": "At the G20 plenary in Doral, Florida, on Dec 15, President Trump said he would talk to President Xi Jinping about whether AI 'guardrails' are necessary, jointly or separately, while rejecting any 'globalist regime' to overregulate AI. It is their fourth meeting of 2026, ahead of a private dinner Tuesday evening; the US–China trade truce expires Jan 10, 2027.",
+    "ja": "トランプ大統領は12月15日、フロリダ州ドラルのG20本会議で、中国の習近平国家主席とAIの「ガードレール」が必要か、共同か個別かを含め協議すると述べ、AIを過剰規制する「グローバリスト体制」は拒否した。両首脳の会談は2026年4回目で、同日夜に非公式夕食会を予定。米中貿易休戦は2027年1月10日に期限を迎える。"
+   },
+   "sources": [
+    "Reuters",
+    "USA TODAY",
+    "Al Jazeera"
+   ]
+  },
   {
    "id": "mexico-uif-freeze",
    "region": "Americas",
