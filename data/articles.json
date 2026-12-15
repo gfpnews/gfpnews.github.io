@@ -1,6 +1,138 @@
 {
  "briefs": [
   {
+   "id": "switzerland-budget-2027",
+   "region": "Europe",
+   "place": "Switzerland",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Swiss parliament finalises 2027 federal budget of about CHF 94bn, structural margin just CHF 0.6m",
+    "ja": "スイス議会、約940億フランの2027年連邦予算を確定　構造的余地はわずか60万フラン",
+    "de": "Parlament bereinigt Bundesbudget 2027 von rund 94 Mrd. Franken"
+   },
+   "sources": [
+    "cash.ch (Keystone-ATS)",
+    "Blick",
+    "swissinfo"
+   ]
+  },
+  {
+   "id": "germany-afd-poll-29",
+   "region": "Europe",
+   "place": "Germany",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Forsa poll: AfD record 29%, Union 19% — 10-point gap widest yet (n=2,501, Dec 8–14)",
+    "ja": "ドイツForsa世論調査：AfD過去最高29%、CDU/CSU19%　10ポイント差は最大（n=2501）",
+    "de": "Forsa: AfD auf Rekord 29 Prozent, Union 19 Prozent"
+   },
+   "sources": [
+    "dawum.de",
+    "dpa via radioosnabrueck",
+    "baden24"
+   ]
+  },
+  {
+   "id": "peru-decrees-1755-1759",
+   "region": "Americas",
+   "place": "Peru",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru publishes five legislative decrees (1755–1759) under 90-day delegated powers on security and El Niño",
+    "ja": "ペルー、90日間の委任立法権で5つの立法令（1755〜1759号）を公布　治安とエルニーニョ対策",
+    "es": "Perú publica cinco decretos legislativos (1755–1759) bajo facultades delegadas por 90 días"
+   },
+   "sources": [
+    "El Comercio",
+    "TV Perú",
+    "El Peruano"
+   ]
+  },
+  {
+   "id": "lebanon-isf-daesh-arrests",
+   "region": "Middle East",
+   "place": "Lebanon",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lebanon security forces arrest 8 suspected Daesh cell members in Western Bekaa",
+    "ja": "レバノン治安部隊、西ベカーでIS細胞の疑い8人を逮捕",
+    "ar": "قوى الأمن اللبنانية توقف 8 مشتبه بانتمائهم لخلية داعش في البقاع الغربي"
+   },
+   "sources": [
+    "Arab News",
+    "Anadolu Agency"
+   ]
+  },
+  {
+   "id": "south-africa-g20-excluded",
+   "region": "Africa",
+   "place": "South Africa",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Miami G20 proceeds without founding member South Africa; Pretoria expects return under UK 2027 presidency",
+    "ja": "マイアミG20、創設メンバー南アフリカ不在で開催　プレトリアは2027年英国議長下での復帰見込む"
+   },
+   "sources": [
+    "CNBC TV18",
+    "IOL",
+    "DT Next"
+   ]
+  },
+  {
+   "id": "nigeria-tinubu-g20",
+   "region": "Africa",
+   "place": "Nigeria",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tinubu at Miami G20: capital should be priced 'by performance, not postcode'; pitches $700bn minerals sector",
+    "ja": "ナイジェリア・ティヌブ大統領、G20で「資本は郵便番号でなく実績で評価を」　7000億ドルの鉱物部門を売り込み"
+   },
+   "sources": [
+    "Punch",
+    "Radarr Africa",
+    "Mwananchi"
+   ]
+  },
+  {
+   "id": "drc-tshisekedi-address",
+   "region": "Africa",
+   "place": "DR Congo",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tshisekedi accuses Kabila of heading renamed rebel movement, demands Rwandan troops leave (Dec 14 address)",
+    "ja": "コンゴ民主共和国チセケディ大統領、カビラ前大統領が改称した反政府組織を率いると非難　ルワンダ軍撤退要求（14日演説）",
+    "fr": "Tshisekedi accuse Kabila de diriger le mouvement rebelle renommé et exige le départ des troupes rwandaises"
+   },
+   "sources": [
+    "Ouragan.cd",
+    "RFM TV",
+    "Touch Actu / RFI"
+   ]
+  },
+  {
+   "id": "uk-bbc-levy-reported",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "BBC funding: universal household levy of about £150 expected to be announced Wednesday, reports say — not yet decided",
+    "ja": "BBC財源：全世帯対象の約150ポンド負担金、水曜発表見通しと報道　未決定",
+    "en-GB": "BBC funding: universal household levy of about £150 expected Wednesday, reports say"
+   },
+   "sources": [
+    "The Times",
+    "Guardian / BBC summaries"
+   ]
+  },
+  {
    "id": "india-ndfeb-magnet-plant",
    "region": "Asia",
    "place": "India",
@@ -93,22 +225,6 @@
    "sources": [
     "European Parliament via 2EU Brussels",
     "ECPAT International"
-   ]
-  },
-  {
-   "id": "brazil-stf-5x2",
-   "region": "Americas",
-   "place": "Brazil",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Brazil Supreme Court 4–0 so far to keep 5x2 workweek transition from Dec 16; voting closes 23:59 BRT",
-    "ja": "ブラジル最高裁、週5日勤務への移行維持に4対0　投票は15日23時59分締切"
-   },
-   "sources": [
-    "Contábeis",
-    "Viva (Estadão)",
-    "XP Investimentos"
    ]
   },
   {
@@ -904,11 +1020,12 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Italy budget committee votes Dec 15–16 on 34 rapporteur amendments; floor debate from Dec 18, final approval by Dec 31",
-    "ja": "イタリア予算委員会、15〜16日に報告者修正34件を採決　本会議は18日から、最終承認は31日まで"
+    "en": "Italy budget: Opzione Donna amendment withdrawn, Quota 64 early-exit reported via government amendment; committee closes Dec 16",
+    "ja": "イタリア予算：オプツィオーネ・ドンナ修正案撤回、64歳早期退職「クオータ64」が政府修正案で浮上　委員会は16日締切",
+    "it": "Manovra: ritirato emendamento Opzione Donna, entra Quota 64; commissione chiude il 16 dicembre"
    },
    "sources": [
-    "Borsa Magazine",
+    "businessonline.it",
     "Commercialista Telematico"
    ]
   },
@@ -955,21 +1072,6 @@
    "sources": [
     "Royal Thai Government",
     "TNN"
-   ]
-  },
-  {
-   "id": "greece-budget-vote",
-   "region": "Europe",
-   "place": "Greece",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Greece votes on 2027 budget Dec 15 at 20:00 EET amid stoppages and 24-hour taxi strike; government holds 156 of 300 seats",
-    "ja": "ギリシャ、15日20時に2027年予算を採決　公務員停止とタクシー24時間ストの中、与党は300議席中156"
-   },
-   "sources": [
-    "BankingNews.gr",
-    "SKAI / ERT via Reportairs"
    ]
   },
   {
@@ -1081,22 +1183,6 @@
     "Ukrainska Pravda"
    ],
    "tag": "OFFICIAL / ONGOING"
-  },
-  {
-   "date": "2026-12-15",
-   "headline": {
-    "en": "Dutch Senate adopts 2027 tax package including about €1bn extra levy on the wealthy; separate Box 3 actual-return bills still to be voted from 19:30 CET Dec 15",
-    "ja": "オランダ上院、富裕層への約10億ユーロ追加課税を含む2027年税制法案を可決　Box 3実収益課税法案は12月15日19時30分（CET）から採決予定"
-   },
-   "id": "netherlands-box3",
-   "place": "Netherlands",
-   "region": "Europe",
-   "sources": [
-    "Eerste Kamer",
-    "Nederlands Dagblad",
-    "Accountancy Vanmorgen"
-   ],
-   "tag": "OFFICIAL"
   },
   {
    "date": "2026-12-15",
@@ -1222,9 +1308,102 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 03:41 JST",
+ "edition": "2026-12-16 04:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "argentina-cpi-november",
+   "region": "Americas",
+   "place": "Argentina",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina November inflation 1.5%, lowest monthly rate of 2026",
+    "ja": "アルゼンチン11月インフレ率1.5%　2026年最低の月次上昇率",
+    "es": "Inflación de noviembre en Argentina: 1,5%, la mensual más baja de 2026"
+   },
+   "summary": {
+    "en": "INDEC reported consumer prices rose 1.5% in November, down from 2.2% in October and below the 1.8% market expectation (REM), the lowest monthly rate of 2026. Prices are up 28.3% in January–November and 31.9% year on year; housing and utilities rose 3.5%, food and non-alcoholic drinks just 0.1%, core inflation was 1.4% and regulated prices 2.6%.",
+    "ja": "INDEC（国家統計局）によると11月の消費者物価は前月比1.5%上昇で、10月の2.2%から低下し、市場予想（REM）1.8%も下回って2026年最低の月次上昇率となった。1〜11月で28.3%、前年同月比31.9%。住宅・公共料金は3.5%上昇、食品・ノンアルコール飲料は0.1%にとどまり、コアは1.4%、規制価格は2.6%だった。",
+    "es": "El INDEC informó que los precios subieron 1,5% en noviembre, desde el 2,2% de octubre y por debajo del 1,8% esperado por el mercado (REM), la tasa mensual más baja de 2026. Acumula 28,3% en enero–noviembre y 31,9% interanual."
+   },
+   "sources": [
+    "INDEC via Clarín",
+    "La Nación",
+    "Infobae",
+    "Cadena 3"
+   ]
+  },
+  {
+   "id": "greece-budget-2027-passed",
+   "region": "Europe",
+   "place": "Greece",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Greece passes 2027 budget 158–137; Mitsotakis says elections in spring 2027",
+    "ja": "ギリシャ、2027年予算を158対137で可決　ミツォタキス首相「選挙は2027年春」",
+    "el": "Ψηφίστηκε ο προϋπολογισμός 2027 με 158–137· Μητσοτάκης: εκλογές την άνοιξη του 2027"
+   },
+   "summary": {
+    "en": "Parliament passed the 2027 budget on Dec 15 by 158 votes to 137 (295 voting); the 158 were New Democracy's 156 deputies plus two independents, and defence spending passed 219–68 with 8 present. Prime Minister Mitsotakis said elections will be held in spring 2027 and announced a 10-point advance-tax cut from March for 755,000 professionals and 390,000 firms.",
+    "ja": "ギリシャ議会は12月15日、2027年予算を158対137（投票295人）で可決した。158票は与党・新民主主義党の156人に無所属2人を加えたもので、防衛費は219対68（出席のみ8）で承認された。ミツォタキス首相は選挙を2027年春に行うと述べ、専門職75万5000人と企業39万社を対象に3月から前払税を10ポイント引き下げると発表した。",
+    "el": "Η Βουλή ψήφισε στις 15 Δεκεμβρίου τον προϋπολογισμό του 2027 με 158 ψήφους έναντι 137 (295 ψηφίσαντες)· οι αμυντικές δαπάνες εγκρίθηκαν με 219–68. Ο πρωθυπουργός Μητσοτάκης είπε ότι οι εκλογές θα γίνουν την άνοιξη του 2027."
+   },
+   "sources": [
+    "apotis4stis5.com",
+    "emakedonia.gr",
+    "businessdaily.gr",
+    "topfm1024.gr"
+   ]
+  },
+  {
+   "id": "netherlands-box3-adopted",
+   "region": "Europe",
+   "place": "Netherlands",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Dutch Senate adopts Box 3 actual-return tax bills; new system from 2029",
+    "ja": "オランダ上院、Box 3実収益課税法案を可決　新制度は2029年から",
+    "nl": "Eerste Kamer neemt Box 3-wetsvoorstellen aan; nieuw stelsel vanaf 2029"
+   },
+   "summary": {
+    "en": "The Senate adopted both Box 3 bills (Wet werkelijk rendement and its novelle) on Dec 15, after rejecting a postponement motion 23–52. From Jan 1, 2029, savings and investments are taxed on actual return; about 90% of value-changing assets such as property and shares are taxed only on realised gains, at 35.5% up to €60,000 of return and 38.5% above, with a €1,800 tax-free return.",
+    "ja": "オランダ上院は12月15日、延期動議を23対52で否決したうえで、Box 3（貯蓄・投資課税）の2法案（実収益課税法とその修正法）を可決した。2029年1月1日から実際の収益に課税され、不動産や株式など価値変動資産の約90%は実現益のみが対象となる。税率は収益6万ユーロまで35.5%、超過分38.5%で、1800ユーロの非課税枠がある。",
+    "nl": "De Eerste Kamer nam op 15 december beide Box 3-wetsvoorstellen aan, nadat een aanhoudingsmotie met 23–52 was verworpen. Vanaf 1 januari 2029 wordt belasting geheven over het werkelijke rendement."
+   },
+   "sources": [
+    "Eerste Kamer",
+    "PwC Nederland",
+    "Sofa.Tax"
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah-protests",
+   "region": "Middle East",
+   "place": "Lebanon",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Hezbollah protest campaign enters third week over explosives-case referral",
+    "ja": "レバノン、ヒズボラ支持者の抗議が3週目に　爆発物事件の司法付託めぐり",
+    "ar": "احتجاجات أنصار حزب الله تدخل أسبوعها الثالث بسبب إحالة قضية المتفجرات"
+   },
+   "summary": {
+    "en": "Hezbollah supporters surrounded Beirut's Justice Palace, blocked the Costa Brava dump and gathered at the Grand Serail as their protest campaign entered a third week, over the Dec 1 referral to the Judicial Council of the Dahr al-Baidar explosives case — 13 members, more than half a tonne seized on Oct 5, ownership admitted. A cabinet meeting has already been postponed once, and the information minister says about 150 soldiers and security personnel were injured over two weeks.",
+    "ja": "ヒズボラ支持者はベイルートの司法宮殿を取り囲み、コスタブラバのごみ処理場を封鎖し、政府庁舎前にも集まった。10月5日に0.5トン超が押収され所有を認めた13人のダフル・アルバイダル爆発物事件が12月1日に司法評議会へ付託されたことへの抗議で、3週目に入った。閣議はすでに1度延期され、情報相によると2週間で兵士・治安要員約150人が負傷した。",
+    "ar": "حاصر أنصار حزب الله قصر العدل في بيروت وأغلقوا مكب كوستا برافا مع دخول حملة الاحتجاج أسبوعها الثالث، اعتراضًا على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي في 1 ديسمبر."
+   },
+   "sources": [
+    "The National",
+    "Integri / NNA summaries"
+   ]
+  },
   {
    "id": "porter-pilots-strike-notice",
    "region": "Americas",
@@ -2155,17 +2334,19 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil court 4-0 to keep 5x2 workweek transition starting Dec 16",
-    "ja": "ブラジル最高裁、週5日勤務への移行維持で4対0　12月16日開始"
+    "en": "Brazil court 5–0 to keep 5x2 workweek transition starting Dec 16; one more vote for majority",
+    "ja": "ブラジル最高裁、週5日勤務への移行維持で5対0　過半数まであと1票",
+    "pt": "STF forma 5 a 0 para manter transição da escala 5x2 a partir de 16 de dezembro"
    },
    "summary": {
-    "en": "Four justices of Brazil's Supreme Court voted by Dec 15 to maintain the constitutional calendar cutting the workweek from 44 to 42 hours from Dec 16 with two paid rest days and no salary cut, reaching 40 hours from December 2027. The virtual plenary vote closes at 23:59 Brasilia time on Dec 15, with no contrary vote yet.",
-    "ja": "ブラジル最高裁の判事4人が12月15日までに、12月16日から週労働時間を44時間から42時間へ減らし、有給休日2日・賃金削減なし、2027年12月から40時間とする憲法上の日程の維持に投票した。バーチャル全体会議の投票はブラジリア時間12月15日23時59分に締め切られ、反対票はまだない。"
+    "en": "Five Supreme Court justices had voted by Dec 15 to maintain the calendar cutting the workweek from 44 to 42 hours from Dec 16 with two paid rest days and no salary cut, reaching 40 hours from Dec 16, 2027; Zanin joined Dino, Moraes, Cármen Lúcia and Gilmar Mendes, with no contrary vote. One more vote makes a majority; the virtual session closes at 23:59 Brasília time on Dec 15.",
+    "ja": "ブラジル最高裁では12月15日までに判事5人が、12月16日から週労働時間を44時間から42時間へ減らし有給休日2日・賃金削減なし、2027年12月16日から40時間とする日程の維持に投票した。ザニンがジーノ、モラエス、カルメン・ルシア、ジルマル・メンデスに加わり、反対票はない。過半数まであと1票で、バーチャル審理は15日23時59分（ブラジリア時間）に締め切られる。",
+    "pt": "Cinco ministros do STF votaram até 15 de dezembro para manter o calendário que reduz a jornada de 44 para 42 horas a partir de 16 de dezembro, chegando a 40 horas em 16 de dezembro de 2027, sem voto contrário."
    },
    "sources": [
-    "Contabeis",
-    "Viva / Estadao Conteudo",
-    "BRA1"
+    "UOL Economia",
+    "Times Brasil / CNBC",
+    "Studio TV"
    ]
   },
   {
@@ -2220,12 +2401,13 @@
     "ja": "モザンビーク司教団、ナムーノ「虐殺」を非難　死者数は25人〜45人超で対立"
    },
    "summary": {
-    "en": "Catholic bishops in northern Mozambique demanded an investigation into the Dec 8 clash at Nkumpe, Namuno, citing testimonies of more than 45 dead among the Naparama self-defence group. The provincial government confirms 25 Naparama dead, a figure that may rise, and says more than 54,000 people displaced in Namuno and Balama are receiving assistance.",
-    "ja": "モザンビーク北部のカトリック司教団は、12月8日のナムーノ郡ンクンペでの衝突について、自警団ナパラマの死者が45人超との証言を挙げて調査を要求した。州政府はナパラマの死者25人を確認し、増える可能性もあるとした。ナムーノとバラマで避難した5万4,000人超が支援を受けているという。"
+    "en": "Catholic bishops in northern Mozambique demanded an investigation into the Dec 8 clash at Nkumpe, Namuno, citing testimonies of more than 45 dead among the Naparama self-defence group. The provincial government confirms 25 Naparama dead, a figure that may rise, and says more than 54,000 people displaced in Namuno and Balama are receiving assistance. On Dec 15 the government set up a specialised commission to investigate the clashes; spokesperson Inocêncio Impissa said there is still no conclusive data on deaths or displacement, and a figure of about 25,000 displaced is unconfirmed.",
+    "ja": "モザンビーク北部のカトリック司教団は、12月8日のナムーノ郡ンクンペでの衝突について、自警団ナパラマの死者が45人超との証言を挙げて調査を要求した。州政府はナパラマの死者25人を確認し、増える可能性もあるとした。ナムーノとバラマで避難した5万4,000人超が支援を受けているという。 政府は15日、衝突を調査する専門委員会を設置した。インピッサ報道官は死者・避難者数について確定的なデータはまだなく、約2万5000人という避難者数も未確認だと述べた。"
    },
    "sources": [
     "Ikweli",
-    "Fundacao AIS"
+    "Fundacao AIS",
+    "Lusa via Club of Mozambique"
    ]
   },
   {
@@ -2399,19 +2581,22 @@
    "place": "Colombia",
    "field": "Economy",
    "date": "2026-12-15",
-   "tag": "ONGOING",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Colombia minimum-wage talks hit first deadline: offers 8.86% vs 14.4%",
-    "ja": "コロンビア最低賃金交渉、最初の期限到来　使用者8.86%対労組14.4%"
+    "en": "Colombia agrees 2027 minimum wage +10.1% to COP 1,927,746 at first deadline",
+    "ja": "コロンビア、2027年最低賃金10.1%引き上げで合意　月192万7746ペソ",
+    "es": "Colombia acuerda salario mínimo 2027: +10,1% hasta COP 1.927.746"
    },
    "summary": {
-    "en": "Colombia's minimum-wage negotiation reached its first legal deadline on Dec 15 with no agreement: employers raised their offer to 8.86%, unions lowered their demand to 14.4%, a gap of about 97,000 pesos. Talks resume Dec 21-23; the government must decree by Dec 30 if there is no consensus.",
-    "ja": "コロンビアの最低賃金交渉は12月15日に最初の法定期限を迎えたが合意に至らなかった。使用者は8.86%へ引き上げ、労組は14.4%へ引き下げ、差は約9万7,000ペソ。交渉は21〜23日に再開され、合意がなければ政府が30日までに布告する。"
+    "en": "Government, employers and unions agreed on Dec 15, at the first legal deadline, to raise the 2027 minimum wage 10.1% to COP 1,927,746 a month from Jan 1, 2027, with the transport allowance up 18.13% to COP 294,254 — COP 2,222,000 in total. It is the first concerted agreement after three years without one; the CUT and pensioners dissented, El Espectador reported.",
+    "ja": "コロンビアの政府・使用者・労組は12月15日、最初の法定期限に、2027年最低賃金を10.1%引き上げて2027年1月1日から月192万7746ペソとし、交通手当も18.13%引き上げて29万4254ペソ（合計222万2000ペソ）とすることで合意した。3年ぶりの協議合意で、エル・エスペクタドルによるとCUTと年金受給者は反対した。",
+    "es": "Gobierno, empresarios y sindicatos acordaron el 15 de diciembre subir el salario mínimo de 2027 un 10,1% hasta COP 1.927.746 mensuales desde el 1 de enero de 2027, con auxilio de transporte de COP 294.254."
    },
    "sources": [
-    "La Republica",
-    "La FM",
-    "Noticias Caracol"
+    "Bloomberg Línea",
+    "El Espectador",
+    "Infobae / EFE",
+    "El País"
    ]
   },
   {
@@ -2693,16 +2878,18 @@
    "date": "2026-12-15",
    "tag": "CLAIM / REPORTED",
    "headline": {
-    "en": "Sudan army claims Nyala strike killed at least 150 RSF; UNICEF counts 137,000+ displaced in Blue Nile",
-    "ja": "スーダン軍、ニャラ空爆でRSF少なくとも150人死亡と主張　UNICEFは青ナイル州の避難民13.7万人超と発表"
+    "en": "AP: at least 160 killed in drone strike on RSF camp in Nyala, officials on both sides say; UNICEF counts 137,000+ displaced in Blue Nile",
+    "ja": "AP：ニャラのRSFキャンプへのドローン攻撃で少なくとも160人死亡、双方当局者　UNICEFは青ナイル州避難民13.7万人超"
    },
    "summary": {
-    "en": "A senior Sudanese army source told Al Jazeera the army bombed an RSF headquarters in Nyala late on Dec 14, claiming at least 150 RSF fighters killed; other Sudanese reports cite 163 killed or over 50, the toll is not independently verified and the RSF has not commented. Separately UNICEF said at least 10 children have been killed in Blue Nile since mid-October, more than 137,000 people were displaced between Oct 15 and Nov 25, and over 257,000 since the start of 2026, about half of them children.",
-    "ja": "スーダン軍高官はアルジャジーラに対し、14日夜にニャラのRSF（即応支援部隊）司令部を爆撃し少なくとも150人を殺害したと主張した。スーダン国内の他の報道は死者163人、あるいは50人超としており、独立した裏付けはなくRSFはコメントしていない。一方UNICEFは、青ナイル州では10月中旬以降少なくとも子ども10人が死亡し、10月15日〜11月25日に13万7,000人超、2026年に入ってからは25万7,000人超（約半数が子ども）が避難したと発表した。"
+    "en": "A senior Sudanese army source told Al Jazeera the army bombed an RSF headquarters in Nyala late on Dec 14, claiming at least 150 RSF fighters killed; other Sudanese reports cite 163 killed or over 50, AP reported on Dec 15 that at least 160 fighters were killed and about 200 injured, with civilians among the dead, citing officials on both sides speaking anonymously; the toll is still not independently verified. Separately UNICEF said at least 10 children have been killed in Blue Nile since mid-October, more than 137,000 people were displaced between Oct 15 and Nov 25, and over 257,000 since the start of 2026, about half of them children.",
+    "ja": "スーダン軍高官はアルジャジーラに対し、14日夜にニャラのRSF（即応支援部隊）司令部を爆撃し少なくとも150人を殺害したと主張した。スーダン国内の他の報道は死者163人、あるいは50人超としており、独立した裏付けはなくRSFはコメントしていない。一方UNICEFは、青ナイル州では10月中旬以降少なくとも子ども10人が死亡し、10月15日〜11月25日に13万7,000人超、2026年に入ってからは25万7,000人超（約半数が子ども）が避難したと発表した。 APは15日、双方当局者の話として少なくとも160人死亡・約200人負傷と報じた。"
    },
    "sources": [
+    "AP via Al Arabiya",
+    "AP via Sabq / Shorouk",
     "Al Jazeera",
-    "Addis Standard / UNICEF"
+    "UNICEF"
    ]
   },
   {
