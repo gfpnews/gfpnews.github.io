@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "germany-organ-donation-poll",
+   "region": "Europe",
+   "place": "Germany",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Poll: 67% of Germans back organ-donation opt-out adopted by Bundestag",
+    "ja": "ドイツ、臓器提供のオプトアウト制を67%が支持　世論調査"
+   },
+   "sources": [
+    "dpa-AFX via boersennews.de",
+    "frankenradar.de"
+   ]
+  },
+  {
    "id": "cuba-economy-un-warning",
    "region": "North America",
    "place": "Cuba",
@@ -1372,9 +1387,92 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 05:41 JST",
+ "edition": "2026-12-16 06:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "chile-rate-hike-475",
+   "region": "Americas",
+   "place": "Chile",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Chile central bank hikes policy rate 25bp to 4.75% in 4-1 vote, against hold expectations",
+    "ja": "チリ中銀、政策金利を0.25ポイント引き上げ4.75%に　据え置き予想に反し4対1で決定",
+    "es": "El Banco Central de Chile sube la tasa 25 puntos base, hasta 4,75%, en votación 4-1"
+   },
+   "summary": {
+    "en": "The Banco Central de Chile raised its monetary policy rate by 25 basis points to 4.75% on Dec 15 (18:00 Santiago), in a 4-1 vote with Vice-President Naudon favouring a 50bp hike, after the rate had stood at 4.5% since December 2025 and operator surveys expected a hold. November annual inflation was 4.8%; the bank projects inflation around 5% in coming months, returning to the 3% target only in mid-2028.",
+    "ja": "チリ中央銀行は15日（サンティアゴ時間18時）、政策金利を0.25ポイント引き上げて4.75%とした。決定は4対1で、ナウドン副総裁は0.50ポイントの引き上げを主張した。金利は2025年12月以来4.5%で、市場調査では据え置きが予想されていた。11月の年間インフレ率は4.8%で、中銀は今後数か月は5%前後で推移し、3%目標への回帰は2028年半ばになると見込む。"
+   },
+   "sources": [
+    "T13",
+    "Chocale / Desenfoque (Banco Central statement)"
+   ]
+  },
+  {
+   "id": "us-markets-close-dec15",
+   "region": "North America",
+   "place": "United States",
+   "field": "Markets",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Wall Street falls for second day: Dow -1.62% to 47,713.51, S&P 500 -1.30%, Nasdaq -0.87%",
+    "ja": "米株式市場、2日続落　ダウ1.62%安の4万7713.51ドル、S&P500は1.30%安"
+   },
+   "summary": {
+    "en": "US stocks closed lower on Dec 15 for a second session: the Dow Jones Industrial Average fell 786.04 points (1.62%) to 47,713.51, the S&P 500 dropped 91.12 (1.30%) to 6,893.46 and the Nasdaq Composite lost 202.32 (0.87%) to 23,106.43, from Monday closes of 48,499.55, 6,984.58 and 23,308.75. Oracle rose about 9.9% on cloud revenue against the broader decline.",
+    "ja": "15日の米国株式市場は2営業日続落した。ダウ平均は786.04ドル（1.62%）安の4万7713.51ドル、S&P500は91.12（1.30%）安の6893.46、ナスダック総合は202.32（0.87%）安の2万3106.43で引けた。前日終値はそれぞれ4万8499.55ドル、6984.58、2万3308.75。オラクルはクラウド売上高を背景に約9.9%上昇し、全体の下げに逆行した。"
+   },
+   "sources": [
+    "JBizNews closing table",
+    "First Feed (Yahoo Finance/Reuters)"
+   ]
+  },
+  {
+   "id": "japan-defence-funding-663",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan shows plan to raise about 16 trillion yen extra for 66.3 trillion yen five-year defence build-up",
+    "ja": "防衛費5年で66.3兆円へ　追加財源約16兆円の確保案を政府提示"
+   },
+   "summary": {
+    "en": "For fiscal 2027-31 the government presented funding plans to the LDP tax panel on Dec 15: about 7.5 trillion yen from budget-formulation reform, just under 4 trillion yen from stronger tax receipts, plus non-tax revenue and possible corporate-tax measures of about 900 billion yen in the final year, to lift five-year defence spending from 43 trillion yen to about 66.3 trillion yen. The plan is a proposal shown to the ruling party, not yet enacted.",
+    "ja": "政府は15日、2027〜31年度の防衛費について、予算編成改革で約7.5兆円、税収の上振れで4兆円弱、税外収入や最終年度に約9000億円規模の法人税措置などを充て、5年間の防衛費を43兆円から約66.3兆円へ引き上げる財源案を自民党税制調査会に示した。与党への提示段階で、まだ決定・法制化されたものではない。"
+   },
+   "sources": [
+    "Mainichi Shimbun",
+    "TBS NEWS DIG via KBC"
+   ]
+  },
+  {
+   "id": "brazil-canada-mexico-trilateral",
+   "region": "Americas",
+   "place": "Brazil / Canada / Mexico (Miami)",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil, Canada and Mexico launch trilateral partnership at G20; Canada-Brazil FTA talks to start",
+    "ja": "ブラジル・カナダ・メキシコ、G20で3カ国連携を発足　カナダとブラジルのFTA交渉開始へ",
+    "pt": "Brasil, Canadá e México lançam parceria trilateral no G20; negociações de livre comércio Canadá-Brasil vão começar"
+   },
+   "summary": {
+    "en": "The three countries issued a joint declaration in Miami on Dec 15 covering six areas: rules-based multilateral trade with the WTO at the centre, critical minerals, food security, environment and climate, transnational organised crime, and democracy and disinformation; ministers will draft a work plan and leaders meet again in 2027. Separately, Canada and Brazil announced the launch of bilateral free-trade negotiations, with Prime Minister Carney saying Mercosur moves too slowly.",
+    "ja": "3カ国は15日、マイアミで共同宣言を発表し、WTOを中心とするルールに基づく多国間貿易、重要鉱物、食料安全保障、環境・気候、国境を越える組織犯罪、民主主義と偽情報の6分野で連携する。閣僚が作業計画を作成し、首脳は2027年に再会する。別途カナダとブラジルは二国間自由貿易交渉の開始を発表し、カーニー首相はメルコスールの動きが遅いと述べた。"
+   },
+   "sources": [
+    "Itamaraty (gov.br) official text",
+    "Swissinfo",
+    "Times Brasil/CNBC"
+   ]
+  },
   {
    "id": "g20-doral-declaration",
    "region": "North America",
@@ -1383,19 +1481,19 @@
    "date": "2026-12-15",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "G20 adopts Doral Declaration, hands presidency to Britain for 2027; Brazil reported not to have signed",
-    "ja": "G20、ドラル宣言を採択し議長国を2027年の英国へ　ブラジルは署名せずとの報道",
-    "es": "El G20 adopta la Declaración de Doral y entrega la presidencia al Reino Unido para 2027"
+    "en": "G20 adopts Doral Declaration, hands presidency to Britain for 2027; Brazil sole present non-signer",
+    "ja": "G20、ドラル宣言を採択し議長国を2027年の英国へ　ブラジルは出席国で唯一署名せず",
+    "es": "El G20 adopta la Declaración de Doral y entrega la presidencia al Reino Unido para 2027; Brasil, único presente que no firmó"
    },
    "summary": {
-    "en": "Leaders endorsed sovereign choice of energy mix, national governance of emerging technologies, safe passage through Hormuz, Bab al-Mandab and the Black Sea, and welcomed over $2.5bn in pledges against Ebola in DR Congo and other affected countries. Anadolu reported endorsement by 19 members and 17 guest nations; Le Temps reported Brazil did not sign and the text makes no mention of the Ukraine war. Future hosts: UK 2027, South Korea 2028, Mexico 2029, Saudi Arabia 2030.",
-    "ja": "首脳らはエネルギー構成の主権的選択、新興技術の国家統治、ホルムズ海峡・バブ・エル・マンデブ海峡・黒海の安全航行を支持し、コンゴ民主共和国などのエボラ対策への25億ドル超の拠出表明を歓迎した。アナドル通信は加盟19カ国と招待17カ国の支持を報じ、ル・タンはブラジルが署名せず、ウクライナ戦争への言及がないと伝えた。今後の議長国は2027年英国、2028年韓国、2029年メキシコ、2030年サウジアラビア。"
+    "en": "Leaders endorsed sovereign choice of energy mix, national governance of emerging technologies, safe passage through Hormuz, Bab al-Mandab and the Black Sea, and welcomed over $2.5bn in pledges against Ebola in DR Congo and other affected countries. Final-text reporting says 17 of 19 member countries plus the EU and African Union and 17 invited countries signed, with Brazil the sole present non-signer (South Africa was not invited); the text makes no mention of climate change, the WTO, tariffs, or explicitly the Ukraine and Iran wars. Future hosts: UK 2027, South Korea 2028, Mexico 2029, Saudi Arabia 2030.",
+    "ja": "首脳らはエネルギー構成の主権的選択、新興技術の国家統治、ホルムズ海峡・バブ・エル・マンデブ海峡・黒海の安全航行を支持し、コンゴ民主共和国などのエボラ対策への25億ドル超の拠出表明を歓迎した。最終文書の報道では、加盟19カ国のうち17カ国とEU・アフリカ連合、招待17カ国が署名し、ブラジルが出席国で唯一署名しなかった（南アフリカは招待されなかった）。文書に気候変動、WTO、関税、ウクライナ戦争やイラン戦争への明示的な言及はない。今後の議長国は2027年英国、2028年韓国、2029年メキシコ、2030年サウジアラビア。"
    },
    "sources": [
     "Anadolu Agency",
-    "White House text via GSM Global News",
-    "Le Temps",
-    "Trend"
+    "UOL",
+    "EFE via ABC Color / Infobae",
+    "Times Brasil/CNBC"
    ]
   },
   {
@@ -1655,12 +1753,13 @@
     "ja": "チナクリ炭鉱、死者5人に　53人なお閉じ込め　軍と豪専門家投入へ"
    },
    "summary": {
-    "en": "Four bodies were found inside the blast-hit Chinakuri coal mine on Dec 15, taking the death toll to five, with 53 miners still trapped more than 53 hours after Sunday's explosion; five rescuers lost consciousness from toxic gas, suspending rescue for 2-4 hours. Rescuers have advanced about 1,190 m to level 27 of 32. Chief Minister Suvendu Adhikari said an Army team would join Tuesday night and Australian specialists were expected Wednesday. Earlier official counts conflicted (57 trapped, 1-2 dead); the 53/5 figures are the latest.",
-    "ja": "爆発したチナクリ炭鉱で15日に遺体4体が見つかり、死者は5人となった。日曜夜の爆発から53時間以上が過ぎても53人が閉じ込められたままで、救助隊員5人が有毒ガスで意識を失い、救助は2〜4時間中断した。救助隊は32レベルのうち27レベルまで約1190メートル進んだ。州首相は軍の部隊が火曜夜に合流し、オーストラリアの専門家が水曜に到着予定だと述べた。当初の公式発表（閉じ込め57人、死者1〜2人）と数字が食い違っており、53人・5人が最新値。"
+    "en": "The Army reached the blast-hit Chinakuri coal mine overnight, The Hindu reported at 00:56 IST on Dec 16, with Australian specialists expected Wednesday morning via Kathmandu and Andal airport; the toll was unchanged at five dead and 53 miners trapped. Five rescuers lost consciousness from toxic gas and two Eastern Coalfields employees were injured, suspending rescue for 2-4 hours; rescuers have advanced about 1,190 m to level 27 of 32. Earlier official counts conflicted (57 trapped, 1-2 dead); the 53/5 figures are the latest.",
+    "ja": "軍の部隊が夜のうちに爆発したチナクリ炭鉱に到着したと、ヒンドゥー紙が16日午前0時56分（インド時間）に報じた。オーストラリアの専門家は水曜朝にカトマンズとアンダル空港経由で到着予定で、死者5人・閉じ込め53人の数字に変化はない。救助隊員5人が有毒ガスで意識を失い、東部炭田公社の職員2人が負傷して救助は2〜4時間中断した。救助隊は32レベルのうち27レベルまで約1190メートル進んでいる。当初の公式発表（閉じ込め57人、死者1〜2人）と食い違っており、53人・5人が最新値。"
    },
    "sources": [
-    "Onmanorama",
-    "The Hindu"
+    "The Hindu",
+    "Rediff/PTI",
+    "Onmanorama/PTI"
    ]
   },
   {
@@ -1934,13 +2033,13 @@
     "ja": "上海代表団が台北入り、双子都市フォーラムへ　高位対話の最後の回路"
    },
    "summary": {
-    "en": "A Shanghai delegation led by Vice-Mayor Lu Shan, about 100 people, arrived in Taipei on Dec 15 for the Dec 16 twin-city forum, described as the last high-level dialogue channel. Taiwan's Mainland Affairs Council barred two named officials, the first such bar since 2010, and protests were held on both sides.",
-    "ja": "陸山副市長率いる約100人の上海代表団が12月15日に台北入りし、16日の双子都市フォーラムに臨む。高位対話の最後の回路とされる。台湾の陸委会は2人の入境を認めず、これは2010年以来初めて。双方で抗議もあった。"
+    "en": "A Shanghai delegation led by Vice-Mayor Lu Shan, about 100 people, arrived in Taipei on Dec 15 for the Dec 16 twin-city forum, described as the last high-level dialogue channel; at the welcome banquet Lu said both sides are one family. The forum opens at 09:00 on Dec 16 at Regent Taipei under the theme of the city's future, forward-looking innovation and sustainable development, with two MOUs planned on fashion-industry and transport-experience exchange and three afternoon sub-forums. Taiwan's Mainland Affairs Council barred two named officials, the first such bar since 2010, and protests were held on both sides.",
+    "ja": "陸山副市長率いる約100人の上海代表団が15日に台北入りし、16日の双子都市フォーラムに臨む。最後の高レベル対話チャネルとされる。歓迎夕食会で陸副市長は「両岸は一つの家族」と述べた。フォーラムは16日午前9時にリージェント台北で開会し、テーマは都市の未来・先見的イノベーション・持続可能な発展で、ファッション産業と交通経験交流の2件の覚書と午後の3分科会が予定される。台湾の陸委員会は2人の幹部を入境禁止とし、2010年以来初の措置となった。双方で抗議も行われた。"
    },
    "sources": [
-    "Reuters",
-    "AFP",
-    "Jiji"
+    "United Daily News (UDN)",
+    "Reuters via LINE Today",
+    "AFP via Straits Times"
    ]
   },
   {
@@ -2258,18 +2357,19 @@
    "place": "France",
    "field": "Economy",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Paris mayor presents first budget: €11.5bn, housing €700m, vote outcome unconfirmed",
-    "ja": "パリ市長、初の予算案を提示　115億ユーロ、住宅7億ユーロ、採決結果は未確認"
+    "en": "Paris council adopts Mayor Gregoire's first budget: 11.5 billion euros, housing 700 million",
+    "ja": "パリ市議会、グレゴワール市長初の予算を採択　115億ユーロ、住宅に7億ユーロ",
+    "fr": "Le Conseil de Paris adopte le premier budget du maire Grégoire : 11,5 milliards d'euros"
    },
    "summary": {
-    "en": "Mayor Gregoire presented a €11.5bn Paris budget with €1.85bn of 2027 investment (up over 14%), €700m for housing and €78.4m for shelters. It excludes a possible state levy of about €340m; the vote outcome is unconfirmed and adoption is not stated.",
-    "ja": "グレゴワール市長は115億ユーロのパリ予算案を提示した。2027年の投資は18億5,000万ユーロ（14％超増）、住宅に7億ユーロ、シェルターに7,840万ユーロ。約3億4,000万ユーロの国による徴収の可能性は含まず、採決結果は未確認で、成立したとは言えない。"
+    "en": "The Paris council adopted the 2027 budget on Dec 15, Mayor Gregoire's first, the city press office said; no vote count was found in sources retrieved. The 11.5 billion euro budget (city and department) includes 1.85 billion euros of 2027 investment (up over 14%), 700 million for housing and 78.4 million for emergency shelter. It excludes the state finance bill's impact, estimated at about a 340 million euro hit to Paris if a 5.5 billion euro local-authority effort stands; a property-tax rise was not ruled out.",
+    "ja": "パリ市議会は15日、グレゴワール市長として初となる2027年予算を採択した。市広報が発表したもので、賛否の票数は確認できていない。市と県を合わせた115億ユーロの予算には、2027年の投資18.5億ユーロ（14%超増）、住宅7億ユーロ、緊急避難所7840万ユーロが含まれる。国の財政法案の影響は含まれておらず、地方自治体に55億ユーロの負担が求められればパリへの影響は約3.4億ユーロと見積もられる。固定資産税の引き上げも排除されていない。"
    },
    "sources": [
-    "AFP / ActuNova",
-    "20 Minutes"
+    "Ville de Paris (presse.paris.fr, official)",
+    "AFP + 20 Minutes via ActuNova"
    ]
   },
   {
@@ -4058,13 +4158,13 @@
    "place": "Venezuela",
    "region": "Americas",
    "sources": [
-    "Foro Penal via ABC Paraguay",
-    "Swissinfo/EFE",
-    "Reuters via La Nacion"
+    "Foro Penal",
+    "EFE via ABC Color / El Financiero",
+    "El Nacional"
    ],
    "summary": {
-    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 182 releases by Dec 15 afternoon, up from 148 earlier that day, including Capt. Juan Carlos Caguaripano after nine years; no official beneficiary list had been published.",
-    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力などをめぐり起訴・有罪となった1000人超を対象とする恩赦に署名し、うち300人超が拘束中だった。人権団体フォロ・ペナルは15日午後までに182人の釈放を確認した（同日早朝148人から増加）。9年拘束されたフアン・カルロス・カグアリパノ大尉も含まれる。政府の対象者名簿は未公表。"
+    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 182 releases by Dec 15 afternoon, up from 148 earlier that day, and no verified count above 182 was found; no official beneficiary list has been published. UN High Commissioner for Human Rights Volker Turk welcomed the releases on Dec 15 and called for the full unconditional release of arbitrarily detained people and closure of their cases.",
+    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力で起訴・有罪判決を受けた1000人超（うち拘束中300人超）を対象とする恩赦に署名した。フォロ・ペナルは15日午後までに182人の釈放を確認し（同日早い時点では148人）、182人を超える確認済みの数字は見つかっていない。公式の対象者名簿は公表されていない。国連人権高等弁務官フォルカー・テュルクは15日に釈放を歓迎し、恣意的に拘束された人々の無条件の完全釈放と事件の終結を求めた。"
    },
    "tag": "ONGOING"
   },
