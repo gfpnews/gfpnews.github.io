@@ -523,9 +523,92 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 22:11 JST",
+ "edition": "2026-12-15 22:41 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "usa-ppi-nov",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US producer prices fall 0.1% in November, up 5.7% year on year",
+    "ja": "米11月生産者物価、前月比0.1%下落・前年比5.7%上昇"
+   },
+   "summary": {
+    "en": "US producer prices fell 0.1% month on month in November and rose 5.7% year on year, down from October's revised 6.3%. Goods prices fell 1.4%, energy 6.8% and gasoline 15.6%, while services rose 0.5%. Core producer prices excluding food, energy and trade rose 0.4% on the month and 4.9% on the year.",
+    "ja": "米国の11月生産者物価は前月比0.1%下落し、前年比では5.7%上昇した。10月の改定値6.3%から鈍化した。財は1.4%、エネルギーは6.8%、ガソリンは15.6%下落し、サービスは0.5%上昇した。食品・エネルギー・商業を除くコアは前月比0.4%、前年比4.9%上昇した。"
+   },
+   "sources": [
+    "BLS via Barron's",
+    "MarketWatch",
+    "FXStreet"
+   ]
+  },
+  {
+   "id": "netherlands-tax-2027",
+   "region": "Europe",
+   "place": "Netherlands",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Dutch Senate passes 2027 tax package; Box 2 rates to fall",
+    "ja": "オランダ上院、2027年税制法案を可決　Box2税率引き下げへ"
+   },
+   "summary": {
+    "en": "The Dutch Senate passed the 2027 tax package on Dec 15 after the lower house approved it 76-74. Box 2 rates fall from 24.5% to 23.5% and from 31% to 29% for 2027-2030, with a threshold of €68,843. The separate Box 3 vote was still pending.",
+    "ja": "オランダ上院は12月15日、下院が76対74で可決した2027年税制法案を成立させた。Box2税率は2027〜2030年に24.5%から23.5%、31%から29%へ下がり、基準額は68,843ユーロである。別途のBox3採決は保留中だった。"
+   },
+   "sources": [
+    "Eerste Kamer",
+    "FD",
+    "Accountancy van Morgen"
+   ]
+  },
+  {
+   "id": "eu-car-co2-2035",
+   "region": "Europe",
+   "place": "European Union",
+   "field": "Climate",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "European Parliament backs loosening 2035 car CO2 rule to 95% cut",
+    "ja": "欧州議会、2035年自動車CO2規制の緩和を支持　削減目標95%へ"
+   },
+   "summary": {
+    "en": "The European Parliament backed loosening the 2035 car CO2 rule by 363 votes to 189, with 102 abstentions: a 95% cut versus 2021 instead of 100%, with low-carbon steel credits of up to 7.5 percentage points. A Council position is sought on Dec 17, with final adoption in 2027. Reporting outlets are weak; wire confirmation is pending.",
+    "ja": "欧州議会は2035年の自動車CO2規制緩和を賛成363、反対189、棄権102で支持した。2021年比100%削減から95%削減へ緩め、低炭素鋼クレジット最大7.5ポイントを認める。12月17日に理事会の立場が求められ、最終採択は2027年の見通し。報道媒体は弱く、通信社の確認待ちである。"
+   },
+   "sources": [
+    "Pollar",
+    "Pivot",
+    "PopPress"
+   ]
+  },
+  {
+   "id": "france-budget-2027",
+   "region": "Europe",
+   "place": "France",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France's 2027 budget clears censure votes; deficit target 5.0% of GDP",
+    "ja": "フランス2027年予算、不信任を退ける　赤字目標はGDP比5.0%"
+   },
+   "summary": {
+    "en": "France's 2027 budget survived censure votes of 125 and 166 against the 288 needed. The deficit target falls from 5.4% to 5.0% of GDP, with a state deficit of €160 billion and a tax burden of 44.4% of GDP. Definitive adoption is expected on Dec 18 via Article 49.3.",
+    "ja": "フランスの2027年予算は、必要な288票に対し125票と166票の不信任案を退けた。赤字目標はGDP比5.4%から5.0%へ下がり、国の赤字は1,600億ユーロ、税負担はGDP比44.4%である。最終採択は12月18日に憲法49条3項の手続きで見込まれる。"
+   },
+   "sources": [
+    "Le Monde",
+    "Zimo"
+   ]
+  },
   {
    "id": "pakistan-sindh-ied",
    "region": "Asia",
@@ -1620,89 +1703,6 @@
     "ja": "国民議会は2027年予算歳入部分への不信任案2件を、必要288票に対し125票と166票で否決。国民連合は棄権した。ルコルニュ首相は憲法49条3項を7回使う方針で、2027年の財政赤字目標はGDP比5.0%。"
    },
    "tag": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-15",
-   "field": "Economy",
-   "headline": {
-    "en": "Spain's November inflation confirmed at 4.0%, down from October's 4.9%",
-    "ja": "スペイン11月物価、4.0%で確定　10月の4.9%から低下"
-   },
-   "id": "spain-cpi",
-   "place": "Spain",
-   "region": "Europe",
-   "sources": [
-    "INE",
-    "FXStreet ES"
-   ],
-   "summary": {
-    "en": "Spain's statistics institute confirmed November CPI at +4.0% year on year, revised down from the 4.1% flash estimate, with core inflation at 2.6% and fuel prices the main driver — the lowest reading since July.",
-    "ja": "スペイン統計局は11月消費者物価を前年比+4.0%と確定。速報4.1%から下方修正、コアは2.6%、燃料価格が主因で7月以来の低水準。"
-   },
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-15",
-   "field": "Society",
-   "headline": {
-    "en": "Peru starts El Niño support payments to 55,860 small-scale fishers",
-    "ja": "ペルー、小規模漁業者55,860人にエルニーニョ支援金の支給開始"
-   },
-   "id": "peru-fishers",
-   "place": "Peru",
-   "region": "Americas",
-   "sources": [
-    "Andina",
-    "Infobae Perú",
-    "La República"
-   ],
-   "summary": {
-    "en": "Peru began El Niño support payments to 55,860 small-scale fishers: S/1,500 in two instalments of S/750 on Dec 15 and Feb 15, 2027, with a claim deadline of Mar 31, 2027.",
-    "ja": "ペルーは小規模漁業者55,860人へのエルニーニョ支援金支給を開始。総額1,500ソルを750ソルずつ12月15日と2027年2月15日に分け、申請期限は2027年3月31日。"
-   },
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Economy",
-   "headline": {
-    "en": "Ethiopia's $1bn Eurobond exchange wins 98.4582% consent",
-    "ja": "エチオピア、10億ドル・ユーロ債交換に98.4582%の同意"
-   },
-   "id": "ethiopia-bond",
-   "place": "Ethiopia",
-   "region": "Africa",
-   "sources": [
-    "Ethiopia Ministry of Finance",
-    "CNBC Africa",
-    "Addis Fortune"
-   ],
-   "summary": {
-    "en": "Ethiopia's $1bn Eurobond exchange passed with 98.4582% consent ($984.582m) against a 75% threshold. Per $1,000, holders receive $880 of new 6.150% bonds due 2029 plus about $89.77 in warrants and cash; settlement is expected Dec 18.",
-    "ja": "エチオピアの10億ドル・ユーロ債交換は必要75%に対し98.4582%（9億8,458万2,000ドル）の同意で成立。額面1,000ドル当たり2029年償還・利率6.150%の新債880ドルと約89.77ドルのワラント・現金。決済は12月18日見通し。"
-   },
-   "tag": "OFFICIAL"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Economy",
-   "headline": {
-    "en": "IMF approves new $1.43bn programme for Zambia",
-    "ja": "IMF、ザンビアに14億3,000万ドルの新融資枠を承認"
-   },
-   "id": "zambia-imf",
-   "place": "Zambia",
-   "region": "Africa",
-   "sources": [
-    "IMF press release 26/411",
-    "Reuters",
-    "Club of Mozambique"
-   ],
-   "summary": {
-    "en": "The IMF approved a new 36-month Extended Credit Facility of $1.43bn for Zambia, with about $205m available immediately across seven instalments. The deficit is put at 5.9% of GDP in 2026, targeting 3% in 2027.",
-    "ja": "IMFはザンビア向け36か月の拡大信用供与14億3,000万ドルを承認。即時利用可能額は約2億500万ドル、全7回分割。財政赤字は2026年GDP比5.9%から2027年3%が目標。"
-   },
-   "tag": "OFFICIAL"
   }
  ]
 }
