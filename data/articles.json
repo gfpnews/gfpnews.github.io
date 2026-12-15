@@ -1,6 +1,86 @@
 {
  "briefs": [
   {
+   "id": "india-ndfeb-magnet-plant",
+   "region": "Asia",
+   "place": "India",
+   "field": "Industry",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India inaugurates first commercial rare-earth magnet plant near Hyderabad, 500 t/yr",
+    "ja": "インド、ハイデラバード近郊に初の商用希土類磁石工場　年500トン"
+   },
+   "sources": [
+    "PIB",
+    "trade press"
+   ]
+  },
+  {
+   "id": "cameroon-dangote-gasoline",
+   "region": "Africa",
+   "place": "Cameroon",
+   "field": "Energy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "First Dangote 30,000t gasoline cargo finishes unloading at Limbe, Cameroon",
+    "ja": "ダンゴテのガソリン3万トン初荷、カメルーン・リンベで荷揚げ完了"
+   },
+   "sources": [
+    "Business in Cameroon",
+    "NewsWire Cameroon"
+   ]
+  },
+  {
+   "id": "angola-qatarenergy-block28",
+   "region": "Africa",
+   "place": "Angola",
+   "field": "Energy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "QatarEnergy takes 27.5% of Angola Block 28 from Azule; operator holds 32.5%",
+    "ja": "カタールエナジー、アンゴラ第28鉱区の27.5%取得　オペレーターは32.5%"
+   },
+   "sources": [
+    "Reuters",
+    "Angola Briefing"
+   ]
+  },
+  {
+   "id": "ep-industrial-emissions",
+   "region": "Europe",
+   "place": "European Union",
+   "field": "Environment",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "European Parliament backs softer industrial-emissions position 406-223; Council negotiation pending",
+    "ja": "欧州議会、産業排出規制の緩和案を406対223で支持　理事会との交渉待ち"
+   },
+   "sources": [
+    "NWS News",
+    "GazeWire"
+   ]
+  },
+  {
+   "id": "ep-rare-disease",
+   "region": "Europe",
+   "place": "European Union",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "European Parliament calls for rare-disease law 541-44; 27-36m affected, Commission has 3 months to respond",
+    "ja": "欧州議会、希少疾患法を求める決議541対44　患者2700万〜3600万人、欧州委は3か月以内に回答"
+   },
+   "sources": [
+    "European Parliament",
+    "EU Perspectives"
+   ]
+  },
+  {
    "id": "ep-child-abuse-directive",
    "region": "Europe",
    "place": "EU",
@@ -1142,9 +1222,155 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 03:11 JST",
+ "edition": "2026-12-16 03:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "porter-pilots-strike-notice",
+   "region": "Americas",
+   "place": "Canada",
+   "field": "Transport",
+   "date": "2026-12-14",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Porter Airlines pilots give 72-hour strike notice, earliest walkout Dec 17",
+    "ja": "ポーター航空パイロット、72時間スト通知　最早12月17日"
+   },
+   "summary": {
+    "en": "About 920 Porter Airlines pilots gave 72-hour strike notice on Dec 14 after a 93% vote on 88.4% turnout, with the earliest walkout around 19:00 ET on Dec 17.",
+    "ja": "ポーター航空のパイロット約920人が12月14日に72時間のストライキ通知を出した。投票率88.4%で賛成93%。最早のスト入りは12月17日19時（東部時間）ごろ。"
+   },
+   "sources": [
+    "Reuters",
+    "Travelweek",
+    "HCAMag"
+   ]
+  },
+  {
+   "id": "argentina-repet-pcc",
+   "region": "Americas",
+   "place": "Argentina",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina adds Brazil PCC and Comando Vermelho to terrorist register, completing eight-group package",
+    "ja": "アルゼンチン、ブラジルのPCCとコマンド・ベルメーリョをテロ登録に追加　8団体で完了"
+   },
+   "summary": {
+    "en": "Argentina's Joint Resolution 7/2026, published in the Boletin Oficial, added Brazil's PCC and Comando Vermelho to the RePET terrorist register, completing an eight-group package after six groups under Resolution 6/2026 on Dec 14. Triple Frontier links were cited.",
+    "ja": "アルゼンチンの共同決議7/2026が官報に掲載され、ブラジルのPCCとコマンド・ベルメーリョがRePETテロ登録に追加された。12月14日の決議6/2026による6団体と合わせ8団体で完了。三国国境地帯とのつながりが挙げられた。"
+   },
+   "sources": [
+    "El Destape",
+    "La Nacion",
+    "CNN Espanol/EFE"
+   ]
+  },
+  {
+   "id": "thailand-fiscal-plan",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand cabinet targets deficit below 3% of GDP by FY2029",
+    "ja": "タイ閣議、2029年度までに財政赤字GDP比3%未満を目標"
+   },
+   "summary": {
+    "en": "Thailand's cabinet approved a fiscal plan to bring the deficit below 3% of GDP by FY2029, with revenue 46.5bn baht above target and an FY2028 deficit estimated at 3.02%. A 12.8bn-baht vehicle trade-in scheme covers 550,000 rights from Jan 4, 2027, and solar support rises to 75,000 baht.",
+    "ja": "タイ閣議は2029年度までに財政赤字をGDP比3%未満にする財政計画を承認した。歳入は目標を465億バーツ上回り、2028年度の赤字は3.02%と見込む。128億バーツの車両買い替え策は2027年1月4日から55万件分、太陽光支援は7万5000バーツまで。"
+   },
+   "sources": [
+    "thaigov.go.th",
+    "TrueID"
+   ]
+  },
+  {
+   "id": "korea-ai-for-all-errors",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Korea \"AI for All\" launch hit by errors within an hour",
+    "ja": "韓国「国民AI」開始直後に障害、1時間以内に発生"
+   },
+   "summary": {
+    "en": "South Korea's government \"AI for All\" services from SKT, KT and Kakao hit errors and delays within 20-60 minutes of the 10:00 KST launch on Dec 15, stabilising by the afternoon.",
+    "ja": "SKT、KT、カカオによる韓国政府の「国民AI」サービスは12月15日10時の開始から20〜60分以内に障害と遅延が発生し、午後には安定した。"
+   },
+   "sources": [
+    "Yonhap",
+    "YTN"
+   ]
+  },
+  {
+   "id": "japan-job-hunting-earlier",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan moves graduate job-hunting three months earlier from spring-2029 cohort",
+    "ja": "就活、2029年春卒業組から3か月前倒しへ"
+   },
+   "summary": {
+    "en": "Japan will move graduate job-hunting three months earlier from the spring-2029 cohort, with selection starting March 1 of the third year and offers from July 1, under the first such guideline. The guideline is non-binding.",
+    "ja": "2029年春卒業組から就職活動が3か月前倒しになる。選考開始は3年次の3月1日、内定は7月1日から。初の指針で、拘束力はない。"
+   },
+   "sources": [
+    "Nikkei",
+    "Sankei",
+    "Jiji",
+    "Tokyo Shimbun"
+   ]
+  },
+  {
+   "id": "india-unemployment-nov",
+   "region": "Asia",
+   "place": "India",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India November unemployment falls to 4.7%, urban rate at one-year low",
+    "ja": "インド11月失業率4.7%に低下、都市部は1年ぶり低水準"
+   },
+   "summary": {
+    "en": "India's unemployment rate fell to 4.7% in November from 4.9%, with urban unemployment at 6.3%, a one-year low, rural at 3.9%, labour-force participation at 56.3% and youth unemployment at 14.0%, on a sample of 370,889, official data released Dec 15 showed.",
+    "ja": "インドの11月失業率は4.9%から4.7%に低下した。都市部6.3%で1年ぶりの低水準、農村部3.9%、労働参加率56.3%、若年失業率14.0%。標本は37万889人。12月15日公表の公式統計による。"
+   },
+   "sources": [
+    "PIB",
+    "Reuters",
+    "Business Standard"
+   ]
+  },
+  {
+   "id": "taipei-shanghai-forum",
+   "region": "Asia",
+   "place": "Taiwan",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Shanghai delegation arrives in Taipei for twin-city forum, last high-level dialogue channel",
+    "ja": "上海代表団が台北入り、双子都市フォーラムへ　高位対話の最後の回路"
+   },
+   "summary": {
+    "en": "A Shanghai delegation led by Vice-Mayor Lu Shan, about 100 people, arrived in Taipei on Dec 15 for the Dec 16 twin-city forum, described as the last high-level dialogue channel. Taiwan's Mainland Affairs Council barred two named officials, the first such bar since 2010, and protests were held on both sides.",
+    "ja": "陸山副市長率いる約100人の上海代表団が12月15日に台北入りし、16日の双子都市フォーラムに臨む。高位対話の最後の回路とされる。台湾の陸委会は2人の入境を認めず、これは2010年以来初めて。双方で抗議もあった。"
+   },
+   "sources": [
+    "Reuters",
+    "AFP",
+    "Jiji"
+   ]
+  },
   {
    "id": "france-nis2-law",
    "region": "Europe",
@@ -1629,13 +1855,12 @@
     "ja": "ロシア・ウクライナ、捕虜500人ずつ交換　戦争最大規模の第1段階"
    },
    "summary": {
-    "en": "Russia and Ukraine each released 500 prisoners of war on Dec 15 in Belarus, the first stage of a US- and UAE-mediated exchange that President Trump said will total 1,702 from each side. Both defence authorities confirmed the 500-for-500 first stage; the final total is to be announced after the second day, Dec 16.",
-    "ja": "ロシアとウクライナは12月15日、ベラルーシで捕虜を500人ずつ交換した。米国とUAEが仲介し、トランプ大統領によれば最終的には双方1,702人ずつとなる戦争最大規模の交換の第1段階で、双方の国防当局が500対500を確認した。最終総数は12月16日の第2段階後に発表される。"
+    "en": "Russia and Ukraine each returned 500 prisoners on day one of a planned exchange of 1,702 per side, 3,404 in total over Dec 15-16, described as the war's largest. Some reports put day one at 501. Those returned were aged 27-62, in the 78th exchange. A second wave was expected Dec 16.",
+    "ja": "ロシアとウクライナは、12月15〜16日に各1702人、計3404人を予定する交換の初日に各500人を返還した。戦争最大規模とされる。一部報道では初日501人。帰還者は27〜62歳で、78回目の交換。第2波は16日の見通し。"
    },
    "sources": [
-    "Reuters via The Print",
     "CNN",
-    "Anadolu Agency"
+    "Anadolu"
    ]
   },
   {
