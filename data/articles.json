@@ -1,6 +1,51 @@
 {
  "briefs": [
   {
+   "id": "ep-hungary-article7",
+   "region": "Europe",
+   "place": "European Union",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "European Parliament votes 293-178-166 to call on Council to end Article 7 rule-of-law procedure against Hungary; unanimity still required",
+    "ja": "欧州議会、ハンガリーへの第7条手続き終了を求める決議を293対178で採択　理事会の全会一致がなお必要"
+   },
+   "sources": [
+    "dpa via Bluewin",
+    "European Parliament vote record"
+   ]
+  },
+  {
+   "id": "peru-chinecas",
+   "region": "Americas",
+   "place": "Peru",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Peru advances Nuevo Chinecas irrigation agenda: $6.0bn projected investment, 121,000 ha in Áncash, over 160,000 direct jobs at full development",
+    "ja": "ペルー、ヌエボ・チネカス灌漑計画を前進　投資見込み60億ドル、アンカシュ州12万1,000ヘクタール、直接雇用16万人超の見通し"
+   },
+   "sources": [
+    "ProInversión via ValorFuturo",
+    "EFE via Swissinfo/Infobae"
+   ]
+  },
+  {
+   "id": "somalia-baidoa-probe",
+   "region": "Africa",
+   "place": "Somalia",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "56 Somali lawmakers seek UN/AU/EU/IGAD probe of Ethiopian troops in Baidoa; Mogadishu claims 5 al-Shabaab commanders lead offensive, Ethiopian officers dispute it",
+    "ja": "ソマリア議員56人、バイドアのエチオピア軍調査を国連・AU・EU・IGADに要請　政府はアルシャバブ幹部5人の関与を主張、エチオピア側は否定"
+   },
+   "sources": [
+    "Garowe Online",
+    "Kenyan Mirror"
+   ]
+  },
+  {
    "id": "netherlands-uwv-queue",
    "region": "Europe",
    "place": "Netherlands",
@@ -595,14 +640,14 @@
    "region": "Europe",
    "place": "Ukraine / EU",
    "date": "2026-12-15",
-   "tag": "REPORTED / ONGOING",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Hungary and France signal no veto on Ukraine's final two EU accession clusters; COELA decision due Dec 15 afternoon",
-    "ja": "ハンガリーとフランス、ウクライナのEU加盟最終2分野への拒否権行使なしを示唆　15日午後に決定予定"
+    "en": "COELA ends without consensus on opening Ukraine’s final two EU accession clusters; Hungary and Slovakia still hold reservations, next meetings Dec 17 and 18",
+    "ja": "COELA、ウクライナEU加盟の最後の2クラスター開始で合意に至らず　ハンガリーとスロバキアが留保維持、次回は12月17・18日"
    },
    "sources": [
-    "European Pravda",
-    "Kyiv Post"
+    "Suspilne",
+    "Ukrainska Pravda/European Pravda"
    ]
   },
   {
@@ -612,12 +657,12 @@
    "date": "2026-12-15",
    "tag": "REPORTED",
    "headline": {
-    "en": "German coalition delays income-tax and labour reforms; pension decision pushed to next year",
-    "ja": "ドイツ連立、所得税・労働改革を先送り　年金改革の決定は来年へ"
+    "en": "German Union says income-tax reform (€10bn gross relief, up to €600 a year per person from 2028) will almost certainly not be decided this year",
+    "ja": "ドイツ与党連合、所得税改革（総額100億ユーロ減税、2028年から1人年最大600ユーロ）は年内決定がほぼ不可能と表明"
    },
    "sources": [
-    "dpa-AFX",
-    "Reuters"
+    "Reuters",
+    "dpa"
    ]
   },
   {
@@ -703,17 +748,18 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Dutch Senate votes Dec 15 on 2027 tax package (13:35 CET) and Box 3 wealth-tax reform (19:30 CET); results pending",
-    "ja": "オランダ上院、15日に2027年税制法案（13時35分）とBox 3資産課税改革（19時30分）を採決　結果待ち"
+    "en": "Dutch Senate adopts 2027 tax package including about €1bn extra levy on the wealthy; separate Box 3 actual-return bills still to be voted from 19:30 CET Dec 15",
+    "ja": "オランダ上院、富裕層への約10億ユーロ追加課税を含む2027年税制法案を可決　Box 3実収益課税法案は12月15日19時30分（CET）から採決予定"
    },
    "id": "netherlands-box3",
    "place": "Netherlands",
    "region": "Europe",
    "sources": [
-    "Eerste Kamer (official agenda)",
-    "Salaris van Morgen"
+    "Eerste Kamer",
+    "Nederlands Dagblad",
+    "Accountancy Vanmorgen"
    ],
-   "tag": "ONGOING"
+   "tag": "OFFICIAL"
   },
   {
    "date": "2026-12-15",
@@ -839,9 +885,132 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 01:11 JST",
- "edition_date": "2026-12-15",
+ "edition": "2026-12-16 01:41 JST",
+ "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "tripp-accords-g20",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Six leaders sign TRIPP Accords at G20: US, Armenia, Azerbaijan, Türkiye, Kazakhstan and Uzbekistan back Caucasus–Central Asia corridor",
+    "ja": "G20で6首脳がTRIPP協定に署名　米・アルメニア・アゼルバイジャン・トルコ・カザフスタン・ウズベキスタンがコーカサス〜中央アジア回廊を支持"
+   },
+   "summary": {
+    "en": "The declaration was signed at Doral, Florida, on Dec 15. President Trump said Kazakhstan and Uzbekistan pledged over $350 million for rail and infrastructure supporting at least 11 million tonnes of freight a year. The Armenia–Azerbaijan peace treaty itself remains unsigned.",
+    "ja": "宣言は12月15日、フロリダ州ドラルで署名された。トランプ大統領は、カザフスタンとウズベキスタンが年1,100万トン以上の貨物を支える鉄道・インフラに3億5,000万ドル超を拠出すると述べた。アルメニアとアゼルバイジャンの平和条約自体は未署名のまま。"
+   },
+   "sources": [
+    "White House declaration",
+    "Anadolu Agency",
+    "The Times"
+   ]
+  },
+  {
+   "id": "eu-tesla-assisted-driving",
+   "region": "Europe",
+   "place": "European Union",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EU states approve Tesla Assisted Driving bloc-wide by qualified majority, extending Dutch authorisation from 12 countries to all 27",
+    "ja": "EU加盟国、テスラの運転支援を特定多数決でEU全域承認　オランダの認可を12カ国から27カ国へ拡大"
+   },
+   "summary": {
+    "en": "Rollout begins only after the Commission publishes the approval; no date was given. The system is offered at €99 a month and limited to HW4 and newer hardware. A qualified majority requires at least 15 of 27 states representing 65% of the EU population.",
+    "ja": "展開は欧州委員会が承認を公表した後に始まる。日程は示されていない。月額99ユーロで、対象はHW4以降のハードウェアに限られる。特定多数決には27カ国中15カ国以上、EU人口の65％以上が必要。"
+   },
+   "sources": [
+    "Reuters",
+    "Electrek"
+   ]
+  },
+  {
+   "id": "iraq-jurf-al-sakhar",
+   "region": "Middle East",
+   "place": "Iraq",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kataib Hezbollah refuses to leave Jurf al-Sakhar as Baghdad's Dec 15 deadline for full state control expires",
+    "ja": "カタイブ・ヒズボラ、ジュルフ・アッ＝サハルからの撤退を拒否　国家管理の12月15日期限が失効"
+   },
+   "summary": {
+    "en": "A Kataib Hezbollah source told AFP the group will not hand over Jurf al-Sakhar or leave. Prime Minister al-Zaidi has ordered its brigades restructured for integration into state forces; the factions’ arms deadline stands at 30 June 2027.",
+    "ja": "カタイブ・ヒズボラ関係者はAFPに、同地を引き渡さず撤退もしないと述べた。ザイディ首相は同組織の旅団を国家部隊へ統合するため再編を命じており、各派閥の武装解除期限は2027年6月30日。"
+   },
+   "sources": [
+    "AFP via Al Arabiya TV",
+    "AFP via Swissinfo",
+    "Sky News Arabia"
+   ]
+  },
+  {
+   "id": "sudan-drone-tolls-dec15",
+   "region": "Africa",
+   "place": "Sudan",
+   "field": "Conflict",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sudan Dec 15 tolls: drone strike near Ghubeish kills up to 12, Kas strike kills 10, Geissan landmine kills 16",
+    "ja": "スーダン12月15日の死者：グベイシュ近郊のドローン攻撃で最大12人、カスで10人、ゲイサンの地雷で16人"
+   },
+   "summary": {
+    "en": "A drone hit a civilian vehicle west of Ghubeish around 09:00; counts differ between 9 and 12 dead, including a child, with 2 women seriously injured. A strike on Kas killed 10 and wounded about 17; a landmine at Geissan killed 16 and wounded 4. Tolls await independent verification.",
+    "ja": "午前9時ごろグベイシュ西方で民間車両がドローン攻撃を受け、子ども1人を含む死者は9人から12人と数え方が分かれ、女性2人が重傷。カスへの攻撃で10人死亡・約17人負傷、ゲイサンの地雷で16人死亡・4人負傷。死者数の独立検証はこれから。"
+   },
+   "sources": [
+    "Radio Dabanga via Sudan Truth",
+    "CVMAS statement"
+   ]
+  },
+  {
+   "id": "honduras-landau-mcc",
+   "region": "Americas",
+   "place": "Honduras",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US Deputy Secretary Landau in Tegucigalpa as Honduras regains Millennium Challenge compact eligibility after 21 years",
+    "ja": "米副長官ランドーがテグシガルパ入り　ホンジュラス、21年ぶりにミレニアム・チャレンジ協定の対象国に復帰"
+   },
+   "summary": {
+    "en": "Christopher Landau meets President Nasry Asfura on Dec 15–16 on economy and security. Local reports mention about $250 million, but no official amount has been confirmed.",
+    "ja": "クリストファー・ランドー副長官は12月15〜16日にアスフラ大統領と経済・安全保障を協議する。現地報道は約2億5,000万ドルに触れるが、公式な金額は未確認。"
+   },
+   "sources": [
+    "EFE via Swissinfo/Infobae (State Dept statement)",
+    "El Heraldo",
+    "La Prensa (Honduras)"
+   ]
+  },
+  {
+   "id": "australia-woolworths-cyber",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Business",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Woolworths cyberattacks exposed about 14 million customer records; online shopping still halted, A$180m hit disclosed",
+    "ja": "ウールワースへのサイバー攻撃で顧客記録約1,400万件が流出　オンライン販売は停止続き、損失1億8,000万豪ドル"
+   },
+   "summary": {
+    "en": "Attacks on Dec 4 and 8 forced online shopping offline with no resumption timeline. Supplier Inghams withdrew its FY2027 outlook on Dec 15, citing a hit of up to AU$20 million. Woolworths New Zealand online is also down, with no NZ data exposed.",
+    "ja": "12月4日と8日の攻撃でオンライン販売が止まり、再開時期は示されていない。納入業者のインガムズは12月15日に2027年度見通しを撤回し、最大2,000万豪ドルの影響を示した。ニュージーランドのオンライン販売も停止中だが、同国のデータ流出はない。"
+   },
+   "sources": [
+    "AP via WAMC",
+    "Reuters"
+   ]
+  },
   {
    "id": "ukraine-russia-prisoner-swap",
    "region": "Europe",
@@ -1324,13 +1493,13 @@
     "ja": "エクアドル、ビジャビセンシオ氏殺害事件で首謀者とされる4人の裁判開始"
    },
    "summary": {
-    "en": "The trial opened in Quito on Dec 15 against 4 of 7 people called to trial as alleged intellectual authors, with hearings set for Dec 15-18, 88 prosecution witnesses and 66 experts. The other 3 cannot be tried in absentia. The judge rejected a recusal request filed Dec 14; the allegations are unproven.",
-    "ja": "キトで12月15日、首謀者とされる7人のうち4人に対する裁判が始まった。審理は15〜18日、検察側証人は88人、専門家は66人。残る3人は欠席裁判ができない。判事は14日提出の忌避申立てを却下した。嫌疑は未証明である。"
+    "en": "The hearing was installed at 09:06 in Quito on Dec 15. Four of seven alleged intellectual authors are on trial, appearing by video from El Encuentro prison; proceedings against the other three are suspended. The prosecution plans 88 witnesses and 66 experts over Dec 15–18, alleging Jordán devised the plan, Serrano enabled it through police influence, and ‘Pipo’ directed the operation for $1 million.",
+    "ja": "公判は12月15日午前9時6分にキトで開廷。知的首謀者とされる7人のうち4人がエル・エンクエントロ刑務所からビデオで出廷し、残り3人の手続きは停止中。検察は12月15〜18日に証人88人・専門家66人を予定し、ホルダンが計画を立案し、セラーノが警察への影響力で実行を可能にし、「ピポ」が100万ドルで作戦を指揮したと主張する。"
    },
    "sources": [
-    "El Universo",
-    "Vistazo",
-    "Primicias / EFE"
+    "El Comercio",
+    "Ecuavisa",
+    "EFE via Swissinfo"
    ]
   },
   {
