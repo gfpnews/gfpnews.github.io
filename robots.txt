@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://moka1121jp.github.io/global-front-page/sitemap.xml
+Sitemap: https://gfpnews.github.io/sitemap.xml

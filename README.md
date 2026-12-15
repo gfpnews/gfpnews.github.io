@@ -1,7 +1,7 @@
 # THE GLOBAL FRONT PAGE
 
 Trending stories from every country, in your language.
-Published at https://moka1121jp.github.io/global-front-page/
+Published at https://gfpnews.github.io/
 
 ## How it updates (every 30 minutes, no manual approval)
 
