@@ -1,6 +1,51 @@
 {
  "briefs": [
   {
+   "id": "japan-tama-wolf-escape",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Wolf escapes enclosure at Tama Zoological Park, recaptured after 85 minutes; no injuries",
+    "ja": "多摩動物公園でオオカミ脱走、約85分後に捕獲　けが人なし"
+   },
+   "sources": [
+    "Nikkei/Kyodo",
+    "Sankei"
+   ]
+  },
+  {
+   "id": "india-sim-arrests-bengal",
+   "region": "Asia",
+   "place": "India",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Three arrested in West Bengal over alleged SIM-card route to Pakistan-based operatives via Bangladesh",
+    "ja": "西ベンガルで3人逮捕　バングラデシュ経由のSIMカード密輸疑惑"
+   },
+   "sources": [
+    "Times of India",
+    "Times Now"
+   ]
+  },
+  {
+   "id": "south-africa-au-xenophobia",
+   "region": "Africa",
+   "place": "South Africa",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa says it sidestepped AU summit debate on xenophobia sought by Nigeria and Ghana",
+    "ja": "南アフリカ、AU首脳会議での外国人排斥問題の議題化を阻止したと表明"
+   },
+   "sources": [
+    "Daily Maverick",
+    "Benin Web TV (ECOWAS communiqué)"
+   ]
+  },
+  {
    "id": "germany-organ-donation-poll",
    "region": "Europe",
    "place": "Germany",
@@ -1387,9 +1432,112 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 06:11 JST",
+ "edition": "2026-12-16 06:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "korea-lee-sangmin-sentence",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Courts",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Korea Supreme Court finalises nine-year sentence in first martial-law insurrection conviction",
+    "ja": "韓国最高裁、戒厳めぐる内乱罪で初の確定判決　元行政安全部長官に懲役9年",
+    "ko": "대법원, 계엄 내란죄 첫 확정판결…이상민 전 장관 징역 9년"
+   },
+   "summary": {
+    "en": "The Supreme Court upheld a nine-year prison sentence for former Interior and Safety Minister Lee Sang-min over orders to cut power and water to media outlets during the 3 December 2024 martial-law declaration, reported on Dec 15. It is the first final insurrection conviction arising from that declaration, 741 days later; Lee had already served 501 days by the ruling.",
+    "ja": "韓国最高裁は、2024年12月3日の非常戒厳の際、報道機関への電気と水道の供給停止を指示したとして、李祥敏元行政安全部長官への懲役9年を確定した。15日に報じられた。戒厳宣言から741日後に下された内乱罪の初の確定判決で、李氏は判決時点で501日服役していた。"
+   },
+   "sources": [
+    "SBS",
+    "Dong-A Ilbo"
+   ]
+  },
+  {
+   "id": "france-lecornu-censure",
+   "region": "Europe",
+   "place": "France",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Lecornu government survives four censure motions; 2027 budget revenue parts adopted",
+    "ja": "フランス・ルコルニュ政権、内閣不信任案4件を退ける　2027年予算の歳入部分採択",
+    "fr": "Le gouvernement Lecornu survit à quatre motions de censure ; les recettes du budget 2027 adoptées"
+   },
+   "summary": {
+    "en": "On Dec 14 the National Assembly rejected four left-wing censure motions filed after Article 49.3 was used, none reaching the 288 votes needed (130 and 172 on social security, 125 and 166 on the state budget), so the revenue parts of the 2027 state and social-security budgets were adopted, reported Dec 15. Lecornu invoked 49.3 again on the spending parts, with four new censure motions set for a Wednesday vote; the deficit target is 5% of GDP in 2027, down from 5.4%.",
+    "ja": "フランス国民議会は14日、憲法49条3項の行使を受けて提出された左派の内閣不信任案4件をいずれも否決した。必要288票に対し社会保障で130票と172票、国家予算で125票と166票にとどまり、2027年国家予算と社会保障予算の歳入部分が採択された。15日に報じられた。ルコルニュ首相は歳出部分でも49条3項を再行使し、新たな不信任案4件が水曜の投票に付される。赤字目標は2027年にGDP比5%で、5.4%からの引き下げを目指す。"
+   },
+   "sources": [
+    "Xinhua via People Daily FR",
+    "Le Monde EN",
+    "franceinfo"
+   ]
+  },
+  {
+   "id": "taiwan-korea-submarine-probe",
+   "region": "Asia",
+   "place": "Taiwan / South Korea",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Taiwan declines comment on South Korean probe into alleged submarine equipment export",
+    "ja": "台湾、潜水艦装備の輸出疑惑をめぐる韓国捜査へのコメント回避"
+   },
+   "summary": {
+    "en": "Premier Cho Jung-tai and the Navy declined on Dec 15 to discuss reports that South Korean police are investigating suspected illegal exports of submarine torpedo launch tubes and related equipment to Taiwan. Taiwan News, citing the Korea Economic Daily, said the equipment was allegedly shipped in 2022-2023 and linked by investigators to the Narwhal submarine; the Navy said seven planned follow-on submarines remained on schedule.",
+    "ja": "卓榮泰行政院長と台湾海軍は15日、潜水艦用魚雷発射管などの装備が台湾へ違法輸出された疑いを韓国警察が調べているとの報道についてコメントを避けた。台湾ニュースは韓国経済日報を引用し、装備は2022〜23年に輸送され、潜水艦「海鯤」との関連が疑われていると伝えた。海軍は後続艦7隻の建造計画は予定通りだとした。"
+   },
+   "sources": [
+    "Focus Taiwan/CNA",
+    "Taiwan News (citing Korea Economic Daily)"
+   ]
+  },
+  {
+   "id": "bangladesh-ecnec-projects",
+   "region": "Asia",
+   "place": "Bangladesh",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bangladesh approves 21 development projects worth Tk53,525 crore",
+    "ja": "バングラデシュ、総額約5353億タカの開発事業21件を承認"
+   },
+   "summary": {
+    "en": "The Executive Committee of the National Economic Council, chaired by Prime Minister Tarique Rahman, approved 21 projects on Dec 15 (19 new, two revised) totalling Tk53,525 crore. The largest single item is Tk14,220 crore to convert the 131.2 km Laksam-Chattogram metre-gauge double line to dual gauge. Reports disagree on the financing split, which is not stated here.",
+    "ja": "タリク・ラーマン首相が議長を務める国家経済評議会執行委員会は15日、新規19件と改訂2件の計21事業、総額約5353億タカを承認した。最大事業は131.2キロのラクサム〜チャットグラム間複線の複軌化で、事業費は約1422億タカ。財源内訳は報道で食い違うため、ここでは示さない。"
+   },
+   "sources": [
+    "BSS",
+    "The Business Standard"
+   ]
+  },
+  {
+   "id": "nikkei-close-dec15",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Markets",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nikkei falls 485 points to 58,198 as AI and semiconductor shares slide",
+    "ja": "日経平均485円安の5万8198円　AI・半導体株が下落"
+   },
+   "summary": {
+    "en": "The Nikkei Stock Average closed down 485.35 points (0.83%) at 58,198.21 on Dec 15, and TOPIX fell 29.52 points to 3,785.84, with AI and semiconductor-related shares sold after weakness in US technology stocks and concern over AI regulation discussed at the G20.",
+    "ja": "15日の日経平均株価は485円35銭（0.83%）安の5万8198円21銭で取引を終えた。TOPIXは29.52ポイント安の3785.84。米国ハイテク株安やG20で議論されたAI規制への懸念から、AI・半導体関連株に売りが出た。"
+   },
+   "sources": [
+    "Nikkei",
+    "Jiji via Yahoo Finance"
+   ]
+  },
   {
    "id": "chile-rate-hike-475",
    "region": "Americas",
@@ -3307,18 +3455,18 @@
    "date": "2026-12-15",
    "tag": "REPORTED / ONGOING",
    "headline": {
-    "en": "Explosion at festival in Colombia's Inzá wounds at least 52, 10 critically; no deaths confirmed",
-    "ja": "コロンビア・インサの祭りで爆発、少なくとも52人負傷・10人重体　死者は未確認",
-    "es": "Explosión en fiestas de Inzá, Colombia: al menos 52 heridos, 10 críticos; sin muertes confirmadas"
+    "en": "Drone explosive at festival in Colombia's Inza injures 63, 10 critically; no deaths confirmed",
+    "ja": "コロンビア・インサの祭りでドローン爆発、63人負傷・10人重体　死者は未確認",
+    "es": "Explosivo lanzado desde un dron hiere a 63 personas en festival de Inza, Cauca; 10 en estado critico"
    },
    "summary": {
-    "en": "A device exploded in the early hours of Dec 15 in the central plaza of Inzá, Cauca, during the closing of the 62nd Feria Agrocultural y Deportiva. Mayor Delio Trujillo reported about 52 civilian wounded, 10 of them critical, with 8 transferred to hospitals in Popayán and La Plata. No deaths have been confirmed; a police-source claim of deaths is unverified. The cause is unconfirmed, with drone-dropped explosive and motorcycle bomb both hypothesised. It came about a day after the Padilla massacre in the same department.",
-    "ja": "12月15日未明、カウカ県インサの中央広場で第62回農業・スポーツ祭りの閉会行事中に爆発物が爆発した。デリオ・トルヒージョ町長によると民間人約52人が負傷し、うち10人が重体、8人がポパヤンとラプラタの病院へ搬送された。死者は確認されておらず、警察筋の死者情報は未検証である。原因は未確認で、ドローン投下とバイク爆弾の両説がある。同県パディーヤの虐殺から約1日後の出来事である。"
+    "en": "An explosive launched from a drone, reportedly aimed at the police station, detonated near Inza's main plaza in the early hours of Dec 15 during the closing concert of the 62nd Agro-Cultural and Sports Fair. The local hospital manager confirmed 63 injured, 10 of them critical and transferred to Popayan and La Plata; no deaths were confirmed in hospital-based reports, though police sources said possible deaths were still being verified. Earlier counts ranged from 52 to 69. It followed the Dec 13 night massacre in Padilla, Cauca, whose toll was later reported at 14.",
+    "ja": "警察署を狙ったとみられるドローン発射の爆発物が15日未明、インサ中心広場で開かれていた第62回農文化・スポーツ祭の閉会コンサート付近で爆発した。地元病院責任者は負傷者63人、うち重体10人をポパヤンとラプラタへ搬送したと確認した。病院情報では死者は未確認で、警察筋は死者の有無を検証中としている。当初の負傷者数は52〜69人と幅があった。同じカウカ県パディージャで13日夜に起きた虐殺（死者14人と後に報道）の直後だった。"
    },
    "sources": [
-    "EFE via Infobae",
-    "La FM",
-    "Semana"
+    "El Espectador",
+    "TC Television / Digame",
+    "EFE via Infobae"
    ]
   },
   {
