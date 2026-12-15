@@ -1,6 +1,51 @@
 {
  "briefs": [
   {
+   "id": "oman-dhow-attack",
+   "region": "Middle East",
+   "place": "Oman / UAE–India",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "UAE dhow attacked near Khasab: 2 Indian crew missing, 3 injured, attacker unestablished",
+    "ja": "ハサブ沖でUAEのダウ船が攻撃　インド人乗組員2人不明、3人負傷、攻撃者は不明"
+   },
+   "sources": [
+    "Xinhua / India MEA",
+    "Telegraph India / PTI"
+   ]
+  },
+  {
+   "id": "mexico-ipn-director",
+   "region": "Americas",
+   "place": "Mexico",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Guadalupe Silva Oliver named IPN director 2026-2029, 15,000+ places",
+    "ja": "グアダルーペ・シルバ・オリベル氏、IPN学長に　2026〜2029年、1万5,000席超"
+   },
+   "sources": [
+    "La Jornada",
+    "24 Horas"
+   ]
+  },
+  {
+   "id": "brazil-supersalaries",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil supersalaries bill held; Fachin calls for dialogue, ceiling R$46,366.19",
+    "ja": "ブラジルの高額給与法案は保留　ファシン長官が対話呼びかけ、上限4万6,366.19レアル"
+   },
+   "sources": [
+    "Times Brasil / CNBC",
+    "Acessa"
+   ]
+  },
+  {
    "id": "ep-hungary-article7",
    "region": "Europe",
    "place": "European Union",
@@ -657,12 +702,12 @@
    "date": "2026-12-15",
    "tag": "REPORTED",
    "headline": {
-    "en": "German Union says income-tax reform (€10bn gross relief, up to €600 a year per person from 2028) will almost certainly not be decided this year",
-    "ja": "ドイツ与党連合、所得税改革（総額100億ユーロ減税、2028年から1人年最大600ユーロ）は年内決定がほぼ不可能と表明"
+    "en": "German coalition fails to agree income-tax relief passage this week; Jan 1, 2027 relief uncertain",
+    "ja": "ドイツ連立、所得税減税の今週中の成立で合意できず　2027年1月1日実施は不透明"
    },
    "sources": [
-    "Reuters",
-    "dpa"
+    "dpa / 1&1",
+    "PopPress"
    ]
   },
   {
@@ -885,9 +930,110 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 01:41 JST",
+ "edition": "2026-12-16 02:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "brazil-banco-master-pf",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Justice",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil federal police raid in Banco Master case: 11 search warrants, ex-DF governor among 10 investigated",
+    "ja": "ブラジル連邦警察、バンコ・マスター事件で捜索　令状11件、元DF知事ら10人を捜査"
+   },
+   "summary": {
+    "en": "Phase 12 of Operation Compliance Zero executed 11 Supreme Court search warrants; 10 people are investigated including former Federal District governor Ibaneis Rocha, with passports surrendered within 24 hours and travel and contact bans. The case involves R$17bn from BRB to Master and R$12.2bn in suspect credits; no formal charge has been brought against Ibaneis.",
+    "ja": "「コンプライアンス・ゼロ」作戦第12段階で最高裁の捜索令状11件が執行され、元連邦区知事イバネイス・ロシャ氏ら10人が捜査対象となった。24時間以内のパスポート提出、渡航・接触禁止が課された。BRBからマスターへの170億レアル、疑わしい与信122億レアルが問題で、イバネイス氏への正式起訴はまだない。"
+   },
+   "sources": [
+    "Reuters",
+    "UOL"
+   ]
+  },
+  {
+   "id": "us-health-extenders-house",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Health",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US House passes health extenders bill 358-6, Senate vote unscheduled",
+    "ja": "米下院、医療延長法案を358対6で可決　上院採決は未定"
+   },
+   "summary": {
+    "en": "The Health Care Extenders and Improvement Act passed the House on the evening of Dec 14, extending Medicare physician and rural provisions to Dec 31, 2027, with $4.6bn for community health centers in FY2027 and a ban on Medicaid PBM spread pricing. A Senate vote is not scheduled.",
+    "ja": "医療延長・改善法案が12月14日夜に下院を通過した。メディケアの医師・地方向け措置を2027年12月31日まで延長し、2027年度の地域保健センターに46億ドル、メディケイドのPBMスプレッド価格の禁止を含む。上院採決の日程は決まっていない。"
+   },
+   "sources": [
+    "Becker's",
+    "The Hill",
+    "HealthcareQuant"
+   ]
+  },
+  {
+   "id": "pope-peace-message-2027",
+   "region": "Europe",
+   "place": "Vatican / Italy",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Pope Leo XIV calls for ban on lethal autonomous weapons in World Day of Peace message",
+    "ja": "レオ14世、世界平和の日メッセージで自律型殺傷兵器の禁止を訴え"
+   },
+   "summary": {
+    "en": "In his message for the 60th World Day of Peace on Jan 1, 2027, Pope Leo XIV called for a ban on lethal autonomous weapons, binding and verifiable rules for AI, no nuclear weapons in orbit, and joining the nuclear ban treaty.",
+    "ja": "2027年1月1日の第60回世界平和の日に向けたメッセージで、レオ14世は自律型殺傷兵器の禁止、拘束力と検証可能性のあるAI規則、軌道上への核兵器配備の禁止、核兵器禁止条約への参加を訴えた。"
+   },
+   "sources": [
+    "Vatican News",
+    "Le Figaro / AP"
+   ]
+  },
+  {
+   "id": "paris-budget-2027",
+   "region": "Europe",
+   "place": "France",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Paris mayor presents first budget: €11.5bn, housing €700m, vote outcome unconfirmed",
+    "ja": "パリ市長、初の予算案を提示　115億ユーロ、住宅7億ユーロ、採決結果は未確認"
+   },
+   "summary": {
+    "en": "Mayor Gregoire presented a €11.5bn Paris budget with €1.85bn of 2027 investment (up over 14%), €700m for housing and €78.4m for shelters. It excludes a possible state levy of about €340m; the vote outcome is unconfirmed and adoption is not stated.",
+    "ja": "グレゴワール市長は115億ユーロのパリ予算案を提示した。2027年の投資は18億5,000万ユーロ（14％超増）、住宅に7億ユーロ、シェルターに7,840万ユーロ。約3億4,000万ユーロの国による徴収の可能性は含まず、採決結果は未確認で、成立したとは言えない。"
+   },
+   "sources": [
+    "AFP / ActuNova",
+    "20 Minutes"
+   ]
+  },
+  {
+   "id": "thailand-tourist-fee",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand cabinet sets flat 450-baht foreign tourist fee, extends Japan business visa-free entry",
+    "ja": "タイ閣議、外国人観光客に一律450バーツの料金　日本人ビジネスビザ免除も延長"
+   },
+   "summary": {
+    "en": "The cabinet approved a flat 450-baht fee for foreign tourists across all channels, with 30-day multi-entry and insurance included, expected to raise about 14.9bn baht a year. Rooftop solar support rises to 75,000 baht and visa-free entry for Japanese business visitors is extended one year.",
+    "ja": "閣議は全経路共通で外国人観光客に一律450バーツを課すことを決めた。30日間のマルチエントリーと保険を含み、年約149億バーツの収入が見込まれる。屋上太陽光支援は7万5,000バーツまで引き上げ、日本人ビジネス客のビザ免除は1年延長された。"
+   },
+   "sources": [
+    "TNN",
+    "TrueID"
+   ]
+  },
   {
    "id": "tripp-accords-g20",
    "region": "Americas",
