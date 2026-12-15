@@ -1,1 +1,988 @@
-{"briefs":[{"date":"2026-12-14","headline":{"en":"Khartoum drone attack kills one woman; Sudan claims launch from Ethiopia, Ethiopia denies support","ja":"ハルツームへのドローン攻撃で女性1人死亡　スーダンはエチオピアからの発射と主張、エチオピアは支援を否定"},"id":"sudan-drone","place":"Sudan / Ethiopia","region":"Africa","sources":["Al Jazeera","The National","Arab News"],"tag":"CLAIM"},{"date":"2026-12-14","headline":{"en":"Ukraine–US agree holiday ceasefire parameters; military details and dates not settled","ja":"ウクライナと米国、年末年始停戦の政治条件で合意　軍事条件と日程は未確定"},"id":"ukraine-ceasefire","place":"Ukraine / Russia / US","region":"Europe","sources":["Suspilne","NV","Ukrainska Pravda"],"tag":"OFFICIAL / ONGOING"},{"date":"2026-12-15","headline":{"en":"Dutch Senate votes on Box 3 wealth-tax reform; result due Dec 16 morning JST","ja":"オランダ上院、ボックス3資産課税改革を採決　結果は日本時間12月16日朝"},"id":"netherlands-box3","place":"Netherlands","region":"Europe","sources":["Particle News","Devector","Headliner"],"tag":"ONGOING"},{"date":"2026-12-15","headline":{"en":"Spain's 2027 pension rise (+3.5%) still awaiting cabinet approval announcement","ja":"スペイン2027年年金引き上げ（+3.5%）、閣議承認の発表待ち"},"id":"spain-pension","place":"Spain","region":"Europe","sources":["Cadena SER","Infobae España","El País"],"tag":"ONGOING"},{"date":"2026-12-15","headline":{"en":"India Chinakuri mine rescue continues; trapped count disputed at 48–57, deaths 1–2","ja":"インド・チナクリ炭鉱の救助続く　閉じ込め人数は48〜57人と食い違い、死者1〜2人"},"id":"india-mine","place":"India","region":"Asia","sources":["The Hindu","Channel NewsAsia"],"tag":"ONGOING"},{"date":"2026-12-14","headline":{"en":"Gansu earthquake (Dec 14) toll update: 62 dead, 147–148 injured, 6,300+ homes damaged","ja":"甘粛地震（12月14日）被害更新　死者62人、負傷147〜148人、住宅6,300棟超損壊"},"id":"gansu-quake","place":"China","region":"Asia","sources":["Inbox update 2026-12-15 17:41 JST run"],"tag":"REPORTED"},{"date":"2026-12-14","headline":{"en":"Morocco appoints first ambassador to Israel, liaison office upgraded to embassy","ja":"モロッコ、イスラエルへ初の大使を任命　連絡事務所を大使館に格上げ"},"id":"morocco-ambassador","place":"Morocco / Israel","region":"Africa","sources":["Anadolu Agency","Israel Hayom"],"tag":"OFFICIAL"},{"date":"2026-12-15","headline":{"en":"Metro Manila police on full alert ahead of VP Duterte impeachment verdict Dec 17","ja":"マニラ首都圏警察、17日のドゥテルテ副大統領弾劾判決を前に全面警戒"},"id":"philippines-alert","place":"Philippines","region":"Asia","sources":["GMA Network","Philippine Star","Inquirer"],"tag":"OFFICIAL"},{"date":"2026-12-15","headline":{"en":"Bangkok rail fare scheme registration opens: 17–45 baht a ride across 8 lines","ja":"バンコク鉄道運賃制度の登録開始　8路線で1回17〜45バーツ"},"id":"thailand-fares","place":"Thailand","region":"Asia","sources":["Thai PBS","Thairath","PRD Thailand"],"tag":"OFFICIAL"},{"date":"2026-12-14","headline":{"en":"Sri Lanka passes 2027 budget 160–61","ja":"スリランカ、2027年予算を160対61で可決"},"id":"sri-lanka-budget","place":"Sri Lanka","region":"Asia","sources":["The Island","Morning Telegraph"],"tag":"CONFIRMED"},{"date":"2026-12-14","headline":{"en":"Mexico extends 4,275,605 voter credentials expiring Dec 31 to June 2027 election day","ja":"メキシコ、12月31日期限の有権者証427万5,605件を2027年6月の選挙日まで延長"},"id":"mexico-ine","place":"Mexico","region":"Americas","sources":["Expansión Política","La Jornada","El Economista"],"tag":"OFFICIAL"},{"date":"2026-12-15","headline":{"en":"Australia State of the Climate 2026: land +1.59°C since 1910, sea surface +1.08°C since 1900","ja":"豪2026年気候報告　陸地は1910年以降+1.59度、海面は1900年以降+1.08度"},"id":"australia-climate","place":"Australia","region":"Oceania","sources":["CSIRO / Bureau of Meteorology via AAP"],"tag":"OFFICIAL"},{"date":"2026-12-15","headline":{"en":"South Korea cabinet approves ₩201.5tn Future Response Fund for 2027","ja":"韓国閣議、2027年未来対応基金201兆5,000億ウォンを承認"},"id":"korea-fund","place":"South Korea","region":"Asia","sources":["Yonhap","Digital Times"],"tag":"OFFICIAL"},{"date":"2026-12-15","headline":{"en":"Japan government proposes examining nuclear-powered submarines; coalition not yet agreed","ja":"日本政府、原子力潜水艦の検討を提示　与党合意は未了"},"id":"japan-subs","place":"Japan","region":"Asia","sources":["47NEWS","KFB","Yamagata Shimbun"],"tag":"REPORTED"},{"date":"2026-12-15","headline":{"en":"Ex-Nigerian petroleum minister Sylva listed at London court; extradition sought, charges undisclosed","ja":"ナイジェリア元石油相シルバ氏、ロンドンの裁判所に出廷予定　引き渡し要請、罪状は未公表"},"id":"sylva-court","place":"Nigeria / UK","region":"Africa","sources":["Punch","Vanguard","BusinessDay"],"tag":"REPORTED"},{"date":"2026-12-14","headline":{"en":"ECOWAS extends dialogue with Sahel states; mediation mandate to June 2027","ja":"ECOWAS、サヘル諸国との対話を延長　仲介委任は2027年6月まで"},"id":"ecowas-sahel","place":"West Africa","region":"Africa","sources":["Le360 Afrique","Ndarinfo","Vent d'Afrique"],"tag":"REPORTED"}],"edition":"2026-12-15 18:11 JST","edition_date":"2026-12-15","stories":[{"date":"2026-12-15","field":"Security","headline":{"en":"North Korea names Japan an 'important target' as Kim inspects nuclear base","ja":"北朝鮮、金正恩氏が核基地を視察し日本を「重要な標的」と名指し"},"id":"nk-japan","place":"North Korea / Japan","region":"Asia","sources":["Reuters","Channel NewsAsia"],"summary":{"en":"Kim Jong Un inspected a nuclear weapons base on Dec 14 and said nuclear build-up targets will be revised, with extra measures due at the year-end party meeting. Pyongyang named Japan an 'important target' after the Dec 11 deployment of Type-25 missiles in Hokkaido. IAEA chief Grossi estimates warheads approaching 100; Pyongyang denies a seventh test is planned.","ja":"金正恩氏は12月14日に核兵器基地を視察し、核戦力増強の目標見直しと年末の党会議での追加措置を表明。12月11日の北海道への25式ミサイル配備を受け、日本を「重要な標的」と名指しした。IAEAグロッシ事務局長は弾頭数が100発に近づくと推定、北朝鮮は7回目の核実験計画を否定している。"},"tag":"OFFICIAL / CLAIM"},{"date":"2026-12-14","field":"Energy","headline":{"en":"Qatari LNG carrier hit by unidentified object in Strait of Hormuz","ja":"カタールのLNG船がホルムズ海峡で正体不明の物体に被弾"},"id":"qatar-lng","place":"Qatar / Strait of Hormuz","region":"Middle East","sources":["Nakilat","UKMTO via Arab News","QNA"],"summary":{"en":"The Q-Flex LNG carrier Al Kharsaah was damaged by an unidentified object in the Strait of Hormuz. No crew were injured; pollution impact is under investigation and the attacker has not been identified.","ja":"Q-Flex型LNG船アル・カルサー号がホルムズ海峡で正体不明の物体に当たり損傷。乗員にけがはなく、汚染影響は調査中、攻撃主体は未特定。"},"tag":"CONFIRMED"},{"date":"2026-12-14","field":"Politics","headline":{"en":"EU agrees 22nd Russia sanctions package: 160+ listings, 74 more shadow-fleet ships","ja":"EU、第22次対ロシア制裁で合意　160超の指定と影の船団74隻追加"},"id":"eu-sanctions","place":"European Union / Russia","region":"Europe","sources":["Infobae / EFE","People's Daily French","Newsis"],"summary":{"en":"EU governments reached political agreement on a 22nd sanctions package: over 160 persons and entities, 74 more shadow-fleet vessels (735 total), visa bans on Russian combatants, and economic sanctions extended from six months to three years. Formal adoption is expected around Dec 17; a Danish-led tourist entry ban did not pass.","ja":"EU各国は第22次制裁で政治合意。160超の個人・団体、影の船団74隻追加（計735隻）、ロシア戦闘員への査証禁止、経済制裁の延長期間を6か月から3年に。正式採択は12月17日頃の見通しで、デンマーク主導の観光客入域禁止は通らなかった。"},"tag":"CONFIRMED"},{"date":"2026-12-14","field":"Trade","headline":{"en":"India–US interim trade deal substantially concluded; 17% tariff expected, not yet in force","ja":"インド・米国の暫定貿易合意が実質妥結　関税17%見通し、未発効"},"id":"india-us-trade","place":"India / United States","region":"Asia","sources":["Reuters","New Indian Express","Moneycontrol"],"summary":{"en":"India and the US substantially concluded an interim trade deal at the Miami G20. Eligible Indian goods are expected to face a 17% US tariff plus 2–5% MFN, with over 1,850 categories (about $16bn) exempt from additional tariffs. The final text and legal procedures will take 2–3 months; the deal is not yet in force.","ja":"インドと米国はマイアミG20で暫定貿易合意を実質妥結。対象インド製品への米国関税は17%＋最恵国税率2〜5%の見通し、1,850超の品目（約160億ドル）は追加関税の対象外。最終文書と法手続きに2〜3か月かかり、まだ発効していない。"},"tag":"OFFICIAL / ONGOING"},{"date":"2026-12-13","field":"Science & Tech","headline":{"en":"Researcher claims to have 'completely solved' JEPA — no paper or code published yet","ja":"「JEPAを完全に解決した」と研究者が主張　論文・コードは未公開"},"id":"jepa-claim","place":"China / World","region":"Asia","sources":["X post by @DavidSunok47","X explainer by @studio_yebisu","jepasolved.com tracker"],"summary":{"en":"Junhan Sun, a first-year PhD student at Zhejiang University, posted on Dec 13 that he has 'completely solved' JEPA, the world-model approach that predicts abstract representations rather than pixels, drawing over 6.6 million impressions and an 'eyes' reaction from Yann LeCun. His earlier SADL and INTACT work is public, but as of Dec 15 no paper, code, weights or independent reproduction for the new claim has been published. This is a claim, not an established result.","ja":"浙江大学博士1年のJunhan Sun氏が12月13日、ピクセルでなく抽象表現を予測する世界モデル路線JEPAを「完全に解決した」と投稿し、660万超のインプレッションとヤン・ルカン氏の「👀」反応を集めた。既存研究SADL・INTACTは公開済みだが、新主張に対応する論文・コード・重み・独立再現は12月15日時点で未公開。これは主張であり、確定した成果ではない。"},"tag":"CLAIM / ONGOING"},{"date":"2026-12-14","field":"Politics","headline":{"en":"Senegal's 2027 budget put into force by presidential decree","ja":"セネガル、2027年予算を大統領令で施行"},"id":"senegal-budget","place":"Senegal","region":"Africa","sources":["Dakar Presse","La Nouvelle Tribune","Le Rédacteur Économique"],"summary":{"en":"President Faye put the 2027 finance law into force by Decree 2026-2809 after the Assembly rejected part 1 on Nov 18 and the 60-day constitutional deadline expired. Spending is 7,005.6bn FCFA against revenue of 5,653.9bn, a deficit of 1,351.7bn FCFA or 4.7% of GDP. A $2.2bn IMF programme awaits board approval around Dec 22.","ja":"ファイ大統領は、国民議会が11月18日に第1部を否決し憲法上の60日期限が過ぎたため、政令2026-2809号で2027年財政法を施行。歳出7兆56億FCFA、歳入5兆6,539億FCFA、赤字1兆3,517億FCFA（GDP比4.7%）。22億ドルのIMF融資は12月22日頃の理事会承認待ち。"},"tag":"OFFICIAL"},{"date":"2026-12-15","field":"Society","headline":{"en":"Over 3 million people in poverty in Israel for the first time, report says","ja":"イスラエルの貧困人口が初の300万人超と報告書"},"id":"israel-poverty","place":"Israel","region":"Middle East","sources":["Channel 13 Israel","Calcalist","Walla"],"summary":{"en":"The Latet organisation's 24th Alternative Poverty Report counts 3,020,593 people in poverty (29.7%), including 1,121,341 children (35.2%). Severe food insecurity among children reached 681,397 (21.4%), up 53% in a year. The method differs from the official National Insurance poverty line.","ja":"ラテット団体の第24回代替貧困報告書は貧困人口を3,020,593人（29.7%）、うち子ども1,121,341人（35.2%）と算定。子どもの深刻な食料不安は681,397人（21.4%）で前年比53%増。算定方法は国民保険庁の公式貧困線とは異なる。"},"tag":"REPORTED"},{"date":"2026-12-14","field":"Crime & Courts","headline":{"en":"'Luffy' robbery ringleader sentenced to death in Tokyo","ja":"「ルフィ」強盗事件の首謀者に東京地裁が死刑判決"},"id":"japan-luffy","place":"Japan","region":"Asia","sources":["Tokyo Shimbun","Nikkei"],"summary":{"en":"The Tokyo District Court sentenced Yuki Watanabe (42), who directed robberies from the Philippines under the name 'Luffy', to death over 7 robberies and 12 frauds totalling about ¥103m, including the death of a 90-year-old woman in Komae. It is reported as the first lay-judge death sentence for robbery-homicide without intent to kill.","ja":"フィリピンから「ルフィ」を名乗り強盗を指示した渡辺優樹被告（42）に東京地裁が死刑判決。強盗7件・詐欺12件、被害約1億300万円、狛江市の90歳女性死亡事件を含む。殺意なき強盗致死での裁判員裁判初の死刑と報じられている。"},"tag":"CONFIRMED"},{"date":"2026-12-14","field":"Economy","headline":{"en":"Japan cuts food consumption tax from 8% to 1% from April 2027","ja":"日本、食品消費税を8%から1%へ　2027年4月から2年間"},"id":"japan-food-tax","place":"Japan","region":"Asia","sources":["Nikkei","Sankei","Jiji"],"summary":{"en":"The Upper House passed the food consumption-tax cut 126–117 on Dec 14: 8% to 1% from April 2027 for two years, the first rate cut since the tax was introduced in 1989, and the first plenary reversal of a committee rejection in 47 years.","ja":"参議院は12月14日、食品消費税の8%から1%への引き下げを126対117で可決。2027年4月から2年間で、1989年の導入以来初の税率引き下げ、委員会否決の本会議逆転は47年ぶり。"},"tag":"CONFIRMED"},{"date":"2026-12-14","field":"Politics","headline":{"en":"Venezuela pardons over 1,000 people; more than 100 released the same night","ja":"ベネズエラ、1,000人超に恩赦　同夜100人超釈放"},"id":"venezuela-pardon","place":"Venezuela","region":"Americas","sources":["Infobae / EFE","El Tribuno"],"summary":{"en":"A presidential pardon covers over 1,000 people, about 1,200 including 200 additional measures. Foro Penal reported more than 100 released the same night, about 50 from El Rodeo prison; the name list has not been published.","ja":"大統領恩赦の対象は1,000人超、追加措置200人を含め約1,200人。フォロ・ペナルによると同夜100人超が釈放され、うち約50人はエル・ロデオ刑務所から。名簿は未公表。"},"tag":"OFFICIAL / REPORTED"},{"date":"2026-12-14","field":"Politics","headline":{"en":"Colombia breaks diplomatic relations with Cuba and Nicaragua","ja":"コロンビア、キューバとニカラグアと国交断絶"},"id":"colombia-break","place":"Colombia / Cuba / Nicaragua","region":"Americas","sources":["CNN en Español","El Heraldo"],"summary":{"en":"Colombia broke diplomatic relations with Cuba and Nicaragua on Dec 14 evening, giving diplomats 24 hours to leave. The Havana and Managua embassies were already closed; no Cuban or Nicaraguan reaction had been reported.","ja":"コロンビアは12月14日夜、キューバとニカラグアとの国交を断絶し、外交官に24時間以内の退去を通告。ハバナとマナグアの大使館は既に閉鎖されており、両国の反応は未報道。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Politics","headline":{"en":"Ghana parliament passes revised anti-LGBTQ bill again; presidential assent still required","ja":"ガーナ議会、修正反LGBTQ法案を再可決　大統領裁可がなお必要"},"id":"ghana-bill","place":"Ghana","region":"Africa","sources":["Graphic Online","3News","Starr FM"],"summary":{"en":"Ghana's parliament passed the revised Human Sexual Rights and Family Values Bill 2025 at third reading by voice vote. Penalties include 250–750 penalty units and/or 2–3 years, and 3–5 years for forming or organising a group, with exemptions for lawyers, journalists and medical staff. It now goes to President Mahama; assent is required for it to become law.","ja":"ガーナ議会は修正版「人間の性的権利と家族の価値法案2025」を第三読会で声決により可決。罰則は250〜750罰金単位および／または2〜3年の拘禁、団体結成・運営は3〜5年、弁護士・記者・医療者は免除。マハマ大統領の裁可がなければ法律にならない。"},"tag":"CONFIRMED"},{"date":"2026-12-14","field":"Security","headline":{"en":"ACLED counts 15,400+ conflict deaths in Nigeria in a year, about 42 a day","ja":"ACLED、ナイジェリアの紛争死者を年間15,400人超と推計　1日約42人"},"id":"nigeria-acled","place":"Nigeria","region":"Africa","sources":["ICIR Nigeria","Punch","SCMP"],"summary":{"en":"ACLED's 2026 Conflict Index, released Dec 14, estimates over 15,400 conflict deaths in Nigeria from Dec 2025 to Nov 2026, about 42 a day, across 7,637 violent incidents (up 10.6% year on year). About 45% of the population lives within 5km of a violent event. There is no official toll; the government had not responded at filing.","ja":"12月14日公表のACLED紛争指数2026は、2025年12月〜2026年11月のナイジェリア紛争死者を15,400人超（1日約42人）、暴力事件7,637件（前年比10.6%増）と推計。人口の約45%が暴力事件の5km圏内に住む。公式集計はなく、政府の反応は報道時点でなかった。"},"tag":"REPORTED"},{"date":"2026-12-14","field":"Economy","headline":{"en":"Kenya places ABC Bank under 12-month receivership","ja":"ケニア、ABC銀行を12か月の管財管理下に"},"id":"kenya-bank","place":"Kenya","region":"Africa","sources":["KBC","Kenyans.co.ke","The Star","Capital FM"],"summary":{"en":"The Central Bank of Kenya placed ABC Bank under 12-month receivership with the KDIC as receiver and a deposit cap of KSh500,000. Liquidity had fallen to 5.55% against a 20% minimum; deposits total KSh38.14bn. It is the first such receivership since Chase Bank in April 2016.","ja":"ケニア中央銀行はABC銀行を12か月間、預金保険公社KDICを管財人とする管理下に置き、預金払戻上限を50万シリングとした。流動性比率は最低20%に対し5.55%まで低下、預金総額381億4,000万シリング。2016年4月のチェース銀行以来の措置。"},"tag":"OFFICIAL"},{"date":"2026-12-15","field":"Economy","headline":{"en":"Australia's central bank sells gold for the first time since 1997","ja":"豪中銀、1997年以来初の金売却"},"id":"australia-gold","place":"Australia","region":"Oceania","sources":["RBA speech 2026-12-15","Reuters"],"summary":{"en":"The Reserve Bank of Australia sold about 36 tonnes of gold from the 80 tonnes held since 1997, at an average US$4,140 an ounce for A$7.2bn in proceeds, and set a new benchmark of 10% unhedged reserves.","ja":"オーストラリア準備銀行は1997年以来保有する80トンのうち約36トンを売却。平均価格は1オンス4,140米ドル、売却益72億豪ドル。ヘッジなし準備の新基準を10%に設定した。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Politics","headline":{"en":"France's National Assembly rejects both budget censure motions","ja":"フランス国民議会、予算を巡る2件の不信任案を否決"},"id":"france-censure","place":"France","region":"Europe","sources":["Le Monde","Boursorama"],"summary":{"en":"The National Assembly rejected two censure motions on the revenue part of the 2027 budget by 125 and 166 votes against the 288 needed, with the RN abstaining. PM Lecornu plans seven uses of Article 49.3; the deficit target is 5.0% of GDP in 2027.","ja":"国民議会は2027年予算歳入部分への不信任案2件を、必要288票に対し125票と166票で否決。国民連合は棄権した。ルコルニュ首相は憲法49条3項を7回使う方針で、2027年の財政赤字目標はGDP比5.0%。"},"tag":"CONFIRMED"},{"date":"2026-12-15","field":"Economy","headline":{"en":"Spain's November inflation confirmed at 4.0%, down from October's 4.9%","ja":"スペイン11月物価、4.0%で確定　10月の4.9%から低下"},"id":"spain-cpi","place":"Spain","region":"Europe","sources":["INE","FXStreet ES"],"summary":{"en":"Spain's statistics institute confirmed November CPI at +4.0% year on year, revised down from the 4.1% flash estimate, with core inflation at 2.6% and fuel prices the main driver — the lowest reading since July.","ja":"スペイン統計局は11月消費者物価を前年比+4.0%と確定。速報4.1%から下方修正、コアは2.6%、燃料価格が主因で7月以来の低水準。"},"tag":"OFFICIAL"},{"date":"2026-12-15","field":"Society","headline":{"en":"Peru starts El Niño support payments to 55,860 small-scale fishers","ja":"ペルー、小規模漁業者55,860人にエルニーニョ支援金の支給開始"},"id":"peru-fishers","place":"Peru","region":"Americas","sources":["Andina","Infobae Perú","La República"],"summary":{"en":"Peru began El Niño support payments to 55,860 small-scale fishers: S/1,500 in two instalments of S/750 on Dec 15 and Feb 15, 2027, with a claim deadline of Mar 31, 2027.","ja":"ペルーは小規模漁業者55,860人へのエルニーニョ支援金支給を開始。総額1,500ソルを750ソルずつ12月15日と2027年2月15日に分け、申請期限は2027年3月31日。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Economy","headline":{"en":"Ethiopia's $1bn Eurobond exchange wins 98.4582% consent","ja":"エチオピア、10億ドル・ユーロ債交換に98.4582%の同意"},"id":"ethiopia-bond","place":"Ethiopia","region":"Africa","sources":["Ethiopia Ministry of Finance","CNBC Africa","Addis Fortune"],"summary":{"en":"Ethiopia's $1bn Eurobond exchange passed with 98.4582% consent ($984.582m) against a 75% threshold. Per $1,000, holders receive $880 of new 6.150% bonds due 2029 plus about $89.77 in warrants and cash; settlement is expected Dec 18.","ja":"エチオピアの10億ドル・ユーロ債交換は必要75%に対し98.4582%（9億8,458万2,000ドル）の同意で成立。額面1,000ドル当たり2029年償還・利率6.150%の新債880ドルと約89.77ドルのワラント・現金。決済は12月18日見通し。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Economy","headline":{"en":"IMF approves new $1.43bn programme for Zambia","ja":"IMF、ザンビアに14億3,000万ドルの新融資枠を承認"},"id":"zambia-imf","place":"Zambia","region":"Africa","sources":["IMF press release 26/411","Reuters","Club of Mozambique"],"summary":{"en":"The IMF approved a new 36-month Extended Credit Facility of $1.43bn for Zambia, with about $205m available immediately across seven instalments. The deficit is put at 5.9% of GDP in 2026, targeting 3% in 2027.","ja":"IMFはザンビア向け36か月の拡大信用供与14億3,000万ドルを承認。即時利用可能額は約2億500万ドル、全7回分割。財政赤字は2026年GDP比5.9%から2027年3%が目標。"},"tag":"OFFICIAL"},{"date":"2026-12-15","field":"Markets","headline":{"en":"KOSPI dips below 5,000 intraday, closes at 5,010.04","ja":"韓国KOSPI、取引時間中に5,000割れ　終値は5,010.04"},"id":"korea-kospi","place":"South Korea","region":"Asia","sources":["Yonhap","Edaily","Newsis"],"summary":{"en":"South Korea's KOSPI fell below 5,000 intraday for the first time in 12 sessions, touching 4,899.99, before closing at 5,010.04, down 2.36%. Foreign investors were net sellers for an eighth straight session, about ₩2.05tn intraday.","ja":"韓国のKOSPIは12営業日ぶりに取引時間中に5,000を割り込み4,899.99まで下落、終値は2.36%安の5,010.04。外国人投資家は8営業日連続の売り越しで、取引時間中の売越額は約2兆500億ウォン。"},"tag":"CONFIRMED"},{"date":"2026-12-15","field":"Economy","headline":{"en":"China November data: industrial output +4.6%, retail +0.5%, property investment −22.1%","ja":"中国11月統計　工業生産+4.6%、小売+0.5%、不動産投資−22.1%"},"id":"china-data","place":"China","region":"Asia","sources":["Reuters via Yahoo Finance Japan","Business Times Singapore"],"summary":{"en":"China's November data, released Dec 15, showed industrial output up 4.6% year on year and retail sales up 0.5%, while January–November fixed-asset investment fell 8.9% and real-estate investment fell 22.1%.","ja":"12月15日公表の中国11月統計は、工業生産が前年比+4.6%、小売売上高+0.5%。一方1〜11月の固定資産投資は−8.9%、不動産投資は−22.1%。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Economy","headline":{"en":"Malawi opens Kangankunde rare-earths mine, first shipment due January 2027","ja":"マラウイ、カンガンクンデ希土類鉱山を開山　初出荷は2027年1月予定"},"id":"malawi-rare-earth","place":"Malawi","region":"Africa","sources":["Reuters","PR Newswire / Lindian"],"summary":{"en":"The Kangankunde rare-earths mine in Balaka officially opened on Dec 14, with first monazite concentrate produced Dec 7 and phase-one output of 20,000 tonnes a year. The first commercial shipment is due in January 2027 via Nacala in Mozambique; phase two targets 120,000 tonnes a year.","ja":"バラカのカンガンクンデ希土類鉱山が12月14日に正式開山。モナザイト精鉱の初生産は12月7日、第1期生産量は年2万トン。初商業出荷は2027年1月にモザンビークのナカラ経由の予定で、第2期は年12万トンを目指す。"},"tag":"CONFIRMED"},{"date":"2026-12-15","field":"Society","headline":{"en":"Thailand begins royal cremation ceremonies for Queen Sirikit","ja":"タイ、シリキット王太后の王室火葬式典を開始"},"id":"thailand-cremation","place":"Thailand","region":"Asia","sources":["Thailand.go.th","queensirikit.th"],"summary":{"en":"Royal cremation ceremonies for Queen Sirikit, who died on Oct 24, 2025 aged 93, run Dec 15–19 in Bangkok, with Dec 16 a special holiday and the urn moved to Sanam Luang. Flower sites number 93 in Bangkok and 880 in the provinces.","ja":"2025年10月24日に93歳で死去したシリキット王太后の王室火葬式典が12月15〜19日にバンコクで実施。16日は特別休日で、遺骨壺はサナーム・ルアンへ移される。献花所はバンコク93か所、地方880か所。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Culture","headline":{"en":"ECB picks 'rivers and birds' design for third euro banknote series","ja":"ECB、第3次ユーロ紙幣のデザインに「川と鳥」を選定"},"id":"ecb-notes","place":"Euro area","region":"Europe","sources":["Le Monde","RTS"],"summary":{"en":"The ECB chose a 'rivers and birds' design for the third euro banknote series: birds on the front and EU institutions on the back across six denominations from €5 to €200, after about 9.96 million survey responses. Circulation is expected around 2030 and the design is not final.","ja":"ECBは第3次ユーロ紙幣のデザインに「川と鳥」を選定。5〜200ユーロの6券種で表面に鳥、裏面にEU機関を描く。調査回答は約996万件。流通は2030年頃の見通しで、デザインは未確定。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Security","headline":{"en":"Argentina formally registers six organisations as terrorist groups; PCC and Comando Vermelho pending","ja":"アルゼンチン、6組織をテロ組織に正式登録　PCCとコマンド・ベルメーリョは手続き中"},"id":"argentina-designations","place":"Argentina","region":"Americas","sources":["Diario de Cuyo","Infobae México","El Financiero"],"summary":{"en":"Six organisations were formally registered in Argentina's gazette on Dec 14 (signed Dec 11): Cartel del Golfo, Cartel del Noreste, MS-13, Segunda Marquetalia, Clan del Golfo and the Muslim Brotherhood's Sudan branch. PCC and Comando Vermelho were in the presidential announcement of eight but their separate resolution was still pending formalisation.","ja":"12月14日の官報で6組織が正式登録された（署名は12月11日）。ゴルフォ・カルテル、ノレステ・カルテル、MS-13、セグンダ・マルケタリア、クラン・デル・ゴルフォ、ムスリム同胞団スーダン支部。大統領発表の8組織に含まれたPCCとコマンド・ベルメーリョは別決議の正式化待ち。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Politics","headline":{"en":"Israel cabinet unanimously approves state inquiry into October 7","ja":"イスラエル内閣、10月7日事件の国家調査委員会を全会一致で承認"},"id":"israel-inquiry","place":"Israel","region":"Middle East","sources":["Times of Israel","Channel NewsAsia","Haaretz"],"summary":{"en":"Israel's cabinet unanimously approved a state inquiry into October 7: five members, scope from Aug 26, 2014 to Jan 26, 2026, an interim report within one year and a final report within two. Budget figures conflict between sources and are omitted here.","ja":"イスラエル内閣は10月7日事件に関する国家調査委員会を全会一致で承認。委員5人、対象期間は2014年8月26日〜2026年1月26日、中間報告1年以内・最終報告2年以内。予算額は出典間で食い違うためここでは省く。"},"tag":"CONFIRMED"},{"date":"2026-12-14","field":"Energy","headline":{"en":"Libya's NOC: forced pipeline closure cost 634,392 barrels, about $56.8m","ja":"リビア国営石油会社、パイプライン強制閉鎖の損失63万4,392バレル・約5,680万ドル"},"id":"libya-noc","place":"Libya","region":"Africa","sources":["NOC Libya","Reuters Arabic","Al Wasat"],"summary":{"en":"Libya's National Oil Corporation said a forced valve closure at the Hamada field since Oct 31 — 44 days — lost 634,392 barrels worth about $56.8m, roughly 14,418 barrels a day. Wider shutdowns cost about $434.5m to Nov 30.","ja":"リビア国営石油会社によると、ハマダ油田のバルブ強制閉鎖（10月31日から44日間）で63万4,392バレル、約5,680万ドル（1日約14,418バレル）を失った。より広い停止全体の損失は11月30日まで約4億3,450万ドル。"},"tag":"OFFICIAL"},{"date":"2026-12-14","field":"Society","headline":{"en":"France's under-15 social-media ban needs no EU postponement, Commission says","ja":"フランスの15歳未満SNS禁止法案、EUの延期手続き不要と欧州委"},"id":"france-social-ban","place":"France","region":"Europe","sources":["Boursorama / AFP","HuffPost France","Senspo"],"summary":{"en":"The European Commission said no postponement is required for France's under-15 social-media ban bill, notified on Sep 14 with the window ending Dec 15. It is not law yet: parliament must still pass it, reportedly before February 2027, with parental consent for ages 13–15 in the revised text.","ja":"欧州委員会は、9月14日に通知され12月15日に期限を迎えるフランスの15歳未満SNS禁止法案について延期手続きは不要とした。まだ法律ではなく議会の可決が必要で、2027年2月前の成立が見込まれ、修正案では13〜15歳に親の同意が要る。"},"tag":"REPORTED"},{"date":"2026-12-15","field":"Labour","headline":{"en":"Brazil court vote on 5x2 work week stands at 4–0, decision pending","ja":"ブラジル最高裁、週休2日制への移行投票は4対0　決定は未了"},"id":"brazil-stf","place":"Brazil","region":"Americas","sources":["Diário do Transporte","Sintramog","Blink News"],"summary":{"en":"Brazil's Supreme Court virtual plenary on the 5x2 transition stands at 4–0 (Dino, Moraes, Cármen Lúcia, Gilmar Mendes), with the session running to Dec 15, 23:59 Brasília time and no majority yet reached. The plan would cut the maximum week from 44 to 42 hours from Dec 16 and 40 hours in December 2027, without salary cuts.","ja":"ブラジル連邦最高裁の5x2（週5日勤務・2日休）移行に関するバーチャル審理は4対0（ジノ、モラエス、カルメン・ルシア、ジルマル・メンデス各判事）。審理はブラジリア時間12月15日23時59分までで過半数には未達。計画では週上限を44時間から12月16日に42時間、2027年12月に40時間へ、給与削減なしで短縮する。"},"tag":"ONGOING"}]}
+{
+ "briefs": [
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "Khartoum drone attack kills one woman; Sudan claims launch from Ethiopia, Ethiopia denies support",
+    "ja": "ハルツームへのドローン攻撃で女性1人死亡　スーダンはエチオピアからの発射と主張、エチオピアは支援を否定"
+   },
+   "id": "sudan-drone",
+   "place": "Sudan / Ethiopia",
+   "region": "Africa",
+   "sources": [
+    "Al Jazeera",
+    "The National",
+    "Arab News"
+   ],
+   "tag": "CLAIM"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "Ukraine–US agree holiday ceasefire parameters; military details and dates not settled",
+    "ja": "ウクライナと米国、年末年始停戦の政治条件で合意　軍事条件と日程は未確定"
+   },
+   "id": "ukraine-ceasefire",
+   "place": "Ukraine / Russia / US",
+   "region": "Europe",
+   "sources": [
+    "Suspilne",
+    "NV",
+    "Ukrainska Pravda"
+   ],
+   "tag": "OFFICIAL / ONGOING"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Dutch Senate votes on Box 3 wealth-tax reform; result due Dec 16 morning JST",
+    "ja": "オランダ上院、ボックス3資産課税改革を採決　結果は日本時間12月16日朝"
+   },
+   "id": "netherlands-box3",
+   "place": "Netherlands",
+   "region": "Europe",
+   "sources": [
+    "Particle News",
+    "Devector",
+    "Headliner"
+   ],
+   "tag": "ONGOING"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Spain's 2027 pension rise (+3.5%) still awaiting cabinet approval announcement",
+    "ja": "スペイン2027年年金引き上げ（+3.5%）、閣議承認の発表待ち"
+   },
+   "id": "spain-pension",
+   "place": "Spain",
+   "region": "Europe",
+   "sources": [
+    "Cadena SER",
+    "Infobae España",
+    "El País"
+   ],
+   "tag": "ONGOING"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "India Chinakuri mine rescue continues; trapped count disputed at 48–57, deaths 1–2",
+    "ja": "インド・チナクリ炭鉱の救助続く　閉じ込め人数は48〜57人と食い違い、死者1〜2人"
+   },
+   "id": "india-mine",
+   "place": "India",
+   "region": "Asia",
+   "sources": [
+    "The Hindu",
+    "Channel NewsAsia"
+   ],
+   "tag": "ONGOING"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "Gansu earthquake (Dec 14) toll update: 62 dead, 147–148 injured, 6,300+ homes damaged",
+    "ja": "甘粛地震（12月14日）被害更新　死者62人、負傷147〜148人、住宅6,300棟超損壊"
+   },
+   "id": "gansu-quake",
+   "place": "China",
+   "region": "Asia",
+   "sources": [
+    "Inbox update 2026-12-15 17:41 JST run"
+   ],
+   "tag": "REPORTED"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "Morocco appoints first ambassador to Israel, liaison office upgraded to embassy",
+    "ja": "モロッコ、イスラエルへ初の大使を任命　連絡事務所を大使館に格上げ"
+   },
+   "id": "morocco-ambassador",
+   "place": "Morocco / Israel",
+   "region": "Africa",
+   "sources": [
+    "Anadolu Agency",
+    "Israel Hayom"
+   ],
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Metro Manila police on full alert ahead of VP Duterte impeachment verdict Dec 17",
+    "ja": "マニラ首都圏警察、17日のドゥテルテ副大統領弾劾判決を前に全面警戒"
+   },
+   "id": "philippines-alert",
+   "place": "Philippines",
+   "region": "Asia",
+   "sources": [
+    "GMA Network",
+    "Philippine Star",
+    "Inquirer"
+   ],
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Bangkok rail fare scheme registration opens: 17–45 baht a ride across 8 lines",
+    "ja": "バンコク鉄道運賃制度の登録開始　8路線で1回17〜45バーツ"
+   },
+   "id": "thailand-fares",
+   "place": "Thailand",
+   "region": "Asia",
+   "sources": [
+    "Thai PBS",
+    "Thairath",
+    "PRD Thailand"
+   ],
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "Sri Lanka passes 2027 budget 160–61",
+    "ja": "スリランカ、2027年予算を160対61で可決"
+   },
+   "id": "sri-lanka-budget",
+   "place": "Sri Lanka",
+   "region": "Asia",
+   "sources": [
+    "The Island",
+    "Morning Telegraph"
+   ],
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "Mexico extends 4,275,605 voter credentials expiring Dec 31 to June 2027 election day",
+    "ja": "メキシコ、12月31日期限の有権者証427万5,605件を2027年6月の選挙日まで延長"
+   },
+   "id": "mexico-ine",
+   "place": "Mexico",
+   "region": "Americas",
+   "sources": [
+    "Expansión Política",
+    "La Jornada",
+    "El Economista"
+   ],
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Australia State of the Climate 2026: land +1.59°C since 1910, sea surface +1.08°C since 1900",
+    "ja": "豪2026年気候報告　陸地は1910年以降+1.59度、海面は1900年以降+1.08度"
+   },
+   "id": "australia-climate",
+   "place": "Australia",
+   "region": "Oceania",
+   "sources": [
+    "CSIRO / Bureau of Meteorology via AAP"
+   ],
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "South Korea cabinet approves ₩201.5tn Future Response Fund for 2027",
+    "ja": "韓国閣議、2027年未来対応基金201兆5,000億ウォンを承認"
+   },
+   "id": "korea-fund",
+   "place": "South Korea",
+   "region": "Asia",
+   "sources": [
+    "Yonhap",
+    "Digital Times"
+   ],
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Japan government proposes examining nuclear-powered submarines; coalition not yet agreed",
+    "ja": "日本政府、原子力潜水艦の検討を提示　与党合意は未了"
+   },
+   "id": "japan-subs",
+   "place": "Japan",
+   "region": "Asia",
+   "sources": [
+    "47NEWS",
+    "KFB",
+    "Yamagata Shimbun"
+   ],
+   "tag": "REPORTED"
+  },
+  {
+   "date": "2026-12-15",
+   "headline": {
+    "en": "Ex-Nigerian petroleum minister Sylva listed at London court; extradition sought, charges undisclosed",
+    "ja": "ナイジェリア元石油相シルバ氏、ロンドンの裁判所に出廷予定　引き渡し要請、罪状は未公表"
+   },
+   "id": "sylva-court",
+   "place": "Nigeria / UK",
+   "region": "Africa",
+   "sources": [
+    "Punch",
+    "Vanguard",
+    "BusinessDay"
+   ],
+   "tag": "REPORTED"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": {
+    "en": "ECOWAS extends dialogue with Sahel states; mediation mandate to June 2027",
+    "ja": "ECOWAS、サヘル諸国との対話を延長　仲介委任は2027年6月まで"
+   },
+   "id": "ecowas-sahel",
+   "place": "West Africa",
+   "region": "Africa",
+   "sources": [
+    "Le360 Afrique",
+    "Ndarinfo",
+    "Vent d'Afrique"
+   ],
+   "tag": "REPORTED"
+  }
+ ],
+ "edition": "2026-12-15 19:11 JST",
+ "edition_date": "2026-12-15",
+ "stories": [
+  {
+   "id": "houthi-riyadh",
+   "region": "Middle East",
+   "place": "Saudi Arabia / Yemen",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL / REPORTED",
+   "headline": {
+    "en": "Saudi-led coalition says it intercepted Houthi ballistic missile toward Riyadh",
+    "ja": "サウジ主導連合、フーシ派の弾道ミサイルをリヤド上空で迎撃と発表",
+    "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخ باليستي حوثي باتجاه الرياض",
+    "es": "La coalición liderada por Arabia Saudí dice que interceptó un misil balístico hutí hacia Riad"
+   },
+   "summary": {
+    "en": "Air defences intercepted and destroyed a ballistic missile launched toward Riyadh early on Dec 15, coalition spokesman Turki al-Malki said, after a civil-defence alert that was later lifted. A Reuters witness heard a boom in the capital; no damage or casualties were stated. It followed a thwarted drone attack on a civilian site in Riyadh on Dec 14.",
+    "ja": "12月15日未明、リヤドに向けて発射された弾道ミサイルを防空部隊が迎撃・破壊したと、連合報道官トゥルキ・アルマリキ氏が発表した。市民防衛の警報はその後解除され、ロイターの目撃者は首都で爆発音を聞いた。被害や死傷者は発表されていない。前日にもリヤドの民間施設を狙ったドローン攻撃が阻止されたとされる。"
+   },
+   "sources": [
+    "Reuters",
+    "AFP via Dawn",
+    "Saudi Press Agency"
+   ]
+  },
+  {
+   "id": "g20-putin",
+   "region": "Americas / Europe",
+   "place": "United States / Russia / Ukraine",
+   "field": "Politics / War",
+   "date": "2026-12-14",
+   "tag": "REPORTED / CLAIM",
+   "headline": {
+    "en": "Putin tells G20 Ukraine war is 'not an invasion'; European leaders rebuke him",
+    "ja": "プーチン氏、G20で「侵攻ではない」と主張　欧州首脳が反発",
+    "fr": "Poutine dit au G20 que la guerre en Ukraine n'est « pas une invasion » ; les Européens le contredisent",
+    "es": "Putin dice al G20 que la guerra de Ucrania «no es una invasión»; Europa le replica"
+   },
+   "summary": {
+    "en": "Speaking by video to the G20 summit in Miami on Dec 14, Vladimir Putin denied Russia's war in Ukraine is an invasion and blamed Western sanctions. British, French, German, Italian and Canadian leaders pressed him to end the war. Three holiday ceasefires were announced for Dec 24-26, Dec 31-Jan 2 and Jan 6-8 Moscow time, with a prisoner exchange of 1,702 people from each side.",
+    "ja": "12月14日、マイアミのG20首脳会議にビデオ参加したプーチン大統領は、ウクライナでの戦争は侵攻ではないと否定し、西側の制裁を非難した。英仏独伊加の首脳は戦争終結を迫った。モスクワ時間12月24〜26日、12月31日〜1月2日、1月6〜8日の3回の祝日停戦と、各1,702人の捕虜交換が発表された。"
+   },
+   "sources": [
+    "AP via Korea Times",
+    "Le Monde",
+    "SCMP"
+   ]
+  },
+  {
+   "id": "raoni-death",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Environment / Society",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Amazon Indigenous chief Raoni Metuktire dies aged 94; Brazil declares 3 days of mourning",
+    "ja": "アマゾン先住民指導者ラオニ氏死去、94歳　ブラジルは3日間の服喪",
+    "pt": "Cacique Raoni Metuktire morre aos 94 anos; Brasil decreta luto oficial de 3 dias",
+    "es": "Muere a los 94 años el cacique amazónico Raoni Metuktire; Brasil decreta 3 días de luto"
+   },
+   "summary": {
+    "en": "Raoni Metuktire, the Kayapó chief who became a global voice for defending the Amazon, died on Dec 14 aged 94 at a hospital in Peixoto de Azevedo, Mato Grosso, after treatment for digestive-system cancer. President Lula declared three days of national mourning, calling him a giant in defence of the environment and Indigenous peoples.",
+    "ja": "アマゾン保護の世界的発信者となったカヤポー族の首長ラオニ・メトゥクティレ氏が12月14日、マトグロッソ州ペイショト・デ・アゼベードの病院で94歳で死去した。消化器系のがんで治療中だった。ルーラ大統領は3日間の国家的服喪を宣言し、環境と先住民擁護の巨人と称えた。"
+   },
+   "sources": [
+    "AFP via Le Temps",
+    "Reuters",
+    "UOL"
+   ]
+  },
+  {
+   "id": "bp-north-sea",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Energy / Business",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "BP to sell UK North Sea business to Serica for up to $3.6bn",
+    "ja": "BP、英北海事業を最大36億ドルでセリカに売却へ",
+    "fr": "BP va vendre ses activités britanniques en mer du Nord à Serica pour jusqu'à 3,6 milliards de dollars"
+   },
+   "summary": {
+    "en": "BP agreed to sell its UK North Sea business to Serica Energy for about $2.45bn at completion plus up to $1.15bn in contingent payments, ending more than 60 years of BP oil and gas production in Britain. The assets are expected to produce about 80,000 barrels of oil equivalent a day in 2026; completion is expected by the end of 2027, subject to approvals.",
+    "ja": "BPは英北海事業をセリカ・エナジーに、完了時約24億5,000万ドル＋最大11億5,000万ドルの条件付き支払いで売却することで合意した。英国での60年超の石油・ガス生産に幕を下ろす。対象資産の2026年生産量は日量約8万石油換算バレルの見通しで、完了は承認を条件に2027年末までの予定。"
+   },
+   "sources": [
+    "Wall Street Journal",
+    "Argus Media",
+    "Alliance News via LSE"
+   ]
+  },
+  {
+   "id": "spain-redsys",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Cyber / Finance",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL / REPORTED",
+   "headline": {
+    "en": "Spain's Redsys discloses card-data cyberattack; scale disputed at 500,000 to 3 million",
+    "ja": "スペイン決済レッドシス、カード情報へのサイバー攻撃公表　規模は50万〜300万枚で食い違い",
+    "es": "Redsys reconoce un ciberataque a datos de tarjetas; la escala se disputa entre 500.000 y 3 millones"
+   },
+   "summary": {
+    "en": "Payment platform Redsys said on Dec 14 that a cyberattack detected on Nov 30 exposed card numbers, expiry dates and CVV codes from manually entered online purchases. Redsys put potentially compromised cards at about 500,000 (0.34% of its system) and said no linked fraud had been identified; banking sources cited by Spanish media put the figure at 2-3 million.",
+    "ja": "決済プラットフォームのレッドシスは12月14日、11月30日に検知したサイバー攻撃で、手入力されたオンライン購入のカード番号・有効期限・CVVが流出したと発表した。同社は影響可能性を約50万枚（システムの0.34%）とし、関連する不正は確認されていないと説明。スペイン媒体が引用する銀行関係者は200万〜300万枚としている。"
+   },
+   "sources": [
+    "El País",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Security",
+   "headline": {
+    "en": "North Korea names Japan an 'important target' as Kim inspects nuclear base",
+    "ja": "北朝鮮、金正恩氏が核基地を視察し日本を「重要な標的」と名指し"
+   },
+   "id": "nk-japan",
+   "place": "North Korea / Japan",
+   "region": "Asia",
+   "sources": [
+    "Reuters",
+    "Channel NewsAsia"
+   ],
+   "summary": {
+    "en": "Kim Jong Un inspected a nuclear weapons base on Dec 14 and said nuclear build-up targets will be revised, with extra measures due at the year-end party meeting. Pyongyang named Japan an 'important target' after the Dec 11 deployment of Type-25 missiles in Hokkaido. IAEA chief Grossi estimates warheads approaching 100; Pyongyang denies a seventh test is planned.",
+    "ja": "金正恩氏は12月14日に核兵器基地を視察し、核戦力増強の目標見直しと年末の党会議での追加措置を表明。12月11日の北海道への25式ミサイル配備を受け、日本を「重要な標的」と名指しした。IAEAグロッシ事務局長は弾頭数が100発に近づくと推定、北朝鮮は7回目の核実験計画を否定している。"
+   },
+   "tag": "OFFICIAL / CLAIM"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Energy",
+   "headline": {
+    "en": "Qatari LNG carrier hit by unidentified object in Strait of Hormuz",
+    "ja": "カタールのLNG船がホルムズ海峡で正体不明の物体に被弾"
+   },
+   "id": "qatar-lng",
+   "place": "Qatar / Strait of Hormuz",
+   "region": "Middle East",
+   "sources": [
+    "Nakilat",
+    "UKMTO via Arab News",
+    "QNA"
+   ],
+   "summary": {
+    "en": "The Q-Flex LNG carrier Al Kharsaah was damaged by an unidentified object in the Strait of Hormuz. No crew were injured; pollution impact is under investigation and the attacker has not been identified.",
+    "ja": "Q-Flex型LNG船アル・カルサー号がホルムズ海峡で正体不明の物体に当たり損傷。乗員にけがはなく、汚染影響は調査中、攻撃主体は未特定。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "EU agrees 22nd Russia sanctions package: 160+ listings, 74 more shadow-fleet ships",
+    "ja": "EU、第22次対ロシア制裁で合意　160超の指定と影の船団74隻追加"
+   },
+   "id": "eu-sanctions",
+   "place": "European Union / Russia",
+   "region": "Europe",
+   "sources": [
+    "Infobae / EFE",
+    "People's Daily French",
+    "Newsis"
+   ],
+   "summary": {
+    "en": "EU governments reached political agreement on a 22nd sanctions package: over 160 persons and entities, 74 more shadow-fleet vessels (735 total), visa bans on Russian combatants, and economic sanctions extended from six months to three years. Formal adoption is expected around Dec 17; a Danish-led tourist entry ban did not pass.",
+    "ja": "EU各国は第22次制裁で政治合意。160超の個人・団体、影の船団74隻追加（計735隻）、ロシア戦闘員への査証禁止、経済制裁の延長期間を6か月から3年に。正式採択は12月17日頃の見通しで、デンマーク主導の観光客入域禁止は通らなかった。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Trade",
+   "headline": {
+    "en": "India–US interim trade deal substantially concluded; 17% tariff expected, not yet in force",
+    "ja": "インド・米国の暫定貿易合意が実質妥結　関税17%見通し、未発効"
+   },
+   "id": "india-us-trade",
+   "place": "India / United States",
+   "region": "Asia",
+   "sources": [
+    "Reuters",
+    "New Indian Express",
+    "Moneycontrol"
+   ],
+   "summary": {
+    "en": "India and the US substantially concluded an interim trade deal at the Miami G20. Eligible Indian goods are expected to face a 17% US tariff plus 2–5% MFN, with over 1,850 categories (about $16bn) exempt from additional tariffs. The final text and legal procedures will take 2–3 months; the deal is not yet in force.",
+    "ja": "インドと米国はマイアミG20で暫定貿易合意を実質妥結。対象インド製品への米国関税は17%＋最恵国税率2〜5%の見通し、1,850超の品目（約160億ドル）は追加関税の対象外。最終文書と法手続きに2〜3か月かかり、まだ発効していない。"
+   },
+   "tag": "OFFICIAL / ONGOING"
+  },
+  {
+   "date": "2026-12-13",
+   "field": "Science & Tech",
+   "headline": {
+    "en": "Researcher claims to have 'completely solved' JEPA — no paper or code published yet",
+    "ja": "「JEPAを完全に解決した」と研究者が主張　論文・コードは未公開"
+   },
+   "id": "jepa-claim",
+   "place": "China / World",
+   "region": "Asia",
+   "sources": [
+    "X post by @DavidSunok47",
+    "X explainer by @studio_yebisu",
+    "jepasolved.com tracker"
+   ],
+   "summary": {
+    "en": "Junhan Sun, a first-year PhD student at Zhejiang University, posted on Dec 13 that he has 'completely solved' JEPA, the world-model approach that predicts abstract representations rather than pixels, drawing over 6.6 million impressions and an 'eyes' reaction from Yann LeCun. His earlier SADL and INTACT work is public, but as of Dec 15 no paper, code, weights or independent reproduction for the new claim has been published. This is a claim, not an established result.",
+    "ja": "浙江大学博士1年のJunhan Sun氏が12月13日、ピクセルでなく抽象表現を予測する世界モデル路線JEPAを「完全に解決した」と投稿し、660万超のインプレッションとヤン・ルカン氏の「👀」反応を集めた。既存研究SADL・INTACTは公開済みだが、新主張に対応する論文・コード・重み・独立再現は12月15日時点で未公開。これは主張であり、確定した成果ではない。"
+   },
+   "tag": "CLAIM / ONGOING"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "Senegal's 2027 budget put into force by presidential decree",
+    "ja": "セネガル、2027年予算を大統領令で施行"
+   },
+   "id": "senegal-budget",
+   "place": "Senegal",
+   "region": "Africa",
+   "sources": [
+    "Dakar Presse",
+    "La Nouvelle Tribune",
+    "Le Rédacteur Économique"
+   ],
+   "summary": {
+    "en": "President Faye put the 2027 finance law into force by Decree 2026-2809 after the Assembly rejected part 1 on Nov 18 and the 60-day constitutional deadline expired. Spending is 7,005.6bn FCFA against revenue of 5,653.9bn, a deficit of 1,351.7bn FCFA or 4.7% of GDP. A $2.2bn IMF programme awaits board approval around Dec 22.",
+    "ja": "ファイ大統領は、国民議会が11月18日に第1部を否決し憲法上の60日期限が過ぎたため、政令2026-2809号で2027年財政法を施行。歳出7兆56億FCFA、歳入5兆6,539億FCFA、赤字1兆3,517億FCFA（GDP比4.7%）。22億ドルのIMF融資は12月22日頃の理事会承認待ち。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Society",
+   "headline": {
+    "en": "Over 3 million people in poverty in Israel for the first time, report says",
+    "ja": "イスラエルの貧困人口が初の300万人超と報告書"
+   },
+   "id": "israel-poverty",
+   "place": "Israel",
+   "region": "Middle East",
+   "sources": [
+    "Channel 13 Israel",
+    "Calcalist",
+    "Walla"
+   ],
+   "summary": {
+    "en": "The Latet organisation's 24th Alternative Poverty Report counts 3,020,593 people in poverty (29.7%), including 1,121,341 children (35.2%). Severe food insecurity among children reached 681,397 (21.4%), up 53% in a year. The method differs from the official National Insurance poverty line.",
+    "ja": "ラテット団体の第24回代替貧困報告書は貧困人口を3,020,593人（29.7%）、うち子ども1,121,341人（35.2%）と算定。子どもの深刻な食料不安は681,397人（21.4%）で前年比53%増。算定方法は国民保険庁の公式貧困線とは異なる。"
+   },
+   "tag": "REPORTED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Crime & Courts",
+   "headline": {
+    "en": "'Luffy' robbery ringleader sentenced to death in Tokyo",
+    "ja": "「ルフィ」強盗事件の首謀者に東京地裁が死刑判決"
+   },
+   "id": "japan-luffy",
+   "place": "Japan",
+   "region": "Asia",
+   "sources": [
+    "Tokyo Shimbun",
+    "Nikkei"
+   ],
+   "summary": {
+    "en": "The Tokyo District Court sentenced Yuki Watanabe (42), who directed robberies from the Philippines under the name 'Luffy', to death over 7 robberies and 12 frauds totalling about ¥103m, including the death of a 90-year-old woman in Komae. It is reported as the first lay-judge death sentence for robbery-homicide without intent to kill.",
+    "ja": "フィリピンから「ルフィ」を名乗り強盗を指示した渡辺優樹被告（42）に東京地裁が死刑判決。強盗7件・詐欺12件、被害約1億300万円、狛江市の90歳女性死亡事件を含む。殺意なき強盗致死での裁判員裁判初の死刑と報じられている。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Economy",
+   "headline": {
+    "en": "Japan cuts food consumption tax from 8% to 1% from April 2027",
+    "ja": "日本、食品消費税を8%から1%へ　2027年4月から2年間"
+   },
+   "id": "japan-food-tax",
+   "place": "Japan",
+   "region": "Asia",
+   "sources": [
+    "Nikkei",
+    "Sankei",
+    "Jiji"
+   ],
+   "summary": {
+    "en": "The Upper House passed the food consumption-tax cut 126–117 on Dec 14: 8% to 1% from April 2027 for two years, the first rate cut since the tax was introduced in 1989, and the first plenary reversal of a committee rejection in 47 years.",
+    "ja": "参議院は12月14日、食品消費税の8%から1%への引き下げを126対117で可決。2027年4月から2年間で、1989年の導入以来初の税率引き下げ、委員会否決の本会議逆転は47年ぶり。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "Venezuela pardons over 1,000 people; more than 100 released the same night",
+    "ja": "ベネズエラ、1,000人超に恩赦　同夜100人超釈放"
+   },
+   "id": "venezuela-pardon",
+   "place": "Venezuela",
+   "region": "Americas",
+   "sources": [
+    "Infobae / EFE",
+    "El Tribuno"
+   ],
+   "summary": {
+    "en": "A presidential pardon covers over 1,000 people, about 1,200 including 200 additional measures. Foro Penal reported more than 100 released the same night, about 50 from El Rodeo prison; the name list has not been published.",
+    "ja": "大統領恩赦の対象は1,000人超、追加措置200人を含め約1,200人。フォロ・ペナルによると同夜100人超が釈放され、うち約50人はエル・ロデオ刑務所から。名簿は未公表。"
+   },
+   "tag": "OFFICIAL / REPORTED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "Colombia breaks diplomatic relations with Cuba and Nicaragua",
+    "ja": "コロンビア、キューバとニカラグアと国交断絶"
+   },
+   "id": "colombia-break",
+   "place": "Colombia / Cuba / Nicaragua",
+   "region": "Americas",
+   "sources": [
+    "CNN en Español",
+    "El Heraldo"
+   ],
+   "summary": {
+    "en": "Colombia broke diplomatic relations with Cuba and Nicaragua on Dec 14 evening, giving diplomats 24 hours to leave. The Havana and Managua embassies were already closed; no Cuban or Nicaraguan reaction had been reported.",
+    "ja": "コロンビアは12月14日夜、キューバとニカラグアとの国交を断絶し、外交官に24時間以内の退去を通告。ハバナとマナグアの大使館は既に閉鎖されており、両国の反応は未報道。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "Ghana parliament passes revised anti-LGBTQ bill again; presidential assent still required",
+    "ja": "ガーナ議会、修正反LGBTQ法案を再可決　大統領裁可がなお必要"
+   },
+   "id": "ghana-bill",
+   "place": "Ghana",
+   "region": "Africa",
+   "sources": [
+    "Graphic Online",
+    "3News",
+    "Starr FM"
+   ],
+   "summary": {
+    "en": "Ghana's parliament passed the revised Human Sexual Rights and Family Values Bill 2025 at third reading by voice vote. Penalties include 250–750 penalty units and/or 2–3 years, and 3–5 years for forming or organising a group, with exemptions for lawyers, journalists and medical staff. It now goes to President Mahama; assent is required for it to become law.",
+    "ja": "ガーナ議会は修正版「人間の性的権利と家族の価値法案2025」を第三読会で声決により可決。罰則は250〜750罰金単位および／または2〜3年の拘禁、団体結成・運営は3〜5年、弁護士・記者・医療者は免除。マハマ大統領の裁可がなければ法律にならない。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Security",
+   "headline": {
+    "en": "ACLED counts 15,400+ conflict deaths in Nigeria in a year, about 42 a day",
+    "ja": "ACLED、ナイジェリアの紛争死者を年間15,400人超と推計　1日約42人"
+   },
+   "id": "nigeria-acled",
+   "place": "Nigeria",
+   "region": "Africa",
+   "sources": [
+    "ICIR Nigeria",
+    "Punch",
+    "SCMP"
+   ],
+   "summary": {
+    "en": "ACLED's 2026 Conflict Index, released Dec 14, estimates over 15,400 conflict deaths in Nigeria from Dec 2025 to Nov 2026, about 42 a day, across 7,637 violent incidents (up 10.6% year on year). About 45% of the population lives within 5km of a violent event. There is no official toll; the government had not responded at filing.",
+    "ja": "12月14日公表のACLED紛争指数2026は、2025年12月〜2026年11月のナイジェリア紛争死者を15,400人超（1日約42人）、暴力事件7,637件（前年比10.6%増）と推計。人口の約45%が暴力事件の5km圏内に住む。公式集計はなく、政府の反応は報道時点でなかった。"
+   },
+   "tag": "REPORTED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Economy",
+   "headline": {
+    "en": "Kenya places ABC Bank under 12-month receivership",
+    "ja": "ケニア、ABC銀行を12か月の管財管理下に"
+   },
+   "id": "kenya-bank",
+   "place": "Kenya",
+   "region": "Africa",
+   "sources": [
+    "KBC",
+    "Kenyans.co.ke",
+    "The Star",
+    "Capital FM"
+   ],
+   "summary": {
+    "en": "The Central Bank of Kenya placed ABC Bank under 12-month receivership with the KDIC as receiver and a deposit cap of KSh500,000. Liquidity had fallen to 5.55% against a 20% minimum; deposits total KSh38.14bn. It is the first such receivership since Chase Bank in April 2016.",
+    "ja": "ケニア中央銀行はABC銀行を12か月間、預金保険公社KDICを管財人とする管理下に置き、預金払戻上限を50万シリングとした。流動性比率は最低20%に対し5.55%まで低下、預金総額381億4,000万シリング。2016年4月のチェース銀行以来の措置。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Economy",
+   "headline": {
+    "en": "Australia's central bank sells gold for the first time since 1997",
+    "ja": "豪中銀、1997年以来初の金売却"
+   },
+   "id": "australia-gold",
+   "place": "Australia",
+   "region": "Oceania",
+   "sources": [
+    "RBA speech 2026-12-15",
+    "Reuters"
+   ],
+   "summary": {
+    "en": "The Reserve Bank of Australia sold about 36 tonnes of gold from the 80 tonnes held since 1997, at an average US$4,140 an ounce for A$7.2bn in proceeds, and set a new benchmark of 10% unhedged reserves.",
+    "ja": "オーストラリア準備銀行は1997年以来保有する80トンのうち約36トンを売却。平均価格は1オンス4,140米ドル、売却益72億豪ドル。ヘッジなし準備の新基準を10%に設定した。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "France's National Assembly rejects both budget censure motions",
+    "ja": "フランス国民議会、予算を巡る2件の不信任案を否決"
+   },
+   "id": "france-censure",
+   "place": "France",
+   "region": "Europe",
+   "sources": [
+    "Le Monde",
+    "Boursorama"
+   ],
+   "summary": {
+    "en": "The National Assembly rejected two censure motions on the revenue part of the 2027 budget by 125 and 166 votes against the 288 needed, with the RN abstaining. PM Lecornu plans seven uses of Article 49.3; the deficit target is 5.0% of GDP in 2027.",
+    "ja": "国民議会は2027年予算歳入部分への不信任案2件を、必要288票に対し125票と166票で否決。国民連合は棄権した。ルコルニュ首相は憲法49条3項を7回使う方針で、2027年の財政赤字目標はGDP比5.0%。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Economy",
+   "headline": {
+    "en": "Spain's November inflation confirmed at 4.0%, down from October's 4.9%",
+    "ja": "スペイン11月物価、4.0%で確定　10月の4.9%から低下"
+   },
+   "id": "spain-cpi",
+   "place": "Spain",
+   "region": "Europe",
+   "sources": [
+    "INE",
+    "FXStreet ES"
+   ],
+   "summary": {
+    "en": "Spain's statistics institute confirmed November CPI at +4.0% year on year, revised down from the 4.1% flash estimate, with core inflation at 2.6% and fuel prices the main driver — the lowest reading since July.",
+    "ja": "スペイン統計局は11月消費者物価を前年比+4.0%と確定。速報4.1%から下方修正、コアは2.6%、燃料価格が主因で7月以来の低水準。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Society",
+   "headline": {
+    "en": "Peru starts El Niño support payments to 55,860 small-scale fishers",
+    "ja": "ペルー、小規模漁業者55,860人にエルニーニョ支援金の支給開始"
+   },
+   "id": "peru-fishers",
+   "place": "Peru",
+   "region": "Americas",
+   "sources": [
+    "Andina",
+    "Infobae Perú",
+    "La República"
+   ],
+   "summary": {
+    "en": "Peru began El Niño support payments to 55,860 small-scale fishers: S/1,500 in two instalments of S/750 on Dec 15 and Feb 15, 2027, with a claim deadline of Mar 31, 2027.",
+    "ja": "ペルーは小規模漁業者55,860人へのエルニーニョ支援金支給を開始。総額1,500ソルを750ソルずつ12月15日と2027年2月15日に分け、申請期限は2027年3月31日。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Economy",
+   "headline": {
+    "en": "Ethiopia's $1bn Eurobond exchange wins 98.4582% consent",
+    "ja": "エチオピア、10億ドル・ユーロ債交換に98.4582%の同意"
+   },
+   "id": "ethiopia-bond",
+   "place": "Ethiopia",
+   "region": "Africa",
+   "sources": [
+    "Ethiopia Ministry of Finance",
+    "CNBC Africa",
+    "Addis Fortune"
+   ],
+   "summary": {
+    "en": "Ethiopia's $1bn Eurobond exchange passed with 98.4582% consent ($984.582m) against a 75% threshold. Per $1,000, holders receive $880 of new 6.150% bonds due 2029 plus about $89.77 in warrants and cash; settlement is expected Dec 18.",
+    "ja": "エチオピアの10億ドル・ユーロ債交換は必要75%に対し98.4582%（9億8,458万2,000ドル）の同意で成立。額面1,000ドル当たり2029年償還・利率6.150%の新債880ドルと約89.77ドルのワラント・現金。決済は12月18日見通し。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Economy",
+   "headline": {
+    "en": "IMF approves new $1.43bn programme for Zambia",
+    "ja": "IMF、ザンビアに14億3,000万ドルの新融資枠を承認"
+   },
+   "id": "zambia-imf",
+   "place": "Zambia",
+   "region": "Africa",
+   "sources": [
+    "IMF press release 26/411",
+    "Reuters",
+    "Club of Mozambique"
+   ],
+   "summary": {
+    "en": "The IMF approved a new 36-month Extended Credit Facility of $1.43bn for Zambia, with about $205m available immediately across seven instalments. The deficit is put at 5.9% of GDP in 2026, targeting 3% in 2027.",
+    "ja": "IMFはザンビア向け36か月の拡大信用供与14億3,000万ドルを承認。即時利用可能額は約2億500万ドル、全7回分割。財政赤字は2026年GDP比5.9%から2027年3%が目標。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Markets",
+   "headline": {
+    "en": "KOSPI dips below 5,000 intraday, closes at 5,010.04",
+    "ja": "韓国KOSPI、取引時間中に5,000割れ　終値は5,010.04"
+   },
+   "id": "korea-kospi",
+   "place": "South Korea",
+   "region": "Asia",
+   "sources": [
+    "Yonhap",
+    "Edaily",
+    "Newsis"
+   ],
+   "summary": {
+    "en": "South Korea's KOSPI fell below 5,000 intraday for the first time in 12 sessions, touching 4,899.99, before closing at 5,010.04, down 2.36%. Foreign investors were net sellers for an eighth straight session, about ₩2.05tn intraday.",
+    "ja": "韓国のKOSPIは12営業日ぶりに取引時間中に5,000を割り込み4,899.99まで下落、終値は2.36%安の5,010.04。外国人投資家は8営業日連続の売り越しで、取引時間中の売越額は約2兆500億ウォン。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Economy",
+   "headline": {
+    "en": "China November data: industrial output +4.6%, retail +0.5%, property investment −22.1%",
+    "ja": "中国11月統計　工業生産+4.6%、小売+0.5%、不動産投資−22.1%"
+   },
+   "id": "china-data",
+   "place": "China",
+   "region": "Asia",
+   "sources": [
+    "Reuters via Yahoo Finance Japan",
+    "Business Times Singapore"
+   ],
+   "summary": {
+    "en": "China's November data, released Dec 15, showed industrial output up 4.6% year on year and retail sales up 0.5%, while January–November fixed-asset investment fell 8.9% and real-estate investment fell 22.1%.",
+    "ja": "12月15日公表の中国11月統計は、工業生産が前年比+4.6%、小売売上高+0.5%。一方1〜11月の固定資産投資は−8.9%、不動産投資は−22.1%。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Economy",
+   "headline": {
+    "en": "Malawi opens Kangankunde rare-earths mine, first shipment due January 2027",
+    "ja": "マラウイ、カンガンクンデ希土類鉱山を開山　初出荷は2027年1月予定"
+   },
+   "id": "malawi-rare-earth",
+   "place": "Malawi",
+   "region": "Africa",
+   "sources": [
+    "Reuters",
+    "PR Newswire / Lindian"
+   ],
+   "summary": {
+    "en": "The Kangankunde rare-earths mine in Balaka officially opened on Dec 14, with first monazite concentrate produced Dec 7 and phase-one output of 20,000 tonnes a year. The first commercial shipment is due in January 2027 via Nacala in Mozambique; phase two targets 120,000 tonnes a year.",
+    "ja": "バラカのカンガンクンデ希土類鉱山が12月14日に正式開山。モナザイト精鉱の初生産は12月7日、第1期生産量は年2万トン。初商業出荷は2027年1月にモザンビークのナカラ経由の予定で、第2期は年12万トンを目指す。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Society",
+   "headline": {
+    "en": "Thailand begins royal cremation ceremonies for Queen Sirikit",
+    "ja": "タイ、シリキット王太后の王室火葬式典を開始"
+   },
+   "id": "thailand-cremation",
+   "place": "Thailand",
+   "region": "Asia",
+   "sources": [
+    "Thailand.go.th",
+    "queensirikit.th"
+   ],
+   "summary": {
+    "en": "Royal cremation ceremonies for Queen Sirikit, who died on Oct 24, 2025 aged 93, run Dec 15–19 in Bangkok, with Dec 16 a special holiday and the urn moved to Sanam Luang. Flower sites number 93 in Bangkok and 880 in the provinces.",
+    "ja": "2025年10月24日に93歳で死去したシリキット王太后の王室火葬式典が12月15〜19日にバンコクで実施。16日は特別休日で、遺骨壺はサナーム・ルアンへ移される。献花所はバンコク93か所、地方880か所。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Culture",
+   "headline": {
+    "en": "ECB picks 'rivers and birds' design for third euro banknote series",
+    "ja": "ECB、第3次ユーロ紙幣のデザインに「川と鳥」を選定"
+   },
+   "id": "ecb-notes",
+   "place": "Euro area",
+   "region": "Europe",
+   "sources": [
+    "Le Monde",
+    "RTS"
+   ],
+   "summary": {
+    "en": "The ECB chose a 'rivers and birds' design for the third euro banknote series: birds on the front and EU institutions on the back across six denominations from €5 to €200, after about 9.96 million survey responses. Circulation is expected around 2030 and the design is not final.",
+    "ja": "ECBは第3次ユーロ紙幣のデザインに「川と鳥」を選定。5〜200ユーロの6券種で表面に鳥、裏面にEU機関を描く。調査回答は約996万件。流通は2030年頃の見通しで、デザインは未確定。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Security",
+   "headline": {
+    "en": "Argentina formally registers six organisations as terrorist groups; PCC and Comando Vermelho pending",
+    "ja": "アルゼンチン、6組織をテロ組織に正式登録　PCCとコマンド・ベルメーリョは手続き中"
+   },
+   "id": "argentina-designations",
+   "place": "Argentina",
+   "region": "Americas",
+   "sources": [
+    "Diario de Cuyo",
+    "Infobae México",
+    "El Financiero"
+   ],
+   "summary": {
+    "en": "Six organisations were formally registered in Argentina's gazette on Dec 14 (signed Dec 11): Cartel del Golfo, Cartel del Noreste, MS-13, Segunda Marquetalia, Clan del Golfo and the Muslim Brotherhood's Sudan branch. PCC and Comando Vermelho were in the presidential announcement of eight but their separate resolution was still pending formalisation.",
+    "ja": "12月14日の官報で6組織が正式登録された（署名は12月11日）。ゴルフォ・カルテル、ノレステ・カルテル、MS-13、セグンダ・マルケタリア、クラン・デル・ゴルフォ、ムスリム同胞団スーダン支部。大統領発表の8組織に含まれたPCCとコマンド・ベルメーリョは別決議の正式化待ち。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Politics",
+   "headline": {
+    "en": "Israel cabinet unanimously approves state inquiry into October 7",
+    "ja": "イスラエル内閣、10月7日事件の国家調査委員会を全会一致で承認"
+   },
+   "id": "israel-inquiry",
+   "place": "Israel",
+   "region": "Middle East",
+   "sources": [
+    "Times of Israel",
+    "Channel NewsAsia",
+    "Haaretz"
+   ],
+   "summary": {
+    "en": "Israel's cabinet unanimously approved a state inquiry into October 7: five members, scope from Aug 26, 2014 to Jan 26, 2026, an interim report within one year and a final report within two. Budget figures conflict between sources and are omitted here.",
+    "ja": "イスラエル内閣は10月7日事件に関する国家調査委員会を全会一致で承認。委員5人、対象期間は2014年8月26日〜2026年1月26日、中間報告1年以内・最終報告2年以内。予算額は出典間で食い違うためここでは省く。"
+   },
+   "tag": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Energy",
+   "headline": {
+    "en": "Libya's NOC: forced pipeline closure cost 634,392 barrels, about $56.8m",
+    "ja": "リビア国営石油会社、パイプライン強制閉鎖の損失63万4,392バレル・約5,680万ドル"
+   },
+   "id": "libya-noc",
+   "place": "Libya",
+   "region": "Africa",
+   "sources": [
+    "NOC Libya",
+    "Reuters Arabic",
+    "Al Wasat"
+   ],
+   "summary": {
+    "en": "Libya's National Oil Corporation said a forced valve closure at the Hamada field since Oct 31 — 44 days — lost 634,392 barrels worth about $56.8m, roughly 14,418 barrels a day. Wider shutdowns cost about $434.5m to Nov 30.",
+    "ja": "リビア国営石油会社によると、ハマダ油田のバルブ強制閉鎖（10月31日から44日間）で63万4,392バレル、約5,680万ドル（1日約14,418バレル）を失った。より広い停止全体の損失は11月30日まで約4億3,450万ドル。"
+   },
+   "tag": "OFFICIAL"
+  },
+  {
+   "date": "2026-12-14",
+   "field": "Society",
+   "headline": {
+    "en": "France's under-15 social-media ban needs no EU postponement, Commission says",
+    "ja": "フランスの15歳未満SNS禁止法案、EUの延期手続き不要と欧州委"
+   },
+   "id": "france-social-ban",
+   "place": "France",
+   "region": "Europe",
+   "sources": [
+    "Boursorama / AFP",
+    "HuffPost France",
+    "Senspo"
+   ],
+   "summary": {
+    "en": "The European Commission said no postponement is required for France's under-15 social-media ban bill, notified on Sep 14 with the window ending Dec 15. It is not law yet: parliament must still pass it, reportedly before February 2027, with parental consent for ages 13–15 in the revised text.",
+    "ja": "欧州委員会は、9月14日に通知され12月15日に期限を迎えるフランスの15歳未満SNS禁止法案について延期手続きは不要とした。まだ法律ではなく議会の可決が必要で、2027年2月前の成立が見込まれ、修正案では13〜15歳に親の同意が要る。"
+   },
+   "tag": "REPORTED"
+  },
+  {
+   "date": "2026-12-15",
+   "field": "Labour",
+   "headline": {
+    "en": "Brazil court vote on 5x2 work week stands at 4–0, decision pending",
+    "ja": "ブラジル最高裁、週休2日制への移行投票は4対0　決定は未了"
+   },
+   "id": "brazil-stf",
+   "place": "Brazil",
+   "region": "Americas",
+   "sources": [
+    "Diário do Transporte",
+    "Sintramog",
+    "Blink News"
+   ],
+   "summary": {
+    "en": "Brazil's Supreme Court virtual plenary on the 5x2 transition stands at 4–0 (Dino, Moraes, Cármen Lúcia, Gilmar Mendes), with the session running to Dec 15, 23:59 Brasília time and no majority yet reached. The plan would cut the maximum week from 44 to 42 hours from Dec 16 and 40 hours in December 2027, without salary cuts.",
+    "ja": "ブラジル連邦最高裁の5x2（週5日勤務・2日休）移行に関するバーチャル審理は4対0（ジノ、モラエス、カルメン・ルシア、ジルマル・メンデス各判事）。審理はブラジリア時間12月15日23時59分までで過半数には未達。計画では週上限を44時間から12月16日に42時間、2027年12月に40時間へ、給与削減なしで短縮する。"
+   },
+   "tag": "ONGOING"
+  }
+ ]
+}
