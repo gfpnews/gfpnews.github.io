@@ -1308,9 +1308,108 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 04:41 JST",
+ "edition": "2026-12-16 05:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "japan-elderly-copay",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Health policy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan to widen 30% medical copayment for over-70s as early as FY2028, sources say",
+    "ja": "70歳以上の医療費3割負担、2028年度にも対象拡大へ　関係者"
+   },
+   "summary": {
+    "en": "Japan's government and ruling bloc have begun adjusting toward expanding, as early as fiscal 2028, the group aged 70 and over who pay 30% of medical costs at the counter, by lowering income thresholds (currently e.g. 3.83 million yen a year for single-person households aged 75+), Kyodo reported Dec 15 citing sources. For ages 70-74 the standard rate would rise from 20% to 30% with relief for low-income households; a conclusion is aimed for within December and a bill for next year's ordinary Diet session. Single-wire report, not yet independently confirmed.",
+    "ja": "政府・与党は、70歳以上で医療費の窓口負担が3割となる対象を、所得基準（現在は75歳以上単身世帯で年383万円など）を引き下げて2028年度にも拡大する方向で調整を始めた。共同通信が15日、関係者の話として伝えた。70〜74歳の標準負担は2割から3割に上がり、低所得世帯への軽減策が検討される。12月中の結論と来年の通常国会への法案提出を目指すとされる。通信社1社の報道で、独立した確認はまだ取れていない。"
+   },
+   "sources": [
+    "Kyodo via Tokyo Shimbun"
+   ]
+  },
+  {
+   "id": "sheinbaum-cuba-energy-g20",
+   "region": "North America",
+   "place": "Mexico / Cuba (G20, Doral)",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Mexico's Sheinbaum appeals at G20 for Cuba's access to energy",
+    "ja": "メキシコのシェインバウム大統領、G20でキューバのエネルギー確保を訴え"
+   },
+   "summary": {
+    "en": "In the Dec 15 G20 energy plenary in Doral, President Claudia Sheinbaum appealed to leaders' humanism so Cuba, very close to here, can access energy, saying peoples should not suffer for their governments. She also set out Mexico's plan to reserve oil for domestic use and develop 25 GW of renewables in three years.",
+    "ja": "メキシコのシェインバウム大統領は15日、ドラルのG20エネルギー全体会合で、すぐ近くにあるキューバがエネルギーにアクセスできるよう首脳陣の人道主義に訴え、国民が政府のせいで苦しむべきではないと述べた。石油を国内向けに留保し、3年で再生可能エネルギー25GWを開発する計画も示した。"
+   },
+   "sources": [
+    "La Jornada",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "bolivia-military-deployment",
+   "region": "South America",
+   "place": "Bolivia",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolivia deploys military and police after armed attacks in Oruro and Santa Cruz",
+    "ja": "ボリビア、オルロとサンタクルスでの武装襲撃受け軍・警察を展開"
+   },
+   "summary": {
+    "en": "Three police officers were wounded in an overnight Dec 15 attack in Challapata, Oruro, which Interior Minister Marco Antonio Oviedo linked to the seizure four days earlier of 4.2 tonnes of marijuana bound for Chile. The government announced a joint armed-forces and police deployment with armoured vehicles and road controls in Challapata, plus operations in Santa Cruz after a Dec 14 armed attack on a businessman in Urubo by five men. Authorities attribute the wider violence to PCC/CV rivalry over drug routes, an attribution not proven in these incidents.",
+    "ja": "15日未明、オルロ県チャジャパタで警察官3人が襲撃を受け負傷した。オビエド内相は、4日前にチリ向け大麻4.2トンを押収したことと関連付けた。政府はチャジャパタに装甲車両を伴う軍・警察の共同展開と道路検問を発表し、14日にウルボで実業家が5人組に襲撃されたサンタクルスでも作戦を行う。当局は一連の暴力の背景に麻薬ルートを巡るPCCとCVの対立があるとしているが、今回の事件で立証されたものではない。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Red Uno"
+   ]
+  },
+  {
+   "id": "saudi-houthi-missile-riyadh",
+   "region": "Middle East",
+   "place": "Saudi Arabia / Yemen",
+   "field": "Conflict",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Saudi Arabia says it intercepted Houthi missile and three drones aimed at Riyadh; four reported killed in Taiz",
+    "ja": "サウジ、リヤド狙いのフーシ派ミサイルと無人機3機を迎撃と発表　タイズでは4人死亡報道"
+   },
+   "summary": {
+    "en": "The Saudi-led coalition said air defences destroyed a ballistic missile fired toward Riyadh early Dec 15 and intercepted three drones late that morning; civil defence briefly issued then lifted a danger alert for the capital. Separately, the Houthi-run health ministry said an airstrike on a house in Sabir al-Mawadim, Taiz province, killed three children and a man and wounded nine; Saudi Arabia did not immediately comment. Both accounts are attributed to the respective official spokesmen and not independently verified.",
+    "ja": "サウジアラビア主導の連合軍は15日未明、リヤドに向けて発射された弾道ミサイル1発を破壊し、同日昼前に無人機3機を迎撃したと発表した。民間防衛当局は首都への危険警報を一時発令後、解除した。一方フーシ派の保健当局は、タイズ県サビル・アルマワディムの住宅への空爆で子ども3人と男性1人が死亡、9人が負傷したと主張し、サウジ側は直ちにコメントしなかった。いずれも各当局の発表に基づくもので、独立した確認は取れていない。"
+   },
+   "sources": [
+    "Associated Press",
+    "Gulf News"
+   ]
+  },
+  {
+   "id": "north-korea-nuclear-japan",
+   "region": "Asia",
+   "place": "North Korea / Japan",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "North Korea says it will revise nuclear buildup plans, naming Japan a key target",
+    "ja": "北朝鮮、核戦力増強計画の見直し表明　日本を主要標的と名指し"
+   },
+   "summary": {
+    "en": "North Korea said it will revise its nuclear-buildup goals in response to what it called growing military threats from the US, South Korea and Japan, with further strengthening measures to be proposed at a year-end party meeting, KCNA reported Dec 15 citing senior party official Kim Jong-sik. The statement followed Kim Jong Un's Dec 14 visit to a nuclear weapons base and Japan's Dec 11 deployment of Type-25 high-speed glide projectiles in Hokkaido; IAEA chief Rafael Grossi has said the arsenal is approaching 100 weapons.",
+    "ja": "北朝鮮は15日、米国・韓国・日本の軍事的脅威の増大に対抗して核戦力増強目標を見直し、年末の党会議で追加の強化策を提案すると表明した。朝鮮中央通信が党幹部・金正植氏の発言として伝えた。金正恩総書記の14日の核兵器基地視察と、日本の11日の北海道への25式高速滑空弾配備に続く発表で、IAEAのグロッシ事務局長は保有数が100発に近づいているとしている。"
+   },
+   "sources": [
+    "KCNA via Reuters (AsiaOne)",
+    "Moneycontrol"
+   ]
+  },
   {
    "id": "japan-takaichi-xi-talk",
    "region": "Asia",
@@ -1441,17 +1540,16 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "57 miners still trapped with no contact two days after Chinakuri coal mine blast; gas fells five rescuers",
-    "ja": "西ベンガル炭鉱爆発、57人と2日間連絡取れず　有毒ガスで救助隊員5人倒れる"
+    "en": "Chinakuri mine death toll rises to five, 53 miners still trapped; Army and Australian experts called in",
+    "ja": "チナクリ炭鉱、死者5人に　53人なお閉じ込め　軍と豪専門家投入へ"
    },
    "summary": {
-    "en": "Rescuers had still not reached 57 miners trapped in the Chinakuri coal mine in West Bengal by late Dec 15, more than 48 hours after an explosion, with carbon monoxide above 2,000 ppm against a 50 ppm permissible limit. Teams had advanced about 1,190 metres of an estimated 3,000 metres, ventilation was restored only to level 27 of 32, and five rescuers fainted; death-toll reports conflicted late Tuesday and need re-verification.",
-    "ja": "西ベンガル州チナクリ炭鉱では爆発から48時間以上たった15日夜も、地下に閉じ込められた57人と連絡が取れていない。一酸化炭素は許容限界50ppmに対し2,000ppmを超え、救助隊は推定3,000メートルのうち約1,190メートルまで進んだ。換気は32レベルのうち27レベルまで復旧し、隊員5人がガスで倒れた。死者数は報道が食い違うため要再確認。"
+    "en": "Four bodies were found inside the blast-hit Chinakuri coal mine on Dec 15, taking the death toll to five, with 53 miners still trapped more than 53 hours after Sunday's explosion; five rescuers lost consciousness from toxic gas, suspending rescue for 2-4 hours. Rescuers have advanced about 1,190 m to level 27 of 32. Chief Minister Suvendu Adhikari said an Army team would join Tuesday night and Australian specialists were expected Wednesday. Earlier official counts conflicted (57 trapped, 1-2 dead); the 53/5 figures are the latest.",
+    "ja": "爆発したチナクリ炭鉱で15日に遺体4体が見つかり、死者は5人となった。日曜夜の爆発から53時間以上が過ぎても53人が閉じ込められたままで、救助隊員5人が有毒ガスで意識を失い、救助は2〜4時間中断した。救助隊は32レベルのうち27レベルまで約1190メートル進んだ。州首相は軍の部隊が火曜夜に合流し、オーストラリアの専門家が水曜に到着予定だと述べた。当初の公式発表（閉じ込め57人、死者1〜2人）と数字が食い違っており、53人・5人が最新値。"
    },
    "sources": [
-    "Jagran",
-    "ABP Live",
-    "Patrika"
+    "Onmanorama",
+    "The Hindu"
    ]
   },
   {
@@ -2937,17 +3035,16 @@
    "date": "2026-12-14",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Peru declares 90-day national sanitary emergency as dengue deaths reach 252",
-    "ja": "ペルー、デング熱死者252人で90日間の全国衛生緊急事態を宣言"
+    "en": "Peru dengue cases top 165,000 with 254 deaths; Congress demands maximum-level emergency",
+    "ja": "ペルー、デング熱16万5000人超・死者254人　国会が最高レベルの緊急事態宣言を要求"
    },
    "summary": {
-    "en": "Peru has declared a 90-day national sanitary emergency covering 24 departments and Callao. The health ministry counted 159,624 dengue cases and 252 deaths in the year to Dec 11, with Lambayeque and La Libertad accounting for about 60% of deaths and ICU occupancy at 89%. A budget of S/300.8 million was allocated and 1.4 million vaccine doses ordered, arriving in March at the earliest.",
-    "ja": "ペルーは24県とカヤオを対象に90日間の全国衛生緊急事態を宣言した。保健省によると12月11日までのデング熱は159,624例、死者252人で、死者の約6割がランバイェケとラリベルタに集中し、ICU占有率は89%である。予算3億80万ソルが計上され、ワクチン140万回分が発注されたが到着は早くて3月である。"
+    "en": "Peru's congressional Health Commission on Dec 15 demanded the executive declare a level-5 (maximum) emergency, citing 165,077 dengue cases and 254 deaths as of Dec 14 (CDC/Minsa) and 87.4% national ICU occupancy. This follows the 90-day national health emergency decreed Dec 13 covering all 24 departments plus Callao, with about 300 million soles allocated.",
+    "ja": "ペルー国会の保健委員会は15日、12月14日時点でデング熱感染者16万5077人、死者254人（CDC・保健省）、全国ICU占有率87.4%を挙げ、最高レベル5の緊急事態宣言を政府に要求した。13日には全24県とカヤオを対象とする90日間の国家保健緊急事態が布告され、約3億ソルが充てられている。"
    },
    "sources": [
-    "Reuters",
-    "gob.pe / Minsa",
-    "El Comercio"
+    "Congreso del Peru (official)",
+    "Reuters via La Nacion"
    ]
   },
   {
