@@ -548,10 +548,10 @@
    "region": "Americas",
    "place": "Canada",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Canada's Carney says no 'bad deal' with US as auto tariffs threaten to rise 25% to 50% on Jan 1, 2027",
-    "ja": "カナダ首相「悪い取引はしない」　米自動車関税は2027年1月1日に25％から50％へ引き上げの恐れ"
+    "en": "Carney says Canada will not sign a 'bad deal' with US, will launch Brazil free-trade talks",
+    "ja": "カーニー首相、米国との「悪い合意」は拒否　ブラジルとFTA交渉開始へ"
    },
    "sources": [
     "Reuters via Times of India",
@@ -773,10 +773,10 @@
    "region": "Europe",
    "place": "Spain",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Vox sues over Melilla election result after electoral board rejects challenge",
-    "ja": "スペインVox、メリリャ選挙結果を最高裁へ提訴　選管は異議却下済み"
+    "en": "Vox asks Supreme Court to annul Melilla election and rerun it within three months",
+    "ja": "スペインVox、メリリャ選挙無効と3か月以内の再選挙を最高裁に請求"
    },
    "sources": [
     "El Pais",
@@ -1308,9 +1308,193 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 04:11 JST",
+ "edition": "2026-12-16 04:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "japan-takaichi-xi-talk",
+   "region": "Asia",
+   "place": "Japan / China",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Takaichi and Xi hold 90-second standing talk at G20 as Japan warns against changing status quo by force",
+    "ja": "高市首相と習主席、G20で通訳交え1分半の立ち話　内容は不明"
+   },
+   "summary": {
+    "en": "Japanese PM Sanae Takaichi spoke with Chinese President Xi Jinping through an interpreter for about 1.5 minutes before the Dec 15 G20 session in Miami; the content was not disclosed. She had earlier approached Xi to shake hands and offer condolences for the Dec 14 Gansu earthquake, then told the summit unilateral attempts to change the status quo by force or coercion must never be allowed, without naming China.",
+    "ja": "高市早苗首相は15日のG20セッション開始前、習近平国家主席と通訳を交えて約1分半立ち話をした。内容は明らかになっていない。高市首相は先に歩み寄って握手し、14日の甘粛省地震へのお見舞いを伝え、その後の演説では力や威圧による一方的な現状変更は決して認められないと述べた。"
+   },
+   "sources": [
+    "KBC",
+    "CTS/CNA",
+    "SCMP"
+   ]
+  },
+  {
+   "id": "finland-surveillance-amendment",
+   "region": "Europe",
+   "place": "Finland",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Finland votes 172-21 to amend constitution for wider surveillance powers",
+    "ja": "フィンランド、監視権限拡大へ憲法改正を172対21で可決"
+   },
+   "summary": {
+    "en": "Finland's parliament on Dec 15 approved by 172 votes to 21, in two votes, a constitutional amendment to Article 10 on privacy of home and communications. It creates the legal basis for police and intelligence services to monitor homes and confidential communications to prevent serious crimes threatening society, without concrete suspicion of a specific offence. Separate legislation is still needed; Finland shares a 1,340 km border with Russia.",
+    "ja": "フィンランド議会は12月15日、住居と通信の秘密を定める憲法10条の改正を172対21で可決した。社会を脅かす重大犯罪の防止のため、具体的な嫌疑がなくても警察・情報機関が住居や秘密通信を監視できる法整備の根拠になる。実際の権限には別途立法が必要で、ロシアとの国境は1,340kmに及ぶ。"
+   },
+   "sources": [
+    "Anadolu",
+    "Yle via UNN/Euronews"
+   ]
+  },
+  {
+   "id": "syria-starlink-licence",
+   "region": "Middle East",
+   "place": "Syria",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Syria grants SpaceX nationwide Starlink licence, with ID checks for users",
+    "ja": "シリア、SpaceXにスターリンク全国免許　利用者に本人確認義務"
+   },
+   "summary": {
+    "en": "Syria's telecom regulator on Dec 15 licensed SpaceX to provide Starlink broadband across Syria's land, territorial waters and airspace, signed in Damascus with Communications Minister Abdul Salam Haykal present. The licence requires identity verification including for existing users, data-privacy protection and Arabic publication of prices and terms. No launch date or prices were announced.",
+    "ja": "シリアの通信規制当局は12月15日、SpaceXに国内全域・領海・領空でのスターリンク提供を許可した。既存利用者を含む本人確認、個人情報保護、料金・条件のアラビア語公表が義務付けられる。商用開始日と料金は未発表。"
+   },
+   "sources": [
+    "Reuters",
+    "Anadolu",
+    "Jerusalem Post"
+   ]
+  },
+  {
+   "id": "iran-blockade-order-claim",
+   "region": "Middle East",
+   "place": "Iran",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran says forces ordered to fire on US warships enforcing naval blockade",
+    "ja": "イラン「米海軍封鎖を破る第一命令」　接近する米艦への攻撃示唆"
+   },
+   "summary": {
+    "en": "Iran's Supreme National Security Council secretary Mohsen Rezaei said a first order had been issued to break the US naval blockade of Iranian ports and that US warships coming within an unspecified distance of Iranian ships would be targeted. CENTCOM said it had redirected 170 commercial vessels since the blockade resumed on July 14 and protected more than 4,500 Hormuz transits. No engagement linked to the order had been reported by Dec 15, and the order was not independently verified.",
+    "ja": "イラン最高国家安全保障会議のレザイー事務局長は、イラン港湾に対する米海軍封鎖を破る第一命令が出され、イラン船舶に一定距離まで接近する米艦は標的になると述べた。米中央軍は7月14日の封鎖再開以来、商船170隻を迂回させ、ホルムズ海峡では4,500隻超の航行を保護したとしている。15日時点でこの命令に伴う交戦は報じられておらず、命令自体も独立確認されていない。"
+   },
+   "sources": [
+    "The Times",
+    "Tert.am"
+   ]
+  },
+  {
+   "id": "germany-tax-reform-delay",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "German coalition fails to agree income-tax relief before Christmas",
+    "ja": "ドイツ連立、所得税減税で合意できず　クリスマス前決定は見送り"
+   },
+   "summary": {
+    "en": "Germany's CDU/CSU-SPD coalition failed on Dec 15 to agree to pass even part of the income-tax reform this week, so higher basic and child allowances will not be decided before the Bundestag Christmas break. The Union insists tax reform, including a higher rate for very high incomes, move with labour-market reform; relief is reported worth 10 billion euros over 2027-2028 and could still apply retroactively from Jan 1.",
+    "ja": "ドイツのCDU/CSUとSPDの連立は12月15日、所得税改革の一部先行可決でも合意できず、基礎控除・児童控除の引き上げは連邦議会のクリスマス休会前に決まらなくなった。CDU/CSUは高所得者への増税を含む税制改革と労働市場改革の同時進行を主張する。減税規模は2027～28年で100億ユーロと報じられ、1月1日に遡って適用する可能性も示された。"
+   },
+   "sources": [
+    "dpa",
+    "dpa-AFX"
+   ]
+  },
+  {
+   "id": "brazil-stf-dosimetry",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Courts",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Supreme Court reaches 7-0 to uphold law that may cut Bolsonaro and Jan. 8 sentences",
+    "ja": "ブラジル最高裁、ボルソナロ氏らの減刑につながる量刑法を7対0で合憲方向"
+   },
+   "summary": {
+    "en": "Justice Carmen Lucia joined six colleagues on Dec 15, making it 7-0 to uphold the Dosimetry Law, which can reduce sentences for former president Jair Bolsonaro and 454 others convicted over the coup plot and Jan. 8 attacks. Three justices still had until 23:59 local time to vote, and any reduction requires individual review, not automatic release.",
+    "ja": "カルメン・ルシア判事が15日に加わり、量刑法の合憲を支持する票は7対0となった。同法はボルソナロ前大統領とクーデター計画・1月8日事件の有罪者454人の刑を軽減しうる。残り3判事の投票期限は15日23時59分で、減刑は自動ではなく個別審査が必要。"
+   },
+   "sources": [
+    "UOL",
+    "SBT News"
+   ]
+  },
+  {
+   "id": "india-chinakuri-mine",
+   "region": "Asia",
+   "place": "India",
+   "field": "Disaster",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "57 miners still trapped with no contact two days after Chinakuri coal mine blast; gas fells five rescuers",
+    "ja": "西ベンガル炭鉱爆発、57人と2日間連絡取れず　有毒ガスで救助隊員5人倒れる"
+   },
+   "summary": {
+    "en": "Rescuers had still not reached 57 miners trapped in the Chinakuri coal mine in West Bengal by late Dec 15, more than 48 hours after an explosion, with carbon monoxide above 2,000 ppm against a 50 ppm permissible limit. Teams had advanced about 1,190 metres of an estimated 3,000 metres, ventilation was restored only to level 27 of 32, and five rescuers fainted; death-toll reports conflicted late Tuesday and need re-verification.",
+    "ja": "西ベンガル州チナクリ炭鉱では爆発から48時間以上たった15日夜も、地下に閉じ込められた57人と連絡が取れていない。一酸化炭素は許容限界50ppmに対し2,000ppmを超え、救助隊は推定3,000メートルのうち約1,190メートルまで進んだ。換気は32レベルのうち27レベルまで復旧し、隊員5人がガスで倒れた。死者数は報道が食い違うため要再確認。"
+   },
+   "sources": [
+    "Jagran",
+    "ABP Live",
+    "Patrika"
+   ]
+  },
+  {
+   "id": "thailand-sirikit-cremation",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand holds royal cremation for Queen Sirikit today; 973 flower-offering sites, markets closed",
+    "ja": "タイでシリキット王太后の火葬式典きょう16日　全国973か所で献花、市場は休場"
+   },
+   "summary": {
+    "en": "Thailand holds the royal cremation of Queen Sirikit, the Queen Mother, on Dec 16 at Sanam Luang in Bangkok, with the urn procession at 07:00, the ceremony at 16:30 and the cremation at 22:00. The government set up 973 sandalwood-flower offering sites, 93 in Bangkok and 880 in the provinces, declared a special public holiday, and the stock market and financial institutions are closed.",
+    "ja": "タイでは16日、バンコクのサナームルアンでシリキット王太后の王室火葬式典が行われる。07時に遺骨の行列、16時30分に式典、22時に実際の火葬が予定されている。政府はバンコク93か所、地方880か所の計973か所に献花台を設け、特別公休日とし、株式市場と金融機関は休場する。"
+   },
+   "sources": [
+    "Siam Rath",
+    "Thaiger",
+    "Thairath"
+   ]
+  },
+  {
+   "id": "italy-military-procurement",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy military procurement requests exceed €45bn under Meloni, watchdog says",
+    "ja": "イタリアの軍事調達申請、メローニ政権下で450億ユーロ超"
+   },
+   "summary": {
+    "en": "Military procurement requests in Italy have risen to more than €45 billion under Prime Minister Giorgia Meloni, about 20% more than the previous legislature, covering more than 80 programmes since 2023, Reuters reported citing watchdog Milex on Dec 15.",
+    "ja": "イタリアの軍事調達申請額はメローニ首相の下で450億ユーロを超え、前議会期より約20%増えた。2023年以降80超のプログラムが対象だと、監視団体Milexを引用してロイターが15日に報じた。"
+   },
+   "sources": [
+    "Reuters",
+    "Milex"
+   ]
+  },
   {
    "id": "argentina-cpi-november",
    "region": "Americas",
@@ -1745,12 +1929,12 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Severe Tropical Cyclone Yani batters Pukapuka, heads for Nassau under state of emergency",
-    "ja": "強い熱帯低気圧ヤニ、クック諸島プカプカを直撃しナッソーへ　非常事態宣言下"
+    "en": "Cyclone Yani downgraded to category 2 after battering Pukapuka and Nassau; no injuries, widespread damage",
+    "ja": "サイクロン「ヤニ」、カテゴリー2に弱まる　クック諸島で建物被害、けが人なし"
    },
    "summary": {
-    "en": "Emergency management said the worst had passed Pukapuka, with sustained winds about 130 km/h and gusts to 190 km/h, while Nassau faced destructive winds up to 150 km/h and gusts to 205 km/h forecast. Fiji Met Service had Yani moving southwest at about 8 km/h as a Category 3 system; the casualty and damage toll is not yet established.",
-    "ja": "非常管理当局によると、プカプカでは最悪期を過ぎたが、持続風速約130km/h、突風190km/hを記録した。ナッソーでは最大150km/h、突風205km/hが予想される。フィジー気象局はヤニをカテゴリー3で時速約8kmで南西進中とし、死傷・被害の全容は未確定。"
+    "en": "Severe Tropical Cyclone Yani weakened from category 3 to category 2 after passing the northern Cook Islands atolls of Pukapuka and Nassau, where a state of emergency remained in force and no injuries were reported despite widespread damage and roofing blown off. The centre was about 10 km northeast of Nassau with sustained winds around 110 km/h gusting to 155 km/h, easing Wednesday as it moved south.",
+    "ja": "猛烈な熱帯サイクロン「ヤニ」はクック諸島北部のプカプカ島とナッソー島を通過後、カテゴリー3から2に弱まった。非常事態宣言は続くが、けが人の報告はなく、建物や住宅に広い被害が出て屋根が吹き飛ばされた。最大風速約110キロ、瞬間最大約155キロで、16日にかけて南下し弱まる見通し。"
    },
    "sources": [
     "RNZ Pacific via Scoop",
@@ -2334,13 +2518,13 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil court 5–0 to keep 5x2 workweek transition starting Dec 16; one more vote for majority",
-    "ja": "ブラジル最高裁、週5日勤務への移行維持で5対0　過半数まであと1票",
+    "en": "Brazil Supreme Court forms 6-0 majority to start 5-day workweek transition Dec 16",
+    "ja": "ブラジル最高裁、週5日勤務への移行を16日開始で6対0の過半数",
     "pt": "STF forma 5 a 0 para manter transição da escala 5x2 a partir de 16 de dezembro"
    },
    "summary": {
-    "en": "Five Supreme Court justices had voted by Dec 15 to maintain the calendar cutting the workweek from 44 to 42 hours from Dec 16 with two paid rest days and no salary cut, reaching 40 hours from Dec 16, 2027; Zanin joined Dino, Moraes, Cármen Lúcia and Gilmar Mendes, with no contrary vote. One more vote makes a majority; the virtual session closes at 23:59 Brasília time on Dec 15.",
-    "ja": "ブラジル最高裁では12月15日までに判事5人が、12月16日から週労働時間を44時間から42時間へ減らし有給休日2日・賃金削減なし、2027年12月16日から40時間とする日程の維持に投票した。ザニンがジーノ、モラエス、カルメン・ルシア、ジルマル・メンデスに加わり、反対票はない。過半数まであと1票で、バーチャル審理は15日23時59分（ブラジリア時間）に締め切られる。",
+    "en": "The STF reached 6-0 in virtual session on Dec 15 to keep the transition ending the 6x1 schedule, rejecting business groups' request to delay. From Dec 16 the maximum week falls from 44 to 42 hours with two paid rest days and no salary cut; the definitive 40-hour cap arrives in December 2027.",
+    "ja": "最高裁はバーチャル審理で6対0となり、週6日勤務を終わらせる移行日程の維持で過半数を形成した。12月16日から上限は週44時間から42時間へ下がり、有給休日は2日、賃金削減はない。最終的な週40時間は2027年12月から。",
     "pt": "Cinco ministros do STF votaram até 15 de dezembro para manter o calendário que reduz a jornada de 44 para 42 horas a partir de 16 de dezembro, chegando a 40 horas em 16 de dezembro de 2027, sem voto contrário."
    },
    "sources": [
@@ -3659,8 +3843,8 @@
    "date": "2026-12-15",
    "field": "Politics",
    "headline": {
-    "en": "Venezuela pardon: 141 political prisoners freed overnight, Foro Penal says",
-    "ja": "ベネズエラ恩赦、政治犯141人が一夜で釈放とフォロ・ペナル"
+    "en": "Venezuela frees at least 148 prisoners after pardon for more than 1,000",
+    "ja": "ベネズエラ、1000人超への恩赦で少なくとも148人を釈放"
    },
    "id": "venezuela-pardon",
    "place": "Venezuela",
@@ -3671,10 +3855,10 @@
     "Clarin"
    ],
    "summary": {
-    "en": "Foro Penal verified 141 political prisoners released by 01:00 on Dec 15, up from 103 confirmed by 23:00 the night before, after a pardon covering more than 1,000 people. About 321 political detainees remained by its conservative count; no official beneficiary list has been published.",
-    "ja": "フォロ・ペナルは12月15日01時までに政治犯141人の釈放を確認した。前夜23時時点の103人から増えた。恩赦対象は1,000人超。同団体の保守的な集計では政治的被拘束者は約321人残り、公式名簿は未公表である。"
+    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal said 148 people had been released by early Dec 15, up from 141 overnight; counts of those still held differ between reports and no official beneficiary list had been published.",
+    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力などをめぐり起訴・有罪となった1000人超を対象とする恩赦に署名し、うち300人超が拘束中だった。人権団体フォロ・ペナルは15日未明までに148人の釈放を確認した。残る拘束者数は報道により異なり、政府の対象者名簿は未公表。"
    },
-   "tag": "REPORTED"
+   "tag": "ONGOING"
   },
   {
    "date": "2026-12-14",
