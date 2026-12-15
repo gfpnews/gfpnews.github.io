@@ -1,6 +1,97 @@
 {
  "briefs": [
   {
+   "id": "brazil-dosimetria",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil court Dosimetria sentencing-law vote already 6-0 to uphold; closes Dec 15 night, 455 convicts affected",
+    "ja": "ブラジル最高裁の量刑再計算法投票は6対0で合憲優勢　15日夜締切、対象は455人"
+   },
+   "sources": [
+    "UOL Noticias",
+    "Gazeta do Parana"
+   ]
+  },
+  {
+   "id": "brazil-ldo-delay",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Congress postpones 2027 budget-guidelines vote again, to Dec 17; surplus target R$73.22bn",
+    "ja": "ブラジル議会、2027年予算指針の採決を再延期し12月17日へ　黒字目標732.2億レアル"
+   },
+   "sources": [
+    "Agencia Senado",
+    "Estadao Conteudo",
+    "Radio Corredor"
+   ]
+  },
+  {
+   "id": "portugal-mortgage",
+   "region": "Europe",
+   "place": "Portugal",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Portugal extends state mortgage guarantee for first-home buyers aged 18-35 to end of 2027",
+    "ja": "ポルトガル、18〜35歳の初回住宅購入者向け国家住宅ローン保証を2027年末まで延長"
+   },
+   "sources": [
+    "Diario da Republica (Portaria 564/2026/1)",
+    "ECO"
+   ]
+  },
+  {
+   "id": "italy-manovra",
+   "region": "Europe",
+   "place": "Italy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy 2027 budget amendments deposited; commission voting Dec 15-16, floor debate from Dec 18",
+    "ja": "イタリア2027年予算の修正案提出　委員会採決は15〜16日、本会議審議は18日から"
+   },
+   "sources": [
+    "Borsa Magazine",
+    "Commercialista Telematico"
+   ]
+  },
+  {
+   "id": "tanzania-china",
+   "region": "Africa",
+   "place": "Tanzania / China",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tanzania and China sign 5 development agreements worth over TSh367bn, including 4 polytechnics",
+    "ja": "タンザニアと中国、3,670億シリング超の開発協定5件に署名　職業訓練校4校を含む"
+   },
+   "sources": [
+    "Daily News (Tanzania)",
+    "The Citizen"
+   ]
+  },
+  {
+   "id": "uk-cyber-bill",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UK Cyber Security and Resilience Bill clears Parliament, awaits Royal Assent",
+    "ja": "英国サイバーセキュリティ・レジリエンス法案が議会を通過、国王裁可待ち"
+   },
+   "sources": [
+    "MLex",
+    "UK Parliament Order Paper"
+   ]
+  },
+  {
    "id": "thailand-tradein",
    "region": "Asia",
    "place": "Thailand",
@@ -22,8 +113,8 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Greece votes on 2027 budget on Dec 15 evening amid public-sector stoppage and 24-hour taxi strike; result pending",
-    "ja": "ギリシャ、15日夜に2027年予算を採決　公務員ストとタクシー24時間ストの中、結果待ち"
+    "en": "Greece votes on 2027 budget Dec 15 at 20:00 EET amid stoppages and 24-hour taxi strike; government holds 156 of 300 seats",
+    "ja": "ギリシャ、15日20時に2027年予算を採決　公務員停止とタクシー24時間ストの中、与党は300議席中156"
    },
    "sources": [
     "BankingNews.gr",
@@ -37,8 +128,8 @@
    "date": "2026-12-15",
    "tag": "REPORTED / ONGOING",
    "headline": {
-    "en": "Hungary signals no veto on opening Ukraine's final two EU accession clusters; decision due Dec 15 afternoon",
-    "ja": "ハンガリー、ウクライナEU加盟交渉の最後の2分野開始に拒否権を行使しない意向　15日午後に決定"
+    "en": "Hungary and France signal no veto on Ukraine's final two EU accession clusters; COELA decision due Dec 15 afternoon",
+    "ja": "ハンガリーとフランス、ウクライナのEU加盟最終2分野への拒否権行使なしを示唆　15日午後に決定予定"
    },
    "sources": [
     "European Pravda",
@@ -143,8 +234,8 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Dutch Senate votes Dec 15 on 2027 tax package and Box 3 wealth-tax reform; results due Dec 16 morning JST",
-    "ja": "オランダ上院、15日に2027年税制法案とボックス3資産課税改革を採決　結果は日本時間12月16日朝"
+    "en": "Dutch Senate votes Dec 15 on 2027 tax package (13:35 CET) and Box 3 wealth-tax reform (19:30 CET); results pending",
+    "ja": "オランダ上院、15日に2027年税制法案（13時35分）とBox 3資産課税改革（19時30分）を採決　結果待ち"
    },
    "id": "netherlands-box3",
    "place": "Netherlands",
@@ -158,8 +249,8 @@
   {
    "date": "2026-12-15",
    "headline": {
-    "en": "Spain 2027 pension rise (+3.5%, minima up to +14.2%) still awaiting cabinet approval announcement; validation Dec 22",
-    "ja": "スペイン2027年年金引き上げ（+3.5%、最低年金は最大+14.2%）、閣議承認の発表待ち　22日に検証手続き"
+    "en": "Spain 2027 pension rise (+3.5%, minima up to +14.2%) still awaiting cabinet approval; convalidation vote Dec 22",
+    "ja": "スペイン2027年年金引き上げ（+3.5%、最低額は最大+14.2%）、閣議承認待ち　12月22日に追認投票"
    },
    "id": "spain-pension",
    "place": "Spain",
@@ -167,7 +258,7 @@
    "sources": [
     "El Pais",
     "Cadena SER",
-    "Infobae Espana"
+    "EFE"
    ],
    "tag": "ONGOING"
   },
@@ -356,9 +447,148 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-15 19:41 JST",
+ "edition": "2026-12-15 20:11 JST",
  "edition_date": "2026-12-15",
  "stories": [
+  {
+   "id": "us-comey",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Politics",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US judge dismisses third criminal case against ex-FBI director Comey as time-barred",
+    "ja": "米連邦判事、コミー元FBI長官への3件目の刑事事件を時効で却下",
+    "es": "Un juez federal desestima el tercer caso penal contra el exdirector del FBI Comey por prescripción",
+    "pt": "Juiz federal rejeita terceiro processo criminal contra ex-diretor do FBI Comey por prescrição"
+   },
+   "summary": {
+    "en": "Federal judge Trevor McFadden, a Trump appointee, dismissed the Justice Department's third criminal case against former FBI director James Comey over an alleged 2016 classified leak to a New York Times reporter. The judge ruled the placeholder criminal information filing was a legal nullity that could not extend the 10-year statute of limitations, which requires a grand-jury indictment. The ruling was on timeliness, not the merits; President Trump said prosecutors would refile. A separate second case against Comey remains ongoing.",
+    "ja": "トランプ大統領が任命したトレバー・マクファデン連邦判事は、2016年の機密漏洩疑惑をめぐるジェームズ・コミー元FBI長官への司法省の3件目の刑事事件を却下した。判事は、暫定的な刑事情報の提出は法的に無効で、10年の公訴時効を延長できないと判断した。時効延長には大陪審の起訴が必要とされる。判断は時効に関するもので事件の実体には触れておらず、トランプ大統領は検察が再提出すると述べた。コミー氏への別の2件目の事件は継続中である。"
+   },
+   "sources": [
+    "Reuters",
+    "CNN",
+    "AP"
+   ]
+  },
+  {
+   "id": "aes-iran",
+   "region": "Africa",
+   "place": "Niger / Mali / Burkina Faso / Iran",
+   "field": "Politics",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sahel alliance AES and Iran agree strategic partnership including defence and unified force support",
+    "ja": "サヘル同盟AESとイラン、防衛・統一部隊支援を含む戦略的パートナーシップに合意",
+    "fr": "L'AES et l'Iran conviennent d'un partenariat stratégique incluant la défense et le soutien à la Force unifiée",
+    "ar": "تحالف دول الساحل وإيران يتفقان على شراكة استراتيجية تشمل الدفاع ودعم القوة الموحدة"
+   },
+   "summary": {
+    "en": "The first AES-Iran foreign-ministers' consultation in Niamey, with ministers Traore, Diop, Sangare and Araghchi, agreed a strategic, pragmatic and solidarity partnership in defence and security, including strengthening the AES Unified Force against terrorism, plus trade, mining, agriculture, health, energy and technology cooperation. A joint technical follow-up committee was created and the second ministerial meeting set for Tehran in 2027. The joint statement condemned recent US-Israeli attacks on Iran and unilateral sanctions.",
+    "ja": "ニアメで開かれたAES（ニジェール・マリ・ブルキナファソ）とイランの初の外相協議で、トラオレ、ディオプ、サンガレ、アラグチ各外相は、防衛・安全保障における戦略的で実務的な連帯パートナーシップに合意した。テロ対策のためのAES統一部隊の強化のほか、貿易、鉱業、農業、保健、エネルギー、技術協力が含まれる。共同技術フォローアップ委員会が設置され、第2回閣僚会合は2027年にテヘランで開かれる。共同声明は最近の米イスラエルによるイラン攻撃と一方的制裁を非難した。"
+   },
+   "sources": [
+    "ActuNiger",
+    "Le Quotidien",
+    "Le Monde",
+    "IRNA"
+   ]
+  },
+  {
+   "id": "rwanda-uwase",
+   "region": "Africa",
+   "place": "Rwanda / DR Congo",
+   "field": "Politics",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Rwanda promotes EU-sanctioned official Alice Uwase to first minerals minister",
+    "ja": "ルワンダ、EU制裁対象のアリス・ウワセ氏を初代鉱物資源相に起用",
+    "fr": "Le Rwanda nomme Alice Uwase, visée par des sanctions de l'UE, première ministre des Ressources minérales",
+    "pt": "Ruanda nomeia Alice Uwase, sancionada pela UE, como primeira ministra dos Recursos Minerais"
+   },
+   "summary": {
+    "en": "President Kagame created a Ministry of Mineral Resources and appointed Alice Uwase its first minister on Dec 14, three days after EU sanctions on her took effect on Dec 11 under Regulation 2026/2730 (asset freeze and EU travel ban; the regime, renewed to Dec 12, 2027, now lists 23 individuals and 1 entity). The EU alleges minerals from rebel-held eastern DR Congo are trafficked into Rwanda, mixed with domestic output and exported as Rwandan; Rwanda denies backing the rebels. Rwanda targets $2.17bn in mineral revenue by 2029.",
+    "ja": "カガメ大統領は鉱物資源省を新設し、12月14日にアリス・ウワセ氏を初代大臣に任命した。同氏へのEU制裁（規則2026/2730、資産凍結とEU渡航禁止）が12月11日に発効してから3日後のことである。制裁制度は2027年12月12日まで延長され、現在23個人と1団体が対象となっている。EUは、反政府勢力支配下のコンゴ民主共和国東部の鉱物がルワンダへ密輸され、国内産と混ぜられてルワンダ産として輸出されていると主張する。ルワンダは反政府勢力支援を否定している。ルワンダは2029年までに鉱物収入21.7億ドルを目指す。"
+   },
+   "sources": [
+    "Reuters",
+    "IGIHE",
+    "The New Times"
+   ]
+  },
+  {
+   "id": "argentina-us-tech",
+   "region": "Americas",
+   "place": "Argentina / United States",
+   "field": "Economy",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina and US sign technological prosperity memorandum on nuclear, energy, AI and minerals",
+    "ja": "アルゼンチンと米国、原子力・エネルギー・AI・鉱物をめぐる技術繁栄覚書に署名",
+    "es": "Argentina y EE. UU. firman un memorando de prosperidad tecnológica sobre energía nuclear, energía, IA y minerales",
+    "pt": "Argentina e EUA assinam memorando de prosperidade tecnológica sobre energia nuclear, energia, IA e minerais"
+   },
+   "summary": {
+    "en": "Argentina and the US signed a Technological Prosperity memorandum in Miami/Doral, the sixth such US agreement and the first in the Western Hemisphere, covering civil nuclear energy including small modular reactors, Vaca Muerta oil and gas and LNG, artificial intelligence, critical minerals such as copper and lithium, space and telecoms. It was signed by foreign minister Pablo Quirno and White House science director Michael Kratsios. The memorandum sets no amounts; a reported possible $3.5bn Eximbank financing for a roughly $10bn Patagonia AI data centre is single-source and unconfirmed.",
+    "ja": "アルゼンチンと米国はマイアミ／ドラルで技術繁栄覚書に署名した。米国にとって同種の6件目、西半球では初の合意で、小型モジュール炉を含む民生原子力、バカ・ムエルタの石油・ガスとLNG、人工知能、銅やリチウムなどの重要鉱物、宇宙、通信を対象とする。署名者はキルノ外相とホワイトハウス科学技術政策局のクラツィオス局長。覚書に金額の定めはなく、パタゴニアの約100億ドルのAIデータセンターへの35億ドルの輸出入銀行融資の可能性という報道は単一情報源で未確認である。"
+   },
+   "sources": [
+    "Infobae",
+    "Clarin",
+    "La Nacion"
+   ]
+  },
+  {
+   "id": "switzerland-budget",
+   "region": "Europe",
+   "place": "Switzerland",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Swiss parliament definitively adopts 2027 federal budget of about CHF 94bn",
+    "ja": "スイス議会、約940億スイスフランの2027年連邦予算を最終採択",
+    "fr": "Le Parlement suisse adopte définitivement le budget fédéral 2027 d'environ 94 milliards de francs",
+    "de": "Schweizer Parlament verabschiedet endgültig Bundesbudget 2027 von rund 94 Mrd. Franken"
+   },
+   "summary": {
+    "en": "Parliament definitively adopted the 2027 federal budget on Dec 15 morning: the Council of States tacitly cleared the last divergences after the National Council approved it on Dec 14 by 108 votes to 52 with 31 abstentions. Spending is about CHF 94bn against revenue of CHF 93.7bn, with a structural balance of CHF 0.6m respecting the debt brake. Agriculture direct payments rise by CHF 84.6m and the armaments credit by CHF 101m.",
+    "ja": "スイス議会は12月15日午前、2027年連邦予算を最終採択した。国民議会が14日に賛成108、反対52、棄権31で承認した後、全州議会が残る相違点を黙認で解消した。歳出は約940億スイスフラン、歳入は937億スイスフランで、構造的収支は60万スイスフランの黒字となり債務ブレーキを守った。農業直接支払いは8,460万スイスフラン、軍備費は1億100万スイスフラン増額される。"
+   },
+   "sources": [
+    "SWI swissinfo.ch (Keystone-ATS)",
+    "Blick",
+    "Le Temps"
+   ]
+  },
+  {
+   "id": "israel-bekaa",
+   "region": "Middle East",
+   "place": "Israel / Lebanon",
+   "field": "War",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli military says it struck Hezbollah weapons-storage sites in Lebanon's Bekaa Valley",
+    "ja": "イスラエル軍、レバノンのベカー高原でヒズボラの武器貯蔵施設を攻撃と発表",
+    "ar": "الجيش الإسرائيلي يقول إنه ضرب مواقع تخزين أسلحة لحزب الله في البقاع",
+    "fr": "L'armée israélienne dit avoir frappé des sites de stockage d'armes du Hezbollah dans la Bekaa"
+   },
+   "summary": {
+    "en": "The Israeli military said it struck underground Hezbollah weapons-storage infrastructure in the Bekaa Valley on Dec 14 evening, including a site previously used for missile production, to prevent rehabilitation of weapons production. No evacuation warnings were issued and there were no immediate casualty reports; Lebanon's National News Agency reported several strikes in the east. The characterisation of the targets is the Israeli military's.",
+    "ja": "イスラエル軍は12月14日夕、レバノンのベカー高原でヒズボラの地下武器貯蔵インフラを攻撃したと発表した。過去にミサイル生産に使われた施設も含まれ、武器生産の再建阻止が目的とされる。避難警告は出されず、死傷者の即時報告はなかった。レバノン国営通信は東部で複数回の攻撃があったと伝えた。標的の性格付けはイスラエル軍側の説明である。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Le Temps",
+    "Lebanon National News Agency"
+   ]
+  },
   {
    "id": "korea-ict-exports",
    "region": "Asia",
@@ -499,19 +729,20 @@
    "date": "2026-12-15",
    "tag": "OFFICIAL / REPORTED",
    "headline": {
-    "en": "Saudi-led coalition says it intercepted Houthi ballistic missile toward Riyadh",
-    "ja": "サウジ主導連合、フーシ派の弾道ミサイルをリヤド上空で迎撃と発表",
-    "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخ باليستي حوثي باتجاه الرياض",
-    "es": "La coalición liderada por Arabia Saudí dice que interceptó un misil balístico hutí hacia Riad"
+    "en": "Saudi-led coalition says it intercepted a Houthi missile toward Riyadh, then 6 drones at midday",
+    "ja": "サウジ主導連合、リヤド向けミサイル迎撃に続き昼にドローン6機を迎撃と発表",
+    "ar": "التحالف بقيادة السعودية يقول إنه اعترض صاروخا حوثيا نحو الرياض ثم 6 مسيّرات ظهرا",
+    "pt": "Coalizão liderada pela Arábia Saudita diz ter interceptado míssil houthi rumo a Riad e depois 6 drones"
    },
    "summary": {
-    "en": "Air defences intercepted and destroyed a ballistic missile launched toward Riyadh early on Dec 15, coalition spokesman Turki al-Malki said, after a civil-defence alert that was later lifted. A Reuters witness heard a boom in the capital; no damage or casualties were stated. It followed a thwarted drone attack on a civilian site in Riyadh on Dec 14.",
-    "ja": "12月15日未明、リヤドに向けて発射された弾道ミサイルを防空部隊が迎撃・破壊したと、連合報道官トゥルキ・アルマリキ氏が発表した。市民防衛の警報はその後解除され、ロイターの目撃者は首都で爆発音を聞いた。被害や死傷者は発表されていない。前日にもリヤドの民間施設を狙ったドローン攻撃が阻止されたとされる。"
+    "en": "The Saudi-led coalition said air defences intercepted and destroyed a Houthi ballistic missile toward Riyadh early on Tuesday, lifting a civil-defence alert; a Reuters witness heard a boom and no damage or casualties were stated. Hours later the coalition said it intercepted 6 more Houthi drones at midday, 3 toward the Riyadh region and 3 toward western Saudi Arabia. No Houthi claim was found by publication; launch attribution is the coalition's.",
+    "ja": "サウジ主導連合は火曜未明、リヤドに向かうフーシ派の弾道ミサイルを迎撃・破壊したと発表し、市民防衛警報は解除された。ロイターの目撃者は爆発音を聞き、被害や死傷者は公表されていない。数時間後、同連合は昼にフーシ派のドローン6機（リヤド方面3機、サウジ西部方面3機）を追加迎撃したと発表した。公表時点でフーシ派の声明は確認できておらず、発射元は連合側の主張である。"
    },
    "sources": [
+    "Saudi Press Agency (SPA)",
     "Reuters",
-    "AFP via Dawn",
-    "Saudi Press Agency"
+    "Arab News",
+    "Gulf News"
    ]
   },
   {
@@ -624,25 +855,29 @@
    "tag": "OFFICIAL / CLAIM"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "field": "Energy",
    "headline": {
-    "en": "Qatari LNG carrier hit by unidentified object in Strait of Hormuz",
-    "ja": "カタールのLNG船がホルムズ海峡で正体不明の物体に被弾"
+    "en": "Qatar condemns Hormuz LNG tanker hit as hostile act; UKMTO reports a second tanker struck",
+    "ja": "カタール、ホルムズ海峡のLNG船被弾を敵対行為と非難　UKMTOは2隻目の被弾も報告",
+    "ar": "قطر تدين استهداف ناقلة غاز في هرمز وتصفه بالعمل العدائي، وUKMTO تبلغ عن ناقلة ثانية",
+    "pt": "Catar condena ataque a navio de GNL em Ormuz como ato hostil; UKMTO relata segundo navio atingido"
    },
    "id": "qatar-lng",
    "place": "Qatar / Strait of Hormuz",
    "region": "Middle East",
    "sources": [
+    "UKMTO",
     "Nakilat",
-    "UKMTO via Arab News",
-    "QNA"
+    "Qatar Ministry of Foreign Affairs",
+    "Reuters",
+    "Anadolu"
    ],
    "summary": {
-    "en": "The Q-Flex LNG carrier Al Kharsaah was damaged by an unidentified object in the Strait of Hormuz. No crew were injured; pollution impact is under investigation and the attacker has not been identified.",
-    "ja": "Q-Flex型LNG船アル・カルサー号がホルムズ海峡で正体不明の物体に当たり損傷。乗員にけがはなく、汚染影響は調査中、攻撃主体は未特定。"
+    "en": "UKMTO said an outbound LNG tanker was hit by an unidentified projectile at 17:00 GMT on Dec 14, 11 nautical miles west of Khasab, Oman, causing an engine-room fire; all crew were safe. Nakilat confirmed its jointly owned Al Kharsaah was damaged by an unidentified object in the Strait of Hormuz the same day, with no crew injured. UKMTO reported a separate tanker hit by an unknown projectile with no significant damage. Qatar's Foreign Ministry condemned the targeting as a hostile act and demanded Iran immediately cease hostile acts against neighbours. Iran's IRGC Navy claimed 2 tankers burned overnight after hitting naval mines; no vessels were identified and the claim is not independently verified.",
+    "ja": "UKMTOによると、12月14日17時（GMT）にオマーンのハサブ西方11海里で出航中のLNGタンカーが正体不明の飛翔体に被弾し機関室で火災が発生したが、乗員は全員無事だった。ナキラートは共同所有のアル・ハルサー号が同日ホルムズ海峡で正体不明の物体により損傷し、乗員に負傷者はいないと確認した。UKMTOは別のタンカー1隻も正体不明の飛翔体に被弾したが大きな損傷はなかったと報告した。カタール外務省はこの標的化を敵対行為と非難し、イランに近隣諸国への敵対行為の即時停止を求めた。イラン革命防衛隊海軍は夜間にタンカー2隻が機雷に触れて炎上したと主張したが、船名は示されておらず独立した裏付けはない。"
    },
-   "tag": "CONFIRMED"
+   "tag": "ONGOING"
   },
   {
    "date": "2026-12-14",
@@ -669,20 +904,22 @@
    "date": "2026-12-14",
    "field": "Trade",
    "headline": {
-    "en": "India–US interim trade deal substantially concluded; 17% tariff expected, not yet in force",
-    "ja": "インド・米国の暫定貿易合意が実質妥結　関税17%見通し、未発効"
+    "en": "India and US confirm substantial conclusion of interim trade talks; tariff rates not announced",
+    "ja": "インドと米国、暫定貿易協定交渉の実質合意を確認　関税率は未発表",
+    "hi": "भारत और अमेरिका ने अंतरिम व्यापार वार्ता के ठोस समापन की पुष्टि की; शुल्क दरें घोषित नहीं",
+    "pt": "Índia e EUA confirmam conclusão substancial das negociações comerciais provisórias; tarifas não anunciadas"
    },
    "id": "india-us-trade",
    "place": "India / United States",
    "region": "Asia",
    "sources": [
+    "The Hindu",
     "Reuters",
-    "New Indian Express",
     "Moneycontrol"
    ],
    "summary": {
-    "en": "India and the US substantially concluded an interim trade deal at the Miami G20. Eligible Indian goods are expected to face a 17% US tariff plus 2–5% MFN, with over 1,850 categories (about $16bn) exempt from additional tariffs. The final text and legal procedures will take 2–3 months; the deal is not yet in force.",
-    "ja": "インドと米国はマイアミG20で暫定貿易合意を実質妥結。対象インド製品への米国関税は17%＋最恵国税率2〜5%の見通し、1,850超の品目（約160億ドル）は追加関税の対象外。最終文書と法手続きに2〜3か月かかり、まだ発効していない。"
+    "en": "At the Doral G20, President Trump and Prime Minister Modi confirmed the substantial conclusion of negotiations for an interim bilateral trade agreement; ministers Goyal and Greer signed a 152-word joint statement and both sides now start internal processes, so the final agreement is not yet signed or in force. The stated aim is to raise bilateral trade from $240bn to $500bn by 2030, with India intending to buy $500bn of US energy, aircraft, GPUs and coking coal over 5 years subject to availability and commercial terms. Some outlets report a 17% US tariff on eligible Indian goods, but Reuters says tariff rates were not announced; the 17% figure is not confirmed.",
+    "ja": "ドラルのG20でトランプ大統領とモディ首相は、暫定二国間貿易協定の交渉が実質合意に達したことを確認した。ゴヤル商工相とグリア通商代表が152語の共同声明に署名し、双方が国内手続きに入るため、最終協定は未署名で未発効である。目標は二国間貿易を2,400億ドルから2030年までに5,000億ドルへ引き上げることで、インドは今後5年間で米国のエネルギー、航空機、GPU、原料炭を5,000億ドル分購入する意向だが、供給可能性と商業条件次第とされる。一部報道はインド製品への米国関税17%と伝えるが、ロイターは関税率は発表されていないとしており、17%は未確認である。"
    },
    "tag": "OFFICIAL / ONGOING"
   },
@@ -1206,20 +1443,21 @@
    "date": "2026-12-15",
    "field": "Labour",
    "headline": {
-    "en": "Brazil court vote on 5x2 work week stands at 4–0, decision pending",
-    "ja": "ブラジル最高裁、週休2日制への移行投票は4対0　決定は未了"
+    "en": "Brazil court vote on 5x2 work week stands at 4-0, closes Dec 15 night; hours would fall 44 to 42, then 40",
+    "ja": "ブラジル最高裁、週5日勤務制の投票は4対0　15日夜締切、労働時間は週44時間から42時間、後に40時間へ",
+    "pt": "Votação do STF sobre escala 5x2 está 4 a 0 e fecha na noite de 15 de dezembro; jornada cairia de 44 para 42 e depois 40 horas",
+    "es": "La votación del Supremo de Brasil sobre la semana 5x2 va 4-0 y cierra la noche del 15 de diciembre"
    },
    "id": "brazil-stf",
    "place": "Brazil",
    "region": "Americas",
    "sources": [
-    "Diário do Transporte",
-    "Sintramog",
-    "Blink News"
+    "UOL Noticias",
+    "O Estado de S.Paulo"
    ],
    "summary": {
-    "en": "Brazil's Supreme Court virtual plenary on the 5x2 transition stands at 4–0 (Dino, Moraes, Cármen Lúcia, Gilmar Mendes), with the session running to Dec 15, 23:59 Brasília time and no majority yet reached. The plan would cut the maximum week from 44 to 42 hours from Dec 16 and 40 hours in December 2027, without salary cuts.",
-    "ja": "ブラジル連邦最高裁の5x2（週5日勤務・2日休）移行に関するバーチャル審理は4対0（ジノ、モラエス、カルメン・ルシア、ジルマル・メンデス各判事）。審理はブラジリア時間12月15日23時59分までで過半数には未達。計画では週上限を44時間から12月16日に42時間、2027年12月に40時間へ、給与削減なしで短縮する。"
+    "en": "Four of 10 sitting justices have voted to keep the 5x2 work-week transition starting Dec 16, cutting maximum weekly hours from 44 to 42 and then to 40 in Dec 2027 under Constitutional Amendment 141/2026, with no salary cut. Five votes are needed for a majority; the virtual plenary closes at 23:59 BRT on Dec 15. A separate vote on the Dosimetria sentencing law, already 6-0, closes at the same time and is a different case.",
+    "ja": "在任判事10人のうち4人が、12月16日開始の週5日勤務制への移行維持に賛成票を投じた。憲法修正141/2026により週の上限労働時間は44時間から42時間へ、2027年12月に40時間へ減り、給与削減はない。過半数には5票が必要で、バーチャル本会議は12月15日23時59分（ブラジリア時間）に締め切られる。量刑再計算法（ドジメトリア）をめぐる別の投票も6対0で同時刻に締め切られるが、こちらは別事件である。"
    },
    "tag": "ONGOING"
   }
