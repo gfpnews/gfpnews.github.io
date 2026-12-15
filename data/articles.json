@@ -1,6 +1,142 @@
 {
  "briefs": [
   {
+   "id": "rajasthan-ucc",
+   "region": "Asia",
+   "place": "India",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Rajasthan becomes fifth Indian state to pass Uniform Civil Code bill, amid Congress walkout; assent still needed",
+    "ja": "インド・ラジャスタン州、統一民法典法案を可決した5州目に　会議派は退席、承認はこれから"
+   },
+   "sources": [
+    "Moneycontrol",
+    "The Wire"
+   ]
+  },
+  {
+   "id": "indonesia-external-debt",
+   "region": "Asia",
+   "place": "Indonesia",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia external debt rises to $461.3bn in October, 30.8% of GDP, central bank says",
+    "ja": "インドネシア対外債務、10月は4,613億ドルでGDP比30.8％　中銀発表"
+   },
+   "sources": [
+    "Bank Indonesia",
+    "Xinhua"
+   ]
+  },
+  {
+   "id": "danang-master-plan",
+   "region": "Asia",
+   "place": "Vietnam",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Da Nang unveils 2050 master plan, hands investment decisions for 13 projects worth $5.23bn",
+    "ja": "ベトナム・ダナン、2050年マスタープラン発表　52.3億ドル・13事業の投資決定を交付"
+   },
+   "sources": [
+    "Da Nang city government",
+    "BNEWS / TTXVN"
+   ]
+  },
+  {
+   "id": "montenegro-albania-eu",
+   "region": "Europe",
+   "place": "Montenegro / Albania",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Montenegro provisionally closes 27th EU chapter, Albania reaches six, in Brussels conferences",
+    "ja": "モンテネグロ、EU加盟交渉で27章目を暫定終了　アルバニアは6章目"
+   },
+   "sources": [
+    "Brussels Signal",
+    "EU Perspectives"
+   ]
+  },
+  {
+   "id": "canada-inflation-nov",
+   "region": "Americas",
+   "place": "Canada",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada inflation cools to 2.4% in November as gasoline prices fall 13.6%",
+    "ja": "カナダ11月インフレ率2.4％に鈍化　ガソリン価格13.6％下落"
+   },
+   "sources": [
+    "Statistics Canada via Wealth Professional",
+    "CBC via BetaVoices"
+   ]
+  },
+  {
+   "id": "brazil-budget-cuts-2027",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula government proposes R$17.9bn cuts to 2027 budget, halving university Pé-de-Meia reserve; approval pending",
+    "ja": "ブラジル政府、2027年予算179億レアル削減を提案　大学生支援の積立は半減、承認はこれから"
+   },
+   "sources": [
+    "Estadão via Portal VV8",
+    "Bahia Fatos News"
+   ]
+  },
+  {
+   "id": "us-lisa-cook-hearing",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-14",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "White House panel holds closed hearing on removing Fed Governor Lisa Cook, who did not attend; no recommendation yet",
+    "ja": "米ホワイトハウス、クックFRB理事解任で非公開聴聞　本人欠席、勧告はまだ"
+   },
+   "sources": [
+    "Wall Street Journal",
+    "New York Post"
+   ]
+  },
+  {
+   "id": "trump-eisenkot-visit",
+   "region": "Middle East",
+   "place": "Israel / United States",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump says Eisenkot likely to visit US next week, Iran path to be decided at meeting; no date announced",
+    "ja": "トランプ氏「アイゼンコート首相が来週訪米へ、イラン対応を決める」　日程未発表"
+   },
+   "sources": [
+    "USA Today",
+    "Jerusalem Post",
+    "Times of Israel"
+   ]
+  },
+  {
+   "id": "apple-intelligence-china",
+   "region": "Asia",
+   "place": "China",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Apple Intelligence launches in mainland China with Alibaba Qwen integrated into Siri",
+    "ja": "Apple Intelligence、中国本土で開始　SiriにアリババのQwenを統合"
+   },
+   "sources": [
+    "OpenInstall (Apple China release)",
+    "AIChangeLife"
+   ]
+  },
+  {
    "id": "oman-dhow-attack",
    "region": "Middle East",
    "place": "Oman / UAE–India",
@@ -610,10 +746,10 @@
    "region": "Europe",
    "place": "Italy",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Italy 2027 budget amendments deposited; commission voting Dec 15-16, floor debate from Dec 18",
-    "ja": "イタリア2027年予算の修正案提出　委員会採決は15〜16日、本会議審議は18日から"
+    "en": "Italy budget committee votes Dec 15–16 on 34 rapporteur amendments; floor debate from Dec 18, final approval by Dec 31",
+    "ja": "イタリア予算委員会、15〜16日に報告者修正34件を採決　本会議は18日から、最終承認は31日まで"
    },
    "sources": [
     "Borsa Magazine",
@@ -930,9 +1066,173 @@
    "tag": "REPORTED"
   }
  ],
- "edition": "2026-12-16 02:11 JST",
+ "edition": "2026-12-16 02:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "mexico-uif-freeze",
+   "region": "Americas",
+   "place": "Mexico",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico freezes accounts of 16 people and firms; press names Nuevo León governor, who denies his accounts are blocked",
+    "ja": "メキシコ、16人・法人の口座を凍結　地元紙はヌエボ・レオン州知事を名指し、知事は否定"
+   },
+   "summary": {
+    "en": "The finance ministry's UIF confirmed on Dec 15 it added 16 persons (8 individuals, 8 companies, across 5 states) to the blocked-persons list at the federal auditor's request, suspending all financial operations as a preventive measure that does not imply a definitive determination of responsibility. Mexican press names Nuevo León governor Samuel García among them; García said his accounts remain active.",
+    "ja": "財務省の金融情報部（UIF）は12月15日、連邦監査院の要請で5州にわたる16者（個人8人・法人8社）を凍結対象リストに追加し、全金融取引を停止したと確認した。予防措置で責任の最終判断ではないとしている。メキシコ紙はヌエボ・レオン州のサムエル・ガルシア知事をその一人と報じたが、知事は口座は使えると否定した。"
+   },
+   "sources": [
+    "El Financiero",
+    "Milenio",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "nigeria-voter-register",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Elections",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria presents final voter register of 100,679,324 for 2027 elections after removing 4.03m invalid names",
+    "ja": "ナイジェリア、2027年選挙の最終有権者名簿を発表　1億679,324人、不正403万件を削除"
+   },
+   "summary": {
+    "en": "INEC chairman Joash Amupitan presented the final verified register in Abuja on Dec 15: 100,679,324 voters, down from 103,428,715 after removing 4,026,443 invalid entries. INEC deferred nationwide revalidation until after the elections; the presidential vote is Jan 16, 2027.",
+    "ja": "選挙委員会（INEC）のジョアシュ・アムピタン委員長は12月15日、アブジャで最終確定した有権者名簿を発表した。有権者は1億679,324人で、不正な403万件を削除し当初の1億342万8,715人から減った。全国再検証は選挙後に延期され、大統領選は2027年1月16日。"
+   },
+   "sources": [
+    "Punch",
+    "TheCable",
+    "Vanguard"
+   ]
+  },
+  {
+   "id": "israel-kallas-visit",
+   "region": "Middle East",
+   "place": "Israel / EU",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EU's Kallas meets Lapid in Jerusalem, first senior foreign visitor to Eisenkot government; Israel to reopen Dublin embassy",
+    "ja": "EU外交代表カッラス氏、エルサレムでラピド氏と会談　アイゼンコート政権への初の要人訪問、ダブリン大使館再開へ"
+   },
+   "summary": {
+    "en": "Kaja Kallas, the first senior foreign diplomat to visit since Prime Minister Gadi Eisenkot's government was sworn in last week, welcomed its priorities of implementing the Gaza peace plan and tackling settler violence, while pressing for more Gaza aid. Foreign minister Lapid announced reopening Israel's Dublin embassy and returning its ambassador to Madrid.",
+    "ja": "先週発足したガディ・アイゼンコート首相の政権にとって初の外国要人訪問となったカヤ・カッラスEU外交代表は、ガザ和平計画の履行と入植者暴力への対処という政権の優先課題を歓迎し、ガザ支援拡大を求めた。ラピド外相はダブリンのイスラエル大使館再開とマドリードへの大使帰任を発表した。"
+   },
+   "sources": [
+    "Reuters",
+    "Jerusalem Post",
+    "Haaretz"
+   ]
+  },
+  {
+   "id": "japan-boj-hike-expected",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bank of Japan set to raise policy rate to 1.5%, a 31-year high, at Dec 17–18 meeting, Reuters reports",
+    "ja": "日銀、17〜18日会合で政策金利を1.5％へ引き上げへ　31年ぶり高水準、ロイター報道"
+   },
+   "summary": {
+    "en": "Reuters reports the Bank of Japan is expected to lift its policy rate 25 basis points from 1.25% to 1.5% on Friday Dec 18, a level unseen since 1995, while signalling conditions remain accommodative and further 2027 hikes are possible. This is an expectation reported ahead of the meeting, not a decision.",
+    "ja": "ロイターによると、日銀は18日金曜日に政策金利を1.25％から0.25ポイント引き上げ、1995年以来となる1.5％とする見通し。金融環境はなお緩和的と示し、2027年の追加利上げの可能性も残すとされる。会合前の報道であり、決定ではない。"
+   },
+   "sources": [
+    "Reuters",
+    "CNA (Reuters wire)"
+   ]
+  },
+  {
+   "id": "korea-kospi-fall",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Markets",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "KOSPI falls 2.36% to 5,010.04 as foreigners sell 2.8 trillion won for an 8th straight session",
+    "ja": "韓国KOSPI、2.36％安の5,010.04　外国人は8営業日連続売り越し、2.8兆ウォン"
+   },
+   "summary": {
+    "en": "The KOSPI closed down 121.20 points at 5,010.04 on Dec 15 after dipping to 4,899.99 intraday; foreign net selling was about 2.80 trillion won on the day and about 10.55 trillion won over 8 sessions, amid AI-trade and US rate concerns. The KOSDAQ rose 0.86% to 740.52.",
+    "ja": "12月15日のKOSPIは121.20ポイント安の5,010.04で引け、日中は4,899.99まで下げた。外国人の売り越しは当日約2.80兆ウォン、8営業日で約10.55兆ウォン。AI関連株と米金利への懸念が背景。KOSDAQは0.86％高の740.52。"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "cook-islands-cyclone-yani",
+   "region": "Oceania",
+   "place": "Cook Islands",
+   "field": "Disaster",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Severe Tropical Cyclone Yani batters Pukapuka, heads for Nassau under state of emergency",
+    "ja": "強い熱帯低気圧ヤニ、クック諸島プカプカを直撃しナッソーへ　非常事態宣言下"
+   },
+   "summary": {
+    "en": "Emergency management said the worst had passed Pukapuka, with sustained winds about 130 km/h and gusts to 190 km/h, while Nassau faced destructive winds up to 150 km/h and gusts to 205 km/h forecast. Fiji Met Service had Yani moving southwest at about 8 km/h as a Category 3 system; the casualty and damage toll is not yet established.",
+    "ja": "非常管理当局によると、プカプカでは最悪期を過ぎたが、持続風速約130km/h、突風190km/hを記録した。ナッソーでは最大150km/h、突風205km/hが予想される。フィジー気象局はヤニをカテゴリー3で時速約8kmで南西進中とし、死傷・被害の全容は未確定。"
+   },
+   "sources": [
+    "RNZ Pacific via Scoop",
+    "The Pasifika"
+   ]
+  },
+  {
+   "id": "us-ice-heart-emoji",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Courts",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "ICE officers testify Bay Area arrests were cleared by supervisor's heart emoji, not arrest warrants",
+    "ja": "米ICE職員が証言　ベイエリアの逮捕は令状でなく上司のハート絵文字で承認"
+   },
+   "summary": {
+    "en": "In two habeas cases brought by 5 people detained in November, officers testified on Dec 14 they stopped vehicles, sent ID photos via Microsoft Teams, and arrested those marked with a heart emoji; in one Nov 27 case warrants were timestamped 7:29 a.m., two minutes after the 7:27 a.m. arrests. The acting San Francisco field director was ordered to testify Dec 16.",
+    "ja": "11月に拘束された5人が起こした人身保護請求2件で、職員は12月14日、車両を止め身分証写真をMicrosoft Teamsで送り、ハート絵文字が付いた者を逮捕したと証言した。11月27日の事例では逮捕7時27分の2分後、7時29分に令状が作成されていた。サンフランシスコ支局長代理は16日の証言を命じられた。"
+   },
+   "sources": [
+    "CNN / AP",
+    "Bloomberg Law"
+   ]
+  },
+  {
+   "id": "south-sudan-uk-sanctions",
+   "region": "Africa",
+   "place": "South Sudan / UK",
+   "field": "Sanctions",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK sanctions four South Sudanese figures over atrocities, adds £6.5m aid ahead of Feb 2027 election",
+    "ja": "英国、南スーダンの4人に制裁　残虐行為関与の疑い、650万ポンドの追加支援も"
+   },
+   "summary": {
+    "en": "Britain imposed asset freezes and travel bans on Johnson Olony, Paul Nang Majok, Oyet Nathaniel Pierino and Thomas Cirillo, suspected of atrocities or undermining the 2018 peace agreement, and added £6.5m in humanitarian aid, taking UK support past £78m this financial year. Elections are scheduled Feb 11, 2027.",
+    "ja": "英国は、残虐行為への関与や2018年和平合意の妨害が疑われるジョンソン・オロニー氏ら4人に資産凍結と渡航禁止を科し、人道支援650万ポンドを追加した。今年度の英国支援は7,800万ポンドを超える。選挙は2027年2月11日予定。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Arab News",
+    "CGTN Africa"
+   ]
+  },
   {
    "id": "brazil-banco-master-pf",
    "region": "Americas",
@@ -1546,22 +1846,22 @@
   {
    "id": "canada-brazil-fta",
    "region": "Americas",
-   "place": "Canada / Brazil",
+   "place": "Brazil / Canada / Mexico",
    "field": "Trade",
    "date": "2026-12-15",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Canada to open FTA talks with Brazil as US trade talks stall",
-    "ja": "カナダ、ブラジルとFTA交渉開始へ　対米交渉は停滞"
+    "en": "Brazil, Canada and Mexico launch trilateral trade and security partnership at G20, annual leaders' meetings from 2027",
+    "ja": "ブラジル・カナダ・メキシコ、G20で3か国連携を発足　貿易・安全保障、2027年から年次首脳会合"
    },
    "summary": {
-    "en": "Prime Minister Carney said at the G20 on Dec 15 that Canada will not accept a bad trade deal with the United States, where talks are at a standstill, and will initiate free-trade negotiations with Brazil as agreed with President Lula, outside the slow Mercosur track. Carney, Lula and Mexico's Sheinbaum also met trilaterally.",
-    "ja": "カーニー首相は12月15日のG20で、停滞する対米交渉で悪い取引は受け入れないと述べ、ルーラ大統領と合意したブラジルとの自由貿易協定交渉を、遅いメルコスール経路の外で開始すると発表した。カーニー、ルーラ、メキシコのシェインバウムの3者会談も行われた。"
+    "en": "Lula, Carney and Sheinbaum issued a joint statement in Miami on Dec 15 launching a trilateral partnership across six areas — multilateral trade, critical minerals, food security, climate, transnational organised crime, and democracy and human rights — and instructed ministers to draw up a work plan ahead of a 2027 leaders' meeting. Canada will also initiate free-trade negotiations with Brazil.",
+    "ja": "ルーラ、カーニー、シェインバウムの3首脳は12月15日、マイアミで共同声明を出し、多国間貿易、重要鉱物、食料安全保障、気候、国境を越える組織犯罪、民主主義・人権の6分野で3か国連携を発足させた。閣僚に作業計画策定を指示し、2027年に首脳会合を開く。カナダはブラジルとの自由貿易協定交渉も開始する。"
    },
    "sources": [
-    "Anadolu",
-    "NDTV Profit / Bloomberg",
-    "Infobae"
+    "Reuters",
+    "AFP via Jamaica Observer",
+    "Anadolu Agency"
    ]
   },
   {
