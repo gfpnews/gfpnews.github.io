@@ -1,6 +1,20 @@
 {
  "briefs": [
   {
+   "id": "mali-army-strikes-sandare-kidal-dec16",
+   "region": "Africa",
+   "place": "Sandare and Kidal, Mali",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Mali army says Dec. 15 strikes hit armed groups near Sandare and Kidal, no casualty total given (army claim, single source)",
+    "ja": "マリ軍、15日の空爆でサンダレとキダル近郊の武装集団を攻撃と発表、死傷者数は不明（軍主張・単独報道）"
+   },
+   "sources": [
+    "Fasomali"
+   ]
+  },
+  {
    "id": "france-senate-walkout-dec16",
    "region": "Europe",
    "place": "Paris, France",
@@ -3663,9 +3677,52 @@
    ]
   }
  ],
- "edition": "2026-12-17 01:11 JST",
+ "edition": "2026-12-17 01:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "eu-indonesia-trade-parliament-dec16",
+   "region": "Europe",
+   "place": "Strasbourg, France",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "European Parliament approves EU-Indonesia trade pact, clearing way for early-2027 start",
+    "ja": "欧州議会、EU・インドネシア貿易協定を承認、2027年初めの発効へ",
+    "es": "El Parlamento Europeo aprueba el pacto comercial UE-Indonesia, vía libre para principios de 2027"
+   },
+   "summary": {
+    "en": "The European Parliament consented on Dec. 16 to the EU-Indonesia comprehensive economic partnership agreement by 471 votes to 91, with 80 abstentions, and to the investment protection agreement by 528 to 75. The pact removes duties on more than 98% of tariff lines, is estimated to save EU exporters about 650 million euros a year, and secures access to critical minerals including nickel; provisional application is expected from early 2027 after the Council formally concludes both agreements.",
+    "ja": "欧州議会は12月16日、EU・インドネシア包括的経済連携協定を賛成471・反対91・棄権80で、投資保護協定を賛成528・反対75で承認した。関税品目の98％超で関税が撤廃され、EU輸出業者の節減額は年約6億5,000万ユーロと試算される。ニッケルなど重要鉱物へのアクセスも確保され、理事会の正式締結を経て2027年初めからの暫定適用が見込まれる。"
+   },
+   "sources": [
+    "Reuters",
+    "European Parliament"
+   ]
+  },
+  {
+   "id": "fiji-drought-no-rain-since-1914-dec16",
+   "region": "Oceania",
+   "place": "Ba, Fiji",
+   "field": "Climate",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Fiji town records no November rain for first time since 1914 amid El Nino drought",
+    "ja": "フィジーの町、1914年以来初めて11月の雨ゼロ、エルニーニョ干ばつ",
+    "es": "Una localidad de Fiyi registra cero lluvia en noviembre por primera vez desde 1914"
+   },
+   "summary": {
+    "en": "Ba recorded no November rain for the first time since 1914 and Nadi its lowest November rainfall since 1917, Fiji's meteorological service said, calling this the strongest El Nino on record. More than 9,000 people in 92 communities have no water and 372 communities are critical, with over 70 million litres delivered since October; a national disaster was declared on Nov. 18 and below-normal rain is expected into April or May 2027.",
+    "ja": "フィジー気象局によると、バでは1914年以来初めて11月の降雨がゼロとなり、ナンディは1917年以来最低の11月雨量だった。記録上最強のエルニーニョとされ、92集落の9,000人超に水がなく、372集落が危機的状況で、10月以降7,000万リットル超が配給された。11月18日に国家災害が宣言され、少雨は2027年4〜5月まで続く見通し。"
+   },
+   "sources": [
+    "AFP via GMA News",
+    "RNZ",
+    "CNN"
+   ]
+  },
   {
    "id": "germany-defence-budget-15-projects-dec16",
    "region": "Europe",
@@ -3814,19 +3871,21 @@
    "place": "Southern Syria",
    "field": "Conflict",
    "date": "2026-12-16",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Israeli shell hits UN post in Syria; 2 Nepali peacekeepers reported killed, about 15 wounded",
-    "ja": "イスラエルの砲弾がシリアの国連拠点に命中、ネパール人平和維持要員2人死亡・約15人負傷と報道"
+    "en": "UN chief confirms 2 Nepalese peacekeepers killed, 12 wounded by Israeli shell in Golan",
+    "ja": "国連事務総長、ゴランでネパール人平和維持要員2人死亡・12人負傷を確認"
    },
    "summary": {
-    "en": "The IDF confirmed an artillery shell fired during operations in southern Syria's security zone inadvertently struck a UN facility, expressed regret and opened an investigation. CNN, citing an Israeli security source and a UN official, reported 2 Nepali UNDOF peacekeepers killed and 15 injured; Ynet reported the same toll at Post 12 near Arnah. The toll was not yet UN-confirmed.",
-    "ja": "イスラエル軍はシリア南部の作戦中の砲弾が国連施設に誤って命中したと認め、遺憾の意と調査開始を表明した。CNNはイスラエル治安筋と国連関係者の話としてネパール人UNDOF要員2人死亡、15人負傷と伝え、Ynetもアルナ近郊の第12拠点で同じ死傷者数を報じた。国連の公式確認はまだない。"
+    "en": "UN Secretary-General Antonio Guterres confirmed 2 Nepalese UNDOF peacekeepers were killed and 12 wounded when an Israeli artillery shell struck a UN position in the Golan on Dec. 16, superseding earlier Israeli-media reports of about 15 injured. The IDF said the shell inadvertently struck the facility during operations in southern Syria's security zone, expressed regret, and Chief of Staff Eyal Zamir ordered an immediate investigation.",
+    "ja": "グテーレス国連事務総長は12月16日、ゴランの国連拠点にイスラエル軍の砲弾が命中し、ネパール人UNDOF要員2人が死亡、12人が負傷したことを確認した。負傷約15人という当初のイスラエルメディア報道を置き換える。イスラエル軍は南部シリアの安全地帯での作戦中に誤って命中したと遺憾の意を示し、ザミール参謀総長が即時調査を命じた。"
    },
    "sources": [
     "Reuters",
     "CNN",
-    "Ynet"
+    "Ynet",
+    "Al Jazeera",
+    "Times of Israel"
    ]
   },
   {
