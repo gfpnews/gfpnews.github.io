@@ -4046,9 +4046,144 @@
    ]
   }
  ],
- "edition": "2026-12-17 05:11 JST",
+ "edition": "2026-12-17 05:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "paraguay-storm-toll-20-dec16",
+   "region": "South America",
+   "place": "Asuncion, Paraguay",
+   "field": "Disaster",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Paraguay El Nino storm death toll rises to 20 as rivers keep rising",
+    "ja": "パラグアイ、エルニーニョ豪雨の死者20人に 河川水位なお上昇",
+    "es": "Suben a 20 los muertos por la tormenta de El Nino en Paraguay mientras los rios siguen creciendo",
+    "pt": "Mortos pela tempestade do El Nino no Paraguai sobem para 20 e rios seguem subindo"
+   },
+   "summary": {
+    "en": "Two more deaths reported on Dec. 16 - an Indigenous girl in Amambay and a man electrocuted in a flooded Asuncion neighbourhood - raised the toll to 20, EFE reported. The Paraguay River at Asuncion reached 7.3 metres, above the 5.50-metre alert level, officials said 36,485 people in the capital had left flooded homes, and AP put the nationwide affected total above 121,000.",
+    "ja": "16日に新たに2人の死亡が報じられ（アマンバイの先住民の少女と、アスンシオンの浸水地区で感電した男性）、死者は20人になったとEFEが伝えた。アスンシオンのパラグアイ川は警戒水位5.50メートルを上回る7.3メートルに達し、首都で36,485人が浸水した自宅を離れたと当局が発表。APは全国の被災者を12万1,000人超とした。"
+   },
+   "sources": [
+    "EFE via SWI swissinfo.ch",
+    "AP via La Nacion",
+    "Infobae/Europa Press"
+   ]
+  },
+  {
+   "id": "germany-bundeswehr-207bn-dec16",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "German budget committee approves 20.7 billion euros in Bundeswehr procurement",
+    "ja": "独予算委員会、連邦軍調達207億ユーロを承認",
+    "de": "Haushaltsausschuss billigt Bundeswehr-Beschaffungen fuer 20,7 Milliarden Euro"
+   },
+   "summary": {
+    "en": "The Bundestag Budget Committee approved 15 defence procurement projects worth about 20.7 billion euros on Dec. 16 in its last regular meeting of the year, taking 2026 approvals to about 60.5 billion euros. Items include over 2.2 billion euros for a first lot of Taurus NEO cruise missiles with Spain and Sweden, about 2 billion euros for 75 additional Leopard 2 A8 tanks, and 1.9 billion euros for Patriot carrier vehicles.",
+    "ja": "連邦議会予算委員会は16日、年内最後の定例会合で約207億ユーロの防衛調達15件を承認し、2026年の承認総額は約605億ユーロになった。スペイン・スウェーデンと共同のタウルスNEO巡航ミサイル初回分22億ユーロ超、レオパルト2 A8戦車75両追加約20億ユーロ、パトリオット運搬車両19億ユーロなどを含む。"
+   },
+   "sources": [
+    "German Defence Ministry (bmvg.de)",
+    "hartpunkt.de",
+    "suv.report"
+   ]
+  },
+  {
+   "id": "russia-perm-gunpowder-strike-dec16",
+   "region": "Europe",
+   "place": "Perm, Russia",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Strike on Perm gunpowder plant kills one, injures seven, governor says",
+    "ja": "ロシア・ペルミの火薬工場攻撃で1人死亡、7人負傷と知事"
+   },
+   "summary": {
+    "en": "A missile strike overnight on the Perm gunpowder factory, about 1,500 km from Ukraine's border, killed one employee and injured seven, five of them hospitalised and one in serious condition, the regional governor said on Dec. 16. Ukraine's General Staff said its forces struck the plant and reported confirmed hits, smoke and fire; the toll supersedes an earlier count of five injured.",
+    "ja": "ウクライナ国境から約1,500キロのペルミ火薬工場への夜間ミサイル攻撃で従業員1人が死亡、7人が負傷し、うち5人が入院、1人が重体だと州知事が16日に発表した。ウクライナ参謀本部は同工場を攻撃し、命中と煙・火災を確認したと発表。当初の負傷者5人という数字は更新された。"
+   },
+   "sources": [
+    "Perm governor via DW/ABP Live",
+    "ASTRA",
+    "Ukrainian General Staff",
+    "Militarnyi"
+   ]
+  },
+  {
+   "id": "india-am-naik-dies-84-dec16",
+   "region": "Asia",
+   "place": "Mumbai, India",
+   "field": "Business",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "L&T chairman emeritus A. M. Naik dies at 84",
+    "ja": "L&T名誉会長A・M・ナイク氏死去、84歳",
+    "hi": "एलएंडटी के चेयरमैन एमेरिटस ए. एम. नाइक का 84 वर्ष की आयु में निधन"
+   },
+   "summary": {
+    "en": "Anilkumar Manibhai Naik, chairman emeritus of Larsen & Toubro, died in Mumbai on the evening of Dec. 16 aged 84. He joined L&T as a junior engineer in 1965, spent nearly 58 years with the company, and stepped down as chairman in 2023.",
+    "ja": "ラーセン・アンド・トゥブロ（L&T）の名誉会長アニルクマール・マニバイ・ナイク氏が16日夕、ムンバイで84歳で死去した。1965年に若手技術者として入社し約58年在籍、2023年に会長を退いた。"
+   },
+   "sources": [
+    "The Hindu",
+    "Hindu BusinessLine",
+    "NDTV Profit citing L&T statement",
+    "Tribune India/ANI"
+   ]
+  },
+  {
+   "id": "china-harbin-ice-snow-world-dec16",
+   "region": "Asia",
+   "place": "Harbin, China",
+   "field": "Culture",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Largest Harbin Ice-Snow World opens with 400,000 cubic metres of ice and snow",
+    "ja": "過去最大のハルビン氷雪大世界が開幕、氷雪40万立方メートル",
+    "zh": "规模最大的哈尔滨冰雪大世界开园，用冰雪40万立方米"
+   },
+   "summary": {
+    "en": "The 28th Harbin Ice-Snow World opened on Dec. 16 as its largest edition yet, covering 1.25 million square metres and using 400,000 cubic metres of ice and snow. Standard adult tickets are 298 yuan through Dec. 23, then 328 yuan.",
+    "ja": "第28回ハルビン氷雪大世界が16日に開幕した。面積125万平方メートル、氷と雪40万立方メートルを使う過去最大規模で、通常の大人料金は12月23日まで298元、その後328元。"
+   },
+   "sources": [
+    "Xinhua / news.cn",
+    "People's Daily English",
+    "SCIO English",
+    "EFE via Swissinfo"
+   ]
+  },
+  {
+   "id": "india-isro-gaganyaan-parachute-dec16",
+   "region": "Asia",
+   "place": "Sheopur, India",
+   "field": "Science",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ISRO tests two-stage parachute opening for Gaganyaan crew module",
+    "ja": "ISRO、ガガンヤーン乗員モジュール用2段階パラシュート展開を試験"
+   },
+   "summary": {
+    "en": "ISRO dropped a 5.25-tonne instrumented platform from an Indian Air Force Il-76 at 2.5 km over Sheopur on Dec. 15, reported Dec. 16; its main parachutes deployed at 1 km using two-stage reefing, a first for an Indian parachute system. The joint ISRO-DRDO-Air Force-Army test aims to cut deployment loads before the uncrewed G1 flight.",
+    "ja": "ISROは15日、シェオプル上空2.5キロのインド空軍Il-76から5.25トンの計測プラットフォームを投下し、主パラシュートが高度1キロで2段階リーフィングにより展開した（16日報道）。インドのパラシュートで初の方式で、無人G1飛行に向け展開時の荷重低減を狙うISRO・DRDO・空軍・陸軍の共同試験。"
+   },
+   "sources": [
+    "The Hindu citing ISRO",
+    "Deccan Chronicle",
+    "Times of India",
+    "FlightGlobal"
+   ]
+  },
   {
    "id": "argentina-paso-session-quorum-dec16",
    "region": "Americas",
@@ -4078,19 +4213,20 @@
    "place": "Ottawa, Canada",
    "field": "Politics",
    "date": "2026-12-16",
-   "tag": "CONFIRMED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Canada Senate passes Carney's major-projects Bill C-39 unchanged, 58-21",
-    "ja": "カナダ上院、カーニー首相の大型事業法案C-39を58対21で無修正可決"
+    "en": "Canada's Building Canada Strong Act becomes law with royal assent after Senate passes it 58-21",
+    "ja": "カナダ「Building Canada Strong Act」、上院58対21可決後に国王裁可で成立"
    },
    "summary": {
-    "en": "The Senate passed Bill C-39, the Building Canada Strong Act, without amendments by 58 votes to 21 with 4 abstentions on Dec. 16, so it does not return to the Commons and now awaits royal assent, expected before year-end. The omnibus bill fast-tracks federal approval of major projects and also rewrites federal strike and bargaining rules; Indigenous, labour and environmental groups opposed it.",
-    "ja": "上院は16日、「Building Canada Strong Act」C-39法案を58対21、棄権4で無修正可決した。下院への差し戻しはなく、国王裁可を待つ段階で年内成立が見込まれる。大型事業の連邦審査迅速化に加え、連邦職員のストライキ・団体交渉ルールの書き換えも含み、先住民・労働・環境団体が反対した。"
+    "en": "Bill C-39, the Building Canada Strong Act, received royal assent on Dec. 16, hours after the Senate passed it unchanged by 58 votes to 21 with 4 abstentions. The government said changes to the Species at Risk, Fisheries, Canadian Environmental Protection and transport statutes, plus Part I of the Canada Labour Code, took effect immediately, while Impact Assessment Act, Building Canada Act and Canadian Energy Regulator Act changes will follow by order in council over coming months.",
+    "ja": "法案C-39「Building Canada Strong Act」は16日、上院が58対21（棄権4）で無修正可決した数時間後に国王裁可を受け成立した。政府によると、絶滅危惧種法・漁業法・環境保護法・輸送関連法とカナダ労働法典第1部の改正は即時施行され、影響評価法などの改正は今後数か月で勅令により施行される。"
    },
    "sources": [
     "Canadian Press via Global News",
     "HR Reporter",
-    "Western Investor"
+    "Western Investor",
+    "Government of Canada via CNW/PR Newswire"
    ]
   },
   {
@@ -7571,13 +7707,15 @@
     "ja": "高市首相、陸自3尉の私的訓練後死亡で「厳正対処」　報告は約2カ月半後、防衛省に反省要求"
    },
    "summary": {
-    "en": "At a Miami press conference on Dec. 15 local (Dec. 16 JST), PM Sanae Takaichi said facts must be clarified quickly, recurrence prevented, and the Defence Ministry must reflect including on how she was reported to. Defence Minister Shinjiro Koizumi ordered a special defence inspection on Dec. 14; investigators say the second lieutenant may have been beaten Sept. 19-22 and died Sept. 24, still under investigation.",
-    "ja": "高市早苗首相はマイアミでの会見（日本時間16日）で事実解明と厳正対処、再発防止を強調し、自身への報告の在り方を含め防衛省の反省・改善を求めた。小泉進次郎防衛相は14日に特別防衛監察を指示。3等陸尉は9月19〜22日に暴行を受けた可能性があり24日に死亡したとされる。"
+    "en": "At a Miami press conference on Dec. 15 local (Dec. 16 JST), PM Sanae Takaichi said facts must be clarified quickly, recurrence prevented, and the Defence Ministry must reflect including on how she was reported to. Defence Minister Shinjiro Koizumi ordered a special defence inspection on Dec. 14; investigators say the second lieutenant may have been beaten Sept. 19-22 and died Sept. 24, still under investigation. New reporting on Dec. 16 said organisers allegedly demanded money from the 25-year-old officer after accusing him of leaking his participation in the September private training in Matsumoto; police have seized smartphones from five alleged instructors and are investigating possible injury causing death, with no charges reported.",
+    "ja": "高市早苗首相はマイアミでの会見（日本時間16日）で事実解明と厳正対処、再発防止を強調し、自身への報告の在り方を含め防衛省の反省・改善を求めた。小泉進次郎防衛相は14日に特別防衛監察を指示。3等陸尉は9月19〜22日に暴行を受けた可能性があり24日に死亡したとされる。16日の新たな報道では、主催者側が9月の松本での私的訓練への参加漏洩を理由に25歳の隊員に金銭を要求していた疑いが伝えられた。警察は指導役とされる5人のスマートフォンを押収し、傷害致死の疑いで捜査しているが、立件は報じられていない。"
    },
    "sources": [
     "Kyodo via Okinawa Times",
     "FNN Prime Online",
-    "Sankei"
+    "Sankei",
+    "TBS News Dig/JNN",
+    "Hokkoku Shimbun"
    ]
   },
   {
@@ -10100,26 +10238,6 @@
    "sources": [
     "RNA",
     "Expansão"
-   ]
-  },
-  {
-   "id": "paraguay-storm-toll",
-   "region": "Americas",
-   "place": "Paraguay",
-   "field": "Disaster",
-   "date": "2026-12-15",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Paraguay storm death toll rises to 17, about 121,000 people affected",
-    "ja": "パラグアイ豪雨の死者17人に　被災者は約12万1千人"
-   },
-   "summary": {
-    "en": "Paraguay's El Niño storm death toll rose to 17 on Dec 15 after a man was trapped in a vehicle in Caaguazú. About 121,000 people are affected and 24,300 families evacuated; the Paraguay River reached 7.1 m in Asunción against a 5.50 m alert level, with the emergency extended to 7 of 17 regions.",
-    "ja": "パラグアイのエルニーニョ豪雨による死者は12月15日、カアグアスで車内に閉じ込められた男性が死亡し17人となった。被災者は約12万1千人、避難は2万4,300世帯。アスンシオンのパラグアイ川は警戒水位5.50mに対し7.1mに達し、非常事態は17地域中7地域に拡大した。"
-   },
-   "sources": [
-    "EFE via ABC Color/Infobae",
-    "Extra/ADN Digital"
    ]
   },
   {
