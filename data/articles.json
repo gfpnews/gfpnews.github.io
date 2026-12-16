@@ -1,6 +1,20 @@
 {
  "briefs": [
   {
+   "id": "turkey-world-bank-manufacturing-finance-2bn",
+   "region": "Middle East",
+   "place": "Turkey",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Turkey announces up to €2bn long-term manufacturing finance with €1bn World Bank partial guarantee, AA reports",
+    "ja": "トルコ、世界銀行の10億ユーロ部分保証付き製造業融資最大20億ユーロを発表"
+   },
+   "sources": [
+    "Anadolu Agency via Türkgün"
+   ]
+  },
+  {
    "id": "japan-akashi-arcade-collapse",
    "region": "Asia",
    "place": "Japan",
@@ -1484,8 +1498,8 @@
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "Burnham confirms universal £150 BBC household levy from 2028, replacing £180 licence fee; white paper pending",
-    "ja": "バーナム首相、2028年から全世帯対象のBBC負担金150ポンドを確認　現行180ポンドから引下げ、白書は未公表"
+    "en": "Burnham confirms £150 BBC levy for every household from 2028, sanctions for non-payment; white paper due Wednesday afternoon",
+    "ja": "バーナム首相、全世帯対象のBBC年150ポンド徴収を2028年からと確認、不払いに制裁　白書は16日午後"
    },
    "sources": [
     "The Times",
@@ -2364,16 +2378,15 @@
    "id": "italy-manovra",
    "region": "Europe",
    "place": "Italy",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Italy budget: Opzione Donna amendment withdrawn, Quota 64 early-exit reported via government amendment; committee closes Dec 16",
-    "ja": "イタリア予算：オプツィオーネ・ドンナ修正案撤回、64歳早期退職「クオータ64」が政府修正案で浮上　委員会は16日締切",
-    "it": "Manovra: ritirato emendamento Opzione Donna, entra Quota 64; commissione chiude il 16 dicembre"
+    "en": "Italy files budget amendments: Quota 64 early retirement from 2027, planned bank tax rise dropped",
+    "ja": "イタリア予算修正案：2027年から64歳早期退職「Quota 64」、銀行増税は撤回"
    },
    "sources": [
-    "businessonline.it",
-    "Commercialista Telematico"
+    "ANSA via Nomos parliamentary digest",
+    "italien.news press review"
    ]
   },
   {
@@ -2682,9 +2695,67 @@
    ]
   }
  ],
- "edition": "2026-12-16 16:41 JST",
+ "edition": "2026-12-16 17:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "peru-north-coast-warm-nights-record",
+   "region": "South America",
+   "place": "Peru",
+   "field": "Climate",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru's north coast breaks overnight heat records, low of 27.6°C, as extraordinary El Niño builds",
+    "ja": "ペルー北部、夜間最低気温27.6度の記録的暖夜　異常なエルニーニョ"
+   },
+   "summary": {
+    "en": "Senamhi recorded overnight lows of 27.6°C at La Cruz in Tumbes on Dec. 15, above the previous 26.9°C record of Jan. 29, 2024, with 26.4°C at Chérrepe and 26.0°C at El Alto; Lima's Dec. 14 low of 26.1°C was its highest in the 1960-2026 series. The eastern tropical Pacific is about 5°C above average and Enfen says the extraordinary El Niño may extend to March 2027.",
+    "ja": "ペルー気象庁Senamhiは12月15日、トゥンベスのラ・クルスで夜間最低気温27.6度を記録し、2024年1月29日の26.9度を上回った。チェレペ26.4度、エル・アルト26.0度、リマも14日に26.1度で1960年以降最高。東部熱帯太平洋は平年より約5度高く、異常なエルニーニョは2027年3月まで続く可能性がある。"
+   },
+   "sources": [
+    "Senamhi via EFE / Infobae",
+    "El Comercio"
+   ]
+  },
+  {
+   "id": "india-meta-muse-launch",
+   "region": "Asia",
+   "place": "India",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Meta launches Muse AI agent in India days after rival agents lose WhatsApp access, Reuters reports",
+    "ja": "メタ、AIエージェント「Muse」をインドで開始　競合のWhatsApp排除直後"
+   },
+   "summary": {
+    "en": "Reuters reported Dec. 16 that Meta's Muse AI agent went live for iPhone users in India, with Android to follow, paid tiers at ₹1,599 and ₹8,999 a month plus a free tier, after a September US debut. Days earlier, rival general-purpose agents including Instinct lost WhatsApp business-platform access under Meta's policy. Single-source report; no second source found this run.",
+    "ja": "ロイターによるとメタは12月16日、AIエージェント「Muse」をインドのiPhone利用者向けに開始した。Android版は後日で、有料プランは月額1,599ルピーと8,999ルピー、無料枠もある。数日前には競合の汎用AIエージェントがWhatsAppのビジネス基盤から排除されていた。単一ソース報道。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "japan-oil-import-price-record-nov",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan's crude import price hits record ¥125,120 per kilolitre in November, up 82.1% year on year",
+    "ja": "日本の原油輸入価格、円建てで過去最高　11月は82.1％上昇"
+   },
+   "summary": {
+    "en": "Finance Ministry data reported Dec. 16 put Japan's November crude oil import price at ¥125,120 per kilolitre ($125.73 a barrel), up 82.1% year on year and the highest since records began in 1979, above June 2026's ¥117,726, amid Middle East supply disruption and a weak yen. Exports rose 11.5% and imports 27.5%, leaving a ¥1.22 trillion trade deficit.",
+    "ja": "財務省統計によると日本の11月の原油輸入価格は1キロリットル当たり12万5,120円（1バレル125.73ドル）で前年比82.1％上昇し、1979年の統計開始以来の最高となった。中東の供給混乱と円安が背景。輸出は11.5％増、輸入は27.5％増で貿易赤字は1兆2,200億円。"
+   },
+   "sources": [
+    "Ministry of Finance via Reuters"
+   ]
+  },
   {
    "id": "indonesia-bi-rate-hike-625",
    "region": "Asia",
@@ -3174,12 +3245,12 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Sara Duterte impeachment closing arguments Dec. 16; verdict vote Dec. 17, 14 of about 20 senator-judges to convict",
-    "ja": "サラ・ドゥテルテ副大統領弾劾、16日最終弁論・17日評決投票、有罪には約20人中14票"
+    "en": "Sara Duterte impeachment closing arguments open Dec. 16; verdict vote Dec. 17",
+    "ja": "ドゥテルテ副大統領弾劾、最終弁論開始　判決投票は17日"
    },
    "summary": {
-    "en": "The sole remaining charge is unexplained wealth estimated at 817 million pesos, after three of four articles were withdrawn. Four senator-judges are unable to sit, so about 20 vote, with 14 needed to convict and 7 to acquit; voting starts at 13:00 Manila time on Dec. 17, each judge having up to 15 minutes to explain. Conviction would mean removal and possible lifetime disqualification, ending her declared 2028 presidential run; she calls the case political persecution.",
-    "ja": "残る訴因は説明できない資産約8億1700万ペソのみで、4項目中3項目は取り下げられた。出席できない上院議員裁判官が4人いるため投票者は約20人で、有罪には14票、無罪には7票が必要。投票は17日13時（マニラ時間）開始。有罪なら罷免と終身の公職追放の可能性があり、2028年大統領選出馬表明にも影響する。"
+    "en": "Closing arguments opened Dec. 16, day 50 of the trial, with 18 senator-judges present and one hour per side; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article. Voting starts at 13:00 Manila time on Dec. 17, with 14 of about 20 eligible senator-judges reported as the conviction threshold. Conviction would mean removal and possible lifetime disqualification.",
+    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が始まった。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告の宣誓を中心に主張した。評決投票は17日13時（マニラ時間）開始で、有罪には対象約20人中14票が必要と報じられている。"
    },
    "sources": [
     "Reuters",
@@ -4383,14 +4454,12 @@
    "date": "2026-12-15",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Russian ballistic missiles kill 7 in Kyiv, injure 12",
-    "ja": "キーウにロシアの弾道ミサイル、7人死亡・12人負傷",
-    "es": "Misiles balísticos rusos matan a 7 personas en Kiev e hieren a 12",
-    "pt": "Mísseis balísticos russos matam 7 em Kiev e ferem 12"
+    "en": "Russian ballistic missiles kill 7 in Kyiv, injure 20; one more dead in Dnipro",
+    "ja": "キーウにロシアの弾道ミサイル、7人死亡・20人負傷　ドニプロでも1人死亡"
    },
    "summary": {
-    "en": "Russian ballistic missiles struck Kyiv late on Dec. 15, killing at least 7 people and injuring 12, including 4 children, Mayor Vitali Klitschko said; one injured person died in hospital and heating outages were reported. A separate strike on Dnipro killed a 37-year-old woman.",
-    "ja": "クリチコ市長によると、12月15日夜のロシアの弾道ミサイル攻撃でキーウで少なくとも7人が死亡し、子ども4人を含む12人が負傷した。ドニプロでも37歳の女性1人が死亡した。"
+    "en": "Russian ballistic missiles struck Kyiv late on Dec. 15, killing seven people, one of them in hospital, and injuring 20 including four children, Ukrainian officials said in an updated toll; heating outages were reported. A separate strike on Dnipro killed a 37-year-old woman. The strikes came hours after the first Russia-Ukraine prisoner-swap stage.",
+    "ja": "12月15日夜のキーウへの弾道ミサイル攻撃で、死者は病院で亡くなった1人を含む7人、負傷者は子ども4人を含む20人に更新された。ドニプロでも37歳女性1人が死亡した。攻撃は露ウクライナ捕虜交換の第1段階の数時間後だった。"
    },
    "sources": [
     "Reuters",
@@ -5281,14 +5350,14 @@
    "place": "Thailand",
    "field": "Society",
    "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Thailand holds royal cremation for Queen Mother Sirikit; dignitaries from 15 nations attend",
+    "en": "Thailand holds royal cremation processions for Queen Mother Sirikit; rite due in the evening",
     "ja": "タイ、シリキット王太后の王室火葬式　15カ国の要人参列"
    },
    "summary": {
-    "en": "Thousands in black gathered in Bangkok on Dec. 16 for the cremation of Queen Mother Sirikit, who died in October 2025 aged 93, with the procession from the Grand Palace to Sanam Luang and cremation due in the afternoon. Dignitaries from 15 nations attended, including Bhutan's king and queen and Japan's Crown Prince and Princess Akishino. There were 973 flower-offering sites and markets closed.",
-    "ja": "2025年10月に93歳で死去したシリキット王太后の火葬式が16日バンコクで行われ、黒装束の数千人が集まった。ブータン国王夫妻や秋篠宮ご夫妻ら15カ国の要人が参列し、火葬は午後に予定された。献花台は973カ所、市場は休業した。"
+    "en": "Thousands in black gathered in Bangkok on Dec. 16, a special public holiday, for three morning processions from 07:00 ICT carrying Queen Mother Sirikit, who died in October 2025 aged 93, to a crematorium over 40m tall at Sanam Luang; the cremation rite was scheduled for the evening, with timing reports differing. Dignitaries from 15 nations attended and 973 sandalwood-flower stations were set up nationwide.",
+    "ja": "タイは12月16日を特別公休日とし、2025年10月に93歳で死去したシリキット王太后の葬列をバンコクで行った。サナーム・ルアンの高さ40メートル超の火葬台で夕方以降に火葬の儀が予定され、15カ国の要人が参列、全国973カ所に献花台が設けられた。"
    },
    "sources": [
     "AFP via Straits Times",
