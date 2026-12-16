@@ -1,6 +1,35 @@
 {
  "briefs": [
   {
+   "id": "brazil-5x2-agreements-464-dec16",
+   "region": "Americas",
+   "place": "Brasilia, Brazil",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil labour ministry: 46.4% of collective agreements (17,365 of 37,405) incompatible with new 42-hour 5x2 week",
+    "ja": "ブラジル労働省：労働協約の46.4%（37,405件中17,365件）が新42時間・5x2制と不整合",
+    "pt": "MTE: 46,4% dos acordos coletivos (17.365 de 37.405) sao incompativeis com a jornada de 42 horas da escala 5x2"
+   },
+   "sources": [
+    "Ministerio do Trabalho via g1/PC&P News"
+   ]
+  },
+  {
+   "id": "japan-security-docs-agreement-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan ruling parties near broad agreement Dec. 17 on security documents, narrowing gaps on non-nuclear principles and nuclear submarines",
+    "ja": "与党、安保3文書で17日にも大筋合意へ　非核三原則・原潜で歩み寄り"
+   },
+   "sources": [
+    "Kyodo via Toonippo"
+   ]
+  },
+  {
    "id": "korea-gangwon-heavy-snow-dec16",
    "region": "Asia",
    "place": "Gangwon, South Korea",
@@ -3986,9 +4015,75 @@
    ]
   }
  ],
- "edition": "2026-12-17 04:11 JST",
+ "edition": "2026-12-17 04:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "venezuela-perkins-rocha-225-released-dec16",
+   "region": "Americas",
+   "place": "Caracas, Venezuela",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Venezuela releases reach 225 verified; Machado aide Perkins Rocha says pardon decree still unpublished, legal status unknown",
+    "ja": "ベネズエラ釈放は確認225人に　マチャド氏側近ロチャ氏「恩赦令は未公表、法的地位不明」",
+    "es": "Venezuela: 225 liberados verificados; Perkins Rocha dice que el decreto de indulto sigue sin publicarse"
+   },
+   "summary": {
+    "en": "Foro Penal had verified 225 releases by 11:00 local time on Dec. 16 and said fewer than 100 political prisoners remained, down from more than 300 before acting president Delcy Rodriguez's pardon announcement for over 1,000 people. Perkins Rocha, legal adviser to Maria Corina Machado, freed from house arrest on Dec. 14 after 535 days in El Helicoide and about 10 months at home, told a Caracas press conference the decree has not appeared in the Official Gazette, no beneficiary list is public, and his only document is a police record removing his ankle monitor. He rejected the pardon framing, saying neither Rodriguez is president nor the freed are criminals. The government had not answered Reuters/CNN queries on the decree's status.",
+    "ja": "フォロ・ペナルは16日11時（現地）までに225人の釈放を確認し、政治犯は恩赦発表前の300人超から100人未満に減ったと述べた。マリア・コリナ・マチャド氏の法律顧問ペルキンス・ロチャ氏は、エル・エリコイデで535日、自宅軟禁約10か月を経て14日に解放され、カラカスの記者会見で、恩赦令は官報未掲載、対象者名簿も非公表で、手元にあるのは足首モニター撤去の警察記録だけだと述べた。「ロドリゲス氏は大統領ではなく、我々は犯罪者でもない」と恩赦の枠組みを拒否。政府は令の地位を巡るロイター／CNNの照会に回答していない。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Reuters",
+    "CNN Espanol",
+    "Foro Penal"
+   ]
+  },
+  {
+   "id": "michelangelo-self-portrait-sistine-dec16",
+   "region": "Europe",
+   "place": "Vatican City",
+   "field": "Culture",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sistine Chapel cleaning reveals another Michelangelo self-portrait in the Last Judgment, Vatican curator says",
+    "ja": "システィーナ礼拝堂の清掃で『最後の審判』にミケランジェロの新たな自画像、バチカン学芸員",
+    "es": "La limpieza de la Capilla Sixtina revela otro autorretrato de Miguel Angel en el Juicio Final"
+   },
+   "summary": {
+    "en": "Removing a translucent patina during extraordinary maintenance of the Last Judgment earlier this year revealed an aged Michelangelo's face — marked cheekbones, sunken eyes — hidden in the folds of an allegorical Death figure in the lower-left resurrection scene, Vatican Museums curator Fabrizio Biferali told EFE on Dec. 16. Biferali links it to Michelangelo's 1541 scaffold fall and broken leg: resuming work in the resurrection zone, he painted himself as one who had survived. It is in addition to the known self-portrait as St Bartholomew's flayed skin. The work, by two alternating teams of ten restorers in 30 days, is detailed in the Vatican Museums volume 'Michelangelo 2026' published this month; restorers also report his multi-point brush and cross-hatched skin technique. The identification is Biferali's interpretation, not independently confirmed.",
+    "ja": "今年前半の『最後の審判』特別メンテナンスで半透明の被膜を除去したところ、左下の復活場面で「死」の寓意像の衣の襞に隠れた、頬骨が張り目が窪んだ老ミケランジェロの顔が現れたと、バチカン美術館学芸員ファブリツィオ・ビフェラーリ氏が16日EFEに述べた。1541年の足場落下・脚骨折と結び付け、復活場面から描き直した際に「生還者」として自らを描いたとの解釈。聖バルトロマイの剥がれた皮膚として知られる自画像とは別。10人ずつ2班が交代し30日で行われた作業は今月刊行のバチカン美術館『Michelangelo 2026』に詳述され、多点筆と交差筆致の皮膚表現も報告された。同定はビフェラーリ氏の解釈で、独立した確認はない。"
+   },
+   "sources": [
+    "EFE via RPP",
+    "EFE via Diario de los Andes",
+    "EWTN Italia"
+   ]
+  },
+  {
+   "id": "us-industrial-production-nov-dec16",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US manufacturing output fell 0.2% in November, industrial production down 0.1% for second month, Fed says",
+    "ja": "米製造業生産は11月-0.2%、鉱工業生産は-0.1%で2か月連続減（FRB）"
+   },
+   "summary": {
+    "en": "Federal Reserve data released Dec. 16 show manufacturing output fell 0.2% in November after a revised +0.4% in October, against forecasts of a rise; durable goods fell 0.6% and motor vehicles and parts 1.6% after October's 4.7% rebound. Total industrial production fell 0.1% after -0.4% in October, though it was 1.8% above a year earlier (manufacturing +2.0%). Mining rose 2.1% and utilities fell 2.2%. Capacity utilization slipped to 76.7% from 76.9%, with factories at 77.1%.",
+    "ja": "16日公表のFRB統計によると、11月の製造業生産は10月の改定+0.4%から-0.2%と、増加予想に反して減少。耐久財は-0.6%、自動車・部品は10月の+4.7%反動で-1.6%。鉱工業生産全体は10月-0.4%に続き-0.1%、ただし前年同月比では+1.8%（製造業+2.0%）。鉱業+2.1%、公益事業-2.2%。設備稼働率は76.9%から76.7%へ低下し、製造業は77.1%。"
+   },
+   "sources": [
+    "Federal Reserve G.17 via Reuters",
+    "Bloomberg via The Edge Singapore",
+    "StockAnalysis"
+   ]
+  },
   {
    "id": "zelenskyy-step-down-offer-reuters-dec16",
    "region": "Europe",
@@ -8957,18 +9052,21 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Thailand's King leads symbolic cremation rite for Queen Mother Sirikit; actual cremation rite set for 22:00 ICT",
-    "ja": "タイ国王、シリキット王太后の象徴的火葬儀礼を主宰　実際の火葬は現地22時予定"
+    "en": "Thailand cremates Queen Mother Sirikit at Sanam Luang; 15 countries' royals attend, rites run to Dec. 19",
+    "ja": "タイ、シリキット王太后をサナーム・ルアンで火葬　15か国の王族参列、儀礼は19日まで"
    },
    "summary": {
-    "en": "The official schedule (Royal Gazette, via Thai PBS and Sanook) was: 16:30 ICT merit-making ceremony, 17:30 symbolic cremation rite on the Royal Crematorium at Sanam Luang (Nation Thailand reports the King placed sandalwood flowers at about 18:20), 21:00 preparations behind closed screens and 22:00 the actual cremation rite with the Royal Family. The 16:30 in some English reports is the ceremony start, not the cremation. Representatives of 15 countries attended and Dec. 16 was a special public holiday; Sirikit died on Oct. 24, 2025, aged 93.",
-    "ja": "公式日程は16:30 ICT読経、17:30象徴的火葬儀礼（国王の白檀花献上は約18:20とNation報道）、21:00準備、22:00実際の火葬儀礼。一部の英語報道の「16:30」は儀式開始時刻であり火葬時刻ではない。15か国の代表が参列し、16日は特別公休日だった。シリキット王太后は2025年10月24日に93歳で死去した。"
+    "en": "The official schedule (Royal Gazette, via Thai PBS and Sanook) was: 16:30 ICT merit-making ceremony, 17:30 symbolic cremation rite on the Royal Crematorium at Sanam Luang (Nation Thailand reports the King placed sandalwood flowers at about 18:20), 21:00 preparations behind closed screens and 22:00 the actual cremation rite with the Royal Family. The 16:30 in some English reports is the ceremony start, not the cremation. Representatives of 15 countries attended and Dec. 16 was a special public holiday; Sirikit died on Oct. 24, 2025, aged 93. The actual cremation took place at 22:12 ICT on Dec. 16 after the 17:30 ceremonial rite, with royal guests from 15 countries including Bhutan's King and Queen and Japan's Crown Prince Akishino and Crown Princess Kiko; public performances ran 18:00 Dec. 16 to 06:00 Dec. 17, relics are collected at 08:00 Dec. 17, and enshrinement rites conclude Dec. 19.",
+    "ja": "公式日程は16:30 ICT読経、17:30象徴的火葬儀礼（国王の白檀花献上は約18:20とNation報道）、21:00準備、22:00実際の火葬儀礼。一部の英語報道の「16:30」は儀式開始時刻であり火葬時刻ではない。15か国の代表が参列し、16日は特別公休日だった。シリキット王太后は2025年10月24日に93歳で死去した。 実際の火葬は16日17:30の儀礼的点火の後、22:12 ICTに行われ、ブータン国王夫妻や秋篠宮ご夫妻ら15か国の王族・代表が参列。公演は16日18時から17日6時まで行われ、17日8時に遺骨収集、19日に奉安儀礼で締めくくられる。"
    },
    "sources": [
     "Thai PBS",
     "Sanook",
     "Nation Thailand",
-    "People's Daily"
+    "People's Daily",
+    "Nation/Jiji",
+    "Khaosod English",
+    "NHK World"
    ]
   },
   {
