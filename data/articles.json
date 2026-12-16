@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "japan-panchi-monkey-dies-dec16",
+   "region": "Asia",
+   "place": "Ichikawa, Japan",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan's viral baby monkey Panchi dies aged 1 at Ichikawa City Zoo; cause under investigation",
+    "ja": "市川市動植物園の人気子ザル「パンチ」1歳で死ぬ　原因調査中"
+   },
+   "sources": [
+    "CNA (cna.com.tw)",
+    "SCMP"
+   ]
+  },
+  {
    "id": "peru-congress-ethics-extension-dec16",
    "region": "Americas",
    "place": "Peru",
@@ -2022,21 +2037,18 @@
    "region": "Europe",
    "place": "United Kingdom",
    "date": "2026-12-16",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Burnham confirms £150 BBC levy for every household from 2028, sanctions for non-payment; white paper due Wednesday afternoon",
-    "ja": "バーナム首相、全世帯対象のBBC年150ポンド徴収を2028年からと確認、不払いに制裁　白書は16日午後"
+    "en": "BBC white paper published: £150 universal household levy from 2028, £100 basic tier to be consulted on",
+    "ja": "BBC白書公表、全世帯年150ポンド徴収を2028年から　100ポンドの基本区分も協議へ"
    },
    "sources": [
-    "The Times",
-    "Guardian / BBC summaries",
-    "PA via Chelmsford City News",
-    "Reuters",
-    "Advanced Television"
+    "gov.uk BBC White Paper",
+    "The Times"
    ],
    "summary": {
-    "en": "PM Andy Burnham announced Dec. 16 a £150-a-year universal household fee from 2028 replacing the £180 licence fee, a £30 cut, with collection staying with TV Licensing and help promised for those who cannot afford it. Parliamentary approval is required and the new charter would run from Jan. 1, 2028; Culture Secretary Lisa Nandy's white paper, due Wednesday afternoon London time, had not yet been published, so sanctions and exemptions were still unpublished.",
-    "ja": "バーナム首相は12月16日、現在の年180ポンドの受信料に代わり2028年から全世帯に年150ポンドを徴収すると発表した。徴収はTVライセンシングが続け、支払い困難者への支援も約束された。国会承認が必要で新憲章は2028年1月1日から。16日午後ロンドン時間予定の白書は未公表で、制裁や免除の詳細は未定。"
+    "en": "The government published its BBC white paper on Dec. 16: a £150-a-year national media licence for all households from 2028, down from the £180 licence fee (£12.50 a month), with a £100 concessionary basic tier to be consulted on and existing concessions kept. The new 10th Charter would start Jan. 1, 2028; political board appointments are to end and the headquarters move out of London. Culture Secretary Lisa Nandy told the Commons the current model is unsustainable.",
+    "ja": "英政府は12月16日、BBC白書を公表した。2028年から全世帯に年150ポンド（月12.5ポンド）の全国メディア徴収を課し、現在の受信料180ポンドから引き下げる。100ポンドの優遇・基本区分は今後協議し、既存の優遇は維持。第10次憲章は2028年1月1日開始で、政治的な理事任命の廃止と本部のロンドン外移転も盛り込まれた。"
    }
   },
   {
@@ -3226,9 +3238,74 @@
    ]
   }
  ],
- "edition": "2026-12-16 21:41 JST",
+ "edition": "2026-12-16 22:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "eu-spain-cjeu-temps-dec16",
+   "region": "Europe",
+   "place": "EU / Spain",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU Commission takes Spain to court over temporary public-sector jobs affecting about 1 million workers",
+    "ja": "EU欧州委、公務員の有期雇用問題でスペインをEU司法裁に提訴　約100万人に影響",
+    "es": "La Comisión Europea lleva a España ante el TJUE por el empleo público temporal, que afecta a cerca de un millón de trabajadores",
+    "pt": "Comissão Europeia leva Espanha ao Tribunal de Justiça da UE por empregos públicos temporários que afetam cerca de 1 milhão de trabalhadores"
+   },
+   "summary": {
+    "en": "The European Commission said on Dec. 16 it is taking Spain to the Court of Justice of the EU in two infringement cases under Directive 1999/70/EC, over discrimination against temporary public employees and abuse of successive fixed-term contracts. The cases affect about 1 million public workers and follow confirmation on Nov. 30 of a €627 million reduction in Spain's Next Generation EU funds.",
+    "ja": "欧州委員会は12月16日、公務員の有期雇用者への差別と有期契約の反復更新の濫用をめぐり、指令1999/70/ECに基づく2件の違反手続きでスペインをEU司法裁判所に提訴すると発表した。影響を受ける公務員は約100万人。11月30日には次世代EU資金の6億2,700万ユーロ減額も確定していた。"
+   },
+   "sources": [
+    "European Commission via EFE (abc.com.py)",
+    "elfolio.es"
+   ]
+  },
+  {
+   "id": "brazil-senate-pep-bank-bill-dec15",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Senate passes bill barring banks from refusing accounts to politically exposed persons, 42-30",
+    "ja": "ブラジル上院、政治的要職者への口座開設拒否を禁じる法案を42対30で可決",
+    "es": "El Senado de Brasil aprueba por 42-30 el proyecto que prohíbe a los bancos negar cuentas a personas políticamente expuestas",
+    "pt": "Senado aprova por 42 a 30 projeto que proíbe bancos de negar contas a pessoas politicamente expostas"
+   },
+   "summary": {
+    "en": "Brazil's Senate approved PL 2.720/2023 on Dec. 15 by 42 votes to 30, barring banks from refusing accounts or credit solely because a client is a politically exposed person. Banks must justify any refusal in writing within five business days, with a fine of R$10,000 a day for delay; the text returns to the Chamber of Deputies because the Senate removed a prison penalty and cut post-office PEP status from five years to 180 days.",
+    "ja": "ブラジル上院は12月15日、政治的要職者（PEP）であることだけを理由に銀行が口座開設や融資を拒否することを禁じる法案PL 2.720/2023を42対30で可決した。拒否する場合は5営業日以内に書面で理由を示す必要があり、遅延には1日1万レアルの罰金。上院が懲役刑を削除し、退任後のPEP扱いを5年から180日に短縮したため、法案は下院に戻る。"
+   },
+   "sources": [
+    "noticias.uol.com.br",
+    "Times Brasil / CNBC"
+   ]
+  },
+  {
+   "id": "mozambique-us-health-18bn-dec16",
+   "region": "Africa",
+   "place": "Mozambique",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mozambique signs $1.8bn US health agreement that several neighbours rejected, AIM reports",
+    "ja": "モザンビーク、近隣諸国が拒否した18億ドルの米国保健協定に署名とAIM報道",
+    "pt": "Moçambique assina acordo de saúde de US$ 1,8 mil milhões com os EUA que vários vizinhos rejeitaram, segundo a AIM",
+    "es": "Mozambique firma un acuerdo sanitario de 1.800 millones de dólares con EE. UU. que varios vecinos rechazaron, según AIM"
+   },
+   "summary": {
+    "en": "Mozambique's finance minister Carla Louveira and US Chargé d'Affaires Abigail L. Dressel signed a $1.8 billion health-assistance agreement for 2026-2030 under the 'America First Global Health Strategy' on Dec. 16, the AIM news agency reported. AIM noted Ghana, Zimbabwe, Zambia and South Africa rejected similar deals over sensitive and pathogen data-sharing terms; no second confirmation was available at publication.",
+    "ja": "モザンビークのルーベイラ財務相とドレッセル米臨時代理大使は12月16日、「アメリカ・ファースト世界保健戦略」の下で2026〜2030年の18億ドルの保健支援協定に署名したとAIM通信が報じた。AIMは、ガーナ、ジンバブエ、ザンビア、南アフリカが病原体データ共有条件などを理由に同様の協定を拒否したと指摘。掲載時点で第2の確認は得られていない。"
+   },
+   "sources": [
+    "AIM (aimnews.org)"
+   ]
+  },
   {
    "id": "chile-ipom-dec16",
    "region": "Americas",
@@ -5189,8 +5266,8 @@
     "fr": "Zelensky attendu à Paris le 16 décembre pour la coalition anti-balistique avec Macron"
    },
    "summary": {
-    "en": "Macron and Zelenskyy opened the Anti-Ballistic Coalition meeting in Paris on Dec. 16; the coalition has 11 states. The FREYJA European anti-ballistic system aims to reduce Patriot dependence: a first missile test is planned for late 2026 or early 2027, interception tests for mid-2027, and initial production and operational capability for end-2027. Joint press statements were set for 13:15 Paris time (21:15 JST); no funding figure or signed document had been announced in reports available by 21:41 JST.",
-    "ja": "マクロン大統領とゼレンスキー大統領は12月16日、パリで対弾道ミサイル連合の会合を開始した。連合は11カ国。欧州製対弾道システム「FREYJA」はパトリオット依存の低減が目的で、初回ミサイル試験は2026年末〜2027年初め、迎撃試験は2027年半ば、初期生産と運用能力の確保は2027年末が目標。共同記者発表はパリ時間13時15分（日本時間21時15分）予定で、日本時間21時41分時点の報道では資金額や署名文書の発表はない。"
+    "en": "Macron and Zelenskyy opened the Anti-Ballistic Coalition meeting in Paris on Dec. 16; the coalition has 11 states. The FREYJA European anti-ballistic system aims to reduce Patriot dependence: a first missile test is planned for late 2026 or early 2027, interception tests for mid-2027, and initial production and operational capability for end-2027. Joint press statements were set for 13:15 Paris time (21:15 JST); Belgium joined the coalition for the first time; no funding figure or signed document had been announced in reports available by 22:11 JST, with funding and team composition still under discussion.",
+    "ja": "マクロン大統領とゼレンスキー大統領は12月16日、パリで対弾道ミサイル連合の会合を開始した。連合は11カ国。欧州製対弾道システム「FREYJA」はパトリオット依存の低減が目的で、初回ミサイル試験は2026年末〜2027年初め、迎撃試験は2027年半ば、初期生産と運用能力の確保は2027年末が目標。共同記者発表はパリ時間13時15分（日本時間21時15分）予定で、ベルギーが初めて参加。日本時間22時11分時点の報道では資金額や署名文書の発表はなく、資金と体制は協議中。"
    },
    "sources": [
     "AFP",
