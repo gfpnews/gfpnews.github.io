@@ -1,6 +1,94 @@
 {
  "briefs": [
   {
+   "id": "eu-ecb-appointments-pending-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "EU leaders due to formally appoint Hernandez de Cos ECB president on Dec. 16 night; decision not yet reported",
+    "ja": "EU首脳、16日夜にエルナンデス・デ・コス氏のECB総裁任命を正式決定へ　決定報道はまだなし"
+   },
+   "sources": [
+    "Finnish Government",
+    "EU Insider"
+   ]
+  },
+  {
+   "id": "drcongo-ebola-fatality-50-dec16",
+   "region": "Africa",
+   "place": "DR Congo",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "DR Congo Ebola fatality rate reaches 50%: 13,278 confirmed cases, 6,635 deaths as of Dec. 13",
+    "ja": "コンゴ民主共和国エボラ致死率50%に、12月13日時点で確定13,278例・死者6,635人"
+   },
+   "sources": [
+    "Xinhua via CGTN"
+   ]
+  },
+  {
+   "id": "mozambique-cereal-target-dec16",
+   "region": "Africa",
+   "place": "Maputo, Mozambique",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mozambique PM tells parliament cereal output target 4.5m tonnes in 2026/27, up 32% from 3.4m",
+    "ja": "モザンビーク首相、2026/27年穀物生産目標450万トン（340万トンから32%増）と議会で表明"
+   },
+   "sources": [
+    "O Pais",
+    "Evidencias"
+   ]
+  },
+  {
+   "id": "tunisia-ghannouchi-denounce-dec16",
+   "region": "Africa",
+   "place": "Tunis, Tunisia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tunisia opposition front denounces Ghannouchi life-plus-30-years appeal ruling as political (verdict night Dec. 14-15)",
+    "ja": "チュニジア野党連合、ガンヌーシ氏終身刑＋30年の控訴判決を「政治的」と非難（判決は14〜15日夜）"
+   },
+   "sources": [
+    "Business News"
+   ]
+  },
+  {
+   "id": "italy-quota64-budget-dec16",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy government files budget amendments: early retirement 'Quota 64' for 2027, bank IRES tax rise dropped",
+    "ja": "伊政府、2027年「64歳早期退職」導入と銀行増税撤回の予算修正案を提出"
+   },
+   "sources": [
+    "ANSA via Nomos",
+    "italien.news"
+   ]
+  },
+  {
+   "id": "paris-airports-strike-notice-dec16",
+   "region": "Europe",
+   "place": "Paris, France",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Paris CDG and Orly airport staff strike notice stands for Dec. 17-20; no cancellations announced",
+    "ja": "パリ両空港職員、17〜20日のスト通告維持、欠航発表はまだなし"
+   },
+   "sources": [
+    "SimOptions",
+    "Tragento"
+   ]
+  },
+  {
    "id": "png-un-drought-plan-334m-dec16",
    "region": "Oceania",
    "place": "Port Moresby, Papua New Guinea",
@@ -3766,9 +3854,113 @@
    ]
   }
  ],
- "edition": "2026-12-17 02:11 JST",
+ "edition": "2026-12-17 02:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "saudi-houthi-dhale-claim-dec16",
+   "region": "Middle East",
+   "place": "Riyadh, Saudi Arabia / Dhale, Yemen",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Saudi Arabia says it intercepted Houthi cruise missile toward Riyadh; Houthis claim Saudi strike killed 15 in Yemen",
+    "ja": "サウジ、リヤド向けフーシ派巡航ミサイル迎撃と発表　フーシ派はサウジ空爆で15人死亡と主張"
+   },
+   "summary": {
+    "en": "The Saudi-led coalition said air defences destroyed a Houthi cruise missile headed toward Riyadh on Dec. 16, a day after Saudi Arabia said it destroyed a missile and three drones toward the capital. Separately, the Houthi health ministry claimed an early-morning strike on Bedouin and displaced people's tents in Beit al-Haidari, Dhale governorate, killed 15 people including nine children and five women, blaming Saudi Arabia. AFP and AP could not independently verify the death toll; a Saudi government media body said it was looking into the report.",
+    "ja": "サウジ主導連合は12月16日、リヤドに向かうフーシ派の巡航ミサイルを破壊したと発表した。前日にも首都向けミサイル1発とドローン3機を破壊したとしていた。一方フーシ派保健省は、ダーレ県ベイト・アルハイダリの遊牧民・避難民テントへの未明の攻撃で子ども9人・女性5人を含む15人が死亡したと主張し、サウジを非難した。AFPとAPは死者数を独立に確認できていない。"
+   },
+   "sources": [
+    "Arab News",
+    "AFP via Dawn",
+    "Gulf News"
+   ]
+  },
+  {
+   "id": "tanker-ras-al-khafji-projectile-dec16",
+   "region": "Middle East",
+   "place": "Ras Al Khafji, Saudi Arabia",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tanker hit by unknown projectile off Saudi Arabia, engine-room fire, UKMTO says",
+    "ja": "サウジ沖でタンカーに正体不明の飛翔体、機関室で火災＝UKMTO"
+   },
+   "summary": {
+    "en": "UK Maritime Trade Operations said a tanker was struck on its port quarter by an unidentified projectile about 96 nautical miles (178 km) east of Ras Al Khafji at 0555 GMT on Dec. 16, starting a fire in the engine room, according to the vessel's company security officer. UKMTO gave no vessel name, crew condition or attacker; authorities are investigating. It is a different vessel and place from the Basra tanker attacks.",
+    "ja": "英国海上貿易運用機関（UKMTO）は12月16日05時55分GMT、ラス・アルハフジ東方約96海里（178km）でタンカー左舷後部に正体不明の飛翔体が命中し機関室で火災が起きたと、船会社の保安責任者の報告として伝えた。船名・乗組員の状態・攻撃主体は不明で、当局が調査中。バスラ沖のタンカー攻撃とは別の船・場所。"
+   },
+   "sources": [
+    "UKMTO via Anadolu",
+    "Reuters via Dawn",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "somalia-election-law-boycott-dec16",
+   "region": "Africa",
+   "place": "Mogadishu, Somalia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Somalia parliament passes disputed election-law changes as 102 lawmakers boycott",
+    "ja": "ソマリア議会、102議員ボイコットの中で争点の選挙法改正を可決"
+   },
+   "summary": {
+    "en": "Both houses in joint session on Dec. 16 approved National Electoral Law amendments 167-3 with one abstention (171 present) and political parties law amendments 169-2, while 102 lawmakers boycotted and called the sitting unconstitutional. The package introduces closed party lists, a single national constituency and a 10% national-vote threshold for national-party recognition, ahead of parliamentary elections scheduled for 15 April 2027 and a presidential election on 15 May 2027.",
+    "ja": "両院合同会議は12月16日、出席171人で国家選挙法改正を167対3（棄権1）、政党法改正を169対2で可決した。102議員はボイコットし違憲と主張した。改正は拘束名簿式、全国単一選挙区、全国政党認定に得票率10%を導入する。議会選は2027年4月15日、大統領選は5月15日予定。"
+   },
+   "sources": [
+    "Somalia Today",
+    "Dawan Africa",
+    "Horseed Media"
+   ]
+  },
+  {
+   "id": "iran-economic-war-council-dec16",
+   "region": "Middle East",
+   "place": "Fars, Iran",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran's Pezeshkian says 'economic war council' established, open to dialogue but will not bow to US",
+    "ja": "イラン大統領「経済戦争評議会を設立」　対話には開かれているが米国に屈しない"
+   },
+   "summary": {
+    "en": "President Masoud Pezeshkian said on Dec. 16 in Fars province that Tehran has established an economic war council, delegated greater powers to provincial governors and stepped up coordination with parliament to remove obstacles to trade amid US sanctions and a naval blockade of Iranian ports. He said Iran remains open to dialogue with Washington from dignity and strength but will not accept imposed dictates.",
+    "ja": "ペゼシュキアン大統領は12月16日、ファールス州で、米国の制裁と港湾海上封鎖の中、経済戦争評議会を設立し、州知事の権限を拡大し、議会との連携で貿易の障害除去を進めていると述べた。ワシントンとの対話には尊厳と力の立場から開かれているが、押し付けは受け入れないとした。"
+   },
+   "sources": [
+    "Anadolu",
+    "Al Jazeera",
+    "Roya News"
+   ]
+  },
+  {
+   "id": "paris-line-l-strike-dec16",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Labour",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Paris Line L strike enters fourth day, one train in two running",
+    "ja": "パリ近郊L線スト4日目、運行は2本に1本"
+   },
+   "summary": {
+    "en": "The strike on Transilien Line L, the first Ile-de-France line opened to competition with over 800 staff transferred to an SNCF subsidiary, continued for a fourth day on Dec. 16, with one train in two on Line L and three in four on RER A's Cergy and Poissy branches. Unions voted to continue until the evening of Friday 18 December.",
+    "ja": "競争導入第1号のイル・ド・フランスL線で、800人超の職員の子会社移管に反対するストが12月16日で4日目に入り、L線は2本に1本、RER A西側支線は4本に3本の運行となった。18日夜までの継続が決まっている。"
+   },
+   "sources": [
+    "Le Figaro",
+    "Le Monde"
+   ]
+  },
   {
    "id": "us-states-sue-ai-developers-dec16",
    "region": "Americas",
@@ -6692,21 +6884,20 @@
    "place": "France / Ukraine",
    "field": "Diplomacy",
    "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Macron and Zelenskyy open 11-state Anti-Ballistic Coalition meeting in Paris on FREYJA interceptor",
-    "ja": "マクロン・ゼレンスキー両大統領、パリで11カ国対弾道ミサイル連合会合を開始　FREYJA迎撃システム協議",
+    "en": "Macron and Zelenskyy set Freyja interceptor test for early 2027, operational end-2027; coalition now 13 states",
+    "ja": "マクロン・ゼレンスキー両大統領、迎撃システム「フレイヤ」2027年初め試験・年末運用目標　参加13カ国に",
     "fr": "Zelensky attendu à Paris le 16 décembre pour la coalition anti-balistique avec Macron"
    },
    "summary": {
-    "en": "Macron and Zelenskyy opened the Anti-Ballistic Coalition meeting in Paris on Dec. 16; the coalition has 11 states. The FREYJA European anti-ballistic system aims to reduce Patriot dependence: a first missile test is planned for late 2026 or early 2027, interception tests for mid-2027, and initial production and operational capability for end-2027. Joint press statements were set for 13:15 Paris time (21:15 JST); Belgium joined the coalition for the first time; no funding figure or signed document had been announced in reports available by 22:11 JST, with funding and team composition still under discussion.",
-    "ja": "マクロン大統領とゼレンスキー大統領は12月16日、パリで対弾道ミサイル連合の会合を開始した。連合は11カ国。欧州製対弾道システム「FREYJA」はパトリオット依存の低減が目的で、初回ミサイル試験は2026年末〜2027年初め、迎撃試験は2027年半ば、初期生産と運用能力の確保は2027年末が目標。共同記者発表はパリ時間13時15分（日本時間21時15分）予定で、ベルギーが初めて参加。日本時間22時11分時点の報道では資金額や署名文書の発表はなく、資金と体制は協議中。"
+    "en": "At joint press statements in Paris on Dec. 16, Macron and Zelenskyy said the Ukrainian-European Freyja anti-ballistic system (Fire Point with Thales, Safran and MBDA) will have a first missile test at the end of 2026 or start of 2027, interception tests around mid-2027, and aims to be operational by end-2027. The coalition now counts 13 countries, the Elysee said. Macron also called Trump's suggestion that Ukraine is unwilling to negotiate incorrect and inappropriate.",
+    "ja": "12月16日のパリ共同記者会見で、ウクライナ・欧州共同の弾道ミサイル迎撃システム「フレイヤ」は2026年末〜2027年初めに初発射試験、2027年半ばに迎撃試験、同年末の運用開始を目指すと発表された。参加国は13カ国。マクロン氏は、ウクライナに交渉意思がないとするトランプ氏の発言を「不正確で不適切」と批判した。"
    },
    "sources": [
-    "AFP",
+    "AFP via Boursorama",
     "AP",
-    "NV English via Suspilne",
-    "EFE"
+    "EFE via Infobae"
    ]
   },
   {
