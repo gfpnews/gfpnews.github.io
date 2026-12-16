@@ -1,17 +1,63 @@
 {
  "briefs": [
   {
+   "id": "us-epstein-act-ii-deadline-dec16",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Dec. 16 is Trump's deadline to sign or veto Epstein Files Transparency Act II (House 419-4, Senate unopposed); no decision reported yet",
+    "ja": "エプスタイン文書法II、トランプ氏の署名・拒否期限は16日　判断は未報道"
+   },
+   "sources": [
+    "USA TODAY"
+   ]
+  },
+  {
+   "id": "sanchez-last-eu-summit-maragall",
+   "region": "Europe",
+   "place": "Spain / EU",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sánchez attends Maragall lying-in-state in Barcelona before expected last EU summit in Brussels",
+    "ja": "サンチェス首相、バルセロナでマラガル元州首相の弔問後、最後のEU首脳会議へ"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "El Folio"
+   ]
+  },
+  {
+   "id": "argentina-paso-vote-dec16",
+   "region": "Americas",
+   "place": "Argentina",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Argentina deputies vote Dec. 16 on suspending 2027 PASO primaries; 129 of 257 votes needed, government counts 138-139",
+    "ja": "アルゼンチン下院、2027年PASO予備選停止を16日採決へ　必要129票、与党は138〜139票見込む"
+   },
+   "sources": [
+    "Rio Negro",
+    "El Cronista"
+   ]
+  },
+  {
    "id": "saudi-cruise-missile-intercept-dec16",
    "region": "Middle East",
    "place": "Saudi Arabia",
    "date": "2026-12-16",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Saudi-led coalition says it intercepted Houthi cruise missile toward Riyadh (single source so far)",
-    "ja": "サウジ主導連合、リヤド向けフーシ派巡航ミサイルを迎撃と発表（現時点では単一ソース）"
+    "en": "Saudi-led coalition says it destroyed Houthi cruise missile bound for Riyadh",
+    "ja": "サウジ主導連合、リヤド向けフーシ派巡航ミサイルを破壊と発表"
    },
    "sources": [
-    "Arab News"
+    "Arab News",
+    "Saudi Press Agency",
+    "Reuters via TBS News"
    ]
   },
   {
@@ -2792,9 +2838,49 @@
    ]
   }
  ],
- "edition": "2026-12-16 18:11 JST",
+ "edition": "2026-12-16 18:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "cpj-jailed-journalists-341",
+   "region": "Asia",
+   "place": "China / global",
+   "field": "Press freedom",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "341 journalists jailed worldwide as of Dec. 1, China worst for 4th year with 45: CPJ",
+    "ja": "世界の投獄記者341人　中国が45人で4年連続最多＝CPJ"
+   },
+   "summary": {
+    "en": "The Committee to Protect Journalists said on Dec. 16 that 341 journalists were imprisoned by authorities worldwide as of Dec. 1, above 300 for a sixth straight year. China held 45, including 30 on anti-state charges, followed by Israel with 37 Palestinians and Russia with 31, Kyodo reported.",
+    "ja": "米ジャーナリスト保護委員会（CPJ）は16日、12月1日時点で当局に投獄されている記者が世界で341人に上り、6年連続で300人を超えたと発表した。中国が45人（反国家罪30人含む）で4年連続最多、イスラエル37人、ロシア31人が続いたと共同通信が報じた。"
+   },
+   "sources": [
+    "Kyodo via Fukui Shimbun",
+    "Kyodo via Minami-Nippon Shimbun"
+   ]
+  },
+  {
+   "id": "park24-times-car-loss",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Cybersecurity / business",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Park24 books ¥5.5 billion special loss over Times Car data breach; 151,000 members quit",
+    "ja": "パーク24、タイムズカー情報流出で55億円特別損失　退会15.1万人"
+   },
+   "summary": {
+    "en": "Park24 recorded a ¥5.5 billion special loss for customer compensation and related costs after the Times Car breach involving about 1.46 million driver's-licence image records, Japanese media reported on Dec. 16. Membership cancellations reached 81,000 in October and 70,000 in November, and the president is to step down next month.",
+    "ja": "パーク24は、運転免許証など約146万件の画像データ流出の痕跡が見つかったタイムズカーの情報流出を巡り、顧客補償などで55億円の特別損失を計上した。退会者は10月に8.1万人、11月に7万人に達し、社長は来月退任する見通しと16日に報じられた。"
+   },
+   "sources": [
+    "NHK",
+    "Metro Radio Hong Kong"
+   ]
+  },
   {
    "id": "nk-yellow-sea-missiles-dec16",
    "region": "Asia",
@@ -2807,8 +2893,8 @@
     "ja": "北朝鮮、黄海へミサイル数発発射　韓国軍発表"
    },
    "summary": {
-    "en": "South Korea's Joint Chiefs of Staff detected several projectiles, including close-range ballistic missiles, launched from around Jeongju, North Pyongan Province, at about 16:20 KST on Dec. 16. Seoul said South Korea, the United States and Japan were sharing information and maintaining readiness; it was North Korea's first ballistic-missile launch since Dec. 10. Exact count, range and impact area were still under analysis.",
-    "ja": "韓国軍合同参謀本部は16日16時20分ごろ、北朝鮮・平安北道定州一帯から黄海へ近距離弾道ミサイルを含む数発が発射されたのを探知した。日米韓は情報を共有し警戒を強めており、弾道ミサイル発射は10日以来。正確な発射数・射程・着弾地点は分析中。"
+    "en": "South Korea's Joint Chiefs of Staff detected several projectiles, including close-range ballistic missiles, launched from around Jeongju, North Pyongan Province, at about 16:20 KST on Dec. 16. Seoul said South Korea, the United States and Japan were sharing information and maintaining readiness; it was North Korea's first ballistic-missile launch since Dec. 10. Exact count, range and impact area were still under analysis. Yonhap reported it was North Korea's 21st ballistic-missile launch this year and its first toward the West Sea in 46 days, since Oct. 31; exact count and range remained undisclosed.",
+    "ja": "韓国軍合同参謀本部は16日16時20分ごろ、北朝鮮・平安北道定州一帯から黄海へ近距離弾道ミサイルを含む数発が発射されたのを探知した。日米韓は情報を共有し警戒を強めており、弾道ミサイル発射は10日以来。正確な発射数・射程・着弾地点は分析中。聯合ニュースによると今年21回目の弾道ミサイル発射で、黄海方面は10月31日以来46日ぶり。正確な発数と射程は未公表。"
    },
    "sources": [
     "Yonhap",
@@ -4862,18 +4948,17 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "India and EU set to sign 'mother of all deals' FTA on Dec. 16",
-    "ja": "インドとEU、12月16日に大型FTA署名へ",
-    "hi": "भारत और EU 16 दिसंबर को बड़े FTA पर हस्ताक्षर करेंगे"
+    "en": "Modi in Brussels to sign EU-India free-trade pact covering 2 billion people tonight",
+    "ja": "モディ首相ブリュッセル入り　今夜、20億人をカバーするEU・インドFTA署名へ"
    },
    "summary": {
-    "en": "India and the 27-nation EU were due to sign a free trade agreement in Brussels at 20:30 IST on Dec. 16 (00:00 JST Dec. 17) in Prime Minister Narendra Modi's presence, covering a market of about 2 billion people; it had not been signed as of this edition. PTI reported tariffs cut on about 99% of Indian exports to the EU and over 97% of EU shipments to India, with up to €4bn a year in tariff savings for European exporters; other reports put duty-free access at 93% of Indian shipments. European Parliament consent and Council approval are still needed after signing.",
-    "ja": "インドとEU27カ国は12月16日20時30分（インド時間、日本時間17日0時）にブリュッセルでモディ首相出席のもと自由貿易協定に署名する予定で、本号時点で未署名。PTIによるとインドの対EU輸出の約99％、EUの対インド輸出の97％超で関税が削減され、欧州輸出業者の節減は年最大40億ユーロ。一方で無税対象を93％とする報道もある。署名後も欧州議会の同意と理事会承認が必要。"
+    "en": "Prime Minister Narendra Modi arrived in Brussels on Dec. 16 for the evening signing (20:30 IST) of the India-EU free-trade agreement, with leaders from at least 26 of the EU's 27 member states expected at a dinner in his honour, PTI reported. Officials say the pact would slash tariffs on 99% of Indian exports to the EU and over 97% of EU shipments to India, eliminating duties of up to 10% on nearly $33 billion of Indian labour-intensive exports on entry into force; European Parliament consent is still required afterwards. It had not been signed as of this edition.",
+    "ja": "インドのモディ首相は16日、EU・インド自由貿易協定（FTA）の署名（日本時間17日0時予定）に向けブリュッセル入りし、EU加盟27カ国のうち少なくとも26カ国の首脳が出席する夕食会が開かれる見通しだとPTIが報じた。当局者によると、インドの対EU輸出の99％とEUの対インド輸出の97％超で関税が削減され、労働集約型分野の約330億ドル分の輸出にかかる最大10％の関税は発効時に撤廃される。発効には欧州議会の同意がなお必要で、本号時点で未署名。"
    },
    "sources": [
     "PTI via Rediff",
     "WION",
-    "Business Standard"
+    "New Indian Express"
    ]
   },
   {
@@ -6348,18 +6433,18 @@
    "place": "Belarus",
    "field": "War",
    "date": "2026-12-15",
-   "tag": "CONFIRMED",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Russia and Ukraine swap 500 prisoners each in first stage of war's largest exchange",
-    "ja": "ロシア・ウクライナ、捕虜500人ずつ交換　戦争最大規模の第1段階"
+    "en": "Russia-Ukraine swap: 500 each exchanged; further 501 each expected Dec. 16, US envoys in Belarus",
+    "ja": "露ウクライナ捕虜交換、まず各500人　16日に各501人追加の見通し、米特使はベラルーシ入り"
    },
    "summary": {
-    "en": "Russia and Ukraine each returned 500 prisoners on day one of a planned exchange of 1,702 per side, 3,404 in total over Dec 15-16, described as the war's largest. Some reports put day one at 501. Those returned were aged 27-62, in the 78th exchange. A second wave was expected Dec 16.",
-    "ja": "ロシアとウクライナは、12月15〜16日に各1702人、計3404人を予定する交換の初日に各500人を返還した。戦争最大規模とされる。一部報道では初日501人。帰還者は27〜62歳で、78回目の交換。第2波は16日の見通し。"
+    "en": "Russia and Ukraine each released 500 prisoners on Dec. 15 in the first stage of the war's largest exchange, both sides confirmed. A further 501 from each side were expected on Dec. 16, with another 700 each before the holidays, a US official told CNN; US envoys Witkoff and Kushner landed in Belarus to witness the second day. The full plan totals 3,404 people, 1,702 per side. The 501 figure was not yet confirmed as exchanged at this edition.",
+    "ja": "ロシアとウクライナは15日、戦争最大規模の交換の第1段階として各500人の捕虜を解放したと双方が確認した。16日には各501人の追加交換が見込まれ、年末までにさらに各700人が予定されていると米当局者がCNNに語った。ウィトコフ、クシュナー両米特使は2日目に立ち会うためベラルーシ入りした。計画全体は計3,404人（各1,702人）。本号時点で501人の交換完了は未確認。"
    },
    "sources": [
     "CNN",
-    "Anadolu"
+    "AFP via CNA"
    ]
   },
   {
@@ -7725,19 +7810,16 @@
    "date": "2026-12-14",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Amazon Indigenous chief Raoni Metuktire dies aged 94; Brazil declares 3 days of mourning",
-    "ja": "アマゾン先住民指導者ラオニ氏死去、94歳　ブラジルは3日間の服喪",
-    "pt": "Cacique Raoni Metuktire morre aos 94 anos; Brasil decreta luto oficial de 3 dias",
-    "es": "Muere a los 94 años el cacique amazónico Raoni Metuktire; Brasil decreta 3 días de luto"
+    "en": "Brazil buries Indigenous leader Raoni, 94, in Capoto-Jarinã after Kayapó rites",
+    "ja": "ブラジル、先住民指導者ラオニ氏（94）をカポト・ジャリナで埋葬"
    },
    "summary": {
-    "en": "Raoni Metuktire, the Kayapó chief who became a global voice for defending the Amazon, died on Dec 14 aged 94 at a hospital in Peixoto de Azevedo, Mato Grosso, after treatment for digestive-system cancer. President Lula declared three days of national mourning, calling him a giant in defence of the environment and Indigenous peoples.",
-    "ja": "アマゾン保護の世界的発信者となったカヤポー族の首長ラオニ・メトゥクティレ氏が12月14日、マトグロッソ州ペイショト・デ・アゼベードの病院で94歳で死去した。消化器系のがんで治療中だった。ルーラ大統領は3日間の国家的服喪を宣言し、環境と先住民擁護の巨人と称えた。"
+    "en": "Raoni Metuktire, the Kayapó Indigenous leader who died on Dec. 14 aged 94, was buried on the morning of Dec. 16 in Piaraçu village in the Capoto-Jarinã Indigenous Territory after traditional rites, UOL reported. President Lula had declared three days of national mourning.",
+    "ja": "14日に94歳で死去したカヤポ族の先住民指導者ラオニ・メトゥクティレ氏は16日朝、カポト・ジャリナ先住民保護区のピアラス村で伝統儀礼の後に埋葬されたとUOLが報じた。ルラ大統領は3日間の国家服喪を宣言していた。"
    },
    "sources": [
-    "AFP via Le Temps",
-    "Reuters",
-    "UOL"
+    "UOL",
+    "AP"
    ]
   },
   {
