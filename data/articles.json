@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "germany-income-tax-reform-stalled",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany's income-tax reform stalls as Union and SPD block each other before Christmas break",
+    "ja": "ドイツ所得税改革、クリスマス休会前に与党が対立し停滞",
+    "de": "Einkommensteuerreform stockt: Union und SPD blockieren sich vor Weihnachten"
+   },
+   "sources": [
+    "Reuters",
+    "dpa via 1und1"
+   ]
+  },
+  {
+   "id": "gaza-explosive-boxes-dec16",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Palestinian media: Israeli drones drop explosive boxes in eastern Gaza City",
+    "ja": "パレスチナ報道：イスラエル軍ドローン、ガザ市東部に爆発物箱を投下"
+   },
+   "sources": [
+    "El Watan News",
+    "El Balad"
+   ]
+  },
+  {
+   "id": "colombia-copa-final-america-once-caldas",
+   "region": "South America",
+   "place": "Colombia",
+   "field": "Sport",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "América de Cali beat Once Caldas 1-0 in Copa Colombia final first leg; return leg Dec. 19",
+    "ja": "コパ・コロンビア決勝第1戦、アメリカ・デ・カリが1-0先勝　第2戦は19日",
+    "es": "América de Cali venció 1-0 a Once Caldas en la ida de la final de la Copa Colombia"
+   },
+   "sources": [
+    "El Universal",
+    "EFE via Infobae"
+   ]
+  },
+  {
    "id": "spain-us-fmc-fee-extension",
    "region": "Europe",
    "place": "Spain / USA",
@@ -2255,9 +2305,94 @@
    ]
   }
  ],
- "edition": "2026-12-16 12:11 JST",
+ "edition": "2026-12-16 12:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "fda-galleri-multicancer-approval",
+   "region": "North America",
+   "place": "United States",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "FDA approves first multi-cancer blood test for adults 50 and older",
+    "ja": "米FDA、50歳以上向け初の複数がん血液検査を承認"
+   },
+   "summary": {
+    "en": "The FDA approved GRAIL's Galleri, a prescription test using one blood draw to screen for signals from about 100 cancer types and subtypes. Approval rested on trials of about 35,000 people in the US and Canada and more than 140,000 in the UK; false positives and negatives remain the main risks, and longer-life benefit has not been shown.",
+    "ja": "FDAはGRAILのGalleriを承認した。1回の採血で約100種類のがん・サブタイプの信号を調べる処方検査で、米国・カナダ約3万5000人と英国14万人超の試験が根拠。偽陽性・偽陰性が主なリスクで、延命効果は示されていない。"
+   },
+   "sources": [
+    "FDA",
+    "Science News",
+    "Scientific American"
+   ]
+  },
+  {
+   "id": "korea-lee-approval-29",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea's Lee falls below 30% approval for first time in two polls",
+    "ja": "李在明大統領の支持率、就任後初の20%台　2調査で29%台",
+    "ko": "이재명 대통령 지지율, 취임 후 처음 20%대…두 조사 29%대"
+   },
+   "summary": {
+    "en": "Two polls released Dec. 16 put President Lee Jae-myung's approval at 29.4% (Jowon C&I, n=2,001, Dec. 12-14) and 29.8% (Hangil Research, n=1,000), both first readings below 30% since he took office, with disapproval at 68.3-68.5%. The surveys coincided with the impeachment of Chief Justice Cho Hee-dae and controversy over a ministerial appointment.",
+    "ja": "16日公表の2調査で李在明大統領の支持率は29.4%（2,001人、12〜14日）と29.8%（1,000人）で、就任後初めて30%を割り、不支持は68.3〜68.5%だった。調査期間は曺喜大最高裁長官弾劾と閣僚人事を巡る論争と重なった。"
+   },
+   "sources": [
+    "Herald Economy",
+    "News1",
+    "Yonhap News TV"
+   ]
+  },
+  {
+   "id": "france-senate-antiracism-bill",
+   "region": "Europe",
+   "place": "France",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "French Senate unanimously passes anti-racism and antisemitism bill",
+    "ja": "フランス上院、反人種差別・反ユダヤ主義法案を全会一致で可決",
+    "fr": "Le Sénat adopte à l'unanimité le projet de loi contre le racisme et l'antisémitisme"
+   },
+   "summary": {
+    "en": "The Senate adopted the government bill unanimously in first reading on Dec. 15, with Communists and one LFI senator abstaining. It creates optional ineligibility for elected officials convicted of racist or antisemitic offences, widens aggravating circumstances, and lets employers complain on behalf of victims. National Assembly examination starts Jan. 19, 2027.",
+    "ja": "上院は15日、政府法案を第一読会で全会一致可決した（共産党とLFI議員1人は棄権）。人種差別・反ユダヤ的犯罪で有罪の議員への任意の被選挙権剥奪、加重事由の拡大、雇用主が被害者に代わり告訴できる仕組みを盛る。下院審議は2027年1月19日開始。"
+   },
+   "sources": [
+    "Sénat",
+    "AFP via Boursorama"
+   ]
+  },
+  {
+   "id": "japan-sanko-seika-trial",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Courts",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Four ex-executives admit charges over 2022 Sanko Seika factory fire that killed six",
+    "ja": "三幸製菓火災で6人死亡、元CEOら4人が起訴内容認める"
+   },
+   "summary": {
+    "en": "Four former Sanko Seika executives, including ex-CEO Motoyasu Sato, 56, admitted charges of professional negligence resulting in death at their first hearing in Niigata District Court on Dec. 16. The Feb. 11, 2022 fire at the Arakawa plant in Murakami killed six workers, injured one, and burned about 8,800 sq m.",
+    "ja": "三幸製菓の元CEO佐藤元保被告（56）ら当時の幹部4人は16日、新潟地裁の初公判で業務上過失致死の起訴内容を認めた。2022年2月11日の村上市・荒川工場火災では従業員6人が死亡、1人が負傷し、約8,800平方メートルが全焼した。"
+   },
+   "sources": [
+    "Nikkei / Kyodo",
+    "Tokyo Shimbun / Kyodo",
+    "BSN Niigata"
+   ]
+  },
   {
    "id": "korea-lee-trump-dec19",
    "region": "Asia",
@@ -3912,17 +4047,17 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Thailand holds royal cremation for Queen Sirikit today; 973 flower-offering sites, markets closed",
-    "ja": "タイでシリキット王太后の火葬式典きょう16日　全国973か所で献花、市場は休場"
+    "en": "Thailand holds royal cremation for Queen Mother Sirikit; dignitaries from 15 nations attend",
+    "ja": "タイ、シリキット王太后の王室火葬式　15カ国の要人参列"
    },
    "summary": {
-    "en": "Thailand holds the royal cremation of Queen Sirikit, the Queen Mother, on Dec 16 at Sanam Luang in Bangkok, with the urn procession at 07:00, the ceremony at 16:30 and the cremation at 22:00. The government set up 973 sandalwood-flower offering sites, 93 in Bangkok and 880 in the provinces, declared a special public holiday, and the stock market and financial institutions are closed.",
-    "ja": "タイでは16日、バンコクのサナームルアンでシリキット王太后の王室火葬式典が行われる。07時に遺骨の行列、16時30分に式典、22時に実際の火葬が予定されている。政府はバンコク93か所、地方880か所の計973か所に献花台を設け、特別公休日とし、株式市場と金融機関は休場する。"
+    "en": "Thousands in black gathered in Bangkok on Dec. 16 for the cremation of Queen Mother Sirikit, who died in October 2025 aged 93, with the procession from the Grand Palace to Sanam Luang and cremation due in the afternoon. Dignitaries from 15 nations attended, including Bhutan's king and queen and Japan's Crown Prince and Princess Akishino. There were 973 flower-offering sites and markets closed.",
+    "ja": "2025年10月に93歳で死去したシリキット王太后の火葬式が16日バンコクで行われ、黒装束の数千人が集まった。ブータン国王夫妻や秋篠宮ご夫妻ら15カ国の要人が参列し、火葬は午後に予定された。献花台は973カ所、市場は休業した。"
    },
    "sources": [
-    "Siam Rath",
+    "AFP via Straits Times",
     "Thaiger",
-    "Thairath"
+    "Nation Thailand"
    ]
   },
   {
@@ -4168,20 +4303,20 @@
    "region": "Asia",
    "place": "Taiwan",
    "field": "Politics",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Shanghai delegation arrives in Taipei for twin-city forum, last high-level dialogue channel",
-    "ja": "上海代表団が台北入り、双子都市フォーラムへ　高位対話の最後の回路"
+    "en": "Taipei-Shanghai forum signs fashion and transport MOUs as mayor calls for less confrontation",
+    "ja": "台北・上海双城論壇、ファッションと交通の覚書署名　市長は対立緩和呼びかけ"
    },
    "summary": {
-    "en": "A Shanghai delegation led by Vice-Mayor Lu Shan, about 100 people, arrived in Taipei on Dec 15 for the Dec 16 twin-city forum, described as the last high-level dialogue channel; at the welcome banquet Lu said both sides are one family. The forum opens at 09:00 on Dec 16 at Regent Taipei under the theme of the city's future, forward-looking innovation and sustainable development, with two MOUs planned on fashion-industry and transport-experience exchange and three afternoon sub-forums. Taiwan's Mainland Affairs Council barred two named officials, the first such bar since 2010, and protests were held on both sides. The forum opened on Dec. 16 with fashion-industry and transport-experience MOUs due for signing; signing had not been confirmed in morning reports.",
-    "ja": "陸山副市長率いる約100人の上海代表団が15日に台北入りし、16日の双子都市フォーラムに臨む。最後の高レベル対話チャネルとされる。歓迎夕食会で陸副市長は「両岸は一つの家族」と述べた。フォーラムは16日午前9時にリージェント台北で開会し、テーマは都市の未来・先見的イノベーション・持続可能な発展で、ファッション産業と交通経験交流の2件の覚書と午後の3分科会が予定される。台湾の陸委員会は2人の幹部を入境禁止とし、2010年以来初の措置となった。双方で抗議も行われた。 16日に開幕し、時尚産業と交通経験交流の2覚書の署名が予定されたが、署名の確認は朝の報道では取れていない。"
+    "en": "The 17th Taipei-Shanghai City Forum opened in Taipei on Dec. 16 with Mayor Chiang Wan-an and Shanghai Vice Mayor Lu Shan, signing two MOUs on fashion-industry and transport-experience cooperation. Chiang called for less confrontation across the Taiwan Strait at the only remaining high-level official talks mechanism between the two sides.",
+    "ja": "第17回台北・上海城市論壇が16日に台北で開かれ、蔣萬安市長と盧山上海市副市長が出席し、ファッション産業と交通経験の協力覚書2件に署名した。蔣市長は両岸の対立を減らすよう呼びかけた。"
    },
    "sources": [
-    "United Daily News (UDN)",
-    "Reuters via LINE Today",
-    "AFP via Straits Times"
+    "Rti",
+    "United Daily News",
+    "Reuters via Straits Times"
    ]
   },
   {
