@@ -1,6 +1,89 @@
 {
  "briefs": [
   {
+   "id": "spain-us-fmc-fee-extension",
+   "region": "Europe",
+   "place": "Spain / USA",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain asks US maritime commission to extend comment deadline on proposed $200,000-per-voyage fee for Spanish ships",
+    "ja": "スペイン、米海事委員会に意見期限延長要請　スペイン船への1航海20万ドル課金案めぐり",
+    "es": "España pide a la comisión marítima de EE.UU. ampliar el plazo sobre la tasa de 200.000 dólares por viaje"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Diario Día",
+    "Capital.es"
+   ]
+  },
+  {
+   "id": "spain-garcia-ortiz-pardon",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Justice",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain's caretaker government leaves open pardon for ex-attorney general García Ortiz; possible Dec. 21 decision",
+    "ja": "スペイン暫定政府、ガルシア・オルティス元検事総長への恩赦可能性を残す　21日決定の可能性"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Servimedia via Cartagena Confidencial"
+   ]
+  },
+  {
+   "id": "gaza-100-hours-claim",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Gaza government media office claims 33 Palestinians killed, 100 wounded in first 100 hours of Eisenkot government",
+    "ja": "ガザ政府メディア局、アイゼンコット政権発足後100時間で33人死亡・100人負傷と主張"
+   },
+   "sources": [
+    "Anadolu Agency Arabic",
+    "Al-Quds"
+   ]
+  },
+  {
+   "id": "australia-eu-trade-signing-2027",
+   "region": "Oceania",
+   "place": "Australia / EU",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Albanese says Australia–EU trade deal will be signed in Brussels by end of March 2027",
+    "ja": "豪首相、EUとの貿易協定を2027年3月末までにブリュッセルで署名と表明"
+   },
+   "sources": [
+    "AAP",
+    "SBS News"
+   ]
+  },
+  {
+   "id": "mexico-el-viceroy-plea-60d",
+   "region": "North America",
+   "place": "Mexico / USA",
+   "field": "Courts",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US judge gives ex-Juárez cartel leader 'El Viceroy' 60 more days to negotiate plea deal",
+    "ja": "米判事、元フアレス・カルテル首領『エル・ビセロイ』に司法取引交渉の60日延長認める",
+    "es": "Jueza de EE.UU. da 60 días más a 'El Viceroy' para negociar un acuerdo de culpabilidad"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "La Razón de México"
+   ]
+  },
+  {
    "id": "kospi-dec16-early-fall",
    "region": "Asia",
    "place": "South Korea",
@@ -640,15 +723,15 @@
    "id": "korea-cho-heedae-hearing",
    "region": "Asia",
    "place": "South Korea",
-   "date": "2026-12-14",
-   "tag": "OFFICIAL",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Constitutional Court sets first preparatory hearing in Chief Justice Cho Hee-dae impeachment trial for Dec 29",
-    "ja": "韓国憲法裁、チョ・ヒデ大法院長弾劾審判の初回準備期日を12月29日に設定",
-    "ko": "헌법재판소, 조희대 대법원장 탄핵심판 첫 준비기일 12월 29일 지정"
+    "en": "Constitutional Court to hold first full-bench deliberation Dec. 17 on Chief Justice Cho Hee-dae impeachment; preparatory hearing Dec. 29",
+    "ja": "韓国憲法裁、17日に曺喜大最高裁長官弾劾の初の全員評議へ　29日に弁論準備期日"
    },
    "sources": [
     "Yonhap",
+    "SBS",
     "JoongAng Ilbo"
    ]
   },
@@ -2066,20 +2149,20 @@
    "tag": "OFFICIAL"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "headline": {
-    "en": "Metro Manila police on full alert ahead of VP Duterte impeachment verdict Dec 17",
-    "ja": "マニラ首都圏警察、17日のドゥテルテ副大統領弾劾判決を前に全面警戒"
+    "en": "Duterte impeachment closing arguments set Dec. 16 15:00 Manila; verdict vote Dec. 17 13:00, P817m unexplained wealth at issue",
+    "ja": "フィリピン、ドゥテルテ副大統領弾劾の最終弁論は16日15時　評決は17日13時、説明できない資産8億1700万ペソが争点"
    },
    "id": "philippines-alert",
    "place": "Philippines",
    "region": "Asia",
    "sources": [
-    "GMA Network",
-    "Philippine Star",
-    "Inquirer"
+    "GMA News",
+    "Inquirer",
+    "Philstar"
    ],
-   "tag": "OFFICIAL"
+   "tag": "ONGOING"
   },
   {
    "date": "2026-12-15",
@@ -2172,9 +2255,94 @@
    ]
   }
  ],
- "edition": "2026-12-16 11:41 JST",
+ "edition": "2026-12-16 12:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "korea-lee-trump-dec19",
+   "region": "Asia",
+   "place": "South Korea / USA",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea's Lee to meet Trump again Dec. 19 KST at Mar-a-Lago, fourth summit, after Peru visit",
+    "ja": "韓国・李大統領、19日朝にマール・ア・ラーゴでトランプ氏と再会談へ　就任後4回目、ペルー訪問後",
+    "ko": "이재명 대통령, 19일 마러라고서 트럼프와 네 번째 정상회담"
+   },
+   "summary": {
+    "en": "National Security Adviser Wi Sung-lac announced in Miami that President Lee Jae-myung, after a Dec. 16-17 official visit to Peru, will return to Miami at Trump's invitation for a summit at 16:00 Dec. 18 local (06:00 Dec. 19 KST). Nuclear-powered submarine construction, uranium enrichment, spent-fuel reprocessing and wartime operational-control transfer are expected agenda items, reported but not confirmed.",
+    "ja": "魏聖洛国家安保室長がマイアミで発表。李在明大統領は16〜17日のペルー公式訪問後、トランプ氏の招待でマイアミに戻り、現地18日16時（韓国19日6時）に会談する。原子力潜水艦建造、ウラン濃縮・使用済み燃料再処理、戦時作戦統制権移管などが議題とみられる。"
+   },
+   "sources": [
+    "Yonhap",
+    "YTN",
+    "News1"
+   ]
+  },
+  {
+   "id": "japan-gsdf-officer-death-takaichi",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Takaichi vows strict action over GSDF officer's death after private training; report to her came about 2.5 months late",
+    "ja": "高市首相、陸自3尉の私的訓練後死亡で「厳正対処」　報告は約2カ月半後、防衛省に反省要求"
+   },
+   "summary": {
+    "en": "At a Miami press conference on Dec. 15 local (Dec. 16 JST), PM Sanae Takaichi said facts must be clarified quickly, recurrence prevented, and the Defence Ministry must reflect including on how she was reported to. Defence Minister Shinjiro Koizumi ordered a special defence inspection on Dec. 14; investigators say the second lieutenant may have been beaten Sept. 19-22 and died Sept. 24, still under investigation.",
+    "ja": "高市早苗首相はマイアミでの会見（日本時間16日）で事実解明と厳正対処、再発防止を強調し、自身への報告の在り方を含め防衛省の反省・改善を求めた。小泉進次郎防衛相は14日に特別防衛監察を指示。3等陸尉は9月19〜22日に暴行を受けた可能性があり24日に死亡したとされる。"
+   },
+   "sources": [
+    "Kyodo via Okinawa Times",
+    "FNN Prime Online",
+    "Sankei"
+   ]
+  },
+  {
+   "id": "turkiye-made-in-eu-erdogan",
+   "region": "Europe",
+   "place": "Türkiye / EU",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Erdoğan tells Macron and Merz EU 'Made in EU' draft excludes Türkiye and breaches Customs Union",
+    "ja": "エルドアン大統領、EUの「Made in EU」案はトルコ排除で関税同盟違反とマクロン・メルツ両氏に表明"
+   },
+   "summary": {
+    "en": "On the G20 sidelines in Miami on Dec. 15, Erdoğan told Macron the EU draft Industrial Accelerator Act in its current form excludes Türkiye, would hurt joint investments, and runs counter to the Customs Union, per Türkiye's Communications Directorate. He made the same objection to Merz, reported Dec. 16.",
+    "ja": "エルドアン大統領は15日、マイアミのG20の傍らでマクロン大統領に対し、EUの産業加速法案は現行案ではトルコを排除し共同投資を損ない関税同盟に反すると述べた（トルコ大統領府広報局）。メルツ首相にも同様の異議を伝えたと16日に報じられた。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Cumhuriyet",
+    "Sözcü"
+   ]
+  },
+  {
+   "id": "zelenskyy-paris-dec16",
+   "region": "Europe",
+   "place": "France / Ukraine",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Zelenskyy due in Paris Dec. 16 for Anti-Ballistic Coalition talks with Macron on air defence and security guarantees",
+    "ja": "ゼレンスキー大統領、16日にパリでマクロン大統領と会談へ　対弾道ミサイル連合と安全保障を協議",
+    "fr": "Zelensky attendu à Paris le 16 décembre pour la coalition anti-balistique avec Macron"
+   },
+   "summary": {
+    "en": "The Élysée announced Dec. 15 that Zelenskyy will join the Anti-Ballistic Coalition meeting in Paris on Dec. 16, followed by a joint press conference and working lunch with Macron. France's stated priorities are protecting Ukraine's airspace, civilians and infrastructure and firm security guarantees; no funding figure or signed document was announced before the meeting.",
+    "ja": "エリゼ宮は15日、ゼレンスキー大統領が16日にパリの対弾道ミサイル連合会合に参加し、その後マクロン大統領との共同記者会見と実務昼食会を行うと発表した。会合前の資金額や署名文書の発表はない。"
+   },
+   "sources": [
+    "NV English via Suspilne",
+    "franceinfo"
+   ]
+  },
   {
    "id": "japan-ozawa-group-cdp-quit",
    "region": "Asia",
@@ -3699,18 +3867,20 @@
    "place": "Brazil",
    "field": "Courts",
    "date": "2026-12-15",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Supreme Court at 7-2 to uphold Dosimetry Law, Mendonca last to vote before 23:59 BRT close; Bolsonaro among 455 affected",
-    "ja": "ブラジル最高裁、量刑法の合憲支持が7対2　メンドンサ判事が最後の投票へ、対象はボルソナロ氏ら455人"
+    "en": "Brazil Supreme Court upholds Dosimetry Law 8-2 as Mendonça joins majority; Fachin and Fux dissent",
+    "ja": "ブラジル最高裁、量刑法を8対2で合憲と判断　メンドンサ判事が多数派に、ファキン・フックス両判事は反対",
+    "pt": "STF valida Lei da Dosimetria por 8 a 2; Mendonça acompanha maioria, Fachin e Fux divergem"
    },
    "summary": {
-    "en": "Fachin and Fux diverged on Dec. 15 night against seven votes to uphold, leaving Andre Mendonca to vote by 23:59 BRT; the definitive decision is proclaimed after the virtual session closes. The law bars summing coup and violent-abolition sentences from the same context and eases regime progression after one-sixth served; Bolsonaro's defence estimates his 27-year-3-month sentence could fall to just over 19 years, subject to individual review.",
-    "ja": "15日夜、ファキン、フックス両判事が反対に回り合憲支持7対反対2となった。残るメンドンサ判事の期限はブラジリア時間23時59分で、最終決定はバーチャル審理終了後に宣告される。同法は同一文脈のクーデター罪と民主秩序暴力廃止罪の刑の合算を禁じ、刑の6分の1服役後の処遇緩和も容易にする。ボルソナロ氏の27年3カ月は弁護側試算で19年余まで下がりうるが、個別審査が必要。"
+    "en": "The virtual plenary closed Dec. 15 with André Mendonça voting with rapporteur Alexandre de Moraes, with reservations on amnesty, making the final tally 8-2; court president Edson Fachin and Luiz Fux dissented. Sentence reductions for Jair Bolsonaro and the other Jan. 8/coup-plot convicts (455 affected) are not automatic and require individual review.",
+    "ja": "バーチャル審理は15日に終了し、メンドンサ判事が恩赦に関する留保付きでモラエス報告判事側に加わり最終結果は8対2となった。ファキン長官とフックス判事が反対した。ボルソナロ氏ら対象455人の減刑は自動ではなく個別審査が必要となる。",
+    "pt": "O plenário virtual terminou em 15 de dezembro com André Mendonça acompanhando o relator Alexandre de Moraes, com ressalvas sobre anistia, fechando o placar em 8 a 2; Fachin e Fux divergiram. Reduções de pena não são automáticas."
    },
    "sources": [
-    "UOL",
-    "SBT News"
+    "SBT News",
+    "UOL"
    ]
   },
   {
@@ -3718,20 +3888,20 @@
    "region": "Asia",
    "place": "India",
    "field": "Disaster",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine death toll rises to five, 53 miners still trapped; Army and Australian experts called in",
-    "ja": "チナクリ炭鉱、死者5人に　53人なお閉じ込め　軍と豪専門家投入へ"
+    "en": "Chinakuri mine: 7 bodies recovered, 8 dead including first-day hospital death; about 50 still trapped",
+    "ja": "インド・チナクリ炭鉱、遺体7体収容で死者8人に　約50人がなお閉じ込め"
    },
    "summary": {
-    "en": "The Army reached the blast-hit Chinakuri coal mine overnight, The Hindu reported at 00:56 IST on Dec 16, with Australian specialists expected Wednesday morning via Kathmandu and Andal airport; the toll was unchanged at five dead and 53 miners trapped. Five rescuers lost consciousness from toxic gas and two Eastern Coalfields employees were injured, suspending rescue for 2-4 hours; rescuers have advanced about 1,190 m to level 27 of 32. Earlier official counts conflicted (57 trapped, 1-2 dead); the 53/5 figures are the latest.",
-    "ja": "軍の部隊が夜のうちに爆発したチナクリ炭鉱に到着したと、ヒンドゥー紙が16日午前0時56分（インド時間）に報じた。オーストラリアの専門家は水曜朝にカトマンズとアンダル空港経由で到着予定で、死者5人・閉じ込め53人の数字に変化はない。救助隊員5人が有毒ガスで意識を失い、東部炭田公社の職員2人が負傷して救助は2〜4時間中断した。救助隊は32レベルのうち27レベルまで約1190メートル進んでいる。当初の公式発表（閉じ込め57人、死者1〜2人）と食い違っており、53人・5人が最新値。"
+    "en": "District Magistrate Ponnambalam S. said early Dec. 16 that seven bodies had been recovered from Chinakuri No. 3 colliery, Asansol, and sent for identification. Reuters counts eight dead including one worker killed on Dec. 13, with at least 50 miners still trapped; Army personnel and Australian experts were set to join rescue hampered by toxic gas. Some outlets headline '7 dead' for bodies recovered — the 8 total includes the first-day death.",
+    "ja": "行政長官が16日未明、チナクリ第3炭鉱で遺体7体を収容したと発表。13日の死者1人を含めると死者は8人で、少なくとも50人がなお地下に閉じ込められている。陸軍と豪州専門家が救助に加わる予定。「死者7人」とする報道は収容遺体数である。"
    },
    "sources": [
-    "The Hindu",
-    "Rediff/PTI",
-    "Onmanorama/PTI"
+    "Reuters via ThePrint",
+    "The Week",
+    "Telegraph India"
    ]
   },
   {
