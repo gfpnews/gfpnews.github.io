@@ -1,6 +1,190 @@
 {
  "briefs": [
   {
+   "id": "sweden-riksbank-hold-200",
+   "region": "Europe",
+   "place": "Stockholm, Sweden",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sweden's Riksbank holds policy rate at 2.0%, pushes expected 2027 hike later",
+    "ja": "スウェーデン中銀、政策金利2.0％で据え置き　2027年の利上げ時期は後ずれ見通し"
+   },
+   "sources": [
+    "Sveriges Riksbank",
+    "Reuters",
+    "SVT"
+   ]
+  },
+  {
+   "id": "poland-greenwashing-fines-628m",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland fines InPost, DPD and DHL a combined PLN 62.8m over greenwashing",
+    "ja": "ポーランド当局、グリーンウォッシュでInPost・DPD・DHLに計6,281万ズウォティの制裁金"
+   },
+   "sources": [
+    "UOKiK via Reuters",
+    "RMF24"
+   ]
+  },
+  {
+   "id": "uk-fca-motor-finance-91bn-scrapped",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UK FCA scraps £9.1bn motor-finance redress scheme after second data error",
+    "ja": "英FCA、2度目のデータ誤りで91億ポンドの自動車ローン補償制度を撤回"
+   },
+   "sources": [
+    "Reuters",
+    "The Times"
+   ]
+  },
+  {
+   "id": "london-tube-strikes-suspended",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "London Tube drivers suspend December and January strikes after Acas talks",
+    "ja": "ロンドン地下鉄運転士、12月・1月のストを中止　ACAS協議で進展"
+   },
+   "sources": [
+    "Reuters",
+    "Guardian"
+   ]
+  },
+  {
+   "id": "korea-bok-hq-relocation-opposed",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bank of Korea governor publicly opposes moving headquarters out of Seoul, citing credibility",
+    "ja": "韓国銀行総裁、本店地方移転に公開反対「対外信認に悪影響」"
+   },
+   "sources": [
+    "Hankyung",
+    "ETNews",
+    "Dong-A Ilbo"
+   ]
+  },
+  {
+   "id": "india-telangana-nipah-7-5",
+   "region": "Asia",
+   "place": "Telangana, India",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Telangana Nipah outbreak: 7 confirmed, 5 dead, no fresh cases; toddy curbs eased",
+    "ja": "テランガーナ州ニパーウイルス、確定7人・死者5人、新規なしで規制緩和"
+   },
+   "sources": [
+    "Times of India",
+    "Deccan Chronicle"
+   ]
+  },
+  {
+   "id": "malaysia-citizenship-singapore-54603",
+   "region": "Asia",
+   "place": "Malaysia / Singapore",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "54,603 Malaysians renounced citizenship for Singapore in 2022-Nov 2026, 93.7% of total",
+    "ja": "マレーシア国籍離脱、2022年以降5万4,603人がシンガポールへ（全体の93.7％）"
+   },
+   "sources": [
+    "Straits Times",
+    "New Straits Times via Mothership"
+   ]
+  },
+  {
+   "id": "cambodia-deported-468-dec",
+   "region": "Asia",
+   "place": "Phnom Penh, Cambodia",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cambodia deported 468 foreigners of 24 nationalities in first half of December",
+    "ja": "カンボジア、12月前半に24か国・468人の外国人を国外退去"
+   },
+   "sources": [
+    "Khmer Daily Network",
+    "Gazette Khmer"
+   ]
+  },
+  {
+   "id": "us-ossoff-alligator-alcatraz-report",
+   "region": "Americas",
+   "place": "Florida, United States",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Ossoff report alleges torture and severe abuses at closed 'Alligator Alcatraz' detention centre; DHS denies",
+    "ja": "オソフ上院議員、閉鎖済み移民収容施設での拷問・深刻な虐待を告発　国土安全保障省は否定"
+   },
+   "sources": [
+    "Naples News",
+    "Fox 5 Atlanta"
+   ]
+  },
+  {
+   "id": "kenya-mrima-hill-rare-earths-frozen",
+   "region": "Africa",
+   "place": "Kenya",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Ruto tells Trump Kenya-US rare-earths deal is concluded, but Mrima Hill award is frozen pending review hearing Dec 16-18",
+    "ja": "ルト大統領は米企業との希土類合意「締結」と表明も、ムリマ・ヒルの落札は審査で凍結中"
+   },
+   "sources": [
+    "The Standard",
+    "Hamasta Media"
+   ]
+  },
+  {
+   "id": "burkina-mining-revenue-928bn",
+   "region": "Africa",
+   "place": "Burkina Faso",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Burkina Faso mining revenue tops 928bn CFA francs to end-September, up over 51% year on year, minister says (one outlet reports 921bn)",
+    "ja": "ブルキナファソ鉱業収入、9月末までで9,280億CFAフラン超・前年比51%超増と大臣（9,210億との報道も）"
+   },
+   "sources": [
+    "Sidwaya",
+    "Horonya Finance",
+    "La Tribune du Faso"
+   ]
+  },
+  {
+   "id": "iran-khatami-constitutional-reform",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ex-president Khatami calls for constitutional reform of supreme-leader system, drawing hardline backlash (remarks Dec 14)",
+    "ja": "ハタミ元大統領、最高指導者制度の憲法改革を提唱　強硬派が反発（発言は14日）"
+   },
+   "sources": [
+    "Al Jazeera",
+    "The National",
+    "Didar News"
+   ]
+  },
+  {
    "id": "us-futures-rebound-dec16-premarket",
    "region": "Americas",
    "place": "United States",
@@ -2967,9 +3151,175 @@
    ]
   }
  ],
- "edition": "2026-12-16 19:41 JST",
+ "edition": "2026-12-16 20:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "tsmc-texas-brazos-226bn",
+   "region": "Asia",
+   "place": "Taiwan / Texas, United States",
+   "field": "Industry",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "TSMC to build $22.6bn 2nm-or-better fab campus in Brazos County, Texas, with 2,099 jobs",
+    "ja": "TSMC、テキサス州ブラゾス郡に226億ドルの2ナノ級工場、雇用2,099人"
+   },
+   "summary": {
+    "en": "Texas Governor Greg Abbott announced on Dec. 15 that TSMC chose Brazos County for a US$22.6 billion semiconductor campus using 2nm-or-more-advanced logic for AI, HPC and mobile chips, with over US$261 million in state incentives; construction runs 2027-2031 with revenue expected from 2031. Taiwan's economy minister said on Dec. 16 that 1.6nm/1.4nm production before 2030 stays only in Taiwan and the Texas case is still under final review in Taipei.",
+    "ja": "テキサス州のアボット知事は15日、TSMCがブラゾス郡に226億ドル規模の半導体キャンパスを建設すると発表した。AI・HPC・モバイル向け2ナノ以降のロジックで、州の優遇は2億6,100万ドル超、建設は2027〜2031年、収益化は2031年から見込む。台湾の経済部長は16日、2030年以前の1.6ナノ・1.4ナノ量産は台湾のみとし、テキサス案件は台北で最終審査中だと述べた。"
+   },
+   "sources": [
+    "TVBS",
+    "Liberty Times",
+    "Business Weekly Taiwan"
+   ]
+  },
+  {
+   "id": "israel-eisenkot-jerusalem-redline",
+   "region": "Middle East",
+   "place": "Jerusalem, Israel",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Eisenkot calls attacks on Arab drivers in Jerusalem a crossed 'red line'; four arrested",
+    "ja": "アイゼンコット首相、エルサレムのアラブ人運転手襲撃を「一線を越えた」と非難、4人逮捕"
+   },
+   "summary": {
+    "en": "About 300 right-wing anti-government protesters blocked Jerusalem's entrance on the night of Dec. 15; police say Arab motorists and passersby were attacked, an Arab bus driver was pepper-sprayed, and four suspects were arrested. Prime Minister Gadi Eisenkot condemned the violence on Dec. 16 as crossing a red line, and police formed a special investigation team.",
+    "ja": "15日夜、右派の反政府デモ参加者約300人がエルサレム入口を封鎖し、警察によるとアラブ人の運転手や通行人が襲われ、アラブ人のバス運転手が催涙スプレーをかけられた。容疑者4人が逮捕された。アイゼンコット首相は16日、暴力は一線を越えたと非難し、警察は特別捜査班を編成した。"
+   },
+   "sources": [
+    "Haaretz",
+    "Ynet",
+    "Walla",
+    "Israel Hayom"
+   ]
+  },
+  {
+   "id": "gaza-committee-abu-dhabi-meeting",
+   "region": "Middle East",
+   "place": "Abu Dhabi, UAE",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli officers meet Gaza administration committee for first time in Abu Dhabi, Kan reports",
+    "ja": "イスラエル軍幹部、ガザ統治委員会代表とアブダビで初会合と報道"
+   },
+   "summary": {
+    "en": "Israeli military officials led by Maj. Gen. Yaakov Dolf met representatives of the National Committee for the Administration of Gaza in Abu Dhabi, the first such meeting, while Israel still bars committee members from entering Gaza, Kan reported. Board of Peace adviser Josh Gruenbaum said preparations envisage an International Stabilization Force initial deployment within 60 days.",
+    "ja": "イスラエル軍幹部（ヤコフ・ドルフ少将率いる代表団）がアブダビでガザ統治のための国家委員会代表と初の会合を持ったとKanが報じた。イスラエルは委員会メンバーのガザ入りをなお認めていない。平和評議会の顧問グルーエンバウム氏は、国際安定化部隊の初期展開を60日以内に見込むと述べた。"
+   },
+   "sources": [
+    "Kan via Anadolu Agency",
+    "Times of Israel"
+   ]
+  },
+  {
+   "id": "ukraine-zaporizhzhia-evacuation-1500",
+   "region": "Europe",
+   "place": "Zaporizhzhia region, Ukraine",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ukraine orders mandatory evacuation of about 1,500 people from 11 Zaporizhzhia settlements",
+    "ja": "ウクライナ、ザポリージャ州11集落の約1,500人に強制避難命令"
+   },
+   "summary": {
+    "en": "The Zaporizhzhia regional military administration said on Dec. 16 that about 1,500 people must leave 11 settlements of the Komyshuvakha community, plus Kushuhum and the Bilenke community, because of active fighting; the underlying order was signed Dec. 14. Residents are to be collected from their homes and taken to a transit centre in Zaporizhzhia city.",
+    "ja": "ザポリージャ州軍政当局は16日、戦闘激化のためコミシュヴァハ共同体の11集落とクシュフム、ビレンケ共同体の約1,500人に強制避難を命じたと発表した。命令自体は14日に署名された。住民は自宅から集められ、ザポリージャ市の経由センターへ運ばれる。"
+   },
+   "sources": [
+    "Zaporizhzhia Regional Military Administration",
+    "TSN",
+    "RBC-Ukraine"
+   ]
+  },
+  {
+   "id": "indonesia-makar-suspects-nine",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia treason-plot suspects rise to nine as three more police officers named",
+    "ja": "インドネシア、プラボウォ大統領への謀反容疑、容疑者は計9人に"
+   },
+   "summary": {
+    "en": "Indonesia's Bareskrim named three more police officers on the night of Dec. 15, bringing suspects in the alleged makar (treason) case against President Prabowo to nine, including former police chief Listyo Sigit Prabowo. Investigators say they examined 134 witnesses and 5 experts and seized 45 firearms plus ammunition, electronics and cash from the three new suspects; there is no indictment or verdict yet.",
+    "ja": "インドネシア警察の犯罪捜査局は15日夜、警察官3人を新たに容疑者とし、プラボウォ大統領に対する謀反（マカル）容疑の容疑者は前警察長官リスティオ・シギット・プラボウォ氏を含む計9人になった。捜査当局は証人134人と専門家5人を調べ、新たな3容疑者から銃器45丁と弾薬、電子機器、現金を押収したとしている。起訴や判決はまだない。"
+   },
+   "sources": [
+    "CNA Indonesia",
+    "NTVNews",
+    "Validnews"
+   ]
+  },
+  {
+   "id": "dhaka-airport-terminal3-partial",
+   "region": "Asia",
+   "place": "Dhaka, Bangladesh",
+   "field": "Transport",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Dhaka airport Terminal 3 opens partially; full international shift in about 14 months",
+    "ja": "ダッカ空港第3ターミナル部分開業、全面移行は約14か月後"
+   },
+   "summary": {
+    "en": "Hazrat Shahjalal International Airport's Terminal 3 began partial operations on Victory Day Dec. 16 with Biman flight BG386 to Kuala Lumpur at 19:55, with Bangkok and Singapore arrivals joining Dec. 17. The roughly 230,000 square metre terminal is designed for 12 million passengers a year, taking airport capacity to 24 million; a Japanese consortium holds a 15-year concession signed Nov. 30, and full transfer of regular international flights is targeted for February-March 2028.",
+    "ja": "ダッカのハズラト・シャージャラル国際空港第3ターミナルが戦勝記念日の16日に部分開業し、19時55分発クアラルンプール行きBG386便が運航された。17日からバンコク・シンガポール到着便も加わる。約23万平方メートルのターミナルは年1,200万人の旅客を想定し、空港容量は2,400万人になる。日本企業連合が11月30日に結んだ15年間の運営権を持ち、国際線の全面移行は2028年2〜3月が目標。"
+   },
+   "sources": [
+    "Prothom Alo",
+    "Ittefaq"
+   ]
+  },
+  {
+   "id": "sudan-jebel-marra-killings-aid",
+   "region": "Africa",
+   "place": "Central Darfur, Sudan",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "At least 10 civilians killed in a month west of Jebel Marra; aid suspended for about 25,000, UN says",
+    "ja": "ジェベル・マッラ西方で1カ月に民間人少なくとも10人死亡、国連は約2万5千人への支援停止"
+   },
+   "summary": {
+    "en": "Two local sources told Sudan Tribune on Dec. 16 that RSF-linked armed groups killed at least 10 civilians in a month west of Jebel Marra, with 6 Sudan Liberation Movement fighters killed near Nertiti this week; the casualty claims are not independently verified. UN spokesman Stéphane Dujarric said on Dec. 14 that partners suspended field missions in West Jebel Marra, disrupting health and nutrition services for about 25,000 people.",
+    "ja": "地元関係者2人が16日、スーダン・トリビューンに、RSF系武装集団がジェベル・マッラ西方で1カ月に民間人少なくとも10人を殺害し、今週ネルティティ近郊でスーダン解放運動の戦闘員6人が殺されたと語った。死者数は独立に確認されていない。国連のデュジャリク報道官は14日、支援団体が西ジェベル・マッラでの活動を停止し、約2万5千人への保健・栄養サービスが滞っていると述べた。"
+   },
+   "sources": [
+    "Sudan Tribune",
+    "UN noon briefing"
+   ]
+  },
+  {
+   "id": "south-sudan-nec-fees-rejected",
+   "region": "Africa",
+   "place": "South Sudan",
+   "field": "Elections",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Sudan election commission rejects calls to cut nomination fees ahead of Feb 2027 vote",
+    "ja": "南スーダン選管、2027年2月選挙の立候補供託金引き下げ要求を却下"
+   },
+   "summary": {
+    "en": "South Sudan's National Elections Commission said in a Dec. 16 public notice that nomination fees stay unchanged — 50 million South Sudanese pounds for president, 30 million for governor, 20 million for the national legislature — despite party petitions and a Communist Party boycott announcement. The first general election since 2011 independence is set for Feb. 11, 2027, and the nomination-form deadline was extended to Dec. 18.",
+    "ja": "南スーダンの国家選挙委員会は16日の公告で、政党の請願や共産党のボイコット表明にもかかわらず供託金を据え置くと発表した。大統領5,000万南スーダンポンド、州知事3,000万、国民議会2,000万。2011年の独立以来初の総選挙は2027年2月11日予定で、立候補書類の締め切りは12月18日に延長された。"
+   },
+   "sources": [
+    "Eye Radio",
+    "Sudans Post",
+    "Catholic Radio Network"
+   ]
+  },
   {
    "id": "china-lijian1-sea-launch-dec16",
    "region": "Asia",
@@ -3266,14 +3616,15 @@
     "ja": "ケニアで炭疽感染カバ肉を食べ5人死亡、23人入院"
    },
    "summary": {
-    "en": "Five people, including a 12-year-old girl, died and 23 were hospitalised in Kenya's Kilifi County after eating meat from a hippopotamus that died of anthrax, county health officials said late on Dec. 15, in reports published Dec. 16. Another 156 people showed symptoms and 1,456 were considered at risk around villages along the Sabaki River, where the dead hippo was found on Dec. 1. Reuters put the toll at at least four, while AP and the county put it at five.",
-    "ja": "ケニア・キリフィ郡で炭疽で死んだカバの肉を食べた12歳少女を含む5人が死亡し、23人が入院したと県保健当局が12月15日夜に発表し、16日に報じられた。サバキ川沿いの村々で156人に症状が出て、1,456人が感染リスク下にある。死んだカバは12月1日に発見された。ロイターは死者を少なくとも4人、APと県当局は5人としている。"
+    "en": "Five people, including a 12-year-old girl, died and 23 were hospitalised in Kenya's Kilifi County after eating meat from a hippopotamus that died of anthrax, county health officials said late on Dec. 15, in reports published Dec. 16. Another 156 people showed symptoms and 1,456 were considered at risk around villages along the Sabaki River, where the dead hippo was found on Dec. 1. Reuters put the toll at at least four, while AP and the county put it at five. Kenya's Agriculture Ministry said on Dec. 16 that 1,190 people were line-listed as exposed, 134 symptomatic, with admissions rising to 26 as of Dec. 13, and that anthrax was detected in 5 of 7 swabs but not yet laboratory-confirmed in humans or animals.",
+    "ja": "ケニア・キリフィ郡で炭疽で死んだカバの肉を食べた12歳少女を含む5人が死亡し、23人が入院したと県保健当局が12月15日夜に発表し、16日に報じられた。サバキ川沿いの村々で156人に症状が出て、1,456人が感染リスク下にある。死んだカバは12月1日に発見された。ロイターは死者を少なくとも4人、APと県当局は5人としている。ケニア農業省は16日、曝露者として1,190人を登録し有症状者は134人、入院は13日時点で26人に増えたとし、検体7件中5件で炭疽菌を検出したが人・動物での実験室確定はまだだと発表した。"
    },
    "sources": [
     "AP",
     "Reuters",
     "Citizen Digital",
-    "People Daily"
+    "People Daily",
+    "Standard Media"
    ]
   },
   {
@@ -3350,12 +3701,13 @@
     "ja": "与党、安保3文書で17日にも大筋合意へ　非核三原則・原潜で歩み寄り"
    },
    "summary": {
-    "en": "The LDP and Japan Innovation Party moved closer on Dec. 16 over wording on the three non-nuclear principles and nuclear-powered submarines in revisions to Japan's three security documents, with broad agreement expected as early as Dec. 17 and cabinet approval targeted for Dec. 18, Kyodo reported citing people involved. Single-wire reporting.",
-    "ja": "自民党と日本維新の会は16日の実務者協議で、安保関連3文書改定案の非核三原則と原子力潜水艦に関する記述で歩み寄った。17日にも大筋合意し、政府は18日の閣議決定を目指すと共同通信が関係者の話として報じた。単一通信社の報道。"
+    "en": "The LDP and Japan Innovation Party moved closer on Dec. 16 over wording on the three non-nuclear principles and nuclear-powered submarines in revisions to Japan's three security documents, with broad agreement expected as early as Dec. 17 and cabinet approval targeted for Dec. 18, Kyodo reported citing people involved. Single-wire reporting. The full revised Defence Buildup Program, reported Dec. 16, states one submarine with vertical missile launchers for counterstrike capability will enter service by around FY2036 (Kyodo, single-wire chain). Reuters separately reported the draft names nuclear-powered submarines with a deadline for deciding introduction, and the ruling parties will set up a consultative body on reviewing the three non-nuclear principles.",
+    "ja": "自民党と日本維新の会は16日の実務者協議で、安保関連3文書改定案の非核三原則と原子力潜水艦に関する記述で歩み寄った。17日にも大筋合意し、政府は18日の閣議決定を目指すと共同通信が関係者の話として報じた。単一通信社の報道。16日に報じられた防衛力整備計画の改定案全文では、反撃能力のための垂直発射装置を搭載した潜水艦1隻を2036年度ごろまでに就役させるとしている（共同通信、単一通信社）。ロイターは別に、原案が原子力潜水艦に導入判断の期限を明記し、与党が非核三原則見直しの協議体を設けると報じた。"
    },
    "sources": [
     "Kyodo via Kobe Shimbun",
-    "Kyodo via Okinawa Times"
+    "Kyodo via Okinawa Times",
+    "Reuters"
    ]
   },
   {
