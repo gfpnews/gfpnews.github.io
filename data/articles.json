@@ -1,6 +1,173 @@
 {
  "briefs": [
   {
+   "id": "yen-162-dec15",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Yen touches 162.01 per dollar, weakest in about 4.5 months",
+    "ja": "円、一時1ドル＝162円01銭　約4カ月半ぶりの円安水準"
+   },
+   "sources": [
+    "Kyodo",
+    "Jiji Press"
+   ]
+  },
+  {
+   "id": "hongkong-icc-trade-finance",
+   "region": "Asia",
+   "place": "Hong Kong",
+   "field": "Finance",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Hong Kong to host ICC global trade finance centre, ICC's first overseas facility",
+    "ja": "香港に国際商会（ICC）グローバル貿易融資センター設立へ　ICC初の海外拠点"
+   },
+   "sources": [
+    "HKMA",
+    "GTR",
+    "Hong Kong Commercial Daily"
+   ]
+  },
+  {
+   "id": "taipei-councillor-wang-detention",
+   "region": "Asia",
+   "place": "Taiwan",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Re-elected Taipei councillor Wang Chih-ping faces detention request over alleged NT$20m aide-pay fraud",
+    "ja": "台北市議・汪志冰氏、助理費約2000万台湾ドル詐領疑惑で勾留請求"
+   },
+   "sources": [
+    "CNA",
+    "Liberty Times",
+    "TVBS"
+   ]
+  },
+  {
+   "id": "balata-detainee-death",
+   "region": "Middle East",
+   "place": "West Bank",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Palestinian man, 41, dies after Balata arrest; PA alleges beating, IDF says he collapsed",
+    "ja": "バラタで拘束された41歳男性が死亡　自治政府は暴行主張、イスラエル軍は「突然倒れた」"
+   },
+   "sources": [
+    "Times of Israel",
+    "Haaretz",
+    "Xinhua"
+   ]
+  },
+  {
+   "id": "peru-water-emergency",
+   "region": "South America",
+   "place": "Peru",
+   "field": "Climate",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru declares 60-day water-deficit emergency in 904 districts across 19 departments",
+    "ja": "ペルー、水不足の恐れで904地区に60日間の緊急事態を宣言"
+   },
+   "sources": [
+    "El Peruano",
+    "La Republica Sostenible",
+    "Exitosa Noticias"
+   ]
+  },
+  {
+   "id": "rnz-deficit-papers",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Media",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "RNZ board was told to expect NZ$1.3m surplus six weeks before NZ$11.8m deficit emerged",
+    "ja": "NZ公共放送RNZ、1180万NZドル赤字判明の6週間前に「130万NZドル黒字見込み」と報告"
+   },
+   "sources": [
+    "RNZ",
+    "The Press",
+    "Otago Daily Times"
+   ]
+  },
+  {
+   "id": "vietnam-seafood-exports-2026",
+   "region": "Asia",
+   "place": "Vietnam",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam seafood exports estimated at record US$12.5 billion in 2026, up nearly 11%",
+    "ja": "ベトナム水産物輸出、2026年は過去最高の125億ドル見込み　約11％増"
+   },
+   "sources": [
+    "Vietstock",
+    "Tuoi Tre"
+   ]
+  },
+  {
+   "id": "india-women-reservation-court",
+   "region": "Asia",
+   "place": "India",
+   "field": "Law",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India Supreme Court to hear challenge to linking 33% women's reservation to 50% larger legislatures on Jan. 6",
+    "ja": "インド最高裁、女性議員33％枠と定数50％増の連動訴訟を1月6日に審理へ"
+   },
+   "sources": [
+    "WION",
+    "Deccan Herald",
+    "LawBeat"
+   ]
+  },
+  {
+   "id": "philippines-budget-2027",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Philippine bicameral panel approves P7.2-trillion 2027 budget, restoring P42.33bn for public works",
+    "ja": "比両院協議会、7.2兆ペソの2027年予算を承認　公共事業に423.3億ペソ復活"
+   },
+   "sources": [
+    "Inquirer",
+    "BusinessWorld"
+   ]
+  },
+  {
+   "id": "australia-women-odi-dec15",
+   "region": "Oceania",
+   "place": "Sri Lanka / Australia",
+   "field": "Sport",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "McGrath takes maiden ODI five-for as Australia women beat Sri Lanka by five wickets",
+    "ja": "豪女子、マグラスのODI初5ウィケットでスリランカに5ウィケット勝ち"
+   },
+   "sources": [
+    "ESPNcricinfo",
+    "Cricket Australia",
+    "Cricbuzz"
+   ]
+  },
+  {
    "id": "brazil-budget-vote-postponed",
    "region": "South America",
    "place": "Brazil",
@@ -1705,9 +1872,177 @@
    ]
   }
  ],
- "edition": "2026-12-16 09:41 JST",
+ "edition": "2026-12-16 10:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "pakistan-pasni-attack",
+   "region": "Asia",
+   "place": "Pakistan",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Pasni attack kills 10 civilians and one soldier; army and BLF dispute target",
+    "ja": "パキスタン・パスニ襲撃で市民10人と兵士1人死亡　標的巡り軍とBLFの主張対立"
+   },
+   "summary": {
+    "en": "Pakistan's military said 10 civilians and one soldier were killed in Pasni, Balochistan, three civilians and four soldiers were wounded, and six militants were killed. The Baloch Liberation Front claimed it targeted naval and coast-guard headquarters; the army said civilians on the coastal highway were attacked.",
+    "ja": "パキスタン軍によると、バロチスタン州パスニで市民10人と兵士1人が死亡し、市民3人と兵士4人が負傷、武装勢力6人が殺害された。BLFは海軍・沿岸警備隊本部を狙ったと主張し、軍は沿岸道路の市民が攻撃されたとしている。"
+   },
+   "sources": [
+    "Reuters",
+    "Arab News/ISPR",
+    "Dawn"
+   ]
+  },
+  {
+   "id": "us-house-ndaa-rule-fails",
+   "region": "North America",
+   "place": "USA",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US House rejects defence-bill rule 212-216 as leaders pull FISA Section 702 vote",
+    "ja": "米下院、国防法案の審議規則を212対216で否決　FISA第702条の採決も取り下げ"
+   },
+   "summary": {
+    "en": "The House rejected the procedural rule for the US$1.15 trillion FY2027 defence authorisation bill 212-216, with four Republicans joining Democrats. Leaders separately pulled the vote on extending FISA Section 702 to Sept. 30, 2027 after Freedom Caucus members demanded a warrant requirement; court orders were reported to run to March 2027.",
+    "ja": "米下院は1兆1500億ドル規模の2027会計年度国防授権法案の審議規則を212対216で否決した。指導部は令状要件を求めるフリーダム・コーカスの反対を受け、FISA第702条延長の採決も取り下げた。裁判所命令は2027年3月まで有効と報じられた。"
+   },
+   "sources": [
+    "The Hill",
+    "Daily Caller",
+    "Washington Examiner"
+   ]
+  },
+  {
+   "id": "taiwan-ai-compute-plan",
+   "region": "Asia",
+   "place": "Taiwan",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan to put NT$300bn of public money into 10-year, US$100bn AI compute plan building at least 2GW",
+    "ja": "台湾、10年で政府3000億台湾ドル投入のAI算力計画　公私で1000億ドル・2GW以上"
+   },
+   "summary": {
+    "en": "NSTC minister Wu Cheng-wen said Dec. 15 the government will fund about 10% - NT$300bn over 10 years, about NT$30bn a year from 2028 - of a public-private drive to mobilise US$100bn and build at least 2GW of sovereign-AI compute infrastructure.",
+    "ja": "呉誠文・国科会主委は15日、公私協力で10年間に1000億ドルを動かし2GW以上の算力基盤を築く計画で、政府は約10％＝10年で3000億台湾ドル、2028年から年約300億台湾ドルを投じると説明した。"
+   },
+   "sources": [
+    "CNA",
+    "Liberty Times",
+    "UDN"
+   ]
+  },
+  {
+   "id": "lee-xi-g20-meeting",
+   "region": "Asia",
+   "place": "South Korea / China",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lee and Xi hold 16-minute G20 meeting; Lee asks China for constructive role on Korean Peninsula peace",
+    "ja": "李大統領と習主席、G20で16分会談　朝鮮半島平和への建設的役割を要請"
+   },
+   "summary": {
+    "en": "President Lee Jae-myung met Xi Jinping for about 16 minutes on Dec. 15 in Miami, their fourth bilateral meeting, offering condolences over the Gansu earthquake and proposing expanded exchanges for the 35th anniversary of ties in 2027. Xi said China would continue good-faith efforts for regional peace.",
+    "ja": "李在明大統領は15日マイアミで習近平国家主席と約16分会談した。甘粛地震への見舞いと2027年の国交35周年に向けた交流拡大を提案し、朝鮮半島平和への中国の建設的役割を求めた。習氏は善意の努力継続を表明した。"
+   },
+   "sources": [
+    "Korea.kr",
+    "Yonhap",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "thailand-prachachat-leaves",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Thailand's Prachachat Party votes 12-5 to leave governing coalition",
+    "ja": "タイ・プラチャチャート党、12対5で連立政権離脱を決定"
+   },
+   "summary": {
+    "en": "The 21-member executive voted 12-5, with 4 abstentions, to leave the coalition after a meeting of more than four hours. Leader Tawee Sodsong cited the no-confidence debate and the investigation into the shooting of MP Kamolsak Leewamoh.",
+    "ja": "21人の執行部は4時間超の会議の末、賛成12、反対5、棄権4で連立離脱を決めた。タウィー党首は不信任審議とカモンサック議員銃撃事件の捜査を理由に挙げた。"
+   },
+   "sources": [
+    "Thai Post",
+    "Manager Online",
+    "AEC10NEWS"
+   ]
+  },
+  {
+   "id": "philippines-russia-recruits",
+   "region": "Asia",
+   "place": "Philippines / Russia",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Philippines seeks Moscow meeting to repatriate Filipinos recruited into Russian forces",
+    "ja": "比、ロシア軍に勧誘された比国民の帰国へモスクワ協議要請"
+   },
+   "summary": {
+    "en": "Manila gave Russia a list for verification and sought a meeting with Russia's defence minister as recruits faced a reported Dec. 17 transfer to the front line. Officials initially identified 11 men in a video; an appeal referred to about 30, and the exact count remains unverified.",
+    "ja": "マニラ政府は照合用名簿をロシア側に渡し、17日に前線へ移送されるとの報道を前にロシア国防相との協議を求めた。当局は当初動画で11人を特定し、救助要請では約30人に言及された。正確な人数は未確認。"
+   },
+   "sources": [
+    "AFP",
+    "Philippine News Agency",
+    "Inquirer"
+   ]
+  },
+  {
+   "id": "brazil-desenrola-3",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Chamber approves Desenrola 3.0 debt plan 365-105; up to R$15bn in debt purchases, Senate next",
+    "ja": "ブラジル下院、債務再交渉「デゼンローラ3.0」を365対105で承認　最大150億レアル、上院へ"
+   },
+   "summary": {
+    "en": "Deputies approved Desenrola Brasil 3.0, extending debt renegotiation to individuals and micro-entrepreneurs. If the Senate also approves, the federal government may buy up to R$15 billion of defaulted portfolios; the programme could run until June 30, 2028.",
+    "ja": "ブラジル下院は個人と個人事業主の債務再交渉を対象とする「デゼンローラ3.0」を承認した。上院も可決すれば連邦政府は最大150億レアルの不良債権を買い取ることができ、制度は2028年6月30日まで運用可能。"
+   },
+   "sources": [
+    "UOL Economia",
+    "CNN Brasil",
+    "Fala Brasil News"
+   ]
+  },
+  {
+   "id": "china-power-record-dec15",
+   "region": "Asia",
+   "place": "China",
+   "field": "Energy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China's power load hits winter record 1.453 billion kW amid cold waves; coal stocks cover 30 days",
+    "ja": "中国の最大電力負荷14.53億kW、冬季の過去最高を更新　石炭在庫は30日分"
+   },
+   "summary": {
+    "en": "China's maximum power load reached 1.453 billion kW on Dec. 15, breaking the historical winter peak after two cold waves, the National Energy Administration said. Eleven regional and provincial grids have set record highs 44 times since winter began; coal stocks cover 30 days.",
+    "ja": "国家能源局によると15日、全国最大電力負荷は14.53億kWに達し冬季の過去最高を更新した。11の区域・省級電網で累計44回の記録更新があり、石炭在庫は30日分。"
+   },
+   "sources": [
+    "CNA/Xinhua",
+    "Reuters",
+    "Economic Observation"
+   ]
+  },
   {
    "id": "kyiv-ballistic-dec15",
    "region": "Europe",
