@@ -1,6 +1,93 @@
 {
  "briefs": [
   {
+   "id": "us-markets-midday-dec16",
+   "region": "Americas",
+   "place": "New York, United States",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US stocks mixed at midday Dec. 16: Nasdaq +1.07%, S&P 500 +0.48%, Dow -0.32% (11:35 ET), rebound attempt after Dow's 786-point fall",
+    "ja": "16日午前の米国株はまちまち、ナスダック+1.07%、S&P500+0.48%、ダウ-0.32%（米東部11:35）、786ポイント安からの反発模索"
+   },
+   "sources": [
+    "ADVFN Brasil",
+    "Bolsa e Mercado"
+   ]
+  },
+  {
+   "id": "brazil-ibovespa-midday-dec16",
+   "region": "Americas",
+   "place": "Sao Paulo, Brazil",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ibovespa up 0.27% to 162,901 and dollar eases to 5.768 reais at 13:55 Brasilia Dec. 16, after four straight falls (intraday)",
+    "ja": "16日13時55分（ブラジリア）のボベスパ指数は0.27%高の162,901ポイント、ドルは5.768レアルに小幅下落、4日続落後（日中値）"
+   },
+   "sources": [
+    "UOL Economia",
+    "ADVFN Brasil"
+   ]
+  },
+  {
+   "id": "bitcoin-fall-42641-dec16",
+   "region": "Global",
+   "place": "Markets",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bitcoin falls about 5-6.6% to near $42,641-$42,710 on Dec. 16 evening UTC",
+    "ja": "ビットコイン、12月16日夜（UTC）に約5〜6.6%下落し42,641〜42,710ドル近辺"
+   },
+   "sources": [
+    "Finnhub snapshot",
+    "CoinGecko via exchanges.com"
+   ]
+  },
+  {
+   "id": "ukraine-zaporizhzhia-post-dec16",
+   "region": "Europe",
+   "place": "Zaporizhzhia, Ukraine",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian strike on mobile Ukrposhta office in Zaporizhzhia region injured 2 employees Dec. 16 (single source)",
+    "ja": "ザポリージャ州で移動郵便局がロシア軍攻撃を受け職員2人負傷（単独報道）"
+   },
+   "sources": [
+    "Ukrinform"
+   ]
+  },
+  {
+   "id": "vietnam-world-bank-loans-511m-dec16",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam and World Bank award $511.22 million in loans for Hai Phong climate adaptation and three Mekong Delta highways (single source)",
+    "ja": "ベトナムと世界銀行、ハイフォン気候適応とメコン・デルタ高速道3路線に5億1,122万ドル融資（単独報道）"
+   },
+   "sources": [
+    "Vietnam.vn"
+   ]
+  },
+  {
+   "id": "korea-gyeongnam-persimmon-damage-dec16",
+   "region": "Asia",
+   "place": "Gyeongnam, South Korea",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "About 40% of Gyeongnam dried-persimmon output damaged by warm, wet winter weather, losses estimated at 20.1 billion won (single source)",
+    "ja": "慶尚南道の干し柿、暖かく湿った冬で約40%被害　被害額201億ウォン推算（単独報道）"
+   },
+   "sources": [
+    "Yonhap"
+   ]
+  },
+  {
    "id": "eu-ecb-appointments-pending-dec16",
    "region": "Europe",
    "place": "Brussels, Belgium",
@@ -196,13 +283,15 @@
    "region": "Europe",
    "place": "Paris, France",
    "date": "2026-12-16",
-   "tag": "CONFIRMED",
+   "tag": "ONGOING",
    "headline": {
-    "en": "French Senate majority walks out of government questions denouncing a budget masquerade",
-    "ja": "仏上院多数派、予算審議を「茶番」と批判し退席"
+    "en": "France's 2027 budgets clear Assembly as four censures fail far short of 288; Senate rejection and evening 49.3s still unreported",
+    "ja": "仏2027年予算、下院で不信任4件が288票に遠く及ばず通過　上院否決と夜の49.3発動は未報道"
    },
    "sources": [
-    "Le Figaro"
+    "AFP via Capitol",
+    "LegiFiscal",
+    "Orange/AFP"
    ]
   },
   {
@@ -306,21 +395,6 @@
    "sources": [
     "The Hindu",
     "Times of India"
-   ]
-  },
-  {
-   "id": "brazil-cmo-budget2027-dec16",
-   "region": "Americas",
-   "place": "Brasília, Brazil",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Brazil budget committee votes Dec. 16 on 2027 budget report (0.5% of GDP surplus target); full Congress vote set Dec. 17, no result yet",
-    "ja": "ブラジル予算委員会、16日に2027年予算報告を採決へ（黒字目標GDP比0.5％）　本会議は17日予定、結果はまだ"
-   },
-   "sources": [
-    "UOL Economia",
-    "Ulti"
    ]
   },
   {
@@ -580,12 +654,12 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil Senate chief pushes vote this week to end re-election, set 5-year executive terms; needs 49 Senate votes twice",
-    "ja": "ブラジル上院議長、再選廃止・行政府任期5年案を今週採決へ、上院で49票を2回必要"
+    "en": "Brazil Senate re-election PEC not on Dec. 16 published agenda; vote may slip to Thursday or Friday (needs 49 of 81, twice)",
+    "ja": "ブラジル上院、再選禁止PECは16日の公表議題に入らず、採決は木曜・金曜へずれ込む可能性（81人中49票×2回必要）"
    },
    "sources": [
-    "Jornal 25 News",
-    "Blink News"
+    "Agencia Senado",
+    "Senate agenda check"
    ]
   },
   {
@@ -906,21 +980,6 @@
    ]
   },
   {
-   "id": "us-futures-rebound-dec16-premarket",
-   "region": "Americas",
-   "place": "United States",
-   "date": "2026-12-16",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "US futures rebound before Dec. 16 open: Nasdaq +1.1%, S&P 500 +0.7%, Dow +0.4% after Dow's 786-point fall",
-    "ja": "米株価指数先物、16日寄り付き前に反発　ナスダック+1.1％、S&P500+0.7％、ダウ+0.4％"
-   },
-   "sources": [
-    "WSJ",
-    "StockInvest / CNBC quotes"
-   ]
-  },
-  {
    "id": "venice-tourist-tax-950",
    "region": "Europe",
    "place": "Venice, Italy",
@@ -1055,11 +1114,12 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Dec. 16 is Trump's deadline to sign or veto Epstein Files Transparency Act II (House 419-4, Senate unopposed); no decision reported yet",
-    "ja": "エプスタイン文書法II、トランプ氏の署名・拒否期限は16日　判断は未報道"
+    "en": "Dec. 16 is Trump's last day to sign or veto Epstein Files Transparency Act II (House 419-4); sponsor predicts it becomes law unsigned",
+    "ja": "エプスタイン文書透明化法II、署名・拒否権の期限は16日（下院419対4）、提出者は無署名成立を予測"
    },
    "sources": [
-    "USA TODAY"
+    "USA Today",
+    "Newsweek"
    ]
   },
   {
@@ -1075,22 +1135,6 @@
    "sources": [
     "EFE via Infobae",
     "El Folio"
-   ]
-  },
-  {
-   "id": "argentina-paso-vote-dec16",
-   "region": "Americas",
-   "place": "Argentina",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Argentina deputies open marathon session at noon Dec. 16: PASO suspension (129 needed), Ley Malvinas, biofuels",
-    "ja": "アルゼンチン下院、16日正午から徹夜審議へ　PASO停止・マルビナス法・バイオ燃料"
-   },
-   "sources": [
-    "TN",
-    "Infobae",
-    "Clarín"
    ]
   },
   {
@@ -3854,9 +3898,238 @@
    ]
   }
  ],
- "edition": "2026-12-17 02:41 JST",
+ "edition": "2026-12-17 03:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "croatia-coalition-breakup-dec16",
+   "region": "Europe",
+   "place": "Zagreb, Croatia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Croatia's ruling coalition breaks up as Homeland Movement quits, leaving Plenkovic short of 76-seat majority",
+    "ja": "クロアチア連立政権が崩壊、祖国運動が離脱しプレンコビッチ首相は過半数76議席を下回る"
+   },
+   "summary": {
+    "en": "The nationalist Homeland Movement (DP) ordered all its officials to leave the government by Friday Dec. 18 after Prime Minister Andrej Plenkovic dismissed Agriculture Minister David Vlajcic for refusing to approve a memorial park for Aleksandra Zec, killed in 1991. DP holds 8 of 151 seats, leaving Plenkovic short of the 76 needed; parliament is in recess until Jan. 15 and the split does not automatically topple the government without a no-confidence vote.",
+    "ja": "民族主義政党「祖国運動（DP）」は、1991年に殺害されたアレクサンドラ・ゼツ氏記念公園の承認を拒んだダビド・ヴライチッチ農相をプレンコビッチ首相が解任したことを受け、党関係者全員に18日金曜までの政府離脱を指示した。DPは151議席中8議席を占め、首相は過半数の76議席を下回る。議会は1月15日まで休会中で、不信任投票なしに政権が自動的に倒れることはない。"
+   },
+   "sources": [
+    "Reuters",
+    "Vijesti"
+   ]
+  },
+  {
+   "id": "kharkiv-daytime-strikes-dec16",
+   "region": "Europe",
+   "place": "Kharkiv, Ukraine",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian daytime strikes across five Kharkiv districts kill at least 3, injure at least 28, governor says",
+    "ja": "ハルキウ5地区へのロシア軍の昼間攻撃で少なくとも3人死亡、28人負傷と州知事"
+   },
+   "summary": {
+    "en": "Governor Oleh Syniehubov said strikes from 08:00 on Dec. 16 hit five districts, killing three people and injuring at least 28 including a child, with later afternoon strikes injuring a 4-month-old boy in Saltivka. Figures conflict by cutoff: Ukrinform reported 3 dead and 23 injured at 14:25, later 25 injured, while Kyiv Independent said at least 28.",
+    "ja": "シニェフボフ州知事によると16日8時からの攻撃は5地区に及び、3人が死亡、子どもを含む少なくとも28人が負傷し、午後のサルティフカ地区攻撃では生後4か月の男児も負傷した。集計は時点により異なり、ウクルインフォルムは14時25分時点で死者3人・負傷者23人、後に負傷者25人、キーウ・インディペンデントは少なくとも28人と報じた。"
+   },
+   "sources": [
+    "Ukrinform",
+    "Kyiv Independent",
+    "Kyiv Post",
+    "Gwara Media"
+   ]
+  },
+  {
+   "id": "hsbc-bocom-fair-value-85bn-dec16",
+   "region": "Asia",
+   "place": "Hong Kong-Shanghai, China",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "HSBC to carry 16% Bank of Communications stake at market value from Jan. 1, cutting equity by $8.5 billion",
+    "ja": "HSBC、交通銀行株16%を2027年1月から時価評価へ　自己資本85億ドル減"
+   },
+   "summary": {
+    "en": "HSBC said on Dec. 16 it will measure its 16% stake in China's Bank of Communications at fair value from Jan. 1, 2027 under amended IAS 28 rules. Based on Sept. 30 values the switch reduces consolidated and tangible equity by an estimated $8.5 billion, booked directly against equity rather than profit; HSBC says the CET1 ratio and 2027-28 dividends are largely unaffected. No shares are being sold.",
+    "ja": "HSBCは12月16日、中国・交通銀行への16%出資を2027年1月1日から時価評価に切り替えると発表した。9月末時点の試算で連結・有形自己資本は85億ドル減り、損益ではなく資本に直接計上される。CET1比率と2027〜28年の配当への影響はほぼないとし、株式の売却ではない。"
+   },
+   "sources": [
+    "Business Times",
+    "The Standard",
+    "HSBC announcement"
+   ]
+  },
+  {
+   "id": "india-flash-pmi-582-dec16",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India's flash composite PMI rises to 58.2 in December, seven-month high, beating 56.5 forecast",
+    "ja": "インド12月速報PMI 58.2、7カ月ぶり高水準　予想56.5を上回る"
+   },
+   "summary": {
+    "en": "The HSBC flash India composite PMI compiled by S&P Global rose to 58.2 in December from 56.6 in November, above the 56.5 Reuters poll median. Manufacturing reached 56.5, a 10-month high, and services 57.6, the highest since May, with new orders growing fastest in over a year; business confidence slipped to a five-month low. Final readings are due Jan. 4 and 6.",
+    "ja": "S&Pグローバル算出のHSBCインド総合PMI速報値は12月に58.2へ上昇し、11月の56.6から改善、ロイター調査予想56.5を上回った。製造業は56.5で10カ月ぶり、サービス業は57.6で5月以来の高水準。新規受注は1年超ぶりの伸びだが、景況感は5カ月ぶり低水準。確定値は1月4日と6日公表。"
+   },
+   "sources": [
+    "Hindu BusinessLine",
+    "Business Standard",
+    "Moneycontrol"
+   ]
+  },
+  {
+   "id": "argentina-paso-session-quorum-dec16",
+   "region": "Americas",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Argentina deputies reach quorum of exactly 129 and open PASO-suspension debate; vote expected overnight",
+    "ja": "アルゼンチン下院、定足数129人ちょうどで開会しPASO停止法案の審議入り、採決は深夜以降の見通し"
+   },
+   "summary": {
+    "en": "Argentina's Chamber of Deputies obtained quorum with 129 legislators present at midday on Dec. 16 and began debating the electoral reform suspending the PASO primaries for the 2027 presidential election, which the Senate approved in late November by 43 votes to 29. Each article needs an absolute majority of 129 votes; the government counts more than 130 and possibly up to 140 supporters, and won agreement to vote chapter by chapter. The marathon session also covers the Ley Malvinas sovereignty bill and biofuels, with votes expected into the early hours of Dec. 17.",
+    "ja": "アルゼンチン下院は12月16日正午、議員129人の出席で定足数を満たし、2027年大統領選でのPASO予備選停止を含む選挙改革法案の審議を開始した。同法案は11月下旬に上院を43対29で通過している。各条項には絶対多数129票が必要で、与党側は130票超、最大140票を見込み、章ごとの採決方式も勝ち取った。長時間会期ではマルビナス主権法案とバイオ燃料法案も扱い、採決は17日未明にずれ込む見通し。"
+   },
+   "sources": [
+    "El Cronista",
+    "TN"
+   ]
+  },
+  {
+   "id": "saxony-anhalt-broadcasting-treaties-dec16",
+   "region": "Europe",
+   "place": "Magdeburg, Germany",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Saxony-Anhalt parliament votes 43-39, AfD plus BSW, to terminate seven public broadcasting treaties from end-2029",
+    "ja": "ザクセン＝アンハルト州議会、AfDとBSWの賛成で公共放送条約7件の2029年末解約を43対39で可決"
+   },
+   "summary": {
+    "en": "The AfD-led state government of Ulrich Siegmund, elected Dec. 8, won backing to initiate termination of seven treaties covering ARD, ZDF, MDR, Deutschlandradio and the 18.36-euro monthly licence fee, effective after Dec. 31, 2029. The AfD lacked an absolute majority and relied on the BSW's five members; termination is not final and likely needs a further Landtag consent vote in 2027.",
+    "ja": "12月8日に選出されたウルリヒ・ジークムント州首相率いるAfD主導の州政府は、ARD、ZDF、MDR、ドイチュラントラジオと月額18.36ユーロの受信料を定める条約7件を2029年12月31日以降に解約する手続き開始への支持を得た。AfDは単独過半数を持たずBSWの5議員に依存した。解約は確定ではなく、2027年に州議会の同意投票が改めて必要になる見通し。"
+   },
+   "sources": [
+    "Reuters (German)",
+    "Le Temps/AFP",
+    "Anadolu",
+    "DWDL"
+   ]
+  },
+  {
+   "id": "west-bank-72-arrests-dec16",
+   "region": "Middle East",
+   "place": "West Bank",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli forces arrest at least 72 Palestinians in West Bank raids, demolish house east of Hebron, reports say",
+    "ja": "イスラエル軍、西岸地区の急襲でパレスチナ人少なくとも72人を逮捕、ヘブロン東部で家屋解体と報道"
+   },
+   "summary": {
+    "en": "Arabic reports said at least 72 Palestinians, including a child and former prisoners, were arrested in raids centred on Nablus, Hebron and Qalqilya on Dec. 16 - 33 from Hebron governorate and 12 from Nablus - and a house east of Hebron was demolished. Oman Daily also reported a raid on al-Mughayyir secondary school northeast of Ramallah, with gas, sound bombs and live rounds fired toward students; no Israeli military comment was in the reports found.",
+    "ja": "アラビア語報道によると16日、ナーブルス、ヘブロン、カルキリヤを中心とする急襲で子どもや元囚人を含むパレスチナ人少なくとも72人が逮捕され（ヘブロン県33人、ナーブルス12人）、ヘブロン東部で家屋1棟が解体された。オマーン・デイリーはラマラ北東アルムガイイルの中等学校への襲撃で生徒にガス弾・音響弾・実弾が発射されたとも報じた。イスラエル軍のコメントは確認した報道になかった。"
+   },
+   "sources": [
+    "Sabq (SPA)",
+    "Oman Daily",
+    "Al-Ekhbariya"
+   ]
+  },
+  {
+   "id": "spicejet-cow-group-32bn-plan-dec16",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "US-led Cow Group proposes 3bn-euro SpiceJet revival, to file interest by Dec. 18; airline has not confirmed talks",
+    "ja": "米Cow Group、SpiceJet再建に30億ユーロ案　18日までに意向表明へ、航空会社側は未確認"
+   },
+   "summary": {
+    "en": "California-based Cow Group said it will submit a formal expression of interest by Dec. 18 (India time) for grounded budget carrier SpiceJet, under a proposed 3 billion euro (about $3.2 billion) plan: 2 billion euros over 10 months from January 2027 plus a 1 billion euro reserve, targeting a 180-aircraft fleet. Backers and binding funding are undisclosed, and SpiceJet - flights suspended since Dec. 5 through Dec. 31 - has not confirmed receiving the proposal or entering talks.",
+    "ja": "米カリフォルニアのCow Groupは、運航停止中の格安航空SpiceJetへの正式な意向表明をインド時間12月18日までに提出すると述べた。案は総額30億ユーロ（約32億ドル）で、2027年1月から10カ月で20億ユーロ、予備10億ユーロ、機材180機体制を目指す。出資者や確約資金は未公表で、12月5日から31日まで運航停止中のSpiceJet側は提案受領や協議入りを確認していない。"
+   },
+   "sources": [
+    "Channel News Asia",
+    "Economic Times",
+    "YourStory"
+   ]
+  },
+  {
+   "id": "oil-brent-rebound-tanker-attacks-dec16",
+   "region": "Global",
+   "place": "London, United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brent rebounds about 3% to $85.52 by 13:30 GMT after tanker attacks and surprise 1.43m-barrel US stock draw",
+    "ja": "ブレント原油約3%反発し85.52ドル　タンカー攻撃と米在庫143万バレル減で"
+   },
+   "summary": {
+    "en": "Oil rose nearly 3% on Dec. 16 from four-month lows: Brent futures were up $2.35 (2.8%) at $85.52 a barrel by 13:30 GMT and WTI up 2.5% at $78, Reuters reported, after a drone struck a fuel-loading tanker near Iraq's Basra port on Dec. 15 and a tanker was hit east of Saudi Arabia's Ras Al Khafji on Dec. 16. API data showed US crude stocks fell 1.43 million barrels in the week to Dec. 11 against expectations of a build. Intraday figures, not a settled close; single Reuters wire.",
+    "ja": "原油は12月16日、4カ月ぶり安値から約3%反発した。ロイターによると13時30分GMT時点でブレント先物は2.35ドル（2.8%）高の85.52ドル、WTIは2.5%高の78ドル。15日にイラク・バスラ沖で燃料積載中のタンカーがドローン攻撃を受け、16日にはサウジ・ラスアルカフジ東方でもタンカーが被弾した。APIの米原油在庫は12月11日までの週に143万バレル減と予想外の取り崩し。終値ではなく日中の値で、ロイター単独配信。"
+   },
+   "sources": [
+    "Reuters via Dawn",
+    "Reuters via Euronext"
+   ]
+  },
+  {
+   "id": "japan-starto-kawai-contract-ended-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Culture",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "STARTO ends contract of former A.B.C-Z member Fumito Kawai, 39, citing serious compliance breach, details withheld",
+    "ja": "STARTO、河合郁人さん（39）との専属契約を解除　「重大なコンプラ違反」、詳細は公表せず"
+   },
+   "summary": {
+    "en": "STARTO ENTERTAINMENT announced around midnight on Dec. 17 that it terminated its exclusive contract with talent Fumito Kawai effective Dec. 16 after confirming a serious compliance violation. The agency said it will not disclose details, prioritising the privacy of those involved, and apologised to fans; Kawai's official page was no longer viewable. He left A.B.C-Z in December 2023.",
+    "ja": "STARTO ENTERTAINMENTは12月17日未明、河合郁人さんに重大なコンプライアンス違反が確認されたとして、16日付で専属契約を解除したと発表した。詳細は関係者のプライバシー保護を最優先に公表を控えるとし、ファンらに謝罪した。公式ページは閲覧できなくなっていた。河合さんは2023年12月にA.B.C-Zを脱退していた。"
+   },
+   "sources": [
+    "NEWSjp",
+    "KBC",
+    "TVBS"
+   ]
+  },
+  {
+   "id": "brazil-congress-budget-vote-dec17",
+   "region": "Americas",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Congress sets Dec. 17 noon session to vote 2027 budget guidelines and budget law",
+    "ja": "ブラジル国会、17日正午に2027年予算指針法と予算法の採決へ"
+   },
+   "summary": {
+    "en": "Brazil's Congress will meet Thursday Dec. 17 from noon to vote the 2027 budget guidelines law (LDO) and the 2027 annual budget law (LOA), Agencia Camara reported Dec. 16, with presidential vetoes also possibly on the agenda. The LDO, already approved by the joint budget committee (CMO), sets a primary-surplus target of 73.22 billion reais, 0.5% of GDP, with a tolerance band of 36.61 billion reais either way. The budget law itself still depends on the CMO approving the rapporteur's final report on Dec. 16; the preliminary report projected a minimum wage of 1,741 reais and up to 57.5 billion reais in parliamentary amendments.",
+    "ja": "ブラジル国会は17日木曜正午から本会議を開き、2027年予算指針法（LDO）と2027年予算法（LOA）を採決する見通しとなったとカマラ通信が16日に報じた。大統領拒否権案件も議題に入る可能性がある。予算合同委員会（CMO）が承認済みのLDOは、基礎的財政黒字目標をGDP比0.5%に当たる732億2,000万レアル、許容幅を366億1,000万レアルと定める。予算法自体は16日のCMOでの最終報告承認が前提で、予備報告では最低賃金1,741レアル、議員修正枠最大575億レアルが見込まれていた。"
+   },
+   "sources": [
+    "Agencia Camara",
+    "UOL Economia"
+   ]
+  },
   {
    "id": "saudi-houthi-dhale-claim-dec16",
    "region": "Middle East",
