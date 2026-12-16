@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "germany-merz-eu-budget-more",
+   "region": "Europe",
+   "place": "Germany / EU",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Merz says Germany will pay more into EU budget as €2tn 2028–2034 talks slip to mid-January",
+    "ja": "メルツ首相、ドイツのEU予算負担増を認める　2兆ユーロ規模の協議は1月中旬へ",
+    "de": "Merz: Deutschland wird mehr in den EU-Haushalt einzahlen"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
    "id": "turkiye-fuel-excise-reset",
    "region": "Middle East",
    "place": "Türkiye",
@@ -2386,9 +2402,93 @@
    ]
   }
  ],
- "edition": "2026-12-16 14:41 JST",
+ "edition": "2026-12-16 15:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "nato-patriot-gemt-242bn",
+   "region": "Europe",
+   "place": "Germany / NATO",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "NATO awards €2.42bn Patriot GEM-T interceptor contract for Germany, Netherlands, Spain and Sweden",
+    "ja": "NATO、ドイツなど4か国向けパトリオット迎撃ミサイル42億ユーロ超の契約を発注",
+    "de": "NATO vergibt 2,42-Mrd.-Euro-Auftrag für Patriot-GEM-T-Abfangraketen"
+   },
+   "summary": {
+    "en": "The NATO Support and Procurement Agency on Dec. 15 awarded COMLOG, the Raytheon–MBDA Deutschland joint venture, a €2.42 billion (about $2.67 billion) contract to produce Patriot GEM-T interceptors in Schrobenhausen, Germany, under a new five-year framework for Germany, the Netherlands, Spain and Sweden. Missile numbers and delivery dates were not disclosed; Sweden's share was put at about SEK 1.6 billion.",
+    "ja": "NATO調達機関は15日、RaytheonとMBDA Deutschlandの合弁COMLOGに、ドイツ・シュローベンハウゼンでパトリオットGEM-T迎撃ミサイルを生産する24.2億ユーロ（約26.7億ドル）の契約を発注した。対象はドイツ、オランダ、スペイン、スウェーデンで、5年間の枠組み。数量と納期は非公表で、スウェーデンの負担は約16億クローナとされる。"
+   },
+   "sources": [
+    "RTX",
+    "Defense News"
+   ]
+  },
+  {
+   "id": "esa-independent-human-spaceflight",
+   "region": "Europe",
+   "place": "Italy / ESA",
+   "field": "Space",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ESA ministers back first steps to independent European human spaceflight, reallocating €260m",
+    "ja": "ESA閣僚、欧州独自の有人宇宙飛行へ第一歩　2.6億ユーロを振り替え",
+    "fr": "L'ESA pose les premiers jalons d'un vol spatial habité européen indépendant, 260 M€ réalloués"
+   },
+   "summary": {
+    "en": "ESA's 23 member states meeting in Rome on Dec. 15 voted to reallocate €260 million of existing 2026–2028 exploration funds: €100 million for a European crew transport system using Ariane 6, €100 million for robotic lunar work and €60 million for Orion service modules. ESA estimates full capability at about €9–10 billion by 2036, with the programme decision due at the end-2028 ministerial; no new funding is committed yet.",
+    "ja": "ローマで開かれたESA加盟23か国の会合は15日、2026〜28年の既存探査予算から2.6億ユーロを振り替えることを決めた。アリアン6を使う欧州独自の有人輸送に1億ユーロ、月面ロボットに1億ユーロ、オリオン用サービスモジュールに6000万ユーロ。完全な能力には2036年までに約90〜100億ユーロと見積もられ、事業決定は2028年末の閣僚級会合で、新規資金はまだ約束されていない。"
+   },
+   "sources": [
+    "Le Monde",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "brazil-stf-rio-runoff-73",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Elections",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil top court kills Rio runoff challenge 7–3, confirming first-round win",
+    "ja": "ブラジル最高裁、リオ州知事選の決選投票請求を7対3で却下　第1回当選確定へ",
+    "pt": "STF extingue ação sobre segundo turno no Rio por 7 a 3 e confirma vitória no primeiro turno"
+   },
+   "summary": {
+    "en": "The STF extinguished the PSD's ADPF 1,362 by 7–3 in the virtual plenary that closed Dec. 15, without ruling on the merits. Excluding Anthony Garotinho's annulled 274,411 votes lifts Douglas Ruas to 50.88% of valid votes, so no second round will be held; diplomação is set for Dec. 18.",
+    "ja": "ブラジル最高裁（STF）は15日に閉じた仮想本会議で、PSDの訴え（ADPF 1362）を7対3で終結させ、本案判断はしなかった。無効となったガロチーニョ氏の27万4411票を除くとルアス氏の得票率は50.88%となり、決選投票は行われない。当選証書交付は18日予定。"
+   },
+   "sources": [
+    "UOL Noticias",
+    "ConJur"
+   ]
+  },
+  {
+   "id": "us-daylight-saving-blocked",
+   "region": "North America",
+   "place": "United States",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Republican senator blocks permanent daylight saving time in US Senate",
+    "ja": "米上院、恒久サマータイム法案を共和党議員が阻止",
+    "es": "Un senador republicano bloquea el horario de verano permanente en el Senado de EE. UU."
+   },
+   "summary": {
+    "en": "Sen. Tom Cotton objected on Dec. 15 to Sen. Rick Scott's unanimous-consent request to pass the House-approved Sunshine Protection Act (passed 308–117 in July, backed by Trump), citing dangerously late winter sunrises such as 8:30 a.m. in Bentonville and 9:15 in Indiana. With the 119th Congress ending Jan. 3, the bill is likely dead this session and clocks still spring forward on Mar. 14, 2027.",
+    "ja": "コットン上院議員は15日、下院を308対117で通過しトランプ大統領も支持する恒久サマータイム法案の全会一致手続きに異議を唱えた。冬の日の出がベントンビルで午前8時30分、インディアナで9時15分と危険に遅くなると主張。第119議会は1月3日に終わるため今期成立は困難で、時計は2027年3月14日に進む。"
+   },
+   "sources": [
+    "USA TODAY",
+    "The Hill via WFRV"
+   ]
+  },
   {
    "id": "egypt-syria-air-deal",
    "region": "Middle East",
