@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "turkiye-fuel-excise-reset",
+   "region": "Middle East",
+   "place": "Türkiye",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Türkiye resets fuel excise per litre (diesel 16.0166 lira, 95-octane 16.2777), says pump prices will not rise",
+    "ja": "トルコ、燃料特別消費税を再設定「ポンプ価格は上がらない」"
+   },
+   "sources": [
+    "NTV",
+    "Habertürk (Official Gazette, Presidential Decision 12131)"
+   ]
+  },
+  {
+   "id": "nigeria-okowa-nomination-court",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Court dismisses senator's suit against Okowa's Delta North nomination as statute-barred, awards ₦30 million costs",
+    "ja": "ナイジェリア連邦高裁、オコワ氏の候補指名取消訴訟を時効で棄却、費用3,000万ナイラ"
+   },
+   "sources": [
+    "The Nation",
+    "NAN via Nigerian Scope"
+   ]
+  },
+  {
    "id": "korea-uk-summit-fta-dec15",
    "region": "Asia",
    "place": "South Korea",
@@ -2354,9 +2386,49 @@
    ]
   }
  ],
- "edition": "2026-12-16 14:11 JST",
+ "edition": "2026-12-16 14:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "egypt-syria-air-deal",
+   "region": "Middle East",
+   "place": "Egypt / Syria",
+   "field": "Transport",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Egypt and Syria sign air-transport deal expanding direct flights",
+    "ja": "エジプトとシリア、直行便拡大の航空覚書に署名"
+   },
+   "summary": {
+    "en": "Civil-aviation authorities signed an MoU in Cairo during the Fifth Safer Skies Forum (Dec. 14-16) allowing regular passenger flights between Cairo and Damascus, Aleppo and Latakia, cargo with no capacity limits, and unlimited flights to Deir ez-Zor, Qamishli, Hurghada and Sharm el-Sheikh. It follows the first direct Cairo-Damascus flight after a break of about 14 years, less than two weeks earlier.",
+    "ja": "両国民間航空当局はカイロで覚書に署名し、カイロ―ダマスカス・アレッポ・ラタキア間の定期便、容量制限なしの貨物便、デリゾール・カミシュリおよびハルガダ・シャルムエルシェイクへの便数無制限の運航を認めた。約14年ぶりの直行便再開に続く措置。"
+   },
+   "sources": [
+    "Al Arabiya",
+    "Al-Modon"
+   ]
+  },
+  {
+   "id": "venezuela-dialogue-fifth-cycle",
+   "region": "Americas",
+   "place": "Venezuela",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Chavismo and opposition begin fifth dialogue cycle with Supreme Court renewal still pending",
+    "ja": "ベネズエラ、与野党が第5回対話を開始、最高裁刷新は未了のまま"
+   },
+   "summary": {
+    "en": "The government side and opposition resume a fifth dialogue cycle on Dec. 16, centred on the still-pending Supreme Court (TSJ) renewal agreed in August, EFE reported from sources close to the talks. Selection is reviewing about 237 challenges among more than 1,000 aspirants, and NGO Acceso a la Justicia warned renewal could slip to 2027 given the parliamentary recess from Dec. 16 to Jan. 5.",
+    "ja": "チャビスモ側と野党は12月16日に第5回対話を再開し、8月に合意した最高裁判所（TSJ）の刷新が未了であることが中心議題となる。判事選考では1,000人超の候補者に対する約237件の異議申立てを審査中で、NGOは12月16日から1月5日までの国会休会もあり刷新が2027年にずれ込む可能性を警告した。"
+   },
+   "sources": [
+    "EFE via El Nacional",
+    "SWI swissinfo agenda"
+   ]
+  },
   {
    "id": "okinawa-nuclear-opinion-unanimous",
    "region": "Asia",
@@ -4976,17 +5048,16 @@
    "date": "2026-12-15",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "US Deputy Secretary Landau in Tegucigalpa as Honduras regains Millennium Challenge compact eligibility after 21 years",
-    "ja": "米副長官ランドーがテグシガルパ入り　ホンジュラス、21年ぶりにミレニアム・チャレンジ協定の対象国に復帰"
+    "en": "US announces about $300 million Millennium Challenge energy investment for Honduras, first compact in 21 years",
+    "ja": "米国、ホンジュラスに約3億ドルのミレニアム・チャレンジ・エネルギー投資を発表、21年ぶり"
    },
    "summary": {
-    "en": "Christopher Landau meets President Nasry Asfura on Dec 15–16 on economy and security. Local reports mention about $250 million, but no official amount has been confirmed.",
-    "ja": "クリストファー・ランドー副長官は12月15〜16日にアスフラ大統領と経済・安全保障を協議する。現地報道は約2億5,000万ドルに触れるが、公式な金額は未確認。"
+    "en": "Deputy Secretary of State and MCC chair Christopher Landau announced in Tegucigalpa on Dec. 15 an investment of around $300 million (about 7.95 billion lempiras), non-reimbursable, in Honduran energy infrastructure. Honduras was selected in late November as eligible for an MCC compact, its first since 2005.",
+    "ja": "ランダウ国務副長官（MCC理事長）は12月15日にテグシガルパで、エネルギー基盤に約3億ドル（約79億5,000万レンピラ）の返済不要の投資を行うと発表した。同国は11月下旬にMCCコンパクト対象に選ばれ、2005年以来21年ぶりの復帰となる。"
    },
    "sources": [
-    "EFE via Swissinfo/Infobae (State Dept statement)",
-    "El Heraldo",
-    "La Prensa (Honduras)"
+    "AP via La Nación",
+    "Televisión Nacional de Honduras (government)"
    ]
   },
   {
