@@ -1,6 +1,63 @@
 {
  "briefs": [
   {
+   "id": "france-senate-walkout-dec16",
+   "region": "Europe",
+   "place": "Paris, France",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "French Senate majority walks out of government questions denouncing a budget masquerade",
+    "ja": "仏上院多数派、予算審議を「茶番」と批判し退席"
+   },
+   "sources": [
+    "Le Figaro"
+   ]
+  },
+  {
+   "id": "kenya-imf-debt-dec16",
+   "region": "Africa",
+   "place": "Nairobi, Kenya",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "IMF says Kenya growth is robust but debt vulnerabilities remain (single source)",
+    "ja": "IMF「ケニアの成長は堅調だが債務の脆弱性が残る」（単独報道）"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "mexico-city-rent-law-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico City congress approves fair-rent law capping rises at prior-year inflation, once a year",
+    "ja": "メキシコシティ議会、家賃値上げを年1回・前年インフレ率上限とする法を可決"
+   },
+   "sources": [
+    "El Financiero",
+    "Ambito"
+   ]
+  },
+  {
+   "id": "nk-wihwa-factory-dec16",
+   "region": "Asia",
+   "place": "Sinuiju, North Korea",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kim Jong-un opens vegetable factory and leisure complex on Wihwa Island near Chinese border, KCNA says (single source)",
+    "ja": "金正恩氏、中朝国境の威化島で野菜加工工場と複合施設の開業式に出席、KCNA（単独報道）"
+   },
+   "sources": [
+    "Reuters via AsiaOne"
+   ]
+  },
+  {
    "id": "mexico-winter-vaccines-dec16",
    "region": "North America",
    "place": "Mexico City, Mexico",
@@ -3606,9 +3663,151 @@
    ]
   }
  ],
- "edition": "2026-12-17 00:41 JST",
+ "edition": "2026-12-17 01:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "germany-defence-budget-15-projects-dec16",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German budget panel clears over 20bn euros for 15 arms projects, trims space package",
+    "ja": "独予算委、15件200億ユーロ超の軍備を承認、宇宙計画は大幅圧縮"
+   },
+   "summary": {
+    "en": "The Bundestag Budget Committee approved 15 procurement proposals worth more than 20 billion euros after two of the originally planned 17 projects, worth slightly more than 28 billion euros in total, were removed at short notice. Of a 6.7 billion euro space package only about 0.4 billion was released; approvals included 75 Leopard 2 A8 tanks and over 8 billion euros for three artillery-ammunition projects.",
+    "ja": "独連邦議会予算委は15件・200億ユーロ超の調達案を承認した。当初17件・280億ユーロ超から2件が直前に外れ、67億ユーロの宇宙計画は約4億ユーロのみ認められた。レオパルト2 A8戦車75両、砲弾関連3件80億ユーロ超を含む。"
+   },
+   "sources": [
+    "Hartpunkt",
+    "Der Spiegel via UA.NEWS"
+   ]
+  },
+  {
+   "id": "china-samsung-engineer-jailed-8y-dec16",
+   "region": "Asia",
+   "place": "Hefei, China",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China jails former Samsung engineer for eight years on espionage charges, daughter says",
+    "ja": "中国、元サムスン技術者にスパイ罪で懲役8年、娘が証言"
+   },
+   "summary": {
+    "en": "A Hefei court sentenced the South Korean former Samsung engineer, surnamed Nam and later at CXMT, to eight years in prison and a fine of 100,000 yuan (14,924 dollars) on Dec. 16, his daughter told Reuters; prosecutors had sought 13 years, Korean media reported. He was detained in late 2023, and Reuters said it could not independently verify the closed-door ruling.",
+    "ja": "合肥の裁判所は12月16日、後にCXMTで働いた元サムスン電子の韓国人技術者・南氏に懲役8年と罰金10万人民元（14,924ドル）を言い渡したと娘がロイターに述べた。韓国メディアによると検察の求刑は懲役13年。2023年末に拘束されており、ロイターは非公開審理の判決を独自に確認できていないとしている。"
+   },
+   "sources": [
+    "Reuters",
+    "JoongAng Ilbo",
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "id": "us-factory-output-dollar-high-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US factory output falls as dollar hits 21-month high",
+    "ja": "米製造業生産が減少、ドルは21か月ぶり高値"
+   },
+   "summary": {
+    "en": "Federal Reserve data showed November industrial production down 0.1% after October's 0.4% fall, with manufacturing down 0.2% and capacity use at 76.7%. The dollar index rose 0.49% to 106.35, its highest since March 2025, as Fed officials signalled more tightening in 2027; January hike odds were put at 82.7%.",
+    "ja": "FRB発表で11月の鉱工業生産は0.1％減（10月の0.4％減に続く）、製造業は0.2％減、稼働率は76.7％だった。ドル指数は0.49％高の106.35と2025年3月以来の高水準となり、1月利上げ確率は82.7％とされた。"
+   },
+   "sources": [
+    "Reuters",
+    "Channel News Asia",
+    "Bloomberg via The Edge Singapore"
+   ]
+  },
+  {
+   "id": "gaza-nuseirat-strike-dec16",
+   "region": "Middle East",
+   "place": "Nuseirat, Gaza",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli strike kills Hamas official's son in Nuseirat, Hamas source says",
+    "ja": "ヌセイラート空爆でハマス幹部の息子死亡か"
+   },
+   "summary": {
+    "en": "One Palestinian was killed in an airstrike on an apartment near Al-Ahli football club in Nuseirat camp on Dec. 16, Gaza civil defence said; a Hamas source identified him as Abdulrahman Abu Aoun, son of political bureau member Kamal Abu Aoun. Israel's military told AFP it struck a military operative but could not immediately confirm the identity. Gaza authorities put deaths since the October 2025 ceasefire at 1,785; an AFP tally gave at least 1,735, a discrepancy noted.",
+    "ja": "16日、ヌセイラートのアパートへの空爆で1人死亡した。ハマス関係者は政治局員カマル・アブ・アウン氏の息子と説明し、イスラエル軍はAFPに「軍事要員」を攻撃したが身元は未確認とした。停戦後の死者はガザ当局1,785人、AFP集計1,735人以上で食い違いがある。"
+   },
+   "sources": [
+    "AFP via Arab News",
+    "Al-Quds"
+   ]
+  },
+  {
+   "id": "zimbabwe-food-insecurity-206m-dec16",
+   "region": "Africa",
+   "place": "Zimbabwe",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Over 2 million rural Zimbabweans face food insecurity in early 2027, government says",
+    "ja": "ジンバブエ農村部206万人が2027年初めに食料不安、政府発表"
+   },
+   "summary": {
+    "en": "About 2.06 million people in rural Zimbabwe are expected to face food insecurity from January to March 2027 despite a projected national cereal surplus, the government said (single source: Reuters reporting the government). It approved grain distribution to about 1.9 million people in 44 rural districts, proposing 56,520.14 metric tons from January to April.",
+    "ja": "政府は2027年1〜3月に農村部約206万人が食料不安に直面すると発表した（ロイター単独報道）。44地区約190万人へ1〜4月に56,520.14トンの穀物配布を計画している。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-us-trade-offer-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sheinbaum offers to buy more from US, admits tariff gaps remain",
+    "ja": "シェインバウム大統領、米国からの購入増を提案も関税協議の隔たり認める"
+   },
+   "summary": {
+    "en": "President Claudia Sheinbaum said Mexico can cut the US trade deficit, put at 214.407 billion dollars in January-October 2026, by importing more from the US and less elsewhere, rejecting a USTR overcapacity finding. She acknowledged differences persist after about 18 months of talks on US tariffs on Mexican aluminium, steel and vehicles.",
+    "ja": "シェインバウム大統領は、2026年1〜10月で2,144億700万ドルとされる対米貿易赤字を、米国からの輸入増で減らせると述べ、USTRの「過剰生産能力」認定を否定した。アルミ・鉄鋼・自動車への米関税をめぐり約1年半の協議でも隔たりが残ると認めた。"
+   },
+   "sources": [
+    "EFE via ABC Color",
+    "El Financiero"
+   ]
+  },
+  {
+   "id": "korea-lee-xi-miami-dec16",
+   "region": "Asia",
+   "place": "Miami, United States",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lee asks Xi for China's constructive role on Korean Peninsula peace",
+    "ja": "李大統領、習主席に朝鮮半島平和への建設的役割を要請"
+   },
+   "summary": {
+    "en": "President Lee Jae Myung met President Xi Jinping for about 16 minutes on Dec. 15 on the G20 sidelines in Miami, their fourth bilateral meeting, and asked China to continue constructive efforts for peaceful coexistence on the Korean Peninsula. Xi said China would continue efforts in good faith for regional peace and stability, and the two discussed exchanges for the 35th anniversary of diplomatic ties in 2027.",
+    "ja": "李在明大統領は12月15日、マイアミのG20会場で習近平国家主席と約16分間会談した。両首脳の二国間会談は4回目で、李大統領は朝鮮半島の平和共存に向けた中国の建設的努力の継続を求めた。習主席は地域の平和と安定へ誠意ある努力を続けると述べ、2027年の国交樹立35周年に向けた交流も協議した。"
+   },
+   "sources": [
+    "Korea Herald",
+    "Kyunghyang Shinmun",
+    "Anadolu"
+   ]
+  },
   {
    "id": "israeli-shell-un-peacekeepers-syria-dec16",
    "region": "Middle East",
@@ -3763,13 +3962,13 @@
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "Israel advances 1,585 settlement homes in Talmon and Efrat; session total disputed at 2,481-2,864",
-    "ja": "イスラエル、タルモンとエフラトの入植住宅1,585戸を前進　会合全体は2,481〜2,864戸で食い違い",
+    "en": "Israel approves 3,028 West Bank settlement homes in one session, Haaretz reports; Talmon and Efrat account for 1,585",
+    "ja": "イスラエル、西岸入植住宅3,028戸を一会期で承認とハアレツ報道、タルモンとエフラートで1,585戸",
     "ar": "إسرائيل تدفع ببناء 1585 وحدة استيطانية في طلمون وإفرات"
    },
    "summary": {
-    "en": "The Higher Planning Council approved for deposit 1,073 units in Talmon and 512 in Efrat on Dec. 16, opening public objections rather than granting final approval. Peace Now counts 2,481 units approved in the session, while Channel 14 reports 2,864 in 16 communities; the pre-session agenda was 2,688 units per Peace Now and Haaretz and 2,698 per the Palestinian CWRC.",
-    "ja": "高等計画評議会は16日、タルモン1,073戸とエフラト512戸を「預託承認」し、最終承認ではなく異議申立ての段階へ進めた。会合全体はPeace Nowが2,481戸、Channel 14が16地区2,864戸と数え、事前議題は2,688戸（Peace Now／Haaretz）と2,698戸（パレスチナCWRC）で食い違う。"
+    "en": "Haaretz put the full Dec. 16 approval total at 3,028 units (2,090 preliminary plus 938 final), including Talmon 1,073 and Efrat 512, plus Har Gilo 560, Hinanit 284 and 90 in three new northern settlements; this total rests on a single source so far and supersedes earlier disputed session counts of 2,481 to 2,864.",
+    "ja": "ハアレツによると12月16日の承認総数は3,028戸（予備2,090戸＋最終938戸）で、タルモン1,073戸とエフラート512戸のほか、ハル・ギロ560戸、ヒナニート284戸、北部の新入植地3か所で90戸を含む。現時点では単独報道で、従来の2,481〜2,864戸という食い違う集計を置き換える。"
    },
    "sources": [
     "Israel National News via Clash Report",
