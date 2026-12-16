@@ -1,6 +1,95 @@
 {
  "briefs": [
   {
+   "id": "png-un-drought-plan-334m-dec16",
+   "region": "Oceania",
+   "place": "Port Moresby, Papua New Guinea",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "PNG and UN launch $33.4m drought response plan, 1.82 million affected (single source)",
+    "ja": "PNGと国連、3,340万ドルの干ばつ対応計画、影響182万人（単独報道）"
+   },
+   "sources": [
+    "Business Melanesia"
+   ]
+  },
+  {
+   "id": "fiji-constitution-minerals-landowners-dec16",
+   "region": "Oceania",
+   "place": "Suva, Fiji",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fiji constitution bill would give landowners ownership of minerals under their land (single source)",
+    "ja": "フィジー憲法案、土地所有者に地下鉱物の所有権（単独報道）"
+   },
+   "sources": [
+    "Business Melanesia"
+   ]
+  },
+  {
+   "id": "nigeria-seven-arrests-barkin-ladi-dec16",
+   "region": "Africa",
+   "place": "Plateau, Nigeria",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria confirms seven arrests over Barkin Ladi attacks; toll estimates range 80 to 106",
+    "ja": "ナイジェリア、バルキンラディ襲撃で7人逮捕確認、死者推計80〜106人"
+   },
+   "sources": [
+    "Premium Times",
+    "Punch",
+    "NTA"
+   ]
+  },
+  {
+   "id": "lebanon-drone-shelling-dec16",
+   "region": "Middle East",
+   "place": "Southern Lebanon",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli drone explosion, sound bombs and shelling reported in southern Lebanon despite ceasefire",
+    "ja": "停戦下のレバノン南部でイスラエル無人機爆発・音響爆弾・砲撃の報道"
+   },
+   "sources": [
+    "Dawn",
+    "L'Orient Today",
+    "Saudi Gazette"
+   ]
+  },
+  {
+   "id": "eu-venezuela-sanctions-extension-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU extends Venezuela sanctions technically to Jan. 31, El Pais reports (single source)",
+    "ja": "EU、ベネズエラ制裁を1月31日まで技術的延長とエルパイス報道（単独報道）"
+   },
+   "sources": [
+    "El Pais"
+   ]
+  },
+  {
+   "id": "chile-cabinet-reshuffle-reported-dec16",
+   "region": "Americas",
+   "place": "Santiago, Chile",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chile government reported weighing cabinet reshuffle amid unemployment near 10%, no official confirmation",
+    "ja": "チリ政府、失業率約10％で内閣改造検討と報道、公式確認なし"
+   },
+   "sources": [
+    "Radio Agricultura",
+    "Pauta"
+   ]
+  },
+  {
    "id": "mali-army-strikes-sandare-kidal-dec16",
    "region": "Africa",
    "place": "Sandare and Kidal, Mali",
@@ -3677,9 +3766,140 @@
    ]
   }
  ],
- "edition": "2026-12-17 01:41 JST",
+ "edition": "2026-12-17 02:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-states-sue-ai-developers-dec16",
+   "region": "Americas",
+   "place": "Rhode Island, United States",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Four US states sue 9 US and Chinese AI developers to halt high-risk models",
+    "ja": "米4州、米中のAI開発9社を提訴、高リスクモデルの停止求める",
+    "es": "Cuatro estados de EE. UU. demandan a 9 desarrolladores de IA de EE. UU. y China"
+   },
+   "summary": {
+    "en": "Kentucky, New Mexico, New Hampshire and Rhode Island filed suit in Rhode Island federal court on Dec. 16 seeking an injunction, not damages, to block training or release of high-risk AI models without independent safety oversight. Defendants include OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai; a preliminary-injunction motion was also filed.",
+    "ja": "ケンタッキー、ニューメキシコ、ニューハンプシャー、ロードアイランドの4州は12月16日、独立した安全監督なしに高リスクAIモデルを訓練・公開することを差し止めるようロードアイランド連邦地裁に提訴した。損害賠償ではなく差止命令を求めるもので、被告にはOpenAI、Anthropic、Google、Meta、SpaceX、Alibaba、DeepSeek、Moonshot AI、Z.aiが含まれる。仮差止命令の申立ても行われた。"
+   },
+   "sources": [
+    "Reuters via CNA",
+    "USA TODAY",
+    "AP"
+   ]
+  },
+  {
+   "id": "supreme-court-carroll-westfall-dec16",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Law",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Supreme Court to hear whether Justice Department can replace Trump in $83.3m Carroll verdict",
+    "ja": "米最高裁、8,330万ドルのキャロル判決で司法省がトランプ氏に代われるか審理へ",
+    "es": "La Corte Suprema decidirá si el Departamento de Justicia puede sustituir a Trump en el veredicto Carroll de 83,3 millones"
+   },
+   "summary": {
+    "en": "The Supreme Court agreed on Dec. 16 to decide whether the Justice Department can be substituted for President Trump under the Westfall Act in E. Jean Carroll's defamation case, a step that could end her $83.3 million verdict suit. The court did not take up Trump's separate presidential-immunity appeal; arguments are expected in spring with a decision by summer.",
+    "ja": "米最高裁は12月16日、E・ジーン・キャロル氏の名誉毀損訴訟で、ウェストフォール法に基づき司法省がトランプ大統領に代わることができるかを審理することを決めた。認められれば8,330万ドルの賠償判決訴訟が終わる可能性がある。大統領免責を巡る別の上訴は取り上げられなかった。弁論は春、判決は夏までが見込まれる。"
+   },
+   "sources": [
+    "Reuters",
+    "CNN",
+    "AP"
+   ]
+  },
+  {
+   "id": "australia-flash-pmi-424-dec16",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Australia private-sector activity falls fastest since May 2020, flash PMI 42.4",
+    "ja": "豪民間部門活動、2020年5月以来の速さで縮小、速報PMI42.4",
+    "es": "La actividad privada australiana cae al ritmo más rápido desde mayo de 2020, PMI 42,4"
+   },
+   "summary": {
+    "en": "Australia's S&P Global flash composite output index fell to 42.4 in December from 46.3 in November, a third month below the 50 expansion line, with services at 42.4 and manufacturing at 45.7, down from 49.1. Job cuts were the sharpest since September 2020 and new orders fell at the fastest pace since May 2020; the flash reading is based on about 80-90% of responses.",
+    "ja": "豪州のS&Pグローバル速報総合産出指数は12月に46.3から42.4へ低下し、拡大・縮小の境目50を3カ月連続で下回った。サービスは42.4、製造業は49.1から45.7。雇用削減は2020年9月以来の大きさ、新規受注の減少は2020年5月以来の速さだった。速報値は回答の約80〜90％に基づく。"
+   },
+   "sources": [
+    "S&P Global via investingLive",
+    "HCAMag"
+   ]
+  },
+  {
+   "id": "syria-demands-israeli-withdrawal-undof-dec16",
+   "region": "Middle East",
+   "place": "Southern Syria",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Syria demands Israeli withdrawal after UNDOF shelling, ahead of UN mandate vote",
+    "ja": "シリア、UNDOF砲撃を受けイスラエル軍撤退を要求、国連委任投票前に",
+    "es": "Siria exige la retirada israelí tras el bombardeo a la UNDOF"
+   },
+   "summary": {
+    "en": "Syria's foreign ministry condemned the Dec. 16 Israeli shell strike on a UN UNDOF position that killed 2 Nepalese peacekeepers and wounded 12, said failure to return to the 1974 Disengagement Agreement undermines regional stability, and called for urgent international action, a halt to Israeli attacks and withdrawal from Syrian territory entered. The strike came on the eve of a scheduled UN Security Council vote to renew UNDOF for six more months.",
+    "ja": "シリア外務省は12月16日、ネパール人平和維持要員2人が死亡、12人が負傷した国連UNDOF拠点へのイスラエル軍砲撃を非難し、1974年の兵力引き離し協定への復帰がなければ地域の安定が損なわれるとして、緊急の国際行動、イスラエルの攻撃停止、シリア領内からの撤退を求めた。砲撃はUNDOFの6カ月延長を巡る国連安保理投票の前日に起きた。"
+   },
+   "sources": [
+    "Times of Israel",
+    "Roya News",
+    "Jerusalem Post"
+   ]
+  },
+  {
+   "id": "mexico-uif-16-blocked-accounts-dec16",
+   "region": "Americas",
+   "place": "Mexico City, Mexico",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico financial-intelligence unit confirms 16 blocked accounts as Nuevo Leon governor seeks unblocking",
+    "ja": "メキシコ金融情報機関、16口座凍結を確認、ヌエボレオン州知事は解除求める",
+    "es": "La UIF de México confirma 16 cuentas bloqueadas; el gobernador de Nuevo León pide desbloquearlas"
+   },
+   "summary": {
+    "en": "Mexico's UIF confirmed blocking banking operations of 16 people and entities, 8 individuals and 8 companies across five states, amid federal audit investigations. Nuevo Leon Governor Samuel Garcia went to the UIF on Dec. 16 to request a hearing and immediate unblocking, while President Sheinbaum denied political persecution. Audit mapping cited more than 7,212 million pesos routed to companies, of which 728.1 million allegedly reached a law firm linked to Garcia's family; these are allegations, not a final liability finding.",
+    "ja": "メキシコの金融情報機関UIFは、連邦監査の調査に関連し、5州にわたる8個人・8企業の計16件の銀行取引を凍結したと確認した。ヌエボレオン州のサムエル・ガルシア知事は12月16日にUIFを訪れ、聴聞と即時解除を求め、シェインバウム大統領は政治的迫害を否定した。監査当局の分析では企業へ72億1,200万ペソ超が流れ、うち7億2,810万ペソが知事家族と関係する法律事務所に渡ったとされるが、これは疑惑段階で最終的な責任認定ではない。"
+   },
+   "sources": [
+    "La Razon",
+    "El Financiero",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "colombia-extraordinary-session-fiscal-dec16",
+   "region": "Americas",
+   "place": "Bogota, Colombia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia calls Congress into extraordinary session Dec. 17-21 to finish fiscal tax reform",
+    "ja": "コロンビア、財政税制改革仕上げへ12月17〜21日に臨時国会招集",
+    "es": "Colombia convoca sesiones extraordinarias del 17 al 21 de diciembre para cerrar la reforma fiscal"
+   },
+   "summary": {
+    "en": "Decree 1948 of Dec. 15 convenes Colombia's Senate and Chamber in extraordinary session Dec. 17-21 after ordinary sessions end Dec. 16, with plenary votes and possible conciliation still pending on the fiscal-rescue tax reform. The Chamber rejected archive motions, one reported at 82-10, and Finance Minister Miguel Gomez put estimated 2027 revenue at 53 trillion pesos, down from an initial goal above 80 trillion.",
+    "ja": "12月15日付政令1948号により、コロンビア上下両院は通常会期終了後の12月17〜21日に臨時会期を開き、財政救済のための税制改革の本会議採決と調整が残されている。下院は廃案動議を否決し、その1つは82対10と報じられた。ミゲル・ゴメス財務相は2027年の税収見込みを53兆ペソとし、当初目標の80兆ペソ超から引き下げた。"
+   },
+   "sources": [
+    "Bloomberg Linea",
+    "Valora Analitik",
+    "La Republica"
+   ]
+  },
   {
    "id": "eu-indonesia-trade-parliament-dec16",
    "region": "Europe",
