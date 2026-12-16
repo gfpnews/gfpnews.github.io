@@ -1,6 +1,80 @@
 {
  "briefs": [
   {
+   "id": "lithuania-palantir-audit-dec16",
+   "region": "Europe",
+   "place": "Lithuania",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lithuanian parliament audit committee questions planned €200m Palantir army AI purchase",
+    "ja": "リトアニア議会監査委、約2億ユーロのパランティア軍AI調達を質疑"
+   },
+   "sources": [
+    "Daily Baltic/LRT",
+    "Foundry News"
+   ]
+  },
+  {
+   "id": "argentina-wheat-258mt-second-largest",
+   "region": "Americas",
+   "place": "Rosario, Argentina",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentine wheat crop projected at 25.8m tonnes, second-largest on record, Rosario exchange says",
+    "ja": "アルゼンチン小麦、2580万トンで過去2番目の豊作見通し　ロサリオ取引所"
+   },
+   "sources": [
+    "Portal Agropecuario",
+    "Bolsa de Comercio de Rosario"
+   ]
+  },
+  {
+   "id": "tanzania-debt-12281tn-growth63",
+   "region": "Africa",
+   "place": "Morogoro, Tanzania",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tanzania public debt reaches TSh122.81 trillion, economy grew 6.3% in first half of 2026, finance minister says",
+    "ja": "タンザニア公的債務122.81兆シリング、2026年上期成長率は6.3％と財務相"
+   },
+   "sources": [
+    "The Citizen",
+    "Daily News Tanzania"
+   ]
+  },
+  {
+   "id": "indonesia-sugar-self-sufficiency-287",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia declares consumption-sugar self-sufficiency: 2.87 million tonnes vs 2.84 million needed (industrial demand excluded)",
+    "ja": "インドネシア、食用糖の自給達成を宣言　生産287万トン、需要284万トン（工業用除く）"
+   },
+   "sources": [
+    "Astakom",
+    "Bloomberg Technoz"
+   ]
+  },
+  {
+   "id": "argentina-ley-joaquin-discapacidad-promulgated",
+   "region": "Americas",
+   "place": "Argentina",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina promulgates sports-safety 'Ley Joaquín' (27.832) and disability-system law (27.829)",
+    "ja": "アルゼンチン、スポーツ施設安全法「ホアキン法」と障害制度法を公布"
+   },
+   "sources": [
+    "Boletín Oficial via Gerente.com"
+   ]
+  },
+  {
    "id": "sweden-riksbank-hold-200",
    "region": "Europe",
    "place": "Stockholm, Sweden",
@@ -400,21 +474,6 @@
    },
    "sources": [
     "Reuters"
-   ]
-  },
-  {
-   "id": "france-censure-dec16-vote",
-   "region": "Europe",
-   "place": "France",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "France debates four new censure motions over 2027 budget spending parts; vote cannot start before 14:20 Paris time, RN says it will not back censure",
-    "ja": "フランス、2027年予算支出部分巡る不信任案4件を審議　投票はパリ時間14時20分以降、RNは不参加表明"
-   },
-   "sources": [
-    "Le Figaro",
-    "LCP"
    ]
   },
   {
@@ -3151,9 +3210,233 @@
    ]
   }
  ],
- "edition": "2026-12-16 20:41 JST",
+ "edition": "2026-12-16 21:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "uk-inflation-nov-36-dec16",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK inflation holds at 3.6% in November, below 3.7% forecast, ahead of Bank of England decision",
+    "ja": "英インフレ率、11月も3.6%で横ばい　予想3.7%下回る、英中銀決定前日"
+   },
+   "summary": {
+    "en": "The ONS said CPI rose 3.6% in the year to November 2026, unchanged from October and below the 3.7% Reuters poll forecast, helped by falling petrol prices. Core inflation held at 2.8% and services at 3.7%; the Bank of England decides rates on Dec. 17.",
+    "ja": "英国家統計局（ONS）によると、11月の消費者物価指数は前年同月比3.6%上昇で10月から横ばい、ロイター調査の予想3.7%を下回った。ガソリン価格下落が押し下げ要因。コアは2.8%、サービスは3.7%で横ばい。イングランド銀行の金利決定は17日。"
+   },
+   "sources": [
+    "ONS",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "ukraine-overnight-140-drones-dec16",
+   "region": "Europe",
+   "place": "Ukraine",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russia launches 140 drones overnight; 116 downed or suppressed, family killed in Kropyvnytskyi",
+    "ja": "ロシア、夜間にドローン140機　116機撃墜・無力化、クロピヴニツキーで一家死亡"
+   },
+   "summary": {
+    "en": "Ukraine's Air Force said Russia launched 140 Shahed/Gerbera-type drones (75 jet-powered) plus Iskander-M/S-400 ballistic missiles overnight into Dec. 16, with 116 drones shot down or suppressed and hits at 20 locations. In Kropyvnytskyi an industrial site was damaged and a residential building burned; the toll was first reported as two dead and later updated to three family members including a child.",
+    "ja": "ウクライナ空軍によると、ロシアは16日未明にかけてシャヘド／ゲルベラ型ドローン140機（うちジェット型75機）とイスカンデルM／S-400弾道ミサイルを発射し、116機が撃墜・無力化され、20地点に着弾した。クロピヴニツキーでは工業施設が損傷し住宅が炎上、死者は当初2人と報じられ後に子どもを含む一家3人に更新された。"
+   },
+   "sources": [
+    "Babel",
+    "Kyiv Independent",
+    "Ukrainska Pravda"
+   ]
+  },
+  {
+   "id": "france-censure-dec16-vote",
+   "region": "Europe",
+   "place": "Paris, France",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Lecornu government survives first two Dec. 16 censure votes, 145 and 169 against 288 needed",
+    "ja": "仏ルコルニュ政権、16日の不信任2件を否決　賛成145・169票、必要288票に届かず"
+   },
+   "sources": [
+    "dpa-AFX via ARIVA",
+    "Le Monde via Foreks"
+   ],
+   "field": "Politics",
+   "summary": {
+    "en": "France's minority government survived the first two of four Dec. 16 censure motions over the 2027 budgets, with 145 and then 169 deputies voting to topple PM Sébastien Lecornu, short of the 288 required. Two further motions on the state-budget spending part were still to be debated at report time.",
+    "ja": "フランスの少数与党政権は16日、2027年予算を巡る不信任動議4件のうち最初の2件を否決した。ルコルニュ首相への不信任賛成は145票と169票で、政権転覆に必要な288票に届かなかった。国家予算支出部分に関する残り2件は報道時点で審議中。"
+   }
+  },
+  {
+   "id": "taiwan-japan-efa-dec16",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan and Japan sign Economic Framework Agreement in Tokyo, covering semiconductors and AI",
+    "ja": "台湾と日本、東京で経済枠組み協定に署名　半導体・AIなど5分野"
+   },
+   "summary": {
+    "en": "The Taiwan-Japan Relations Association and the Japan-Taiwan Exchange Association signed the Economic Framework Agreement (EFA) in Tokyo on Dec. 16, creating a consultation mechanism across five areas: economic resilience and innovation, disaster-risk-reduction industry cooperation, digital trade, trade facilitation, and trade and sustainability. Taiwan's trade office said Japan is Taiwan's fourth-largest trading partner.",
+    "ja": "台湾日本関係協会と日本台湾交流協会は12月16日、東京で「台日経済枠組み協定（EFA）」に署名した。経済の強靭性と革新、防災産業協力、デジタル貿易、貿易円滑化、貿易と持続可能性の5分野で協議の仕組みを作る。台湾側は日本を第4位の貿易相手とした。"
+   },
+   "sources": [
+    "Taiwan Executive Yuan Office of Trade Negotiations",
+    "CNA",
+    "UDN Economic Daily"
+   ]
+  },
+  {
+   "id": "turkiye-made-in-europe-auto-exclusion",
+   "region": "Europe",
+   "place": "Türkiye",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Turkish-made cars face exclusion from EU 'Made in Europe' incentives; EU took $28.4bn of Türkiye's auto exports",
+    "ja": "トルコ製自動車、EU「Made in Europe」優遇から除外の恐れ　対EU自動車輸出284億ドル"
+   },
+   "summary": {
+    "en": "Three European Parliament committees backed Industrial Accelerator Act rules under which eligible vehicles must be assembled in the EU, UK or EFTA, leaving Türkiye out despite its customs union; qualifying content would be 75% by value excluding batteries. The EU accounted for $28.4 billion, or 73.6%, of Türkiye's automotive exports in January-November 2026, and Ankara estimates losses could reach $20 billion a year from around 2030 if excluded. Member-state talks were postponed to Dec. 17.",
+    "ja": "欧州議会の3委員会が支持した産業加速法案では、優遇対象車両の組立地がEU・英国・EFTAに限られ、関税同盟相手のトルコが自動車優遇から外れる。対象部品比率は電池を除く価格ベース75%。2026年1〜11月のトルコ自動車輸出のうちEU向けは284億ドル（73.6%）で、トルコ政府は除外されれば2030年頃から年最大200億ドルの損失と試算する。加盟国協議は17日へ延期された。"
+   },
+   "sources": [
+    "Hürriyet Daily News",
+    "Karar",
+    "Türkiye Today"
+   ]
+  },
+  {
+   "id": "airtel-terrapay-six-markets",
+   "region": "Africa",
+   "place": "East Africa",
+   "field": "Fintech",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Airtel Money and TerraPay launch cross-border mobile-money transfers across six African markets",
+    "ja": "Airtel MoneyとTerraPay、アフリカ6市場で国境を越えるモバイルマネー送金開始"
+   },
+   "summary": {
+    "en": "Airtel Money and TerraPay announced on Dec. 16 in Dubai the launch of cross-border mobile-money transfers across Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya through TerraPay's Xend wallet-interoperability network, handling routing, clearing, settlement and compliance in a single layer.",
+    "ja": "Airtel MoneyとTerraPayは12月16日、ドバイで、ウガンダ、タンザニア、マラウイ、ザンビア、ルワンダ、ケニアの6市場を結ぶ国境越えモバイルマネー送金の開始を発表した。TerraPayのXendネットワークでルーティング、清算、決済、コンプライアンスを一括処理する。"
+   },
+   "sources": [
+    "PRNewswire",
+    "Business Standard/ANI"
+   ]
+  },
+  {
+   "id": "argentina-gross-debt-nov-482589",
+   "region": "Americas",
+   "place": "Argentina",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina gross debt falls US$7.02bn in November to US$482.589bn equivalent, economy ministry says",
+    "ja": "アルゼンチン政府債務、11月に70.2億ドル減の4825.89億ドル相当　経済省"
+   },
+   "summary": {
+    "en": "The Economy Ministry's monthly debt bulletin, reported Dec. 16, put gross national-state debt at the equivalent of US$482.589bn in November, of which US$480.123bn was in normal payment status; the US$7.02bn fall ended four months of rises and was helped by the dollar's 4.6% November advance outpacing inflation.",
+    "ja": "12月16日報道の経済省月次債務報告によると、11月の政府総債務は4825.89億ドル相当（うち4801.23億ドルが正常支払い状態）。70.2億ドルの減少で4か月続いた増加が止まり、11月にドルが4.6%上昇しインフレを上回ったことが要因とされる。"
+   },
+   "sources": [
+    "Argentina Economy Ministry via Gerente.com"
+   ]
+  },
+  {
+   "id": "egypt-qatar-investment-412bn",
+   "region": "Middle East",
+   "place": "Egypt",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Qatar second-largest investor in Egypt with $4.12bn net inflows in FY2025/26, minister says",
+    "ja": "カタール、エジプトへの投資で2位　2025/26年度の純流入41.2億ドル"
+   },
+   "summary": {
+    "en": "Egypt's investment minister Mohamed Farid Saleh said net Qatari investment inflows reached about $4.12 billion in fiscal 2025/26, 22.9% of total inflows and second among investor countries, with the stock at about $7.04 billion. The two sides are consulting on a comprehensive economic partnership agreement and a joint committee MoU.",
+    "ja": "エジプトのモハメド・ファリド・サレハ投資相は、カタールからの投資純流入が2025/26年度に約41.2億ドル（全体の22.9%、投資国別2位）に達し、残高は約70.4億ドルだと述べた。両国は包括的経済連携協定と合同委員会の覚書について協議中。"
+   },
+   "sources": [
+    "Matn News",
+    "Osoul Misr Magazine"
+   ]
+  },
+  {
+   "id": "senegal-dakhla-repatriation-600",
+   "region": "Africa",
+   "place": "Dakhla, Morocco",
+   "field": "Migration",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Air Sénégal runs four flights to repatriate 600 Senegalese from Dakhla by Dec. 18",
+    "ja": "エール・セネガル、ダフラからセネガル人600人を帰国させる4便を運航　18日まで"
+   },
+   "summary": {
+    "en": "At the Senegalese state's request, Air Sénégal began on Dec. 15 a voluntary repatriation of 600 nationals in Dakhla, southern Morocco, with four rotations of about 150 passengers each on a Boeing 737-800 until Dec. 18. A wider ministry plan totals six rotations including two by Royal Air Maroc; 982 Senegalese were still awaiting return on Dec. 13.",
+    "ja": "セネガル政府の要請でエール・セネガルは12月15日、モロッコ南部のダフラにいる自国民600人の自発的帰国を開始した。ボーイング737-800で1便約150人、18日まで4便を運航する。全体計画はロイヤル・エア・モロッコの2便を含む計6便で、13日時点で982人が帰国待ちだった。"
+   },
+   "sources": [
+    "APAnews",
+    "PressAfrik",
+    "EmediaSN"
+   ]
+  },
+  {
+   "id": "ghana-berko-10-years",
+   "region": "Africa",
+   "place": "Ghana",
+   "field": "Courts",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in US over Ghana power-plant bribes",
+    "ja": "元ゴールドマン幹部アサンテ・ベルコ氏、ガーナ発電事業の贈賄で米で禁錮10年"
+   },
+   "summary": {
+    "en": "Asante Kwaku Berko, 53, a dual US-Ghanaian citizen and former Goldman Sachs investment banker, was sentenced in Brooklyn on Dec. 15 to 10 years in prison, a $50,000 fine and $2,568,900 forfeiture. Prosecutors said he conspired to pay more than $1 million in bribes to Ghanaian officials in 2014-2017 over an Aksa Enerji power-plant project; a jury convicted him in August 2026.",
+    "ja": "米国・ガーナ二重国籍で元ゴールドマン・サックス投資銀行幹部アサンテ・クワク・ベルコ氏（53）が15日、ブルックリンで禁錮10年、罰金5万ドル、256万8900ドルの没収を言い渡された。検察によると2014〜17年、アクサ・エナジーの発電事業を巡りガーナ政府関係者へ100万ドル超の贈賄を共謀した。2026年8月に陪審で有罪となった。"
+   },
+   "sources": [
+    "US Department of Justice",
+    "Graphic Online Ghana",
+    "3News"
+   ]
+  },
+  {
+   "id": "peru-lee-jae-myung-arrival-dec16",
+   "region": "Americas",
+   "place": "Lima, Peru",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea's Lee arrives in Peru Dec. 16 for first bilateral summit with Fujimori, defence and critical minerals on agenda",
+    "ja": "韓国・李在明大統領が16日にペルー入り　フジモリ大統領と初首脳会談、防衛・重要鉱物が議題"
+   },
+   "summary": {
+    "en": "President Lee Jae-myung arrives in Lima on Dec. 16 and meets President Keiko Fujimori on Dec. 17, with a Peruvian Navy shipyard visit; Peru is Seoul's only Latin American comprehensive strategic partner and its largest regional defence customer, with about US$1.2bn in South Korean military purchases, per Gestión/EFE.",
+    "ja": "李在明大統領は12月16日にリマ入りし、17日にケイコ・フジモリ大統領と会談、海軍造船所も視察する。ペルーは韓国にとって中南米唯一の包括的戦略パートナーで域内最大の防衛装備顧客であり、韓国製装備の購入は約12億ドルとGestión/EFEが報じている。"
+   },
+   "sources": [
+    "El Comercio",
+    "Gestión/EFE"
+   ]
+  },
   {
    "id": "china-wuhan-blizzard-records-dec16",
    "region": "Asia",
