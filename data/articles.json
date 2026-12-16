@@ -1,6 +1,111 @@
 {
  "briefs": [
   {
+   "id": "spain-vox-buxade-immunity-eppo-dec16",
+   "region": "Europe",
+   "place": "Brussels / Spain",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU anti-fraud prosecutor asks European Parliament to lift immunity of Vox delegation chief Buxadé over assistant contracts",
+    "ja": "EU不正対策検察、補佐官契約巡りVox代表ブシャデ議員の免責解除を欧州議会に要請"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "El País"
+   ]
+  },
+  {
+   "id": "jerusalem-sheikh-jarrah-amana-122-dec16",
+   "region": "Middle East",
+   "place": "Sheikh Jarrah, East Jerusalem",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Settler group Amana seeks 122-home Jewish neighbourhood in Sheikh Jarrah, its first East Jerusalem project, Haaretz reports",
+    "ja": "入植団体アマナ、東エルサレムのシェイク・ジャッラに122戸のユダヤ人地区計画　初の東エルサレム事業"
+   },
+   "sources": [
+    "Haaretz",
+    "WAFA via 567 Politics"
+   ]
+  },
+  {
+   "id": "senegal-gold-corridors-army-dec16",
+   "region": "Africa",
+   "place": "Mbour, Senegal",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Senegal opens five pilot artisanal-gold corridors, two completed, army to guard them under draft mining code",
+    "ja": "セネガル、手工金採掘の試行回廊5カ所を開設（2カ所完了）　軍が警備、鉱業法改正案"
+   },
+   "sources": [
+    "Seneweb",
+    "APA News",
+    "Sunugal24"
+   ]
+  },
+  {
+   "id": "nigeria-kaduna-lcng-stations-560",
+   "region": "Africa",
+   "place": "Kaduna, Nigeria",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nigeria opens two truck-supplied LCNG stations in Kaduna, capacity about 560 vehicles a day",
+    "ja": "ナイジェリア、カドゥナにトラック供給型LCNGステーション2カ所開所　1日約560台分"
+   },
+   "sources": [
+    "ThisDay via Naira Energies",
+    "Dawn Herald",
+    "The Sun"
+   ]
+  },
+  {
+   "id": "brazil-pec-reelection-5yr-dec16",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Senate chief pushes vote this week to end re-election, set 5-year executive terms; needs 49 Senate votes twice",
+    "ja": "ブラジル上院議長、再選廃止・行政府任期5年案を今週採決へ、上院で49票を2回必要"
+   },
+   "sources": [
+    "Jornal 25 News",
+    "Blink News"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-approval-68-dec16",
+   "region": "Americas",
+   "place": "Mexico",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sheinbaum approval hits presidency-high 68% in December poll after 10.5% minimum-wage rise announced (single source)",
+    "ja": "シェインバウム支持率、最低賃金10.5％引き上げ発表後12月に政権最高の68％（単一ソース）"
+   },
+   "sources": [
+    "AtlasIntel LatAm Pulse via La República"
+   ]
+  },
+  {
+   "id": "syria-quneitra-shelling-140-dec16",
+   "region": "Middle East",
+   "place": "Quneitra, Syria",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli artillery shell lands in northern Quneitra; monitor counts 140 Israeli strikes on Syria in 2026 (single source)",
+    "ja": "シリア北部クネイトラにイスラエル軍の砲弾　監視団体、2026年のシリア攻撃は140件と集計（単一ソース）"
+   },
+   "sources": [
+    "Shorouk News citing SOHR"
+   ]
+  },
+  {
    "id": "japan-panchi-monkey-dies-dec16",
    "region": "Asia",
    "place": "Ichikawa, Japan",
@@ -3238,9 +3343,154 @@
    ]
   }
  ],
- "edition": "2026-12-16 22:11 JST",
+ "edition": "2026-12-16 22:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "us-retail-sales-nov-flat-dec16",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US retail sales flat in November at $748.7bn, up 6.2% year on year, Census Bureau says",
+    "ja": "米小売売上高、11月は横ばいの7,487億ドル、前年比6.2％増＝国勢調査局",
+    "es": "Ventas minoristas de EE. UU. estancadas en noviembre en 748.700 millones de dólares, +6,2% interanual"
+   },
+   "summary": {
+    "en": "Advance retail sales were virtually unchanged in November after a revised 0.3% rise in October, and unchanged excluding autos. The release, covering Black Friday and Cyber Monday, lands with inflation at 3.7% and the Fed having raised rates in September and December, with further 2027 hikes signalled.",
+    "ja": "11月の小売売上高速報は、10月の改定値0.3％増の後ほぼ横ばいとなり、自動車を除いても横ばいだった。ブラックフライデーとサイバーマンデーを含む時期の統計で、インフレ率3.7％、FRBが9月と12月に利上げし2027年の追加利上げも示唆する中で発表された。"
+   },
+   "sources": [
+    "US Census Bureau via Barron's",
+    "FXStreet"
+   ]
+  },
+  {
+   "id": "japan-visitors-nov-record-korea-10m",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan foreign visitors hit November record 3.62 million; South Korea first market to top 10 million in a year",
+    "ja": "訪日外国人、11月として過去最多362万人　韓国は単一市場で初の年間1,000万人超",
+    "ko": "일본 외국인 방문객 11월 역대 최다 362만 명… 한국, 단일 시장 최초 연간 1,000만 명 돌파"
+   },
+   "summary": {
+    "en": "JNTO estimates released Dec. 16 put November arrivals at 3,623,300, up 3.0% year on year and a November record. South Korea sent 967,700 in November (+17.4%) and 10,266,200 in January-November (+21.0%), the first single market ever above 10 million; Taiwan sent 600,700 in November (+10.8%). The January-November total was 38,266,500, down 2.0%, with China down 53.7% to about 4.06 million.",
+    "ja": "JNTOが12月16日に発表した推計では、11月の訪日外国人は362万3,300人で前年同月比3.0％増、11月として過去最多。韓国は11月に96万7,700人（17.4％増）、1〜11月累計1,026万6,200人（21.0％増）で、単一市場として初めて年間1,000万人を超えた。台湾は11月60万700人（10.8％増）。1〜11月全体は3,826万6,500人で2.0％減、中国は53.7％減の約406万人だった。"
+   },
+   "sources": [
+    "JNTO via Jiji Press",
+    "The Japan Times",
+    "The Straits Times/Kyodo"
+   ]
+  },
+  {
+   "id": "italy-senate-security-decree-law-dec16",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Italy's security decree becomes law after Senate confidence vote, 106-62; minors from 14 presumed criminally responsible",
+    "ja": "イタリア治安法令が成立、上院信任投票106対62　14歳以上は責任能力を推定"
+   },
+   "summary": {
+    "en": "The Senate gave final approval on Dec. 16 to the government's security decree, 106 in favour, 62 against, 1 abstention, after a Chamber confidence vote last week. The law introduces urgent public-security and juvenile-crime measures, presuming capacity to understand and intend for minors aged 14 and over.",
+    "ja": "上院は12月16日、政府の治安法令を賛成106、反対62、棄権1で最終承認し、法令は法律となった。下院では前週に信任投票で可決されていた。公共の安全と少年犯罪への緊急措置を導入し、14歳以上の未成年には是非弁別能力と意思能力を推定する。"
+   },
+   "sources": [
+    "ANSA via Corriere delle Alpi",
+    "ANSA via Tribuna di Treviso"
+   ]
+  },
+  {
+   "id": "chile-tc-kast-25-glosas-dec16",
+   "region": "Americas",
+   "place": "Chile",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chile constitutional court admits Kast challenge to 25 budget-2027 clauses; hearing set for Dec. 22",
+    "ja": "チリ憲法裁、カスト大統領の2027年予算25条項への異議を受理、審理は12月22日",
+    "es": "Tribunal Constitucional de Chile admite requerimiento de Kast contra 25 glosas del Presupuesto 2027; alegatos el 22 de diciembre"
+   },
+   "summary": {
+    "en": "The court admitted President José Antonio Kast's challenge (Rol 18.328-26) to 25 clauses Congress added to the 2027 budget bill dispatched Nov. 26, gave both chambers five calendar days to respond, and set arguments for Dec. 22. The government says the clauses invade presidential budget powers, create unfunded spending or amend permanent laws; they include extending the unified employment subsidy to men aged 25-54 in regions with unemployment above 9%.",
+    "ja": "憲法裁は、11月26日に議会が送付した2027年予算案に議会が加えた25条項に対するカスト大統領の異議（Rol 18.328-26）を受理し、両院に5日以内の回答を求め、弁論を12月22日に設定した。政府は大統領の予算権限侵害、財源なき支出、恒久法改正に当たると主張。対象には失業率9％超の地域で25～54歳男性へ雇用補助を広げる条項も含まれる。"
+   },
+   "sources": [
+    "Canal 9",
+    "Cambio21"
+   ]
+  },
+  {
+   "id": "canada-singapore-wong-ottawa-dec16",
+   "region": "Americas",
+   "place": "Ottawa, Canada",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Singapore PM Wong in Ottawa Dec. 16-17, first such visit since 1995, as Canada-Singapore trade hit $5bn in 2025",
+    "ja": "シンガポール首相ウォン氏が12月16〜17日にオタワ訪問、1995年以来初、カナダとの貿易は2025年に50億ドル"
+   },
+   "summary": {
+    "en": "Lawrence Wong meets Mark Carney on Parliament Hill on Dec. 16 for a welcoming ceremony, meeting and dinner, arriving from the G20 in Miami. The two are to exchange a Canada-Singapore Economic Partnership Framework and a joint supply-chain-resilience statement, plus sustainable-finance and quantum-technology agreements. Merchandise trade was $5bn in 2025, up from $3.7bn in 2024.",
+    "ja": "ウォン氏は12月16日に議会でカーニー首相と会い、歓迎式・会談・夕食会を行う。マイアミのG20から到着。両首脳は経済連携枠組みとサプライチェーン強靱化の共同声明、持続可能金融・量子技術の合意を交わす予定。物品貿易は2024年の37億ドルから2025年に50億ドルへ増えた。"
+   },
+   "sources": [
+    "HighOnCity Ottawa",
+    "RedHot.sg"
+   ]
+  },
+  {
+   "id": "kenya-aberdare-logging-lifted-dec16",
+   "region": "Africa",
+   "place": "Nyandarua, Kenya",
+   "field": "Environment",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kenya court lifts Aberdare Forest logging suspension, allows only licensed mature-tree harvest, bans night timber transport",
+    "ja": "ケニア裁判所、アバーデア森林の伐採停止を解除　許可業者による成熟木のみ・夜間搬送禁止"
+   },
+   "summary": {
+    "en": "The Environment and Land Court in Nyandarua ruled on Dec. 16 to end the suspension imposed in October over the Aberdare Forest water catchment. Only holders of valid Kenya Forest Service licences may cut mature or overgrown trees, indigenous plantations are off-limits, logs must be marked before transport, timber may move only by day with each permit valid for a single trip, and drivers must carry original delivery notes.",
+    "ja": "ニャンダルアの環境・土地裁判所は12月16日、水源地アバーデア森林について10月から続いた伐採停止を解除した。ケニア森林公社（KFS）の有効な許可を持つ業者だけが成熟・過熟木を伐採でき、在来林分は対象外。丸太は搬出前に標識付けし、搬送は昼間のみで許可証は1回限り、運転手は納品書原本の携行が義務付けられた。"
+   },
+   "sources": [
+    "Citizen Digital",
+    "Kenyans.co.ke"
+   ]
+  },
+  {
+   "id": "vietnam-agri-export-target-80bn-2027",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam PM raises 2027 farm-forestry-fisheries export target to $78-80 billion, sector growth at least 4%",
+    "ja": "ベトナム首相、2027年の農林水産物輸出目標を780億〜800億ドルに引き上げ　部門成長4％以上"
+   },
+   "summary": {
+    "en": "At the Agriculture and Environment Ministry's Dec. 16 conference in Hanoi, Prime Minister Lê Minh Hưng directed the sector to grow at least 4% in 2027 and reach $78-80 billion in agriculture, forestry and fisheries exports, above the ministry's proposed 3.8% growth and about $77.2-77.5 billion export target.",
+    "ja": "レ・ミン・フン首相は12月16日、ハノイの農業環境省会議で、2027年に部門成長率4％以上、農林水産物の輸出額780億〜800億ドルを目指すよう指示した。同省案の成長率3.8％、輸出約772億〜775億ドルを上回る目標。"
+   },
+   "sources": [
+    "Vietnam Environment Agency (mae.gov.vn)",
+    "Tuổi Trẻ",
+    "Thời báo Tài chính Việt Nam"
+   ]
+  },
   {
    "id": "eu-spain-cjeu-temps-dec16",
    "region": "Europe",
