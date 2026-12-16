@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "us-sudan-tps-terminated-dec16",
+   "region": "North America",
+   "place": "United States",
+   "field": "Immigration",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "DHS terminates Temporary Protected Status for Sudan, effective Feb. 15, 2027, affecting under 1,800 people (single source)",
+    "ja": "米国土安全保障省、スーダン人への一時的保護資格を終了へ　対象1800人弱（単一ソース）"
+   },
+   "sources": [
+    "Daily Caller"
+   ]
+  },
+  {
    "id": "europe-markets-close-dec16",
    "region": "Europe",
    "place": "Europe",
@@ -169,12 +184,13 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Zelenskyy invited to address European Council in person late Dec. 16; Council starts 21:45 CET after Modi dinner",
-    "ja": "ゼレンスキー氏、16日夜の欧州理事会で対面演説へ招待　理事会はモディ首相との夕食後21:45 CET開始"
+    "en": "Zelenskyy arrives in Brussels to address EU leaders after Paris briefing on G20; trilateral meeting set Dec. 17 09:00",
+    "ja": "ゼレンスキー大統領、ブリュッセル到着　EU首脳会議で演説へ、17日9時に三者会談"
    },
    "sources": [
-    "Ukrainska Pravda / European Pravda",
-    "Corriere del Ticino"
+    "Ukrainska Pravda",
+    "Kyiv Independent",
+    "Interfax-Ukraine"
    ]
   },
   {
@@ -294,35 +310,17 @@
    ]
   },
   {
-   "id": "eu-ecb-appointments-pending-dec16",
-   "region": "Europe",
-   "place": "Brussels, Belgium",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "EU leaders meet in Brussels; Ukraine 45 billion euro loan deferred to January, ECB appointment still unannounced late Dec. 16",
-    "ja": "EU首脳会合、ウクライナ向け450億ユーロは1月へ先送り ECB総裁正式任命は16日深夜も未発表"
-   },
-   "sources": [
-    "Finnish Government",
-    "EU Insider",
-    "Euronews",
-    "Ukrainska Pravda",
-    "Finland PM office"
-   ]
-  },
-  {
    "id": "drcongo-ebola-fatality-50-dec16",
    "region": "Africa",
    "place": "DR Congo",
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "DR Congo Ebola fatality rate reaches 50%: 13,278 confirmed cases, 6,635 deaths as of Dec. 13",
-    "ja": "コンゴ民主共和国エボラ致死率50%に、12月13日時点で確定13,278例・死者6,635人"
+    "en": "DR Congo Ebola deaths reach 6,678 of 13,346 confirmed cases, institute says (late Dec. 16 bulletin, single outlet so far)",
+    "ja": "コンゴ民主共和国エボラ、死者6,678人・確認症例13,346人（16日深夜発表、現時点で単一報道）"
    },
    "sources": [
-    "Xinhua via CGTN"
+    "National Institute of Public Health via Ajel English"
    ]
   },
   {
@@ -4078,9 +4076,91 @@
    ]
   }
  ],
- "edition": "2026-12-17 07:11 JST",
+ "edition": "2026-12-17 07:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "eu-ecb-president-cos-appointed-dec16",
+   "region": "Europe",
+   "place": "Brussels, EU",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU leaders appoint Pablo Hernandez de Cos as ECB president from Feb. 8, 2027",
+    "ja": "EU首脳、ECB総裁にエルナンデス・デ・コス氏を正式任命　2027年2月8日就任"
+   },
+   "summary": {
+    "en": "The European Council on Dec. 16 appointed Pablo Hernandez de Cos to succeed Christine Lagarde as European Central Bank president on Feb. 8, 2027, after consulting the European Parliament and the ECB Governing Council. Laurence Boone joins the Executive Board on Jan. 4, 2027 replacing Isabel Schnabel, and Markus Brunnermeier on June 1, 2027 replacing Philip Lane, whose term ends May 31.",
+    "ja": "欧州理事会は12月16日、クリスティーヌ・ラガルド氏の後任としてパブロ・エルナンデス・デ・コス氏を欧州中央銀行（ECB）総裁に任命し、就任は2027年2月8日と発表した。理事会メンバーにはローランス・ブーン氏が2027年1月4日、マルクス・ブルンナーマイヤー氏が同年6月1日に就く。"
+   },
+   "sources": [
+    "European Council",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "samsung-texas-133bn-dec16",
+   "region": "Asia",
+   "place": "Seoul, South Korea / Texas, United States",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Samsung raises Texas chip investment to up to $133 billion, adds three fabs",
+    "ja": "サムスン、テキサス半導体投資を最大1330億ドルへ　工場3棟追加"
+   },
+   "summary": {
+    "en": "Samsung said Dec. 16 it will raise Texas semiconductor investment from over $37 billion to up to $133 billion, with about $75 billion for three additional Taylor fabs making 2-nanometre-and-below logic including HBM base dies. Its first Taylor fab is operating with mass production targeted in 2027 and the second is due in 2030; no timeline was given for the three new fabs.",
+    "ja": "サムスンは12月16日、テキサス投資を370億ドル超から最大1330億ドルへ引き上げ、約750億ドルで2ナノ以下のロジック工場3棟を追加すると発表した。第1工場は2027年量産目標、第2工場は2030年稼働予定で、新3棟の時期は未公表。"
+   },
+   "sources": [
+    "U.S. Department of Commerce",
+    "Reuters",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "china-trump-xi-taiwan-claim-dec16",
+   "region": "Asia",
+   "place": "Beijing, China / Taipei, Taiwan",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "China says Trump told Xi he does not support Taiwan leader's ideas or actions; Taiwan disputes account",
+    "ja": "中国「トランプ氏は台湾指導者を支持せず」　台湾は歪曲と反発"
+   },
+   "summary": {
+    "en": "China's Foreign Ministry said President Trump told Xi Jinping in Miami on Dec. 15 that U.S. Taiwan policy is unchanged and he does not support the Taiwan leader's ideas or actions, at their fourth meeting this year. Taiwan's foreign ministry on Dec. 16 accused Beijing of cognitive warfare and distorting facts, so the wording remains a Chinese claim, not a U.S.-confirmed quote; a planned $14 billion U.S. arms sale to Taiwan is in the background.",
+    "ja": "中国外務省は、トランプ米大統領が15日の習近平主席との会談で「台湾指導者の考えや行動を支持しない」と述べたと発表した。台湾外交部は16日、認知戦による事実歪曲だと反発しており、米側確認のない中国側主張として扱う。背景には140億ドルの米対台湾武器売却計画がある。"
+   },
+   "sources": [
+    "Kyodo",
+    "TBS"
+   ]
+  },
+  {
+   "id": "india-maharashtra-drought-package-dec15",
+   "region": "Asia",
+   "place": "Maharashtra, India",
+   "field": "Agriculture",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Maharashtra announces 575.57 billion rupee drought package for 316 talukas",
+    "ja": "マハーラーシュトラ州、干ばつ対策5755.7億ルピーを発表"
+   },
+   "summary": {
+    "en": "Chief Minister Devendra Fadnavis announced on Dec. 15 a Rs 57,557 crore drought relief package covering 316 of 358 talukas, including Rs 2,000 monthly aid per farmer from January to May 2027 (Rs 10,000 crore) and Rs 19,972 crore crop-loss compensation. A separate Rs 69,450 crore waiver of farm electricity arrears was also announced; the state recorded a 19% rainfall deficit, with only 6mm against a 93mm average from Oct. 1 to Dec. 6.",
+    "ja": "ファドナヴィス首相は12月15日、358郡中316郡を対象に57557クロール・ルピーの干ばつ対策を発表し、2027年1〜5月に農家へ月2000ルピー、作物被害補償19972クロールを含む。農業用電気料金滞納69450クロールの免除も別途発表された。州の降雨量は平年比19%不足だった。"
+   },
+   "sources": [
+    "The Hindu",
+    "CNBC-TV18",
+    "Times of India"
+   ]
+  },
   {
    "id": "nz-gdp-q3-03-dec17",
    "region": "Oceania",
