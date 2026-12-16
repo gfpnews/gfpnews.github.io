@@ -1,6 +1,35 @@
 {
  "briefs": [
   {
+   "id": "china-snow-freezing-rain-dec17-19",
+   "region": "Asia",
+   "place": "China",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China warns of snow, freezing rain and icy highways Dec. 17-19 south of the Yellow River",
+    "ja": "中国、17〜19日に降雪・凍雨と高速道路凍結を警戒"
+   },
+   "sources": [
+    "CCTV via Dayoo",
+    "Sina Finance/CCTV"
+   ]
+  },
+  {
+   "id": "us-retail-sales-flat-nov-dec16",
+   "region": "North America",
+   "place": "United States",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US November retail sales flat, core sales up 0.7%; homebuilder sentiment 24, lowest since Dec. 2011 (single source)",
+    "ja": "米11月小売売上高は横ばい、コア+0.7% 住宅建設業者景況感24で2011年12月以来最低（単一ソース）"
+   },
+   "sources": [
+    "Reuters Dec. 16"
+   ]
+  },
+  {
    "id": "japan-noto-deaths-770-dec16",
    "region": "Asia",
    "place": "Ishikawa, Japan",
@@ -255,12 +284,15 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "EU leaders due to formally appoint Hernandez de Cos ECB president on Dec. 16 night; decision not yet reported",
-    "ja": "EU首脳、16日夜にエルナンデス・デ・コス氏のECB総裁任命を正式決定へ　決定報道はまだなし"
+    "en": "EU leaders meet in Brussels; Ukraine 45 billion euro loan deferred to January, ECB appointment still unannounced late Dec. 16",
+    "ja": "EU首脳会合、ウクライナ向け450億ユーロは1月へ先送り ECB総裁正式任命は16日深夜も未発表"
    },
    "sources": [
     "Finnish Government",
-    "EU Insider"
+    "EU Insider",
+    "Euronews",
+    "Ukrainska Pravda",
+    "Finland PM office"
    ]
   },
   {
@@ -437,24 +469,6 @@
    },
    "sources": [
     "Fasomali"
-   ]
-  },
-  {
-   "id": "france-senate-walkout-dec16",
-   "region": "Europe",
-   "place": "Paris, France",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "French Senate rejects 2027 social-security budget by 185 votes; Lecornu's final 49.3s still pending Dec. 16 evening (single source for tally)",
-    "ja": "仏上院、社会保障予算案を185票で否決　ルコルニュ首相の最終49.3発動は未確認（票数は単独報道）"
-   },
-   "sources": [
-    "AFP via Capitol",
-    "LegiFiscal",
-    "Orange/AFP",
-    "Le Journal des Francais",
-    "AFP"
    ]
   },
   {
@@ -1262,12 +1276,14 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Dec. 16 is Trump's last day to sign or veto Epstein Files Transparency Act II (House 419-4); sponsor predicts it becomes law unsigned",
-    "ja": "エプスタイン文書透明化法II、署名・拒否権の期限は16日（下院419対4）、提出者は無署名成立を予測"
+    "en": "Epstein Files Transparency Act II set to become law at midnight ET without Trump signature; DOJ calls it deeply flawed",
+    "ja": "エプスタイン文書第2法案、署名なしで深夜に成立見通し 司法省は「重大な欠陥」と反発"
    },
    "sources": [
     "USA Today",
-    "Newsweek"
+    "Newsweek",
+    "Reuters Dec. 16",
+    "Al Jazeera"
    ]
   },
   {
@@ -4046,9 +4062,158 @@
    ]
   }
  ],
- "edition": "2026-12-17 05:41 JST",
+ "edition": "2026-12-17 06:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "france-lecornu-double-493-dec16",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France's Lecornu triggers Article 49.3 twice to force through 2027 budgets",
+    "ja": "仏ルコルニュ首相、2027年予算に49.3を2度発動",
+    "fr": "Lecornu declenche deux fois le 49.3 pour faire adopter les budgets 2027"
+   },
+   "summary": {
+    "en": "After the Senate rejected the 2027 social-security budget by 185 votes on a preliminary question and right and centrist senators walked out of questions to the government, PM Sebastien Lecornu triggered two final Article 49.3 procedures in the National Assembly on the evening of Dec. 16, for the state budget and the social-security budget. Both texts will be definitively adopted on Friday if left-wing censure motions fail, as expected since the RN and UDR will not censure; promulgation is due before Dec. 31 after Constitutional Council review. The social-security deficit target is 13.7 billion euros in 2027, down from 22.3 billion in 2026.",
+    "ja": "上院が先決問題185票で2027年社会保障予算案を否決し、右派・中道上院議員が政府質問を退席した後、ルコルニュ首相は16日夜、国民議会で国家予算と社会保障予算について最後の49.3を2件発動した。左派の不信任案が否決されれば金曜に最終成立する見通しで、RNとUDRは不信任に加わらない。憲法院審査を経て12月31日までの公布予定。社会保障赤字は2026年の223億ユーロから2027年137億ユーロが目標。"
+   },
+   "sources": [
+    "Boursorama/AFP",
+    "Le Journal des Francais",
+    "EchosPlus"
+   ]
+  },
+  {
+   "id": "micron-apple-85bn-memory-dec16",
+   "region": "North America",
+   "place": "Manassas, United States",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Micron and Apple sign $8.5 billion deal for US-made memory chips",
+    "ja": "マイクロンとアップル、米国製メモリで85億ドル規模の契約"
+   },
+   "summary": {
+    "en": "Micron and Apple announced strategic agreements on Dec. 16 with about $8.5 billion in direct financial commitments for memory made at Micron's Manassas, Virginia plant for Apple's in-house 5G modems, with production expected from 2028 beyond 2030. Micron will invest over $1 billion more in Manassas, taking its Virginia total above $3.5 billion and 3,100 jobs, in what would be the first LPDDR5X production in the United States; the period covered by the $8.5 billion was not disclosed.",
+    "ja": "マイクロンとアップルは16日、バージニア州マナッサス工場製メモリを巡り約85億ドルの直接的資金コミットメントを含む戦略提携を発表した。アップル自社製5Gモデム向けで生産は2028年開始、2030年以降まで継続見込み。マイクロンは同工場に10億ドル超を追加投資し州内総額は35億ドル超・雇用3,100人超、米国初のLPDDR5X生産となる。85億ドルの対象期間は未公表。"
+   },
+   "sources": [
+    "Apple Newsroom press release",
+    "Reuters",
+    "WSJ/MarketWatch"
+   ]
+  },
+  {
+   "id": "brazil-digital-tax-law-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil enacts 5% digital tax on big tech, raises bank tax to 25%",
+    "ja": "ブラジル、大手テックに5%デジタル課税・銀行課税25%へ 法案成立",
+    "pt": "Brasil sanciona imposto digital de 5% sobre big techs e eleva CSLL de bancos a 25%"
+   },
+   "summary": {
+    "en": "Acting president Geraldo Alckmin signed the fiscal-package law without vetoes on Dec. 16, creating Cide-Digital, a 5% levy on large tech platforms' Brazil revenue, raising banks' CSLL from 20% to 25%, and adding 5% income tax on previously exempt LCI, LCA, CRI, CRA and LIG instruments. The Planalto expects 22 billion reais in extra 2027 revenue, 15 billion of it already built into the budget bill; the new charges start in 2027, 90 days after publication.",
+    "ja": "アルキミン副大統領（大統領代行）は16日、財政パッケージ法案に拒否権なしで署名した。大手テックのブラジル国内売上に5%課す「Cide-Digital」を創設し、銀行のCSLLを20%から25%へ引き上げ、免税だったLCI・LCA等にも5%課税する。大統領府は2027年に220億レアルの増収を見込み、うち150億レアルは予算案に計上済み。課税開始は公布90日後の2027年。"
+   },
+   "sources": [
+    "Reuters (Portuguese) citing Planalto",
+    "CMO revenue-revision reports Dec. 14-16"
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah-bridges-16th-day-dec16",
+   "region": "Middle East",
+   "place": "Beirut, Lebanon",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Hezbollah supporters block Beirut bridges for 16th consecutive day",
+    "ja": "ヒズボラ支持者、16日連続でベイルートの橋を封鎖"
+   },
+   "summary": {
+    "en": "Hezbollah supporters blocked Salim Salam Bridge and Ring Bridge in both directions on the evening of Dec. 16, setting fires, in a 16th consecutive day of protests over referral of the Dahr al-Baydar explosives case to the Judicial Council. PM Nawaf Salam said on Monday about 150 army and security personnel had been injured in the unrest, and Hezbollah has called a large downtown Beirut demonstration for Sunday Dec. 20.",
+    "ja": "ヒズボラ支持者は16日夜、サリム・サラーム橋とリング橋を両方向封鎖し火を放った。ダフル・アルバイダル爆発物事件の司法評議会付託への抗議は16日連続。サラーム首相は月曜、軍・治安要員約150人が負傷したと述べ、ヒズボラは20日曜にベイルート中心部で大規模集会を呼びかけている。"
+   },
+   "sources": [
+    "Shafaq News/An-Nahar",
+    "MTV Lebanon",
+    "Anadolu Arabic"
+   ]
+  },
+  {
+   "id": "turkey-erdogan-s400-indonesia-dec16",
+   "region": "Middle East",
+   "place": "Ankara, Turkey",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Erdogan says Turkey in contact with Indonesia on S-400s, consulting Russia",
+    "ja": "エルドアン大統領、S-400でインドネシアと接触・ロシアと協議"
+   },
+   "summary": {
+    "en": "Returning from the G20 in Miami, President Recep Tayyip Erdogan told reporters on Dec. 16 that contacts with Indonesia on the S-400 systems had taken place and consultations with Russia continue, while political will for Turkey's return to the F-35 programme had strengthened after talks with President Trump. He also warned the EU's 'Made in EU' draft must not exclude Turkey, saying no policy excluding Turkey can succeed in Europe.",
+    "ja": "エルドアン大統領は16日、G20マイアミからの帰路、S-400についてインドネシアと接触しロシアとの協議も続いていると述べ、トランプ大統領との会談でF-35計画復帰への政治的意志が強まったとした。EUの「Made in EU」案についても、トルコを排除する政策は欧州で成功しないと警告した。"
+   },
+   "sources": [
+    "Sozcu",
+    "Halk TV",
+    "CNN Turk"
+   ]
+  },
+  {
+   "id": "india-delhi-voter-roll-deadline-dec16",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India's Supreme Court extends Delhi voter enumeration deadline to Dec. 31",
+    "ja": "インド最高裁、デリー選挙人名簿の申告期限を12月31日まで延長",
+    "hi": "सुप्रीम कोर्ट ने दिल्ली मतदाता गणना की समयसीमा 31 दिसंबर तक बढ़ाई"
+   },
+   "summary": {
+    "en": "The Supreme Court directed the Election Commission on Dec. 16 to accept Delhi Special Intensive Revision enumeration forms until Dec. 31, decide claims by Jan. 15 and publish the final roll by Jan. 31, 2027. Reports cited about 4.75 million names initially left off the draft roll in absent, shifted, dead and duplicate categories.",
+    "ja": "最高裁は16日、デリーの選挙人名簿特別集中改定について申告を12月31日まで受け付け、異議申立てを1月15日までに処理し、最終名簿を2027年1月31日までに公表するよう選挙管理委員会に指示した。草案では不在・転居・死亡・重複などで約475万人が外れていたと報じられた。"
+   },
+   "sources": [
+    "Live Law",
+    "Moneycontrol",
+    "Bar and Bench",
+    "PTI via ThePrint"
+   ]
+  },
+  {
+   "id": "indonesia-aceh-singkil-floods-dec16",
+   "region": "Asia",
+   "place": "Aceh Singkil, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Aceh Singkil floods affected 19,537 people, disaster agency says",
+    "ja": "アチェ・シンキル洪水の被災者19,537人と防災庁"
+   },
+   "summary": {
+    "en": "The national disaster agency BNPB said on Dec. 16 that flooding in Aceh Singkil since Nov. 13 affected 19,537 people in 31 villages and inundated 5,063 houses, with water receding in many areas but 14 road-access points damaged. Separately, parliament's Dec. 17 plenary is scheduled to decide a death-penalty procedures bill with a 10-year probation provision, alongside an Aceh governance revision.",
+    "ja": "国家防災庁は16日、11月13日からのアチェ・シンキル洪水で31村19,537人が被災し5,063棟が浸水、多くの地域で水は引きつつあるが道路14カ所が影響を受けたと発表した。別に国会は17日本会議で、10年の猶予期間を含む死刑執行手続法案とアチェ統治法改正を決定する予定。"
+   },
+   "sources": [
+    "BNPB via MetroTV/IndoWarta",
+    "ANTARA"
+   ]
+  },
   {
    "id": "paraguay-storm-toll-20-dec16",
    "region": "South America",
@@ -4538,12 +4703,14 @@
     "ja": "クロアチア連立政権が崩壊、祖国運動が離脱しプレンコビッチ首相は過半数76議席を下回る"
    },
    "summary": {
-    "en": "The nationalist Homeland Movement (DP) ordered all its officials to leave the government by Friday Dec. 18 after Prime Minister Andrej Plenkovic dismissed Agriculture Minister David Vlajcic for refusing to approve a memorial park for Aleksandra Zec, killed in 1991. DP holds 8 of 151 seats, leaving Plenkovic short of the 76 needed; parliament is in recess until Jan. 15 and the split does not automatically topple the government without a no-confidence vote.",
-    "ja": "民族主義政党「祖国運動（DP）」は、1991年に殺害されたアレクサンドラ・ゼツ氏記念公園の承認を拒んだダビド・ヴライチッチ農相をプレンコビッチ首相が解任したことを受け、党関係者全員に18日金曜までの政府離脱を指示した。DPは151議席中8議席を占め、首相は過半数の76議席を下回る。議会は1月15日まで休会中で、不信任投票なしに政権が自動的に倒れることはない。"
+    "en": "The nationalist Homeland Movement (DP) ordered all its officials to leave the government by Friday Dec. 18 after Prime Minister Andrej Plenkovic dismissed Agriculture Minister David Vlajcic for refusing to approve a memorial park for Aleksandra Zec, killed in 1991. DP holds 8 of 151 seats, leaving Plenkovic short of the 76 needed; parliament is in recess until Jan. 15 and the split does not automatically topple the government without a no-confidence vote. Arriving at the EU summit in Brussels on the evening of Dec. 16, Plenkovic said DP ministers Ante Susnjar and Ivan Sipic cooperate well with him, that he expects them at Thursday's cabinet meeting, and that he still holds a Sabor majority.",
+    "ja": "民族主義政党「祖国運動（DP）」は、1991年に殺害されたアレクサンドラ・ゼツ氏記念公園の承認を拒んだダビド・ヴライチッチ農相をプレンコビッチ首相が解任したことを受け、党関係者全員に18日金曜までの政府離脱を指示した。DPは151議席中8議席を占め、首相は過半数の76議席を下回る。議会は1月15日まで休会中で、不信任投票なしに政権が自動的に倒れることはない。 16日夜ブリュッセルのEU首脳会議到着時、プレンコビッチ首相はDPのシュシュニャル経済相とシピッチ人口相はよく協力しており木曜閣議への出席を期待すると述べ、議会多数派は維持していると主張した。"
    },
    "sources": [
     "Reuters",
-    "Vijesti"
+    "Vijesti",
+    "Al Jazeera Balkans",
+    "Reuters via Vijesti"
    ]
   },
   {
