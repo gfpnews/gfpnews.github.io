@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "indonesia-year-end-stimulus-54-dec16",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia rolls out year-end stimulus to defend 5.4% growth target: Rp600,000 wage subsidies for 12.2 million workers, 30kg rice for about 33.24 million families",
+    "ja": "インドネシア、年末刺激策を展開　5.4%成長目標へ労働者1220万人に賃金補助、約3324万世帯に米30kg"
+   },
+   "sources": [
+    "ANTARA",
+    "Retail News Asia"
+   ]
+  },
+  {
+   "id": "drcongo-ebola-tedros-visit-dec17",
+   "region": "Africa",
+   "place": "Geneva, Switzerland / DR Congo",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "WHO chief to travel to DR Congo Dec. 17, renews call for six-month Ebola truces; no Security Council decision yet",
+    "ja": "WHO事務局長、17日にコンゴ民主共和国へ　エボラ対策で6カ月停戦を再要請、安保理の決定はまだなし"
+   },
+   "sources": [
+    "WHO",
+    "Anadolu Agency"
+   ]
+  },
+  {
    "id": "us-sudan-tps-terminated-dec16",
    "region": "North America",
    "place": "United States",
@@ -391,20 +423,6 @@
    "headline": {
     "en": "PNG and UN launch $33.4m drought response plan, 1.82 million affected (single source)",
     "ja": "PNGと国連、3,340万ドルの干ばつ対応計画、影響182万人（単独報道）"
-   },
-   "sources": [
-    "Business Melanesia"
-   ]
-  },
-  {
-   "id": "fiji-constitution-minerals-landowners-dec16",
-   "region": "Oceania",
-   "place": "Suva, Fiji",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Fiji constitution bill would give landowners ownership of minerals under their land (single source)",
-    "ja": "フィジー憲法案、土地所有者に地下鉱物の所有権（単独報道）"
    },
    "sources": [
     "Business Melanesia"
@@ -4076,9 +4094,215 @@
    ]
   }
  ],
- "edition": "2026-12-17 07:41 JST",
+ "edition": "2026-12-17 08:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "japan-gsdf-private-training-arrests-dec17",
+   "region": "Asia",
+   "place": "Matsumoto, Nagano, Japan",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Five arrested over assault in private GSDF training after officer's death in Nagano",
+    "ja": "陸自「私的訓練」で3尉死亡、指導役OBら5人を傷害容疑で逮捕"
+   },
+   "summary": {
+    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death.",
+    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。"
+   },
+   "sources": [
+    "Kyodo",
+    "Asahi Shimbun",
+    "Nikkei"
+   ]
+  },
+  {
+   "id": "brazil-senate-bigtech-pl-39-34-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Senate passes big-tech economic regulation bill 39-34, sends it to Lula",
+    "ja": "ブラジル上院、ビッグテック経済規制法案を39対34で可決　大統領裁可へ"
+   },
+   "summary": {
+    "en": "The Senate approved Bill 4,675/2025 unchanged on Dec. 16 by 39 votes to 34, after the Chamber passed it 311-160 on Dec. 3. It creates a digital-markets superintendency inside competition authority Cade for groups with annual gross revenue above R$50 billion worldwide or R$5 billion in Brazil; President Lula may sign or veto it in whole or part.",
+    "ja": "上院は16日、法案4,675/2025を修正なしで39対34で可決した（下院は12月3日に311対160で可決）。世界売上500億レアル超またはブラジル国内50億レアル超の企業群を対象に、競争当局Cade内にデジタル市場監督部門を新設する。ルーラ大統領の署名・拒否権判断へ送られる。"
+   },
+   "sources": [
+    "UOL Tilt",
+    "g1/TV Globo"
+   ]
+  },
+  {
+   "id": "canada-csis-iran-toronto-shootings-dec16",
+   "region": "North America",
+   "place": "Ottawa / Toronto, Canada",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Canada spy chief says Toronto synagogue and U.S. consulate shootings bear hallmarks of Iranian tradecraft",
+    "ja": "カナダ情報機関長官、トロントのシナゴーグ・米領事館銃撃に「イランの手口の特徴」"
+   },
+   "summary": {
+    "en": "CSIS director Dan Rogers said Dec. 16 that drive-by shootings this year at Toronto synagogues, Jewish-owned businesses and the U.S. consulate bear hallmarks of Iranian tradecraft and remain under investigation — the first such public link by a Canadian security official. The consulate was hit March 10 and July 27, with no injuries in either overnight shooting.",
+    "ja": "カナダ安全情報局（CSIS）のダン・ロジャーズ長官は16日、今年トロントで起きたシナゴーグ、ユダヤ系店舗、米国領事館への車両からの銃撃について「イランの手口の特徴がある」と述べ、捜査継続中とした。カナダ治安当局者が公にイランと結びつけたのは初めて。領事館は3月10日と7月27日に被弾し、負傷者はなかった。"
+   },
+   "sources": [
+    "Reuters",
+    "Associated Press"
+   ]
+  },
+  {
+   "id": "venezuela-foro-penal-225-released-dec16",
+   "region": "South America",
+   "place": "Venezuela",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Foro Penal verifies 225 political-prisoner releases in Venezuela, says about 94 remain",
+    "ja": "ベネズエラ、政治犯225人の釈放を確認　残り約94人とNGO"
+   },
+   "summary": {
+    "en": "NGO Foro Penal said Dec. 16 it had verified 225 releases since acting president Delcy Rodriguez announced a Dec. 14 pardon for more than 1,000 people, over 300 of them in custody. It estimated about 94 political prisoners remained, plus cases still under evaluation; no official name list was published.",
+    "ja": "NGO「Foro Penal」は16日、デルシー・ロドリゲス大統領代行が14日に発表した1,000人超（うち拘束中300人超）への恩赦以降、225人の釈放を確認したと発表した。残る政治犯は約94人＋評価中の事案と推計。政府の公式名簿は公表されていない。"
+   },
+   "sources": [
+    "EFE via El Comercio",
+    "El Diario"
+   ]
+  },
+  {
+   "id": "japan-eisai-ceo-naito-keisuke-dec16",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Business",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Eisai names Keisuke Naito, 38, as CEO from April 2027, first leadership change in 39 years",
+    "ja": "エーザイ、内藤景介氏（38）が来年4月にCEO就任へ　39年ぶりトップ交代"
+   },
+   "summary": {
+    "en": "Eisai said Dec. 16 that COO Keisuke Naito, 38, will become CEO on April 1, 2027, succeeding his father Haruo Naito, 78, who becomes chairman without representative rights and leaves the board after the June 2027 shareholders' meeting. It is the first change of top leadership since 1988 and makes Keisuke the fourth-generation founding-family head.",
+    "ja": "エーザイは16日、内藤景介COO（38）が2027年4月1日付でCEOに昇格すると発表した。父の内藤晴夫CEO（78）は代表権のない会長に就き、27年6月の株主総会で取締役も退く。1988年以来39年ぶりの交代で、創業家4代目となる。"
+   },
+   "sources": [
+    "Asahi Shimbun",
+    "Reuters",
+    "Kyodo"
+   ]
+  },
+  {
+   "id": "eu-lebanon-support-mission-heads-dec16",
+   "region": "Middle East",
+   "place": "Brussels, Belgium / Lebanon",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU names heads of new Lebanon support mission as UNIFIL mandate nears Dec. 31 expiry; launch still needs separate decision",
+    "ja": "EU、レバノン支援ミッションの文民・軍事両部門長を任命　UNIFIL任期切れ迫るも開始は別決定待ち"
+   },
+   "summary": {
+    "en": "The Council of the EU announced on Dec. 16 that Brig. Gen. David Colussi (Italy) heads the military pillar of the EU Support Mission in Lebanon (EUSM Lebanon) from Dec. 15, joining Robert Boer (Netherlands), appointed in October to head the civilian pillar until Oct. 31, 2027. The mission, established Oct. 12, 2026 to support the Lebanese Army and Internal Security Forces, will be launched only by a separate Council decision once planning and conditions are complete. UNIFIL's mandate expires Dec. 31, 2026.",
+    "ja": "EU理事会は12月16日、レバノン支援ミッション（EUSM Lebanon）の軍事部門長にイタリアのダビド・コルッシ准将が12月15日付で就任したと発表した。文民部門長は10月に任命されたオランダのロベルト・ブール氏で任期は2027年10月31日まで。2026年10月12日設置の同ミッションはレバノン軍と治安部隊の支援が目的で、開始・展開には計画完了後の理事会の別決定が必要。UNIFILの任期は2026年12月31日に切れる。"
+   },
+   "sources": [
+    "Council of the EU",
+    "L'Orient-Le Jour",
+    "Naharnet"
+   ]
+  },
+  {
+   "id": "germany-energy-use-record-low-2026-dec16",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany's 2026 primary energy use falls 3% to 10,403 petajoules, lowest since 1990, preliminary AGEB data show",
+    "ja": "独の2026年一次エネルギー消費、3％減の10,403ペタジュールで1990年以来最低　AGEB速報"
+   },
+   "summary": {
+    "en": "Preliminary calculations by AG Energiebilanzen (AGEB), reported Dec. 16, put Germany's 2026 primary energy consumption at 10,403 petajoules (2,890 TWh), down about 3% year on year and about 30% below 1990 — the lowest since reunification. Oil consumption fell 11% amid higher prices after the Strait of Hormuz closure, energy-related CO2 emissions fell about 3.5% (about 21 million tonnes), and renewables reached a record 22.4% share.",
+    "ja": "エネルギー統計作業部会AGEBの速報値（12月16日報道）によると、ドイツの2026年一次エネルギー消費は10,403ペタジュール（2,890TWh）で前年比約3％減、1990年比約30％減となり、統一以来最低となった。ホルムズ海峡封鎖後の価格高騰で石油消費は11％減、エネルギー関連CO2排出は約3.5％（約2,100万トン）減、再生可能エネルギーの割合は過去最高の22.4％に達した。"
+   },
+   "sources": [
+    "dpa-AFX",
+    "Clean Energy Wire",
+    "ZfK"
+   ]
+  },
+  {
+   "id": "eu-buildings-directive-10-states-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU Commission gives 10 states, including Germany and Italy, two months to transpose buildings energy directive or face court",
+    "ja": "欧州委、独伊含む10カ国に建築物エネルギー指令の国内法化を2カ月以内に要求　不履行なら提訴も"
+   },
+   "summary": {
+    "en": "In its December infringements package on Dec. 16, the European Commission sent reasoned opinions — the second stage of infringement proceedings — to Belgium, Denmark, Germany, Estonia, Greece, Italy, Latvia, Malta, Portugal and Romania for failing to fully transpose Directive (EU) 2024/1275 on the energy performance of buildings, whose notification deadline was May 29, 2026. The 10 states have two months to respond; the Commission may then refer cases to the Court of Justice and seek financial penalties. No fine has been imposed.",
+    "ja": "欧州委員会は12月16日の12月分違反手続きパッケージで、建築物のエネルギー性能指令（EU）2024/1275を完全に国内法化していないとして、ベルギー、デンマーク、ドイツ、エストニア、ギリシャ、イタリア、ラトビア、マルタ、ポルトガル、ルーマニアの10カ国に理由付き意見（手続き第2段階）を送った。通知期限は2026年5月29日だった。各国は2カ月以内に回答する必要があり、欧州委はその後EU司法裁判所への提訴と制裁金請求が可能。罰金はまだ科されていない。"
+   },
+   "sources": [
+    "European Commission",
+    "MLex",
+    "Lusa"
+   ]
+  },
+  {
+   "id": "korea-2027-economic-policy-polarisation-dec16",
+   "region": "Asia",
+   "place": "Seoul / Sejong, South Korea",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea to unveil 2027 economic policy next week focused on narrowing polarisation",
+    "ja": "韓国政府、来週「2027年経済政策方向」を公表へ　両極化是正に重点"
+   },
+   "summary": {
+    "en": "The finance ministry said Dec. 16 it will release its 2027 economic policy direction as early as next week, centred on spreading growth gains more evenly, after growth near 4% this year on the semiconductor boom, annual exports topping $1 trillion for the first time last month, and per-capita income set to pass $40,000. October retail sales fell 4.2% month on month, the largest drop since July 2020.",
+    "ja": "韓国財政経済部は16日、成長の恩恵を広く行き渡らせる両極化是正を柱とする「2027年経済政策方向」を早ければ来週発表するとした。今年の成長率は半導体好況で4%に迫り、年間輸出は先月初めて1兆ドルを超えた一方、10月の小売販売は前月比4.2%減と2020年7月以来の大幅減だった。"
+   },
+   "sources": [
+    "Yonhap",
+    "Aju Business Daily"
+   ]
+  },
+  {
+   "id": "fiji-sodelpa-backs-constitution-bill-dec16",
+   "region": "Oceania",
+   "place": "Suva, Fiji",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fiji's SODELPA backs constitution bill after immunity dropped and landowners gain mineral rights",
+    "ja": "フィジーSODELPA、憲法改正案支持に転換　免責条項削除・土地所有者の鉱物権で"
+   },
+   "summary": {
+    "en": "SODELPA leader Aseri Radrodro confirmed the party will support Constitution Amendment Bill 32 at third reading after revisions addressing its eight concerns, including Clause 47 giving customary, state and freehold landowners ownership of and benefit from minerals on their land with prior consent, and removal of immunity provisions (Chapter 14 renamed 'No Immunity'). Passage needs a supermajority of MPs, then a national referendum; the NFP remains opposed. Parliament is due to dissolve Dec. 24.",
+    "ja": "SODELPAのアセリ・ラドロドロ党首は、8項目の懸念に対応した修正を受け、憲法改正案（法案32号）の第3読会を支持すると表明した。土地所有者が自らの土地の鉱物から利益を得る第47条や、免責条項の削除（第14章「免責なし」）が含まれる。可決には議員の特別多数が必要で、その後国民投票へ進む。NFPは反対を維持し、議会は12月24日に解散予定。"
+   },
+   "sources": [
+    "Fiji Times",
+    "Fiji Sun",
+    "FBC News"
+   ]
+  },
   {
    "id": "eu-ecb-president-cos-appointed-dec16",
    "region": "Europe",
