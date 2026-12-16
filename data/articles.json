@@ -1,6 +1,64 @@
 {
  "briefs": [
   {
+   "id": "bolivia-chile-electricity-roadmap-dec16",
+   "region": "Americas",
+   "place": "Santa Cruz, Bolivia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolivia and Chile sign 2026-2028 electricity interconnection roadmap (single source)",
+    "ja": "ボリビアとチリ、2026〜2028年の電力連系ロードマップに署名（単独報道）"
+   },
+   "sources": [
+    "Vision 360 via Minuto Latino"
+   ]
+  },
+  {
+   "id": "gold-dollar-brent-evening-dec16",
+   "region": "Global",
+   "place": "Markets",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gold falls 2.2% to about $3,624 as dollar index hits 106.59, highest since March 2025; Brent extends to $86.10 (17:45 UTC snapshot, not a close)",
+    "ja": "金2.2%安の約3,624ドル、ドル指数106.59で2025年3月以来の高水準　ブレントは86.10ドルへ続伸（17:45 UTC時点、終値ではない）"
+   },
+   "sources": [
+    "World Macro News citing Trading Economics/Reuters/EIA",
+    "KenMacro"
+   ]
+  },
+  {
+   "id": "us-stocks-late-session-dec16",
+   "region": "Americas",
+   "place": "New York, United States",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "US stocks edge higher in choppy late session Dec. 16: Dow +1.08 to 47,711.99, S&P 500 +0.18%, Nasdaq +0.07% (17:46 UTC, not a close)",
+    "ja": "16日終盤の米国株は小幅高、ダウ+1.08の47,711.99、S&P500+0.18%、ナスダック+0.07%（17:46 UTC、終値ではない）"
+   },
+   "sources": [
+    "Reuters via LSE"
+   ]
+  },
+  {
+   "id": "india-chinakuri-rescue-58-teams-dec16",
+   "region": "Asia",
+   "place": "Asansol, West Bengal, India",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Chinakuri mine rescue: 58 teams have entered, 4 inside and 4 on surface by Dec. 16 evening IST; death toll at 18",
+    "ja": "Chinakuri炭鉱救助、16日夜までに58チームが入坑（坑内4・地上4）、死者18人"
+   },
+   "sources": [
+    "TV9 Hindi",
+    "Aaj Tak"
+   ]
+  },
+  {
    "id": "us-markets-midday-dec16",
    "region": "Americas",
    "place": "New York, United States",
@@ -3898,9 +3956,73 @@
    ]
   }
  ],
- "edition": "2026-12-17 03:11 JST",
+ "edition": "2026-12-17 03:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "israeli-shell-un-peacekeepers-syria-dec16",
+   "region": "Middle East",
+   "place": "Southern Syria",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Israeli shell kills 4 Nepalese UN peacekeepers in southern Syria; wounded count still divergent at 6-12",
+    "ja": "イスラエル軍砲弾でネパール人国連平和維持要員4人死亡　負傷者数は6〜12人と報道に幅"
+   },
+   "summary": {
+    "en": "The death toll from the Dec. 16 Israeli artillery shell that struck UNDOF Post 12 near Mount Hermon rose to four Nepalese peacekeepers in evening updates: two died at the scene, a third on the way to hospital and a fourth was confirmed dead later, the Jerusalem Post and CNN reported, superseding UN Secretary-General Antonio Guterres' earlier confirmation of two dead and 12 wounded. Wounded figures diverge by source (Times of Israel 6, Ynet about 8, Guterres 12). Israel said the shell inadvertently struck the facility during operations in southern Syria's security zone; a preliminary probe found a reserve artillery shell veered about 1.3 km off target, and Prime Minister Gadi Eisenkot ordered a thorough investigation. Nepal's foreign minister called the attack unacceptable.",
+    "ja": "12月16日にヘルモン山付近のUNDOF第12拠点に命中したイスラエル軍砲弾による死者は、夜の続報でネパール人平和維持要員4人に増えた。2人が現場で、3人目が搬送中に死亡し、4人目の死亡が後に確認されたとエルサレム・ポストとCNNが報じ、グテーレス国連事務総長が当初確認した死者2人・負傷者12人を置き換えた。負傷者数は報道により6人（タイムズ・オブ・イスラエル）、約8人（Ynet）、12人（グテーレス氏）と幅がある。イスラエル側は南部シリア安全地帯での作戦中に誤って命中したとし、予備調査では予備役砲兵の砲弾が目標から約1.3キロそれたと判明。アイゼンコット首相は徹底調査を命じ、ネパール外相は「容認できない」と述べた。"
+   },
+   "sources": [
+    "CNN",
+    "Jerusalem Post",
+    "Times of Israel",
+    "Haaretz",
+    "Ynet",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "chile-central-bank-2026-contraction-dec16",
+   "region": "Americas",
+   "place": "Santiago, Chile",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Chile central bank cuts 2026 forecast to 0.5% contraction after surprise rate hike to 4.75%; peso jumps 1%",
+    "ja": "チリ中銀、2026年成長率予想を0.5%減へ下方修正　予想外の利上げで政策金利4.75%、ペソ1%上昇"
+   },
+   "summary": {
+    "en": "In its December Monetary Policy Report the Banco Central de Chile cut its 2026 growth forecast to a 0.5% contraction, from a prior range of +0.25% to +0.75%, and raised average 2026 inflation to 3.9% from 3.7%, Reuters reported Dec. 16. It followed Tuesday's surprise non-unanimous 25-basis-point hike to 4.75%, after holding at 4.5% since December; the peso rose about 1% to 1,006 per dollar while the IPSA fell 0.41% to 10,706.52.",
+    "ja": "チリ中央銀行は12月の金融政策報告で、2026年の成長率予想を従来の+0.25〜+0.75%から0.5%減へ引き下げ、2026年の平均インフレ率予想を3.7%から3.9%へ上げたとロイターが16日に報じた。前日には全会一致でない形で予想外の0.25ポイント利上げを行い政策金利を4.75%とした（12月から4.5%で据え置き）。ペソは約1%上昇し1ドル=1,006ペソ、IPSA指数は0.41%安の10,706.52。"
+   },
+   "sources": [
+    "Reuters via La Nacion",
+    "Minuto Latino citing Reuters"
+   ]
+  },
+  {
+   "id": "colombia-inza-drone-attack-75-injured-dec16",
+   "region": "Americas",
+   "place": "Inza, Cauca, Colombia",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia offers 50 million peso reward after drone-explosive attack in Inza injures 75, ten critically",
+    "ja": "コロンビア・インサのドローン爆発物攻撃で75人負傷、うち10人重体　5,000万ペソの懸賞金"
+   },
+   "summary": {
+    "en": "Cauca authorities offered up to 50 million pesos for information on the explosive attack during the closing concert of the Inza fair in the main square, which left 75 people injured, ten critically, Caracol Radio reported Dec. 16. The attack is attributed to the Dagoberto Ramos structure of FARC dissidents, allegedly targeting the police station with a drone-dropped explosive; Governor Octavio Guzman requested at least 6,000 additional security personnel and anti-drone equipment, and local mass events were suspended for the week.",
+    "ja": "カウカ県当局は、インサの祭り閉会コンサート会場（中央広場）で起きた爆発物攻撃について最大5,000万ペソの懸賞金を提示した。カラコル・ラジオによると75人が負傷し、うち10人が重体。攻撃はFARC離反派ダゴベルト・ラモス組織によるもので、警察署を狙いドローンから爆発物を投下したとされる。オクタビオ・グスマン知事は治安要員6,000人以上の増派と対ドローン装備を求め、地元の大規模行事は今週中止された。"
+   },
+   "sources": [
+    "Caracol Radio",
+    "Cauca Hoy via Minuto Latino"
+   ]
+  },
   {
    "id": "croatia-coalition-breakup-dec16",
    "region": "Europe",
@@ -4122,12 +4244,13 @@
     "ja": "ブラジル国会、17日正午に2027年予算指針法と予算法の採決へ"
    },
    "summary": {
-    "en": "Brazil's Congress will meet Thursday Dec. 17 from noon to vote the 2027 budget guidelines law (LDO) and the 2027 annual budget law (LOA), Agencia Camara reported Dec. 16, with presidential vetoes also possibly on the agenda. The LDO, already approved by the joint budget committee (CMO), sets a primary-surplus target of 73.22 billion reais, 0.5% of GDP, with a tolerance band of 36.61 billion reais either way. The budget law itself still depends on the CMO approving the rapporteur's final report on Dec. 16; the preliminary report projected a minimum wage of 1,741 reais and up to 57.5 billion reais in parliamentary amendments.",
-    "ja": "ブラジル国会は17日木曜正午から本会議を開き、2027年予算指針法（LDO）と2027年予算法（LOA）を採決する見通しとなったとカマラ通信が16日に報じた。大統領拒否権案件も議題に入る可能性がある。予算合同委員会（CMO）が承認済みのLDOは、基礎的財政黒字目標をGDP比0.5%に当たる732億2,000万レアル、許容幅を366億1,000万レアルと定める。予算法自体は16日のCMOでの最終報告承認が前提で、予備報告では最低賃金1,741レアル、議員修正枠最大575億レアルが見込まれていた。"
+    "en": "Brazil's Congress will meet Thursday Dec. 17 from noon to vote the 2027 budget guidelines law (LDO) and the 2027 annual budget law (LOA), Agencia Camara reported Dec. 16, with presidential vetoes also possibly on the agenda. The LDO, already approved by the joint budget committee (CMO), sets a primary-surplus target of 73.22 billion reais, 0.5% of GDP, with a tolerance band of 36.61 billion reais either way. The budget law itself still depends on the CMO approving the rapporteur's final report on Dec. 16; the preliminary report projected a minimum wage of 1,741 reais and up to 57.5 billion reais in parliamentary amendments. The joint budget committee (CMO) cancelled its Dec. 15-16 meetings and moved its vote on rapporteur Eduardo Braga's final budget report to Dec. 17 at 10:00, immediately before the noon joint session, so no Dec. 16 CMO result exists.",
+    "ja": "ブラジル国会は17日木曜正午から本会議を開き、2027年予算指針法（LDO）と2027年予算法（LOA）を採決する見通しとなったとカマラ通信が16日に報じた。大統領拒否権案件も議題に入る可能性がある。予算合同委員会（CMO）が承認済みのLDOは、基礎的財政黒字目標をGDP比0.5%に当たる732億2,000万レアル、許容幅を366億1,000万レアルと定める。予算法自体は16日のCMOでの最終報告承認が前提で、予備報告では最低賃金1,741レアル、議員修正枠最大575億レアルが見込まれていた。 予算合同委員会（CMO）は15〜16日の会合を中止し、エドゥアルド・ブラガ報告者の最終報告への採決を17日10時、正午の合同本会議直前に移したため、16日のCMO結果は存在しない。"
    },
    "sources": [
     "Agencia Camara",
-    "UOL Economia"
+    "UOL Economia",
+    "Times Brasil | CNBC"
    ]
   },
   {
@@ -4312,8 +4435,8 @@
     "es": "Siria exige la retirada israelí tras el bombardeo a la UNDOF"
    },
    "summary": {
-    "en": "Syria's foreign ministry condemned the Dec. 16 Israeli shell strike on a UN UNDOF position that killed 2 Nepalese peacekeepers and wounded 12, said failure to return to the 1974 Disengagement Agreement undermines regional stability, and called for urgent international action, a halt to Israeli attacks and withdrawal from Syrian territory entered. The strike came on the eve of a scheduled UN Security Council vote to renew UNDOF for six more months.",
-    "ja": "シリア外務省は12月16日、ネパール人平和維持要員2人が死亡、12人が負傷した国連UNDOF拠点へのイスラエル軍砲撃を非難し、1974年の兵力引き離し協定への復帰がなければ地域の安定が損なわれるとして、緊急の国際行動、イスラエルの攻撃停止、シリア領内からの撤退を求めた。砲撃はUNDOFの6カ月延長を巡る国連安保理投票の前日に起きた。"
+    "en": "Syria's foreign ministry condemned the Dec. 16 Israeli shell strike on a UN UNDOF position that killed Nepalese peacekeepers (toll later rose to four; wounded reported at 6-12), said failure to return to the 1974 Disengagement Agreement undermines regional stability, and called for urgent international action, a halt to Israeli attacks and withdrawal from Syrian territory entered. The strike came on the eve of a scheduled UN Security Council vote to renew UNDOF for six more months.",
+    "ja": "シリア外務省は12月16日、ネパール人平和維持要員が死亡した（死者は後に4人に増加、負傷者は6〜12人と報道）国連UNDOF拠点へのイスラエル軍砲撃を非難し、1974年の兵力引き離し協定への復帰がなければ地域の安定が損なわれるとして、緊急の国際行動、イスラエルの攻撃停止、シリア領内からの撤退を求めた。砲撃はUNDOFの6カ月延長を巡る国連安保理投票の前日に起きた。"
    },
    "sources": [
     "Times of Israel",
@@ -4548,29 +4671,6 @@
     "Korea Herald",
     "Kyunghyang Shinmun",
     "Anadolu"
-   ]
-  },
-  {
-   "id": "israeli-shell-un-peacekeepers-syria-dec16",
-   "region": "Middle East",
-   "place": "Southern Syria",
-   "field": "Conflict",
-   "date": "2026-12-16",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "UN chief confirms 2 Nepalese peacekeepers killed, 12 wounded by Israeli shell in Golan",
-    "ja": "国連事務総長、ゴランでネパール人平和維持要員2人死亡・12人負傷を確認"
-   },
-   "summary": {
-    "en": "UN Secretary-General Antonio Guterres confirmed 2 Nepalese UNDOF peacekeepers were killed and 12 wounded when an Israeli artillery shell struck a UN position in the Golan on Dec. 16, superseding earlier Israeli-media reports of about 15 injured. The IDF said the shell inadvertently struck the facility during operations in southern Syria's security zone, expressed regret, and Chief of Staff Eyal Zamir ordered an immediate investigation.",
-    "ja": "グテーレス国連事務総長は12月16日、ゴランの国連拠点にイスラエル軍の砲弾が命中し、ネパール人UNDOF要員2人が死亡、12人が負傷したことを確認した。負傷約15人という当初のイスラエルメディア報道を置き換える。イスラエル軍は南部シリアの安全地帯での作戦中に誤って命中したと遺憾の意を示し、ザミール参謀総長が即時調査を命じた。"
-   },
-   "sources": [
-    "Reuters",
-    "CNN",
-    "Ynet",
-    "Al Jazeera",
-    "Times of Israel"
    ]
   },
   {
