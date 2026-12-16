@@ -1,6 +1,137 @@
 {
  "briefs": [
   {
+   "id": "japan-akashi-arcade-collapse",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Sidewalk arcade roof collapses in Akashi around 2 p.m.; three women in their 70s-90s hospitalised, all conscious, none life-threatening",
+    "ja": "明石市で歩道アーケードが崩落、70〜90代女性3人搬送　全員意識あり命に別条なし"
+   },
+   "sources": [
+    "NHK",
+    "FNN / Kansai TV",
+    "Kobe Shimbun"
+   ]
+  },
+  {
+   "id": "india-jk-lg-nominations-5",
+   "region": "Asia",
+   "place": "India",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Jammu and Kashmir Lt Governor nominates five members to assembly, raising strength 90 to 95; ruling NC and allies call it unconstitutional (single source so far)",
+    "ja": "ジャム・カシミール副知事が議会に5人を指名し定数90→95に　与党NCなどは違憲と批判（現時点では単一ソース）"
+   },
+   "sources": [
+    "News18"
+   ]
+  },
+  {
+   "id": "india-antidumping-china-copper-cables",
+   "region": "Asia",
+   "place": "India",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India imposes $86/km anti-dumping duty on Chinese copper data cables for five years, four Chinese makers exempted",
+    "ja": "インド、中国製銅データケーブルに1km当たり86ドルの反ダンピング関税を5年間賦課　中国企業4社は免除"
+   },
+   "sources": [
+    "Business Standard"
+   ]
+  },
+  {
+   "id": "korea-seodaemun-fire",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seoul Seodaemun-gu house fire at 3:29 a.m.; nine rescued, six hospitalised, two women in their 20s regained pulse after CPR",
+    "ja": "ソウル西大門区の住宅火災で9人救助、6人搬送　20代女性2人が心肺停止から脈拍回復"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "uk-arculus-brasspipe-war-plans",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UK defence chief unveils Arculus and Brasspipe plans for possible Russian attack, reviving Cold War 'warbook'; JIC sees Russia probably intensifying sub-threshold activity in 2027",
+    "ja": "英国防参謀総長、ロシア攻撃想定の「Arculus」「Brasspipe」計画を公表　冷戦期の戦争計画を復活、2027年の妨害活動激化を予測"
+   },
+   "sources": [
+    "Guardian via NV.ua",
+    "Guardian via UATV"
+   ]
+  },
+  {
+   "id": "asia-stocks-rebound-dec16",
+   "region": "Asia",
+   "place": "Asia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Asian stocks pare losses after 8-month low as tech rebounds; MSCI Asia Pacific reversed most of near-2% slide, US futures rose",
+    "ja": "アジア株、8か月ぶり安値から下げ縮小　テック反発で米先物も上昇"
+   },
+   "sources": [
+    "Bloomberg via Swissinfo"
+   ]
+  },
+  {
+   "id": "us-trump-arch-appeal-dec15",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump administration asks DC Circuit to lift injunctions blocking 250-foot (76m) memorial arch, citing national security (single source so far)",
+    "ja": "トランプ政権、高さ76mの記念アーチ差し止め解除を控訴裁に請求　国家安全保障を主張（現時点では単一ソース）"
+   },
+   "sources": [
+    "The Hindu"
+   ]
+  },
+  {
+   "id": "us-venezuela-tps-stay-dec15",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Venezuelan TPS does not revive: Justice Kagan's Dec. 11 administrative stay keeps termination in place for roughly 600,000 holders; challengers' response due Dec. 18",
+    "ja": "ベネズエラ人TPSは復活せず　最高裁の行政的停止で約60万人の保護終了が維持、反論期限は18日"
+   },
+   "sources": [
+    "SCOTUS docket summaries"
+   ]
+  },
+  {
+   "id": "mexico-cutzamala-97-dec15",
+   "region": "Americas",
+   "place": "Mexico",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cutzamala water system at 97% (759.34m cubic metres, Dec. 14 cut), highest for the date in 8 years, supplying 15.25 cubic metres/sec to about 5 million people",
+    "ja": "メキシコのクツァマラ水系、貯水率97％でこの時期として8年ぶり高水準　約500万人に供給"
+   },
+   "sources": [
+    "OCAVM / Conagua via Sanfe Radio",
+    "La Narrativa"
+   ]
+  },
+  {
    "id": "vietnam-namdinh-hoalu-road",
    "region": "Asia",
    "place": "Vietnam",
@@ -2551,9 +2682,153 @@
    ]
   }
  ],
- "edition": "2026-12-16 16:11 JST",
+ "edition": "2026-12-16 16:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "indonesia-bi-rate-hike-625",
+   "region": "Asia",
+   "place": "Indonesia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia central bank raises BI-Rate 25bp to 6.25% for second straight month to defend rupiah",
+    "ja": "インドネシア中銀、ルピア防衛で政策金利を0.25ポイント引き上げ6.25％に　2か月連続"
+   },
+   "summary": {
+    "en": "Bank Indonesia's board meeting of Dec. 15-16 raised the BI-Rate by 25 basis points to 6.25%, with the deposit facility at 5.50% and lending facility at 7.00%, against a consensus expectation of a hold at 6.00%. Governor Destry Damayanti said the move strengthens rupiah stabilisation amid global uncertainty and pre-emptively guards 2027 inflation within the 2.5±1% target; Reuters put the 10-year bond yield at 8.134%, a six-year high, and Nikkei Asia called it the fifth hike this year as the rupiah hit a record low.",
+    "ja": "インドネシア中央銀行は12月15〜16日の理事会で政策金利（BIレート）を0.25ポイント引き上げ6.25％とし、預金ファシリティを5.50％、貸出ファシリティを7.00％とした。市場予想は6.00％据え置きだった。デストリー総裁はルピア安定化と、2027年のインフレ率を目標2.5±1％に収める予防措置と説明。ロイターによると10年債利回りは8.134％と6年ぶり高水準で、日経アジアは今年5回目の利上げと報じた。"
+   },
+   "sources": [
+    "Bank Indonesia official release No.28/271/DKom",
+    "Reuters",
+    "Nikkei Asia"
+   ]
+  },
+  {
+   "id": "iraq-basra-pure-point-drone",
+   "region": "Middle East",
+   "place": "Iraq",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Drone hits tanker Pure Point loading at Basra oil port; crew safe, second drone falls in sea",
+    "ja": "イラク・バスラ石油港でタンカー「Pure Point」にドローン攻撃　乗組員は無事、2機目は海に落下"
+   },
+   "summary": {
+    "en": "A drone struck the tanker Pure Point while it was loading fuel near Iraq's Basra oil port on Dec. 15 at about 16:35 local time, causing minor damage to its bow; all crew were safe and a second drone fell into the sea nearby. Iraq's Oil Ministry confirmed the attack, but no one had claimed it and the launcher was not identified; one ministry account said ammunition landed near the chartered tanker with no significant damage, so the damage extent differs between officials.",
+    "ja": "12月15日16時35分ごろ、イラク・バスラ石油港付近で燃料を積載中のタンカー「Pure Point」がドローン攻撃を受け、船首に軽微な損傷を受けた。乗組員は全員無事で、2機目のドローンは近くの海に落下した。イラク石油省は攻撃を確認したが、犯行声明や発射主体は不明で、損傷の程度については当局間で説明が異なる。"
+   },
+   "sources": [
+    "Reuters",
+    "Arab News",
+    "Anadolu via Iraqi Security Media Cell"
+   ]
+  },
+  {
+   "id": "india-chhattisgarh-assembly-stormed",
+   "region": "Asia",
+   "place": "India",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Tribal protesters storm Chhattisgarh assembly, occupy it two hours; session adjourned early, three top officials removed",
+    "ja": "インド中部チャッティースガル州議会に先住民デモ隊が乱入し約2時間占拠　会期前倒し終了、幹部3人更迭"
+   },
+   "summary": {
+    "en": "Sarva Adivasi Samaj protesters breached barricades on Dec. 15, entered the assembly building, reached the Speaker's podium and vandalised parts including the chief minister's chamber, pressing a 15-point charter centred on restoring Scheduled Tribe reservation from 20% to 32%, PESA Act implementation and land and forest rights. Chief Minister Vishnu Deo Sai, the Speaker and MLAs were evacuated beforehand; protesters left around 6 p.m. after about two hours. The winter session was adjourned sine die two days before its Dec. 17 scheduled end, the Raipur collector, intelligence chief and Raipur Rural SP were removed, and a 15-member committee was set up to examine the demands.",
+    "ja": "先住民団体サルヴァ・アディヴァシ・サマージのデモ隊が15日、バリケードを突破して州議会庁舎に乱入し、議長席に到達、州首相執務室など一部を損壊した。要求は15項目で、指定部族枠の20％から32％への回復、PESA法の実施、土地・森林の権利保護が柱。州首相や議長、議員は事前に避難し、デモ隊は約2時間後の午後6時ごろ退去。冬季会期は17日終了予定を2日前倒しして閉会し、ライプル県長官、情報部門責任者、ライプル農村部警察署長の3人が更迭され、要求を検討する15人委員会が設置された。"
+   },
+   "sources": [
+    "The Hindu",
+    "Business Standard",
+    "Outlook India"
+   ]
+  },
+  {
+   "id": "spain-madrid-seville-rail-reopen-dec17",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Transport",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Spain to reopen Madrid-Seville high-speed line Dec. 17 at 60% service, 50 days after Urda crash killed 69",
+    "ja": "スペイン、マドリード―セビリア高速鉄道を17日に再開　死者69人のウルダ事故から50日、運行は当面60％"
+   },
+   "summary": {
+    "en": "Rail infrastructure manager Adif announced on Dec. 15 that commercial service on the Madrid-Seville high-speed line, also covering Madrid-Malaga, will resume on Thursday Dec. 17, 50 days after the Oct. 28 Urda (Toledo) collision between a Renfe AVE and a stopped Iryo train killed 69 people. Services will start at about 60% of normal and rise to 100% over roughly two months, after what Adif called an extraordinary inspection campaign and a full review of the LZB signalling system, with a new fallback procedure in force since Dec. 9.",
+    "ja": "鉄道インフラ管理者Adifは12月15日、マドリード―セビリア高速線（マドリード―マラガ間を含む）の営業運転を17日に再開すると発表した。10月28日にウルダ（トレド）でRenfeのAVEと停車中のIryo列車が衝突し69人が死亡してから50日後の再開となる。運行は通常の約60％で開始し、約2か月で100％へ引き上げる。Adifは大規模点検とLZB信号システムの全面見直しを終えたとし、12月9日から新たな代替手順も導入している。"
+   },
+   "sources": [
+    "El Pais",
+    "Reuters Spanish",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "france-under15-social-media-ec-clearance",
+   "region": "Europe",
+   "place": "France",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU Commission clears France to proceed with under-15 social-media restrictions; Assembly debate set for Jan. 18-19",
+    "ja": "欧州委、フランスの15歳未満SNS制限法案の手続きを容認　国民議会審議は1月18〜19日"
+   },
+   "summary": {
+    "en": "The European Commission said on Dec. 14 that France need not postpone its revised bill restricting social-media access for under-15s, because Paris notified the draft on Sept. 14, before Brussels froze new national minors' social-media bans for at least a year in October; spokesperson Thomas Regnier said no postponement is required, a procedural clearance, not approval of content. The revised text targets risky design features such as infinite scrolling, autoplay and geolocation, would bar under-13s from such services and allow 13-14-year-olds only restricted accounts with parental consent, after the Constitutional Council struck down the earlier blanket ban on Aug. 14. The government plans National Assembly debate on Jan. 18-19; the bill is not yet law.",
+    "ja": "欧州委員会は12月14日、フランスの15歳未満SNS制限法案について延期は不要との見解を示した。パリが9月14日に草案を通知しており、10月に始まった各国の未成年SNS禁止法案の少なくとも1年間の凍結の対象外となるためで、内容の承認ではない。修正案は無限スクロールや自動再生、位置情報などの設計機能を対象とし、13歳未満の利用を禁じ、13〜14歳は保護者の同意がある場合に制限付きアカウントのみ認める。旧案は8月14日に憲法院が違憲とした。国民議会での審議は1月18〜19日の予定で、まだ法律ではない。"
+   },
+   "sources": [
+    "HuffPost FR / AFP",
+    "The Media Leader FR via AFP"
+   ]
+  },
+  {
+   "id": "brazil-ibovespa-dec15-low",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Markets",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ibovespa falls 0.66% for fourth day to 162,466, lowest close since January, after hawkish Copom minutes",
+    "ja": "ブラジル株4日続落、0.66％安の16万2466　1月以来の安値、コポム議事録が重し"
+   },
+   "summary": {
+    "en": "Brazil's Ibovespa closed Dec. 15 down 0.66% at 162,465.66 points, its fourth straight fall and lowest close since January, after an intraday high of 164,703.35. Copom minutes reinforced restrictive policy with the Selic held at 13.75%; the spot dollar ended near flat at R$5.773 after touching R$5.811.",
+    "ja": "ブラジルのイボベスパ指数は12月15日、0.66％安の162,465.66ポイントで4日続落し、1月以来の安値で引けた。高値は164,703.35。セリック金利13.75％据え置きを決めたコポム議事録が引き締め長期化を示唆し、ドルは一時5.811レアルまで買われた後、ほぼ横ばいの5.773レアル。"
+   },
+   "sources": [
+    "B3 / Bora Investir",
+    "Agencia Brasil",
+    "Pense Mercado"
+   ]
+  },
+  {
+   "id": "us-raskin-trump-probes-2027",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Incoming House Judiciary chair Raskin vows 2027 probes into Trump pardons and alleged pay-to-play",
+    "ja": "米下院司法委員長就任予定のラスキン氏、2027年にトランプ氏の恩赦・癒着疑惑を調査へ"
+   },
+   "summary": {
+    "en": "Rep. Jamie Raskin, set to chair the House Judiciary Committee from Jan. 3, 2027, said on Dec. 15 that Democrats will focus early-2027 investigations on alleged abuse of pardon power, pay-to-play deals and self-enrichment, using subpoenas, ethics legislation and lawsuits. He also cited discussion of rethinking the pardon power itself; the administration denies the antitrust pay-to-play charge. Single-wire report so far.",
+    "ja": "2027年1月3日に下院司法委員長に就く予定のジェイミー・ラスキン議員は12月15日、恩赦権の乱用、癒着取引、私的利益の疑惑を2027年初めの調査の焦点とし、召喚状・倫理法制・訴訟で臨むと述べた。恩赦権自体の見直し論にも言及。政権は反トラスト部門の癒着疑惑を否定している。現時点では単一通信社の報道。"
+   },
+   "sources": [
+    "Reuters via Straits Times"
+   ]
+  },
   {
    "id": "uk-cpi-november-36",
    "region": "Europe",
@@ -5744,12 +6019,13 @@
     "ja": "ウールワースへのサイバー攻撃で顧客記録約1,400万件が流出　オンライン販売は停止続き、損失1億8,000万豪ドル"
    },
    "summary": {
-    "en": "Attacks on Dec 4 and 8 forced online shopping offline with no resumption timeline. Supplier Inghams withdrew its FY2027 outlook on Dec 15, citing a hit of up to AU$20 million. Woolworths New Zealand online is also down, with no NZ data exposed.",
-    "ja": "12月4日と8日の攻撃でオンライン販売が止まり、再開時期は示されていない。納入業者のインガムズは12月15日に2027年度見通しを撤回し、最大2,000万豪ドルの影響を示した。ニュージーランドのオンライン販売も停止中だが、同国のデータ流出はない。"
+    "en": "Attacks on Dec 4 and 8 forced online shopping offline with no resumption timeline. Supplier Inghams withdrew its FY2027 outlook on Dec 15, citing a hit of up to AU$20 million. Woolworths New Zealand online is also down, with no NZ data exposed. Woolworths said on Dec. 16 that online services will not be restored until the new year, with DoorDash delivery offered in Australia and parts of New Zealand.",
+    "ja": "12月4日と8日の攻撃でオンライン販売が止まり、再開時期は示されていない。納入業者のインガムズは12月15日に2027年度見通しを撤回し、最大2,000万豪ドルの影響を示した。ニュージーランドのオンライン販売も停止中だが、同国のデータ流出はない。 ウールワースは12月16日、オンラインサービスの再開は年明け以降になると発表し、豪州とNZ一部でDoorDash配送を提供している。"
    },
    "sources": [
     "AP via WAMC",
-    "Reuters"
+    "Reuters",
+    "1News NZ"
    ]
   },
   {
@@ -6654,12 +6930,13 @@
     "ja": "エヌビディア、中国向け輸出規制適合AIチップの出荷を停止か"
    },
    "summary": {
-    "en": "Nvidia has halted shipments to China of AI chips designed to comply with US export rules (L20, RTX Pro 5000/6000D), and a December RTX Pro 5500 launch was cancelled, Reuters and CNA reported citing anonymous sources. ByteDance, Alibaba and Tencent had ordered more than 3 million 5500 cards worth over $35 billion. Nvidia's China/Hong Kong revenue was $11.05 billion in the quarter ended Oct 25. The reason and duration were not stated.",
-    "ja": "エヌビディアが米輸出規制に適合するよう設計したAIチップ（L20、RTX Pro 5000/6000D）の中国向け出荷を停止し、12月予定のRTX Pro 5500も中止されたと、匿名筋を引いてロイターとCNAが報じた。バイトダンス、アリババ、テンセントは5500を300万枚超、350億ドル超分発注していた。エヌビディアの中国・香港売上は10月25日までの四半期で110.5億ドル。理由と期間は示されていない。"
+    "en": "Nvidia has halted shipments to China of AI chips designed to comply with US export rules (L20, RTX Pro 5000/6000D), and a December RTX Pro 5500 launch was cancelled, Reuters and CNA reported citing anonymous sources. ByteDance, Alibaba and Tencent had ordered more than 3 million 5500 cards worth over $35 billion. Nvidia's China/Hong Kong revenue was $11.05 billion in the quarter ended Oct 25. The reason and duration were not stated. Nvidia fell 3.56% on Dec. 15 to close at $119.22, about half its Oct. 6 record and its lowest of the year, with market value reported at $2.8612 trillion, down from over $5 trillion in October; four senators demanded revocation of China and Southeast Asia licences, and Commerce Secretary Lutnick testifies Dec. 17.",
+    "ja": "エヌビディアが米輸出規制に適合するよう設計したAIチップ（L20、RTX Pro 5000/6000D）の中国向け出荷を停止し、12月予定のRTX Pro 5500も中止されたと、匿名筋を引いてロイターとCNAが報じた。バイトダンス、アリババ、テンセントは5500を300万枚超、350億ドル超分発注していた。エヌビディアの中国・香港売上は10月25日までの四半期で110.5億ドル。理由と期間は示されていない。 エヌビディアは12月15日に3.56％安の119.22ドルで引け、10月6日の最高値の約半値で年初来安値。時価総額は10月の5兆ドル超から2.8612兆ドルへ縮小と報じられた。上院議員4人は中国・東南アジア向け許可取消しを求め、ラトニック商務長官は17日に証言する。"
    },
    "sources": [
     "Reuters",
-    "CNA"
+    "CNA",
+    "Seoul Economic Daily English"
    ]
   },
   {
