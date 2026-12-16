@@ -1,6 +1,84 @@
 {
  "briefs": [
   {
+   "id": "brazil-budget-vote-postponed",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Congress again postpones 2027 budget vote, to Thursday Dec. 17",
+    "ja": "ブラジル議会、2027年予算採決を再延期し木曜へ"
+   },
+   "sources": [
+    "Agência Senado via Jornal 25 News",
+    "Estadão Conteúdo"
+   ]
+  },
+  {
+   "id": "argentina-chile-malvinas-route",
+   "region": "South America",
+   "place": "Argentina / Chile",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Argentina denies Chile conflict over Punta Arenas–Malvinas cargo route",
+    "ja": "アルゼンチン、チリとの対立を否定　マルビナス貨物航路巡り"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Cámara de Diputados de Chile"
+   ]
+  },
+  {
+   "id": "philippines-teodoro-china-claim",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Philippines defence chief says China's West Philippine Sea actions intensified in 2026",
+    "ja": "比国防相、中国の西フィリピン海での行動激化を主張"
+   },
+   "sources": [
+    "GMA News Online"
+   ]
+  },
+  {
+   "id": "asx-fall-dec16",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Markets",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Australian shares fall 1.3% to three-week low on Westpac credit warning",
+    "ja": "豪株1.3％安、ウェストパックの貸倒警告で"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "kfar-tebnit-gaza-dec15",
+   "region": "Middle East",
+   "place": "Lebanon / Gaza",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli strikes hit Kfar Tebnit twice; Gaza ministry reports 2 killed, 11 wounded in 24h",
+    "ja": "レバノン南部にイスラエル軍の空爆2回、ガザでは24時間で2人死亡と保健省"
+   },
+   "sources": [
+    "NNA via Anadolu",
+    "Gaza Health Ministry via WAFA"
+   ]
+  },
+  {
    "id": "thailand-vat-shelved",
    "region": "Asia",
    "place": "Thailand",
@@ -1627,9 +1705,93 @@
    ]
   }
  ],
- "edition": "2026-12-16 09:11 JST",
+ "edition": "2026-12-16 09:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "kyiv-ballistic-dec15",
+   "region": "Europe",
+   "place": "Ukraine",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Russian ballistic missiles kill 7 in Kyiv, injure 12",
+    "ja": "キーウにロシアの弾道ミサイル、7人死亡・12人負傷",
+    "es": "Misiles balísticos rusos matan a 7 personas en Kiev e hieren a 12",
+    "pt": "Mísseis balísticos russos matam 7 em Kiev e ferem 12"
+   },
+   "summary": {
+    "en": "Russian ballistic missiles struck Kyiv late on Dec. 15, killing at least 7 people and injuring 12, including 4 children, Mayor Vitali Klitschko said; one injured person died in hospital and heating outages were reported. A separate strike on Dnipro killed a 37-year-old woman.",
+    "ja": "クリチコ市長によると、12月15日夜のロシアの弾道ミサイル攻撃でキーウで少なくとも7人が死亡し、子ども4人を含む12人が負傷した。ドニプロでも37歳の女性1人が死亡した。"
+   },
+   "sources": [
+    "Reuters",
+    "Kyiv Independent",
+    "Kyiv Post"
+   ]
+  },
+  {
+   "id": "trump-zelensky-election",
+   "region": "North America",
+   "place": "USA",
+   "field": "Politics / War",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump says Zelenskyy should hold an election and \"doesn't want a deal\"",
+    "ja": "トランプ氏「ゼレンスキー氏は合意を望んでいない、選挙すべきだ」"
+   },
+   "summary": {
+    "en": "At the closing G20 press conference in Doral on Dec. 15, President Trump said he believes Putin wants a deal but Zelenskyy does not, and that Zelenskyy should go through an election. Ukraine has held no presidential election under martial law since the full-scale invasion.",
+    "ja": "トランプ大統領は12月15日のG20閉幕会見で、プーチン大統領は合意を望むがゼレンスキー大統領は望んでおらず、選挙を行うべきだと述べた。ウクライナでは戒厳令下で大統領選は行われていない。"
+   },
+   "sources": [
+    "USA Today",
+    "AFP via Arab News"
+   ]
+  },
+  {
+   "id": "toki-air-rehabilitation",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Business",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Regional carrier Toki Air files for civil rehabilitation with ¥9.3bn debts",
+    "ja": "トキエアが民事再生申請、負債約93億円"
+   },
+   "summary": {
+    "en": "Niigata-based Toki Air applied to Tokyo District Court for civil rehabilitation on Dec. 15, reporting about ¥9.3 billion in liabilities at end-September. It will keep its three routes operating while seeking a sponsor; its FY2025 net loss was about ¥2.4 billion.",
+    "ja": "新潟拠点のトキエアは12月15日に東京地裁へ民事再生を申請した。負債は9月末時点で約93億円で、3路線の運航を続けながらスポンサーを探す。"
+   },
+   "sources": [
+    "Sankei",
+    "Asahi Shimbun",
+    "FNN"
+   ]
+  },
+  {
+   "id": "mexico-g20-2029",
+   "region": "North America",
+   "place": "Mexico",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico to preside over G20 in 2029 under Doral rotation",
+    "ja": "メキシコが2029年G20議長国に"
+   },
+   "summary": {
+    "en": "The Doral Declaration set the G20 presidency rotation as Britain 2027, South Korea 2028, Mexico 2029 and Saudi Arabia 2030. Mexico's foreign ministry said President Sheinbaum will push a \"shared prosperity\" agenda; the host city is undecided. It is Mexico's second presidency, after Los Cabos in 2012.",
+    "ja": "ドラル宣言でG20議長国の順番が英国2027年、韓国2028年、メキシコ2029年、サウジアラビア2030年と定まった。メキシコ外務省はシェインバウム大統領が「共有された繁栄」を掲げるとし、開催都市は未定。"
+   },
+   "sources": [
+    "Milenio",
+    "SRE communiqué via El Imparcial"
+   ]
+  },
   {
    "id": "japan-trade-deficit-nov",
    "region": "Asia",
@@ -2708,14 +2870,14 @@
    "place": "Taiwan",
    "field": "Politics",
    "date": "2026-12-15",
-   "tag": "CONFIRMED",
+   "tag": "ONGOING",
    "headline": {
     "en": "Shanghai delegation arrives in Taipei for twin-city forum, last high-level dialogue channel",
     "ja": "上海代表団が台北入り、双子都市フォーラムへ　高位対話の最後の回路"
    },
    "summary": {
-    "en": "A Shanghai delegation led by Vice-Mayor Lu Shan, about 100 people, arrived in Taipei on Dec 15 for the Dec 16 twin-city forum, described as the last high-level dialogue channel; at the welcome banquet Lu said both sides are one family. The forum opens at 09:00 on Dec 16 at Regent Taipei under the theme of the city's future, forward-looking innovation and sustainable development, with two MOUs planned on fashion-industry and transport-experience exchange and three afternoon sub-forums. Taiwan's Mainland Affairs Council barred two named officials, the first such bar since 2010, and protests were held on both sides.",
-    "ja": "陸山副市長率いる約100人の上海代表団が15日に台北入りし、16日の双子都市フォーラムに臨む。最後の高レベル対話チャネルとされる。歓迎夕食会で陸副市長は「両岸は一つの家族」と述べた。フォーラムは16日午前9時にリージェント台北で開会し、テーマは都市の未来・先見的イノベーション・持続可能な発展で、ファッション産業と交通経験交流の2件の覚書と午後の3分科会が予定される。台湾の陸委員会は2人の幹部を入境禁止とし、2010年以来初の措置となった。双方で抗議も行われた。"
+    "en": "A Shanghai delegation led by Vice-Mayor Lu Shan, about 100 people, arrived in Taipei on Dec 15 for the Dec 16 twin-city forum, described as the last high-level dialogue channel; at the welcome banquet Lu said both sides are one family. The forum opens at 09:00 on Dec 16 at Regent Taipei under the theme of the city's future, forward-looking innovation and sustainable development, with two MOUs planned on fashion-industry and transport-experience exchange and three afternoon sub-forums. Taiwan's Mainland Affairs Council barred two named officials, the first such bar since 2010, and protests were held on both sides. The forum opened on Dec. 16 with fashion-industry and transport-experience MOUs due for signing; signing had not been confirmed in morning reports.",
+    "ja": "陸山副市長率いる約100人の上海代表団が15日に台北入りし、16日の双子都市フォーラムに臨む。最後の高レベル対話チャネルとされる。歓迎夕食会で陸副市長は「両岸は一つの家族」と述べた。フォーラムは16日午前9時にリージェント台北で開会し、テーマは都市の未来・先見的イノベーション・持続可能な発展で、ファッション産業と交通経験交流の2件の覚書と午後の3分科会が予定される。台湾の陸委員会は2人の幹部を入境禁止とし、2010年以来初の措置となった。双方で抗議も行われた。 16日に開幕し、時尚産業と交通経験交流の2覚書の署名が予定されたが、署名の確認は朝の報道では取れていない。"
    },
    "sources": [
     "United Daily News (UDN)",
