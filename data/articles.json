@@ -1,6 +1,80 @@
 {
  "briefs": [
   {
+   "id": "cricket-cummins-hazlewood-out-adelaide-dec16",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Cummins and Hazlewood ruled out of Adelaide Test vs New Zealand; Henry and O'Rourke also out, Smith to captain Australia",
+    "ja": "豪州カミンズ主将とヘイズルウッド、アデレード・テスト欠場　NZヘンリー、オルークも欠場"
+   },
+   "sources": [
+    "Sportstar/The Hindu",
+    "News18",
+    "Cricket.com.au"
+   ]
+  },
+  {
+   "id": "philippines-budget-72tn-bicam-dec16",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Philippine Senate and House approve proposed 7.2 trillion peso 2027 budget in bicameral conference; ratification set Dec. 23 (single source)",
+    "ja": "フィリピン上下両院、2027年予算案7.2兆ペソを両院協議会で承認　批准は12月23日予定（単独報道）"
+   },
+   "sources": [
+    "Manila Times"
+   ]
+  },
+  {
+   "id": "china-rare-disease-drugs-130-dec16",
+   "region": "Asia",
+   "place": "China",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Over 130 rare-disease drugs added to China's national medical insurance catalogue, CCTV reports (official, single source)",
+    "ja": "中国、希少疾患薬130種超を国家医療保険目録に追加とCCTV（公式単独）"
+   },
+   "sources": [
+    "CCTV Xinwen Lianbo transcript"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-g20-claim-dec16",
+   "region": "Americas",
+   "place": "Miami, United States",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Sheinbaum tells G20 17.3 million Mexicans have left poverty, pitches 25 GW clean-energy build; figures are her stated claims",
+    "ja": "シェインバウム大統領、G20で「1,730万人が貧困脱出」・クリーンエネルギー25GWを表明　数値は本人の主張"
+   },
+   "sources": [
+    "El Liberal Metropolitano",
+    "Reporte Índigo"
+   ]
+  },
+  {
+   "id": "canada-carney-stellantis-477m-dec16",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Carney defends up-to-$477M Stellantis deal preserving 7,000+ jobs as Windsor plant faces eight-week pause in early 2027",
+    "ja": "カーニー首相、最大4億7,700万カナダドルのステランティス支援を擁護　ウィンザー工場は2027年初め8週間停止へ"
+   },
+   "sources": [
+    "The Canadian Press via Daily Guardian",
+    "Manufacturing AUTOMATION"
+   ]
+  },
+  {
    "id": "poland-bomb-shelters-17bn-zloty-dec16",
    "region": "Europe",
    "place": "Poland",
@@ -3401,7 +3475,7 @@
    ]
   }
  ],
- "edition": "2026-12-16 23:11 JST",
+ "edition": "2026-12-16 23:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
   {
@@ -3411,19 +3485,124 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Lecornu government survives third Dec. 16 censure vote, 134 against 288 needed; fourth vote still pending",
-    "ja": "フランス、16日の不信任案3件目も否決　賛成134票、必要288票に届かず　4件目は未確認"
+    "en": "Lecornu government survives all four Dec. 16 censure votes (145, 169, 134, 167; 288 needed); final budget adoption still pending",
+    "ja": "フランス、16日の不信任案4件すべて否決（145・169・134・167票、必要288票）　予算の最終成立は未完",
+    "fr": "Le gouvernement Lecornu survit aux quatre motions de censure du 16 décembre (145, 169, 134, 167 voix ; 288 requises)"
    },
    "sources": [
-    "L'Internaute",
-    "Reuters",
-    "Le Nouvel Obs"
+    "Reuters (fr)",
+    "Anadolu",
+    "L'Internaute"
    ],
    "field": "Politics",
    "summary": {
-    "en": "The National Assembly rejected a third Dec. 16 censure motion, on the 2027 state-budget spending part, by 134 votes to the 288 required to topple PM Sébastien Lecornu, after earlier motions drew 145 and 169. A fourth motion (Socialist, state budget) had no published result in sources checked by 23:11 JST; final 49.3 passages on both budgets were expected late Dec. 16, with further censure motions to be examined Friday.",
-    "ja": "国民議会は16日、2027年国家予算歳出部分をめぐる3件目の不信任案を賛成134票で否決した（倒閣には288票必要）。先行2件は145票・169票だった。4件目（社会党、国家予算）の結果は23:11 JST時点で確認できず、両予算への最終49.3は16日夜、新たな不信任案は金曜審査の見通し。"
+    "en": "All four Dec. 16 censure motions against PM Sébastien Lecornu failed: social-security budget motions drew 145 and 169 votes, state-budget motions 134 and 167, against the 288 required, with the RN abstaining. Both texts are deemed adopted in new reading and went to the Senate on Dec. 16 afternoon; final reading back in the Assembly with a last 49.3 on each text was expected the same evening, with resulting censure votes on Friday Dec. 18, so final adoption is not yet complete.",
+    "ja": "16日のルコルニュ首相への不信任案4件はすべて否決された。社会保障予算で145票・169票、国家予算で134票・167票と、いずれも倒閣に必要な288票に届かず、国民連合（RN）は棄権した。両法案は新読会で可決扱いとなり16日午後に上院へ送られた。国民議会での最終読会と各法案への最後の49.3は同日夜、続く不信任案は18日金曜の見通しで、最終成立はまだ完了していない。"
    }
+  },
+  {
+   "id": "japan-security-docs-coalition",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan to add China, Russia and North Korea nuclear-trends section to revised defence strategy; cabinet decision aimed Dec. 18",
+    "ja": "日本、防衛戦略改定案に中露北朝鮮の核動向の節を新設へ　閣議決定は18日目標"
+   },
+   "summary": {
+    "en": "Japan's government on Dec. 16 presented a revised draft of its three security documents adding a new section on Chinese, Russian and North Korean nuclear weapons, citing China's arsenal rising from over 600 warheads now to possibly over 1,000 by 2030. The ruling LDP and Japan Innovation Party were expected to broadly agree on Dec. 17, with a Cabinet decision aimed for Dec. 18; the three non-nuclear principles are to be retained as policy, and a nuclear-submarine deadline is to be written in.",
+    "ja": "政府は12月16日、安全保障関連3文書の改定案を提示し、中国・ロシア・北朝鮮の核兵器に関する節を新設した。中国の核弾頭は現在の600発超から2030年までに1,000発超になる可能性が挙げられた。自民党と日本維新の会は17日に大筋合意し、18日の閣議決定を目指す見通し。非核三原則は政策として維持され、原子力潜水艦の期限も明記される予定。"
+   },
+   "sources": [
+    "Sankei",
+    "Tokyo Shimbun",
+    "Yonhap (Kyodo)"
+   ]
+  },
+  {
+   "id": "korea-lee-approval-below30-dec16",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "President Lee Jae Myung's approval falls below 30% for first time in two polls, 29.4% and 29.8%",
+    "ja": "韓国・李在明大統領の支持率、2調査で初の30％割れ　29.4％と29.8％",
+    "ko": "이재명 대통령 지지율, 두 여론조사에서 처음으로 30% 아래로…29.4%·29.8%"
+   },
+   "summary": {
+    "en": "Two polls released Dec. 16 put President Lee Jae Myung's approval at 29.4% (Jowon C&I for Straight News, 2,001 adults surveyed Dec. 12-14, down 6.4 points, disapproval 68.3%) and 29.8% (Hangil Research for Kukinews, 1,000 adults, down 5.3 points, disapproval 68.5%). Reports attribute the drop to opposition over Interior Minister Han Jun-ho's appointment and the impeachment of Supreme Court Chief Justice Jo Hee-de.",
+    "ja": "12月16日に公表された2つの世論調査で、李在明大統領の支持率は29.4％（Jowon C&I、成人2,001人、12～14日調査、6.4ポイント低下、不支持68.3％）と29.8％（Hangil Research、成人1,000人、5.3ポイント低下、不支持68.5％）となり、初めて30％を割った。韓俊昊行政安全部長官の任命への反発と、曺喜大最高裁長官の弾劾が背景と報じられている。"
+   },
+   "sources": [
+    "Korea Herald",
+    "Maeil Business",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "canada-cyber-resilience-72h-dec16",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Cybersecurity",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ottawa tells Canadians to prepare for 72-hour digital disruptions as it unveils cyber resilience plan",
+    "ja": "カナダ政府、72時間のデジタル障害への備えを呼びかけ　サイバーレジリエンス計画を公表"
+   },
+   "summary": {
+    "en": "Canada's federal government released its Action Plan to Strengthen Canadian Cyber Resilience alongside the Canadian Centre for Cyber Security's National Cyber Threat Assessment 2027-2028, urging households to keep emergency cash, printed records and a meeting plan for outages of at least 72 hours. The move follows a breach of Global Affairs Canada's NEXCOL export-control system affecting about 125,000 documents and roughly 4,600 people or organizations; officials said AI is making sophisticated attacks easier, without publicly attributing that breach.",
+    "ja": "カナダ連邦政府は「カナダ・サイバーレジリエンス強化行動計画」とサイバーセキュリティセンターの「国家サイバー脅威評価2027-2028」を公表し、少なくとも72時間の障害に備え、現金・紙の記録・集合計画を用意するよう家庭に呼びかけた。背景には外務省の輸出管理システムNEXCOL侵害（文書約12万5,000件、約4,600の個人・組織に影響）がある。当局はAIで高度な攻撃が容易になっているとしつつ、この侵害の帰属は公表していない。"
+   },
+   "sources": [
+    "CBC The National",
+    "Global News",
+    "BNN Bloomberg / The Canadian Press"
+   ]
+  },
+  {
+   "id": "sudan-nyala-drone-claim-160-dec16",
+   "region": "Africa",
+   "place": "Nyala, South Darfur, Sudan",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Officials say army drones killed at least 160 RSF fighters near Nyala; toll not independently verified",
+    "ja": "スーダン当局者「ニャラ近郊で軍ドローンがRSF戦闘員少なくとも160人を殺害」　死者数は独立検証なし"
+   },
+   "summary": {
+    "en": "Sudanese officials — a military commander and an RSF-allied government official, both anonymous — told AP that weekend drone strikes on an RSF training camp outside Nyala killed at least 160 fighters and wounded about 200; an army source told Al Jazeera at least 150 died. The toll is not independently verified and the RSF had not commented by Dec. 16.",
+    "ja": "スーダンの当局者2人（軍司令官とRSF系政府関係者、いずれも匿名）はAPに、週末にニャラ郊外のRSF訓練キャンプへのドローン攻撃で戦闘員少なくとも160人が死亡、約200人が負傷したと語った。軍関係者はアルジャジーラに少なくとも150人死亡と述べた。死者数は独立に検証されておらず、RSFは16日時点でコメントしていない。"
+   },
+   "sources": [
+    "AP via BusinessMirror",
+    "3News (AP/Al Jazeera)"
+   ]
+  },
+  {
+   "id": "india-punjab-congress-leader-shot-dec16",
+   "region": "Asia",
+   "place": "Chandigarh, India",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Punjab Congress leader Kamal Kishore Sharma shot dead outside party office in Chandigarh",
+    "ja": "インド・パンジャーブ州会議派幹部、チャンディーガルの党本部前で射殺される"
+   },
+   "summary": {
+    "en": "Kamal Kishore Sharma, president of the Mohali district Congress Committee, was shot dead on Dec. 16 outside the Punjab Congress Bhavan in Chandigarh, reportedly around 3:20 p.m. IST by two men on a motorcycle less than 100 metres from the office. He had travelled to Chandigarh for a party leaders' meeting ahead of Assembly elections expected early next year.",
+    "ja": "モハリ地区会議派委員会委員長のカマル・キショール・シャルマ氏が12月16日、チャンディーガルのパンジャーブ州会議派本部前で射殺された。現地時間午後3時20分ごろ、本部から100メートル未満の場所でバイクの男2人に撃たれたとされる。来年初めに予想される州議会選を前に党幹部会議のため訪れていた。"
+   },
+   "sources": [
+    "Scroll",
+    "News9Live"
+   ]
   },
   {
    "id": "ukraine-russia-prisoner-swap",
@@ -4560,27 +4739,6 @@
    "sources": [
     "CNN Indonesia via Lapor",
     "TVBangsa"
-   ]
-  },
-  {
-   "id": "japan-security-docs-coalition",
-   "region": "Asia",
-   "place": "Japan",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Japan ruling parties near deal on security documents; cabinet decision expected Dec. 18, nuclear-submarine deadline to be written in",
-    "ja": "安保3文書、自維が合意へ前進　原潜判断期限を明記し18日閣議決定の見通し"
-   },
-   "summary": {
-    "en": "The LDP and Japan Innovation Party moved closer on Dec. 16 over wording on the three non-nuclear principles and nuclear-powered submarines in revisions to Japan's three security documents, with broad agreement expected as early as Dec. 17 and cabinet approval targeted for Dec. 18, Kyodo reported citing people involved. Single-wire reporting. The full revised Defence Buildup Program, reported Dec. 16, states one submarine with vertical missile launchers for counterstrike capability will enter service by around FY2036 (Kyodo, single-wire chain). Reuters separately reported the draft names nuclear-powered submarines with a deadline for deciding introduction, and the ruling parties will set up a consultative body on reviewing the three non-nuclear principles. Reuters (19:24 JST) and Jiji (19:31 JST) reported on Dec. 16 that the parties found a path to agreement, with final coordination Dec. 17 and cabinet approval expected Dec. 18.",
-    "ja": "自民党と日本維新の会は16日の実務者協議で、安保関連3文書改定案の非核三原則と原子力潜水艦に関する記述で歩み寄った。17日にも大筋合意し、政府は18日の閣議決定を目指すと共同通信が関係者の話として報じた。単一通信社の報道。16日に報じられた防衛力整備計画の改定案全文では、反撃能力のための垂直発射装置を搭載した潜水艦1隻を2036年度ごろまでに就役させるとしている（共同通信、単一通信社）。ロイターは別に、原案が原子力潜水艦に導入判断の期限を明記し、与党が非核三原則見直しの協議体を設けると報じた。ロイター（19時24分）と時事通信（19時31分）は16日、合意の目処が立ち、17日に最終調整、18日に閣議決定する見通しだと報じた。"
-   },
-   "sources": [
-    "Kyodo via Kobe Shimbun",
-    "Reuters",
-    "Jiji Press"
    ]
   },
   {
