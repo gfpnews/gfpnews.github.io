@@ -1,6 +1,34 @@
 {
  "briefs": [
   {
+   "id": "saudi-cruise-missile-intercept-dec16",
+   "region": "Middle East",
+   "place": "Saudi Arabia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Saudi-led coalition says it intercepted Houthi cruise missile toward Riyadh (single source so far)",
+    "ja": "サウジ主導連合、リヤド向けフーシ派巡航ミサイルを迎撃と発表（現時点では単一ソース）"
+   },
+   "sources": [
+    "Arab News"
+   ]
+  },
+  {
+   "id": "us-kalshi-supreme-court-dec15",
+   "region": "North America",
+   "place": "United States",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kalshi asks US Supreme Court to overturn state regulation of prediction-market sports betting, Reuters reports",
+    "ja": "カルシ、予測市場のスポーツ賭博規制で米最高裁に介入要請"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
    "id": "france-censure-dec16-vote",
    "region": "Europe",
    "place": "France",
@@ -827,13 +855,15 @@
    "place": "Australia",
    "field": "Technology",
    "date": "2026-12-16",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Australia investigating criminal-group links to pre-Christmas cyberattack wave; Woolworths online suspended over a week",
-    "ja": "豪、クリスマス前のサイバー攻撃多発と犯罪組織の関連を捜査　ウールワースのオンライン販売は1週間超停止"
+    "en": "New Australian breaches reported Dec. 16 as cyberattack wave disrupts Christmas trade; Origin Energy and NSW Police hit",
+    "ja": "豪州でサイバー攻撃相次ぐ　Origin EnergyとNSW警察にも新たな被害、クリスマス商戦に影響"
    },
    "sources": [
-    "Reuters via BusinessWorld"
+    "Reuters",
+    "Straits Times",
+    "The Hindu"
    ]
   },
   {
@@ -955,13 +985,13 @@
    "place": "Taiwan",
    "field": "Politics",
    "date": "2026-12-16",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Re-elected Taipei councillor Wang Chih-ping faces detention request over alleged NT$11m+ aide-pay fraud; hearing Dec. 16, no ruling yet reported",
-    "ja": "台北市議・汪志冰氏、助理費1100万台湾ドル超の詐領疑惑で勾留請求　16日審理、決定未報"
+    "en": "Taipei councillor Wang Chih-ping ordered detained incommunicado over alleged NT$11m aide-pay fraud",
+    "ja": "台北市議・汪志冰氏、助理費約1,100万台湾ドル詐領疑惑で接見禁止付き勾留決定"
    },
    "sources": [
-    "CNA",
+    "United Daily News",
     "Liberty Times",
     "TVBS"
    ]
@@ -2762,9 +2792,134 @@
    ]
   }
  ],
- "edition": "2026-12-16 17:41 JST",
+ "edition": "2026-12-16 18:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "nk-yellow-sea-missiles-dec16",
+   "region": "Asia",
+   "place": "North Korea",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "North Korea fires several missiles toward Yellow Sea, Seoul says",
+    "ja": "北朝鮮、黄海へミサイル数発発射　韓国軍発表"
+   },
+   "summary": {
+    "en": "South Korea's Joint Chiefs of Staff detected several projectiles, including close-range ballistic missiles, launched from around Jeongju, North Pyongan Province, at about 16:20 KST on Dec. 16. Seoul said South Korea, the United States and Japan were sharing information and maintaining readiness; it was North Korea's first ballistic-missile launch since Dec. 10. Exact count, range and impact area were still under analysis.",
+    "ja": "韓国軍合同参謀本部は16日16時20分ごろ、北朝鮮・平安北道定州一帯から黄海へ近距離弾道ミサイルを含む数発が発射されたのを探知した。日米韓は情報を共有し警戒を強めており、弾道ミサイル発射は10日以来。正確な発射数・射程・着弾地点は分析中。"
+   },
+   "sources": [
+    "Yonhap",
+    "NoCut News",
+    "Dong-A Ilbo"
+   ]
+  },
+  {
+   "id": "kenya-kilifi-anthrax-hippo",
+   "region": "Africa",
+   "place": "Kenya",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Five dead, 23 in hospital after anthrax-infected hippo meat in Kenya's Kilifi County",
+    "ja": "ケニアで炭疽感染カバ肉を食べ5人死亡、23人入院"
+   },
+   "summary": {
+    "en": "Five people, including a 12-year-old girl, died and 23 were hospitalised in Kenya's Kilifi County after eating meat from a hippopotamus that died of anthrax, county health officials said late on Dec. 15, in reports published Dec. 16. Another 156 people showed symptoms and 1,456 were considered at risk around villages along the Sabaki River, where the dead hippo was found on Dec. 1. Reuters put the toll at at least four, while AP and the county put it at five.",
+    "ja": "ケニア・キリフィ郡で炭疽で死んだカバの肉を食べた12歳少女を含む5人が死亡し、23人が入院したと県保健当局が12月15日夜に発表し、16日に報じられた。サバキ川沿いの村々で156人に症状が出て、1,456人が感染リスク下にある。死んだカバは12月1日に発見された。ロイターは死者を少なくとも4人、APと県当局は5人としている。"
+   },
+   "sources": [
+    "AP",
+    "Reuters",
+    "Citizen Digital",
+    "People Daily"
+   ]
+  },
+  {
+   "id": "stmicroelectronics-amazon-laser-deal",
+   "region": "Europe",
+   "place": "Switzerland / France",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "STMicroelectronics signs multibillion-dollar AWS laser-chip deal, Amazon stake could reach 4.3%",
+    "ja": "STマイクロ、AWSと数十億ドル規模のレーザーチップ供給契約"
+   },
+   "summary": {
+    "en": "STMicroelectronics said on Dec. 16 it had agreed a second multi-year, multibillion-dollar deal to supply indium-phosphide laser chips for Amazon Web Services' AI data-centre optical interconnects. It issued warrants for up to 13.6 million shares at an initial $40.7966, a further 1.5% stake worth about $555 million, taking Amazon's potential holding to 4.3%. ST also agreed to take on France's Almae Technologies laser technology and capacity and will invest over $250 million at Tours, France; its shares rose over 5%.",
+    "ja": "STマイクロエレクトロニクスは12月16日、AWSのAIデータセンター向け光接続用リン化インジウム・レーザーチップを供給する複数年・数十億ドル規模の第2の契約を発表した。最大1,360万株を当初1株40.7966ドルで取得できるワラントを発行し、追加1.5％・約5億5,500万ドル相当で、Amazonの潜在保有は4.3％になる。仏Almae Technologiesの技術・生産能力の取得でも合意し、トゥール工場に2億5,000万ドル超を投資する。株価は5％超上昇した。"
+   },
+   "sources": [
+    "Reuters",
+    "WSJ",
+    "STMicroelectronics via GlobeNewswire"
+   ]
+  },
+  {
+   "id": "eurozone-flash-pmi-december-513",
+   "region": "Europe",
+   "place": "Eurozone",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Eurozone growth slows to six-month low as flash composite PMI falls to 51.3",
+    "ja": "ユーロ圏12月速報PMI、51.3に低下し6カ月ぶり低水準"
+   },
+   "summary": {
+    "en": "The S&P Global flash eurozone composite PMI fell to 51.3 in December from 51.9 in November, a six-month low and below a Reuters poll forecast of 52.0, data released Dec. 16 showed. Services eased to 50.9 from 51.4 and manufacturing to 52.1 from 53.0. Germany's composite PMI dropped to 53.1 from a 63-month high of 55.9, with manufacturing at 52.1 and services at 52.3.",
+    "ja": "12月16日発表のS&Pグローバル速報で、ユーロ圏総合PMIは11月の51.9から51.3へ低下し6カ月ぶりの低水準となった。ロイター調査の予想52.0も下回った。サービス業は51.4から50.9、製造業は53.0から52.1へ低下した。ドイツ総合PMIは63カ月ぶり高水準だった55.9から53.1へ下がった。"
+   },
+   "sources": [
+    "Reuters",
+    "FXStreet",
+    "Euronext / Reuters"
+   ]
+  },
+  {
+   "id": "indonesia-mk-gibran-inadmissible",
+   "region": "Asia",
+   "place": "Indonesia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Indonesia Constitutional Court declares Gibran pension and candidacy challenges inadmissible",
+    "ja": "インドネシア憲法裁、ギブラン氏の年金・立候補巡る申立てを不受理"
+   },
+   "summary": {
+    "en": "The Constitutional Court declared cases 02/PHPU.PRES-XXIV/2026 and 03/PHPU.PRES-XXIV/2026 inadmissible in its Dec. 16 afternoon session, syndicated reports said. The court said the object of the dispute no longer existed after Gibran Rakabuming Raka left the vice-presidency, and the matters could not be treated as a 2024 presidential-election result dispute. Reports so far carry substantially the same wire text.",
+    "ja": "憲法裁判所は16日午後、02/PHPU.PRES-XXIV/2026と03/PHPU.PRES-XXIV/2026の両事件を不受理としたと配信記事が報じた。ギブラン・ラカブミン・ラカ氏が副大統領を退いたことで争いの対象が消滅し、2024年大統領選の結果紛争としては扱えないとした。現時点の報道はほぼ同一の配信文に基づく。"
+   },
+   "sources": [
+    "CNN Indonesia via Lapor",
+    "TVBangsa"
+   ]
+  },
+  {
+   "id": "japan-security-docs-coalition",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan ruling parties near broad agreement on security documents, Kyodo reports",
+    "ja": "与党、安保3文書で17日にも大筋合意へ　非核三原則・原潜で歩み寄り"
+   },
+   "summary": {
+    "en": "The LDP and Japan Innovation Party moved closer on Dec. 16 over wording on the three non-nuclear principles and nuclear-powered submarines in revisions to Japan's three security documents, with broad agreement expected as early as Dec. 17 and cabinet approval targeted for Dec. 18, Kyodo reported citing people involved. Single-wire reporting.",
+    "ja": "自民党と日本維新の会は16日の実務者協議で、安保関連3文書改定案の非核三原則と原子力潜水艦に関する記述で歩み寄った。17日にも大筋合意し、政府は18日の閣議決定を目指すと共同通信が関係者の話として報じた。単一通信社の報道。"
+   },
+   "sources": [
+    "Kyodo via Kobe Shimbun",
+    "Kyodo via Okinawa Times"
+   ]
+  },
   {
    "id": "nz-coalition-deal-christmas-impossible",
    "region": "Oceania",
@@ -3336,13 +3491,15 @@
     "ja": "ドゥテルテ副大統領弾劾、最終弁論開始　判決投票は17日"
    },
    "summary": {
-    "en": "Closing arguments ran Dec. 16, day 50 of the trial, with 18 senator-judges present; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article, while the defence attacked the forensic accountant's assumptions. Voting starts at 13:00 Manila time on Dec. 17; the conviction threshold is unresolved in reporting, 14 if 20 senator-judges are eligible and 15 if 22. Conviction would mean removal and possible lifetime disqualification.",
-    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が行われた。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告を中心に主張し、弁護側は法医学会計士の前提を批判した。評決投票は17日13時（マニラ時間）開始で、有罪に必要な票数は対象20人なら14票、22人なら15票と報じられ確定していない。"
+    "en": "Closing arguments ran Dec. 16, day 50 of the trial, with 18 senator-judges present; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article, while the defence attacked the forensic accountant's assumptions. Voting starts at 13:00 Manila time on Dec. 17; reporting indicates 20 participating senator-judges and a likely conviction threshold of 14, subject to final determination (15 if 22 are eligible). Conviction would mean removal and possible lifetime disqualification.",
+    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が行われた。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告を中心に主張し、弁護側は法医学会計士の前提を批判した。評決投票は17日13時（マニラ時間）開始で、参加20人なら有罪には14票が必要となる見通しだが、最終確定は投票前（対象22人なら15票）。"
    },
    "sources": [
     "Reuters",
     "Inquirer",
-    "CNA / Straits Times"
+    "CNA / Straits Times",
+    "ABS-CBN",
+    "Straits Times"
    ]
   },
   {
@@ -6605,13 +6762,15 @@
     "ja": "スペイン、2027年年金3.5%引き上げを閣議決定　最低年金は最大14.2%"
    },
    "summary": {
-    "en": "Spain's caretaker Council of Ministers approved a decree-law raising 2027 pensions generally by 3.5% from Jan 1, with minimum, non-contributory pensions and the minimum vital income up 8.8-14.2%. Self-employed contribution tables are extended through 2027 and the MEI rises from 0.9% to 1.0%. A validation vote is set for Dec 22.",
-    "ja": "スペインの暫定閣僚会議は、2027年1月1日から年金を一般に3.5%引き上げ、最低年金・無拠出年金・最低生活保障を8.8〜14.2%引き上げる政令法を承認した。自営業者の拠出表は2027年まで延長され、MEIは0.9%から1.0%へ上がる。承認投票は12月22日である。"
+    "en": "Spain's caretaker Council of Ministers approved a decree-law raising 2027 pensions generally by 3.5% from Jan 1, with minimum, non-contributory pensions and the minimum vital income up 8.8-14.2%. Self-employed contribution tables are extended through 2027 and the MEI rises from 0.9% to 1.0%. A validation vote is set for Dec 22. The decree-law was published in the official gazette on Dec. 16; it covers about 12.8 million pensions for 11.7 million people, with a maximum new pension of €3,481 a month.",
+    "ja": "スペインの暫定閣僚会議は、2027年1月1日から年金を一般に3.5%引き上げ、最低年金・無拠出年金・最低生活保障を8.8〜14.2%引き上げる政令法を承認した。自営業者の拠出表は2027年まで延長され、MEIは0.9%から1.0%へ上がる。承認投票は12月22日である。 政令法は12月16日に官報掲載され、対象は約1,280万件・1,170万人、新規年金の上限は月3,481ユーロ。"
    },
    "sources": [
     "EFE via Infobae",
     "El Conciso",
-    "Laboral-Social"
+    "Laboral-Social",
+    "BOE",
+    "Europa Press via Infobae"
    ]
   },
   {
