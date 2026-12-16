@@ -1,6 +1,109 @@
 {
  "briefs": [
   {
+   "id": "nikkei-close-dec16-rebound",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nikkei closes down 165 at 58,033 after intraday drop of more than 1,300",
+    "ja": "日経平均165円安5万8033円、一時1300円超安から下げ幅縮小"
+   },
+   "sources": [
+    "Jiji",
+    "Kyodo"
+   ]
+  },
+  {
+   "id": "korea-court-chief-resignation-cho",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seoul Northern District Court chief resigns, first court chief to quit after Chief Justice Cho impeachment",
+    "ja": "ソウル北部地裁所長が辞意、曺大法院長弾劾可決後で現職所長は初"
+   },
+   "sources": [
+    "Newsis",
+    "Yonhap News TV"
+   ]
+  },
+  {
+   "id": "bangladesh-knf-hostages-warning",
+   "region": "Asia",
+   "place": "Bangladesh",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bangladesh home minister warns KNF over 3 abducted citizens; army operation killed one KNF member",
+    "ja": "バングラデシュ内相、拉致市民3人の解放なければKNFへ作戦警告、軍作戦でKNF1人死亡"
+   },
+   "sources": [
+    "The Daily Star",
+    "TBS via Deshweek"
+   ]
+  },
+  {
+   "id": "nz-orourke-out-series",
+   "region": "Oceania",
+   "place": "New Zealand / Australia",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "NZ quick Will O'Rourke ruled out of rest of Australia Test series; Henry out for Adelaide",
+    "ja": "NZオルーク、豪州戦シリーズ残り全休へ、ヘンリーもアデレード欠場"
+   },
+   "sources": [
+    "Reuters",
+    "ANI / ICC"
+   ]
+  },
+  {
+   "id": "turkiye-energy-281gw-2040",
+   "region": "Middle East",
+   "place": "Türkiye",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Erdoğan sets 281GW installed capacity by 2040, about $300bn investment to 2053 net zero",
+    "ja": "エルドアン大統領、2040年までに発電容量281GW目標　2053年ネットゼロへ約3,000億ドル投資"
+   },
+   "sources": [
+    "CNN Türk",
+    "Petroturk"
+   ]
+  },
+  {
+   "id": "colombia-cuban-ambassador-departs",
+   "region": "South America",
+   "place": "Colombia / Cuba",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Cuba's ambassador leaves Colombia for Caracas a day after relations broken, president says",
+    "ja": "キューバ大使、コロンビアを出国しカラカスへ　国交断絶翌日、大統領が発表"
+   },
+   "sources": [
+    "Infobae (presidential statement)"
+   ]
+  },
+  {
+   "id": "brazil-senate-bank-account-fine",
+   "region": "South America",
+   "place": "Brazil",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Senate approves 42-30 fines for banks refusing accounts to public officials; back to Chamber",
+    "ja": "ブラジル上院、政治家らの口座開設拒否に銀行罰金を42対30で可決　下院へ差し戻し"
+   },
+   "sources": [
+    "UOL"
+   ]
+  },
+  {
    "id": "germany-merz-eu-budget-more",
    "region": "Europe",
    "place": "Germany / EU",
@@ -1186,16 +1289,17 @@
    "id": "uk-bbc-levy-reported",
    "region": "Europe",
    "place": "United Kingdom",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "BBC funding: universal household levy of about £150 expected to be announced Wednesday, reports say — not yet decided",
-    "ja": "BBC財源：全世帯対象の約150ポンド負担金、水曜発表見通しと報道　未決定",
-    "en-GB": "BBC funding: universal household levy of about £150 expected Wednesday, reports say"
+    "en": "Burnham confirms universal £150 BBC household levy from 2028, replacing £180 licence fee; white paper pending",
+    "ja": "バーナム首相、2028年から全世帯対象のBBC負担金150ポンドを確認　現行180ポンドから引下げ、白書は未公表"
    },
    "sources": [
     "The Times",
-    "Guardian / BBC summaries"
+    "Guardian / BBC summaries",
+    "PA via Chelmsford City News",
+    "Reuters"
    ]
   },
   {
@@ -2296,22 +2400,6 @@
    "tag": "OFFICIAL"
   },
   {
-   "date": "2026-12-16",
-   "headline": {
-    "en": "Duterte impeachment closing arguments set Dec. 16 15:00 Manila; verdict vote Dec. 17 13:00, P817m unexplained wealth at issue",
-    "ja": "フィリピン、ドゥテルテ副大統領弾劾の最終弁論は16日15時　評決は17日13時、説明できない資産8億1700万ペソが争点"
-   },
-   "id": "philippines-alert",
-   "place": "Philippines",
-   "region": "Asia",
-   "sources": [
-    "GMA News",
-    "Inquirer",
-    "Philstar"
-   ],
-   "tag": "ONGOING"
-  },
-  {
    "date": "2026-12-15",
    "headline": {
     "en": "Australia State of the Climate 2026: land +1.59°C since 1910, sea surface +1.08°C since 1900",
@@ -2402,9 +2490,161 @@
    ]
   }
  ],
- "edition": "2026-12-16 15:11 JST",
+ "edition": "2026-12-16 15:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "cuba-pardon-709-dec15",
+   "region": "North America",
+   "place": "Cuba",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cuba announces Christmas presidential pardon for 709 prisoners, third release process of 2026",
+    "ja": "キューバ、クリスマスに709人の大統領恩赦を発表　2026年3回目の釈放措置",
+    "es": "Cuba anuncia un indulto presidencial navideño para 709 presos, tercer proceso de liberación de 2026"
+   },
+   "summary": {
+    "en": "Havana said the 709 sentenced prisoners will be released before completing their terms, citing good conduct, time served and health, and that the decision was communicated to the Holy See amid contacts with Pope Leo XIV. Authorities gave no names, offences or release date and did not say whether prisoners of conscience are included; a Spain-based Cuban rights observatory reported first political-prisoner releases on Tuesday night, still largely unverified. Cuba says more than 11,000 prisoners have benefited from early-release processes since 2011.",
+    "ja": "キューバ政府は刑期満了前の709人を恩赦すると発表し、教皇レオ14世との連絡の中でバチカン側へ伝えたと説明した。対象者の氏名・罪名・釈放日、良心の囚人が含まれるかは公表されていない。スペイン拠点の人権団体は15日夜に政治犯の初期釈放情報を受け取ったとしたが、大半は未確認。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Radio Habana (state media)",
+    "Milenio",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "elsalvador-haiti-3-soldiers-killed",
+   "region": "North America",
+   "place": "Haiti / El Salvador",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Three Salvadoran soldiers killed, two wounded in clash with gangs in Haiti; contingent death toll reaches six",
+    "ja": "ハイチでエルサルバドル兵3人死亡、2人負傷　ギャングとの交戦、派遣部隊の死者は計6人に",
+    "es": "Tres soldados salvadoreños mueren y dos resultan heridos en un enfrentamiento con pandillas en Haití"
+   },
+   "summary": {
+    "en": "El Salvador's armed forces said the casualties occurred during an incursion operation and gave no location, identities or condition of the wounded, calling it a developing case. Three other Salvadoran soldiers died in a November explosives detonation. More than 2,000 Salvadoran troops are in Haiti, including searching for four personnel ambushed and missing since Oct. 18.",
+    "ja": "エルサルバドル軍は作戦中の交戦で兵士3人が死亡し2人が負傷したと発表した。場所や氏名、負傷者の容体は未公表。11月にも爆発物事故で3人が死亡しており、ハイチ派遣部隊の死者は計6人となった。10月18日の待ち伏せ以来行方不明の4人の捜索も続いている。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Reuters",
+    "CNN en Español",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "korea-incheon-airport-security-ransomware",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Incheon airport security subsidiary hit by ransomware; no leak signs, no passenger data, operator says",
+    "ja": "仁川空港保安子会社にランサムウェア、流出痕跡なし・旅客情報無関係と公社",
+    "ko": "인천공항 보안 자회사 랜섬웨어 감염, 유출 징후 없고 승객 정보와 무관"
+   },
+   "summary": {
+    "en": "The ERP application server of Incheon International Airport Security, the screening and counter-terror subsidiary founded in March 2020, was infected on Dec. 10 at about 22:00 KST at an outsourced Douzone Bizon cloud centre. The database server was not infected but was linked, so staff and ex-staff personal data — resident numbers, pay, family and health details — may have been exposed. A Dec. 16 update said no signs of leakage had been found, with no passenger data or flight impact; the case was reported to KISA.",
+    "ja": "仁川国際空港の保安・対テロ子会社のERPサーバーが12月10日22時ごろ、外部委託先のクラウド拠点でランサムウェアに感染した。データベース自体は感染していないが接続されていたため、職員・退職者の個人情報が流出した可能性を調査中。16日の発表では流出の痕跡はなく、旅客情報や運航への影響はないとされた。"
+   },
+   "sources": [
+    "JTBC",
+    "Newsis",
+    "Edaily / Korea Herald"
+   ]
+  },
+  {
+   "id": "philippines-duterte-closing-verdict-dec17",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Sara Duterte impeachment closing arguments Dec. 16; verdict vote Dec. 17, 14 of about 20 senator-judges to convict",
+    "ja": "サラ・ドゥテルテ副大統領弾劾、16日最終弁論・17日評決投票、有罪には約20人中14票"
+   },
+   "summary": {
+    "en": "The sole remaining charge is unexplained wealth estimated at 817 million pesos, after three of four articles were withdrawn. Four senator-judges are unable to sit, so about 20 vote, with 14 needed to convict and 7 to acquit; voting starts at 13:00 Manila time on Dec. 17, each judge having up to 15 minutes to explain. Conviction would mean removal and possible lifetime disqualification, ending her declared 2028 presidential run; she calls the case political persecution.",
+    "ja": "残る訴因は説明できない資産約8億1700万ペソのみで、4項目中3項目は取り下げられた。出席できない上院議員裁判官が4人いるため投票者は約20人で、有罪には14票、無罪には7票が必要。投票は17日13時（マニラ時間）開始。有罪なら罷免と終身の公職追放の可能性があり、2028年大統領選出馬表明にも影響する。"
+   },
+   "sources": [
+    "Reuters",
+    "Inquirer",
+    "CNA / Straits Times"
+   ]
+  },
+  {
+   "id": "yemen-bulk-carrier-crew-safe",
+   "region": "Middle East",
+   "place": "Yemen / Gulf of Aden",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Crew regains bulk carrier after four suspected pirates board off Yemen; all safe",
+    "ja": "イエメン沖で海賊とみられる4人がばら積み船に乗り込むも乗組員は無事、船を奪還"
+   },
+   "summary": {
+    "en": "The westbound bulk carrier in the Internationally Recommended Transit Corridor, 98 nautical miles south of Nishtun, was approached at 08:20 UTC on Dec. 15; master and crew mustered in the citadel while an EU Atalanta aircraft saw four unauthorised people and a skiff with boarding gear. The intruders left and the crew exited the citadel safe. Damage reports conflict: UKMTO said considerable bridge damage, MSCIO said minor. It was the third failed seizure attempt in about a week; UKMTO counted 49 piracy incidents in 2026 to Dec. 9, including 13 boardings or hijackings.",
+    "ja": "12月15日08:20 UTC、ニシュトゥン南方98海里の推奨航路でばら積み船に接近があり、乗組員は避難区画に退避した。EUアタランタ作戦の航空機が無許可の4人と乗り込み用具のある小舟を確認し、侵入者は退去、乗組員は無事だった。船橋の損傷程度はUKMTOとMSCIOで食い違う。約1週間で3回目の奪取未遂。"
+   },
+   "sources": [
+    "Reuters via Straits Times",
+    "Baird Maritime (UKMTO / MSCIO)"
+   ]
+  },
+  {
+   "id": "ecuador-glas-tuberculosis-hospital",
+   "region": "South America",
+   "place": "Ecuador",
+   "field": "Politics / Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Imprisoned ex-VP Jorge Glas moved to Guayaquil naval hospital after tuberculosis diagnosis",
+    "ja": "収監中のエクアドル元副大統領グラス氏、結核診断でグアヤキルの海軍病院へ移送",
+    "es": "El exvicepresidente Jorge Glas, preso, es trasladado a un hospital naval de Guayaquil tras diagnosticársele tuberculosis"
+   },
+   "summary": {
+    "en": "Prison service SNAI said the Health Ministry confirmed tuberculosis after earlier negative tests in 2026, and Glas was transferred from Santa Elena's Encuentro prison for sanitary isolation and specialist care, not because of a grave clinical condition. His lawyer said a Dec. 14 molecular test was positive with indeterminate rifampicin resistance and alleged mortal risk and breach of Inter-American Court provisional measures. SNAI says Glas received 351 medical attentions from Nov. 11, 2025 to Dec. 14, 2026.",
+    "ja": "刑務当局SNAIは保健省の検査で結核が確認されたため、隔離と専門治療を目的に移送したと発表した。重篤な容体ではないとしている。一方、弁護士は14日の分子検査で陽性だったとし、生命の危険と米州人権裁判所の暫定措置違反を主張した。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "El Comercio",
+    "Ecuavisa",
+    "Primicias"
+   ]
+  },
+  {
+   "id": "kenya-voter-roll-25-44m",
+   "region": "Africa",
+   "place": "Kenya",
+   "field": "Elections",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Kenya voter roll reaches 25,442,749; IEBC seeks 2,977,709 more before August 2027 election",
+    "ja": "ケニア有権者名簿2,544万2,749人に　2027年8月総選挙へあと297万7,709人目標"
+   },
+   "summary": {
+    "en": "The IEBC's Dec. 15 update put the roll at 25,442,749, up 3,322,291 since registration resumed on Sep. 29, 2025 — 52.7% of the 6.3 million target — and up from 22,120,458 in 2022. Phase-two registration runs Jan. 11 to Feb. 9, 2027 at ward level, with 28,420,458 projected by Aug. 10, 2027 and an audit set for Feb. 15 to Mar. 16, 2027.",
+    "ja": "選挙管理委員会IEBCの15日発表で名簿は2,544万2,749人となり、2025年9月29日の登録再開から332万2,291人増えた（目標630万人の52.7%）。2022年の2,212万458人からも増加。第2期登録は2027年1月11日〜2月9日。"
+   },
+   "sources": [
+    "Citizen Digital",
+    "The Informer"
+   ]
+  },
   {
    "id": "nato-patriot-gemt-242bn",
    "region": "Europe",
@@ -2913,21 +3153,24 @@
    "region": "North America",
    "place": "USA / China",
    "field": "Diplomacy",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tag": "CLAIM",
    "headline": {
-    "en": "Trump-Xi dinner ends with no trade or AI deal announced; Trump claims Xi ordered 250 Boeing jets, seeks 250 more",
-    "ja": "トランプ・習夕食会、貿易・AI合意の発表なし　トランプ氏はボーイング250機発注と主張、追加250機も要求"
+    "en": "China says Trump told Xi US does not support Taiwan leader's views, willing to export more chips; no trade deal announced",
+    "ja": "中国発表、トランプ氏が台湾指導者の考え・行動を支持しないと習氏に伝達、半導体輸出拡大にも意欲　貿易合意の発表なし"
    },
    "summary": {
-    "en": "The private Doral dinner, their fourth meeting of 2026, produced no announced extension of the trade truce expiring Jan. 10, 2027; USTR Jamieson Greer said an extension could still be agreed before Jan. 10, and Beijing has not confirmed Trump's extension claim. Trump said Xi had ordered 250 new Boeing planes and increased soybean purchases, but gave no model, value or timetable, and neither China nor Boeing confirmed the 250 figure.",
-    "ja": "ドラルでの非公式夕食会は2026年4回目の会談だったが、2027年1月10日期限の貿易休戦延長の発表はなかった。グリアUSTR代表は期限前に合意できると述べ、中国側はトランプ氏の延長主張を確認していない。トランプ氏は習氏がボーイング新造機250機を発注し大豆購入も増やしたと述べ追加250機を求める意向を示したが、機種・金額・時期は示さず、中国もボーイングも250機を確認していない。"
+    "en": "Beijing's readout of the Dec. 15 Doral dinner — about 2.5 hours, their fourth meeting of 2026 — says Trump affirmed US Taiwan policy is unchanged, does not support the Taiwan leader's views and actions, and is willing to export more chips, with semiconductor cooperation agreed. The White House had released no account, and Xinhua made no mention of the trade truce expiring Jan. 10, 2027. Trump earlier claimed Xi ordered 250 Boeing jets and sought 250 more, unconfirmed by Beijing or Boeing.",
+    "ja": "15日のドラル夕食会（約2時間半、今年4回目）について中国側は、トランプ氏が米国の台湾政策は不変で台湾指導者の考え・行動を支持せず、半導体輸出拡大にも意欲を示したと発表した。米側の発表は未公表で、1月10日期限の貿易休戦への言及はなかった。ボーイング250機発注というトランプ氏の主張は中国側・ボーイングとも未確認。"
    },
    "sources": [
     "Reuters",
     "SCMP",
     "The National",
-    "Moneycontrol/IANS"
+    "Moneycontrol/IANS",
+    "Xinhua / China MFA readout",
+    "Nikkei Asia",
+    "Kyodo"
    ]
   },
   {
