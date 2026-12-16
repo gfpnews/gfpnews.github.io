@@ -1,6 +1,35 @@
 {
  "briefs": [
   {
+   "id": "europe-markets-close-dec16",
+   "region": "Europe",
+   "place": "Europe",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "All nine main European indices close lower Dec. 16; CAC 40 falls 1.37% (single-source wrap)",
+    "ja": "欧州主要指数9つ全て下落して16日引け　CAC40は1.37%安（単一ソース）"
+   },
+   "sources": [
+    "The Edge Consultancy market wrap"
+   ]
+  },
+  {
+   "id": "nz-current-account-q3-dec16",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "New Zealand annual current-account deficit widens to NZ$17.1 billion, 3.7% of GDP, in year to September",
+    "ja": "NZ経常赤字、9月までの1年で171億NZドル・GDP比3.7%に拡大"
+   },
+   "sources": [
+    "Stats NZ",
+    "Xinhua"
+   ]
+  },
+  {
    "id": "brazil-budget-vote-dec17",
    "region": "South America",
    "place": "Brasilia, Brazil",
@@ -4049,9 +4078,294 @@
    ]
   }
  ],
- "edition": "2026-12-17 06:41 JST",
+ "edition": "2026-12-17 07:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "nz-gdp-q3-03-dec17",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "New Zealand GDP grows 0.3% in September quarter, missing 0.5% forecast; Q2 revised to zero",
+    "ja": "ニュージーランドGDP、7〜9月期は0.3%増で予想0.5%に届かず　4〜6月期はゼロ成長に修正"
+   },
+   "summary": {
+    "en": "Statistics New Zealand said GDP rose 0.3% in the September 2026 quarter and 1.7% year on year, below the Reuters poll forecast of 0.5% quarterly growth and the Reserve Bank's 0.6% projection. Second-quarter growth was revised down from 0.2% to no growth. Activity rose in 9 of 16 industries, eight of them services, while primary and goods-producing industries declined.",
+    "ja": "ニュージーランド統計局によると、2026年7〜9月期のGDPは前期比0.3%増、前年同期比1.7%増で、ロイター調査の予想（前期比0.5%増）と中央銀行の見通し（0.6%増）を下回った。4〜6月期は0.2%増からゼロ成長に下方修正された。16業種中9業種で活動が増えた一方、一次産業と財生産産業は減少した。"
+   },
+   "sources": [
+    "Statistics New Zealand",
+    "Reuters",
+    "InvestingLive"
+   ]
+  },
+  {
+   "id": "us-scotus-magazine-ban-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Law",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Supreme Court to decide whether states can ban magazines holding more than 10 rounds",
+    "ja": "米最高裁、10発超の弾倉禁止の合憲性を審理へ"
+   },
+   "summary": {
+    "en": "The U.S. Supreme Court agreed on Dec. 16 to hear a challenge to New Jersey's ban on magazines holding more than 10 rounds, limited to whether the Second and Fourteenth Amendments prohibit restrictions on large-capacity magazines. Fifteen states and the District of Columbia have such bans, according to Giffords Law Center cited by Bloomberg. Arguments are expected in spring 2027.",
+    "ja": "米連邦最高裁は12月16日、ニュージャージー州の10発超弾倉禁止を巡る事件の審理を決め、争点を大容量弾倉規制が憲法修正第2条・第14条に反するかどうかに限定した。同様の禁止は15州とワシントンD.C.にある。弁論は2027年春が見込まれる。"
+   },
+   "sources": [
+    "Reuters",
+    "USA TODAY",
+    "Bloomberg Law"
+   ]
+  },
+  {
+   "id": "mexico-cjng-el-tarjetas-fbi-dec16",
+   "region": "North America",
+   "place": "United States / Mexico",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "FBI adds alleged CJNG leader 'El Tarjetas' to Ten Most Wanted list, $10 million reward",
+    "ja": "FBI、CJNG幹部とされる「エル・タルヘタス」を最重要指名手配に追加　報奨金1000万ドル",
+    "es": "El FBI incluye al presunto líder del CJNG 'El Tarjetas' entre los diez más buscados, con recompensa de 10 millones de dólares"
+   },
+   "summary": {
+    "en": "The U.S. Justice Department announced Dec. 16 that Julio Cesar Montero Pinzon, alias El Tarjetas, an alleged senior leader of Mexico's Jalisco New Generation Cartel, was added to the FBI's Ten Most Wanted Fugitives list, with up to $10 million offered for information leading to his arrest or conviction. He faces drug, weapons and timeshare-fraud charges; listing does not establish guilt.",
+    "ja": "米司法省は12月16日、メキシコのハリスコ新世代カルテル（CJNG）幹部とされるモンテロ・ピンソン容疑者（通称エル・タルヘタス）をFBI最重要指名手配10人リストに追加したと発表した。逮捕・有罪につながる情報には最大1000万ドルの報奨金が出る。リスト掲載自体は有罪を意味しない。"
+   },
+   "sources": [
+    "U.S. Department of Justice",
+    "EFE"
+   ]
+  },
+  {
+   "id": "canada-us-trade-talks-dec16",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Carney says Canada-U.S. trade talks will continue in coming days, no deal yet",
+    "ja": "カーニー首相、カナダ・米貿易協議は今後数日も継続　合意はまだなし"
+   },
+   "summary": {
+    "en": "Prime Minister Mark Carney said Dec. 16 that Canadian and U.S. officials had held detailed trade discussions and would meet again in the coming days, with no new agreement yet, ahead of a threatened Jan. 1 doubling of the U.S. tariff on Canadian-assembled vehicles to 50%.",
+    "ja": "カナダのカーニー首相は12月16日、米当局者と詳細な貿易協議を行い今後数日中に再協議すると述べ、新たな合意はまだないと明言した。米国は1月1日にカナダ組み立て車への関税を50%へ倍増すると脅している。"
+   },
+   "sources": [
+    "Reuters",
+    "Dow Jones Newswires"
+   ]
+  },
+  {
+   "id": "argentina-senate-postpones-us-deal-dec16",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina's Senate postpones full debate on U.S. trade deal to February",
+    "ja": "アルゼンチン上院、米国との貿易協定の本格審議を2月へ延期",
+    "es": "El Senado argentino posterga hasta febrero el debate pleno del acuerdo comercial con EE. UU."
+   },
+   "summary": {
+    "en": "Senate bloc leaders agreed Dec. 16 that the Dec. 17 session would take up the 2027 budget and investment and deregulation bills but not fully debate the 68-article U.S. strategic-alliance and reciprocal trade agreement, left pending until February amid questions over compatibility with Mercosur and an EU treaty.",
+    "ja": "アルゼンチン上院の各会派は12月16日、17日の本会議で2027年予算などを扱う一方、68条からなる米国との戦略同盟・互恵貿易協定の本格審議は2月まで先送りすることで合意した。メルコスールやEU条約との整合性が論点となっている。"
+   },
+   "sources": [
+    "La Nacion",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "us-bahamas-cocaine-sanctions-dec16",
+   "region": "Caribbean",
+   "place": "Washington, United States / Bahamas",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "U.S. sanctions 17 people in Bahamas cocaine network said to move 15,000 kg a year",
+    "ja": "米国、年間1万5000キロのコカインを運ぶとされるバハマ密輸網の17人を制裁"
+   },
+   "summary": {
+    "en": "The U.S. Treasury sanctioned 17 individuals and six entities on Dec. 16, calling the Bahamas-based network the country's largest drug-trafficking organization, moving about 15,000 kilograms of cocaine a year from Colombia and Venezuela into the United States. Visa restrictions were also moved against 20 family members and associates.",
+    "ja": "米財務省は12月16日、17人と6団体を制裁対象に指定した。バハマ拠点のこの組織は同国最大の麻薬密輸組織とされ、コロンビアとベネズエラから米国へ年間約1万5000キロのコカインを運んでいたという。関係者20人へのビザ制限も進められる。"
+   },
+   "sources": [
+    "U.S. Department of the Treasury",
+    "U.S. Department of State"
+   ]
+  },
+  {
+   "id": "eu-joint-declaration-2027-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU institution presidents sign 2027 joint declaration on competitiveness, security and social model",
+    "ja": "EU機関議長ら、競争力・安全保障・社会モデルに関する2027年共同宣言に署名"
+   },
+   "summary": {
+    "en": "The presidents of the European Parliament, Council and Commission signed a Joint Declaration on Dec. 16 setting shared legislative priorities to end-2027, including deepening the single market, adopting the next EU long-term budget, accelerating defence readiness and maintaining support for Ukraine.",
+    "ja": "欧州議会、EU理事会、欧州委員会の議長らは12月16日、2027年末までの共通立法優先事項を定める共同宣言に署名した。単一市場の深化、次期EU長期予算の採択、防衛即応性の加速、ウクライナ支援の維持などが含まれる。"
+   },
+   "sources": [
+    "Council of the EU",
+    "European Commission"
+   ]
+  },
+  {
+   "id": "germany-anti-socialisation-cabinet-dec16",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German cabinet sets high hurdles for housing socialisation, countering Berlin expropriation plan",
+    "ja": "ドイツ内閣、住宅社会化に高いハードル　ベルリンの収用計画に対抗",
+    "de": "Bundeskabinett setzt hohe Huerden fuer Vergesellschaftung von Wohnungen"
+   },
+   "summary": {
+    "en": "Germany's cabinet approved key points Dec. 16 for a law allowing socialisation of private housing only as a last resort, only for market-dominant landlords amid severe shortage, with one-off compensation at market value. Berlin parties had targeted firms with more than 10,000 flats and up to 16 billion euros; a draft law is still to be written.",
+    "ja": "ドイツ内閣は12月16日、民間住宅の社会化を最後の手段に限り、市場支配的な家主のみを対象とし市場価格で一括補償する投資保護法の骨子を承認した。ベルリンでは1万戸超保有企業を対象に最大160億ユーロを充てる案が協議されていた。法案はこれから作成される。"
+   },
+   "sources": [
+    "Reuters",
+    "dpa"
+   ]
+  },
+  {
+   "id": "uk-flash-pmi-505-dec16",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UK flash composite PMI slumps to 50.5 in December, below all forecasts, ahead of Bank of England decision",
+    "ja": "英国12月速報総合PMI、50.5へ急落し全予想下回る　中銀決定前"
+   },
+   "summary": {
+    "en": "Britain's preliminary S&P Global composite PMI fell to 50.5 in December from 53.4 in November, below all forecasts in a Reuters poll and barely above the 50 growth threshold. November CPI held at 3.6% year on year; most economists polled expected the Bank of England to raise Bank Rate to 4.25% on Dec. 17, though market pricing for a hike slipped to about 70-74%.",
+    "ja": "英国のS&Pグローバル速報総合PMIは12月に50.5となり、11月の53.4から低下してロイター調査の全予想を下回った。11月CPIは前年比3.6%で横ばい。エコノミストの大半はイングランド銀行が17日に政策金利を4.25%へ引き上げると予想するが、市場の織り込みは約70〜74%へ低下した。"
+   },
+   "sources": [
+    "Reuters",
+    "S&P Global"
+   ]
+  },
+  {
+   "id": "liberia-gaza-stabilisation-force-dec16",
+   "region": "Africa",
+   "place": "Monrovia, Liberia",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Liberia considers joining Gaza stabilisation force after eight-member delegation visits Israel",
+    "ja": "リベリア、ガザ安定化部隊への参加を検討　8人代表団がイスラエル訪問"
+   },
+   "summary": {
+    "en": "Liberia is considering joining the international stabilisation force for Gaza after sending an eight-member military delegation to Israel on Dec. 11 for pre-deployment surveys, its defence ministry spokesperson told AP. The force could enter Gaza in 30 to 60 days, officials said; no Liberian decision was announced.",
+    "ja": "リベリアは、12月11日に8人の軍事代表団を配置前調査のためイスラエルへ派遣したことを受け、ガザ国際安定化部隊への参加を検討していると国防省報道官がAPに述べた。部隊は30〜60日以内にガザ入りし得るという。リベリアの決定は未発表。"
+   },
+   "sources": [
+    "Associated Press"
+   ]
+  },
+  {
+   "id": "kenya-budget-controller-dispute-dec16",
+   "region": "Africa",
+   "place": "Nairobi, Kenya",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kenya treasury chief defends Sh38.9 billion extra spending blocked by budget controller",
+    "ja": "ケニア財務長官、予算管理官が止めた389億シリング追加支出を擁護"
+   },
+   "summary": {
+    "en": "Treasury Cabinet Secretary John Mbadi on Dec. 16 defended approving 38.9 billion Kenyan shillings in additional spending for 12 agencies outside the approved budget in July-September 2026, after the Controller of Budget declined to authorise withdrawals citing unanswered queries.",
+    "ja": "ケニアのムバディ財務長官は12月16日、2026年7〜9月に予算外で12機関向け389億ケニアシリングの追加支出を承認したことを擁護した。予算管理官は照会への回答不十分として引き出しを認めていなかった。"
+   },
+   "sources": [
+    "Daily Nation",
+    "Kenyans.co.ke"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-test-dec16",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Cummins and Hazlewood out of Adelaide Test starting Dec. 17; Smith to captain Australia",
+    "ja": "17日開始のアデレード・テスト、豪カミンズとヘイズルウッド欠場　スミスが主将"
+   },
+   "summary": {
+    "en": "Australia captain Pat Cummins (shoulder) and Josh Hazlewood (back) were ruled out of the second Test against New Zealand at Adelaide Oval, Dec. 17-21, with Steve Smith captaining. New Zealand are also without Will O'Rourke and Matt Henry. The four-Test series is level after a drawn first Test in Perth.",
+    "ja": "オーストラリア主将カミンズ（肩）とヘイズルウッド（腰）が、17〜21日のアデレードでのニュージーランド戦第2テストを欠場し、スミスが主将を務める。NZもオルークとヘンリーを欠く。4試合シリーズは第1テスト引き分けで互角。"
+   },
+   "sources": [
+    "Cricket Australia",
+    "BBC Sport"
+   ]
+  },
+  {
+   "id": "japan-takaichi-koike-tax-meeting-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Takaichi to meet Tokyo governor Koike as early as Dec. 17 over local tax redistribution plan",
+    "ja": "高市首相、17日にも小池都知事と会談へ　地方税収の偏在是正で最終判断"
+   },
+   "summary": {
+    "en": "Prime Minister Sanae Takaichi is arranging to meet Tokyo governor Yuriko Koike as early as Dec. 17 over a plan to raise the share of corporate enterprise tax collected for redistribution from about 30% to the 50% range in the FY2027 tax reform, Jiji and Sankei reported Dec. 16. Tokyo opposes the change, which would collect an additional 500-600 billion yen from the capital.",
+    "ja": "高市首相は、法人事業税収から地方再配分のために徴収する割合を約3割から5割台へ引き上げる2027年度税制改正案をめぐり、17日にも小池都知事と会談する方向で調整していると時事通信と産経新聞が16日に報じた。東京都は追加で5000億〜6000億円を徴収されることに反発している。"
+   },
+   "sources": [
+    "Jiji Press",
+    "Sankei Shimbun"
+   ]
+  },
+  {
+   "id": "korea-kospi-rebound-close-dec16",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Markets",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kospi closes up 0.6% at 5,039.69 on Dec. 16 after falling below 5,000 in morning selloff",
+    "ja": "韓国KOSPI、16日は0.6%高の5039.69で引け　朝方5000割れから反転",
+    "ko": "코스피, 16일 0.6% 오른 5039.69 마감… 장중 5000선 하회 후 반등"
+   },
+   "summary": {
+    "en": "South Korea's Kospi closed 0.6% higher at 5,039.69 on Dec. 16, reversing a morning plunge of nearly 3% below 5,000, as SK hynix rose. Japan's Nikkei 225 closed 0.3% lower at 58,033.11, Taiwan's Taiex climbed 2.1%, and Hong Kong's Hang Seng fell about 0.8% to its lowest in more than a year, AP reported.",
+    "ja": "韓国のKOSPIは16日、朝方に一時3%近く下落して5000を割り込んだ後反転し、0.6%高の5039.69で引けた。日経平均は0.3%安の5万8033円11銭、台湾加権指数は2.1%高、香港ハンセン指数は約0.8%安で1年超ぶりの安値だった（AP）。"
+   },
+   "sources": [
+    "Associated Press",
+    "Yonhap"
+   ]
+  },
   {
    "id": "us-stocks-close-dec16",
    "region": "North America",
