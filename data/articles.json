@@ -1,6 +1,69 @@
 {
  "briefs": [
   {
+   "id": "indonesia-bina-great-sale",
+   "region": "Asia",
+   "place": "Indonesia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia's BINA Great Sale opens with Rp45 trillion transaction target through Jan. 10",
+    "ja": "インドネシア年末セール開始、取引目標45兆ルピア"
+   },
+   "sources": [
+    "Kabar18",
+    "NTVNews.id / Trade Ministry"
+   ]
+  },
+  {
+   "id": "malaysia-lcs-denial",
+   "region": "Asia",
+   "place": "Malaysia",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Malaysia defence minister denies 2027 littoral combat ship will lack combat capability; ATMACA missiles not ready at handover",
+    "ja": "マレーシア国防相、2027年引き渡し沿岸戦闘艦の戦闘能力不足を否定　ATMACAミサイルは引き渡し時未搭載"
+   },
+   "sources": [
+    "Berita Harian"
+   ]
+  },
+  {
+   "id": "canada-quebec-port-299m",
+   "region": "North America",
+   "place": "Canada",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada pledges up to C$299.6 million for Port of Quebec modernisation, five berths",
+    "ja": "カナダ、ケベック港近代化に最大2億9960万カナダドル　岸壁5カ所"
+   },
+   "sources": [
+    "Transport Canada",
+    "Port de Quebec"
+   ]
+  },
+  {
+   "id": "irgc-hormuz-vessel-claim",
+   "region": "Middle East",
+   "place": "Iran / Hormuz",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "IRGC claims capture of third US unmanned surface vessel in Hormuz, hull 307; separate cargo-ship fire claim unconfirmed",
+    "ja": "イラン革命防衛隊、ホルムズで米無人水上艇3隻目拿捕と主張　貨物船炎上の発表は未確認"
+   },
+   "sources": [
+    "IMNA (IRGC statement)",
+    "Asr Iran"
+   ]
+  },
+  {
    "id": "korea-employment-nov-94k",
    "region": "Asia",
    "place": "South Korea",
@@ -1984,9 +2047,171 @@
    ]
   }
  ],
- "edition": "2026-12-16 10:41 JST",
+ "edition": "2026-12-16 11:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "pretti-officer-murder-charge",
+   "region": "North America",
+   "place": "USA",
+   "field": "Law",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Border Patrol agent charged with 2 counts of second-degree murder in Alex Pretti killing; nationwide warrant issued",
+    "ja": "米国境警備隊員、プレッティ氏射殺で第2級殺人2件で起訴　全米逮捕状"
+   },
+   "summary": {
+    "en": "Hennepin County charged Jesus Ochoa, 44, who allegedly fired 8 of the 10 shots that killed ICU nurse Alex Pretti, 37, on Jan. 24; each count carries up to 40 years. It is the first murder charge against an immigration officer from Operation Metro Surge; Ochoa, believed to be in Texas, was not in custody.",
+    "ja": "ヘネピン郡は、1月24日に集中治療室看護師アレックス・プレッティ氏（37）を殺した10発中8発を発射したとされるヘスス・オチョア隊員（44）を起訴した。各訴因の最高刑は40年で、移民取締作戦「メトロ・サージ」関連で移民担当官が殺人罪に問われるのは初めて。テキサス州にいるとみられる同隊員の身柄は拘束されていない。"
+   },
+   "sources": [
+    "USA Today",
+    "Wall Street Journal",
+    "CNN",
+    "Reuters via Channel NewsAsia"
+   ]
+  },
+  {
+   "id": "eu-sakharov-icc-2026",
+   "region": "Europe",
+   "place": "France / ICC",
+   "field": "Human Rights",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "European Parliament awards 2026 Sakharov Prize to ICC; €50,000 to go to victims' fund",
+    "ja": "欧州議会、2026年サハロフ賞を国際刑事裁判所（ICC）に授与　賞金5万ユーロは被害者基金へ"
+   },
+   "summary": {
+    "en": "Parliament President Roberta Metsola presented the prize to the International Criminal Court and its staff in Strasbourg on Tuesday, amid US sanctions on the court. First Vice-President Rosario Salvatore Aitala said the €50,000 prize will go entirely to the ICC Trust Fund for Victims; Court President Tomoko Akane was absent for unspecified unforeseen circumstances.",
+    "ja": "欧州議会のメツォラ議長は15日、ストラスブールで国際刑事裁判所（ICC）とその職員にサハロフ賞を授与した。米国がICCに制裁を科す中での授与で、アイタラ第一副所長は賞金5万ユーロ全額をICC被害者信託基金に充てると述べた。赤根智子所長は「予期せぬ事情」で欠席した。"
+   },
+   "sources": [
+    "Vatican News",
+    "Focus Europe",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "france-cyber-law-15000",
+   "region": "Europe",
+   "place": "France",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France expands cybersecurity obligations from 500 to more than 15,000 organisations",
+    "ja": "フランス、サイバーセキュリティ義務の対象を500から1万5000超の組織へ拡大"
+   },
+   "summary": {
+    "en": "The National Assembly adopted a bill on Tuesday expanding cybersecurity obligations to more than 15,000 organisations, up from 500, Prime Minister Sebastien Lecornu said. The move followed an October incident in which hackers seized control of cooling units at hundreds of French supermarkets.",
+    "ja": "フランス国民議会は15日、サイバーセキュリティ義務の対象を500組織から1万5000超へ拡大する法案を採択したとルコルニュ首相が述べた。10月には数百のスーパーマーケットの冷却装置が乗っ取られる事件があった。"
+   },
+   "sources": [
+    "Channel News Asia"
+   ]
+  },
+  {
+   "id": "nz-cyber-stockpiling-advisory",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "New Zealand tells households to keep 3 days of food, water, toilet paper and cash for cyberattacks",
+    "ja": "ニュージーランド、サイバー攻撃に備え3日分の食料・水・現金備蓄を勧告"
+   },
+   "summary": {
+    "en": "The National Emergency Management Agency issued the government's first public cyber-threat preparedness advisory, urging households to hold three days of essentials and some cash. The Reserve Bank also advised considering an account at a second bank; officials said serious cybercriminal activity in the year to June exceeded the previous five years combined.",
+    "ja": "ニュージーランド国家緊急事態管理局は政府初のサイバー脅威対策勧告を出し、各家庭に3日分の必需品と現金の備蓄を求めた。中央銀行は別銀行にも口座を持つよう促し、当局は6月までの1年間の深刻なサイバー犯罪が過去5年合計を上回ったとした。"
+   },
+   "sources": [
+    "The Guardian",
+    "RNZ",
+    "Newstalk ZB"
+   ]
+  },
+  {
+   "id": "korea-strategic-tech-roadmap",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea unveils roadmap for 55 strategic technologies, with 13.7 trillion won in 2027 R&D",
+    "ja": "韓国、重点技術55件のロードマップ公表　2027年研究開発に13.7兆ウォン"
+   },
+   "summary": {
+    "en": "The science ministry on Dec. 16 presented a mission roadmap covering 10 fields and 55 priority technologies, including small modular reactors, fusion, quantum, space and advanced biotechnology. The 2027 government R&D budget includes 13.7 trillion won for NEXT strategic technologies and 3.6 trillion won for seven SEED projects.",
+    "ja": "韓国科学技術情報通信部は12月16日、小型モジュール炉、核融合、量子、宇宙、先端バイオを含む10分野・55重点技術の国家戦略技術ロードマップを発表した。2027年政府研究開発予算には戦略技術向け13兆7000億ウォンと、7大SEED事業向け3兆6000億ウォンが計上されている。"
+   },
+   "sources": [
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "china-fx-trading-nov-48tn",
+   "region": "Asia",
+   "place": "China",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China FX trading hits US$4.8 trillion in November, up 40% year on year",
+    "ja": "中国の11月外為取引高4.8兆ドル、前年比40％増"
+   },
+   "summary": {
+    "en": "The State Administration of Foreign Exchange said November foreign-exchange market turnover was US$4.8 trillion, up 27% from the previous month and 40% year on year. It also said foreign net purchases of domestic bonds and stocks recovered somewhat.",
+    "ja": "中国国家外貨管理局によると、11月の外国為替市場取引高は4.8兆ドルで、前月比27％増、前年同月比40％増だった。外国投資家による国内債券・株式の純購入もやや回復したという。"
+   },
+   "sources": [
+    "Sina Finance (SAFE)"
+   ]
+  },
+  {
+   "id": "us-markets-dec15-dow-786",
+   "region": "North America",
+   "place": "USA",
+   "field": "Markets",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Dow falls 786 points (-1.62%) and Nasdaq -0.87%; both erase 2026 gains",
+    "ja": "ダウ786ドル安（-1.62％）、ナスダックも2026年の上昇分を消失"
+   },
+   "summary": {
+    "en": "The Dow closed at 47,713.51 and the Nasdaq at 23,106.43, with the S&P 500 down 1.30% to 6,893.46, amid AI-demand and inflation fears; Nvidia fell 3.56% to US$119.22, its lowest since May 2025, while Oracle rose 9.9%.",
+    "ja": "ダウ平均は47,713.51、ナスダックは23,106.43で終了し、S&P500は1.30％安の6,893.46だった。AI需要とインフレ懸念が重しとなり、エヌビディアは3.56％安の119.22ドルと2025年5月以来の安値、オラクルは9.9％高だった。"
+   },
+   "sources": [
+    "Wall Street Journal",
+    "AP/Reuters market wraps"
+   ]
+  },
+  {
+   "id": "us-house-college-sports-act",
+   "region": "North America",
+   "place": "USA",
+   "field": "Sport",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US House passes Protect College Sports Act 218-205; amended bill returns to Senate",
+    "ja": "米下院、大学スポーツ法案を218対205で可決　上院へ差し戻し"
+   },
+   "summary": {
+    "en": "The revised bill, adding coach-buyout caps at no more than annual salary, a 20% cap on international athletes per roster and a Power-4 conference limit raised from 20 to 22 schools, passed with 184 Democrats and 21 Republicans against. The Senate passed an earlier version 77-22 in September and must ratify the changes before Congress ends Jan. 3.",
+    "ja": "監督解任違約金の上限（年俸以下）、外国人選手の登録枠20％上限、強豪カンファレンス上限の20校から22校への引き上げを加えた修正案が可決された。反対は民主党184人と共和党21人。9月に別案を77対22で可決した上院が、1月3日の会期終了までに修正を承認する必要がある。"
+   },
+   "sources": [
+    "House Energy and Commerce Committee",
+    "NBC Sports",
+    "On3"
+   ]
+  },
   {
    "id": "uganda-muntu-arrest",
    "region": "Africa",
