@@ -1,6 +1,107 @@
 {
  "briefs": [
   {
+   "id": "drc-copper-cobalt-45-firms-hold-dec15",
+   "region": "Africa",
+   "place": "Haut-Katanga, DR Congo",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "DR Congo customs holds copper and cobalt exports of 45 firms over fuel documents (Dec. 10 notice)",
+    "ja": "コンゴ民主共和国税関、燃料書類を巡り45社の銅・コバルト輸出を留置（12月10日付通知）"
+   },
+   "sources": [
+    "Reuters",
+    "Bloomberg via Mining and Business"
+   ]
+  },
+  {
+   "id": "india-ipl-auction-pathirana-record-dec16",
+   "region": "Asia",
+   "place": "Goa, India",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Sri Lanka's Pathirana becomes IPL's most expensive signing at 28 crore rupees; uncapped Joon fetches 19.75 crore",
+    "ja": "スリランカのパティラナ、IPL史上最高額28クローレ　未代表ジューンも19.75クローレ"
+   },
+   "sources": [
+    "The Hindu",
+    "Times of India"
+   ]
+  },
+  {
+   "id": "brazil-cmo-budget2027-dec16",
+   "region": "Americas",
+   "place": "Brasília, Brazil",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil budget committee votes Dec. 16 on 2027 budget report (0.5% of GDP surplus target); full Congress vote set Dec. 17, no result yet",
+    "ja": "ブラジル予算委員会、16日に2027年予算報告を採決へ（黒字目標GDP比0.5％）　本会議は17日予定、結果はまだ"
+   },
+   "sources": [
+    "UOL Economia",
+    "Ulti"
+   ]
+  },
+  {
+   "id": "bolivia-marijuana-42t-challapata-dec16",
+   "region": "Americas",
+   "place": "Challapata, Bolivia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolivia seizes 4.24 tonnes of marijuana bound for Chile, largest haul of year; police then attacked, minister says (single source)",
+    "ja": "ボリビア、チリ向け大麻4.24トンを押収し今年最大　直後に警察が襲撃されたと内相（単独報道）"
+   },
+   "sources": [
+    "Infobae"
+   ]
+  },
+  {
+   "id": "poland-g20-invite-2027-30-dec16",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Poland invited to next four G20 summits, 2027-30, ING reports (single source); November CPI confirmed at 3.1%",
+    "ja": "ポーランド、2027〜30年のG20首脳会議4回に招待とING（単独報道）　11月CPIは3.1％で確定"
+   },
+   "sources": [
+    "ING Economic Service"
+   ]
+  },
+  {
+   "id": "syria-israel-talks-partial-withdrawal-dec16",
+   "region": "Middle East",
+   "place": "Damascus, Syria",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Damascus seeks partial Israeli withdrawal before resuming talks, source close to Syrian government says (single source)",
+    "ja": "ダマスカス、交渉再開前にイスラエルの部分的撤退求める　シリア政府筋（単独報道）"
+   },
+   "sources": [
+    "Kan via Al Mashhad"
+   ]
+  },
+  {
+   "id": "aes-ouagadougou-preparatory-dec16",
+   "region": "Africa",
+   "place": "Ouagadougou, Burkina Faso",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sahel confederation officials open Dec. 16-18 preparatory meeting in Ouagadougou (single source)",
+    "ja": "サヘル国家連合、ワガドゥグで12月16〜18日の準備会合開始（単独報道）"
+   },
+   "sources": [
+    "Burkina24"
+   ]
+  },
+  {
    "id": "cricket-cummins-hazlewood-out-adelaide-dec16",
    "region": "Oceania",
    "place": "Adelaide, Australia",
@@ -3475,9 +3576,160 @@
    ]
   }
  ],
- "edition": "2026-12-16 23:41 JST",
- "edition_date": "2026-12-16",
+ "edition": "2026-12-17 00:11 JST",
+ "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "iraq-basra-two-tankers-drone-dec16",
+   "region": "Middle East",
+   "place": "Basra, Iraq",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Drones hit two tankers near Basra, one ablaze; third targeted over 100 nautical miles offshore, officials say",
+    "ja": "バスラ沖でタンカー2隻がドローン攻撃、1隻炎上　沖合100海里超でも第3の標的と当局",
+    "es": "Drones alcanzan dos petroleros cerca de Basora, uno en llamas; un tercero fue atacado a más de 100 millas náuticas, según funcionarios"
+   },
+   "summary": {
+    "en": "Drones hit two petroleum-product tankers during loading about 7-8 km west of Basra port on Dec. 16, setting one ablaze and prompting crew evacuations, with no casualties reported. Iraqi officials told Reuters a third tanker carrying Iraqi crude was targeted more than 100 nautical miles from Basra's ports, a day after the tanker Pure Point was struck.",
+    "ja": "16日、バスラ港の西7〜8kmで荷役中の石油製品タンカー2隻がドローン攻撃を受け、1隻が炎上し乗員が避難した。死傷者の報告はない。イラク当局はロイターに、バスラ沖100海里超でもイラク原油を積んだ第3のタンカーが狙われたと語った。前日にはPure Pointが被弾していた。"
+   },
+   "sources": [
+    "Reuters",
+    "Iraq Security Media Cell via INA",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "us-flash-pmi-dec16-513",
+   "region": "Americas",
+   "place": "United States",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US flash composite PMI falls to 51.3 in December, lowest since March; factory output contracts at 49.2",
+    "ja": "米12月速報PMI総合51.3、3月以来の低水準　工場生産は49.2で縮小",
+    "es": "El PMI compuesto preliminar de EE. UU. cae a 51,3 en diciembre, el más bajo desde marzo; la producción fabril se contrae a 49,2"
+   },
+   "summary": {
+    "en": "S&P Global's flash composite PMI fell to 51.3 from 53.7 in November (forecast 54.2); manufacturing PMI was 52.2 (forecast 54.0) and services 51.7. The factory output index dropped to 49.2 from 53.1, its first contraction since May 2025. The figures were released at 14:45 GMT on Dec. 16.",
+    "ja": "S&Pグローバル速報総合PMIは11月の53.7から51.3へ低下した（予想54.2）。製造業52.2、サービス51.7。工場生産指数は53.1から49.2へ落ち、2025年5月以来の縮小圏となった。12月16日14:45 GMT発表。"
+   },
+   "sources": [
+    "Reuters",
+    "FXStreet"
+   ]
+  },
+  {
+   "id": "west-bank-settlements-2688",
+   "region": "Middle East",
+   "place": "Talmon and Efrat, West Bank",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israel advances 1,585 settlement homes in Talmon and Efrat; session total disputed at 2,481-2,864",
+    "ja": "イスラエル、タルモンとエフラトの入植住宅1,585戸を前進　会合全体は2,481〜2,864戸で食い違い",
+    "ar": "إسرائيل تدفع ببناء 1585 وحدة استيطانية في طلمون وإفرات"
+   },
+   "summary": {
+    "en": "The Higher Planning Council approved for deposit 1,073 units in Talmon and 512 in Efrat on Dec. 16, opening public objections rather than granting final approval. Peace Now counts 2,481 units approved in the session, while Channel 14 reports 2,864 in 16 communities; the pre-session agenda was 2,688 units per Peace Now and Haaretz and 2,698 per the Palestinian CWRC.",
+    "ja": "高等計画評議会は16日、タルモン1,073戸とエフラト512戸を「預託承認」し、最終承認ではなく異議申立ての段階へ進めた。会合全体はPeace Nowが2,481戸、Channel 14が16地区2,864戸と数え、事前議題は2,688戸（Peace Now／Haaretz）と2,698戸（パレスチナCWRC）で食い違う。"
+   },
+   "sources": [
+    "Israel National News via Clash Report",
+    "Peace Now",
+    "Channel 14",
+    "Haaretz"
+   ]
+  },
+  {
+   "id": "conmebol-worldcup2030-8slots-dec16",
+   "region": "Americas",
+   "place": "Doha, Qatar / South America",
+   "field": "Sport",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "FIFA Council gives South America up to 8 places at 2030 World Cup: 3 hosts, 3 direct, 2 playoff",
+    "ja": "FIFA理事会、南米に2030年W杯最大8枠を承認　開催国3＋直接3＋プレーオフ2",
+    "es": "El Consejo de la FIFA otorga a Sudamérica hasta 8 plazas en el Mundial 2030: 3 anfitriones, 3 directas y 2 de repechaje",
+    "pt": "Conselho da FIFA concede à América do Sul até 8 vagas na Copa de 2030: 3 anfitriões, 3 diretas e 2 na repescagem"
+   },
+   "summary": {
+    "en": "The FIFA Council in Doha on Dec. 16 confirmed Argentina, Uruguay and Paraguay qualify as co-hosts, with three more direct Conmebol places and two intercontinental playoff spots for the other seven nations — up to 8 of 10 South American teams at the 2030 World Cup. The tournament size stays at 48 teams.",
+    "ja": "12月16日ドーハのFIFA理事会で、共催のアルゼンチン・ウルグアイ・パラグアイの出場確定に加え、南米予選直接3枠と大陸間プレーオフ2枠が承認された。南米10か国中最大8か国が出場可能となる。出場国数は48のまま。"
+   },
+   "sources": [
+    "La Nación",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "philippines-afp-china-expansion-dec16",
+   "region": "Asia",
+   "place": "Manila / Philippine Rise",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Philippines says China expanded maritime operations to Philippine Rise and northern islands in 2026",
+    "ja": "フィリピン軍、中国の海上活動がフィリピン海溝・北部島嶼へ拡大と発表"
+   },
+   "summary": {
+    "en": "The Armed Forces of the Philippines said on Dec. 16 that Chinese navy, coast guard, maritime militia and research vessels expanded operations beyond the West Philippine Sea to the Philippine Rise, Bajo de Masinloc and the northern islands, shifting 'from presence by numbers to presence by capability', with aircraft and bomber coordination over Bajo de Masinloc. The AFP said it monitored 26 Chinese navy and coast-guard vessels at four features on Dec. 8-14, though its published breakdown sums to 24. China had not responded in the reports.",
+    "ja": "フィリピン軍は12月16日、中国の海軍・海警・海上民兵・調査船の活動が西フィリピン海を越え、フィリピン海溝、バホ・デ・マシンロック、北部島嶼へ拡大し、「数から能力へ」転換したと発表した。12月8〜14日に4地点で中国船26隻を確認したとされるが、公表された内訳の合計は24隻で不一致がある。中国側の反応は報道になかった。"
+   },
+   "sources": [
+    "GMA Network",
+    "ABS-CBN",
+    "Philippine News Agency"
+   ]
+  },
+  {
+   "id": "eu-fishing-quotas-2027-dec16",
+   "region": "Europe",
+   "place": "Brussels, EU",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU agrees 2027 fishing limits: Iberian Norway lobster +46%, Biscay Norway lobster -52%",
+    "ja": "EU、2027年漁獲枠で合意　イベリアのアカザエビ+46％、ビスケー湾は-52％"
+   },
+   "summary": {
+    "en": "EU fisheries ministers agreed 2027 catch and effort limits early on Dec. 16, covering 21 EU-managed Atlantic and North Sea TACs plus Mediterranean and Black Sea limits, applying from Jan. 1, 2027. Iberian Norway lobster rises 46% and anglerfish 22%, while Biscay Norway lobster falls 52%, southern hake 15% and Biscay sole 9% to 2,271 tonnes.",
+    "ja": "EU漁業相は16日未明、2027年の漁獲・操業枠で合意した。大西洋・北海のEU単独管理21枠と地中海・黒海の制限を含み、2027年1月1日から適用される。イベリアのアカザエビは46％増、アンコウ22％増の一方、ビスケー湾のアカザエビは52％減、南部メルルーサ15％減、ビスケー湾シタビラメは9％減の2,271トン。"
+   },
+   "sources": [
+    "Council of the EU",
+    "European Commission",
+    "The Fishing Daily"
+   ]
+  },
+  {
+   "id": "mexico-electric-grid-72470m-dec16",
+   "region": "Americas",
+   "place": "Mexico City, Mexico",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico puts 72.47bn pesos into distribution grid, targets 99.99% electricity coverage by end-2028",
+    "ja": "メキシコ、配電網に724億7,000万ペソ　2028年末までに電力普及率99.99％目標",
+    "es": "México destina 72.470 millones de pesos a la red de distribución y apunta a una cobertura eléctrica del 99,99% para finales de 2028"
+   },
+   "summary": {
+    "en": "Energy Secretary Luz Elena González said on Dec. 16 the 2025-2030 distribution programme totals 72,470 million pesos: 97 new substations, 95 expansions, 6,875 network modernisations and 42,221 electrification works for 557,817 people without service. About 48% of the investment has been assigned so far.",
+    "ja": "エネルギー相は12月16日、2025〜30年の配電計画総額724億7,000万ペソを発表した。新変電所97、拡張95、網近代化6,875件、未電化55万7,817人向け工事4万2,221件を含む。投資の約48％を割当済み。"
+   },
+   "sources": [
+    "Excélsior",
+    "Reporte Índigo"
+   ]
+  },
   {
    "id": "france-censure-dec16-vote",
    "region": "Europe",
@@ -6759,27 +7011,6 @@
    ]
   },
   {
-   "id": "west-bank-settlements-2688",
-   "region": "Middle East",
-   "place": "West Bank",
-   "field": "Politics",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Israeli planning council to weigh 2,688 new settlement homes in West Bank on Dec 16",
-    "ja": "イスラエル高等計画評議会、西岸の入植地住宅2,688戸を16日に審議へ",
-    "ar": "المجلس الأعلى للتخطيط الإسرائيلي يناقش 2688 وحدة استيطانية في الضفة الغربية"
-   },
-   "summary": {
-    "en": "Israel's Higher Planning Council is to discuss plans for 2,688 housing units in West Bank settlements on Dec 16, including a new Talmon neighbourhood of 1,065 units and retroactive legalisation of several outposts, Haaretz and Peace Now reported on Dec 15. Peace Now counts 16,011 units advanced in 2026, the second-highest annual figure on record. The plans are not yet approved.",
-    "ja": "イスラエルの高等計画評議会は12月16日、西岸入植地の住宅2,688戸の計画を審議する。タルモンの新地区1,065戸や複数の仮設地区の遡及合法化を含むと、ハアレツとピース・ナウが15日に報じた。ピース・ナウの集計では2026年の推進計画は16,011戸で記録上2番目に多い。承認はまだされていない。"
-   },
-   "sources": [
-    "Haaretz",
-    "Peace Now"
-   ]
-  },
-  {
    "id": "beirut-blast-summons-30",
    "region": "Middle East",
    "place": "Lebanon",
@@ -7413,18 +7644,20 @@
    "place": "Thailand",
    "field": "Society",
    "date": "2026-12-16",
-   "tag": "ONGOING",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "King lights symbolic cremation flame for Queen Mother Sirikit; actual cremation set for 22:00 ICT",
-    "ja": "国王、シリキット王太后の象徴的火葬の火を点火　実際の火葬は22時予定"
+    "en": "Thailand's King leads symbolic cremation rite for Queen Mother Sirikit; actual cremation rite set for 22:00 ICT",
+    "ja": "タイ国王、シリキット王太后の象徴的火葬儀礼を主宰　実際の火葬は現地22時予定"
    },
    "summary": {
-    "en": "King Maha Vajiralongkorn and Queen Suthida ascended the crematorium and lit the sandalwood-flower flame on Dec. 16, with nine rifle volleys and a 21-gun artillery salute, before returning to Amphorn Sathan Throne Hall, Thai PBS reported. The actual cremation was still scheduled for 22:00 ICT (00:00 JST Dec. 17), with 973 booths for the public to lay sandalwood flowers.",
-    "ja": "ワチラロンコン国王とスティダー王妃は16日、火葬場に上がって白檀の花の火を点火し、小銃9発と礼砲21発が鳴らされた後、アンポーン・サターン宮殿に戻ったとThai PBSが報じた。実際の火葬は22時（日本時間17日0時）予定で、国民が白檀の花を供えるブースは973カ所設けられた。"
+    "en": "The official schedule (Royal Gazette, via Thai PBS and Sanook) was: 16:30 ICT merit-making ceremony, 17:30 symbolic cremation rite on the Royal Crematorium at Sanam Luang (Nation Thailand reports the King placed sandalwood flowers at about 18:20), 21:00 preparations behind closed screens and 22:00 the actual cremation rite with the Royal Family. The 16:30 in some English reports is the ceremony start, not the cremation. Representatives of 15 countries attended and Dec. 16 was a special public holiday; Sirikit died on Oct. 24, 2025, aged 93.",
+    "ja": "公式日程は16:30 ICT読経、17:30象徴的火葬儀礼（国王の白檀花献上は約18:20とNation報道）、21:00準備、22:00実際の火葬儀礼。一部の英語報道の「16:30」は儀式開始時刻であり火葬時刻ではない。15か国の代表が参列し、16日は特別公休日だった。シリキット王太后は2025年10月24日に93歳で死去した。"
    },
    "sources": [
     "Thai PBS",
-    "Thansettakij"
+    "Sanook",
+    "Nation Thailand",
+    "People's Daily"
    ]
   },
   {
@@ -8685,12 +8918,14 @@
     "ja": "コンゴ民主共和国エボラ、確認症例1万3,278件・死者6,635人（12月15日報告）"
    },
    "summary": {
-    "en": "A situation report released Dec 15, with data as of Dec 13, put DR Congo's Ebola outbreak at 13,278 confirmed cases and 6,635 deaths, a fatality rate near 50%, across 69 health zones in 8 provinces. Ituri and North Kivu account for 94.3% of cases.",
-    "ja": "12月15日に公表された状況報告（13日時点のデータ）では、コンゴ民主共和国のエボラは確認症例1万3,278件、死者6,635人、致死率約50%で、8州69保健区に及ぶ。イトゥリと北キブが症例の94.3%を占める。"
+    "en": "A situation report released Dec. 15, with data as of Dec. 13, put DR Congo's Ebola outbreak at 13,278 confirmed cases and 6,635 deaths, a fatality rate of 50%, up from about 20% in early June and 46% in mid-August. Of 67 newly confirmed cases in the latest bulletin, 51 were in North Kivu (26 in Beni) and 15 in Ituri; WHO reported about 34,000 people displaced after two attacks in Mabalako, including about 1,000 untraced contacts.",
+    "ja": "12月15日に公表された状況報告（13日時点のデータ）では、コンゴ民主共和国のエボラは確認症例1万3,278件、死者6,635人、致死率50％で、6月初めの約20％、8月中旬の46％から上昇した。最新速報の新規確定67人のうち51人が北キブ州（ベニ26人）、15人がイトゥリ州。WHOはマバラコでの2度の襲撃で約34,000人が避難し、未追跡接触者が約1,000人いると報告した。"
    },
    "sources": [
     "Xinhua via NDTV",
-    "Premium Times citing Africa CDC"
+    "Premium Times citing Africa CDC",
+    "Reuters",
+    "WHO"
    ]
   },
   {
