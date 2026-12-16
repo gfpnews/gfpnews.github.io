@@ -1,6 +1,118 @@
 {
  "briefs": [
   {
+   "id": "korea-employment-nov-94k",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea November employment rises only 94,000 year on year, smallest increase in five months; jobs project pledged",
+    "ja": "韓国11月就業者、前年比9万4000人増にとどまる　5カ月ぶりの小ささ、雇用プロジェクト公約"
+   },
+   "sources": [
+    "Yonhap via Naver",
+    "Asia Business Daily",
+    "NewsPim"
+   ]
+  },
+  {
+   "id": "australia-cyber-wave-dec16",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Australia investigating criminal-group links to pre-Christmas cyberattack wave; Woolworths online suspended over a week",
+    "ja": "豪、クリスマス前のサイバー攻撃多発と犯罪組織の関連を捜査　ウールワースのオンライン販売は1週間超停止"
+   },
+   "sources": [
+    "Reuters via BusinessWorld"
+   ]
+  },
+  {
+   "id": "canada-cyber-assessment-2027",
+   "region": "North America",
+   "place": "Canada",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada cyber assessment: Russia and China pre-positioning in Western systems; Ottawa urges cash on hand, framework by March 2027",
+    "ja": "カナダのサイバー脅威評価、ロシアと中国が西側システムに事前潜入　政府は現金備蓄を呼びかけ、2027年3月までに枠組み"
+   },
+   "sources": [
+    "CBC",
+    "RL News"
+   ]
+  },
+  {
+   "id": "berlin-rigaer-eviction",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Society",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Berlin Rigaer 94 eviction: 56 detained, 8 police injured, 4 flats handed to owner after 17-hour operation",
+    "ja": "ベルリン・リーガー通り94番地の立ち退き執行、56人拘束・警官8人負傷　17時間で4戸を所有者へ引き渡し"
+   },
+   "sources": [
+    "dpa via Rock FM",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "kallas-ramallah-eu-support",
+   "region": "Middle East",
+   "place": "Palestine / EU",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Kallas in Ramallah links future EU support to reform and elections; €217m+ aid this year, up to €1.6bn for 2025-2027",
+    "ja": "カラスEU上級代表、ラマラで今後のEU支援を改革・選挙と連動　今年2億1700万ユーロ超、2025〜27年で最大16億ユーロ"
+   },
+   "sources": [
+    "Quds Net",
+    "Shorouk/Anadolu"
+   ]
+  },
+  {
+   "id": "turkey-wheat-missing-18200",
+   "region": "Middle East",
+   "place": "Türkiye",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "18,200 tonnes of wheat missing from two licensed warehouses in Türkiye; 4 arrested including Van exchange council head",
+    "ja": "トルコの認可倉庫2カ所から小麦1万8200トンが消失　ヴァン商品取引所評議会議長ら4人逮捕"
+   },
+   "sources": [
+    "Cumhuriyet",
+    "TGRT Haber"
+   ]
+  },
+  {
+   "id": "kenya-adolescent-pregnancy-cost",
+   "region": "Africa",
+   "place": "Kenya",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Adolescent pregnancy costs Kenya US$3.9bn a year, 3.42% of GDP, UNFPA/NCPD report finds",
+    "ja": "ケニアの思春期妊娠、年間39億ドルの損失＝GDP比3.42％　UNFPA/NCPD報告書"
+   },
+   "sources": [
+    "UN News Swahili",
+    "Capital FM"
+   ]
+  },
+  {
    "id": "yen-162-dec15",
    "region": "Asia",
    "place": "Japan",
@@ -1872,9 +1984,191 @@
    ]
   }
  ],
- "edition": "2026-12-16 10:11 JST",
+ "edition": "2026-12-16 10:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "uganda-muntu-arrest",
+   "region": "Africa",
+   "place": "Uganda",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Uganda army arrests ex-commander and opposition leader Mugisha Muntu, 68, for court martial; defence chief says death sentence will be sought",
+    "ja": "ウガンダ軍、元司令官で野党指導者のムントゥ氏（68）を逮捕し軍法会議へ　国防軍司令官は死刑求刑を表明"
+   },
+   "summary": {
+    "en": "The army confirmed it arrested retired Maj. Gen. Gregory Mugisha Muntu, president of the opposition Alliance for National Transformation, and will charge him before the General Court Martial over alleged subversive activities. Chief of Defence Forces Gen. Muhoozi Kainerugaba said he ordered the arrest and prosecutors would seek the death sentence; the army gave no specific offences, detention place or court date.",
+    "ja": "ウガンダ軍は、野党「国家変革同盟」党首で退役少将のグレゴリー・ムギシャ・ムントゥ氏を逮捕し、破壊活動の疑いで軍法会議に起訴すると確認した。ムホージ国防軍司令官は自ら逮捕を命じ、検察が死刑を求刑すると述べた。軍は具体的な容疑、拘束場所、開廷日を示していない。"
+   },
+   "sources": [
+    "Reuters via Straits Times",
+    "Daily Express Uganda"
+   ]
+  },
+  {
+   "id": "un-ukraine-schooling-persecution",
+   "region": "Europe",
+   "place": "Ukraine / Russia",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN inquiry: Russia's imposed schooling in occupied Ukraine is crime against humanity of persecution; 161 interviews",
+    "ja": "国連調査委、占領地ウクライナでのロシア式教育強制は「迫害」の人道に対する罪　161人に聞き取り"
+   },
+   "summary": {
+    "en": "The UN Independent International Commission of Inquiry concluded Russia committed persecution and the war crime of inhuman treatment by imposing its curriculum and patriotic-military education on Ukrainian children, based on 161 interviews covering February 2022 to November 2026. Ukrainian-language teaching was dropped entirely in 2025, and a practical military module for ages typically 14-18 covered weapons, firing and drones; Russia had not responded to the draft, a commission spokesperson said.",
+    "ja": "国連の独立国際調査委員会は、2022年2月から2026年11月を対象とする161人の聞き取りに基づき、ロシアがウクライナの子どもに自国カリキュラムと愛国・軍事教育を強制したことは迫害および非人道的扱いの戦争犯罪に当たると結論づけた。ウクライナ語教育は2025年に全廃され、主に14〜18歳向けの実践的軍事科目には武器・射撃・ドローンが含まれた。ロシアは草案に回答していない。"
+   },
+   "sources": [
+    "OHCHR",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "ai-russian-recruitment-skala",
+   "region": "Europe",
+   "place": "Russia / Africa",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Anthropic, OpenAI and Meta expose AI-run Russian recruitment targeting at least 20 countries; at least 15 reached Russia",
+    "ja": "Anthropic・OpenAI・Meta、AIを使ったロシアの勧誘網を公表　対象20カ国以上、少なくとも15人がロシア到着"
+   },
+   "summary": {
+    "en": "The three companies jointly said Moscow firm Skala Technologies used AI and more than 60 platforms to lure economically vulnerable men, mainly in Africa, with promises of noncombat jobs, about US$15,000 signing payments and about US$2,500 a month. Anthropic found about 190 people entered the pipeline in September 2026, 61 were processed for visas, at least 15 arrived in Russia and one was recorded as enlisting; OpenAI said about 70 recruits were claimed since 2025 despite more than 70,000 leads.",
+    "ja": "3社は共同で、モスクワのSkala TechnologiesがAIと60超のプラットフォームを使い、主にアフリカの経済的に脆弱な男性を非戦闘職、約1万5000ドルの契約金、月約2500ドルの約束で勧誘したと公表した。Anthropicによると2026年9月に約190人が手続きに入り、61人がビザ処理、少なくとも15人がロシアに到着し1人の入隊が記録された。OpenAIは2025年以降7万件超のリードに対し勧誘成功は約70人と主張されていたとした。"
+   },
+   "sources": [
+    "Reuters",
+    "Anadolu"
+   ]
+  },
+  {
+   "id": "argentina-imf-900m-swap",
+   "region": "South America",
+   "place": "Argentina / USA",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "IMF approves about US$900m disbursement for Argentina; US confirms US$20bn swap renewed in October",
+    "ja": "IMF、アルゼンチンへ約9億ドル融資を承認　米は200億ドル通貨スワップの10月更新を確認"
+   },
+   "summary": {
+    "en": "The IMF Executive Board completed the third review of Argentina's US$20bn Extended Fund Facility, allowing immediate access to about US$900m and bringing total disbursements to about US$16.7bn, with a waiver for missing the end-June 2026 primary fiscal target while net reserves substantially beat target. In Doral, Treasury Secretary Scott Bessent and Economy Minister Luis Caputo confirmed the October renewal of the US$20bn currency-swap line and discussed 2027 financing needs ahead of a US$4.37bn January maturity.",
+    "ja": "IMF理事会はアルゼンチンの200億ドル拡大信用供与の第3回審査を完了し、約9億ドルの即時引き出しを認めた。累計は約167億ドル。2026年6月末の基礎的財政目標未達には免除が与えられ、純外貨準備は目標を大きく上回った。ドラールではベセント米財務長官とカプト経済相が200億ドル通貨スワップの10月更新を確認し、1月の43.7億ドル償還を前に2027年の資金需要を協議した。"
+   },
+   "sources": [
+    "Reuters",
+    "La Nacion",
+    "TN"
+   ]
+  },
+  {
+   "id": "nz-pike-river-charges",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Law",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "New Zealand police lay 29 manslaughter charges over 2010 Pike River mine disaster",
+    "ja": "NZ警察、2010年パイク・リバー炭鉱事故で過失致死29件を起訴"
+   },
+   "summary": {
+    "en": "Police laid 29 manslaughter charges over the 2010 Pike River mine disaster, in which 29 people died on Nov. 19, 2010. The accused, who cannot yet be named, was arrested overseas and remanded in custody; police are seeking the person's return to New Zealand.",
+    "ja": "ニュージーランド警察は、2010年11月19日に29人が死亡したパイク・リバー炭鉱事故について過失致死29件で起訴した。氏名公表が禁止されている被告は海外で逮捕され勾留中で、警察はNZへの移送を求めている。"
+   },
+   "sources": [
+    "1News",
+    "The Civic Record"
+   ]
+  },
+  {
+   "id": "takaichi-trump-35min",
+   "region": "Asia",
+   "place": "Japan / USA",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Takaichi meets Trump for about 35 minutes in Miami, flags new security strategy and asks help for detained reporter in Russia",
+    "ja": "高市首相、トランプ氏とマイアミで約35分会談　新安保戦略の発表予告、ロシア拘束記者の支援要請"
+   },
+   "summary": {
+    "en": "Prime Minister Sanae Takaichi met President Donald Trump for about 35 minutes in Miami, told him Japan will soon announce a new National Security Strategy, and asked for US help protecting a detained Hokkaido Shimbun reporter in Russia. The G20 Doral Declaration was adopted with Japan-proposed language avoiding unnecessary critical-minerals export restrictions.",
+    "ja": "高市早苗首相はマイアミでトランプ大統領と約35分会談し、日本が近く新たな国家安全保障戦略を発表すると伝え、ロシアで拘束されている北海道新聞記者の保護への米国の協力を求めた。G20ドラール宣言には、重要鉱物の不要な輸出規制回避という日本提案の文言が盛り込まれた。"
+   },
+   "sources": [
+    "NHK",
+    "Kyodo via Yamagata Shimbun"
+   ]
+  },
+  {
+   "id": "indonesia-us-art-18",
+   "region": "Asia",
+   "place": "Indonesia / USA",
+   "field": "Trade",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia signs amendment to US reciprocal trade agreement, locking additional US tariffs at maximum 18%",
+    "ja": "インドネシア、米国との相互貿易協定の改正に署名　追加関税の上限18％で固定"
+   },
+   "summary": {
+    "en": "Indonesia signed an amendment to its US reciprocal trade agreement (ART) at the Miami G20, locking additional US tariffs at a maximum of 18%. Coordinating Minister Airlangga Hartarto negotiated with USTR Jamieson Greer in response to the Nov. 25 USTR Section 301 proposal; the amendment protects tariff exemptions for flagship commodities and labour-intensive industry facilities.",
+    "ja": "インドネシアはマイアミG20で米国との相互貿易協定（ART）改正に署名し、米国の追加関税上限を18％で固定した。アイルランガ調整相がグリアUSTR代表と交渉し、11月25日の通商法301条提案に対応したもので、主力商品と労働集約型産業施設の関税免除が守られる。"
+   },
+   "sources": [
+    "Liputan6 via lapor.co.id",
+    "Palembang Today/ekon.go.id"
+   ]
+  },
+  {
+   "id": "japan-corporate-tax-redistribution",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan to raise nationally redistributed share of corporate enterprise tax from about 30% to 50% range, shifting ¥500-600bn from Tokyo",
+    "ja": "法人事業税の国税化割合、約3割から5割台へ　東京都からさらに5000億〜6000億円程度が地方へ"
+   },
+   "summary": {
+    "en": "The government and ruling parties are moving to raise the nationally redistributed share of corporate enterprise tax from about 30% to the 50% range (about 55% per Nishinippon), shifting an additional ¥500-600bn from Tokyo to other prefectures, for inclusion in the FY2027 tax reform outline. Tokyo currently loses about ¥729.1bn under the scheme on FY2025 settlement figures and is resisting.",
+    "ja": "政府・与党は法人事業税の国税化（再配分）割合を約3割から5割台（西日本新聞では55％前後）へ引き上げ、東京都から他道府県へさらに5000億〜6000億円程度を移す方針で、2027年度税制改正大綱への明記を目指す。都は現行制度で2025年度決算ベース約7291億円の減収となっており反発している。"
+   },
+   "sources": [
+    "Jiji Press",
+    "Nishinippon Shimbun via Yahoo",
+    "47NEWS/Kyodo"
+   ]
+  },
+  {
+   "id": "iran-pay-rise-60-inflation",
+   "region": "Middle East",
+   "place": "Iran",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran cabinet approves 60% pay rise as food inflation hits 114.1% and overall inflation 91%",
+    "ja": "イラン内閣、60％賃上げを承認　食料インフレ114.1％、全体91％"
+   },
+   "summary": {
+    "en": "Vice President Mohammad Jafar Ghaempanah announced an extraordinary cabinet meeting approved a 60% salary increase proposed by President Masoud Pezeshkian. Statistical Center figures put year-on-year inflation at 91% in the month ending Nov. 21, with food, beverage and tobacco up 114.1%; reports differ on beneficiaries and timing, with one saying government employees from the Iranian year starting March 21 and another noting the announcement specified neither.",
+    "ja": "ガエムパナー副大統領は、ペゼシュキアン大統領提案の60％賃上げを臨時閣議が承認したと発表した。統計センターによると11月21日までの1カ月のインフレ率は前年比91％、食料・飲料・たばこは114.1％上昇。対象と時期は報道で食い違い、公務員を3月21日開始のイラン暦新年からとするものと、発表では明示されなかったとするものがある。"
+   },
+   "sources": [
+    "MENAFN",
+    "Iran International"
+   ]
+  },
   {
    "id": "pakistan-pasni-attack",
    "region": "Asia",
@@ -4005,19 +4299,19 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil Supreme Court forms 6-0 majority to start 5-day workweek transition Dec 16",
-    "ja": "ブラジル最高裁、週5日勤務への移行を16日開始で6対0の過半数",
-    "pt": "STF forma 6 a 0 para manter transição da escala 5x2 a partir de 16 de dezembro"
+    "en": "Brazil Supreme Court at 7-2 to start 5-day workweek transition Dec 16; virtual session closes 23:59 BRT Dec 15",
+    "ja": "ブラジル最高裁、週5日勤務移行の16日開始で7対2　バーチャル審理は15日23時59分（ブラジリア時間）締切",
+    "pt": "STF está 7 a 2 para manter transição da escala 5x2 a partir de 16 de dezembro; sessão virtual termina às 23h59 de 15 de dezembro"
    },
    "summary": {
-    "en": "The STF reached 6-0 in virtual session on Dec 15 to keep the transition ending the 6x1 schedule, rejecting business groups' request to delay. From Dec 16 the maximum week falls from 44 to 42 hours with two paid rest days and no salary cut; the definitive 40-hour cap arrives in December 2027.",
-    "ja": "最高裁はバーチャル審理で6対0となり、週6日勤務を終わらせる移行日程の維持で過半数を形成した。12月16日から上限は週44時間から42時間へ下がり、有給休日は2日、賃金削減はない。最終的な週40時間は2027年12月から。",
-    "pt": "Cinco ministros do STF votaram até 15 de dezembro para manter o calendário que reduz a jornada de 44 para 42 horas a partir de 16 de dezembro, chegando a 40 horas em 16 de dezembro de 2027, sem voto contrário."
+    "en": "The STF stood at 7-2 in virtual session on Dec. 15 to keep the transition ending the 6x1 schedule, with only Justice Andre Mendonca still to vote before the session closes at 23:59 BRT; Fux would delay the start to Feb. 3, 2027, and Fachin keeps the date but dissents on daily-hours distribution. From Dec. 16 the maximum week falls from 44 to 42 hours with two paid rest days and no salary cut; the definitive 40-hour cap arrives in December 2027. Final tally pending session close.",
+    "ja": "最高裁は15日のバーチャル審理で、週6日勤務を終わらせる移行日程の維持が7対2となった。残る投票はアンドレ・メンドンサ判事のみで、審理はブラジリア時間23時59分に締め切られる。フックス判事は2027年2月3日への延期、ファキン判事は開始日維持だが1日の労働時間配分に反対。12月16日から上限は週44時間から42時間へ下がり有給休日2日・賃金削減なし、最終的な週40時間は2027年12月から。最終票数は締切後に確定。",
+    "pt": "O STF estava 7 a 2 em sessão virtual em 15 de dezembro para manter o calendário que reduz a jornada de 44 para 42 horas a partir de 16 de dezembro, chegando a 40 horas em dezembro de 2027; restava apenas o voto de André Mendonça antes do encerramento às 23h59. Placar final pendente."
    },
    "sources": [
-    "UOL Economia",
-    "Times Brasil / CNBC",
-    "Studio TV"
+    "UOL",
+    "Agencia Brasil",
+    "Gazeta do Parana"
    ]
   },
   {
@@ -5329,20 +5623,20 @@
    "date": "2026-12-15",
    "field": "Politics",
    "headline": {
-    "en": "Venezuela frees at least 182 prisoners after pardon for more than 1,000",
-    "ja": "ベネズエラ、1000人超への恩赦で少なくとも182人を釈放"
+    "en": "Venezuela frees at least 202 prisoners after pardon for more than 1,000",
+    "ja": "ベネズエラ、1000人超への恩赦で少なくとも202人を釈放"
    },
    "id": "venezuela-pardon",
    "place": "Venezuela",
    "region": "Americas",
    "sources": [
     "Foro Penal",
-    "EFE via ABC Color / El Financiero",
-    "El Nacional"
+    "EFE via Swissinfo",
+    "El Diario"
    ],
    "summary": {
-    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 182 releases by Dec 15 afternoon, up from 148 earlier that day, and no verified count above 182 was found; no official beneficiary list has been published. UN High Commissioner for Human Rights Volker Turk welcomed the releases on Dec 15 and called for the full unconditional release of arbitrarily detained people and closure of their cases.",
-    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力で起訴・有罪判決を受けた1000人超（うち拘束中300人超）を対象とする恩赦に署名した。フォロ・ペナルは15日午後までに182人の釈放を確認し（同日早い時点では148人）、182人を超える確認済みの数字は見つかっていない。公式の対象者名簿は公表されていない。国連人権高等弁務官フォルカー・テュルクは15日に釈放を歓迎し、恣意的に拘束された人々の無条件の完全釈放と事件の終結を求めた。"
+    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 202 releases by 18:25 local time on Dec. 15, up from 182 earlier that day, including two Spanish-Venezuelans, one Cuban, one Colombian and seven other dual nationals; no official beneficiary list has been published and verification continues. UN High Commissioner for Human Rights Volker Turk welcomed the releases and called for the full unconditional release of arbitrarily detained people.",
+    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力で起訴・有罪判決を受けた1000人超（うち拘束中300人超）を対象とする恩赦に署名した。フォロ・ペナルは15日18時25分（現地）までに202人の釈放を確認し、同日早い時点の182人から増えた。スペイン系ベネズエラ人2人、キューバ人1人、コロンビア人1人、その他二重国籍者7人が含まれる。公式対象者名簿は未公表で確認作業が続く。国連人権高等弁務官テュルク氏は釈放を歓迎し、恣意的拘束者の無条件完全釈放を求めた。"
    },
    "tag": "ONGOING"
   },
