@@ -1,6 +1,62 @@
 {
  "briefs": [
   {
+   "id": "philippines-japan-destroyers-2027",
+   "region": "Asia",
+   "place": "Philippines",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Philippines hopes five ex-Japanese destroyer escorts arrive by 2027, defence chief says (single source)",
+    "ja": "フィリピン、日本の護衛艦5隻の2027年までの引き渡しに期待（単一ソース）"
+   },
+   "sources": [
+    "PNA"
+   ]
+  },
+  {
+   "id": "italy-stellantis-melfi-pause",
+   "region": "Europe",
+   "place": "Italy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Stellantis to pause Melfi production Dec. 21 to Feb. 10, seven weeks, press reports say",
+    "ja": "ステランティス、メルフィ工場を12月21日から2月10日まで7週間停止へ"
+   },
+   "sources": [
+    "ANSA/RaiNews via press review"
+   ]
+  },
+  {
+   "id": "kenya-mombasa-meth-charges",
+   "region": "Africa",
+   "place": "Kenya",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Four charged in Mombasa over methamphetamine valued at KSh 3.6 billion (single source)",
+    "ja": "モンバサで36億ケニアシリング相当の覚醒剤密輸容疑、4人を起訴（単一ソース）"
+   },
+   "sources": [
+    "KBC"
+   ]
+  },
+  {
+   "id": "korea-kospi-close-dec16",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "KOSPI closes up 0.59% at 5,039.69, holding above 5,000; KOSDAQ falls about 1%",
+    "ja": "韓国KOSPI、0.59％高の5039.69で5000台を維持　KOSDAQは約1％安"
+   },
+   "sources": [
+    "Yonhap"
+   ]
+  },
+  {
    "id": "us-epstein-act-ii-deadline-dec16",
    "region": "Americas",
    "place": "United States",
@@ -2838,9 +2894,90 @@
    ]
   }
  ],
- "edition": "2026-12-16 18:41 JST",
+ "edition": "2026-12-16 19:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "korea-coal-phaseout-2040",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea to retire all 60 coal plants by 2040, keeping up to nine as emergency security sources",
+    "ja": "韓国、石炭火力60基を2040年までに全廃へ　最大9基は緊急用「安保電源」で維持"
+   },
+   "summary": {
+    "en": "The government released its coal phase-out roadmap on Dec. 16, closing all 60 operating coal units by 2040 in three stages (23 in 2027-32, 16 in 2033-37, 21 in 2038-40). Up to nine units may be kept as security power sources for war or peak-demand emergencies, and four to six may convert to LNG. Peak demand in 2040 is projected at about 138.2-158.4 GW; about 15,000 people work at coal plants.",
+    "ja": "韓国政府は16日、運転中の石炭火力60基を2040年までに3段階（2027〜32年に23基、33〜37年に16基、38〜40年に21基）で全廃する工程表を発表した。最大9基は戦争や需給逼迫時の「安保電源」として維持し、4〜6基はLNG転換も検討する。2040年の最大需要は約138.2〜158.4GWと見込まれ、石炭火力の雇用は約1万5000人。"
+   },
+   "sources": [
+    "Yonhap",
+    "Chosun Biz"
+   ]
+  },
+  {
+   "id": "poland-stopdezinfo-launch",
+   "region": "Europe",
+   "place": "Poland",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland launches StopDezinfo.pl after flagging over 80,000 disinformation items in nine months",
+    "ja": "ポーランド、偽情報通報サイト開始　2026年1〜9月に8万件超を検出"
+   },
+   "summary": {
+    "en": "The Digital Affairs Ministry launched StopDezinfo.pl on Dec. 15, where citizens can report false content for analysis by the Centre for Countering Disinformation. Deputy PM Krzysztof Gawkowski said Polish services flagged over 80,000 false-narrative items in January-September 2026, a historic high, attributing them mainly to Russian hostile operations.",
+    "ja": "ポーランドのデジタル省は15日、偽情報対策センターへの通報サイト「StopDezinfo.pl」を開始した。ガフコフスキ副首相によると、2026年1〜9月に検出された偽情報は8万件超で過去最多、主にロシアの敵対的作戦によるものとしている。"
+   },
+   "sources": [
+    "MediaNews (pl)",
+    "Glos Nauczycielski (pl)",
+    "Charter97"
+   ]
+  },
+  {
+   "id": "lebanon-south-shelling-dec16",
+   "region": "Middle East",
+   "place": "Lebanon",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Israeli artillery and a blast hit several south Lebanon towns Wednesday morning, NNA reports",
+    "ja": "レバノン南部複数町に砲撃・爆破、16日朝に国営通信報道"
+   },
+   "summary": {
+    "en": "Lebanon's National News Agency reported Wednesday an Israeli blast in Khiam near the Mbarat school, artillery on Wadi Zibqin, machine-gun fire toward Tayri and Kounine, and dawn artillery on Wadi al-Hujeir, Hadatha, Shaqra and Wadi al-Salouqi. No casualty figures for Wednesday morning were in these reports.",
+    "ja": "レバノン国営通信は16日、ヒアムの学校付近での爆破、ワディ・ジブキンへの砲撃、タイリとクーニンへの機関銃掃射、ワディ・アルフジェイルなどへの未明の砲撃を報じた。16日朝の死傷者数は報じられていない。"
+   },
+   "sources": [
+    "NNA via Shorouk (ar)",
+    "NEWSru.co.il chronology"
+   ]
+  },
+  {
+   "id": "italy-meloni-ukraine-arms-decree",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Meloni says Ukraine arms decree expiring Dec. 31 should be renewed, will talk to Salvini",
+    "ja": "メローニ首相、12月31日期限のウクライナ武器支援令更新に意欲　サルヴィーニ氏と協議へ"
+   },
+   "summary": {
+    "en": "PM Giorgia Meloni said Tuesday in Miami she personally believes the decree authorising military aid to Kyiv, expiring Dec. 31, should be presented for renewal, adding she will discuss it with Deputy PM Matteo Salvini, who has repeatedly said money and weapons cannot continue indefinitely. No coalition agreement was reported.",
+    "ja": "イタリアのメローニ首相は15日マイアミで、12月31日に期限を迎えるウクライナ軍事支援令について、個人的には更新案を出すべきだと述べ、資金・武器供与の継続に否定的なサルヴィーニ副首相と協議するとした。連立内の合意は報じられていない。"
+   },
+   "sources": [
+    "ANSA",
+    "Nomos parliamentary day Dec. 16"
+   ]
+  },
   {
    "id": "cpj-jailed-journalists-341",
    "region": "Asia",
@@ -7489,22 +7626,20 @@
    "region": "Americas",
    "place": "United States",
    "field": "Politics",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "US judge dismisses third criminal case against ex-FBI director Comey as time-barred",
-    "ja": "米連邦判事、コミー元FBI長官への3件目の刑事事件を時効で却下",
-    "es": "Un juez federal desestima el tercer caso penal contra el exdirector del FBI Comey por prescripción",
-    "pt": "Juiz federal rejeita terceiro processo criminal contra ex-diretor do FBI Comey por prescrição"
+    "en": "Grand jury refused to indict ex-FBI chief Comey; judge rebukes Justice Department for silence",
+    "ja": "大陪審がコミー元FBI長官の起訴を拒否、司法省の沈黙に判事が叱責"
    },
    "summary": {
-    "en": "Federal judge Trevor McFadden, a Trump appointee, dismissed the Justice Department's third criminal case against former FBI director James Comey over an alleged 2016 classified leak to a New York Times reporter. The judge ruled the placeholder criminal information filing was a legal nullity that could not extend the 10-year statute of limitations, which requires a grand-jury indictment. The ruling was on timeliness, not the merits; President Trump said prosecutors would refile. A separate second case against Comey remains ongoing.",
-    "ja": "トランプ大統領が任命したトレバー・マクファデン連邦判事は、2016年の機密漏洩疑惑をめぐるジェームズ・コミー元FBI長官への司法省の3件目の刑事事件を却下した。判事は、暫定的な刑事情報の提出は法的に無効で、10年の公訴時効を延長できないと判断した。時効延長には大陪審の起訴が必要とされる。判断は時効に関するもので事件の実体には触れておらず、トランプ大統領は検察が再提出すると述べた。コミー氏への別の2件目の事件は継続中である。"
+    "en": "A federal grand jury declined on Dec. 11 to indict former FBI Director James Comey over an alleged 2016 classified-information leak, a prosecutor conceded in court Tuesday. Magistrate Judge Zia Faruqui rebuked the Justice Department for not promptly notifying the court or Comey and set a Friday hearing. A separate judge had dismissed the placeholder charge Monday after the 10-year deadline lapsed; DOJ says the investigation continues.",
+    "ja": "連邦大陪審が11日、2016年の機密漏洩疑惑をめぐるコミー元FBI長官の起訴を拒否していたことが15日の法廷で明らかになった。判事は司法省が裁判所とコミー氏へ速やかに通知しなかったことを叱責し、金曜に審理を設定した。別の判事は月曜、10年の期限切れで予備的訴因を棄却していた。司法省は捜査継続としている。"
    },
    "sources": [
-    "Reuters",
     "CNN",
-    "AP"
+    "WSJ",
+    "WVLT/AP"
    ]
   },
   {
