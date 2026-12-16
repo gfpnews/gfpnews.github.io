@@ -1,6 +1,64 @@
 {
  "briefs": [
   {
+   "id": "poland-bomb-shelters-17bn-zloty-dec16",
+   "region": "Europe",
+   "place": "Poland",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Poland plans about 17 billion zlotys over five years for bomb shelters, within 102 billion zlotys civil-protection programme from 2027 (Reuters, single source)",
+    "ja": "ポーランド、5年で約170億ズウォティの防空壕整備計画　2027年からの市民保護1,020億ズウォティの一環（Reuters単独）"
+   },
+   "sources": [
+    "Reuters via ThePrint"
+   ]
+  },
+  {
+   "id": "indonesia-kendari-papuan-dorm-bbc-dec16",
+   "region": "Asia",
+   "place": "Kendari, Indonesia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "BBC analysis of 150+ videos questions police role in Dec. 1 Kendari Papuan student dormitory attack; false 18-death claim fuelled Papua unrest",
+    "ja": "BBC、12月1日のクンダリ・パプア学生寮襲撃で150点超の映像を分析し警察対応を検証　「18人死亡」の誤情報がパプア騒乱を拡大"
+   },
+   "sources": [
+    "BBC News Indonesia",
+    "NewsBoulevard"
+   ]
+  },
+  {
+   "id": "japan-polypharmacy-survey-dec16",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "40% of middle-aged and older Japanese unaware of polypharmacy risks, health ministry survey finds",
+    "ja": "多剤併用のリスク、中高年の4割が知らず　厚労省が調査公表、啓発へ"
+   },
+   "sources": [
+    "Kobe Shimbun (Kyodo)",
+    "Minami-Nippon Shimbun (Kyodo)"
+   ]
+  },
+  {
+   "id": "indonesia-perijove-not-detected-dec16",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "COVID subvariant Perijove (PJ.2.1) not yet detected in Indonesia; 403 positives from 13,903 specimens by week 49, ministry says (official, single source)",
+    "ja": "コロナ亜系統Perijove（PJ.2.1）、インドネシア未検出　第49週まで13,903検体中403件陽性と保健省（公式単独）"
+   },
+   "sources": [
+    "Indonesia Health Ministry (kemkes.go.id)"
+   ]
+  },
+  {
    "id": "spain-vox-buxade-immunity-eppo-dec16",
    "region": "Europe",
    "place": "Brussels / Spain",
@@ -3343,9 +3401,133 @@
    ]
   }
  ],
- "edition": "2026-12-16 22:41 JST",
+ "edition": "2026-12-16 23:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "france-censure-dec16-vote",
+   "region": "Europe",
+   "place": "Paris, France",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Lecornu government survives third Dec. 16 censure vote, 134 against 288 needed; fourth vote still pending",
+    "ja": "フランス、16日の不信任案3件目も否決　賛成134票、必要288票に届かず　4件目は未確認"
+   },
+   "sources": [
+    "L'Internaute",
+    "Reuters",
+    "Le Nouvel Obs"
+   ],
+   "field": "Politics",
+   "summary": {
+    "en": "The National Assembly rejected a third Dec. 16 censure motion, on the 2027 state-budget spending part, by 134 votes to the 288 required to topple PM Sébastien Lecornu, after earlier motions drew 145 and 169. A fourth motion (Socialist, state budget) had no published result in sources checked by 23:11 JST; final 49.3 passages on both budgets were expected late Dec. 16, with further censure motions to be examined Friday.",
+    "ja": "国民議会は16日、2027年国家予算歳出部分をめぐる3件目の不信任案を賛成134票で否決した（倒閣には288票必要）。先行2件は145票・169票だった。4件目（社会党、国家予算）の結果は23:11 JST時点で確認できず、両予算への最終49.3は16日夜、新たな不信任案は金曜審査の見通し。"
+   }
+  },
+  {
+   "id": "ukraine-russia-prisoner-swap",
+   "region": "Europe",
+   "place": "Belarus border",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Russia and Ukraine exchange 502 prisoners each on second day, bringing two-day total to 1,002 per side",
+    "ja": "ロシア・ウクライナ、2日目に各502人を交換、2日間で各1,002人に"
+   },
+   "summary": {
+    "en": "Ukraine brought home 502 prisoners of war on Dec. 16 and 502 people returned to Russia, both sides confirmed, completing the second phase of the war's largest exchange after 500 each on Dec. 15. US envoys Steve Witkoff and Jared Kushner witnessed the handover in Belarus; a further roughly 700 per side is preliminarily agreed before year-end, toward 1,702 each in total. The confirmed figure is 502, not the 501 expected beforehand.",
+    "ja": "ウクライナは12月16日に捕虜502人の帰還を、ロシア側も502人の帰還を確認した。15日の各500人に続く戦争最大の交換の第2段階で、2日間合計は各1,002人。米特使ウィトコフ氏とクシュナー氏がベラルーシで立ち会い、年末までに各約700人の追加交換も暫定合意され、総計は各1,702人の見込み。事前予想の501人ではなく確定値は502人。"
+   },
+   "sources": [
+    "Kyiv Independent",
+    "CNN",
+    "Hromadske"
+   ]
+  },
+  {
+   "id": "latam-eclac-growth-19-24-dec16",
+   "region": "Americas",
+   "place": "Santiago, Chile",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ECLAC cuts Latin America 2026 growth forecast to 1.9%, sees 2.4% in 2027",
+    "ja": "CEPAL、中南米の2026年成長率予想を1.9％に下方修正、2027年は2.4％",
+    "es": "La CEPAL recorta al 1,9% la previsión de crecimiento de América Latina en 2026 y ve un 2,4% en 2027"
+   },
+   "summary": {
+    "en": "The UN Economic Commission for Latin America and the Caribbean lowered its 2026 regional GDP forecast to 1.9% from 2.2% in August and projected 2.4% growth in 2027. It forecast Brazil at 2.0% in 2026 and 1.9% in 2027, Mexico at 1.9% and 2.3%, Argentina at 1.2% and 2.6%, and Chile contracting 0.5% in 2026 before growing 2.2% in 2027, warning that geopolitical tensions, tighter finance and El Niño could weaken the outlook.",
+    "ja": "国連中南米カリブ経済委員会（CEPAL）は2026年の域内GDP成長率予想を8月時点の2.2％から1.9％へ引き下げ、2027年は2.4％と見込んだ。国別ではブラジル2.0％→1.9％、メキシコ1.9％→2.3％、アルゼンチン1.2％→2.6％、チリは2026年0.5％減から2027年2.2％増。地政学リスク、金融引き締め、エルニーニョが下振れ要因と警告した。"
+   },
+   "sources": [
+    "Reuters",
+    "La Jornada"
+   ]
+  },
+  {
+   "id": "india-sensex-close-dec16",
+   "region": "Asia",
+   "place": "Mumbai, India",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Sensex falls 922.59 points (1.09%) to 83,537.32; Nifty down 0.90% as IT and banks lead broad selloff",
+    "ja": "インドSensex、922.59ポイント（1.09％）安の83,537.32で引け　IT・銀行主導で全面安"
+   },
+   "summary": {
+    "en": "Indian benchmarks closed sharply lower on Dec. 16, with the Sensex down 922.59 points to 83,537.32 and the Nifty 50 down 233.90 points (0.90%) to 25,666.70. Fourteen of 16 major sectors fell, IT stocks lost about 2.7%, and nearly 4.18 lakh crore rupees was wiped from BSE market capitalisation amid global risk aversion and uncertainty over the India-US trade deal's final tariff structure.",
+    "ja": "12月16日のインド株式市場は大幅安で引け、Sensexは922.59ポイント安の83,537.32、Nifty 50は233.90ポイント（0.90％）安の25,666.70となった。主要16セクター中14が下落し、IT株は約2.7％安。BSE上場企業の時価総額は約4.18兆ルピー目減りした。世界的なリスク回避と米印貿易合意の最終関税条件を巡る不透明感が背景とされる。"
+   },
+   "sources": [
+    "Hindu BusinessLine",
+    "ET Now"
+   ]
+  },
+  {
+   "id": "china-winter-power-record-1453gw",
+   "region": "Asia",
+   "place": "China",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China's peak power load hits winter record 1.453 billion kW on Dec. 15, NEA says; coal stocks cover 30 days",
+    "ja": "中国の最大電力負荷、12月15日に冬期過去最高の14.53億kW　国家能源局、石炭在庫は30日分"
+   },
+   "summary": {
+    "en": "China's maximum national power load reached 1.453 billion kilowatts on Dec. 15, breaking the historic winter peak for the first time this season, the National Energy Administration said on Dec. 16. Two cold waves pushed demand past 1.3 and then 1.4 billion kW within a week; 11 regional and provincial grids have set load records a combined 44 times since winter began, while supply remained stable.",
+    "ja": "中国の全国最大電力負荷は12月15日に14.53億キロワットに達し、今冬初めて冬期の過去最高を更新したと国家能源局が12月16日に発表した。2度の寒波で需要は1週間で13億、14億キロワットを相次いで突破。冬入り以降、11の地域・省級系統で計44回の負荷記録更新があったが、供給は安定しているとされる。"
+   },
+   "sources": [
+    "ECNS",
+    "CCTV+",
+    "Mysteel"
+   ]
+  },
+  {
+   "id": "korea-coupang-cfs-acquittal-dec16",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Labour",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Seoul court acquits Coupang Fulfillment chiefs in 'severance reset' case over 123.82 million won for 40 day workers",
+    "ja": "ソウル中央地裁、クーパン物流子会社の現・前代表に無罪　日雇い40人への退職金1億2,382万ウォン未払い事件"
+   },
+   "summary": {
+    "en": "The Seoul Central District Court on Dec. 16 acquitted Coupang Fulfillment Services CEO Jung Jong-chul, former CEO Eom Seong-hwan and the company over alleged unpaid severance of 123.82 million won owed to 40 daily-hire workers after 2023 work-rule changes. The court found intent to withhold pay hard to establish, citing labour authorities' 2023 corrective order and regional offices' rulings; prosecutors had sought two years and 18 months in prison.",
+    "ja": "ソウル中央地裁は12月16日、2023年の就業規則変更後に日雇い労働者40人への退職金1億2,382万ウォンを支払わなかったとして起訴されたクーパン・フルフィルメント・サービスの鄭鍾哲代表、厳成煥前代表、法人に無罪を言い渡した。裁判所は労働当局の2023年の是正命令や地方労働官署の判断を踏まえ、支払いを避ける意図の立証は困難とした。検察側は懲役2年と1年6月を求刑していた。"
+   },
+   "sources": [
+    "Seoul Economic Daily (English)",
+    "Yonhap"
+   ]
+  },
   {
    "id": "us-retail-sales-nov-flat-dec16",
    "region": "Americas",
@@ -3660,26 +3842,6 @@
     "Kyiv Independent",
     "Ukrainska Pravda"
    ]
-  },
-  {
-   "id": "france-censure-dec16-vote",
-   "region": "Europe",
-   "place": "Paris, France",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Lecornu government survives first two Dec. 16 censure votes, 145 and 169 against 288 needed",
-    "ja": "仏ルコルニュ政権、16日の不信任2件を否決　賛成145・169票、必要288票に届かず"
-   },
-   "sources": [
-    "dpa-AFX via ARIVA",
-    "Le Monde via Foreks"
-   ],
-   "field": "Politics",
-   "summary": {
-    "en": "France's minority government survived the first two of four Dec. 16 censure motions over the 2027 budgets, with 145 and then 169 deputies voting to topple PM Sébastien Lecornu, short of the 288 required. Two further motions on the state-budget spending part were still to be debated at report time.",
-    "ja": "フランスの少数与党政権は16日、2027年予算を巡る不信任動議4件のうち最初の2件を否決した。ルコルニュ首相への不信任賛成は145票と169票で、政権転覆に必要な288票に届かなかった。国家予算支出部分に関する残り2件は報道時点で審議中。"
-   }
   },
   {
    "id": "taiwan-japan-efa-dec16",
@@ -7837,26 +7999,6 @@
     "AP via WAMC",
     "Reuters",
     "1News NZ"
-   ]
-  },
-  {
-   "id": "ukraine-russia-prisoner-swap",
-   "region": "Europe",
-   "place": "Belarus",
-   "field": "War",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Russia-Ukraine swap: 500 each exchanged; further 501 each expected Dec. 16, US envoys in Belarus",
-    "ja": "露ウクライナ捕虜交換、まず各500人　16日に各501人追加の見通し、米特使はベラルーシ入り"
-   },
-   "summary": {
-    "en": "Russia and Ukraine each released 500 prisoners on Dec. 15 in the first stage of the war's largest exchange, both sides confirmed. A further 501 from each side were expected on Dec. 16, with another 700 each before the holidays, a US official told CNN; US envoys Witkoff and Kushner landed in Belarus to witness the second day. The full plan totals 3,404 people, 1,702 per side. The 501 figure was not yet confirmed as exchanged at this edition.",
-    "ja": "ロシアとウクライナは15日、戦争最大規模の交換の第1段階として各500人の捕虜を解放したと双方が確認した。16日には各501人の追加交換が見込まれ、年末までにさらに各700人が予定されていると米当局者がCNNに語った。ウィトコフ、クシュナー両米特使は2日目に立ち会うためベラルーシ入りした。計画全体は計3,404人（各1,702人）。本号時点で501人の交換完了は未確認。"
-   },
-   "sources": [
-    "CNN",
-    "AFP via CNA"
    ]
   },
   {
