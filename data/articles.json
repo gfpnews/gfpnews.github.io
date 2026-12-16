@@ -1,6 +1,93 @@
 {
  "briefs": [
   {
+   "id": "us-futures-rebound-dec16-premarket",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US futures rebound before Dec. 16 open: Nasdaq +1.1%, S&P 500 +0.7%, Dow +0.4% after Dow's 786-point fall",
+    "ja": "米株価指数先物、16日寄り付き前に反発　ナスダック+1.1％、S&P500+0.7％、ダウ+0.4％"
+   },
+   "sources": [
+    "WSJ",
+    "StockInvest / CNBC quotes"
+   ]
+  },
+  {
+   "id": "venice-tourist-tax-950",
+   "region": "Europe",
+   "place": "Venice, Italy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Venice council raises maximum overnight tourist tax from €5 to €9.50 for premium accommodation",
+    "ja": "ヴェネツィア市議会、宿泊税上限を5ユーロから9.50ユーロへ引き上げ"
+   },
+   "sources": [
+    "Comune di Venezia",
+    "ANSA via Corriere delle Alpi"
+   ]
+  },
+  {
+   "id": "vietnam-worker-income-2026",
+   "region": "Asia",
+   "place": "Vietnam",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam average worker income reaches 9.1 million dong a month in 2026, up 9.1% (single source)",
+    "ja": "ベトナム労働者の平均収入、2026年に月910万ドン　前年比9.1％増（単一ソース）"
+   },
+   "sources": [
+    "Tien Phong"
+   ]
+  },
+  {
+   "id": "brazil-health-funds-15bn-congress",
+   "region": "Americas",
+   "place": "Brazil",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula government releases R$1.5bn extra health funds to 701 municipalities and 11 states ahead of budget vote, UOL reports (single source)",
+    "ja": "ルラ政権、予算採決前に医療追加資金15億レアルを701自治体と11州へ配分とUOL報道（単一ソース）"
+   },
+   "sources": [
+    "UOL"
+   ]
+  },
+  {
+   "id": "poland-rpp-candidates",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Polish Senate committee backs Leszczyna and Piątkowski for two Monetary Policy Council seats; plenary decides Dec. 16-18",
+    "ja": "ポーランド上院委員会、金融政策評議会2議席にレシュチナ氏とピョントコフスキ氏を支持"
+   },
+   "sources": [
+    "CEO.com.pl"
+   ]
+  },
+  {
+   "id": "spain-transition-decrees",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain's outgoing government sends five decree-laws to Dec. 22 permanent deputation; García Ortiz pardon still undecided",
+    "ja": "スペイン退任政府、緊急政令5件を22日の常設委員会へ、ガルシア・オルティス氏恩赦は未決定"
+   },
+   "sources": [
+    "Demócrata",
+    "Galicia.info"
+   ]
+  },
+  {
    "id": "philippines-japan-destroyers-2027",
    "region": "Asia",
    "place": "Philippines",
@@ -92,12 +179,13 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Argentina deputies vote Dec. 16 on suspending 2027 PASO primaries; 129 of 257 votes needed, government counts 138-139",
-    "ja": "アルゼンチン下院、2027年PASO予備選停止を16日採決へ　必要129票、与党は138〜139票見込む"
+    "en": "Argentina deputies open marathon session at noon Dec. 16: PASO suspension (129 needed), Ley Malvinas, biofuels",
+    "ja": "アルゼンチン下院、16日正午から徹夜審議へ　PASO停止・マルビナス法・バイオ燃料"
    },
    "sources": [
-    "Rio Negro",
-    "El Cronista"
+    "TN",
+    "Infobae",
+    "Clarín"
    ]
   },
   {
@@ -1538,21 +1626,6 @@
    ]
   },
   {
-   "id": "colombia-china-toy-protest",
-   "region": "South America",
-   "place": "Colombia / China",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Colombia protests to China over earthquake toy donation delivered via ex-president Petro",
-    "ja": "コロンビア、ペトロ前大統領経由の地震被災児向け玩具寄付で中国に抗議",
-    "es": "Colombia protesta ante China por la donación de juguetes para víctimas del terremoto entregada vía el expresidente Petro"
-   },
-   "sources": [
-    "AFP via Swissinfo"
-   ]
-  },
-  {
    "id": "india-fog-cold-wave",
    "region": "Asia",
    "place": "India",
@@ -2894,9 +2967,151 @@
    ]
   }
  ],
- "edition": "2026-12-16 19:11 JST",
+ "edition": "2026-12-16 19:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "china-lijian1-sea-launch-dec16",
+   "region": "Asia",
+   "place": "Rizhao, China",
+   "field": "Space",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "China launches China Mobile 03 and Taijing-6 satellites from sea off Rizhao on Lijian-1's 18th flight",
+    "ja": "中国、海上発射で「中国移動03星」と「泰景六号」を打ち上げ　力箭一号18回目の飛行"
+   },
+   "summary": {
+    "en": "CAS Space's Lijian-1 Y16 lifted off at 11:21 Beijing time on Dec. 16 from waters off Rizhao, placing China Mobile 03, a phone-to-satellite direct-connect test satellite, and Taijing-6, a SAR remote-sensing satellite with a deployable umbrella antenna over 30 square metres, into a roughly 530 km, 55-degree-inclination orbit. It was Lijian-1's first low-inclination mission and second sea launch in 15 days, its seventh successful launch of 2026, with 124 satellites delivered cumulatively.",
+    "ja": "中科宇航の力箭一号遥十六は12月16日11時21分（北京時間）、山東省日照沖の海域から打ち上げられ、携帯電話と衛星の直接接続を検証する「中国移動03星」と、30平方メートル超の傘状アンテナを持つSARリモートセンシング衛星「泰景六号」を高度約530km・傾角55度の軌道に投入した。力箭一号初の低傾角軌道投入で、12月1日に続く15日以内の2回目の海上発射。2026年7回目の成功で、累計124基を軌道投入した。"
+   },
+   "sources": [
+    "ECNS",
+    "Sina Finance",
+    "UDN"
+   ]
+  },
+  {
+   "id": "mexico-samuel-garcia-ruta-naranja-728m",
+   "region": "Americas",
+   "place": "Nuevo León, Mexico",
+   "field": "Politics / corruption",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico audit traces 728m pesos from Nuevo León contracts to governor Samuel García's family law firm, Morena alleges",
+    "ja": "メキシコ監査、ヌエボ・レオン州契約から知事の家族法律事務所へ7億2800万ペソの流れと与党が主張"
+   },
+   "summary": {
+    "en": "Morena leader Ariadna Montiel said on Dec. 15 that federal auditor ASF documented four routes in which 7,212m pesos in state contracts to suppliers led to 728.13m pesos reaching Firma Jurídica y Fiscal Abogados, founded by Governor Samuel García and his father; the largest route was 5,851m pesos to a construction firm, of which 385.3m allegedly reached the firm. García rejects the allegations as political and electoral.",
+    "ja": "与党モレナのモンティエル党首は15日、連邦監査院ASFが4つの資金経路を記録し、州政府の業者契約72億1200万ペソのうち7億2813万ペソがガルシア知事と父が設立した法律事務所に渡ったと主張した。最大経路は建設会社への58億5100万ペソで、うち3億8530万ペソが事務所に渡ったとされる。知事は選挙目当ての政治的攻撃として否定している。"
+   },
+   "sources": [
+    "La Razón",
+    "Infobae",
+    "El Imparcial"
+   ]
+  },
+  {
+   "id": "colombia-china-ambassador-not-interlocutor",
+   "region": "Americas",
+   "place": "Colombia / China",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia tells Beijing its ambassador is no longer a suitable interlocutor after 'unacceptable interference'",
+    "ja": "コロンビア、中国大使は「適切な対話相手ではない」と北京に通告"
+   },
+   "summary": {
+    "en": "Colombia's foreign ministry said on Dec. 15 it sent a diplomatic note to Beijing rejecting Ambassador Zhu Jingyang's statements against Vice-President José Manuel Restrepo, Foreign Minister Omar Bula Escobar and members of Congress, plus his public remarks on Colombia-US ties and the Pereira Christmas-gift controversy. China's embassy replied that Zhu and Bula have met at least three times since the government took office and that China does not interfere in Colombia's internal affairs.",
+    "ja": "コロンビア外務省は15日、朱景陽大使が副大統領・外相・国会議員を批判し、米コ関係やペレイラのクリスマス贈答問題にも公に言及したことを「容認できない干渉」として北京に外交書簡を送ったと発表した。中国大使館は、大使と外相は政権発足以来少なくとも3回会談し、中国は内政干渉しないと反論した。"
+   },
+   "sources": [
+    "El Heraldo",
+    "Infobae",
+    "Publimetro"
+   ]
+  },
+  {
+   "id": "senegal-mauritania-15-accords",
+   "region": "Africa",
+   "place": "Dakar, Senegal",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Senegal and Mauritania sign 15 cooperation accords, adopt 2027 roadmap",
+    "ja": "セネガルとモーリタニア、協力協定15件に署名し2027年行程表を採択"
+   },
+   "summary": {
+    "en": "At the 14th Joint Commission in Dakar on Dec. 14-15, the two governments signed 15 texts covering fisheries, border reaffirmation, water, environment, education and vocational training. A joint technical commission will handle the shared border, and a protocol implements the 2001 fisheries and aquaculture convention.",
+    "ja": "12月14〜15日にダカールで開かれた第14回合同委員会で、漁業、国境再確認、水、環境、教育、職業訓練など15件の文書に署名した。国境問題を扱う合同技術委員会を設け、2001年の漁業・養殖協定の実施議定書も結んだ。"
+   },
+   "sources": [
+    "APA News",
+    "DakarActu"
+   ]
+  },
+  {
+   "id": "south-sudan-gumuruk-displaced",
+   "region": "Africa",
+   "place": "Gumuruk, South Sudan",
+   "field": "Conflict",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Armed groups overrun Gumuruk county HQ in South Sudan; official says 35,000+ displaced",
+    "ja": "武装集団が南スーダン・グムルク郡庁を制圧、当局「3万5千人超が避難」"
+   },
+   "summary": {
+    "en": "Greater Pibor information minister Jacob Werchum Juok said armed youth from Jonglei and White Army members attacked three bomas, seized the county headquarters on Tuesday evening and forced government forces to withdraw. He put displacement toward Pibor town at over 35,000, mostly women, children and elderly; casualties were unknown amid continuing fighting. The displacement figure is one regional official's and unverified. UNMISS had warned on Dec. 14 about armed-youth mobilisation in Jonglei and Greater Pibor.",
+    "ja": "グレーター・ピボール情報相は、ジョンレイ州の武装若者とホワイト・アーミーが3地区を攻撃し、火曜夕に郡庁を制圧、政府軍を撤退させたと発表した。ピボール方面への避難者は女性・子ども・高齢者を中心に3万5千人超とし、死傷者は戦闘継続中で不明。避難者数は地域当局者1人の発表で未検証。UNMISSは14日に武装若者の動員を警告していた。"
+   },
+   "sources": [
+    "Eye Radio",
+    "Sudans Post"
+   ]
+  },
+  {
+   "id": "south-africa-mtn-telkom-44bn",
+   "region": "Africa",
+   "place": "Johannesburg, South Africa",
+   "field": "Telecoms M&A",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "MTN reportedly weighs up to R44bn ($2.4-2.5bn) offer for Telkom, starts due diligence",
+    "ja": "MTN、南アTelkomに最大440億ランド（24〜25億ドル）提示を検討と報道"
+   },
+   "summary": {
+    "en": "Bloomberg, via people familiar, reported MTN is weighing $2.4-2.5bn for Telkom and starting due diligence; terms could change and no binding offer exists. The government holds 40.5% of Telkom (about R17.8bn at R44bn) and GEPF 11.1%; competition and Icasa approval would be needed. Talks were confirmed in November.",
+    "ja": "Bloombergは関係者の話として、MTNがTelkomに24〜25億ドルを検討し精査を始めたと報じた。条件は変わり得て、拘束力ある提示はまだない。政府保有は40.5％（440億ランド換算で約178億ランド）、GEPFは11.1％で、競争当局とIcasaの承認が必要。協議自体は11月に確認済み。"
+   },
+   "sources": [
+    "Moneyweb / Bloomberg",
+    "TechCentral"
+   ]
+  },
+  {
+   "id": "peru-piura-rain-pulse-dec16-17",
+   "region": "Americas",
+   "place": "Piura, Peru",
+   "field": "Weather / El Niño",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru warns new rain pulse Dec. 16-17 could drop up to 100mm on Piura, where 40mm may reflood saturated ground",
+    "ja": "ペルー、16〜17日に最大100ミリの新たな豪雨を警告　ピウラは40ミリでも再浸水の恐れ"
+   },
+   "summary": {
+    "en": "Senamhi forecasts 10-90mm a day on Dec. 16 and 10-100mm a day on Dec. 17 on Peru's north coast, peaking Dec. 17 around Sullana, El Alamor, Tambogrande and the Tumbes-Piura border. Cenepred's Miguel Yamasaki warned saturated soils mean only 40-60mm could flood Piura again, well below the 150mm previously needed. Single-source reporting of official quotes.",
+    "ja": "ペルー気象庁Senamhiは北部沿岸で16日に10〜90ミリ／日、17日に10〜100ミリ／日の雨を予報し、17日がピークとみている。防災機関Cenepredは土壌が飽和しているため、従来の150ミリではなく40〜60ミリでもピウラが再び浸水し得ると警告した。当局者発言を伝える単一ソース報道。"
+   },
+   "sources": [
+    "El Comercio"
+   ]
+  },
   {
    "id": "korea-coal-phaseout-2040",
    "region": "Asia",
@@ -5819,17 +6034,16 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Thailand holds royal cremation for Queen Mother Sirikit at Sanam Luang; symbolic lighting 17:30, actual cremation 22:00 ICT",
-    "ja": "タイ、シリキット王太后の王室火葬式　象徴的点火17時30分、実際の火葬22時"
+    "en": "King lights symbolic cremation flame for Queen Mother Sirikit; actual cremation set for 22:00 ICT",
+    "ja": "国王、シリキット王太后の象徴的火葬の火を点火　実際の火葬は22時予定"
    },
    "summary": {
-    "en": "Thousands in black gathered in Bangkok on Dec. 16, a special public holiday, for morning processions from 07:00 ICT carrying Queen Mother Sirikit, who died in October 2025 aged 93, to a crematorium over 40m tall at Sanam Luang. The Royal Gazette schedule set merit-making at 16:30 ICT, the King and Queen's symbolic cremation lighting at 17:30 and the actual cremation at 22:00, with ashes collected Dec. 17. Dignitaries from 15 nations attended and 973 sandalwood-flower stations were set up nationwide.",
-    "ja": "タイは12月16日を特別公休日とし、2025年10月に93歳で死去したシリキット王太后の葬列をバンコクで行った。官報の予定では16時30分に法要、17時30分に国王夫妻による象徴的点火、22時に実際の火葬が行われ、17日に収骨される。15カ国の要人が参列し、全国973カ所に献花台が設けられた。"
+    "en": "King Maha Vajiralongkorn and Queen Suthida ascended the crematorium and lit the sandalwood-flower flame on Dec. 16, with nine rifle volleys and a 21-gun artillery salute, before returning to Amphorn Sathan Throne Hall, Thai PBS reported. The actual cremation was still scheduled for 22:00 ICT (00:00 JST Dec. 17), with 973 booths for the public to lay sandalwood flowers.",
+    "ja": "ワチラロンコン国王とスティダー王妃は16日、火葬場に上がって白檀の花の火を点火し、小銃9発と礼砲21発が鳴らされた後、アンポーン・サターン宮殿に戻ったとThai PBSが報じた。実際の火葬は22時（日本時間17日0時）予定で、国民が白檀の花を供えるブースは973カ所設けられた。"
    },
    "sources": [
-    "Royal Gazette via Sanook",
-    "Siam Rath",
-    "AFP via Straits Times"
+    "Thai PBS",
+    "Thansettakij"
    ]
   },
   {
@@ -8206,11 +8420,12 @@
    "sources": [
     "Foro Penal",
     "EFE via Swissinfo",
-    "El Diario"
+    "El Diario",
+    "Infobae"
    ],
    "summary": {
-    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 202 releases by 18:25 local time on Dec. 15, up from 182 earlier that day, including two Spanish-Venezuelans, one Cuban, one Colombian and seven other dual nationals; no official beneficiary list has been published and verification continues. UN High Commissioner for Human Rights Volker Turk welcomed the releases and called for the full unconditional release of arbitrarily detained people.",
-    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力で起訴・有罪判決を受けた1000人超（うち拘束中300人超）を対象とする恩赦に署名した。フォロ・ペナルは15日18時25分（現地）までに202人の釈放を確認し、同日早い時点の182人から増えた。スペイン系ベネズエラ人2人、キューバ人1人、コロンビア人1人、その他二重国籍者7人が含まれる。公式対象者名簿は未公表で確認作業が続く。国連人権高等弁務官テュルク氏は釈放を歓迎し、恣意的拘束者の無条件完全釈放を求めた。"
+    "en": "Acting president Delcy Rodriguez signed a pardon covering more than 1,000 people prosecuted or convicted over political violence, including more than 300 then in custody. Foro Penal confirmed 202 releases by 18:25 local time on Dec. 15, up from 182 earlier that day, including two Spanish-Venezuelans, one Cuban, one Colombian and seven other dual nationals; no official beneficiary list has been published and verification continues. UN High Commissioner for Human Rights Volker Turk welcomed the releases and called for the full unconditional release of arbitrarily detained people. On Dec. 16 the Public Ministry said it will request humanitarian precautionary measures for detainees not covered by the pardon; Foro Penal counts 321 political detainees in its registry and rights groups estimate 300-400 remain. The confirmed release count was unchanged at 202.",
+    "ja": "デルシー・ロドリゲス大統領代行は、政治的暴力で起訴・有罪判決を受けた1000人超（うち拘束中300人超）を対象とする恩赦に署名した。フォロ・ペナルは15日18時25分（現地）までに202人の釈放を確認し、同日早い時点の182人から増えた。スペイン系ベネズエラ人2人、キューバ人1人、コロンビア人1人、その他二重国籍者7人が含まれる。公式対象者名簿は未公表で確認作業が続く。国連人権高等弁務官テュルク氏は釈放を歓迎し、恣意的拘束者の無条件完全釈放を求めた。16日には検察が、恩赦対象外の拘束者への人道的予防措置を請求すると発表。Foro Penalの登録では政治犯は321人、人権団体は300〜400人が残ると推定。確認済み解放数は202人で不変。"
    },
    "tag": "ONGOING"
   },
