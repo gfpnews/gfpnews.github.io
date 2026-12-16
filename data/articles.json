@@ -1,6 +1,67 @@
 {
  "briefs": [
   {
+   "id": "vietnam-namdinh-hoalu-road",
+   "region": "Asia",
+   "place": "Vietnam",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam breaks ground on VND13.85tn Hoa Lu-Nam Dinh road, 39 km, due Q1 2029",
+    "ja": "ベトナム、ホアルー〜ナムディン道路39km着工　総事業費13.85兆ドン、2029年第1四半期完成予定"
+   },
+   "sources": [
+    "VietnamNet",
+    "Dan Tri",
+    "Thanh Nien"
+   ]
+  },
+  {
+   "id": "peru-fisher-bonus-55860",
+   "region": "South America",
+   "place": "Peru",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru starts S/1,500 El Nino bonus payments to 55,860 artisanal fishers",
+    "ja": "ペルー、エルニーニョ対策で漁民5万5,860人に1,500ソルの給付開始"
+   },
+   "sources": [
+    "Andina",
+    "El Comercio",
+    "Infobae Peru"
+   ]
+  },
+  {
+   "id": "gaza-five-killed-dec16",
+   "region": "Middle East",
+   "place": "Gaza",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Five Palestinians reported killed in Gaza in 24 hours; ministry cumulative totals conflict at 74,903 vs 74,905",
+    "ja": "ガザで24時間に5人死亡と報道、累計死者数は74,903人と74,905人で食い違い"
+   },
+   "sources": [
+    "Al-Quds",
+    "Palestine Media Agency"
+   ]
+  },
+  {
+   "id": "japan-ihi-quality-halt",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "IHI halts some aero-engine-related production/shipments at Fukushima plant over quality misconduct, Kyodo reports",
+    "ja": "IHI、福島工場で航空エンジン関連の一部生産・出荷を停止　品質不正で共同通信報道"
+   },
+   "sources": [
+    "Kyodo"
+   ]
+  },
+  {
    "id": "nikkei-close-dec16-rebound",
    "region": "Asia",
    "place": "Japan",
@@ -689,8 +750,8 @@
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "Re-elected Taipei councillor Wang Chih-ping faces detention request over alleged NT$20m aide-pay fraud",
-    "ja": "台北市議・汪志冰氏、助理費約2000万台湾ドル詐領疑惑で勾留請求"
+    "en": "Re-elected Taipei councillor Wang Chih-ping faces detention request over alleged NT$11m+ aide-pay fraud; hearing Dec. 16, no ruling yet reported",
+    "ja": "台北市議・汪志冰氏、助理費1100万台湾ドル超の詐領疑惑で勾留請求　16日審理、決定未報"
    },
    "sources": [
     "CNA",
@@ -2490,9 +2551,278 @@
    ]
   }
  ],
- "edition": "2026-12-16 15:41 JST",
+ "edition": "2026-12-16 16:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "uk-cpi-november-36",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK inflation holds at 3.6% in November, below 3.7% forecast, ahead of Bank of England decision",
+    "ja": "英国11月インフレ率3.6％で横ばい、予想3.7％下回る　中銀決定前日"
+   },
+   "summary": {
+    "en": "ONS figures released Dec. 16 showed consumer prices up 3.6% year on year in November, unchanged from October and below the 3.7% economists polled by Reuters had forecast. Core inflation held at 2.8% (forecast 2.9%) and prices fell 0.3% on the month after rising 0.5% in October. The Bank of England decides Dec. 17 with Bank Rate at 4.00%; market expectations on direction were split.",
+    "ja": "12月16日発表のONS統計で、英国の11月消費者物価は前年同月比3.6％上昇と10月から横ばい、ロイター調査の予想3.7％を下回った。コアは2.8％（予想2.9％）、前月比は10月の0.5％上昇から0.3％下落。イングランド銀行は政策金利4.00％で12月17日に決定を控え、市場の方向予想は割れている。"
+   },
+   "sources": [
+    "ONS via Reuters",
+    "FXStreet",
+    "investinglive"
+   ]
+  },
+  {
+   "id": "korea-samsung-dx-pay-freeze",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Business",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Samsung freezes 2027 pay for all 600+ DX executives after two loss-making quarters",
+    "ja": "サムスン電子、DX部門幹部600人超の2027年給与を凍結　2四半期連続赤字で"
+   },
+   "summary": {
+    "en": "Samsung Electronics said Dec. 16 all 600-plus executives in its Device eXperience (phones/TV/appliances) division will freeze 2027 salaries regardless of individual evaluations, including overseas hires. DX posted operating losses of 818.8 billion won in Q2 and 825.2 billion won in Q3, 1.644 trillion won over two quarters, as memory-chip prices squeezed finished-goods margins. DX chief Roh Tae-moon told executives not to blame market conditions and to prioritise an early return to profit.",
+    "ja": "サムスン電子は12月16日、スマートフォン・テレビ・家電を担うDX部門の幹部600人超全員が、個人評価にかかわらず2027年の給与を凍結すると発表した。DX部門は第2四半期に8188億ウォン、第3四半期に8252億ウォンの営業赤字を出し、2四半期で計1兆6440億ウォンの赤字となった。盧泰文DX部門長は市場環境のせいにせず早期の黒字転換を最優先するよう求めた。"
+   },
+   "sources": [
+    "Yonhap",
+    "ETNews",
+    "JoongAng Ilbo",
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "id": "us-jfk-plane-tails-collision",
+   "region": "North America",
+   "place": "United States",
+   "field": "Transport",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "El Al and Delta jets' tails collide on JFK ramp; 310 aboard, 3 minor injuries",
+    "ja": "JFK空港でエルアル機とデルタ機の尾部が接触、搭乗310人・軽傷3人"
+   },
+   "summary": {
+    "en": "At about 00:11 on Dec. 15, El Al flight LY008 (Boeing 787, Tel Aviv-bound), under tow/pushback, struck the tail of Endeavor Air flight 5264 (CRJ-900, Buffalo-bound, Delta subsidiary) on a terminal ramp in fog. The two aircraft carried 310 passengers in total; 3 people had minor, non-life-threatening injuries and refused treatment. FDNY sent 46 units and 141 personnel; both flights were cancelled, passengers were bused to the terminal, the airport kept operating normally, and the FAA said it will investigate.",
+    "ja": "12月15日午前0時11分ごろ、霧の中、牽引・プッシュバック中のエルアル航空LY008便（ボーイング787、テルアビブ行き）の尾部が、デルタ子会社エンデバー航空5264便（CRJ-900、バッファロー行き）の尾部に接触した。両機の乗客は計310人、軽傷3人（命に別状なし、治療辞退）。消防46部隊・141人が出動し、両便は欠航、乗客はターミナルへ戻され、空港は通常運航。FAAが調査する。"
+   },
+   "sources": [
+    "WSJ",
+    "Channel NewsAsia",
+    "People"
+   ]
+  },
+  {
+   "id": "japan-ev-weight-tax-9400",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Policy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Japan to add EV weight tax of up to ¥9,400 a year from May 2028; PHVs pay half",
+    "ja": "EV新税、最大年9400円　2028年5月から重量税に上乗せ、PHVは半額"
+   },
+   "summary": {
+    "en": "The government and ruling parties settled Dec. 16 on a new EV/PHV charge from May 2028, added to the vehicle weight tax at inspection: ¥4,200/yr up to 1.5t, ¥5,200 (1.5-2t), ¥7,600 (2-2.5t), ¥9,400 over 2.5t, flat ¥3,000 for kei EVs, PHVs at half the EV rate. First inspection is exempt, including a transitional exemption for already-registered cars; EV buses/trucks deferred. Of 254,000 registered EVs (ex-kei), about 172,000 fall in the ¥5,200 band. To be included in the FY2027 tax outline targeted Dec. 18.",
+    "ja": "政府・与党は12月16日、2028年5月からEV・PHVに自動車重量税への上乗せとして新税を課す方針を固めた。年額は1.5トン以下4200円、1.5〜2トン5200円、2〜2.5トン7600円、2.5トン超9400円、軽EVは一律3000円、PHVはEVの半額。初回車検は免除され、既登録車も最初の車検分は経過措置で免除される。軽を除く登録EV25.4万台のうち約17.2万台が5200円の区分に入る。"
+   },
+   "sources": [
+    "Kyodo",
+    "Asahi Shimbun",
+    "Yomiuri Shimbun",
+    "Jiji"
+   ]
+  },
+  {
+   "id": "italy-judge-chatgpt-censure",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Justice",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Italy censures Turin judge over 27 rulings drafted with ChatGPT citing non-existent precedents, first such sanction",
+    "ja": "伊トリノ判事に懲戒、ChatGPT使用の27判決に実在しない判例引用　国内初"
+   },
+   "summary": {
+    "en": "The CSM disciplinary section on Dec. 14 imposed censure on Turin appeals judge Annalisa Palomba over 27 rulings filed June-December 2024 whose reasoning was prepared with ChatGPT/Copilot and in places cited non-existent or wrong precedents, first noticed by a lawyer unable to find a cited Cassation decision. She was acquitted of delegating the decision itself, saying AI was used only for editing; the sanction does not automatically annul the 27 rulings, and full reasons are due within 90 days.",
+    "ja": "司法最高評議会（CSM）懲戒部は12月14日、トリノ控訴裁のアンナリーザ・パロンバ判事に譴責処分を科した。2024年6〜12月の27判決の理由付けにChatGPT／Copilotを用い、実在しない・誤った判例引用があったとされる。判断自体を委ねたとの訴追は無罪で、本人は編集目的のみと主張。27判決が自動的に無効になるわけではなく、理由書は90日以内。"
+   },
+   "sources": [
+    "Kansei Magazine",
+    "Codfis",
+    "BuzzFeed Austria"
+   ]
+  },
+  {
+   "id": "elsalvador-bukele-prisons-afp",
+   "region": "Americas",
+   "place": "El Salvador",
+   "field": "Human rights",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "AFP: about 500 detainees died in Bukele's prisons since 2022, some buried in mass graves",
+    "ja": "AFP調査：エルサルバドル、2022年以降に勾留者約500人が獄中死、一部は共同墓地に埋葬"
+   },
+   "summary": {
+    "en": "An AFP investigation published Dec. 15, based on death certificates, police reports, case files and family testimony, documents arbitrary arrests, bodies returned with signs of violence, and burials in mass graves without notice to families under the state of exception in force since March 2022. NGOs Cristosal and Socorro Juridico count about 500 unsentenced detainees dead since 2022; 93,000 people have been captured and 90% of prisoners have not faced trial, per prosecutor data cited by AFP. Authorities did not respond to AFP's requests for comment.",
+    "ja": "12月15日公表のAFP調査（死亡診断書・警察記録・事件ファイル・家族証言に基づく）は、2022年3月からの非常事態下で、恣意的な逮捕、暴力の痕跡のある遺体の返還、家族への通知なしの共同墓地埋葬を記録した。NGO2団体は2022年以降の未判決勾留者の死を約500人と集計。逮捕者は9万3,000人、受刑者の90%が未裁判（検察データ、AFP引用）。当局はAFPの照会に応じなかった。"
+   },
+   "sources": [
+    "AFP via Swissinfo",
+    "El Pais",
+    "BioBioChile"
+   ]
+  },
+  {
+   "id": "south-africa-inflation-nov-54",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Africa inflation rises to 5.4% in November, highest since February 2024, as fuel jumps 45.2%",
+    "ja": "南ア11月インフレ率5.4％、2024年2月以来の高さ　燃料45.2％上昇"
+   },
+   "summary": {
+    "en": "Statistics South Africa said Dec. 15 annual consumer inflation rose to 5.4% in November from 5.2% in October, a fourth straight rise and the highest since February 2024 (5.6%). Transport rose 15.6% year on year and fuel 45.2% (petrol +43.2%, diesel +57.5%) despite a 0.6% monthly fuel fall; core accelerated to 4.3% from 4.2%, food slowed to 1.3%, and prices rose 0.1% on the month.",
+    "ja": "南ア統計局は12月15日、11月の消費者物価が前年同月比5.4％上昇（10月5.2％）と4カ月連続で加速し、2024年2月（5.6％）以来の高さになったと発表した。輸送は15.6％、燃料は45.2％上昇（ガソリン43.2％、軽油57.5％）。コアは4.2％から4.3％へ、食品は1.3％へ鈍化、前月比は0.1％上昇。"
+   },
+   "sources": [
+    "Stats SA via CNBC Africa",
+    "Moneyweb",
+    "EWN"
+   ]
+  },
+  {
+   "id": "kenya-hiv-us-deal-protest",
+   "region": "Africa",
+   "place": "Kenya",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kenyans living with HIV protest at Supreme Court, warn drugs run out by April after court voids $1.6bn US health deal",
+    "ja": "ケニアHIV患者が最高裁前で抗議、米16億ドル保健協定無効で「4月に薬が尽きる」"
+   },
+   "summary": {
+    "en": "Dozens of people living with HIV marched in Nairobi on Dec. 15 and lay outside the Supreme Court after the High Court on Dec. 8 voided the Kenya-US health cooperation framework for lack of public participation and data-protection assessment. The five-year pact was $2.5bn ($1.6bn US, $850m Kenya), covering HIV/TB/malaria and moving 13,000+ donor-supported health workers to the public payroll; about 1.35m Kenyans are on antiretroviral therapy and protesters/NEPHAK said medication lasts only until April 2027.",
+    "ja": "HIVと共に生きる人々数十人が12月15日ナイロビを行進し最高裁前に横たわって抗議した。高等裁が12月8日、住民参加とデータ保護評価の欠如を理由にケニア・米国保健協力枠組みを無効としたため。5年で25億ドル（米16億、ケニア8.5億）の協定で、抗レトロウイルス療法を受ける約135万人への薬は2027年4月までしか持たないと訴えた。"
+   },
+   "sources": [
+    "Citizen Digital",
+    "Nation Africa"
+   ]
+  },
+  {
+   "id": "canada-maid-17953-2025",
+   "region": "North America",
+   "place": "Canada",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada MAID cases reach 17,953 in 2025, up 8.3%; mental-illness expansion ban to be extended",
+    "ja": "カナダの医療的臨死幇助、2025年は1万7,953件で8.3%増、精神疾患単独への拡大禁止は延長へ"
+   },
+   "summary": {
+    "en": "Health Canada's seventh annual MAID report, published Dec. 15, counts 17,953 people who received medical assistance in dying in 2025, up 8.3% from 16,575 in 2024; 95.5% (17,146) were Track 1 (natural death reasonably foreseeable). Bill C-41, stalled in the House justice committee after passing second reading 225-89, would indefinitely extend the ban on MAID for mental illness alone and allow advance requests; it must become law by March 17, 2027 to stop the scheduled expansion taking effect.",
+    "ja": "12月15日公表のカナダ保健省第7回年次報告によると、2025年に医療的臨死幇助を受けた人は1万7,953人で、2024年の1万6,575人から8.3%増。95.5%（1万7,146件）が自然死が合理的に予見できる第1区分。精神疾患単独への拡大を無期限に止め、事前要請を認める法案C-41は225対89で委員会送付後停滞中。拡大発効を止めるには2027年3月17日までの成立が必要。"
+   },
+   "sources": [
+    "Health Canada via CP"
+   ]
+  },
+  {
+   "id": "korea-c390-first-jet-transport",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea inducts first C-390 jet transport; 3 aircraft by end-2027, 26t / 80 troops",
+    "ja": "韓国空軍、初のジェット輸送機C-390を導入　2027年末までに3機、貨物26トン"
+   },
+   "summary": {
+    "en": "The South Korean Air Force held an induction ceremony Dec. 15 at Seongnam for its first Embraer C-390, its first jet transport and the type's first Asian operator, with 3 aircraft planned by end-2027. The twin-turbofan aircraft carries up to 26 tonnes or 80 troops, cruises at up to 870 km/h (about 29% faster than the C-130J), and flies about 8,460 km empty or about 2,000 km at maximum load.",
+    "ja": "韓国空軍は12月15日、城南基地でブラジル・エンブラエル製C-390輸送機1号機の導入式を行った。韓国初のジェット輸送機で、アジア初の採用となり、2027年末までに計3機を導入する。最大貨物26トンまたは兵員80人を運べ、巡航速度は最大時速870kmでC-130Jより約29%速く、航続距離は無搭載で約8460km、最大搭載時で約2000km。"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis",
+    "SBS"
+   ]
+  },
+  {
+   "id": "colombia-geespace-satellite-licence",
+   "region": "South America",
+   "place": "Colombia",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China's Geespace wins first South American satellite licence, 20 years in Colombia",
+    "ja": "中国Geespace、南米初の衛星免許をコロンビアで取得、期間20年"
+   },
+   "summary": {
+    "en": "Geely's satellite unit Geespace Technology said via WeChat, reported by EFE on Dec. 16, that local partner Bansat obtained a 20-year licence from Colombia's ICT ministry to use radio spectrum for satellite communications, Geespace's first licence in South America. Bansat will use Geespace's low-Earth-orbit constellation for internet-of-things services under a strategic partnership signed in September 2025. Geespace is preparing frequency applications and market entry in Brazil, Peru, Chile and Argentina.",
+    "ja": "吉利傘下の衛星子会社GeespaceはWeChatで発表し、EFEが12月16日に報じた。現地提携先Bansatがコロンビア情報通信省から衛星通信用電波の20年免許を取得し、Geespaceにとって南米初の免許となった。2025年9月の戦略提携に基づき、低軌道衛星群をIoTサービスに使う。ブラジル、ペルー、チリ、アルゼンチンへの参入も準備中。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "BioBioChile"
+   ]
+  },
+  {
+   "id": "us-oracle-q2-cloud-surge",
+   "region": "North America",
+   "place": "United States",
+   "field": "Business",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Oracle jumps 9.9% as AI cloud revenue surges 146% to $10bn; quarterly sales $22.1bn",
+    "ja": "オラクル株9.9%高、AIクラウド収入146%増の100億ドル、四半期売上221億ドル"
+   },
+   "summary": {
+    "en": "Oracle closed Dec. 15 up 9.86% at $108.32, the S&P 500's best performer on a down day, after fiscal Q2 results released Dec. 14 evening: revenue $22.09bn, up 38% year on year (consensus about $21.3bn), adjusted EPS $2.04 (consensus $1.89), cloud infrastructure revenue up 146% to about $10bn, contracted backlog (RPO) $638bn after $42bn of new cloud deals including Google and Meta. Free cash flow was negative $24.4bn on data-centre spending.",
+    "ja": "オラクルは12月15日、9.86%高の108.32ドルで引け、下落相場でS&P500の値上がり率首位。14日夕発表の第2四半期決算は売上220.9億ドル（前年比38%増、予想約213億ドル）、調整後EPS2.04ドル（予想1.89ドル）、クラウド基盤収入146%増の約100億ドル、契約残高6,380億ドル（Google、Meta含む新規契約420億ドル）。データセンター投資でフリーキャッシュフローはマイナス244億ドル。"
+   },
+   "sources": [
+    "Motley Fool",
+    "MarketWireToday"
+   ]
+  },
+  {
+   "id": "china-alibaba-happyoyster-15",
+   "region": "Asia",
+   "place": "China",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Alibaba releases HappyOyster 1.5 world model with 1-second real-time text control, company says",
+    "ja": "アリババ、世界モデル「HappyOyster 1.5」発表　テキスト指示に約1秒で反応と主張"
+   },
+   "summary": {
+    "en": "Alibaba released HappyOyster 1.5 on Dec. 15, adding real-time text-instruction control to its world model; the company claims about 1-second text-to-screen response, about 0.5-second movement/camera control, and continuous 720p generation beyond 3 minutes with synchronised audio. It is live for trial with 200 free credits, and an API supporting up to 10-minute sessions is promised. No parameter count, benchmarks or independent testing have been published, so performance figures rest on Alibaba's announcement.",
+    "ja": "アリババは12月15日、世界モデル「HappyOyster 1.5」を発表した。生成途中にテキストで指示できる機能を追加し、同社によればテキスト指示への画面反応は約1秒、移動・視点操作は約0.5秒、720pで3分超の連続生成（音声同期）が可能という。無料200クレジットで試用でき、最長10分のAPIも予定されるが、パラメータ数やベンチマーク、第三者の実測は未公表で、性能数値は同社発表に基づく。"
+   },
+   "sources": [
+    "Alibaba via QbitAI",
+    "Yangtzeer"
+   ]
+  },
   {
    "id": "cuba-pardon-709-dec15",
    "region": "North America",
@@ -3245,18 +3575,17 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Colombia Congress opens final debate on fiscal-rescue tax law; sessions may run to Dec. 21, 1,500+ amendments pending",
-    "ja": "コロンビア議会、財政救済税法の最終審議開始　21日まで延長も、修正案1500件超"
+    "en": "Colombia calls Congress into extraordinary session Dec. 17-21 for fiscal-rescue law",
+    "ja": "コロンビア、財政救済法のため12月17〜21日に国会臨時会期を招集"
    },
    "summary": {
-    "en": "Senate and Chamber plenaries began the second and final debate Dec. 15 with 57 senators registered; the Chamber rejected postponement 96-11 after eight hours, and Congress president Honorio Henriquez warned members could sit until Dec. 21. No final vote has been held yet.",
-    "ja": "上下両院本会議は15日、登録上院議員57人で第2・最終審議を開始。下院は8時間の議論後、延期案を96対11で否決し、エンリケス議長は21日までの会期延長もありうると警告した。最終採決はまだない。"
+    "en": "Decree 1948 of Dec. 15 convenes both chambers in extraordinary session Dec. 17-21, limited to two bills: the Economic Rescue Law and CNE budget-autonomy. Late on Dec. 15 the Chamber rejected three archive motions (about 23:30) while the Senate adjourned after 23:00 without voting the reports, resuming Dec. 16. Finance Minister Miguel Gomez put expected revenue at COP 53 trillion, down from an initial target above COP 80 trillion.",
+    "ja": "12月15日の政令1948号で、両院は12月17〜21日に臨時会期を開き、議題は経済救済法と選挙管理機関の予算自治の2法案のみ。15日深夜、下院は廃案動議3件を否決（23時30分ごろ）、上院は報告案を採決せず23時過ぎに散会し16日に再開。財務相は税収見込みを53兆ペソとし、当初目標の80兆ペソ超から下方修正した。"
    },
    "sources": [
-    "El Espectador",
-    "La Republica",
-    "Semana",
-    "El Heraldo"
+    "Infobae Colombia",
+    "Caracol Radio",
+    "Valora Analitik"
    ]
   },
   {
