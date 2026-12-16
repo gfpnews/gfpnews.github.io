@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "peru-congress-ethics-extension-dec16",
+   "region": "Americas",
+   "place": "Peru",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru Congress extends ordinary legislature to Dec. 21 solely for Ethics Commission reports",
+    "ja": "ペルー議会、通常会期を12月21日まで延長　倫理委員会報告のみ審議",
+    "es": "Congreso de Perú amplía legislatura ordinaria hasta el 21 de diciembre solo para informes de Ética"
+   },
+   "sources": [
+    "Andina",
+    "Gestión"
+   ]
+  },
+  {
    "id": "lithuania-palantir-audit-dec16",
    "region": "Europe",
    "place": "Lithuania",
@@ -3210,9 +3226,73 @@
    ]
   }
  ],
- "edition": "2026-12-16 21:11 JST",
+ "edition": "2026-12-16 21:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "chile-ipom-dec16",
+   "region": "Americas",
+   "place": "Chile",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Chile central bank forecasts 0.5% GDP contraction in 2026, inflation back to 3% only by mid-2028",
+    "ja": "チリ中銀、2026年GDPを0.5%減と予測　インフレ3%回帰は2028年半ば",
+    "es": "Banco Central de Chile prevé caída del PIB de 0,5% en 2026 e inflación en 3% recién a mediados de 2028",
+    "pt": "Banco Central do Chile prevê queda de 0,5% do PIB em 2026 e inflação em 3% só em meados de 2028"
+   },
+   "summary": {
+    "en": "The December Monetary Policy Report (IPoM), published Dec. 16 after Tuesday's surprise 25bp hike to 4.75%, sees 2026 GDP at -0.5%, down from +0.25% to +0.75% in September, with mining output down 14.7% year on year. Annual inflation was 4.8% in November and is expected near 5% in coming months, returning to the 3% target only by mid-2028; 2027 growth was cut to 1.75-2.75% and unemployment stands at 10%.",
+    "ja": "チリ中央銀行が12月16日に公表した金融政策報告（IPoM）は、2026年のGDP成長率をマイナス0.5%と予測した。9月時点のプラス0.25〜0.75%から大幅下方修正で、鉱業生産は前年比14.7%減。11月のインフレ率は4.8%で今後5%前後が見込まれ、目標3%への回帰は2028年半ばに後ずれ。2027年成長率は1.75〜2.75%に引き下げられ、失業率は10%。前日には予想外の0.25ポイント利上げで政策金利は4.75%となった。"
+   },
+   "sources": [
+    "Banco Central de Chile IPoM via BioBioChile",
+    "CNN Chile"
+   ]
+  },
+  {
+   "id": "japan-rare-earth-mud-2031",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan targets commercial rare-earth mud production off Minamitori Island from 2031, Takaichi says",
+    "ja": "南鳥島沖レアアース泥、2031年から商業生産目指す　高市首相が初表明",
+    "es": "Japón apunta a producir lodo de tierras raras comercialmente frente a Minamitori desde 2031, dice Takaichi"
+   },
+   "summary": {
+    "en": "Prime Minister Sanae Takaichi said on X on Dec. 16, for the first time, that Japan targets commercially usable rare-earth mud production from 2031 in waters off Minamitori Island, about 1,900 km southeast of Tokyo. The government is coordinating about 300 billion yen over five years from FY2027 for a dedicated collection vessel and port facilities; full-scale test mining is due to start Feb. 2, 2027, for 50 days.",
+    "ja": "高市早苗首相は12月16日、Xで初めて、南鳥島沖のレアアース泥について2031年からの商業生産開始を目指すと表明した。南鳥島は東京の南東約1,900キロ。政府は2027年度から5年間で約3,000億円を投じ、専用採取船と港湾施設を整備する方向で調整している。本格的な試験採掘は2027年2月2日から50日間の予定。"
+   },
+   "sources": [
+    "Reuters",
+    "Sankei/Kyodo"
+   ]
+  },
+  {
+   "id": "indonesia-mercenaries-russia-46",
+   "region": "Asia",
+   "place": "Indonesia",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia detects about 46 citizens serving as mercenaries in Russia; two repatriated",
+    "ja": "インドネシア、ロシアで傭兵として従軍する自国民約46人を確認　2人を帰国",
+    "es": "Indonesia detecta a unos 46 ciudadanos como mercenarios en Rusia; dos repatriados"
+   },
+   "summary": {
+    "en": "Foreign Ministry citizen-protection director Heni Hamidah said at a Dec. 16 briefing that about 46 Indonesians had been detected by Indonesia's representatives in Russia as mercenaries, with data still being verified, and two who escaped a holding site before joining had been brought home. Repatriation of the others is constrained by limited representation and war-zone locations; separately, Soekarno-Hatta immigration said it stopped 35 would-be departures during 2026, with promised pay of 40-50 million rupiah a month.",
+    "ja": "インドネシア外務省の国民保護局長ヘニ・ハミダ氏は12月16日の会見で、ロシアで傭兵として従軍するインドネシア国民約46人を在外公館が確認したと明らかにした。データは検証中で、参加前に待機施設から脱出した2人は帰国済み。残りの帰国は公館体制の制約と戦地所在のため困難という。スカルノ・ハッタ空港の入管は2026年中に渡航希望者35人の出国を阻止したとし、約束された報酬は月4,000万〜5,000万ルピアだった。"
+   },
+   "sources": [
+    "Validnews",
+    "CNN Indonesia via ABNnews"
+   ]
+  },
   {
    "id": "uk-inflation-nov-36-dec16",
    "region": "Europe",
@@ -5104,18 +5184,19 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Zelenskyy due in Paris Dec. 16 for Anti-Ballistic Coalition talks with Macron on air defence and security guarantees",
-    "ja": "ゼレンスキー大統領、16日にパリでマクロン大統領と会談へ　対弾道ミサイル連合と安全保障を協議",
+    "en": "Macron and Zelenskyy open 11-state Anti-Ballistic Coalition meeting in Paris on FREYJA interceptor",
+    "ja": "マクロン・ゼレンスキー両大統領、パリで11カ国対弾道ミサイル連合会合を開始　FREYJA迎撃システム協議",
     "fr": "Zelensky attendu à Paris le 16 décembre pour la coalition anti-balistique avec Macron"
    },
    "summary": {
-    "en": "Zelenskyy joined the Anti-Ballistic Coalition meeting in Paris on Dec. 16, with joint press statements with Macron set for 13:15 Paris time (21:15 JST) and a working lunch. The subject is the FREYJA European anti-ballistic system to reduce Patriot dependence; the Elysee says the goal is to help Ukraine design and produce it, with a first missile test in late 2026 or early 2027 and interception tests in mid-2027, an AFP-cited adviser said. No funding figure or signed document was announced before the meeting.",
-    "ja": "ゼレンスキー大統領は12月16日、パリの対弾道ミサイル連合会合に参加し、マクロン大統領との共同記者発表はパリ時間13時15分（日本時間21時15分）予定。議題はパトリオット依存を減らす欧州製対弾道システム「FREYJA」で、ウクライナの設計・生産を支援する方針。初回ミサイル試験は2026年末〜2027年初め、迎撃試験は2027年半ばの見通し。会合前の資金額や署名文書の発表はない。"
+    "en": "Macron and Zelenskyy opened the Anti-Ballistic Coalition meeting in Paris on Dec. 16; the coalition has 11 states. The FREYJA European anti-ballistic system aims to reduce Patriot dependence: a first missile test is planned for late 2026 or early 2027, interception tests for mid-2027, and initial production and operational capability for end-2027. Joint press statements were set for 13:15 Paris time (21:15 JST); no funding figure or signed document had been announced in reports available by 21:41 JST.",
+    "ja": "マクロン大統領とゼレンスキー大統領は12月16日、パリで対弾道ミサイル連合の会合を開始した。連合は11カ国。欧州製対弾道システム「FREYJA」はパトリオット依存の低減が目的で、初回ミサイル試験は2026年末〜2027年初め、迎撃試験は2027年半ば、初期生産と運用能力の確保は2027年末が目標。共同記者発表はパリ時間13時15分（日本時間21時15分）予定で、日本時間21時41分時点の報道では資金額や署名文書の発表はない。"
    },
    "sources": [
     "AFP",
     "AP",
-    "NV English via Suspilne"
+    "NV English via Suspilne",
+    "EFE"
    ]
   },
   {
