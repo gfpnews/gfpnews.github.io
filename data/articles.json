@@ -1,6 +1,36 @@
 {
  "briefs": [
   {
+   "id": "mexico-winter-vaccines-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico reports 11.67 million flu and 3.53 million Covid doses applied for winter (ministry figures)",
+    "ja": "メキシコ、冬季向けインフルエンザ1167万回・コロナ353万回の接種を報告（保健省数字）"
+   },
+   "sources": [
+    "Heraldo de Mexico",
+    "La Razon"
+   ]
+  },
+  {
+   "id": "colombia-ambassador-peru-plazas-dec16",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia credentials retired colonel Plazas Vega, 82, as ambassador to Peru, restoring ambassador-level ties",
+    "ja": "コロンビア、退役大佐プラサス・ベガ氏（82）をペルー大使に任命、大使級関係が回復"
+   },
+   "sources": [
+    "Infobae Colombia",
+    "Boyaca Radio"
+   ]
+  },
+  {
    "id": "drc-copper-cobalt-45-firms-hold-dec15",
    "region": "Africa",
    "place": "Haut-Katanga, DR Congo",
@@ -3576,9 +3606,112 @@
    ]
   }
  ],
- "edition": "2026-12-17 00:11 JST",
+ "edition": "2026-12-17 00:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "israeli-shell-un-peacekeepers-syria-dec16",
+   "region": "Middle East",
+   "place": "Southern Syria",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli shell hits UN post in Syria; 2 Nepali peacekeepers reported killed, about 15 wounded",
+    "ja": "イスラエルの砲弾がシリアの国連拠点に命中、ネパール人平和維持要員2人死亡・約15人負傷と報道"
+   },
+   "summary": {
+    "en": "The IDF confirmed an artillery shell fired during operations in southern Syria's security zone inadvertently struck a UN facility, expressed regret and opened an investigation. CNN, citing an Israeli security source and a UN official, reported 2 Nepali UNDOF peacekeepers killed and 15 injured; Ynet reported the same toll at Post 12 near Arnah. The toll was not yet UN-confirmed.",
+    "ja": "イスラエル軍はシリア南部の作戦中の砲弾が国連施設に誤って命中したと認め、遺憾の意と調査開始を表明した。CNNはイスラエル治安筋と国連関係者の話としてネパール人UNDOF要員2人死亡、15人負傷と伝え、Ynetもアルナ近郊の第12拠点で同じ死傷者数を報じた。国連の公式確認はまだない。"
+   },
+   "sources": [
+    "Reuters",
+    "CNN",
+    "Ynet"
+   ]
+  },
+  {
+   "id": "eurozone-pmi-december-513-dec16",
+   "region": "Europe",
+   "place": "Euro zone",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Euro zone flash PMI falls to 51.3 in December, six-month low",
+    "ja": "ユーロ圏12月速報PMIは51.3、6か月ぶり低水準"
+   },
+   "summary": {
+    "en": "The S&P Global flash composite PMI fell to 51.3 in December from 51.9 in November, below the 52.0 forecast in a Reuters poll; services eased to 50.9 and manufacturing to 52.1. The index stayed above the 50 expansion line, and S&P Global said the data point to roughly 0.2% GDP growth this quarter, ahead of Thursday's ECB decision.",
+    "ja": "S&Pグローバルの12月速報総合PMIは11月の51.9から51.3へ低下し、ロイター調査の予想52.0を下回った。サービスは50.9、製造業は52.1。拡大・縮小の境目50は上回り、今四半期のGDP成長は約0.2％と示唆された。ECB理事会は木曜。"
+   },
+   "sources": [
+    "Reuters",
+    "S&P Global via FXStreet"
+   ]
+  },
+  {
+   "id": "g7-sudan-ethiopia-border-buildup-dec16",
+   "region": "Africa",
+   "place": "Ethiopia-Sudan border",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "G7, EU and Sweden warn over reported military build-up on Ethiopia-Sudan border",
+    "ja": "G7・EU・スウェーデン、エチオピア―スーダン国境の軍事集結報道に懸念"
+   },
+   "summary": {
+    "en": "G7 envoys joined by the EU and Sweden expressed deep concern at reports of fighters, equipment and weaponry massing along the Ethiopia-Sudan border and urged maximum restraint and dialogue, naming no party. Sudan accuses Ethiopia of backing the RSF near Gedaref State; Ethiopia denies it and accuses Khartoum of backing Ethiopian rebels.",
+    "ja": "G7大使らとEU・スウェーデンが、エチオピア―スーダン国境沿いの戦闘員・装備・兵器集結の報道に「深い懸念」を表明し、最大限の自制と対話を求めた。名指しはなし。スーダンはエチオピアがゲダレフ州対岸でRSFを支援していると非難し、エチオピアは否定してスーダン側の反政府勢力支援を非難している。"
+   },
+   "sources": [
+    "Reuters",
+    "Addis Standard"
+   ]
+  },
+  {
+   "id": "peru-oscar-pulpo-captured-chile-dec16",
+   "region": "South America",
+   "place": "Maipu, Chile",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru's 'Los Pulpos' leader captured in Chile; Lima seeks immediate expulsion",
+    "ja": "ペルー犯罪組織「ロス・プルポス」首領をチリで拘束、ペルーは即時送還を要請"
+   },
+   "summary": {
+    "en": "Oscar Cruz Basilio, alias 'Oscar Pulpo', was detained on Wednesday morning in Maipu by Chile's PDI in a joint operation with Peruvian police and Interpol coordination. Peru had offered 50,000 soles for information; he faces an 18-month preventive-prison order and an Interpol red notice for alleged aggravated extortion, and Lima is coordinating his transfer within hours.",
+    "ja": "「オスカル・プルポ」ことオスカル・クルス・バシリオ容疑者が水曜朝、チリ捜査警察とペルー警察、インターポールの連携でマイプーで拘束された。懸賞金は5万ソルで、加重恐喝容疑により18カ月の予防拘禁命令とインターポール赤手配が出ている。ペルー政府は数時間以内の移送を調整中。"
+   },
+   "sources": [
+    "El Peruano",
+    "RPP",
+    "ADN Radio Chile"
+   ]
+  },
+  {
+   "id": "japan-nagasaki-kawatana-fire-dec16",
+   "region": "Asia",
+   "place": "Kawatana, Nagasaki, Japan",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Three unaccounted for after fire burns three houses in Nagasaki",
+    "ja": "長崎・川棚町で住宅3棟焼ける火事、3人と連絡取れず"
+   },
+   "summary": {
+    "en": "A fire reported at 19:50 on Dec. 16 in Kawatana, Nagasaki, spread from a two-storey wooden house to two neighbouring buildings and was largely extinguished by 21:36. Police said the three residents of the origin house, a couple in their 80s and their son in his 50s, remained unaccounted for as of 22:50.",
+    "ja": "16日19時50分ごろ長崎県川棚町で住宅火災が発生し、隣接する2棟に延焼して21時36分ごろほぼ消し止められた。火元の家に住む80代夫婦と50代息子の3人と22時50分時点で連絡が取れていない。"
+   },
+   "sources": [
+    "TBS NEWS DIG",
+    "FNN",
+    "NHK"
+   ]
+  },
   {
    "id": "iraq-basra-two-tankers-drone-dec16",
    "region": "Middle East",
@@ -6931,19 +7064,19 @@
    "place": "India / Brussels",
    "field": "Economy",
    "date": "2026-12-15",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Modi in Brussels to sign EU-India free-trade pact covering 2 billion people tonight",
-    "ja": "モディ首相ブリュッセル入り　今夜、20億人をカバーするEU・インドFTA署名へ"
+    "en": "India and EU sign free trade pact covering nearly 2 billion people",
+    "ja": "インドとEU、約20億人をカバーする自由貿易協定に署名"
    },
    "summary": {
-    "en": "Prime Minister Narendra Modi arrived in Brussels on Dec. 16 for the evening signing (20:30 IST) of the India-EU free-trade agreement, with leaders from at least 26 of the EU's 27 member states expected at a dinner in his honour, PTI reported. Officials say the pact would slash tariffs on 99% of Indian exports to the EU and over 97% of EU shipments to India, eliminating duties of up to 10% on nearly $33 billion of Indian labour-intensive exports on entry into force; European Parliament consent is still required afterwards. It had not been signed as of this edition.",
-    "ja": "インドのモディ首相は16日、EU・インド自由貿易協定（FTA）の署名（日本時間17日0時予定）に向けブリュッセル入りし、EU加盟27カ国のうち少なくとも26カ国の首脳が出席する夕食会が開かれる見通しだとPTIが報じた。当局者によると、インドの対EU輸出の99％とEUの対インド輸出の97％超で関税が削減され、労働集約型分野の約330億ドル分の輸出にかかる最大10％の関税は発効時に撤廃される。発効には欧州議会の同意がなお必要で、本号時点で未署名。"
+    "en": "Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic signed the pact in Brussels before PM Modi, Commission President von der Leyen and Council President Costa. From entry into force, 90.7% of Indian exports by value get duty-free EU access, with preferential access covering 96.8% of EU tariff lines; EU car duties in India fall from up to 110% toward 10% within a 250,000-vehicle annual quota. European Parliament consent is still required and entry is expected in mid-2027.",
+    "ja": "ブリュッセルでゴヤル商工相とシェフチョビッチ欧州委員が、モディ首相、フォンデアライエン委員長、コスタ議長の前で署名した。発効時、インド輸出の90.7％（金額ベース）がEUで無関税となり、優遇対象はEU関税品目の96.8％。EU車へのインド関税は最大110％から年25万台枠内で10％へ低下する。欧州議会の同意が残り、発効は2027年半ば見込み。"
    },
    "sources": [
-    "PTI via Rediff",
-    "WION",
-    "New Indian Express"
+    "Moneycontrol",
+    "Business Today (official posts)",
+    "Reuters"
    ]
   },
   {
@@ -7628,8 +7761,8 @@
     "ja": "インド炭鉱爆発、死者18人に　約40人がなお地下に"
    },
    "summary": {
-    "en": "The toll from the Dec. 13 explosion at the Chinakuri No.3 colliery in West Bengal rose from 8 to 18 on Dec. 16, with 8 bodies brought to the surface and 10 located inside, and about 40 workers still believed trapped amid carbon monoxide at more than 40 times permissible levels. The centre deployed 85 army personnel and Australian tunnelling expert Arnold Dix was due to join.",
-    "ja": "西ベンガル州チナクリ第3炭鉱で13日に起きた爆発の死者は16日に8人から18人へ増えた（地上搬出8体、坑内確認10体）。一酸化炭素が許容値の40倍超の中、約40人がなお閉じ込められているとみられ、軍85人が投入され、豪州のトンネル専門家も合流予定。"
+    "en": "The toll from the Dec. 13 methane explosion at the Chinakuri No.3 colliery in West Bengal rose to 18 on Dec. 16, and by Wednesday evening all 18 bodies had been brought to the surface. Owner Eastern Coalfields said 58 workers were underground, leaving about 40 still unaccounted for, with heat and toxic gases slowing rescue teams.",
+    "ja": "西ベンガル州チナクリ第3炭鉱で13日に起きたメタンガス爆発の死者は16日に18人となり、夜までに18人全員の遺体が地上へ運ばれた。地下には58人がおり約40人がなお不明で、高温と有毒ガスが救助を難航させている。"
    },
    "sources": [
     "Channel News Asia / Reuters",
