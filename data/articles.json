@@ -1,6 +1,65 @@
 {
  "briefs": [
   {
+   "id": "france-censure-dec16-vote",
+   "region": "Europe",
+   "place": "France",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "France debates four new censure motions over 2027 budget spending parts; vote cannot start before 14:20 Paris time, RN says it will not back censure",
+    "ja": "フランス、2027年予算支出部分巡る不信任案4件を審議　投票はパリ時間14時20分以降、RNは不参加表明"
+   },
+   "sources": [
+    "Le Figaro",
+    "LCP"
+   ]
+  },
+  {
+   "id": "japan-wishma-family-no-appeal",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Family of Sri Lankan woman who died in Nagoya immigration detention in 2021 urges state not to appeal damages ruling, NHK reports",
+    "ja": "名古屋入管で2021年に死亡したスリランカ女性の遺族、国に控訴断念を要請"
+   },
+   "sources": [
+    "NHK"
+   ]
+  },
+  {
+   "id": "japan-fukushima-soil-akita",
+   "region": "Asia",
+   "place": "Japan",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Government considers reusing Fukushima decontaminated soil at Akita national office, possible third site outside Tokyo",
+    "ja": "福島の除染土、秋田の国の機関での再利用を検討　東京以外で3例目か"
+   },
+   "sources": [
+    "Kyodo via 47NEWS",
+    "Sankei"
+   ]
+  },
+  {
+   "id": "vietnam-budget-revenue-1057",
+   "region": "Asia",
+   "place": "Vietnam",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam Jan-Nov budget revenue VND2,673tn, 105.7% of annual estimate; 2026 farm exports seen at US$75bn",
+    "ja": "ベトナム、1〜11月の歳入が年間見込みの105.7％に　2026年農林水産輸出は750億ドル見通し"
+   },
+   "sources": [
+    "Finance Ministry via Thuong Truong",
+    "Dan Viet"
+   ]
+  },
+  {
    "id": "turkey-world-bank-manufacturing-finance-2bn",
    "region": "Middle East",
    "place": "Turkey",
@@ -300,13 +359,16 @@
    "region": "South America",
    "place": "Brazil",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Senate approves 42-30 fines for banks refusing accounts to public officials; back to Chamber",
-    "ja": "ブラジル上院、政治家らの口座開設拒否に銀行罰金を42対30で可決　下院へ差し戻し"
+    "en": "Brazil Senate approves 42-30 fines of R$10,000 a day for banks refusing accounts to public officials; back to Chamber",
+    "ja": "ブラジル上院、政治家らの口座開設拒否に1日1万レアルの銀行罰金を42対30で可決　下院へ差し戻し"
    },
    "sources": [
-    "UOL"
+    "UOL",
+    "G1",
+    "Times Brasil",
+    "SBT News"
    ]
   },
   {
@@ -1505,8 +1567,13 @@
     "The Times",
     "Guardian / BBC summaries",
     "PA via Chelmsford City News",
-    "Reuters"
-   ]
+    "Reuters",
+    "Advanced Television"
+   ],
+   "summary": {
+    "en": "PM Andy Burnham announced Dec. 16 a £150-a-year universal household fee from 2028 replacing the £180 licence fee, a £30 cut, with collection staying with TV Licensing and help promised for those who cannot afford it. Parliamentary approval is required and the new charter would run from Jan. 1, 2028; Culture Secretary Lisa Nandy's white paper, due Wednesday afternoon London time, had not yet been published, so sanctions and exemptions were still unpublished.",
+    "ja": "バーナム首相は12月16日、現在の年180ポンドの受信料に代わり2028年から全世帯に年150ポンドを徴収すると発表した。徴収はTVライセンシングが続け、支払い困難者への支援も約束された。国会承認が必要で新憲章は2028年1月1日から。16日午後ロンドン時間予定の白書は未公表で、制裁や免除の詳細は未定。"
+   }
   },
   {
    "id": "india-ndfeb-magnet-plant",
@@ -2695,9 +2762,29 @@
    ]
   }
  ],
- "edition": "2026-12-16 17:11 JST",
+ "edition": "2026-12-16 17:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "nz-coalition-deal-christmas-impossible",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "New Zealand coalition deal by Christmas 'impossible', sources say, as National negotiates separately with three parties",
+    "ja": "NZ連立合意、クリスマスまでは「不可能」と関係者　国民党が3党と個別交渉"
+   },
+   "summary": {
+    "en": "Anonymous coalition sources told The Post/Waikato Times on Dec. 16 that a New Zealand government deal by Christmas is impossible, with National negotiating separately with three parties and draft agreements not finalised; Parliament must sit by Jan. 14. Opportunity leader Qiulae Wong said on the record there have been no talks yet with NZ First. Anonymous-source reporting, flagged as such.",
+    "ja": "NZの連立交渉関係者は12月16日、クリスマスまでの合意は不可能だと匿名で語った。国民党は3党と個別に交渉し、合意案は未確定で、国会は1月14日までに開会しなければならない。オポチュニティ党首はNZファーストとはまだ協議していないと公言した。匿名情報源の報道。"
+   },
+   "sources": [
+    "The Post / Waikato Times",
+    "1News"
+   ]
+  },
   {
    "id": "peru-north-coast-warm-nights-record",
    "region": "South America",
@@ -3249,8 +3336,8 @@
     "ja": "ドゥテルテ副大統領弾劾、最終弁論開始　判決投票は17日"
    },
    "summary": {
-    "en": "Closing arguments opened Dec. 16, day 50 of the trial, with 18 senator-judges present and one hour per side; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article. Voting starts at 13:00 Manila time on Dec. 17, with 14 of about 20 eligible senator-judges reported as the conviction threshold. Conviction would mean removal and possible lifetime disqualification.",
-    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が始まった。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告の宣誓を中心に主張した。評決投票は17日13時（マニラ時間）開始で、有罪には対象約20人中14票が必要と報じられている。"
+    "en": "Closing arguments ran Dec. 16, day 50 of the trial, with 18 senator-judges present; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article, while the defence attacked the forensic accountant's assumptions. Voting starts at 13:00 Manila time on Dec. 17; the conviction threshold is unresolved in reporting, 14 if 20 senator-judges are eligible and 15 if 22. Conviction would mean removal and possible lifetime disqualification.",
+    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が行われた。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告を中心に主張し、弁護側は法医学会計士の前提を批判した。評決投票は17日13時（マニラ時間）開始で、有罪に必要な票数は対象20人なら14票、22人なら15票と報じられ確定していない。"
    },
    "sources": [
     "Reuters",
@@ -3774,12 +3861,13 @@
     "fr": "Zelensky attendu à Paris le 16 décembre pour la coalition anti-balistique avec Macron"
    },
    "summary": {
-    "en": "The Élysée announced Dec. 15 that Zelenskyy will join the Anti-Ballistic Coalition meeting in Paris on Dec. 16, followed by a joint press conference and working lunch with Macron. France's stated priorities are protecting Ukraine's airspace, civilians and infrastructure and firm security guarantees; no funding figure or signed document was announced before the meeting.",
-    "ja": "エリゼ宮は15日、ゼレンスキー大統領が16日にパリの対弾道ミサイル連合会合に参加し、その後マクロン大統領との共同記者会見と実務昼食会を行うと発表した。会合前の資金額や署名文書の発表はない。"
+    "en": "Zelenskyy joined the Anti-Ballistic Coalition meeting in Paris on Dec. 16, with joint press statements with Macron set for 13:15 Paris time (21:15 JST) and a working lunch. The subject is the FREYJA European anti-ballistic system to reduce Patriot dependence; the Elysee says the goal is to help Ukraine design and produce it, with a first missile test in late 2026 or early 2027 and interception tests in mid-2027, an AFP-cited adviser said. No funding figure or signed document was announced before the meeting.",
+    "ja": "ゼレンスキー大統領は12月16日、パリの対弾道ミサイル連合会合に参加し、マクロン大統領との共同記者発表はパリ時間13時15分（日本時間21時15分）予定。議題はパトリオット依存を減らす欧州製対弾道システム「FREYJA」で、ウクライナの設計・生産を支援する方針。初回ミサイル試験は2026年末〜2027年初め、迎撃試験は2027年半ばの見通し。会合前の資金額や署名文書の発表はない。"
    },
    "sources": [
-    "NV English via Suspilne",
-    "franceinfo"
+    "AFP",
+    "AP",
+    "NV English via Suspilne"
    ]
   },
   {
@@ -4615,20 +4703,20 @@
    "place": "India / Brussels",
    "field": "Economy",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "ONGOING",
    "headline": {
     "en": "India and EU set to sign 'mother of all deals' FTA on Dec. 16",
     "ja": "インドとEU、12月16日に大型FTA署名へ",
     "hi": "भारत और EU 16 दिसंबर को बड़े FTA पर हस्ताक्षर करेंगे"
    },
    "summary": {
-    "en": "India and the 27-nation EU were set to sign a free trade agreement in Brussels on Dec. 16 in Prime Minister Narendra Modi's presence, covering a market of about 2 billion people. Reports said 93% of Indian shipments would get duty-free access, with preferential access for over 99% of Indian exports by value; entry into force was expected in March-April 2027 after European Parliament consent.",
-    "ja": "インドとEU27カ国は12月16日、モディ首相出席のもとブリュッセルで自由貿易協定に署名する予定で、対象市場は約20億人規模とされる。インド輸出品の93％が無税、金額ベースで99％超が優遇対象となり、発効は欧州議会同意後の2027年3〜4月が見込まれる。"
+    "en": "India and the 27-nation EU were due to sign a free trade agreement in Brussels at 20:30 IST on Dec. 16 (00:00 JST Dec. 17) in Prime Minister Narendra Modi's presence, covering a market of about 2 billion people; it had not been signed as of this edition. PTI reported tariffs cut on about 99% of Indian exports to the EU and over 97% of EU shipments to India, with up to €4bn a year in tariff savings for European exporters; other reports put duty-free access at 93% of Indian shipments. European Parliament consent and Council approval are still needed after signing.",
+    "ja": "インドとEU27カ国は12月16日20時30分（インド時間、日本時間17日0時）にブリュッセルでモディ首相出席のもと自由貿易協定に署名する予定で、本号時点で未署名。PTIによるとインドの対EU輸出の約99％、EUの対インド輸出の97％超で関税が削減され、欧州輸出業者の節減は年最大40億ユーロ。一方で無税対象を93％とする報道もある。署名後も欧州議会の同意と理事会承認が必要。"
    },
    "sources": [
-    "Business Standard",
-    "Gulf News",
-    "Free Press Journal"
+    "PTI via Rediff",
+    "WION",
+    "Business Standard"
    ]
   },
   {
@@ -5352,17 +5440,17 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Thailand holds royal cremation processions for Queen Mother Sirikit; rite due in the evening",
-    "ja": "タイ、シリキット王太后の王室火葬式　15カ国の要人参列"
+    "en": "Thailand holds royal cremation for Queen Mother Sirikit at Sanam Luang; symbolic lighting 17:30, actual cremation 22:00 ICT",
+    "ja": "タイ、シリキット王太后の王室火葬式　象徴的点火17時30分、実際の火葬22時"
    },
    "summary": {
-    "en": "Thousands in black gathered in Bangkok on Dec. 16, a special public holiday, for three morning processions from 07:00 ICT carrying Queen Mother Sirikit, who died in October 2025 aged 93, to a crematorium over 40m tall at Sanam Luang; the cremation rite was scheduled for the evening, with timing reports differing. Dignitaries from 15 nations attended and 973 sandalwood-flower stations were set up nationwide.",
-    "ja": "タイは12月16日を特別公休日とし、2025年10月に93歳で死去したシリキット王太后の葬列をバンコクで行った。サナーム・ルアンの高さ40メートル超の火葬台で夕方以降に火葬の儀が予定され、15カ国の要人が参列、全国973カ所に献花台が設けられた。"
+    "en": "Thousands in black gathered in Bangkok on Dec. 16, a special public holiday, for morning processions from 07:00 ICT carrying Queen Mother Sirikit, who died in October 2025 aged 93, to a crematorium over 40m tall at Sanam Luang. The Royal Gazette schedule set merit-making at 16:30 ICT, the King and Queen's symbolic cremation lighting at 17:30 and the actual cremation at 22:00, with ashes collected Dec. 17. Dignitaries from 15 nations attended and 973 sandalwood-flower stations were set up nationwide.",
+    "ja": "タイは12月16日を特別公休日とし、2025年10月に93歳で死去したシリキット王太后の葬列をバンコクで行った。官報の予定では16時30分に法要、17時30分に国王夫妻による象徴的点火、22時に実際の火葬が行われ、17日に収骨される。15カ国の要人が参列し、全国973カ所に献花台が設けられた。"
    },
    "sources": [
-    "AFP via Straits Times",
-    "Thaiger",
-    "Nation Thailand"
+    "Royal Gazette via Sanook",
+    "Siam Rath",
+    "AFP via Straits Times"
    ]
   },
   {
@@ -6409,19 +6497,18 @@
    "date": "2026-12-15",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Supreme Court decides 8-2 to start 5-day workweek transition Dec. 16; week falls 44 to 42 hours",
-    "ja": "ブラジル最高裁、週5日勤務移行の16日開始を8対2で決定　週44時間から42時間へ",
-    "pt": "STF decide por 8 a 2 manter transicao da escala 5x2 a partir de 16 de dezembro; jornada cai de 44 para 42 horas"
+    "en": "Brazil Supreme Court decides 7-3 to start 5-day workweek transition Dec. 16; week falls 44 to 42 hours",
+    "ja": "ブラジル最高裁、週5日勤務移行の16日開始を7対3で決定　週44時間から42時間へ"
    },
    "summary": {
-    "en": "All 10 justices voted: eight backed rapporteur Flavio Dino, including Edson Fachin despite his divergence on daily-hours distribution, while Luiz Fux and Andre Mendonca dissented. From Dec. 16 the maximum week is 42 hours with two paid rest days and no salary cut, reaching 40 hours in Dec. 2027; in the first year 42 hours may be split into five days of 8h24 without overtime for the extra 24 minutes where no collective agreement was signed by Dec. 15.",
-    "ja": "全10判事が投票し、報告判事フラヴィオ・ジノを支持したのは8人。ファキン判事は1日の時間配分に異論を示しつつ開始日維持に加わり、フックス、メンドンサ両判事が反対した。16日から上限は週42時間・有給休日2日・賃金削減なしとなり、2027年12月に週40時間へ。初年度は、15日までに労働協約がない企業では42時間を1日8時間24分の5日に分け、超過24分に割増賃金を付けない扱いが認められる。",
+    "en": "The Supreme Court's official virtual-plenary count was 7-3 for rapporteur Flavio Dino's position: court president Edson Fachin was counted on the divergent side for his partial divergence on daily-hours distribution, and Andre Mendonca joined Luiz Fux's divergence. Some press reports count Fachin with the majority and give 8-2. From Dec. 16 the maximum week is 42 hours with two paid rest days and no salary cut, reaching 40 hours in Dec. 2027.",
+    "ja": "ブラジル最高裁の公式集計は7対3で、ファキン長官は1日の労働時間配分を巡る部分的な反対のため反対側に数えられ、メンドンサ判事はフックス判事の反対に加わった。ファキン長官を多数派に数えて8対2とする報道もある。12月16日から週最大42時間・有給休日2日で減給なしとなり、2027年12月に40時間へ移行する。",
     "pt": "Todos os 10 ministros votaram: oito seguiram o relator Flavio Dino, incluindo Edson Fachin, enquanto Luiz Fux e Andre Mendonca divergiram. A partir de 16 de dezembro a jornada maxima e de 42 horas semanais, chegando a 40 horas em dezembro de 2027."
    },
    "sources": [
-    "UOL",
-    "Agencia Brasil",
-    "Gazeta do Parana"
+    "STF virtual plenary via O Segundo",
+    "Diario do Transporte",
+    "UOL"
    ]
   },
   {
