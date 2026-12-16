@@ -1,6 +1,36 @@
 {
  "briefs": [
   {
+   "id": "korea-gangwon-heavy-snow-dec16",
+   "region": "Asia",
+   "place": "Gangwon, South Korea",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Heavy wet snow forecast for Gangwon mountains overnight, 3-10cm more and 15cm+ in northern parts, KMA says",
+    "ja": "江原道山間部で夜間に湿った大雪予報、さらに3〜10cm、北部は15cm超（韓国気象庁）"
+   },
+   "sources": [
+    "KMA via Yonhap",
+    "JoongAng"
+   ]
+  },
+  {
+   "id": "zelenskyy-european-council-address-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Zelenskyy invited to address European Council in person late Dec. 16; Council starts 21:45 CET after Modi dinner",
+    "ja": "ゼレンスキー氏、16日夜の欧州理事会で対面演説へ招待　理事会はモディ首相との夕食後21:45 CET開始"
+   },
+   "sources": [
+    "Ukrainska Pravda / European Pravda",
+    "Corriere del Ticino"
+   ]
+  },
+  {
    "id": "bolivia-chile-electricity-roadmap-dec16",
    "region": "Americas",
    "place": "Santa Cruz, Bolivia",
@@ -3956,9 +3986,113 @@
    ]
   }
  ],
- "edition": "2026-12-17 03:41 JST",
+ "edition": "2026-12-17 04:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "zelenskyy-step-down-offer-reuters-dec16",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zelenskyy says he would step down and not seek re-election if that ends Russia's war, Reuters interview",
+    "ja": "ゼレンスキー氏、ロシアの戦争終結につながるなら辞任し再選不出馬とロイターに表明"
+   },
+   "summary": {
+    "en": "In a Reuters interview given on Dec. 15 and published Dec. 16, President Volodymyr Zelenskyy said he would step down immediately and not seek re-election if that ends Russia's war, conditional on US-backed security guarantees; no resignation was announced. He said an election would need a 60-90 day ceasefire and called Russian claims about his legitimacy an excuse to avoid talks.",
+    "ja": "15日に行われ16日に公表されたロイターのインタビューで、ゼレンスキー大統領は、米国の安全保障保証を条件に、ロシアの戦争終結につながるなら直ちに辞任し再選を目指さないと述べた。辞任の発表ではない。選挙には60〜90日の停戦が必要とし、正統性を巡るロシアの主張は交渉回避の口実だと述べた。"
+   },
+   "sources": [
+    "Reuters via BusinessWorld",
+    "France 24"
+   ]
+  },
+  {
+   "id": "south-sudan-un-appeal-19bn-dec16",
+   "region": "Africa",
+   "place": "Juba, South Sudan",
+   "field": "Humanitarian",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN launches $1.9 billion South Sudan appeal as 11.7 million projected to need aid in 2027",
+    "ja": "国連、南スーダン向け19億ドルの支援要請　2027年に1,170万人が援助必要と予測"
+   },
+   "summary": {
+    "en": "UN OCHA and partners launched the 2027 Humanitarian Needs and Response Plan in Juba on Dec. 16. It projects 11.7 million people, including 652,000 refugees, will need assistance in 2027, up 17% from 10 million in 2026, and seeks $1.9 billion (including a $376.6 million refugee plan) to reach 7.6 million people.",
+    "ja": "国連OCHAとパートナーは16日、ジュバで2027年人道ニーズ・対応計画を発表した。難民65万2,000人を含む1,170万人が2027年に援助を必要とすると予測（2026年の1,000万人から17%増）し、760万人への到達を目指して19億ドル（難民計画3億7,660万ドル含む）を求めている。"
+   },
+   "sources": [
+    "UN OCHA via ReliefWeb"
+   ]
+  },
+  {
+   "id": "irgc-hormuz-four-tankers-claim-dec16",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran's IRGC claims four oil tankers exploded or hit mines in Strait of Hormuz; Reuters could not verify",
+    "ja": "イラン革命防衛隊、ホルムズ海峡で石油タンカー4隻が爆発・機雷接触と主張　ロイターは未確認"
+   },
+   "summary": {
+    "en": "Iran's Revolutionary Guards navy claimed on Dec. 16 that two tankers exploded during ship-to-ship transfers in the eastern strait and two hit naval mines in the western strait, two of them allegedly supertankers under US protection, and declared a new phase of management of Hormuz traffic. Reuters said it could not independently verify the claim; a US statement cited by Reuters said primary transit routes were cleared of mines earlier this year and remain clear. No vessel names, flags or casualties were given.",
+    "ja": "イラン革命防衛隊海軍は16日、海峡東部で船間移送中のタンカー2隻が爆発し、西部で2隻が機雷に触れたと主張。うち2隻は米国の保護下にあるスーパータンカーだとし、ホルムズ海峡通航管理の新段階を宣言した。ロイターは独自に確認できていないとし、引用した米側声明は主要通航路の機雷は今年前半に除去され安全だと述べた。船名・船籍・死傷者は示されていない。"
+   },
+   "sources": [
+    "Reuters",
+    "Times of Israel",
+    "Dawn",
+    "Gulf News"
+   ]
+  },
+  {
+   "id": "argentina-q3-gdp-minus16-dec16",
+   "region": "Americas",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina enters technical recession: GDP fell 1.6% in Q3, second straight quarterly drop, INDEC says",
+    "ja": "アルゼンチン、テクニカル・リセッション入り　第3四半期GDPは-1.6%で2四半期連続減（INDEC）"
+   },
+   "summary": {
+    "en": "INDEC preliminary data released at 19:00 UTC on Dec. 16 show GDP fell 1.6% quarter-on-quarter seasonally adjusted in July-September and 1.3% year-on-year, after Q2 was revised to -1.0% (from -0.6%), making two consecutive quarterly falls. Fixed investment fell 4.1% on the quarter and 11.3% year-on-year; the first nine months of 2026 remained up 1.0% year-on-year cumulatively. The -1.6% print was slightly better than the -1.8% forecast.",
+    "ja": "16日19:00 UTCに公表されたINDEC速報によると、7〜9月期GDPは季節調整済み前期比-1.6%、前年同期比-1.3%。第2四半期も-1.0%（従来-0.6%）に下方修正され、2四半期連続のマイナスとなった。固定投資は前期比-4.1%、前年同期比-11.3%。2026年1〜9月累計は前年同期比+1.0%を維持。-1.6%は予想-1.8%よりやや良好だった。"
+   },
+   "sources": [
+    "INDEC via El Cronista",
+    "TN",
+    "Ambito"
+   ]
+  },
+  {
+   "id": "djibouti-tanker-sinks-projectile-dec16",
+   "region": "Africa",
+   "place": "Gulf of Aden off Djibouti",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tanker sinks after projectile strike off Djibouti; multiple casualties reported, 19 crew evacuated",
+    "ja": "ジブチ沖でタンカーが飛翔体被弾し沈没、複数の死傷者報道、乗員19人避難"
+   },
+   "summary": {
+    "en": "UKMTO Warning 250-26 said a tanker struck by an unknown projectile 33 nautical miles northeast of Djibouti at 13:37 UTC on Dec. 16 suffered major damage, multiple casualties, and sank. The EU naval mission's MSCIO said a yacht evacuated 19 crew, with injuries reported. The vessel, flag and attacker were not identified in the reports, and no exact death toll was given; Houthi involvement was not confirmed.",
+    "ja": "UKMTO警報250-26によると、16日13:37 UTCにジブチ北東33海里で正体不明の飛翔体を受けたタンカーが大きな損傷と複数の死傷者を出し沈没した。EU海軍作戦のMSCIOはヨットが乗員19人を避難させ負傷者が出たと伝えた。船名・船籍・攻撃者は報道で特定されておらず、正確な死者数は示されていない。フーシ派の関与は未確認。"
+   },
+   "sources": [
+    "UKMTO via gCaptain",
+    "Al Jazeera",
+    "Gulf News",
+    "EU MSCIO"
+   ]
+  },
   {
    "id": "israeli-shell-un-peacekeepers-syria-dec16",
    "region": "Middle East",
@@ -3967,12 +4101,12 @@
    "date": "2026-12-16",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Israeli shell kills 4 Nepalese UN peacekeepers in southern Syria; wounded count still divergent at 6-12",
-    "ja": "イスラエル軍砲弾でネパール人国連平和維持要員4人死亡　負傷者数は6〜12人と報道に幅"
+    "en": "Israeli shell kills 4 Nepalese UN peacekeepers in southern Syria; Nepal demands investigation, wounded count still divergent",
+    "ja": "イスラエル軍砲弾でネパール人国連平和維持要員4人死亡　ネパールは調査要求、負傷者数は報道に幅"
    },
    "summary": {
-    "en": "The death toll from the Dec. 16 Israeli artillery shell that struck UNDOF Post 12 near Mount Hermon rose to four Nepalese peacekeepers in evening updates: two died at the scene, a third on the way to hospital and a fourth was confirmed dead later, the Jerusalem Post and CNN reported, superseding UN Secretary-General Antonio Guterres' earlier confirmation of two dead and 12 wounded. Wounded figures diverge by source (Times of Israel 6, Ynet about 8, Guterres 12). Israel said the shell inadvertently struck the facility during operations in southern Syria's security zone; a preliminary probe found a reserve artillery shell veered about 1.3 km off target, and Prime Minister Gadi Eisenkot ordered a thorough investigation. Nepal's foreign minister called the attack unacceptable.",
-    "ja": "12月16日にヘルモン山付近のUNDOF第12拠点に命中したイスラエル軍砲弾による死者は、夜の続報でネパール人平和維持要員4人に増えた。2人が現場で、3人目が搬送中に死亡し、4人目の死亡が後に確認されたとエルサレム・ポストとCNNが報じ、グテーレス国連事務総長が当初確認した死者2人・負傷者12人を置き換えた。負傷者数は報道により6人（タイムズ・オブ・イスラエル）、約8人（Ynet）、12人（グテーレス氏）と幅がある。イスラエル側は南部シリア安全地帯での作戦中に誤って命中したとし、予備調査では予備役砲兵の砲弾が目標から約1.3キロそれたと判明。アイゼンコット首相は徹底調査を命じ、ネパール外相は「容認できない」と述べた。"
+    "en": "The death toll from the Dec. 16 Israeli artillery shell that struck UNDOF Post 12 near Mount Hermon rose to four Nepalese peacekeepers in evening updates: two died at the scene, a third on the way to hospital and a fourth was confirmed dead later, the Jerusalem Post and CNN reported, superseding UN Secretary-General Antonio Guterres' earlier confirmation of two dead and 12 wounded. Wounded figures diverge by source (Times of Israel 6, Ynet about 8, Guterres 12). Israel said the shell inadvertently struck the facility during operations in southern Syria's security zone; a preliminary probe found a reserve artillery shell veered about 1.3 km off target, and Prime Minister Gadi Eisenkot ordered a thorough investigation. Nepal's foreign minister called the attack unacceptable. Nepal's foreign minister Shisir Khanal called the attack unacceptable and demanded a thorough investigation; Israel's foreign minister Yair Lapid expressed sorrow in a call with Khanal. An IDF preliminary probe reported by Israeli outlets found a reserve artillery shell deviated about 1.3km from its target; Prime Minister Gadi Eisenkot ordered a thorough investigation. Wounded figures remained unreconciled late Dec. 16 (UN early count 12, Times of Israel implying 6 remaining, Jerusalem Post 10-15).",
+    "ja": "12月16日にヘルモン山付近のUNDOF第12拠点に命中したイスラエル軍砲弾による死者は、夜の続報でネパール人平和維持要員4人に増えた。2人が現場で、3人目が搬送中に死亡し、4人目の死亡が後に確認されたとエルサレム・ポストとCNNが報じ、グテーレス国連事務総長が当初確認した死者2人・負傷者12人を置き換えた。負傷者数は報道により6人（タイムズ・オブ・イスラエル）、約8人（Ynet）、12人（グテーレス氏）と幅がある。イスラエル側は南部シリア安全地帯での作戦中に誤って命中したとし、予備調査では予備役砲兵の砲弾が目標から約1.3キロそれたと判明。アイゼンコット首相は徹底調査を命じ、ネパール外相は「容認できない」と述べた。 ネパールのカナル外相は攻撃を「容認できない」とし徹底調査を要求。イスラエルのラピド外相は電話で哀悼を伝えた。イスラエル各紙が伝えた軍の予備調査では、予備役砲兵の砲弾が目標から約1.3km逸れたとされ、アイゼンコット首相は徹底調査を命じた。負傷者数は16日夜時点でも未統一（国連初期発表12人、タイムズ・オブ・イスラエルは残り6人示唆、エルサレム・ポストは10〜15人）。"
    },
    "sources": [
     "CNN",
@@ -4161,13 +4295,15 @@
     "ja": "イスラエル軍、西岸地区の急襲でパレスチナ人少なくとも72人を逮捕、ヘブロン東部で家屋解体と報道"
    },
    "summary": {
-    "en": "Arabic reports said at least 72 Palestinians, including a child and former prisoners, were arrested in raids centred on Nablus, Hebron and Qalqilya on Dec. 16 - 33 from Hebron governorate and 12 from Nablus - and a house east of Hebron was demolished. Oman Daily also reported a raid on al-Mughayyir secondary school northeast of Ramallah, with gas, sound bombs and live rounds fired toward students; no Israeli military comment was in the reports found.",
-    "ja": "アラビア語報道によると16日、ナーブルス、ヘブロン、カルキリヤを中心とする急襲で子どもや元囚人を含むパレスチナ人少なくとも72人が逮捕され（ヘブロン県33人、ナーブルス12人）、ヘブロン東部で家屋1棟が解体された。オマーン・デイリーはラマラ北東アルムガイイルの中等学校への襲撃で生徒にガス弾・音響弾・実弾が発射されたとも報じた。イスラエル軍のコメントは確認した報道になかった。"
+    "en": "Arabic reports said at least 72 Palestinians, including a child and former prisoners, were arrested in raids centred on Nablus, Hebron and Qalqilya on Dec. 16 - 33 from Hebron governorate and 12 from Nablus - and a house east of Hebron was demolished. Oman Daily also reported a raid on al-Mughayyir secondary school northeast of Ramallah, with gas, sound bombs and live rounds fired toward students; no Israeli military comment was in the reports found. A Palestinian outlet later put arrests at about 80, roughly half from Hebron (single source), and Al Jazeera/Wafa corroborated the al-Mughayyir school raid, reporting 8 detained including 3 teachers; the Palestinian Prisoners Society said 450 arrests in the past week including East Jerusalem.",
+    "ja": "アラビア語報道によると16日、ナーブルス、ヘブロン、カルキリヤを中心とする急襲で子どもや元囚人を含むパレスチナ人少なくとも72人が逮捕され（ヘブロン県33人、ナーブルス12人）、ヘブロン東部で家屋1棟が解体された。オマーン・デイリーはラマラ北東アルムガイイルの中等学校への襲撃で生徒にガス弾・音響弾・実弾が発射されたとも報じた。イスラエル軍のコメントは確認した報道になかった。 その後パレスチナのメディアは逮捕者を約80人（約半数がヘブロン、単独報道）とし、アルジャジーラ／ワファはアルムガイール学校急襲を裏付け、教師3人を含む8人拘束と伝えた。パレスチナ囚人協会は東エルサレム含め過去1週間で450人逮捕と述べた。"
    },
    "sources": [
     "Sabq (SPA)",
     "Oman Daily",
-    "Al-Ekhbariya"
+    "Al-Ekhbariya",
+    "Palestine Media Agency",
+    "Al Jazeera/Wafa"
    ]
   },
   {
