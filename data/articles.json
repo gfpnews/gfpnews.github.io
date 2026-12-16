@@ -3151,9 +3151,30 @@
    ]
   }
  ],
- "edition": "2026-12-16 20:11 JST",
+ "edition": "2026-12-16 20:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "china-wuhan-blizzard-records-dec16",
+   "region": "Asia",
+   "place": "Wuhan, China",
+   "field": "Weather",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Wuhan blizzard breaks December records since 1961 at 4 stations; schools shut 2 days, 592 flights cancelled at 7 airports on Dec. 15",
+    "ja": "武漢で1961年以来の12月降雪記録、学校2日休校　7空港で15日に592便欠航"
+   },
+   "summary": {
+    "en": "Four of five Wuhan weather stations recorded accumulated rain and snow from the evening of Dec. 14 to 07:00 on Dec. 16 exceeding December records since 1961, with the fifth second-highest on record, CNA reported on Dec. 16. Wuhan kindergartens, primary and junior-high schools were closed Dec. 15-16. Flight data cited for Dec. 15 showed 592 cancellations across seven airports including Wuhan, Nanjing, Changsha, Hefei, Guiyang, Enshi and Zhangjiajie, with rail suspensions and highway controls also reported.",
+    "ja": "中央社は16日、武漢の気象観測5地点中4地点で、14日夜から16日7時までの雨雪量が1961年以来の12月最高記録を更新し、残る1地点も史上2番目だったと報じた。武漢では幼稚園・小学校・中学校が15〜16日休校。15日には武漢、南京、長沙、合肥、貴陽、恩施、張家界の7空港で計592便が欠航し、鉄道運休や高速道路規制も出た。"
+   },
+   "sources": [
+    "CNA",
+    "Storm Media",
+    "VOH"
+   ]
+  },
   {
    "id": "tsmc-texas-brazos-226bn",
    "region": "Asia",
@@ -3591,17 +3612,17 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "North Korea fires several missiles toward Yellow Sea, Seoul says",
-    "ja": "北朝鮮、黄海へミサイル数発発射　韓国軍発表"
+    "en": "North Korea fires several projectiles incl. close-range ballistic missile toward Yellow Sea; 21st ballistic launch this year, exact count/range undisclosed",
+    "ja": "北朝鮮、黄海へ近距離弾道ミサイル含む数発発射　今年21回目、正確な発射数・飛距離は未公表"
    },
    "summary": {
-    "en": "South Korea's Joint Chiefs of Staff detected several projectiles, including close-range ballistic missiles, launched from around Jeongju, North Pyongan Province, at about 16:20 KST on Dec. 16. Seoul said South Korea, the United States and Japan were sharing information and maintaining readiness; it was North Korea's first ballistic-missile launch since Dec. 10. Exact count, range and impact area were still under analysis. Yonhap reported it was North Korea's 21st ballistic-missile launch this year and its first toward the West Sea in 46 days, since Oct. 31; exact count and range remained undisclosed.",
-    "ja": "韓国軍合同参謀本部は16日16時20分ごろ、北朝鮮・平安北道定州一帯から黄海へ近距離弾道ミサイルを含む数発が発射されたのを探知した。日米韓は情報を共有し警戒を強めており、弾道ミサイル発射は10日以来。正確な発射数・射程・着弾地点は分析中。聯合ニュースによると今年21回目の弾道ミサイル発射で、黄海方面は10月31日以来46日ぶり。正確な発数と射程は未公表。"
+    "en": "South Korea's Joint Chiefs of Staff detected several projectiles, including close-range ballistic missiles, launched from around Jeongju, North Pyongan Province, at about 16:20 KST on Dec. 16. Seoul said South Korea, the United States and Japan were sharing information and maintaining readiness; it was North Korea's first ballistic-missile launch since Dec. 10. Exact count, range and impact area were still under analysis. Yonhap reported it was North Korea's 21st ballistic-missile launch this year and its first toward the West Sea in 46 days, since Oct. 31; exact count and range remained undisclosed. Yonhap counted this as the 21st North Korean ballistic launch this year, six days after Dec. 10 and the first toward the Yellow Sea since Oct. 31; JoongAng analysis at 19:36 KST said exact flight distance and altitude were undisclosed, assessing a possible Hwasong-11Ra-type close-range ballistic missile (normally under 300 km).",
+    "ja": "韓国軍合同参謀本部は16日16時20分ごろ、北朝鮮・平安北道定州一帯から黄海へ近距離弾道ミサイルを含む数発が発射されたのを探知した。日米韓は情報を共有し警戒を強めており、弾道ミサイル発射は10日以来。正確な発射数・射程・着弾地点は分析中。聯合ニュースによると今年21回目の弾道ミサイル発射で、黄海方面は10月31日以来46日ぶり。正確な発数と射程は未公表。聯合ニュースは今年21回目の弾道ミサイル発射で、10日以来6日ぶり、黄海向けは10月31日以来とした。中央日報19時36分の分析では正確な飛距離・高度は未公表で、「火星11ラ」型近距離弾道ミサイル（通常射程300km未満）の可能性が指摘された。"
    },
    "sources": [
     "Yonhap",
-    "NoCut News",
-    "Dong-A Ilbo"
+    "JoongAng Ilbo",
+    "Sanyo Shimbun"
    ]
   },
   {
@@ -3697,17 +3718,17 @@
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "Japan ruling parties near broad agreement on security documents, Kyodo reports",
-    "ja": "与党、安保3文書で17日にも大筋合意へ　非核三原則・原潜で歩み寄り"
+    "en": "Japan ruling parties near deal on security documents; cabinet decision expected Dec. 18, nuclear-submarine deadline to be written in",
+    "ja": "安保3文書、自維が合意へ前進　原潜判断期限を明記し18日閣議決定の見通し"
    },
    "summary": {
-    "en": "The LDP and Japan Innovation Party moved closer on Dec. 16 over wording on the three non-nuclear principles and nuclear-powered submarines in revisions to Japan's three security documents, with broad agreement expected as early as Dec. 17 and cabinet approval targeted for Dec. 18, Kyodo reported citing people involved. Single-wire reporting. The full revised Defence Buildup Program, reported Dec. 16, states one submarine with vertical missile launchers for counterstrike capability will enter service by around FY2036 (Kyodo, single-wire chain). Reuters separately reported the draft names nuclear-powered submarines with a deadline for deciding introduction, and the ruling parties will set up a consultative body on reviewing the three non-nuclear principles.",
-    "ja": "自民党と日本維新の会は16日の実務者協議で、安保関連3文書改定案の非核三原則と原子力潜水艦に関する記述で歩み寄った。17日にも大筋合意し、政府は18日の閣議決定を目指すと共同通信が関係者の話として報じた。単一通信社の報道。16日に報じられた防衛力整備計画の改定案全文では、反撃能力のための垂直発射装置を搭載した潜水艦1隻を2036年度ごろまでに就役させるとしている（共同通信、単一通信社）。ロイターは別に、原案が原子力潜水艦に導入判断の期限を明記し、与党が非核三原則見直しの協議体を設けると報じた。"
+    "en": "The LDP and Japan Innovation Party moved closer on Dec. 16 over wording on the three non-nuclear principles and nuclear-powered submarines in revisions to Japan's three security documents, with broad agreement expected as early as Dec. 17 and cabinet approval targeted for Dec. 18, Kyodo reported citing people involved. Single-wire reporting. The full revised Defence Buildup Program, reported Dec. 16, states one submarine with vertical missile launchers for counterstrike capability will enter service by around FY2036 (Kyodo, single-wire chain). Reuters separately reported the draft names nuclear-powered submarines with a deadline for deciding introduction, and the ruling parties will set up a consultative body on reviewing the three non-nuclear principles. Reuters (19:24 JST) and Jiji (19:31 JST) reported on Dec. 16 that the parties found a path to agreement, with final coordination Dec. 17 and cabinet approval expected Dec. 18.",
+    "ja": "自民党と日本維新の会は16日の実務者協議で、安保関連3文書改定案の非核三原則と原子力潜水艦に関する記述で歩み寄った。17日にも大筋合意し、政府は18日の閣議決定を目指すと共同通信が関係者の話として報じた。単一通信社の報道。16日に報じられた防衛力整備計画の改定案全文では、反撃能力のための垂直発射装置を搭載した潜水艦1隻を2036年度ごろまでに就役させるとしている（共同通信、単一通信社）。ロイターは別に、原案が原子力潜水艦に導入判断の期限を明記し、与党が非核三原則見直しの協議体を設けると報じた。ロイター（19時24分）と時事通信（19時31分）は16日、合意の目処が立ち、17日に最終調整、18日に閣議決定する見通しだと報じた。"
    },
    "sources": [
     "Kyodo via Kobe Shimbun",
-    "Kyodo via Okinawa Times",
-    "Reuters"
+    "Reuters",
+    "Jiji Press"
    ]
   },
   {
@@ -4277,19 +4298,16 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Sara Duterte impeachment closing arguments open Dec. 16; verdict vote Dec. 17",
-    "ja": "ドゥテルテ副大統領弾劾、最終弁論開始　判決投票は17日"
+    "en": "Sara Duterte impeachment closing ends; Senate vote set 1 p.m. Dec. 17 over alleged ₱817.9m unexplained wealth",
+    "ja": "サラ・ドゥテルテ副大統領弾劾、最終弁論終了　約8億1790万ペソの説明不能資産めぐり17日13時評決"
    },
    "summary": {
-    "en": "Closing arguments ran Dec. 16, day 50 of the trial, with 18 senator-judges present; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article, while the defence attacked the forensic accountant's assumptions. Voting starts at 13:00 Manila time on Dec. 17; reporting indicates 20 participating senator-judges and a likely conviction threshold of 14, subject to final determination (15 if 22 are eligible). Conviction would mean removal and possible lifetime disqualification.",
-    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が行われた。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告を中心に主張し、弁護側は法医学会計士の前提を批判した。評決投票は17日13時（マニラ時間）開始で、参加20人なら有罪には14票が必要となる見通しだが、最終確定は投票前（対象22人なら15票）。"
+    "en": "Closing arguments ran Dec. 16, day 50 of the trial, with 18 senator-judges present; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article, while the defence attacked the forensic accountant's assumptions. Voting starts at 13:00 Manila time on Dec. 17; reporting indicates 20 participating senator-judges and a likely conviction threshold of 14, subject to final determination (15 if 22 are eligible). Conviction would mean removal and possible lifetime disqualification. Closing arguments ended on Dec. 16 (Day 50), adjourning at 5:10 p.m. PHT; prosecutors cited ₱85.34m combined after-tax income for Duterte and her husband in 2007-2025 against ₱817.87m in allegedly undeclared assets in 2022-2025, while the defence called the forensic estimate unreliable and sought acquittal. Senator-judges vote at 1 p.m. PHT on Dec. 17.",
+    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が行われた。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告を中心に主張し、弁護側は法医学会計士の前提を批判した。評決投票は17日13時（マニラ時間）開始で、参加20人なら有罪には14票が必要となる見通しだが、最終確定は投票前（対象22人なら15票）。最終弁論は16日（審理50日目）17時10分（比時間）に終わった。訴追側は2007〜25年の夫妻の税引後所得計8,534万ペソに対し、2022〜25年に約8億1,787万ペソの未申告資産があると主張し、弁護側は鑑定推計の信頼性を否定して無罪を求めた。評決は17日13時（比時間）。"
    },
    "sources": [
-    "Reuters",
-    "Inquirer",
-    "CNA / Straits Times",
-    "ABS-CBN",
-    "Straits Times"
+    "Philstar",
+    "ABS-CBN"
    ]
   },
   {
@@ -7442,18 +7460,18 @@
    "date": "2026-12-15",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Supreme Court decides 7-3 to start 5-day workweek transition Dec. 16; week falls 44 to 42 hours",
-    "ja": "ブラジル最高裁、週5日勤務移行の16日開始を7対3で決定　週44時間から42時間へ"
+    "en": "Brazil's 5x2 week takes effect Dec. 16: 42-hour cap, 2 paid rest days; STF kept start date 8-2, full package 7-3",
+    "ja": "ブラジルで週5日勤務「5x2」施行、週上限42時間・有給休日2日　最高裁は開始日維持8対2、全体7対3"
    },
    "summary": {
-    "en": "The Supreme Court's official virtual-plenary count was 7-3 for rapporteur Flavio Dino's position: court president Edson Fachin was counted on the divergent side for his partial divergence on daily-hours distribution, and Andre Mendonca joined Luiz Fux's divergence. Some press reports count Fachin with the majority and give 8-2. From Dec. 16 the maximum week is 42 hours with two paid rest days and no salary cut, reaching 40 hours in Dec. 2027.",
-    "ja": "ブラジル最高裁の公式集計は7対3で、ファキン長官は1日の労働時間配分を巡る部分的な反対のため反対側に数えられ、メンドンサ判事はフックス判事の反対に加わった。ファキン長官を多数派に数えて8対2とする報道もある。12月16日から週最大42時間・有給休日2日で減給なしとなり、2027年12月に40時間へ移行する。",
+    "en": "The Supreme Court's official virtual-plenary count was 7-3 for rapporteur Flavio Dino's position: court president Edson Fachin was counted on the divergent side for his partial divergence on daily-hours distribution, and Andre Mendonca joined Luiz Fux's divergence. Some press reports count Fachin with the majority and give 8-2. From Dec. 16 the maximum week is 42 hours with two paid rest days and no salary cut, reaching 40 hours in Dec. 2027. The first stage of Constitutional Amendment 141/2026 began Dec. 16 (44 to 42 hours, no pay cut; 40 hours in December 2027), and President Lula, back in Brasília on the morning of Dec. 16, posted a video congratulating workers on the end of the 6x1 schedule, UOL reported. The clarified tally: 8-2 to keep the Dec. 16 start, 7-3 on the full package.",
+    "ja": "ブラジル最高裁の公式集計は7対3で、ファキン長官は1日の労働時間配分を巡る部分的な反対のため反対側に数えられ、メンドンサ判事はフックス判事の反対に加わった。ファキン長官を多数派に数えて8対2とする報道もある。12月16日から週最大42時間・有給休日2日で減給なしとなり、2027年12月に40時間へ移行する。憲法改正141/2026の第1段階が16日に始まり（44時間から42時間、賃金削減なし、2027年12月に40時間）、ルラ大統領は16日朝ブラジリア帰着後、6x1終了を祝う動画を投稿したとUOLが報じた。票数は開始日維持が8対2、全体が7対3と整理された。",
     "pt": "Todos os 10 ministros votaram: oito seguiram o relator Flavio Dino, incluindo Edson Fachin, enquanto Luiz Fux e Andre Mendonca divergiram. A partir de 16 de dezembro a jornada maxima e de 42 horas semanais, chegando a 40 horas em dezembro de 2027."
    },
    "sources": [
-    "STF virtual plenary via O Segundo",
-    "Diario do Transporte",
-    "UOL"
+    "UOL",
+    "STF",
+    "Radio Corredor"
    ]
   },
   {
