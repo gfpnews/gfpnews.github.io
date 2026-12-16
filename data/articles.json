@@ -1,6 +1,86 @@
 {
  "briefs": [
   {
+   "id": "northern-marianas-rota-water-emergency-dec16",
+   "region": "Oceania",
+   "place": "Rota, Northern Mariana Islands",
+   "field": "Disaster",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Northern Marianas declares emergency as Rota's main water line lies destroyed: about 140 feet lost Dec. 8, boil-water notice in force, repairs weeks or longer",
+    "ja": "北マリアナ、ロタ島の主水道破壊で非常事態宣言　約140フィート損壊、煮沸勧告、修理は数週間以上"
+   },
+   "sources": [
+    "RNZ",
+    "Marianas Press"
+   ]
+  },
+  {
+   "id": "nz-auckland-fc-moreira-departs-dec17",
+   "region": "Oceania",
+   "place": "Auckland, New Zealand",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Auckland FC part with coach Pedro Moreira two days before NZ derby; defending champions seventh at 2-3-2, Luke Casserly interim",
+    "ja": "オークランドFC、NZダービー2日前にモレイラ監督と決別　2勝3分け2敗の7位、カサーリー氏が暫定監督"
+   },
+   "sources": [
+    "Auckland FC via A-Leagues",
+    "NZ Herald",
+    "RNZ"
+   ]
+  },
+  {
+   "id": "peru-holidays-reorder-242m-dec16",
+   "region": "South America",
+   "place": "Lima, Peru",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru proposes moving 7 of 16 public holidays to Mondays, estimating 242 million soles benefit in 2027 (official count; some media say 6 movable)",
+    "ja": "ペルー、祝日16日のうち7日を月曜へ移動する法案　経済効果2億4,200万ソルと試算（公式発表、一部報道は6日）"
+   },
+   "sources": [
+    "gob.pe MTPE"
+   ]
+  },
+  {
+   "id": "east-africa-creates-water-43m-dec16",
+   "region": "Africa",
+   "place": "Kisumu, Kenya",
+   "field": "Environment",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Kenya, Tanzania and Uganda launch DKK300m (about $43m) five-year transboundary water programme for Mara and Sio-Malaba-Malakisi basins",
+    "ja": "ケニア・タンザニア・ウガンダ、3億デンマーククローネの越境水管理5か年計画を開始"
+   },
+   "sources": [
+    "IUCN",
+    "Focus Paper"
+   ]
+  },
+  {
+   "id": "thailand-stablecoin-cap-draft-dec16",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Finance",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand's 5-million-baht daily stablecoin cap remains an unsigned draft ahead of Dec. 24 House hearing; over 99% of investors transact below it, SEC says",
+    "ja": "タイのステーブルコイン日額500万バーツ上限案、24日公聴会前も未署名の草案　投資家の99%超は上限未満"
+   },
+   "sources": [
+    "Thai SEC summaries",
+    "Tilleke & Gibbins"
+   ]
+  },
+  {
    "id": "indonesia-year-end-stimulus-54-dec16",
    "region": "Asia",
    "place": "Jakarta, Indonesia",
@@ -4094,9 +4174,295 @@
    ]
   }
  ],
- "edition": "2026-12-17 08:11 JST",
+ "edition": "2026-12-17 08:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "japan-takaichi-returns-g20-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Takaichi returns to Tokyo after G20, saying critical-mineral export curbs threaten supply chains",
+    "ja": "高市首相、G20終え帰国　重要鉱物の輸出規制は供給網を脅かすと訴え"
+   },
+   "summary": {
+    "en": "Prime Minister Sanae Takaichi returned to Haneda Airport shortly after 2 a.m. on Dec. 17 after attending the G20 summit in Miami on Dec. 14-15 local time. She said arbitrary export restrictions on critical minerals threaten supply chains essential to the global economy and that the point was reflected in the leaders' declaration.",
+    "ja": "高市早苗首相はマイアミでのG20出席を終え、17日午前2時すぎに羽田空港へ帰国した。重要鉱物の恣意的な輸出規制は世界経済に不可欠な供給網を脅かすと訴え、首脳宣言にも反映されたと強調した。"
+   },
+   "sources": [
+    "NHK",
+    "KBC/TV Asahi",
+    "Nikkei"
+   ]
+  },
+  {
+   "id": "japan-resona-condo-account-leak-dec16",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Finance",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Resona Bank says about 30,000 condo payment records may have leaked after unauthorised access",
+    "ja": "りそな銀、マンション管理組合向けサービスに不正アクセス、約3万件漏えい恐れ"
+   },
+   "summary": {
+    "en": "Resona Bank said on Dec. 16 that its payment-approval service for condominium management companies and associations was accessed without authorisation on Dec. 10 and suspended on Dec. 11. About 30,000 payee records for 4,077 associations, plus details for 10 management companies, may have leaked, including account numbers and payment amounts. The bank said the service is separate from its core system, held no credentials enabling fund transfers, and no secondary damage had been confirmed.",
+    "ja": "りそな銀行は16日、マンション管理会社・管理組合向け「りそな振込承認サービス」が10日に不正アクセスを受け、11日に停止したと発表した。4,077組合の支払先約3万件や管理会社10社の担当者情報などが漏れた可能性がある。銀行本体とは独立し、不正送金を可能にする認証情報は含まれず、二次被害は確認されていないという。"
+   },
+   "sources": [
+    "Sankei",
+    "Asahi Shimbun",
+    "Nikkei",
+    "TV Asahi"
+   ]
+  },
+  {
+   "id": "brazil-stf-dallagnol-diplomacao-fux-dino-dec16",
+   "region": "South America",
+   "place": "Brasilia-Curitiba, Brazil",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Supreme Court justices clash over Dallagnol Senate certification, Fux restores Dec. 17 ceremony after Dino suspension",
+    "ja": "ブラジル最高裁、ダリャニョル上院議員当選認定で判事同士が対立　フックス判事が17日の認定式を復活"
+   },
+   "summary": {
+    "en": "Justice Luiz Fux suspended Justice Flavio Dino's order barring certification of senator-elect Deltan Dallagnol (Novo-PR), restoring the Dec. 17, 15:00 ceremony in Curitiba while his candidacy registration remains authorised. Fux sent his ruling to the Second Panel, where Andre Mendonca requested more time, leaving Fux's order in force; eligibility itself still awaits the electoral court's plenary, with no date set. Dallagnol won 25.14% (2,904,594 votes) in Parana.",
+    "ja": "フックス最高裁判事は、ジノ判事によるダリャニョル上院議員当選者（パラナ州）の認定停止命令を差し止め、12月17日15時にクリチバで開かれる認定式を復活させた。判断は第2小法廷に回されたがメンドンサ判事が検討時間を求め、当面は有効のまま。被選挙資格自体は選挙裁判所本会議の判断待ちで日程未定。ダリャニョルの得票率は25.14%（2,904,594票）。"
+   },
+   "sources": [
+    "UOL",
+    "Agencia Brasil"
+   ]
+  },
+  {
+   "id": "brazil-lula-disapproval-505-atlas-dec16",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula disapproval rises to 50.5% vs 46.8% approval in AtlasIntel/Bloomberg poll weeks before fourth term",
+    "ja": "ルーラ大統領の不支持50.5%、支持46.8%を上回る　4期目就任直前のAtlasIntel調査"
+   },
+   "summary": {
+    "en": "AtlasIntel/Bloomberg, released Dec. 16, put Lula's disapproval at 50.5% and approval at 46.8% (2.7% no answer), worsening from 49.2%/48% in early December. The survey interviewed 2,572 adults online Dec. 11-14, margin of error 1 point at 95% confidence. His fourth term begins Jan. 5.",
+    "ja": "12月16日公表のAtlasIntel/Bloomberg調査で、ルーラ大統領の不支持は50.5%、支持は46.8%（無回答2.7%）となり、12月初めの49.2%/48%から悪化した。調査は11〜14日に成人2,572人をオンラインで実施、誤差1ポイント、信頼水準95%。4期目は1月5日に始まる。"
+   },
+   "sources": [
+    "Investidor10",
+    "Rede98"
+   ]
+  },
+  {
+   "id": "india-tata-sanand-4000crore-dec16",
+   "region": "Asia",
+   "place": "Sanand, Gujarat, India",
+   "field": "Business",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tata Motors to invest 4,000 crore rupees in new Sanand plant, operations from 2028",
+    "ja": "タタ・モーターズ、グジャラート州サナンドに400億ルピー投資へ　2028年稼働"
+   },
+   "summary": {
+    "en": "Tata Motors Passenger Vehicles signed an MoU with the Gujarat government on Dec. 16 to invest about 4,000 crore rupees in a new unit at its existing Sanand plant. Operations are expected in 2028, creating about 1,000 jobs. The company aims to raise annual capacity to 1.3 million vehicles by FY31 and target a 20% share of India's passenger-vehicle market; incremental capacity and models were not disclosed.",
+    "ja": "タタ・モーターズ乗用車部門は16日、グジャラート州政府と覚書を結び、既存のサナンド工場に約400億ルピーを投資すると発表した。2028年稼働、約1,000人の雇用を見込む。2031年度までに年産能力130万台、インド乗用車市場シェア20%を目指すが、増産規模と車種は未公表。"
+   },
+   "sources": [
+    "The Hindu",
+    "Business Standard",
+    "Moneycontrol",
+    "Economic Times"
+   ]
+  },
+  {
+   "id": "mexico-malinalco-mayor-preventive-prison-dec16",
+   "region": "North America",
+   "place": "Malinalco, Mexico",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Malinalco mayor held in preventive prison over alleged express kidnapping and extortion of hat merchant",
+    "ja": "マリナルコ市長、帽子商人への短期誘拐・恐喝容疑で予防拘禁に"
+   },
+   "summary": {
+    "en": "A judge ordered mandatory preventive detention for Marlen Nieto Vazquez, mayor on leave of Malinalco (Movimiento Ciudadano), after prosecutors alleged she posed as a La Nueva Familia Michoacana member and demanded 50,000 pesos plus 15% of sales from a hat merchant on Nov. 18. She surrendered Dec. 15 after fleeing Dec. 3, faces a second extortion warrant, and her legal status is to be decided within 144 hours, by Dec. 20. Preventive detention is not a guilt finding.",
+    "ja": "マリナルコ市長（休職中、市民運動党）マルレン・ニエト・バスケスに、帽子商人への短期誘拐・恐喝容疑で予防拘禁が命じられた。検察は、彼女が犯罪組織の一員を名乗り、11月18日に5万ペソと売上の15%を要求したと主張する。12月3日に逃亡し15日に出頭、恐喝の2件目の令状もあり、144時間以内（20日まで）に法的地位が決まる。予防拘禁は有罪認定ではない。"
+   },
+   "sources": [
+    "Milenio",
+    "La Jornada"
+   ]
+  },
+  {
+   "id": "brazil-chamber-shelves-penal-age-misogyny-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Chamber shelves lowering criminal age to 16 and misogyny bill until 2027 for lack of consensus",
+    "ja": "ブラジル下院、刑事責任年齢16歳への引き下げとミソジニー法案を合意なく2027年へ先送り"
+   },
+   "summary": {
+    "en": "Chamber president Hugo Motta said party leaders mostly opposed voting before recess on both the constitutional amendment lowering criminal responsibility from 18 to 16 for all crimes (approved in special committee Dec. 8, 22-7) and the bill equating misogyny with racism crimes, punishable by up to 5 years plus fine. Both move to the next legislature in 2027 with no date set.",
+    "ja": "モッタ下院議長は、刑事責任年齢を18歳から16歳へ全犯罪で引き下げる憲法改正案（12月8日に特別委員会で22対7で承認）と、ミソジニーを人種差別犯罪と同等とし最大5年の懲役と罰金を科す法案のいずれも、休会前採決に党首らの多数が反対したと発表した。両案とも2027年の次期議会へ先送りされ、日程は未定。"
+   },
+   "sources": [
+    "UOL",
+    "Politica Livre"
+   ]
+  },
+  {
+   "id": "mexico-crypto-centres-organised-crime-dec16",
+   "region": "North America",
+   "place": "Mexico",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sheinbaum says Mexico has shut about five organised-crime crypto centres found via stolen electricity",
+    "ja": "シェインバウム大統領、盗電で見つけた組織犯罪の暗号資産拠点を約5か所閉鎖と発表"
+   },
+   "summary": {
+    "en": "President Claudia Sheinbaum said Dec. 16 that federal authorities have raided and closed about four or five clandestine cryptocurrency centres linked to organised crime in the past six months. State utility CFE flags unusually high consumption to the National Guard, security ministry and prosecutors, who then seek court orders; she said no further centre is currently known.",
+    "ja": "シェインバウム大統領は12月16日、過去6か月で組織犯罪に結びつく秘密の暗号資産拠点を4〜5か所摘発・閉鎖したと発表した。国営電力CFEが異常に高い消費を国家警備隊・治安省・検察に通報し、裁判所命令を得て捜索する仕組みで、現在新たな拠点は把握していないという。"
+   },
+   "sources": [
+    "El Heraldo de Mexico",
+    "El Norte"
+   ]
+  },
+  {
+   "id": "dominican-republic-border-wall-migration-dec16",
+   "region": "Caribbean",
+   "place": "Dominican Republic-Haiti border",
+   "field": "Migration",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Dominican Republic nears finish of 43 km border wall section, to reinforce migration controls in January",
+    "ja": "ドミニカ共和国、ハイチ国境の壁43キロ区間が完成間近　1月に移民取締りを強化へ"
+   },
+   "summary": {
+    "en": "Defence minister Carlos Antonio Fernandez Onofre said Dec. 16 the roughly 43 km border-wall stretch between Manzanillo and Capotillo is in its final stage, opening late January or early February 2027, with thousands of soldiers deployed over Christmas and migration controls reinforced in January. Migration authority DGM reported 1,255 foreigners detained and 1,181 deported in Dec. 15 operations alone.",
+    "ja": "フェルナンデス・オノフレ国防相は12月16日、マンサニーリョ〜カポティーリョ間の約43キロの国境壁区間が最終段階にあり、2027年1月下旬〜2月初めに開通予定だと述べた。クリスマス期間は数千人の兵士を配置し、1月に移民取締りを強化する。移民当局DGMは12月15日の作戦だけで外国人1,255人を拘束し1,181人を送還したと報告した。"
+   },
+   "sources": [
+    "Diario Libre",
+    "Noticentro"
+   ]
+  },
+  {
+   "id": "zambia-zambezi-seven-dead-dec16",
+   "region": "Africa",
+   "place": "Kazungula, Zambia",
+   "field": "Migration",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seven bodies, six Ethiopian and one Zambian, recovered from Zambezi River near Botswana border",
+    "ja": "ザンベジ川で7遺体収容、エチオピア人6人とザンビア人1人"
+   },
+   "summary": {
+    "en": "Zambian police recovered six Ethiopian nationals aged 19-38 and a 39-year-old Zambian from the Zambezi in Kazungula District, believed drowned around 21:00 on Dec. 12 during an irregular crossing; bodies were found Dec. 14. An unidentified human leg was also recovered, raising fears of more victims, and exact cause of death remains under investigation.",
+    "ja": "ザンビア警察はカズングラ地区のザンベジ川で19〜38歳のエチオピア人6人と39歳のザンビア人1人の遺体を収容した。12日21時ごろの非正規渡河中の溺死とみられ、遺体は14日に発見された。身元不明の脚も見つかり犠牲者増の恐れがあり、死因は捜査中。"
+   },
+   "sources": [
+    "CGTN Africa",
+    "APA News"
+   ]
+  },
+  {
+   "id": "niger-bazoum-lawyers-eu-ecowas-dec16",
+   "region": "Africa",
+   "place": "Niamey, Niger",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bazoum lawyers urge EU and ECOWAS to make his release a condition of re-engaging Niger junta",
+    "ja": "バズム氏弁護士、EU・ECOWASに「釈放をニジェール軍政との再接触の条件に」"
+   },
+   "summary": {
+    "en": "Lawyers for Mohamed Bazoum, detained with wife Hadiza in a wing of Niamey's presidential palace since the July 26, 2023 coup without being brought before a judge, asked the EU and ECOWAS in letters seen by AFP on Dec. 16 to make immediate unconditional release an explicit public condition of resumed cooperation. The ECOWAS Court ordered release on Dec. 15, 2023 with no effect; the European Parliament voted 524-2 in March for release, while nine EU states last month urged deeper Sahel engagement.",
+    "ja": "2023年7月26日のクーデター以来、妻ハディザ氏と大統領宮殿の一角に判事の前にも出されず拘束されるモハメド・バズム氏の弁護士団は16日、AFPが確認した書簡でEUとECOWASに、即時無条件釈放を協力再開の明示的条件とするよう求めた。ECOWAS裁判所の2023年12月15日の釈放命令は未執行。欧州議会は3月に524対2で釈放を求めた一方、EU9か国は先月サヘル関与強化を訴えた。"
+   },
+   "sources": [
+    "AFP via Ouragan",
+    "Modern Ghana"
+   ]
+  },
+  {
+   "id": "france-israel-macron-eisenkot-call-dec16",
+   "region": "Middle East",
+   "place": "Paris-Jerusalem",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Macron tells Eisenkot France wants 'new chapter' with Israel; Eisenkot stresses Hezbollah disarmament",
+    "ja": "マクロン氏、アイゼンコット首相に仏イスラエル「新章」提案、ヒズボラ武装解除が焦点"
+   },
+   "summary": {
+    "en": "Macron congratulated PM Gadi Eisenkot on forming his government and said they discussed Lebanon, Syria, the West Bank, Gaza and Iran. Israel's PM Office said Eisenkot stressed disarming Hezbollah and thanked France for its role in creating an opportunity for a new future in Lebanon. No concrete agreement was announced.",
+    "ja": "マクロン大統領はガディ・アイゼンコット首相の組閣を祝し、レバノン、シリア、西岸、ガザ、イランを協議したと表明した。イスラエル首相府によればアイゼンコット氏はヒズボラ武装解除の重要性を強調し、レバノンの新たな未来への機会創出におけるフランスの役割に謝意を示した。具体的合意の発表はない。"
+   },
+   "sources": [
+    "Jerusalem Post",
+    "Anadolu",
+    "Times of Israel"
+   ]
+  },
+  {
+   "id": "turkiye-world-bank-vakifbank-2bn-dec16",
+   "region": "Middle East",
+   "place": "Ankara, Turkiye",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Turkiye to channel up to 2 billion euros long-term finance to exporters via VakifBank, World Bank partial guarantee up to 1 billion",
+    "ja": "トルコ、世界銀行の部分保証で輸出企業向け最大20億ユーロの長期融資枠"
+   },
+   "summary": {
+    "en": "Trade Minister Omer Bolat said a World Bank/Treasury/VakifBank project will provide up to 2 billion euros in 10-year financing to high-export-potential manufacturers, backed by a Treasury counter-guarantee and World Bank partial guarantee up to 1 billion euros. Bolat cited 12-month goods exports of $287.7 billion to November as a republic-era record.",
+    "ja": "ボラト貿易相は、世界銀行・財務省・ワクフバンクの事業で輸出潜在力の高い製造業に最大20億ユーロ、期間10年の融資を提供すると述べた。財務省の反対保証と世界銀行の最大10億ユーロ部分保証が付く。11月までの12か月財輸出は2,877億ドルで共和国史上最高と同相は述べた。"
+   },
+   "sources": [
+    "FNC News",
+    "Matriks"
+   ]
+  },
+  {
+   "id": "myanmar-shwe-kokko-18-buildings-dec16",
+   "region": "Asia",
+   "place": "Shwe Kokko, Myanmar",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Myanmar says 18 of 63 Shwe Kokko scam buildings now demolished",
+    "ja": "ミャンマー、シュエコッコ詐欺拠点63棟中18棟解体と発表"
+   },
+   "summary": {
+    "en": "Myanmar state-linked reporting on Dec. 16 said demolition in Shwe Kokko Phase II had reached 18 of 63 illegal buildings identified for removal, four by explosives and 14 by heavy machinery, with 45 remaining. The government says the work targets online scam and gambling operations; no independent verification was seen, so this is carried as an official claim.",
+    "ja": "ミャンマーの国営系報道は16日、シュエコッコ第2期で解体対象63棟のうち18棟（爆破4棟、重機14棟）の解体が完了し、残り45棟だと伝えた。政府はオンライン詐欺・賭博拠点の根絶が目的としているが、独立した裏取りは確認できなかったため公式主張として掲載する。"
+   },
+   "sources": [
+    "RV News Myanmar",
+    "Global New Light of Myanmar"
+   ]
+  },
   {
    "id": "japan-gsdf-private-training-arrests-dec17",
    "region": "Asia",
