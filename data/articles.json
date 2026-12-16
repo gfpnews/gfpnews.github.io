@@ -1,6 +1,146 @@
 {
  "briefs": [
   {
+   "id": "kospi-dec16-early-fall",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Markets",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "KOSPI falls 2.74% to 4,872.68 in early Dec. 16 trade, back below 5,000 after Dec. 15 close at 5,010.04",
+    "ja": "KOSPI、16日序盤2.74％安の4872.68　15日終値5010.04から再び5000割れ"
+   },
+   "sources": [
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "malaysia-harapan-gps-grs-anwar",
+   "region": "Asia",
+   "place": "Malaysia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Harapan spokesman says GPS and GRS firmly behind PM Anwar amid speculation BN and GPS could both quit unity government",
+    "ja": "マレーシア与党連合報道官、GPS・GRSはアンワル首相支持で不変と表明　BN・GPS離脱観測の中で"
+   },
+   "sources": [
+    "Malaysiakini",
+    "The Vibes"
+   ]
+  },
+  {
+   "id": "italy-financial-sector-555m",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy to collect extra €555m from financial sector in 2027; package raises about €6.4bn, up from €5.9bn",
+    "ja": "イタリア、2027年に金融部門から追加5億5500万ユーロ徴収へ　総額約64億ユーロ"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "germany-castor-38th-ahaus",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "38th Castor nuclear-waste transport reaches Ahaus at 00:34 after bridge protest briefly closes autobahn",
+    "ja": "ドイツ、38回目のキャスター輸送がアーハウス到着　橋での抗議で高速道路一時閉鎖"
+   },
+   "sources": [
+    "Polizei Muenster via news aktuell"
+   ]
+  },
+  {
+   "id": "spain-vox-melilla-annulment",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vox asks Supreme Court to annul Nov. 29 election result in Melilla and rerun it within three months",
+    "ja": "スペインVox、メリリャの総選挙結果無効と3か月以内のやり直しを最高裁に請求"
+   },
+   "sources": [
+    "Superdeporte/El Periodico",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "nicaragua-ortega-hospitalised-claim",
+   "region": "North America",
+   "place": "Nicaragua",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Ortega, 81, reported hospitalised in Managua with reserved prognosis; no official bulletin issued",
+    "ja": "ニカラグアのオルテガ大統領（81）、入院報道も公式発表なし"
+   },
+   "sources": [
+    "AFP via Swissinfo",
+    "EFE via Swissinfo",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "us-federal-union-court-ruling",
+   "region": "North America",
+   "place": "USA",
+   "field": "Labour",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US appeals court 2-1 rejects union suits over Trump order curbing federal-worker bargaining",
+    "ja": "米控訴裁、連邦職員団体交渉を制限するトランプ大統領令への労組訴訟を2対1で退ける"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "brazil-simples-ceiling-agenda",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Chamber puts Simples small-business tax-ceiling rise on agenda despite government opposition; no vote yet",
+    "ja": "ブラジル下院、政府反対の中小企業税制上限引上げを議題化　採決はまだ"
+   },
+   "sources": [
+    "UOL"
+   ]
+  },
+  {
+   "id": "argentina-ate-strike-dec21",
+   "region": "South America",
+   "place": "Argentina",
+   "field": "Labour",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina state workers call 24-hour national strike Dec. 21 against Milei labour reform",
+    "ja": "アルゼンチン国家公務員労組、ミレイ労働改革に反対し21日に24時間全国スト"
+   },
+   "sources": [
+    "Mirada24",
+    "Grupo La Provincia"
+   ]
+  },
+  {
    "id": "indonesia-bina-great-sale",
    "region": "Asia",
    "place": "Indonesia",
@@ -654,14 +794,14 @@
    "date": "2026-12-15",
    "tag": "REPORTED",
    "headline": {
-    "en": "Sheinbaum leaves G20 without Trump bilateral or tariff deal; talks resume week of Dec 21",
-    "ja": "シェインバウム大統領、トランプ氏との二国間会談も関税合意もなくG20を離脱　協議は12月21日の週に再開",
-    "es": "Sheinbaum se va del G20 sin bilateral con Trump ni acuerdo arancelario; las negociaciones se reanudan la semana del 21 de diciembre"
+    "en": "Sheinbaum leaves G20 without Trump bilateral; US Section 301 threat and 50% US auto-parts demand stall tariff deal",
+    "ja": "シェインバウム氏、トランプ氏との会談なくG20離脱　米301条の脅しと自動車部品50％米国製要求で関税合意停滞",
+    "es": "Sheinbaum se va del G20 sin bilateral con Trump; la amenaza de la Seccion 301 y la exigencia de 50% de autopartes de EE.UU. frenan el acuerdo"
    },
    "sources": [
-    "Infobae",
-    "El Informador",
-    "Lente Público"
+    "Reuters via La Nacion",
+    "Bloomberg Linea",
+    "Infobae"
    ]
   },
   {
@@ -1664,21 +1804,6 @@
    ]
   },
   {
-   "id": "brazil-dosimetria",
-   "region": "Americas",
-   "place": "Brazil",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Brazil court Dosimetria sentencing-law vote already 6-0 to uphold; closes Dec 15 night, 455 convicts affected",
-    "ja": "ブラジル最高裁の量刑再計算法投票は6対0で合憲優勢　15日夜締切、対象は455人"
-   },
-   "sources": [
-    "UOL Noticias",
-    "Gazeta do Parana"
-   ]
-  },
-  {
    "id": "brazil-ldo-delay",
    "region": "Americas",
    "place": "Brazil",
@@ -2047,9 +2172,159 @@
    ]
   }
  ],
- "edition": "2026-12-16 11:11 JST",
+ "edition": "2026-12-16 11:41 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "japan-ozawa-group-cdp-quit",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Five Ozawa-group lawmakers to quit Japan's CDP, eye new party within year; group has 6 Diet members, above 5-member party threshold",
+    "ja": "小沢系5議員、立民離党へ　年内新党結成を調整、グループは現職6人"
+   },
+   "summary": {
+    "en": "CDP upper-house member Jiro Hata and four other sitting lawmakers decided Dec. 16 to submit resignation notices, multiple sources said; Hata is being lined up to lead a new party. The Ozawa group totals six Diet members, meeting the five-member legal party requirement if they move together.",
+    "ja": "立憲民主党の羽田次郎参院議員ら現職5人が16日、離党届を提出する方針を固めた。羽田氏を党首とする新党結成を調整中で、グループ現職は計6人と政党要件の5人以上を満たす。"
+   },
+   "sources": [
+    "Kyodo via 47NEWS",
+    "Jiji Press"
+   ]
+  },
+  {
+   "id": "asiana-final-day-38y",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Aviation",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Asiana flies final day after 38 years and about 444.58 million passengers; merged Korean Air launches Dec. 17",
+    "ja": "アシアナ航空、38年・累計約4億4458万人で最終運航日　17日に統合大韓航空発足"
+   },
+   "summary": {
+    "en": "Asiana, founded Dec. 23, 1988 with two aircraft, operates its last flights Dec. 16 (165 flights: 109 international, 56 domestic) before absorption into Korean Air at midnight Dec. 17. Cumulative passengers reached about 444.58 million by Q3 2026, across 66 routes to 60 cities in 23 countries.",
+    "ja": "1988年12月23日に航空機2機で就航したアシアナ航空が16日、最終運航日を迎えた（165便）。累計旅客は2026年第3四半期まで約4億4458万人、23カ国60都市66路線まで拡大し、17日0時に統合大韓航空へ吸収される。"
+   },
+   "sources": [
+    "Yonhap",
+    "Herald Economy",
+    "Chosun Biz",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "trump-xi-dinner-boeing-claim",
+   "region": "North America",
+   "place": "USA / China",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Trump-Xi dinner ends with no trade or AI deal announced; Trump claims Xi ordered 250 Boeing jets, seeks 250 more",
+    "ja": "トランプ・習夕食会、貿易・AI合意の発表なし　トランプ氏はボーイング250機発注と主張、追加250機も要求"
+   },
+   "summary": {
+    "en": "The private Doral dinner, their fourth meeting of 2026, produced no announced extension of the trade truce expiring Jan. 10, 2027; USTR Jamieson Greer said an extension could still be agreed before Jan. 10, and Beijing has not confirmed Trump's extension claim. Trump said Xi had ordered 250 new Boeing planes and increased soybean purchases, but gave no model, value or timetable, and neither China nor Boeing confirmed the 250 figure.",
+    "ja": "ドラルでの非公式夕食会は2026年4回目の会談だったが、2027年1月10日期限の貿易休戦延長の発表はなかった。グリアUSTR代表は期限前に合意できると述べ、中国側はトランプ氏の延長主張を確認していない。トランプ氏は習氏がボーイング新造機250機を発注し大豆購入も増やしたと述べ追加250機を求める意向を示したが、機種・金額・時期は示さず、中国もボーイングも250機を確認していない。"
+   },
+   "sources": [
+    "Reuters",
+    "SCMP",
+    "The National",
+    "Moneycontrol/IANS"
+   ]
+  },
+  {
+   "id": "ecb-euro-banknotes-birds-rivers",
+   "region": "Europe",
+   "place": "Euro area",
+   "field": "Economy",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ECB picks birds-and-rivers design for new euro banknotes, first revamp since 2002; circulation expected 2030-31",
+    "ja": "ECB、新ユーロ紙幣に鳥と川のデザインを選定　2002年以来初の刷新、流通は2030〜31年見込み"
+   },
+   "summary": {
+    "en": "The ECB Governing Council chose Atelier Goppel-Toperngpong's 'Rivers and birds' design from 10 finalists, beating a cultural-figures theme. The six notes (€5-€200) show birds with EU institution buildings on the reverse; President Lagarde said circulation should start in 2030 or 2031.",
+    "ja": "ECB理事会は最終候補10案から独アトリエの「川と鳥」案を選定し、文化人の案を退けた。5〜200ユーロの6券種に鳥とEU機関の建物を描き、ラガルド総裁は2030〜31年の流通開始を見込む。"
+   },
+   "sources": [
+    "Le Monde",
+    "AP via Korea Herald",
+    "AFP via eNCA"
+   ]
+  },
+  {
+   "id": "vietnam-vsap-chip-lab-danang",
+   "region": "Asia",
+   "place": "Vietnam",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam opens phase 1 of VSAP advanced chip-packaging lab in Da Nang: VND1.8tn, designed capacity 10 million products a year",
+    "ja": "ベトナム、ダナンに先端半導体パッケージング施設VSAP Lab第1期開所　投資1.8兆ドン、設計能力年1000万個"
+   },
+   "summary": {
+    "en": "Prime Minister Le Minh Hung inaugurated phase 1 on Dec. 15; the FCBGA chip-on-substrate line is running with 3 million trial samples a year within a 10 million-a-year design. Founded in March 2025 by nine overseas Vietnamese experts with VND1.8tn initial capital, it has first contracts in automotive, wearables and AI chips.",
+    "ja": "レ・ミン・フン首相が15日、ダナンでVSAP Lab第1期の開所式に出席した。FCBGA向けラインが稼働し試作能力は年300万個、設計能力は年1000万個。車載・ウェアラブル・AIチップ分野で初契約も確保した。"
+   },
+   "sources": [
+    "Vietnam Government Portal",
+    "Da Nang city portal",
+    "VnEconomy",
+    "VietnamPlus"
+   ]
+  },
+  {
+   "id": "south-africa-seba-bribe-arrests",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Crime",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Africa's Hawks arrest 3, including two lawyers, over alleged US$50,000 bribe to free Kemi Seba and son",
+    "ja": "南アフリカ、ケミ・セバ解放へ5万ドル贈賄容疑で弁護士ら3人を逮捕"
+   },
+   "summary": {
+    "en": "The Hawks said the trio, aged 36, 48 and 46, were arrested Dec. 14 in an undercover operation after allegedly first discussing killing the investigating officer and prosecutor, then opting to bribe a magistrate — US$25,000 each for Seba and his 18-year-old son. Seba, detained since April pending extradition to Benin, faces corruption charges alongside the three.",
+    "ja": "捜査機関ホークスによると、3人は捜査官と検察官の殺害を検討した後、判事への贈賄に切り替えたとされ、12月14日におとり捜査で逮捕された。セバ本人は4月からベナンへの引き渡し手続きで拘束中。"
+   },
+   "sources": [
+    "AP",
+    "IOL",
+    "TimesLIVE"
+   ]
+  },
+  {
+   "id": "colombia-fiscal-rescue-debate",
+   "region": "South America",
+   "place": "Colombia",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Colombia Congress opens final debate on fiscal-rescue tax law; sessions may run to Dec. 21, 1,500+ amendments pending",
+    "ja": "コロンビア議会、財政救済税法の最終審議開始　21日まで延長も、修正案1500件超"
+   },
+   "summary": {
+    "en": "Senate and Chamber plenaries began the second and final debate Dec. 15 with 57 senators registered; the Chamber rejected postponement 96-11 after eight hours, and Congress president Honorio Henriquez warned members could sit until Dec. 21. No final vote has been held yet.",
+    "ja": "上下両院本会議は15日、登録上院議員57人で第2・最終審議を開始。下院は8時間の議論後、延期案を96対11で否決し、エンリケス議長は21日までの会期延長もありうると警告した。最終採決はまだない。"
+   },
+   "sources": [
+    "El Espectador",
+    "La Republica",
+    "Semana",
+    "El Heraldo"
+   ]
+  },
   {
    "id": "pretti-officer-murder-charge",
    "region": "North America",
@@ -3426,12 +3701,12 @@
    "date": "2026-12-15",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil Supreme Court reaches 7-0 to uphold law that may cut Bolsonaro and Jan. 8 sentences",
-    "ja": "ブラジル最高裁、ボルソナロ氏らの減刑につながる量刑法を7対0で合憲方向"
+    "en": "Brazil Supreme Court at 7-2 to uphold Dosimetry Law, Mendonca last to vote before 23:59 BRT close; Bolsonaro among 455 affected",
+    "ja": "ブラジル最高裁、量刑法の合憲支持が7対2　メンドンサ判事が最後の投票へ、対象はボルソナロ氏ら455人"
    },
    "summary": {
-    "en": "Justice Carmen Lucia joined six colleagues on Dec 15, making it 7-0 to uphold the Dosimetry Law, which can reduce sentences for former president Jair Bolsonaro and 454 others convicted over the coup plot and Jan. 8 attacks. Three justices still had until 23:59 local time to vote, and any reduction requires individual review, not automatic release.",
-    "ja": "カルメン・ルシア判事が15日に加わり、量刑法の合憲を支持する票は7対0となった。同法はボルソナロ前大統領とクーデター計画・1月8日事件の有罪者454人の刑を軽減しうる。残り3判事の投票期限は15日23時59分で、減刑は自動ではなく個別審査が必要。"
+    "en": "Fachin and Fux diverged on Dec. 15 night against seven votes to uphold, leaving Andre Mendonca to vote by 23:59 BRT; the definitive decision is proclaimed after the virtual session closes. The law bars summing coup and violent-abolition sentences from the same context and eases regime progression after one-sixth served; Bolsonaro's defence estimates his 27-year-3-month sentence could fall to just over 19 years, subject to individual review.",
+    "ja": "15日夜、ファキン、フックス両判事が反対に回り合憲支持7対反対2となった。残るメンドンサ判事の期限はブラジリア時間23時59分で、最終決定はバーチャル審理終了後に宣告される。同法は同一文脈のクーデター罪と民主秩序暴力廃止罪の刑の合算を禁じ、刑の6分の1服役後の処遇緩和も容易にする。ボルソナロ氏の27年3カ月は弁護側試算で19年余まで下がりうるが、個別審査が必要。"
    },
    "sources": [
     "UOL",
@@ -4522,16 +4797,16 @@
    "place": "Brazil",
    "field": "Labour",
    "date": "2026-12-15",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Supreme Court at 7-2 to start 5-day workweek transition Dec 16; virtual session closes 23:59 BRT Dec 15",
-    "ja": "ブラジル最高裁、週5日勤務移行の16日開始で7対2　バーチャル審理は15日23時59分（ブラジリア時間）締切",
-    "pt": "STF está 7 a 2 para manter transição da escala 5x2 a partir de 16 de dezembro; sessão virtual termina às 23h59 de 15 de dezembro"
+    "en": "Brazil Supreme Court decides 8-2 to start 5-day workweek transition Dec. 16; week falls 44 to 42 hours",
+    "ja": "ブラジル最高裁、週5日勤務移行の16日開始を8対2で決定　週44時間から42時間へ",
+    "pt": "STF decide por 8 a 2 manter transicao da escala 5x2 a partir de 16 de dezembro; jornada cai de 44 para 42 horas"
    },
    "summary": {
-    "en": "The STF stood at 7-2 in virtual session on Dec. 15 to keep the transition ending the 6x1 schedule, with only Justice Andre Mendonca still to vote before the session closes at 23:59 BRT; Fux would delay the start to Feb. 3, 2027, and Fachin keeps the date but dissents on daily-hours distribution. From Dec. 16 the maximum week falls from 44 to 42 hours with two paid rest days and no salary cut; the definitive 40-hour cap arrives in December 2027. Final tally pending session close.",
-    "ja": "最高裁は15日のバーチャル審理で、週6日勤務を終わらせる移行日程の維持が7対2となった。残る投票はアンドレ・メンドンサ判事のみで、審理はブラジリア時間23時59分に締め切られる。フックス判事は2027年2月3日への延期、ファキン判事は開始日維持だが1日の労働時間配分に反対。12月16日から上限は週44時間から42時間へ下がり有給休日2日・賃金削減なし、最終的な週40時間は2027年12月から。最終票数は締切後に確定。",
-    "pt": "O STF estava 7 a 2 em sessão virtual em 15 de dezembro para manter o calendário que reduz a jornada de 44 para 42 horas a partir de 16 de dezembro, chegando a 40 horas em dezembro de 2027; restava apenas o voto de André Mendonça antes do encerramento às 23h59. Placar final pendente."
+    "en": "All 10 justices voted: eight backed rapporteur Flavio Dino, including Edson Fachin despite his divergence on daily-hours distribution, while Luiz Fux and Andre Mendonca dissented. From Dec. 16 the maximum week is 42 hours with two paid rest days and no salary cut, reaching 40 hours in Dec. 2027; in the first year 42 hours may be split into five days of 8h24 without overtime for the extra 24 minutes where no collective agreement was signed by Dec. 15.",
+    "ja": "全10判事が投票し、報告判事フラヴィオ・ジノを支持したのは8人。ファキン判事は1日の時間配分に異論を示しつつ開始日維持に加わり、フックス、メンドンサ両判事が反対した。16日から上限は週42時間・有給休日2日・賃金削減なしとなり、2027年12月に週40時間へ。初年度は、15日までに労働協約がない企業では42時間を1日8時間24分の5日に分け、超過24分に割増賃金を付けない扱いが認められる。",
+    "pt": "Todos os 10 ministros votaram: oito seguiram o relator Flavio Dino, incluindo Edson Fachin, enquanto Luiz Fux e Andre Mendonca divergiram. A partir de 16 de dezembro a jornada maxima e de 42 horas semanais, chegando a 40 horas em dezembro de 2027."
    },
    "sources": [
     "UOL",
