@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "brazil-budget-vote-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Congress to vote 2027 budget guidelines and budget Dec. 17; CMO outcome pending",
+    "ja": "ブラジル議会、17日に2027年予算方針・予算案を採決へ　委員会結果は未確認",
+    "pt": "Congresso vota LDO e Orcamento de 2027 em 17 de dezembro; resultado da CMO pendente"
+   },
+   "sources": [
+    "Agencia Camara",
+    "UOL Economia"
+   ]
+  },
+  {
    "id": "china-snow-freezing-rain-dec17-19",
    "region": "Asia",
    "place": "China",
@@ -162,20 +178,6 @@
    ]
   },
   {
-   "id": "us-stocks-late-session-dec16",
-   "region": "Americas",
-   "place": "New York, United States",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "US stocks edge higher in choppy late session Dec. 16: Dow +1.08 to 47,711.99, S&P 500 +0.18%, Nasdaq +0.07% (17:46 UTC, not a close)",
-    "ja": "16日終盤の米国株は小幅高、ダウ+1.08の47,711.99、S&P500+0.18%、ナスダック+0.07%（17:46 UTC、終値ではない）"
-   },
-   "sources": [
-    "Reuters via LSE"
-   ]
-  },
-  {
    "id": "india-chinakuri-rescue-58-teams-dec16",
    "region": "Asia",
    "place": "Asansol, West Bengal, India",
@@ -188,21 +190,6 @@
    "sources": [
     "TV9 Hindi",
     "Aaj Tak"
-   ]
-  },
-  {
-   "id": "us-markets-midday-dec16",
-   "region": "Americas",
-   "place": "New York, United States",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "US stocks mixed at midday Dec. 16: Nasdaq +1.07%, S&P 500 +0.48%, Dow -0.32% (11:35 ET), rebound attempt after Dow's 786-point fall",
-    "ja": "16日午前の米国株はまちまち、ナスダック+1.07%、S&P500+0.48%、ダウ-0.32%（米東部11:35）、786ポイント安からの反発模索"
-   },
-   "sources": [
-    "ADVFN Brasil",
-    "Bolsa e Mercado"
    ]
   },
   {
@@ -4062,9 +4049,130 @@
    ]
   }
  ],
- "edition": "2026-12-17 06:11 JST",
+ "edition": "2026-12-17 06:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-stocks-close-dec16",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Markets",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "U.S. stocks rebound Dec. 16 as chips rally; Dow ends five-day slide",
+    "ja": "米株12月16日反発、ダウ5日ぶり上昇　半導体がけん引",
+    "es": "Wall Street repunta el 16 de diciembre con los chips; el Dow corta cinco caídas"
+   },
+   "summary": {
+    "en": "The Dow rose 202.91 points (+0.43%) to 47,916.42, the S&P 500 rose 80.62 (+1.17%) to 6,974.08 and the Nasdaq Composite jumped 342.07 (+1.48%) to 23,448.50 on Dec. 16, recovering most of the prior session's losses. The circulating Dow -1.62% to 47,713.51 was the Dec. 15 close, not Dec. 16.",
+    "ja": "16日の米株はダウが202.91ドル高（+0.43%）の47,916.42、S&P500が80.62高（+1.17%）の6,974.08、ナスダック総合が342.07高（+1.48%）の23,448.50で引け、前日の下げの大半を取り戻した。出回っているダウ-1.62%（47,713.51）は15日終値である。"
+   },
+   "sources": [
+    "WSJ",
+    "Longbridge",
+    "investingLive"
+   ]
+  },
+  {
+   "id": "scotus-alabama-map-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Supreme Court vacates ruling that Alabama congressional map discriminated against Black voters",
+    "ja": "米最高裁、アラバマ選挙区割りの「黒人差別」判断を破棄"
+   },
+   "summary": {
+    "en": "On Dec. 16 the justices vacated a lower-court ruling that Alabama's 2023 map, which cut majority or near-majority Black districts from two to one of seven House seats, violated the Voting Rights Act and equal protection. The unsigned order gave no merits ruling on future elections; Justice Ketanji Brown Jackson dissented, and Alabama's delegation remains five Republicans and two Democrats.",
+    "ja": "最高裁は16日、黒人有権者が多数・ほぼ多数の選挙区を7区中2区から1区に減らした2023年の区割りが投票権法などに違反するとした下級審判断を破棄した。今後の選挙への本案判断は示さず、ジャクソン判事が反対意見を出した。州選出議員は共和党5人、民主党2人のまま。"
+   },
+   "sources": [
+    "Reuters",
+    "Democracy Docket"
+   ]
+  },
+  {
+   "id": "house-ndaa-blocked-dec15",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "House blocks $1.15 trillion defense bill again, 212-216; FISA renewal pulled",
+    "ja": "米下院、防衛法案を再び阻止212対216　盗聴権限更新も見送り"
+   },
+   "summary": {
+    "en": "Four Republicans joined Democrats on Dec. 15 to defeat the procedural rule for the fiscal 2027 defense authorization bill for a second time in a week, jeopardising a 65-year streak of annual passage, while leaders pulled the separate FISA Section 702 renewal vote. A Dec. 16 suspension-of-rules attempt needing a two-thirds majority was planned; its outcome was not confirmed by this edition.",
+    "ja": "15日夜、共和党4人が民主党に加わり、約1.15兆ドルの2027年度国防権限法案の審議入り手続きを1週間で2度目に否決し、65年続く毎年成立が危ぶまれている。FISA702条の更新採決も取り下げられた。16日に3分の2が必要な手続きでの再挑戦が計画されたが、結果はこの号時点で未確認。"
+   },
+   "sources": [
+    "Roll Call via Bay Area Brief",
+    "Stars and Stripes via Federalist Foundation"
+   ]
+  },
+  {
+   "id": "vw-audi-us-plant-dec16",
+   "region": "North America",
+   "place": "Georgia, United States",
+   "field": "Business",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Volkswagen clears Audi's first U.S. plant, a planned $4 billion Georgia factory",
+    "ja": "VW、アウディ初の米国工場を承認　ジョージア州に40億ドル計画",
+    "de": "Volkswagen genehmigt Audis erstes US-Werk: 4-Milliarden-Dollar-Fabrik in Georgia geplant"
+   },
+   "summary": {
+    "en": "Reuters reported Dec. 16 that Volkswagen's supervisory board approved Audi's plan for its first U.S. production plant, proposed last month at $4 billion in Georgia with annual capacity of about 200,000 vehicles for North America, aimed at reducing tariff burden.",
+    "ja": "ロイターは16日、フォルクスワーゲン監査役会がアウディ初の米国生産工場計画を承認したと報じた。先月提案されたジョージア州の工場は投資額40億ドル、年産能力約20万台で、関税負担の軽減が狙い。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "california-nvidia-chips-dec16",
+   "region": "North America",
+   "place": "Ontario, California, United States",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "California police recover more than $200 million in stolen Nvidia chips",
+    "ja": "米カリフォルニア州、盗難エヌビディア製チップ2億ドル超を回収"
+   },
+   "summary": {
+    "en": "Reuters reported Dec. 16 that police near Los Angeles recovered two stolen tractor-trailers carrying Nvidia chips valued at over $200 million and arrested two suspects after a Dec. 9 freeway stop in Ontario, California; the FBI is investigating from a national-security angle.",
+    "ja": "ロイターは16日、ロサンゼルス近郊の警察がエヌビディア製チップ（評価額2億ドル超）を積んだ盗難トレーラー2台を回収し、容疑者2人を逮捕したと報じた。9日にオンタリオ市で車両を停止させたのが発端で、FBIが国家安全保障の観点から捜査している。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "cuba-no-us-talks-dec16",
+   "region": "Americas",
+   "place": "Havana, Cuba",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Cuba says no talks under way with U.S. despite stepped-up pressure",
+    "ja": "キューバ「米国との対話は行われていない」圧力強化の中",
+    "es": "Cuba dice que no hay diálogo en curso con EE. UU. pese a la mayor presión"
+   },
+   "summary": {
+    "en": "Cuba's deputy foreign minister Carlos Fernandez de Cossio said Dec. 16 there is no specific dialogue with Washington, while remaining open to talks that do not involve changing Cuba's political system, Reuters reported.",
+    "ja": "キューバのフェルナンデス・デ・コシオ外務次官は16日、米国との具体的な対話はないと述べた。政治体制の変更を伴わない対話には開かれているとしている（ロイター）。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
   {
    "id": "france-lecornu-double-493-dec16",
    "region": "Europe",
