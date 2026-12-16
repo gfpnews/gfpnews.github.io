@@ -1,6 +1,55 @@
 {
  "briefs": [
   {
+   "id": "korea-uk-summit-fta-dec15",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lee holds first summit with UK PM Burnham, pushes early entry of upgraded Korea-UK FTA",
+    "ja": "李大統領、英バーナム首相と初会談　韓英FTA改善協定の早期発効で一致",
+    "ko": "이 대통령, 버넘 영국 총리와 첫 정상회담…한영 FTA 조기 발효 추진"
+   },
+   "sources": [
+    "Yonhap",
+    "korea.kr",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "japan-kohaku-judges-rikuryu",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Culture",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "NHK names 8 Kohaku guest judges including newly married Olympic pair champions RikuRyu",
+    "ja": "紅白ゲスト審査員8人発表　結婚発表した「りくりゅう」も"
+   },
+   "sources": [
+    "Sports Hochi",
+    "Nikkan Sports"
+   ]
+  },
+  {
+   "id": "turkiye-tcmb-reserve-rules-2028",
+   "region": "Europe",
+   "place": "Turkiye",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Turkiye central bank extends credit-growth reserve rules to Jan. 28, 2028, one outlet reports",
+    "ja": "トルコ中銀、信用成長連動の準備預金規制を2028年1月28日まで延長と報道"
+   },
+   "sources": [
+    "Milliyet Uzmanpara"
+   ]
+  },
+  {
    "id": "germany-income-tax-reform-stalled",
    "region": "Europe",
    "place": "Germany",
@@ -2305,9 +2354,176 @@
    ]
   }
  ],
- "edition": "2026-12-16 12:41 JST",
+ "edition": "2026-12-16 14:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "okinawa-nuclear-opinion-unanimous",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Okinawa assembly unanimously rejects nuclear redeployment, demands three non-nuclear principles kept without exception",
+    "ja": "沖縄県議会、核再配備を断固拒否　非核三原則堅持の意見書を全会一致で可決"
+   },
+   "summary": {
+    "en": "The prefectural assembly unanimously passed an opinion on Dec. 16 rejecting any bringing-in or redeployment of nuclear weapons to Okinawa, where 1,300 warheads were deployed before reversion, and demanding no exceptions to the three non-nuclear principles plus joining the nuclear-ban treaty, amid government debate on revising security documents.",
+    "ja": "県議会は16日、復帰前に1300発が配備されていた沖縄への核持ち込み・再配備を断固拒否し、例外なき非核三原則の堅持と核兵器禁止条約への参加を求める意見書を全会一致で可決した。安保3文書改定の議論を受けた動き。"
+   },
+   "sources": [
+    "Kyodo via Okinawa Times",
+    "FNN",
+    "RBC Ryukyu Broadcasting"
+   ]
+  },
+  {
+   "id": "nigeria-nnpc-refineries-china-51",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Energy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria's NNPC cedes 51% of Warri and Port Harcourt refineries to Chinese consortium, keeps 49%",
+    "ja": "ナイジェリアNNPC、ワリ・ポートハーコート製油所の51%を中国連合へ、保有は49%に"
+   },
+   "summary": {
+    "en": "NNPC confirmed Dec. 15 that the Sanjiang-New Future Consortium will hold 51% and operational and technical leadership of both refineries, with NNPC retaining 49%; agreements were signed in Jiaxing, China on Dec. 4 and early rehabilitation works start in Q1 2027. The deal value was undisclosed; the two plants' combined carrying value is 1.71 trillion naira with about 6 trillion naira funding exposure, per Punch analysis.",
+    "ja": "NNPCは15日、Sanjiang–New Future連合が両製油所の51%と運営・技術主導権を持ち、NNPCの保有は49%になると確認した。合意は12月4日に中国・嘉興で署名され、改修の初期工事は2027年第1四半期に始まる。取引額は非公表で、両施設の帳簿価額は計1.71兆ナイラ、資金エクスポージャーは約6兆ナイラとされる。"
+   },
+   "sources": [
+    "Punch",
+    "Premium Times",
+    "Channels TV",
+    "ThisDay"
+   ]
+  },
+  {
+   "id": "us-senate-hiland-8th-circuit",
+   "region": "North America",
+   "place": "United States",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Senate confirms Hiland 51-47, giving Trump appointees majority on 8th Circuit",
+    "ja": "米上院、ハイランド氏を51対47で承認　第8巡回控訴裁でトランプ任命判事が過半数に"
+   },
+   "summary": {
+    "en": "The Senate confirmed Arkansas Supreme Court Justice J. Cody Hiland 51-47 on party lines Dec. 15, making the 11-judge 8th Circuit, covering seven states, the first federal appeals court with a majority of Trump appointees: 6 of 11, with four other Republican appointees and one Democratic appointee. The American Bar Association had rated him not qualified; he replaces Judge Bobby Shepherd.",
+    "ja": "米上院は15日、アーカンソー州最高裁判事ハイランド氏を党派投票51対47で承認し、7州を管轄する第8巡回控訴裁（判事11人）はトランプ任命判事が6人と、連邦控訴裁で初めて過半数を占める。米国法曹協会は「不適格」と評価していた。"
+   },
+   "sources": [
+    "Reuters",
+    "Senate Daily Press",
+    "Bloomberg Tax"
+   ]
+  },
+  {
+   "id": "us-supersonic-bill-to-trump",
+   "region": "North America",
+   "place": "United States",
+   "field": "Aviation",
+   "date": "2026-12-14",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Congress sends Trump bill to end 53-year ban on supersonic flight over US land",
+    "ja": "米議会、陸上超音速飛行の53年ぶり解禁法案をトランプ大統領へ送付"
+   },
+   "summary": {
+    "en": "The House passed S.1759 by voice vote Dec. 14 after Senate unanimous consent Dec. 10, sending the Supersonic Aviation Modernization Act to President Trump; it orders the FAA to issue a noise-based certification rule within two years of enactment. Sponsors say no sonic boom should reach the ground, but final-text analyses say that clause is absent and boom limits would be set by the FAA rule; the 1973 ban stays until then and no signing had been announced by Dec. 15.",
+    "ja": "下院は14日、超音速航空近代化法案を音声投票で可決し大統領へ送付した。FAAに施行後2年以内の騒音基準策定を義務づける。「ソニックブームが地上に届かない」条件は最終条文にないとの分析もあり、1973年以来の禁止は規則制定まで存続する。15日時点で署名は未発表。"
+   },
+   "sources": [
+    "Reuters",
+    "Office of Sen. Budd",
+    "AeroCorner"
+   ]
+  },
+  {
+   "id": "chile-magellan-secret-session",
+   "region": "South America",
+   "place": "Chile",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Chile Congress to hold secret session on Magellan dispute; Milei names new ambassador to Chile",
+    "ja": "チリ議会、マゼラン海峡問題で秘密会合へ　ミレイ大統領は新駐チリ大使を指名",
+    "es": "El Congreso de Chile celebrará una sesión secreta por el diferendo del estrecho de Magallanes"
+   },
+   "summary": {
+    "en": "Chile's Chamber foreign-affairs committee heard Foreign Minister Perez Mackenna Dec. 15 and agreed a future secret session with a reserved report, reaffirming that the Strait of Magellan is Chilean and demanding Argentina repeal decree 457/2021. Separately, President Milei chose businessman Jorge O'Reilly to replace recalled ambassador Jorge Faurie, still needing Argentine Senate agreement and Chilean consent.",
+    "ja": "チリ下院外交委員会は15日にペレス・マッケンナ外相を聴取し、秘密会合と非公開報告書で合意、「マゼラン海峡はチリのもの」と再確認してアルゼンチンに2021年政令457号の廃止を求めた。ミレイ大統領は召還されたファウリエ大使の後任に実業家オライリー氏を指名したが、両国の手続きは未了。"
+   },
+   "sources": [
+    "Camara de Diputadas y Diputados de Chile",
+    "La Nacion"
+   ]
+  },
+  {
+   "id": "iraq-kataib-hezbollah-disband-order",
+   "region": "Middle East",
+   "place": "Iraq",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iraq PM orders Kataib Hezbollah Brigades 45, 46 and 47 disbanded within 72 hours",
+    "ja": "イラク首相、カタイブ・ヒズボラ第45・46・47旅団に72時間以内の解散命令"
+   },
+   "summary": {
+    "en": "Iraq's prime minister ordered the Kataib Hezbollah Brigades 45, 46 and 47 disbanded and their personnel moved to camps within 72 hours, reported Dec. 15. The order targets one of the most powerful Iran-aligned armed groups in Iraq; compliance had not been confirmed in the reports.",
+    "ja": "イラク首相は、カタイブ・ヒズボラの第45・46・47旅団を解散し、要員を72時間以内にキャンプへ移すよう命じたと15日に報じられた。イラクで最も強いイラン系武装勢力の一つが対象で、履行は報じられた時点で未確認。"
+   },
+   "sources": [
+    "Reuters",
+    "Al Jazeera Arabic",
+    "Sky News Arabia"
+   ]
+  },
+  {
+   "id": "saudi-g20-presidency-2030",
+   "region": "Middle East",
+   "place": "Saudi Arabia",
+   "field": "Diplomacy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saudi Arabia to hold G20 presidency and host summit in 2030",
+    "ja": "サウジアラビア、2030年にG20議長国・首脳会議開催へ"
+   },
+   "summary": {
+    "en": "Saudi Arabia will hold the G20 presidency and host the leaders' summit in 2030, reported Dec. 15, adding another major international gathering to the kingdom's calendar for that year.",
+    "ja": "サウジアラビアが2030年にG20議長国を務め、首脳会議を主催すると15日に報じられた。同年には他にも大規模な国際行事が予定されている。"
+   },
+   "sources": [
+    "Reuters",
+    "Arab News",
+    "Anadolu"
+   ]
+  },
+  {
+   "id": "inspur-bytedance-servers-reuters",
+   "region": "Asia",
+   "place": "China",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Reuters: Inspur-linked firms supplied at least US$4bn of servers to ByteDance after 2023 US blacklist",
+    "ja": "ロイター：浪潮系企業、米ブラックリスト後もバイトダンスへ40億ドル超のサーバー供給"
+   },
+   "summary": {
+    "en": "A Reuters records analysis published Dec. 16 found Inspur-linked firms supplied at least US$4 billion of servers to ByteDance after the 2023 US blacklist, about 40% of US$11 billion in Southeast Asia imports since 2022. The finding rests on one outlet's analysis of records and had no confirmed response in the report.",
+    "ja": "ロイターが16日に公表した記録分析によると、浪潮（Inspur）系企業は2023年の米ブラックリスト掲載後もバイトダンスへ少なくとも40億ドルのサーバーを供給し、2022年以降の東南アジア向け輸入110億ドルの約40%を占めた。1社の記録分析に基づく報道で、確認された反論は報じられていない。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
   {
    "id": "fda-galleri-multicancer-approval",
    "region": "North America",
@@ -4026,17 +4242,18 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine: 7 bodies recovered, 8 dead including first-day hospital death; about 50 still trapped",
-    "ja": "インド・チナクリ炭鉱、遺体7体収容で死者8人に　約50人がなお閉じ込め"
+    "en": "Chinakuri mine death toll rises to 18, about 40 still trapped underground",
+    "ja": "インド炭鉱爆発、死者18人に　約40人がなお地下に"
    },
    "summary": {
-    "en": "District Magistrate Ponnambalam S. said early Dec. 16 that seven bodies had been recovered from Chinakuri No. 3 colliery, Asansol, and sent for identification. Reuters counts eight dead including one worker killed on Dec. 13, with at least 50 miners still trapped; Army personnel and Australian experts were set to join rescue hampered by toxic gas. Some outlets headline '7 dead' for bodies recovered — the 8 total includes the first-day death.",
-    "ja": "行政長官が16日未明、チナクリ第3炭鉱で遺体7体を収容したと発表。13日の死者1人を含めると死者は8人で、少なくとも50人がなお地下に閉じ込められている。陸軍と豪州専門家が救助に加わる予定。「死者7人」とする報道は収容遺体数である。"
+    "en": "The toll from the Dec. 13 explosion at the Chinakuri No.3 colliery in West Bengal rose from 8 to 18 on Dec. 16, with 8 bodies brought to the surface and 10 located inside, and about 40 workers still believed trapped amid carbon monoxide at more than 40 times permissible levels. The centre deployed 85 army personnel and Australian tunnelling expert Arnold Dix was due to join.",
+    "ja": "西ベンガル州チナクリ第3炭鉱で13日に起きた爆発の死者は16日に8人から18人へ増えた（地上搬出8体、坑内確認10体）。一酸化炭素が許容値の40倍超の中、約40人がなお閉じ込められているとみられ、軍85人が投入され、豪州のトンネル専門家も合流予定。"
    },
    "sources": [
-    "Reuters via ThePrint",
-    "The Week",
-    "Telegraph India"
+    "Channel News Asia / Reuters",
+    "Times of India",
+    "India TV",
+    "ANI"
    ]
   },
   {
