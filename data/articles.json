@@ -1,6 +1,50 @@
 {
  "briefs": [
   {
+   "id": "japan-noto-deaths-770-dec16",
+   "region": "Asia",
+   "place": "Ishikawa, Japan",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Recognised Noto earthquake deaths to reach 770, related deaths 542 (single source)",
+    "ja": "能登半島地震の死者770人になる見通し、関連死542人（単独報道）"
+   },
+   "sources": [
+    "Kyodo via 47NEWS"
+   ]
+  },
+  {
+   "id": "indonesia-heavy-rain-19-provinces-dec16",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "19 Indonesian provinces on heavy-rain alert through Dec. 17, BMKG warns of floods and landslides (single source)",
+    "ja": "インドネシア19州、17日まで大雨警戒　BMKGが洪水・土砂災害に注意（単独報道）"
+   },
+   "sources": [
+    "BMKG via Nasional.news"
+   ]
+  },
+  {
+   "id": "italy-salvini-ukraine-arms-dec16",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Salvini says League will ask Italy to stop sending weapons to Ukraine under current government",
+    "ja": "サルヴィーニ氏、同盟は現政権下でのウクライナ武器供与停止を求めると表明"
+   },
+   "sources": [
+    "Teleborsa",
+    "Adnkronos",
+    "EFE via La Nacion"
+   ]
+  },
+  {
    "id": "brazil-5x2-agreements-464-dec16",
    "region": "Americas",
    "place": "Brasilia, Brazil",
@@ -402,13 +446,15 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "France's 2027 budgets clear Assembly as four censures fail far short of 288; Senate rejection and evening 49.3s still unreported",
-    "ja": "仏2027年予算、下院で不信任4件が288票に遠く及ばず通過　上院否決と夜の49.3発動は未報道"
+    "en": "French Senate rejects 2027 social-security budget by 185 votes; Lecornu's final 49.3s still pending Dec. 16 evening (single source for tally)",
+    "ja": "仏上院、社会保障予算案を185票で否決　ルコルニュ首相の最終49.3発動は未確認（票数は単独報道）"
    },
    "sources": [
     "AFP via Capitol",
     "LegiFiscal",
-    "Orange/AFP"
+    "Orange/AFP",
+    "Le Journal des Francais",
+    "AFP"
    ]
   },
   {
@@ -700,21 +746,6 @@
    },
    "sources": [
     "Indonesia Health Ministry (kemkes.go.id)"
-   ]
-  },
-  {
-   "id": "spain-vox-buxade-immunity-eppo-dec16",
-   "region": "Europe",
-   "place": "Brussels / Spain",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "EU anti-fraud prosecutor asks European Parliament to lift immunity of Vox delegation chief Buxadé over assistant contracts",
-    "ja": "EU不正対策検察、補佐官契約巡りVox代表ブシャデ議員の免責解除を欧州議会に要請"
-   },
-   "sources": [
-    "EFE via Infobae",
-    "El País"
    ]
   },
   {
@@ -4015,9 +4046,114 @@
    ]
   }
  ],
- "edition": "2026-12-17 04:41 JST",
+ "edition": "2026-12-17 05:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "argentina-paso-session-quorum-dec16",
+   "region": "Americas",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Argentine lower house passes electoral reform suspending 2027 PASO primaries, 139-113",
+    "ja": "アルゼンチン下院、2027年PASO予備選の停止を含む選挙改革法を139対113で可決",
+    "es": "Diputados aprueba la reforma electoral y suspende las PASO de 2027 por 139 a 113"
+   },
+   "summary": {
+    "en": "The Chamber of Deputies approved the Senate-passed electoral reform by 139 votes to 113, with 1 abstention, on Dec. 16, clearing the 129-vote absolute majority required for electoral law. It suspends the open, simultaneous and mandatory PASO primaries only for the 2027 national elections, not permanently, and also incorporates Ficha Limpia candidate-eligibility rules, paper-ballot changes and removal of the mandatory first-round presidential debate, retaining it for a runoff.",
+    "ja": "下院は16日、上院通過済みの選挙改革案を139対113、棄権1で可決し、選挙法に必要な絶対多数129票を超えて成立させた。PASOは恒久廃止ではなく2027年国政選挙に限って停止され、Ficha Limpia（候補者資格）、紙投票の変更、決選投票以外での大統領討論会義務の撤廃も含まれる。"
+   },
+   "sources": [
+    "Clarin",
+    "Infobae",
+    "El Destape",
+    "Parlamentario"
+   ]
+  },
+  {
+   "id": "canada-senate-c39-58-21-dec16",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Canada Senate passes Carney's major-projects Bill C-39 unchanged, 58-21",
+    "ja": "カナダ上院、カーニー首相の大型事業法案C-39を58対21で無修正可決"
+   },
+   "summary": {
+    "en": "The Senate passed Bill C-39, the Building Canada Strong Act, without amendments by 58 votes to 21 with 4 abstentions on Dec. 16, so it does not return to the Commons and now awaits royal assent, expected before year-end. The omnibus bill fast-tracks federal approval of major projects and also rewrites federal strike and bargaining rules; Indigenous, labour and environmental groups opposed it.",
+    "ja": "上院は16日、「Building Canada Strong Act」C-39法案を58対21、棄権4で無修正可決した。下院への差し戻しはなく、国王裁可を待つ段階で年内成立が見込まれる。大型事業の連邦審査迅速化に加え、連邦職員のストライキ・団体交渉ルールの書き換えも含み、先住民・労働・環境団体が反対した。"
+   },
+   "sources": [
+    "Canadian Press via Global News",
+    "HR Reporter",
+    "Western Investor"
+   ]
+  },
+  {
+   "id": "brazil-chamber-ai-urgency-298-154-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Chamber votes 298-154 to fast-track AI framework bill",
+    "ja": "ブラジル下院、AI基本法案の緊急審議を298対154で承認",
+    "pt": "Camara aprova urgencia do marco da IA por 298 a 154"
+   },
+   "summary": {
+    "en": "The Chamber of Deputies approved urgent procedure for PL 2338/2023, the AI legal framework, by 298 votes to 154 with 2 abstentions on Dec. 16, allowing a direct plenary vote bypassing committees where it had sat since 2025. The rapporteur's final text had not yet been formally presented; a merit vote was hoped for Dec. 17, though some leaders prefer 2027. This is urgency only, not passage of the law.",
+    "ja": "下院は16日、AI基本法案PL 2338/2023の緊急手続きを298対154、棄権2で承認し、2025年から止まっていた委員会審議を飛ばして本会議で直接採決できるようにした。報告者の最終文案は未提示で、実質採決は17日が目標だが2027年送りを主張する声もある。今回は緊急承認のみで法案成立ではない。"
+   },
+   "sources": [
+    "CNN Brasil",
+    "Clube do Jornalismo"
+   ]
+  },
+  {
+   "id": "wang-yi-trade-truce-extension-dec16",
+   "region": "Asia",
+   "place": "Miami, United States",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Wang Yi hints US-China trade truce could be extended beyond January 2027",
+    "ja": "王毅外相、米中「貿易休戦」の延長示唆"
+   },
+   "summary": {
+    "en": "After the Dec. 15 US-China summit in Miami, Foreign Minister Wang Yi told Phoenix TV that extending the trade truce expiring in January 2027 would suit both sides and that China would extend if the United States did. He also said the leaders reached some new common understandings on Japan and Taiwan; China's foreign-ministry readout did not mention a truce extension.",
+    "ja": "15日の米中首脳会談後、王毅外相は2027年1月期限の「貿易休戦」について、延長は双方の利益に合致し、米国が延長すれば中国も延長すると述べた。日本や台湾でも新たな共通認識に達したとしたが、中国外務省発表に休戦延長への言及はなかった。"
+   },
+   "sources": [
+    "Kyodo via Fukui Shimbun",
+    "FNN"
+   ]
+  },
+  {
+   "id": "eppo-five-meps-immunity-dec16",
+   "region": "Europe",
+   "place": "Strasbourg, France",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU prosecutors ask to lift immunity of five German and Spanish MEPs in fraud probes",
+    "ja": "EU検察、独・スペイン欧州議員5人の不逮捕特権解除を要請"
+   },
+   "summary": {
+    "en": "The European Public Prosecutor's Office asked the European Parliament on Dec. 16 to lift immunity for AfD MEPs Arno Bausemer, Tomasz Froelich and Petr Bystron, Vox's Jorge Buxade Villalba and CSU's Angelika Niebler over alleged offences against EU financial interests; the cases are not all linked. A sixth MEP, AfD's Marc Jongen, faces a separate German request; the legal-affairs committee will hear all of them before any decision, and lifting immunity is not a finding of guilt.",
+    "ja": "欧州検察庁（EPPO）は16日、EU資金を巡る不正疑惑の捜査のため、AfDの欧州議員3人、Voxのブシャデ議員、CSUのニーブラー議員の計5人の不逮捕特権解除を欧州議会に要請した。ドイツ当局から別途、AfDのヨンゲン議員についても要請があり、法務委員会が本人聴聞のうえ判断する。特権解除は有罪認定ではない。"
+   },
+   "sources": [
+    "AFP via Arab News",
+    "Euronews"
+   ]
+  },
   {
    "id": "venezuela-perkins-rocha-225-released-dec16",
    "region": "Americas",
@@ -4174,18 +4310,20 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Tanker sinks after projectile strike off Djibouti; multiple casualties reported, 19 crew evacuated",
-    "ja": "ジブチ沖でタンカーが飛翔体被弾し沈没、複数の死傷者報道、乗員19人避難"
+    "en": "Four crew missing after tanker LILAC sinks off Djibouti; 19 of 23 rescued",
+    "ja": "ジブチ沖で沈没のタンカーLILAC、乗組員23人中19人救助・4人不明"
    },
    "summary": {
-    "en": "UKMTO Warning 250-26 said a tanker struck by an unknown projectile 33 nautical miles northeast of Djibouti at 13:37 UTC on Dec. 16 suffered major damage, multiple casualties, and sank. The EU naval mission's MSCIO said a yacht evacuated 19 crew, with injuries reported. The vessel, flag and attacker were not identified in the reports, and no exact death toll was given; Houthi involvement was not confirmed.",
-    "ja": "UKMTO警報250-26によると、16日13:37 UTCにジブチ北東33海里で正体不明の飛翔体を受けたタンカーが大きな損傷と複数の死傷者を出し沈没した。EU海軍作戦のMSCIOはヨットが乗員19人を避難させ負傷者が出たと伝えた。船名・船籍・攻撃者は報道で特定されておらず、正確な死者数は示されていない。フーシ派の関与は未確認。"
+    "en": "UKMTO Warning 250-26 said a tanker struck by an unknown projectile 33 nautical miles northeast of Djibouti at 13:37 UTC on Dec. 16 suffered major damage, multiple casualties, and sank. The EU naval mission's MSCIO said a yacht evacuated 19 crew, with injuries reported. The vessel, flag and attacker were not identified in the reports, and no exact death toll was given; Houthi involvement was not confirmed. The vessel was identified as the Dominica-flagged oil/chemical tanker LILAC, struck at 13:37 UTC 33 nautical miles north-east of Djibouti; of 23 crew, 19 were rescued by a sailing yacht and 4 remain missing, with Djibouti's Coast Guard coordinating the search. Houthi responsibility is a Vanguard Tech assessment only and is not confirmed.",
+    "ja": "UKMTO警報250-26によると、16日13:37 UTCにジブチ北東33海里で正体不明の飛翔体を受けたタンカーが大きな損傷と複数の死傷者を出し沈没した。EU海軍作戦のMSCIOはヨットが乗員19人を避難させ負傷者が出たと伝えた。船名・船籍・攻撃者は報道で特定されておらず、正確な死者数は示されていない。フーシ派の関与は未確認。 船はドミニカ船籍の石油・ケミカルタンカーLILACと特定され、13:37 UTCにジブチ北東33海里で被弾。乗組員23人中19人がヨットに救助され4人が不明で、ジブチ沿岸警備隊が捜索を調整している。フーシ派の関与はVanguard Techの評価のみで未確認。"
    },
    "sources": [
     "UKMTO via gCaptain",
     "Al Jazeera",
     "Gulf News",
-    "EU MSCIO"
+    "EU MSCIO",
+    "AFP via Gulf News",
+    "UKMTO"
    ]
   },
   {
@@ -4280,18 +4418,19 @@
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "Russian daytime strikes across five Kharkiv districts kill at least 3, injure at least 28, governor says",
-    "ja": "ハルキウ5地区へのロシア軍の昼間攻撃で少なくとも3人死亡、28人負傷と州知事"
+    "en": "Russian daytime strikes across Kharkiv kill at least 3, injure 32 including children, governor says",
+    "ja": "ハルキウへの日中攻撃で少なくとも3人死亡、子ども含む32人負傷・急性ストレス"
    },
    "summary": {
-    "en": "Governor Oleh Syniehubov said strikes from 08:00 on Dec. 16 hit five districts, killing three people and injuring at least 28 including a child, with later afternoon strikes injuring a 4-month-old boy in Saltivka. Figures conflict by cutoff: Ukrinform reported 3 dead and 23 injured at 14:25, later 25 injured, while Kyiv Independent said at least 28.",
-    "ja": "シニェフボフ州知事によると16日8時からの攻撃は5地区に及び、3人が死亡、子どもを含む少なくとも28人が負傷し、午後のサルティフカ地区攻撃では生後4か月の男児も負傷した。集計は時点により異なり、ウクルインフォルムは14時25分時点で死者3人・負傷者23人、後に負傷者25人、キーウ・インディペンデントは少なくとも28人と報じた。"
+    "en": "Governor Oleh Syniehubov said strikes from 08:00 on Dec. 16 hit five districts, killing three people and injuring at least 28 including a child, with later afternoon strikes injuring a 4-month-old boy in Saltivka. Figures conflict by cutoff: Ukrinform reported 3 dead and 23 injured at 14:25, later 25 injured, while Kyiv Independent said at least 28. By the evening of Dec. 16 the regional governor put the day's total at 3 dead and 32 injured or suffering acute stress reactions, including children, after a further strike at 17:39 in Kyivskyi district.",
+    "ja": "シニェフボフ州知事によると16日8時からの攻撃は5地区に及び、3人が死亡、子どもを含む少なくとも28人が負傷し、午後のサルティフカ地区攻撃では生後4か月の男児も負傷した。集計は時点により異なり、ウクルインフォルムは14時25分時点で死者3人・負傷者23人、後に負傷者25人、キーウ・インディペンデントは少なくとも28人と報じた。 16日夕方までに州知事は、その日の被害を死者3人、子どもを含む負傷・急性ストレス反応32人とした。17時39分にもキーウスキー地区が攻撃された。"
    },
    "sources": [
     "Ukrinform",
     "Kyiv Independent",
     "Kyiv Post",
-    "Gwara Media"
+    "Gwara Media",
+    "Suspilne Kharkiv"
    ]
   },
   {
@@ -4334,26 +4473,6 @@
     "Hindu BusinessLine",
     "Business Standard",
     "Moneycontrol"
-   ]
-  },
-  {
-   "id": "argentina-paso-session-quorum-dec16",
-   "region": "Americas",
-   "place": "Buenos Aires, Argentina",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Argentina deputies reach quorum of exactly 129 and open PASO-suspension debate; vote expected overnight",
-    "ja": "アルゼンチン下院、定足数129人ちょうどで開会しPASO停止法案の審議入り、採決は深夜以降の見通し"
-   },
-   "summary": {
-    "en": "Argentina's Chamber of Deputies obtained quorum with 129 legislators present at midday on Dec. 16 and began debating the electoral reform suspending the PASO primaries for the 2027 presidential election, which the Senate approved in late November by 43 votes to 29. Each article needs an absolute majority of 129 votes; the government counts more than 130 and possibly up to 140 supporters, and won agreement to vote chapter by chapter. The marathon session also covers the Ley Malvinas sovereignty bill and biofuels, with votes expected into the early hours of Dec. 17.",
-    "ja": "アルゼンチン下院は12月16日正午、議員129人の出席で定足数を満たし、2027年大統領選でのPASO予備選停止を含む選挙改革法案の審議を開始した。同法案は11月下旬に上院を43対29で通過している。各条項には絶対多数129票が必要で、与党側は130票超、最大140票を見込み、章ごとの採決方式も勝ち取った。長時間会期ではマルビナス主権法案とバイオ燃料法案も扱い、採決は17日未明にずれ込む見通し。"
-   },
-   "sources": [
-    "El Cronista",
-    "TN"
    ]
   },
   {
