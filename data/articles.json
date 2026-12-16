@@ -1,6 +1,52 @@
 {
  "briefs": [
   {
+   "id": "thailand-vat-shelved",
+   "region": "Asia",
+   "place": "Thailand",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand shelves VAT hike as revenue beats target by ฿46.5bn; FY2028 deficit forecast cut to 3.02% of GDP",
+    "ja": "タイ、付加価値税引き上げを棚上げ　歳入が目標を465億バーツ上回る"
+   },
+   "sources": [
+    "Thai government",
+    "Thai PBS",
+    "Edge Malaysia"
+   ]
+  },
+  {
+   "id": "cummins-out-adelaide",
+   "region": "Oceania",
+   "place": "Australia",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Australia captain Cummins out of Adelaide Test with shoulder injury; Smith to captain",
+    "ja": "豪主将カミンズ、肩の負傷でアデレード・テスト欠場　スミスが主将"
+   },
+   "sources": [
+    "1News",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "nigeria-inflation-nov",
+   "region": "Africa",
+   "place": "Nigeria",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria November inflation 13.92%, food inflation 17.94% year on year",
+    "ja": "ナイジェリア11月インフレ率13.92％、食品は前年比17.94％"
+   },
+   "sources": [
+    "Premium Times",
+    "Rio Times"
+   ]
+  },
+  {
    "id": "ecowas-anti-terror-force",
    "region": "Africa",
    "place": "West Africa",
@@ -1581,9 +1627,90 @@
    ]
   }
  ],
- "edition": "2026-12-16 08:41 JST",
+ "edition": "2026-12-16 09:11 JST",
  "edition_date": "2026-12-16",
  "stories": [
+  {
+   "id": "japan-trade-deficit-nov",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan posts ¥1.2166tn November trade deficit, seventh straight shortfall",
+    "ja": "日本の11月貿易赤字1兆2,166億円、7か月連続の赤字"
+   },
+   "summary": {
+    "en": "Japan recorded a ¥1.2166 trillion trade deficit in November, its seventh consecutive monthly shortfall, according to Finance Ministry figures reported on Dec. 16.",
+    "ja": "財務省の数値として12月16日に報じられたところによると、日本の11月の貿易収支は1兆2,166億円の赤字で、7か月連続の赤字となった。"
+   },
+   "sources": [
+    "Nihonkai Shimbun",
+    "Web To-o"
+   ]
+  },
+  {
+   "id": "korea-us-investment-talks",
+   "region": "Asia",
+   "place": "South Korea / United States",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korean industry minister in US over extra US$7.6bn investment request",
+    "ja": "韓国産業相が訪米、76億ドルの追加投資要請めぐり協議"
+   },
+   "summary": {
+    "en": "South Korea's industry minister is in the United States until Dec. 17 over a request for an additional US$7.6 billion investment linked to the Encina Texas gas plant, with a 15% tariff at stake against a possible rise to 25%, Korean media reported.",
+    "ja": "韓国メディアによると、産業通商資源相はテキサス州エンシナのガスプラントに関連する76億ドルの追加投資要請をめぐり、12月17日まで米国で協議している。関税15％の維持か25％への引き上げかが焦点とされる。"
+   },
+   "sources": [
+    "Money Today",
+    "Segye Ilbo"
+   ]
+  },
+  {
+   "id": "argentina-milei-ai",
+   "region": "Americas",
+   "place": "Argentina",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Milei says Argentina will not regulate AI preventively",
+    "ja": "ミレイ大統領、アルゼンチンはAIを予防的に規制しないと表明"
+   },
+   "summary": {
+    "en": "President Javier Milei told the G20 that Argentina will not regulate artificial intelligence preventively. Figures cited for a Patagonia data-centre project conflicted between reports, so no amount is stated here.",
+    "ja": "ハビエル・ミレイ大統領はG20で、アルゼンチンは人工知能を予防的に規制しないと述べた。パタゴニアのデータセンター計画の金額は報道間で食い違うため、ここでは金額を示さない。"
+   },
+   "sources": [
+    "La Nacion",
+    "Infobae/EFE"
+   ]
+  },
+  {
+   "id": "lebanon-bekaa-strikes-dec15",
+   "region": "Middle East",
+   "place": "Lebanon",
+   "field": "Conflict",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli strikes reported on Bekaa sites Israel says are Hezbollah stores",
+    "ja": "ベカー高原をイスラエルが空爆、ヒズボラの貯蔵施設と主張"
+   },
+   "summary": {
+    "en": "Israeli strikes were reported on Dec. 15 at Shamsatar and Shaara in Lebanon's Bekaa Valley. Israel says the targets were underground Hezbollah weapons stores; the nature of the targets and any casualties remain unverified.",
+    "ja": "12月15日、レバノンのベカー高原シャムサタルとシャーラへのイスラエルの空爆が報じられた。イスラエルはヒズボラの地下武器貯蔵施設が標的だと主張するが、標的の性質と死傷者は未確認である。"
+   },
+   "sources": [
+    "Levant Brief",
+    "Hamshahri",
+    "Youm7"
+   ]
+  },
   {
    "id": "india-eu-fta-signing-dec16",
    "region": "Asia",
@@ -4575,11 +4702,11 @@
    "tag": "CONFIRMED"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "field": "Trade",
    "headline": {
-    "en": "India and US confirm substantial conclusion of interim trade talks; tariff rates not announced",
-    "ja": "インドと米国、暫定貿易協定交渉の実質合意を確認　関税率は未発表",
+    "en": "India-US interim trade pact substantially concluded: 17% US tariff, 1,850+ items exempt",
+    "ja": "インド・米暫定貿易協定が実質合意　米関税17％、1,850品目超が免除",
     "hi": "भारत और अमेरिका ने अंतरिम व्यापार वार्ता के ठोस समापन की पुष्टि की; शुल्क दरें घोषित नहीं",
     "pt": "Índia e EUA confirmam conclusão substancial das negociações comerciais provisórias; tarifas não anunciadas"
    },
@@ -4587,15 +4714,15 @@
    "place": "India / United States",
    "region": "Asia",
    "sources": [
-    "The Hindu",
-    "Reuters",
-    "Moneycontrol"
+    "ThePrint/PTI",
+    "New Indian Express",
+    "Business Times Singapore"
    ],
    "summary": {
-    "en": "At the Doral G20, President Trump and Prime Minister Modi confirmed the substantial conclusion of negotiations for an interim bilateral trade agreement; ministers Goyal and Greer signed a 152-word joint statement and both sides now start internal processes, so the final agreement is not yet signed or in force. The stated aim is to raise bilateral trade from $240bn to $500bn by 2030, with India intending to buy $500bn of US energy, aircraft, GPUs and coking coal over 5 years subject to availability and commercial terms. Some outlets report a 17% US tariff on eligible Indian goods, but Reuters says tariff rates were not announced; the 17% figure is not confirmed.",
-    "ja": "ドラルのG20でトランプ大統領とモディ首相は、暫定二国間貿易協定の交渉が実質合意に達したことを確認した。ゴヤル商工相とグリア通商代表が152語の共同声明に署名し、双方が国内手続きに入るため、最終協定は未署名で未発効である。目標は二国間貿易を2,400億ドルから2030年までに5,000億ドルへ引き上げることで、インドは今後5年間で米国のエネルギー、航空機、GPU、原料炭を5,000億ドル分購入する意向だが、供給可能性と商業条件次第とされる。一部報道はインド製品への米国関税17%と伝えるが、ロイターは関税率は発表されていないとしており、17%は未確認である。"
+    "en": "India and the United States have substantially concluded an interim trade pact setting a 17% US tariff on Indian goods, below the 18% for Bangladesh and Indonesia and 20% for Vietnam and China. More than 1,850 items worth about US$16 billion are exempt, India intends US$500 billion of US purchases over five years, and the legal text and domestic process are expected to take two to three months.",
+    "ja": "インドと米国は暫定貿易協定に実質合意し、インド製品への米関税は17％となった。バングラデシュとインドネシアの18％、ベトナムと中国の20％より低い。約160億ドル規模の1,850品目超が免除され、インドは5年間で5,000億ドルの米国製品購入を意図する。法的文書と国内手続きには2〜3か月が見込まれる。"
    },
-   "tag": "OFFICIAL / ONGOING"
+   "tag": "OFFICIAL"
   },
   {
    "date": "2026-12-13",
