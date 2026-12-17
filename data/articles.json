@@ -621,22 +621,6 @@
    ]
   },
   {
-   "id": "china-protest-japan-taiwan-framework-dec17",
-   "region": "Asia",
-   "place": "China",
-   "field": "Diplomacy",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "China lodges stern protest with Japan over Taiwan economic framework pact signed Dec. 16",
-    "ja": "中国、日台経済枠組み協定に反発　日本に厳正な申し入れ"
-   },
-   "sources": [
-    "China Foreign Ministry",
-    "Jiji"
-   ]
-  },
-  {
    "id": "yemen-taiz-fighting-dec17",
    "region": "Middle East",
    "place": "Yemen",
@@ -5663,7 +5647,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 01:11 JST",
+ "edition": "2026-12-18 01:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -5687,6 +5671,48 @@
     "CNN",
     "USA Today",
     "AP"
+   ]
+  },
+  {
+   "id": "eu-summit-budget-ukraine-loan-january-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Shortened EU summit postpones 2028-34 budget and extra €45 billion Ukraine loan decisions to January",
+    "ja": "EU首脳会議、2028〜34年予算とウクライナ向け追加450億ユーロ融資の決定を1月に先送り",
+    "fr": "Sommet européen écourté : les décisions sur le budget 2028-2034 et le prêt de 45 milliards d'euros à l'Ukraine reportées à janvier"
+   },
+   "summary": {
+    "en": "EU leaders cut their final summit of 2026 to a single evening on Dec. 16-17 and postponed negotiations on the 2028-2034 long-term budget, put at about €1.6 trillion, until the second half of January, because Spain's caretaker government could not commit. A proposed additional €45 billion loan for Ukraine in 2027, on top of a €90 billion loan agreed a year earlier, also awaits January, while leaders said the remaining Ukraine and Moldova accession negotiating clusters were on track to open by year-end.",
+    "ja": "EU首脳は12月16〜17日、2026年最後の首脳会議を一晩に短縮し、約1.6兆ユーロ規模の2028〜34年長期予算の交渉を1月後半に先送りした。スペインの暫定政府が確約できないことが理由とされる。1年前に合意した900億ユーロの融資に上乗せするウクライナ向け2027年の追加450億ユーロ融資も1月まで持ち越しとなった一方、ウクライナとモルドバの加盟交渉の残り分野は年内に開ける見通しだとした。"
+   },
+   "sources": [
+    "Xinhua",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "france-le-pen-qpc-refused-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France's top court refuses Le Pen constitutional questions; cassation appeal set for March 4",
+    "ja": "仏破毀院、ルペン氏の憲法質問送付を拒否　上告審は2027年3月4日",
+    "fr": "La Cour de cassation refuse de transmettre les QPC de Marine Le Pen ; pourvoi examiné le 4 mars"
+   },
+   "summary": {
+    "en": "France's Cour de cassation has refused to transmit Marine Le Pen's priority constitutional questions (QPC) in the European parliamentary assistants case to the Constitutional Council, closing a route that could have delayed the proceedings, Le Figaro and BFMTV reported on Dec. 17. Her cassation appeal will be heard on March 4, 2027, with a ruling expected before the presidential election, keeping the provisional enforcement of her ineligibility sentence in focus.",
+    "ja": "フランス破毀院は、欧州議会議員秘書費事件でマリーヌ・ルペン氏が申し立てた優先的憲法質問（QPC）を憲法評議会へ送付することを拒否した。手続きを遅らせる手段が閉ざされた形で、ル・フィガロとBFMTVが12月17日に報じた。上告審は2027年3月4日に審理され、大統領選前の判決が見込まれており、被選挙権停止刑の仮執行が焦点となる。"
+   },
+   "sources": [
+    "Le Figaro",
+    "BFMTV"
    ]
   },
   {
