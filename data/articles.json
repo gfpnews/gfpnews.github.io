@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "spain-handover-meeting-moncloa-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain caretaker government, PP and Vox hold first in-person power-handover meeting at Moncloa",
+    "ja": "スペイン暫定政府とPP・Vox、モンクロアで初の対面政権移行会合",
+    "es": "El Gobierno en funciones, el PP y Vox celebran en Moncloa la primera reunión presencial de traspaso de poderes"
+   },
+   "sources": [
+    "EFE via Infobae"
+   ]
+  },
+  {
    "id": "colombia-cne-budget-autonomy-extras-dec17",
    "region": "South America",
    "place": "Bogota, Colombia",
@@ -1118,10 +1134,10 @@
    "region": "Asia",
    "place": "South Korea",
    "date": "2026-12-17",
-   "tag": "REPORTED",
+   "tag": "ONGOING",
    "headline": {
-    "en": "South Korea Constitutional Court holds first full-bench deliberation on Chief Justice Cho Hee-dae impeachment, all nine justices meeting from 10 a.m.",
-    "ja": "韓国憲法裁、曺喜大最高裁長官弾劾で初の全員評議　裁判官9人全員が午前10時から協議"
+    "en": "South Korea Constitutional Court defers Chief Justice Cho Hee-dae impeachment discussion after 8h23m deliberation; preparatory hearing Dec. 29",
+    "ja": "韓国憲法裁、8時間23分の評議でも大法院長弾劾の議論先送り　準備手続きは29日"
    },
    "sources": [
     "Korea Herald",
@@ -5786,9 +5802,95 @@
    ]
   }
  ],
- "edition": "2026-12-18 03:11 JST",
+ "edition": "2026-12-18 03:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "france-child-sex-crimes-imprescriptible-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France makes child sex crimes imprescriptible in final parliamentary vote",
+    "ja": "フランス、未成年者への性犯罪を時効なしに　議会で最終可決",
+    "fr": "La France rend imprescriptibles les crimes sexuels sur mineurs, vote définitif du Parlement"
+   },
+   "summary": {
+    "en": "Parliament definitively adopted the child-protection law on Dec. 17, removing any time limit for prosecuting rape, aggravated rape and incestuous rape of minors, previously 30 years after the victim reached majority (complaint by age 48). The law also allows life imprisonment for serial rapes where the victims include children under 15. The National Assembly had approved the compromise text 321-5 on Dec. 9.",
+    "ja": "フランス議会は12月17日、児童保護法を最終可決し、未成年者への強姦・加重強姦・近親強姦の訴追時効を撤廃した。従来は被害者が成人してから30年（48歳まで）だった。15歳未満を含む連続強姦には終身刑も可能となる。国民議会は12月9日に妥協案を321対5で可決していた。"
+   },
+   "sources": [
+    "Le Nouvel Obs",
+    "AFP via Boursorama",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "iraq-seizes-181-drones-baghdad-dec17",
+   "region": "Middle East",
+   "place": "Baghdad outskirts, Iraq",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iraq seizes 181 drones and missiles in three warehouses near Baghdad",
+    "ja": "イラク、バグダッド近郊3倉庫でドローン181機とミサイルを押収",
+    "ar": "العراق يضبط 181 مسيّرة وصواريخ في ثلاثة مستودعات قرب بغداد"
+   },
+   "summary": {
+    "en": "Iraq's counter-terrorism service said on Dec. 17 it had seized 181 drones of various types plus surface-to-surface missiles, warheads, explosives, launchers and engines in three large warehouses around Baghdad, amid a campaign to restrict weapons to state control. The statement did not name the owners. A separate operation seized six drones in Muthanna province, taking the two-day total to 187, Al Jazeera Arabic reported.",
+    "ja": "イラク対テロ部隊は12月17日、武器を国家管理に限定する作戦の一環として、バグダッド近郊の大型倉庫3か所で各種ドローン181機、地対地ミサイル、弾頭、爆発物、発射装置、エンジンを押収したと発表した。所有者は公表されていない。ムサンナー県でも別に6機が押収され、2日間の合計は187機となったとアルジャジーラ・アラビア語が報じた。"
+   },
+   "sources": [
+    "Reuters",
+    "Asharq",
+    "Jerusalem Post"
+   ]
+  },
+  {
+   "id": "france-social-media-under15-bill-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France presents new bill banning risky social media for under-15s",
+    "ja": "フランス、15歳未満の危険なSNS利用を禁じる法案を再提出",
+    "fr": "La France présente un nouveau projet d'interdiction des réseaux sociaux à risque pour les moins de 15 ans"
+   },
+   "summary": {
+    "en": "The French government presented a revised bill in cabinet on Dec. 17 to bar under-15s from social networks whose features pose proven health or safety risks, with exemptions for educational services and a parental derogation for ages 13 to 15. Age checks would start on April 1, 2027 for new accounts and Aug. 1, 2027 for all accounts; National Assembly debate is set for the week of Jan. 18, 2027.",
+    "ja": "フランス政府は12月17日の閣議で改訂法案を提示した。健康・安全上のリスクが認められる機能を持つSNSを15歳未満に禁止し、教育系サービスは除外、13〜15歳は保護者の許可による例外を認める。年齢確認は2027年4月1日に新規アカウント、同年8月1日に全アカウントで開始し、国民議会の審議は2027年1月18日の週に予定される。"
+   },
+   "sources": [
+    "info.gouv.fr",
+    "Anadolu Agency"
+   ]
+  },
+  {
+   "id": "vietnam-indonesia-trade-1825bn-dec17",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam-Indonesia trade passes $18 billion target ahead of schedule, reaching $18.25 billion",
+    "ja": "ベトナム・インドネシア貿易、182.5億ドルで180億ドル目標を前倒し達成",
+    "vi": "Thương mại Việt Nam-Indonesia vượt mục tiêu 18 tỷ USD trước thời hạn, đạt 18,25 tỷ USD"
+   },
+   "summary": {
+    "en": "Two-way Vietnam-Indonesia trade reached $18.25 billion in the first 11 months of 2026, surpassing the $18 billion target set for 2028, Vietnam's National Assembly president said on Dec. 17. Indonesian businesses invested $1.74 billion in Vietnam in 2026, according to the same official account.",
+    "ja": "ベトナムとインドネシアの貿易額は2026年1〜11月に182億5,000万ドルとなり、2028年の180億ドル目標を前倒しで上回ったと、ベトナム国会主席が12月17日に述べた。インドネシア企業の2026年のベトナムへの投資は17億4,000万ドルだった。"
+   },
+   "sources": [
+    "VietnamPlus/VNA",
+    "Vietnam.vn"
+   ]
+  },
   {
    "id": "ecuador-coip-reform-86-62-dec17",
    "region": "South America",
@@ -5839,7 +5941,7 @@
    "place": "Washington, United States",
    "field": "Politics",
    "date": "2026-12-17",
-   "tag": "CONFIRMED",
+   "tag": "ONGOING",
    "headline": {
     "en": "US House overrides Trump's Epstein-files veto 415-5, sending bill to Senate",
     "ja": "米下院、エプスタイン文書法案へのトランプ氏の拒否権を415対5で覆す　上院へ",
@@ -5847,8 +5949,8 @@
     "pt": "Câmara dos EUA derruba veto de Trump à lei dos arquivos Epstein por 415 a 5; texto vai ao Senado"
    },
    "summary": {
-    "en": "The House voted 415-5 on Dec. 17 to override President Donald Trump's veto of the Epstein Files Transparency Act II, far above the two-thirds required, with five Republicans voting no. The bill, which passed the House 419-4 and the Senate unanimously earlier in December, now goes to the Senate, where Majority Leader John Thune said it would be taken up 'as soon as we can', with no time set. Trump vetoed it minutes before a midnight deadline on Dec. 16 and said on Dec. 17 he would veto it again, though the Constitution provides no second veto once Congress overrides. Attorney General Todd Blanche said on Dec. 17 the Justice Department may legally challenge parts of the bill if Congress completes the override, Reuters reported.",
-    "ja": "米下院は12月17日、エプスタイン文書透明化法IIに対するトランプ大統領の拒否権を415対5で覆した。必要な3分の2を大きく上回り、反対は共和党5人のみ。法案は12月初めに下院419対4、上院全会一致で可決されており、次は上院の採決に移る。共和党のスーン院内総務は「できるだけ早く」取り上げると述べたが時期は未定。トランプ氏は16日深夜、期限直前に拒否権を行使し、17日には再び拒否すると述べたが、議会が覆せば憲法上2度目の拒否権はない。 ブランシュ司法長官は17日、議会が拒否権覆しを完了すれば司法省が法案の一部を法的に争う可能性があると述べたとロイターが報じた。"
+    "en": "The House voted 415-5 on Dec. 17 to override President Donald Trump's veto of the Epstein Files Transparency Act II, far above the two-thirds required, with five Republicans voting no. The bill, which passed the House 419-4 and the Senate unanimously earlier in December, now goes to the Senate, where Majority Leader John Thune said it would be taken up 'as soon as we can', with no time set. Trump vetoed it minutes before a midnight deadline on Dec. 16 and said on Dec. 17 he would veto it again, though the Constitution provides no second veto once Congress overrides. Attorney General Todd Blanche said on Dec. 17 the Justice Department may legally challenge parts of the bill if Congress completes the override, Reuters reported. The Senate began its override vote on the afternoon of Dec. 17; no tally had been reported by early Dec. 18 JST, and two-thirds (67 of 100 senators) is required to complete the override.",
+    "ja": "米下院は12月17日、エプスタイン文書透明化法IIに対するトランプ大統領の拒否権を415対5で覆した。必要な3分の2を大きく上回り、反対は共和党5人のみ。法案は12月初めに下院419対4、上院全会一致で可決されており、次は上院の採決に移る。共和党のスーン院内総務は「できるだけ早く」取り上げると述べたが時期は未定。トランプ氏は16日深夜、期限直前に拒否権を行使し、17日には再び拒否すると述べたが、議会が覆せば憲法上2度目の拒否権はない。 ブランシュ司法長官は17日、議会が拒否権覆しを完了すれば司法省が法案の一部を法的に争う可能性があると述べたとロイターが報じた。 上院は17日午後に拒否権覆しの投票を開始したが、18日未明（日本時間）時点で票数は報じられていない。成立には3分の2（100議席中67票）が必要。"
    },
    "sources": [
     "CNN",
@@ -6196,13 +6298,15 @@
     "es": "Maduro pide a una jueza de Nueva York desestimar los cargos por narcotráfico y tortura alegando inmunidad soberana"
    },
    "summary": {
-    "en": "Ousted Venezuelan President Nicolás Maduro and his wife Cilia Flores were due in Manhattan federal court at 11 a.m. ET Dec. 17 to argue sovereign immunity bars drug-trafficking and torture charges. Judge Analisa Torres, who took over after Judge Alvin Hellerstein died Oct. 28 at 92, has not ruled; trial is pencilled in for June 2027 and a conviction could mean life in prison.",
-    "ja": "失脚したベネズエラのマドゥロ前大統領と妻シリア・フローレス氏は12月17日11時（米東部）、マンハッタン連邦地裁で主権免除による麻薬密輸・拷問罪の棄却を求める審理に臨む予定。10月28日に92歳で死去したヘラースタイン判事の後任トーレス判事は未判断で、公判は2027年6月の見通し、有罪なら終身刑もあり得る。"
+    "en": "Ousted Venezuelan President Nicolás Maduro and his wife Cilia Flores were due in Manhattan federal court at 11 a.m. ET Dec. 17 to argue sovereign immunity bars drug-trafficking and torture charges. Judge Analisa Torres, who took over after Judge Alvin Hellerstein died Oct. 28 at 92, has not ruled; trial is pencilled in for June 2027 and a conviction could mean life in prison. At the Dec. 17 hearing Judge Torres questioned the defence on Venezuela's current government not asserting immunity for Maduro, while prosecutors argued the US executive has determined neither defendant is entitled to it; she issued no ruling. Trial is set for June 14, 2027, and either side may appeal an adverse immunity decision, which would likely delay it, AP and Reuters reported.",
+    "ja": "失脚したベネズエラのマドゥロ前大統領と妻シリア・フローレス氏は12月17日11時（米東部）、マンハッタン連邦地裁で主権免除による麻薬密輸・拷問罪の棄却を求める審理に臨む予定。10月28日に92歳で死去したヘラースタイン判事の後任トーレス判事は未判断で、公判は2027年6月の見通し、有罪なら終身刑もあり得る。 17日の審理でトーレス判事は、ベネズエラ現政権がマドゥロ氏の免除を主張していない点を弁護側に問い、検察は米行政府が両被告とも免除なしと判断していると主張したが、判断は示されなかった。公判は2027年6月14日開始予定で、免除をめぐる不利な決定には控訴も可能であり、その場合は公判が遅れる見通しだとAPとロイターが報じた。"
    },
    "sources": [
     "Reuters via Straits Times",
     "Al Jazeera",
-    "AFP via Malay Mail"
+    "AFP via Malay Mail",
+    "AP",
+    "Reuters"
    ]
   },
   {
@@ -7519,13 +7623,13 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine toll 33, manager arrested as third accused; 29 still feared trapped in West Bengal",
-    "ja": "西ベンガル・チナクリ炭鉱、死者33人　鉱山責任者を3人目の容疑者として逮捕、29人が依然閉じ込められた恐れ",
+    "en": "Chinakuri mine toll rises to 36 late Dec. 17, about 26 still missing in West Bengal",
+    "ja": "チナクリ炭鉱、死者36人に（17日夜）　約26人が依然行方不明",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44.",
-    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。"
+    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33.",
+    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。"
    },
    "sources": [
     "PTI via The Week",
@@ -7762,20 +7866,21 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "More than 30,000 flee gang violence around Port-au-Prince in two weeks, UN says; 297 killed in Carrefour operation",
+    "en": "UN raises Haiti capital displaced to over 30,400 since Nov. 30; 297 killed in Carrefour",
     "ja": "ハイチ首都近郊、2週間で3万人超が避難＝国連　カルフールの作戦で297人死亡",
     "es": "ONU: 297 muertos y 150 heridos en una operación de nueve días contra pandillas cerca de Puerto Príncipe",
     "fr": "ONU : 297 morts et 150 blessés lors d'une opération de neuf jours contre les gangs près de Port-au-Prince"
    },
    "summary": {
-    "en": "The UN said on Dec. 16 that more than 30,000 people have been displaced in Port-au-Prince and neighbouring Carrefour since Nov. 30, nearly double the roughly 17,000 counted on Dec. 13. An anti-gang operation in Carrefour by Haitian security forces, supported by Salvadoran troops and a private security firm, left at least 297 dead and 150 wounded between Dec. 2 and 10, and about 90% of schools there remained closed on Dec. 14, leaving more than 127,000 children out of class. Figures are preliminary UN counts.",
+    "en": "The UN said on Dec. 16 that more than 30,000 people have been displaced in Port-au-Prince and neighbouring Carrefour since Nov. 30, nearly double the roughly 17,000 counted on Dec. 13. An anti-gang operation in Carrefour by Haitian security forces, supported by Salvadoran troops and a private security firm, left at least 297 dead and 150 wounded between Dec. 2 and 10, and about 90% of schools there remained closed on Dec. 14, leaving more than 127,000 children out of class. Figures are preliminary UN counts. OCHA updated the figure on Dec. 17 to more than 30,400 displaced since Nov. 30, with 3,000-4,000 people in Carrefour still without assistance awaiting sea evacuation; IOM put total internal displacement at 1,494,456 in November.",
     "ja": "国連は12月16日、11月30日以降にハイチの首都ポルトープランスと隣接するカルフールで避難した人が3万人を超え、12月13日時点の約1万7000人からほぼ倍増したと発表した。カルフールではエルサルバドル軍と民間警備会社の支援を受けた治安部隊の対ギャング作戦で12月2〜10日に少なくとも297人が死亡、150人が負傷し、14日時点で同地の学校の約9割が閉鎖され、12万7000人超の子どもが授業を受けられていない。いずれも国連の暫定集計である。"
    },
    "sources": [
     "UN News",
     "Infobae / EFE",
     "El Nuevo Dia",
-    "Hoy (Dominican Republic)"
+    "Hoy (Dominican Republic)",
+    "OCHA"
    ]
   },
   {
