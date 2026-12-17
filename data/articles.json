@@ -1,6 +1,54 @@
 {
  "briefs": [
   {
+   "id": "turkiye-erdogan-f35-kaan-dec16",
+   "region": "Middle East",
+   "place": "Ankara, Turkiye",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Erdogan says F-35 purchase will not disrupt Turkiye's KAAN fighter programme (single-source wording)",
+    "ja": "エルドアン氏、F-35購入は国産戦闘機KAAN計画を妨げないと発言（発言は単一出典）"
+   },
+   "sources": [
+    "Turkiye Gazetesi",
+    "Haberturk"
+   ]
+  },
+  {
+   "id": "vietnam-farm-exports-wb-loan-dec16",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vietnam farm exports seen at record $75bn in 2026; World Bank lends $511m for climate infrastructure (single source)",
+    "ja": "ベトナム農林水産輸出、2026年に過去最高750億ドル見通し　世銀が気候インフラに5億1,100万ドル融資（単一出典）"
+   },
+   "sources": [
+    "Bao Dau Thau"
+   ]
+  },
+  {
+   "id": "taiwan-cbc-decision-preview-dec17",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Taiwan central bank faces split call on ending 10-quarter rate hold at 2% (18 of 29 economists expect 12.5bp hike to 2.125%)",
+    "ja": "台湾中銀、10四半期続く2%据え置き終了か判断割れる（29人中18人が0.125ポイント利上げ予想）"
+   },
+   "sources": [
+    "ETtoday Finance (Bloomberg survey)",
+    "UDN",
+    "Reuters"
+   ]
+  },
+  {
    "id": "boe-ecb-rate-preview-dec17",
    "region": "Europe",
    "place": "London, UK / Frankfurt, Germany",
@@ -117,8 +165,8 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Colombia Liga final second leg: Bucaramanga down to 10 men, still 0-0 and 2-0 up on aggregate vs Santa Fe at 42 minutes",
-    "ja": "コロンビアリーグ決勝第2戦、ブカラマンガは退場者を出しながら42分時点で0-0、合計2-0でリード"
+    "en": "Colombia Liga final second leg: Bucaramanga lead Santa Fe 3-1 on aggregate at 54 minutes, playing with 10 men",
+    "ja": "コロンビアリーグ決勝第2戦、ブカラマンガが54分時点で合計3-1リード、10人で戦う"
    },
    "sources": [
     "Sportradar live",
@@ -4445,9 +4493,93 @@
    ]
   }
  ],
- "edition": "2026-12-17 10:11 JST",
+ "edition": "2026-12-17 10:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "brazil-budget-committee-slips-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil budget committee vote slips to Thursday as Congress faces Dec. 17 budget session",
+    "ja": "ブラジル予算委の採決が木曜にずれ込み、17日の予算審議が逼迫"
+   },
+   "summary": {
+    "en": "UOL reported the joint budget committee (CMO) vote on Brazil's 2027 budget moved to Thursday Dec. 17 after Tuesday and Wednesday meetings were cancelled. Congress is scheduled to meet jointly Dec. 17 from 12:00 Brasilia time to vote the budget guidelines law (LDO), which sets a primary surplus target of R$73.22 billion, 0.5% of GDP, and the annual budget (LOA), whose floor vote depends on prior CMO approval of rapporteur Eduardo Braga's report, now compressed into the same day.",
+    "ja": "UOLによると、ブラジルの2027年予算を審議する合同予算委員会（CMO）の採決は火曜・水曜の会合中止を受け、12月17日木曜にずれ込んだ。議会は17日12時（ブラジリア時間）から合同会議で、基礎的財政収支黒字目標732億2,000万レアル（GDP比0.5%）を定める予算指針法（LDO）と年次予算（LOA）を採決予定だが、LOAの本会議採決には事前のCMOでの報告者エドゥアルド・ブラガ氏の報告書承認が必要で、同日に詰め込まれる形となった。"
+   },
+   "sources": [
+    "UOL Economia",
+    "Agencia Camara"
+   ]
+  },
+  {
+   "id": "us-trump-fed-cut-claim-dec15",
+   "region": "North America",
+   "place": "Doral, Florida, USA",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Trump urges Fed to cut rates by 'three, four points', claims $650bn saving per point",
+    "ja": "トランプ氏、FRBに3～4ポイント利下げ要求　1ポイントで6,500億ドル節約と主張"
+   },
+   "summary": {
+    "en": "At a Dec. 15 press conference at Trump National Doral, reported Dec. 16, President Trump said the Federal Reserve should lower rates by three to four percentage points and claimed each point saves $650 billion, without explaining the calculation or period. The Fed had voted 12-0 on Dec. 9 to raise its benchmark to 4.00-4.25%; federal debt stood at $40.81 trillion on Dec. 11, and New York Fed President John Williams signalled further tightening was likely next year.",
+    "ja": "12月15日にトランプ・ナショナル・ドラールで開かれ16日に報じられた会見で、トランプ大統領はFRBが金利を3～4ポイント下げるべきだと述べ、1ポイントで6,500億ドル節約できると主張したが、計算方法や期間は示さなかった。FRBは12月9日に12対0で政策金利を4.00～4.25%へ引き上げており、連邦債務は12月11日時点で40兆8,100億ドル。ニューヨーク連銀のウィリアムズ総裁は来年の追加引き締めの可能性を示唆した。"
+   },
+   "sources": [
+    "Nation Press",
+    "Prokerala",
+    "Herald Business"
+   ]
+  },
+  {
+   "id": "drcongo-ruzizi-clashes-uvira-dec16",
+   "region": "Africa",
+   "place": "Ruzizi plain, South Kivu, DR Congo",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Fighting returns to Ruzizi plain as Western contact group demands FRN halt advance on Uvira",
+    "ja": "ルジジ平原で戦闘再燃、西側連絡グループがFRNにウビラ進攻停止を要求"
+   },
+   "summary": {
+    "en": "Local reporting said Congolese forces and Wazalendo clashed with FRN fighters from about 05:00 on Dec. 16 at Mutarule and other points on National Road 5 linking Bukavu to Uvira, and repelled an FRN offensive on the Nyakabere-Luvungi axis by midday. A France-chaired international contact group demanded the FRN immediately stop its offensive toward Uvira, said it had taken Luvungi about 65 km north of Uvira while Sange remained government-held, demanded unconditional withdrawal of Rwandan forces, and cited more than 1,725 displaced people, mostly children, fleeing to Burundi since late November. Local casualty figures remain unverified.",
+    "ja": "地元報道によると12月16日午前5時ごろ、ブカブとウビラを結ぶ国道5号沿いのムタルレなどでコンゴ軍・ワザレンドとFRNが衝突し、正午までにニャカベレ―ルブンギ軸のFRN攻勢を退けた。フランス主導の国際連絡グループはFRNにウビラへの攻勢即時停止を要求し、ウビラの北約65kmのルブンギを制圧した一方サングェは政府側が保持していると指摘、ルワンダ軍の無条件撤退を求め、11月下旬以降ブルンジへ逃れた避難民が子ども中心に1,725人超と伝えた。地元の死傷者数は未確認。"
+   },
+   "sources": [
+    "Express Medias",
+    "Enquete.cd",
+    "Zone Armee (Defense Post)",
+    "Inside Africa"
+   ]
+  },
+  {
+   "id": "gaza-hamas-son-killed-nuseirat-dec16",
+   "region": "Middle East",
+   "place": "Nuseirat, Gaza",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Son of Hamas political bureau member killed in Israeli strike in central Gaza, Palestinian sources say",
+    "ja": "ハマス政治局員の息子、ガザ中部のイスラエル空爆で死亡とパレスチナ筋"
+   },
+   "summary": {
+    "en": "Palestinian sources reported Abdul Rahman Kamal Abu Aoun, 33, son of Hamas political bureau member Kamal Abu Aoun, was killed when Israeli aircraft struck a residential apartment near Al-Ahli Club south of Nuseirat camp on Dec. 16. Anadolu, citing Al-Awda Hospital, reported 1 Palestinian killed and 2 injured in central and northern Gaza, while QNA reported 1 killed and 3 injured in the Nuseirat strike and a girl seriously wounded by gunfire in Jabalia; no Israeli military comment was found. Anadolu cited Gaza Health Ministry totals of 1,786 killed and 6,471 injured in ceasefire violations since Oct. 10, 2025.",
+    "ja": "パレスチナ筋によると、ハマス政治局員カマル・アブ・アウン氏の息子アブドルラフマン氏（33）が12月16日、ヌセイラート難民キャンプ南部のアルアハリ・クラブ近くで住宅がイスラエル軍機に攻撃され死亡した。Anadoluはアルアウダ病院を引用しガザ中部・北部で1人死亡2人負傷、QNAはヌセイラートで1人死亡3人負傷とジャバリアで少女が重傷と報じた。イスラエル軍のコメントは確認できていない。Anadoluはガザ保健当局の集計として、2025年10月10日以降の停戦違反で死者1,786人、負傷者6,471人と伝えた。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "QNA",
+    "Dooz (Shehab)"
+   ]
+  },
   {
    "id": "jt-altria-imperial-2854bn-dec17",
    "region": "Asia",
@@ -4755,15 +4887,17 @@
     "ja": "EU、450億ユーロ対ウクライナ融資と2028〜34年予算を1月21日の臨時首脳会議で決定へ　ロシアにまずエネルギー停戦要求"
    },
    "summary": {
-    "en": "EU leaders meeting in Brussels on Dec. 16 adopted 25-point Ukraine conclusions and set an extraordinary summit for Jan. 21 to decide a further 45 billion euro loan for 2027 and the 2028-34 budget, postponed at Spain's request pending its new government. Commission President Ursula von der Leyen said: \"we have proposed another 45 billion euro loan for 2027. We will discuss this in January.\" Existing 90 billion euro loan disbursements continue, while the Commission puts Ukraine's extra 2027 financing gap at about 70 billion euros. The conclusions demand a Russian energy ceasefire and safe Black Sea civilian shipping as first steps, then a full unconditional ceasefire, and opening remaining Ukraine and Moldova accession clusters by end-2026.",
-    "ja": "EU首脳は12月16日ブリュッセルでウクライナに関する25項目の結論文書を採択し、2027年向け追加450億ユーロ融資と2028〜34年予算を決める臨時首脳会議を1月21日に開くことを決めた。スペインの政権移行を理由に延期された。フォン・デア・ライエン欧州委員長は「2027年向けにさらに450億ユーロの融資を提案した。1月に協議する」と述べた。既存900億ユーロ融資の実行は続き、欧州委はウクライナの2027年の追加資金不足を約700億ユーロと見積もる。結論文書は第一歩としてロシアのエネルギー停戦と黒海の民間船舶の安全確保、その後の無条件全面停戦、年内のウクライナ・モルドバ加盟交渉残りクラスター開始を求めた。"
+    "en": "EU leaders meeting in Brussels on Dec. 16 adopted 25-point Ukraine conclusions and set an extraordinary summit for Jan. 21 to decide a further 45 billion euro loan for 2027 and the 2028-34 budget, postponed at Spain's request pending its new government. Commission President Ursula von der Leyen said: \"we have proposed another 45 billion euro loan for 2027. We will discuss this in January.\" Existing 90 billion euro loan disbursements continue, while the Commission puts Ukraine's extra 2027 financing gap at about 70 billion euros. The conclusions demand a Russian energy ceasefire and safe Black Sea civilian shipping as first steps, then a full unconditional ceasefire, and opening remaining Ukraine and Moldova accession clusters by end-2026. Leaders also backed opening Ukraine's and Moldova's remaining two accession negotiating clusters (green agenda; resources, agriculture and cohesion) by year-end, despite Hungary and Slovakia blocking at a technical meeting a day earlier, Xinhua and AFP reported Dec. 17. The 45 billion euro loan was not approved and was postponed to Jan. 21; von der Leyen called the four-week delay manageable.",
+    "ja": "EU首脳は12月16日ブリュッセルでウクライナに関する25項目の結論文書を採択し、2027年向け追加450億ユーロ融資と2028〜34年予算を決める臨時首脳会議を1月21日に開くことを決めた。スペインの政権移行を理由に延期された。フォン・デア・ライエン欧州委員長は「2027年向けにさらに450億ユーロの融資を提案した。1月に協議する」と述べた。既存900億ユーロ融資の実行は続き、欧州委はウクライナの2027年の追加資金不足を約700億ユーロと見積もる。結論文書は第一歩としてロシアのエネルギー停戦と黒海の民間船舶の安全確保、その後の無条件全面停戦、年内のウクライナ・モルドバ加盟交渉残りクラスター開始を求めた。 首脳らは、ハンガリーとスロバキアが前日の技術会合で阻止したにもかかわらず、ウクライナとモルドバの残り2つの加盟交渉クラスター（グリーン課題、資源・農業・結束）を年内に開くことも支持したと新華社とAFPが17日に報じた。450億ユーロ融資は承認されず1月21日に先送りされ、フォンデアライエン氏は4週間の遅れは対応可能と述べた。"
    },
    "sources": [
     "European Commission statement via 1848.nl",
     "World News Monitor",
     "Business Daily",
     "EFE via La Patilla",
-    "Adnkronos"
+    "Adnkronos",
+    "Xinhua",
+    "AFP (Malay Mail)"
    ]
   },
   {
@@ -4816,17 +4950,18 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Nikkei opens up 0.85% at 58,525.82 as AI and chip shares rebound",
-    "ja": "日経平均、AI・半導体株高で0.85％高の5万8,525円82銭で寄り付き"
+    "en": "Nikkei extends gain to 1.6% by mid-morning as Asian tech rally broadens; Kospi trims early 3% surge",
+    "ja": "日経平均、午前中に1.6%高へ拡大しアジアのハイテク株高が広がる　コスピは序盤の3%高から縮小"
    },
    "summary": {
-    "en": "The Nikkei average opened 492.71 yen, or 0.85%, higher at 58,525.82 on Dec. 17 and briefly widened its gain beyond 800 yen, reaching 58,855.07 by 9:15 a.m. Tokyo time. AI and semiconductor shares led after the Philadelphia Semiconductor Index rose nearly 6% overnight, while Toyota and some other major stocks were soft.",
-    "ja": "12月17日の日経平均は前日比492円71銭（0.85％）高の5万8,525円82銭で寄り付き、上げ幅は一時800円を超え、午前9時15分には5万8,855円07銭となった。前日の米フィラデルフィア半導体株指数が約6％上昇した流れでAI・半導体株が買われた一方、トヨタなど主力株の一部は軟調だった。"
+    "en": "Reuters reported Japan's Nikkei 225 up 1.6% by mid-morning Dec. 17, extending its 0.85% opening gain to 58,525.82, with MSCI Asia-Pacific ex-Japan up 1.2% and Taiwan shares up 3.2%. South Korea's Kospi, after opening up 3.03% at 5,192.30, trimmed to about 1.55% at 5,117.86 by 09:15 KST, Yonhap reported; figures are intraday and move.",
+    "ja": "Reutersによると日経平均は12月17日午前中に1.6%高へ上げ幅を拡大し、寄り付きの0.85%高（58,525.82円）を上回った。MSCIアジア太平洋（日本除く）は1.2%高、台湾株は3.2%高。韓国コスピは3.03%高の5,192.30で始まった後、午前9時15分時点で1.55%高の5,117.86まで縮小したと聯合ニュースが報じた。いずれも場中の数値。"
    },
    "sources": [
     "Reuters Japan",
     "Nikkei",
-    "Kyodo via 47NEWS"
+    "Kyodo via 47NEWS",
+    "Yonhap"
    ]
   },
   {
