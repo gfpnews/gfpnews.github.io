@@ -1,6 +1,77 @@
 {
  "briefs": [
   {
+   "id": "korea-parental-leave-record-279499-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea parental leave hits record 279,499 in 2025; fathers pass 30% for first time",
+    "ja": "韓国・育児休業者が過去最多27万9499人、父親割合が初の30％超",
+    "ko": "한국 육아휴직자 27만9499명 역대 최다, 아버지 비중 첫 30% 넘어"
+   },
+   "sources": [
+    "Yonhap",
+    "Korea Times",
+    "Ministry of Data and Statistics"
+   ]
+  },
+  {
+   "id": "iran-compensation-five-arab-countries-dec17",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran demands compensation from five Arab countries over alleged role in attacks, spokesman says",
+    "ja": "イラン、攻撃への関与を主張しアラブ5カ国に賠償要求　外務省報道官",
+    "ar": "إيران تطالب خمس دول عربية بتعويضات عن دور مزعوم في الهجمات، بحسب متحدث باسم الخارجية"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Hurriyet Daily News",
+    "Dawn"
+   ]
+  },
+  {
+   "id": "us-cuellar-ethics-censure-fine-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "House ethics panel recommends censure and $600,000-plus fine for pardoned Rep. Cuellar; he denies wrongdoing",
+    "ja": "米下院倫理小委員会、恩赦を受けたクエラール議員に譴責と60万ドル超の罰金を勧告　本人は否定",
+    "es": "Panel de ética recomienda censura y multa de más de 600.000 dólares para el congresista Cuellar, indultado por Trump"
+   },
+   "sources": [
+    "CNN",
+    "NPR via WCMU"
+   ]
+  },
+  {
+   "id": "chile-los-bronces-anglo-charges-dec16",
+   "region": "South America",
+   "place": "Los Bronces, Chile",
+   "field": "Environment",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Chile confirms charges against Anglo American over Los Bronces discharges into Mapocho basin; seven inspections held",
+    "ja": "チリ政府、ロス・ブロンセス鉱山の排出でアングロ・アメリカンへの告発を確定　現地検査7回",
+    "es": "Chile confirma cargos contra Anglo American por descargas de Los Bronces en la cuenca del Mapocho"
+   },
+   "sources": [
+    "BioBioChile",
+    "The Clinic",
+    "Prensa Latina"
+   ]
+  },
+  {
    "id": "france-adp-strike-called-off-dec17",
    "region": "Europe",
    "place": "Paris, France",
@@ -5208,9 +5279,97 @@
    ]
   }
  ],
- "edition": "2026-12-17 20:11 JST",
+ "edition": "2026-12-17 20:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "png-papua-lng-fid-1385bn-dec17",
+   "region": "Oceania",
+   "place": "Papua New Guinea",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Partners approve $13.85 billion Papua LNG project, first gas expected in 2031",
+    "ja": "パプアLNG事業に最終投資決定　総事業費138.5億ドル、2031年出荷開始へ",
+    "fr": "Les partenaires approuvent le projet Papua LNG de 13,85 milliards de dollars, premier gaz attendu en 2031",
+    "es": "Los socios aprueban el proyecto Papua LNG de 13.850 millones de dólares; primer gas en 2031",
+    "pt": "Sócios aprovam projeto Papua LNG de US$ 13,85 bilhões; primeiro gás em 2031"
+   },
+   "summary": {
+    "en": "ExxonMobil, Santos, TotalEnergies and partners took a final investment decision on the Papua LNG project on Dec. 17, Reuters and TotalEnergies said. Gross capital cost is about $13.85 billion, with capacity of about 6 million tonnes a year (TotalEnergies puts average output at 5.6 million tonnes) and first gas expected in 2031. Stakes are ExxonMobil 34.1%, the Papua New Guinea state 22.5%, Santos 21%, TotalEnergies 20% and ENEOS Xplora 2.4%; Santos' share is about $2.9 billion before project financing.",
+    "ja": "エクソンモービル、サントス、トタルエナジーズなどは12月17日、パプアニューギニアのLNG事業「パプアLNG」の最終投資決定を発表したとReutersとトタルエナジーズが伝えた。総事業費は約138.5億ドル、年産約600万トン（トタルエナジーズは平均560万トン）で、2031年の出荷開始を見込む。出資比率はエクソンモービル34.1%、パプアニューギニア政府22.5%、サントス21%、トタルエナジーズ20%、ENEOS Xplora 2.4%。サントスの負担はプロジェクトファイナンス前で約29億ドル。"
+   },
+   "sources": [
+    "Reuters",
+    "TotalEnergies",
+    "Nikkei Asia"
+   ]
+  },
+  {
+   "id": "germany-scheuer-suspended-sentence-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ex-transport minister Scheuer gets suspended sentence over false testimony in toll scandal",
+    "ja": "元運輸相ショイアー氏、通行料問題の偽証で執行猶予付き判決",
+    "de": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Maut-Skandal zu Bewährungsstrafe verurteilt"
+   },
+   "summary": {
+    "en": "Berlin's regional court on Dec. 17 sentenced former transport minister Andreas Scheuer (52) and former state secretary Gerhard Schulz (60) to six months each, suspended, for unsworn false testimony to the Bundestag inquiry into the failed car toll, dpa reported. The state paid 243 million euros in compensation to the intended operators after the European Court of Justice struck the toll down in June 2019. Prosecutors had sought fines of 54,000 and 32,400 euros; the defence said it will appeal.",
+    "ja": "ベルリン地裁は12月17日、頓挫した乗用車通行料（マウト）を巡る連邦議会調査委員会での偽証（宣誓なし）で、元運輸相アンドレアス・ショイアー氏（52）と元次官ゲルハルト・シュルツ氏（60）に各懲役6月・執行猶予を言い渡したとdpaが伝えた。2019年6月に欧州司法裁判所が通行料を違法とし、国は事業予定者に2億4300万ユーロの賠償を支払った。検察は5万4000ユーロと3万2400ユーロの罰金を求刑しており、弁護側は上訴方針。"
+   },
+   "sources": [
+    "dpa via ARIVA",
+    "SRF",
+    "NZZ"
+   ]
+  },
+  {
+   "id": "us-house-rotor-aviation-bill-413-9-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Transport",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US House passes ROTOR aviation-safety bill 413-9, sends it to Trump",
+    "ja": "米下院、航空安全法案（ROTOR法）を413対9で可決しトランプ氏へ送付",
+    "es": "La Cámara de EE. UU. aprueba por 413-9 la ley de seguridad aérea ROTOR y la envía a Trump"
+   },
+   "summary": {
+    "en": "The US House late on Dec. 16 concurred in the Senate version of H.R. 7613, the ROTOR Act, by 413 votes to 9, responding to the Jan. 29, 2025 Potomac midair collision that killed 67 people, USA Today and Reuters reported. It would require ADS-B In traffic-alert equipment by Dec. 31, 2031 on aircraft already required to broadcast ADS-B Out, narrow military exemptions in congested airspace, and create an FAA-Pentagon coordination office. The Senate passed it on Dec. 10; President Trump has not said whether he will sign.",
+    "ja": "米下院は12月16日夜、2025年1月29日に67人が死亡したポトマック川上空の空中衝突を受けた航空安全法案（ROTOR法、H.R.7613）の上院案に413対9で同意し、トランプ大統領へ送付したとUSA TodayとReutersが伝えた。2031年12月31日までに、ADS-B Out発信が義務付けられた航空機へのADS-B In（交通警報装置）搭載を義務付け、混雑空域での軍用機の免除を狭め、FAAと国防総省の調整部門を新設する。上院は12月10日に可決済みで、トランプ氏が署名するかは未表明。"
+   },
+   "sources": [
+    "USA Today",
+    "Reuters via Maritime Professional",
+    "House Clerk Roll Call 367"
+   ]
+  },
+  {
+   "id": "japan-stalker-gps-panel-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan panel proposes GPS tagging high-risk stalkers for up to six months",
+    "ja": "悪質ストーカーにGPS装着、最長半年・1キロ接近で通知　警察庁検討会が報告書"
+   },
+   "summary": {
+    "en": "A National Police Agency expert panel published a report on Dec. 17 proposing GPS devices for high-risk stalkers under prohibition orders, Kyodo reported. Victims and police would be notified if the offender came within 1 kilometre, with wearing orders capped at six months but extendable, and an anti-recidivism programme within three months. The agency aims to revise the anti-stalking law in next year's ordinary Diet session.",
+    "ja": "警察庁の有識者検討会は12月17日、禁止命令を受けた危険性の高いストーカー加害者へのGPS端末装着を柱とする報告書を公表したと共同通信が伝えた。被害者の1キロ以内に接近すれば被害者と警察に通知し、装着期間は最長半年（延長可）、3か月以内の再犯防止プログラムも盛り込んだ。警察庁は来年の通常国会でのストーカー規制法改正を目指す。"
+   },
+   "sources": [
+    "Kyodo via Iwate Nippo",
+    "nippon.com"
+   ]
+  },
   {
    "id": "us-optimum-drahi-chapter11-dec17",
    "region": "North America",
