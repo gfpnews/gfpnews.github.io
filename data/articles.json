@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "taiwan-ex-dpp-spying-10y-dec18",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Security / Courts",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Taiwan Supreme Court finalises 10-year spying sentence for ex-DPP member, NT$4.1m proceeds confiscated (single source)",
+    "ja": "台湾最高裁、元民進党員の共諜事件で懲役10年を確定　犯罪収益410万台湾ドル超を没収（単一出典）"
+   },
+   "sources": [
+    "United Daily News"
+   ]
+  },
+  {
    "id": "latam-currencies-rally-dec17",
    "region": "South America",
    "place": "Latin America",
@@ -5998,9 +6013,74 @@
    ]
   }
  ],
- "edition": "2026-12-18 06:11 JST",
+ "edition": "2026-12-18 06:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "australia-duggan-extradited-us-dec17",
+   "region": "Oceania",
+   "place": "Sydney, Australia / Washington, United States",
+   "field": "Security / Courts",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Former US Marine pilot Daniel Duggan extradited from Australia to US over alleged training of Chinese military pilots",
+    "ja": "元米海兵隊パイロットのダニエル・ダガン氏、豪州から米国へ身柄引渡し　中国軍パイロット訓練の容疑",
+    "zh": "前美国海军陆战队飞行员丹尼尔·达根从澳大利亚被引渡至美国，涉被指训练中国军方飞行员"
+   },
+   "summary": {
+    "en": "Daniel Edmund Duggan, a former US Marine Corps officer and naturalised Australian citizen arrested in New South Wales in October 2022, was extradited from Australia on Dec. 17 and was expected to appear in Washington, D.C., the US Justice Department said. A 2017 four-count indictment alleges he provided defence services to Chinese military pilots in South Africa between 2009 and 2012 without authorisation, in breach of US arms-export law, and conspired to launder money; the maximum penalty is 65 years. Duggan, who spent more than four years in custody fighting extradition and denies the charges, is presumed innocent.",
+    "ja": "元米海兵隊将校で豪州に帰化したダニエル・エドマンド・ダガン氏は、2022年10月にニューサウスウェールズ州で逮捕され、12月17日に豪州から米国へ身柄を引き渡された。米司法省によるとワシントンD.C.の裁判所に出廷する見通し。2017年の4件の起訴状は、2009〜2012年に南アフリカで許可なく中国軍パイロットに防衛サービスを提供し米武器輸出法に違反したことと、資金洗浄の共謀を主張し、最高刑は65年。ダガン氏は4年超の勾留中、引渡しを争い容疑を否認しており、推定無罪が適用される。"
+   },
+   "sources": [
+    "US Department of Justice",
+    "Reuters",
+    "Al Jazeera",
+    "CNN"
+   ]
+  },
+  {
+   "id": "japan-tax-revenue-90tn-bonds-40tn-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan tax revenue seen topping 90 trillion yen for first time; FY2027 new bond issuance held near 40 trillion yen",
+    "ja": "日本の税収、初の90兆円超見通し　27年度の新規国債は40兆円程度に抑制へ"
+   },
+   "summary": {
+    "en": "Japan's general-account tax revenue for fiscal 2026 is expected to exceed 90 trillion yen for the first time, above the initial 83.735 trillion yen estimate, on strong corporate earnings, wage growth and consumption-tax receipts, and the government is coordinating a fiscal 2027 budget that also assumes tax revenue above 90 trillion yen while holding new government bond issuance to about 40 trillion yen, roughly the current year's level, Reuters, Asahi and Jiji reported on Dec. 17. Ministry budget requests total a record 143.0 trillion yen; the cabinet is expected to approve the draft budget around Dec. 25.",
+    "ja": "2026年度の一般会計税収は、当初見込みの83兆7,350億円を上回り、好調な企業業績や賃上げ、消費税収の伸びで初めて90兆円を超える見通しとなった。政府は2027年度予算案でも税収90兆円超を見込み、新規国債発行額を今年度並みの40兆円程度に抑える方向で調整していると、Reuters、朝日新聞、時事通信が12月17日に報じた。各省庁の概算要求は過去最高の143.0兆円で、予算案は25日ごろ閣議決定の見通し。"
+   },
+   "sources": [
+    "Reuters",
+    "Asahi Shimbun",
+    "Jiji Press via nippon.com"
+   ]
+  },
+  {
+   "id": "argentina-senate-budget-super-rigi-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics / Economy",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Argentina Senate debates 2027 budget and Super RIGI investment regime; final vote not yet reported",
+    "ja": "アルゼンチン上院、2027年予算と大型投資優遇「スーパーRIGI」を審議　最終採決は未確認",
+    "es": "El Senado argentino debate el Presupuesto 2027 y el Super RIGI; aun no se informo la votacion final"
+   },
+   "summary": {
+    "en": "Argentina's Senate opened its session on Dec. 17 to debate the 2027 budget and the expanded Super RIGI large-investment regime, approving four judicial appointments 66-1 in an early vote; no final budget vote had been reported in sources checked. The budget assumes 4% growth, 18% inflation and an official exchange rate of 1,847.60 pesos per dollar at end-2027, adds 1.95 trillion pesos for 61 national universities (about 9.7 trillion in total), and restores a 1.9% cap for ARCA tax-agency funding. Super RIGI targets investments above $1 billion; if the Senate amends either text, both return to the lower house, targeted for Dec. 22.",
+    "ja": "アルゼンチン上院は12月17日、2027年予算と大型投資優遇制度の拡大版「スーパーRIGI」の審議を開始し、冒頭で司法人事4件を66対1で承認した。予算の最終採決は確認した範囲では未報道。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とし、国立61大学向けに1.95兆ペソを追加（総額約9.7兆ペソ）、税務当局ARCAの財源上限1.9%を復活させる。スーパーRIGIは10億ドル超の投資が対象で、上院が修正すれば両案とも12月22日を目標に下院へ戻る。"
+   },
+   "sources": [
+    "Infobae",
+    "La Nacion"
+   ]
+  },
   {
    "id": "us-stocks-close-dec17-rally",
    "region": "North America",
@@ -6052,20 +6132,22 @@
    "place": "New York City, United States",
    "field": "Labour / Politics",
    "date": "2026-12-17",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "New York City Council passes Delivery Protection Act (Int. 518-A) to license last-mile delivery operators",
-    "ja": "ニューヨーク市議会、ラストマイル配送業者への免許制を導入するDelivery Protection Act（Int. 518-A）を可決",
-    "es": "El Concejo de Nueva York aprueba la Delivery Protection Act (Int. 518-A) para licenciar a los operadores de entrega de ultima milla"
+    "en": "New York City Council passes Delivery Protection Act 41-8 to license last-mile delivery operators",
+    "ja": "ニューヨーク市議会、ラストマイル配送業者への免許制を導入するDelivery Protection Actを41対8で可決",
+    "es": "El Concejo de Nueva York aprueba 41-8 la Delivery Protection Act para licenciar a los operadores de entrega de ultima milla"
    },
    "summary": {
-    "en": "The City Council passed Int. 518-A on Dec. 17; the revised text lets Amazon keep licensed, independently managed delivery subcontractors rather than hiring all drivers directly, while barring it from setting routes or hiring and firing subcontractor drivers. The rules cover operators making at least 3,000 monthly city stops or running facilities of at least 40,000 square feet, and five borough chambers of commerce said about 100 local delivery firms face uncertainty. Mayor Zohran Mamdani, who backed the revised bill, has 30 days to sign or veto it; the vote count was not confirmed in sources checked.",
-    "ja": "市議会は12月17日にInt. 518-Aを可決した。修正案はAmazonに全ドライバーの直接雇用を求めず、免許を持つ独立系配送下請けの継続を認める一方、配送ルートの設定や下請けドライバーの雇用・解雇への関与を禁じる。対象は月3,000回以上の市内配送か4万平方フィート以上の施設を持つ事業者で、5区の商工会議所は地元配送業者約100社が不透明感に直面しているとした。修正案を支持したマムダニ市長には30日以内の署名・拒否の判断が残る。賛否の票数は確認した範囲では未確認。"
+    "en": "The City Council passed Int. 518-A on Dec. 17 by 41 votes to 8; the revised text lets Amazon keep licensed, independently managed delivery subcontractors rather than hiring all drivers directly, while barring it from setting routes or hiring and firing subcontractor drivers. The rules cover operators making at least 3,000 monthly city stops or running facilities of at least 40,000 square feet, and five borough chambers of commerce said about 100 local delivery firms face uncertainty. Mayor Zohran Mamdani, who backed the revised bill, has 30 days to sign or veto it; licensing is expected to take effect in about 360 days.",
+    "ja": "市議会は12月17日にInt. 518-Aを41対8で可決した。修正案はAmazonに全ドライバーの直接雇用を求めず、免許を持つ独立系配送下請けの継続を認める一方、配送ルートの設定や下請けドライバーの雇用・解雇への関与を禁じる。対象は月3,000回以上の市内配送か4万平方フィート以上の施設を持つ事業者で、5区の商工会議所は地元配送業者約100社が不透明感に直面しているとした。修正案を支持したマムダニ市長には30日以内の署名・拒否の判断が残る。免許制の施行までは約360日が見込まれる。"
    },
    "sources": [
     "Manhattan Chamber of Commerce",
     "Reuters",
-    "Fox Business via RUKUS"
+    "Fox Business via RUKUS",
+    "Fox Business",
+    "Bloomberg Government"
    ]
   },
   {
