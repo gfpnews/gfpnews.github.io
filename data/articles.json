@@ -1,6 +1,85 @@
 {
  "briefs": [
   {
+   "id": "europe-stoxx-rebound-tech-dec17",
+   "region": "Europe",
+   "place": "Europe",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "European shares rebound as tech jumps 2.4%; STOXX 600 up 0.63% to 633.02 ahead of ECB decision",
+    "ja": "欧州株反発、テック株2.4％高　STOXX600は0.63％高の633.02、ECB決定を前に"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "china-protest-japan-taiwan-framework-dec17",
+   "region": "Asia",
+   "place": "China",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China lodges stern protest with Japan over Taiwan economic framework pact signed Dec. 16",
+    "ja": "中国、日台経済枠組み協定に反発　日本に厳正な申し入れ"
+   },
+   "sources": [
+    "China Foreign Ministry",
+    "Jiji"
+   ]
+  },
+  {
+   "id": "yemen-taiz-fighting-dec17",
+   "region": "Middle East",
+   "place": "Yemen",
+   "field": "Conflict",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fighting near Taiz kills one civilian, wounds three including a child, local office reports (single source)",
+    "ja": "イエメン・タイズ近郊で戦闘、民間人1人死亡・子ども含む3人負傷と地元当局（単一ソース）"
+   },
+   "sources": [
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "cuba-assembly-final-session-dec17",
+   "region": "Americas",
+   "place": "Cuba",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Cuba's National Assembly holds final session of year on foreign investment, tax and 176 reforms",
+    "ja": "キューバ国会、年内最後の会期　外国投資・税制と176項目の改革を審議"
+   },
+   "sources": [
+    "EFE",
+    "Prensa Latina"
+   ]
+  },
+  {
+   "id": "tunisia-pardon-1621-dec17",
+   "region": "Africa",
+   "place": "Tunisia",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tunisia pardons 1,621 prisoners for Revolution Day, 992 to be freed, presidency says",
+    "ja": "チュニジア、革命記念日に受刑者1621人を恩赦　992人釈放へ"
+   },
+   "sources": [
+    "Tunisian Presidency",
+    "La Presse",
+    "Business News"
+   ]
+  },
+  {
    "id": "norway-norges-bank-hold-45-dec17",
    "region": "Europe",
    "place": "Norway",
@@ -5003,7 +5082,7 @@
    ]
   }
  ],
- "edition": "2026-12-17 18:11 JST",
+ "edition": "2026-12-17 18:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -5014,21 +5093,130 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Sara Duterte convicted and removed as Philippine vice president in historic impeachment vote",
-    "ja": "サラ・ドゥテルテ副大統領、弾劾裁判で有罪・罷免　フィリピン史上初の現職副大統領弾劾評決",
-    "es": "Sara Duterte, condenada y destituida como vicepresidenta de Filipinas en un voto histórico de destitución",
-    "pt": "Sara Duterte é condenada e afastada da vice-presidência das Filipinas em votação histórica de impeachment"
+    "en": "Sara Duterte convicted 15-4 and removed as Philippine vice president; Marcos must nominate successor",
+    "ja": "サラ・ドゥテルテ副大統領、有罪15対4で罷免・公職追放　マルコス大統領は後任指名へ",
+    "es": "Sara Duterte, condenada por 15 a 4 y destituida como vicepresidenta de Filipinas; Marcos debe nombrar sucesor",
+    "pt": "Sara Duterte é condenada por 15 a 4 e afastada da vice-presidência das Filipinas; Marcos deve indicar sucessor"
    },
    "summary": {
-    "en": "The Philippine Senate impeachment court reached the 14-vote conviction threshold on the afternoon of Dec. 17 Manila time, with 14 senator-judges voting guilty under Article II over at least 817 million pesos in allegedly undeclared wealth, 4 voting not guilty and Alan Peter Cayetano abstaining, Philstar, GMA and the Manila Times reported. Conviction removes Duterte, 48, from office, cutting short a term due to end in June 2028, after more than five months of proceedings in the first impeachment trial of a sitting Philippine vice president. Whether a perpetual ban from public office follows by separate vote was still being reported inconsistently at posting time.",
-    "ja": "フィリピン上院の弾劾裁判はマニラ時間12月17日午後に有罪に必要な14票に達した。少なくとも8億1700万ペソの申告漏れ資産を問う第2条で有罪14票、無罪4票、アラン・ピーター・カエタノ議員が棄権したとPhilstar、GMA、マニラ・タイムズが報じた。有罪により48歳のドゥテルテ氏は罷免され、2028年6月までの任期が途中で終わる。現職副大統領に対する初の弾劾裁判で、審理は5か月余りに及んだ。公職への永久追放が別投票で決まるかは、報道時点で食い違いが残っていた。"
+    "en": "The Philippine Senate impeachment court convicted Vice President Sara Duterte on Dec. 17 by a final tally of 15 guilty, 4 not guilty and 1 abstention, one vote above the 14 required, under Article II over at least 817 million pesos in allegedly undeclared wealth, ABS-CBN, Channel NewsAsia and the Straits Times reported. Removal and perpetual disqualification from public office were imposed, ending her term due to run to June 2028 and her expected 2028 presidential bid; her lawyer Michael Poa said she respects the decision. President Ferdinand Marcos Jr. must now nominate a replacement from Congress for majority confirmation by both chambers, with no constitutional deadline.",
+    "ja": "フィリピン上院の弾劾裁判は12月17日、サラ・ドゥテルテ副大統領に有罪15票、無罪4票、棄権1票で有罪判決を言い渡した。必要な14票を1票上回り、少なくとも8億1700万ペソの申告漏れ資産を問う第2条によるものだとABS-CBN、チャンネル・ニュースアジア、ストレーツ・タイムズが報じた。罷免と公職への永久追放が言い渡され、2028年6月までの任期と2028年大統領選への出馬見通しは断たれた。弁護士マイケル・ポア氏は判決を尊重すると述べた。マルコス大統領は議会から後任を指名し両院の過半数承認を得る必要があるが、憲法上の期限はない。"
    },
    "sources": [
-    "Philstar",
-    "GMA News",
-    "Manila Times",
     "ABS-CBN",
-    "Straits Times"
+    "Channel NewsAsia",
+    "Straits Times",
+    "Philstar",
+    "BusinessWorld"
+   ]
+  },
+  {
+   "id": "iea-coal-record-89bn-dec17",
+   "region": "Global",
+   "place": "Paris (IEA)",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Global coal demand set for record 8.9 billion tonnes in 2026 as Hormuz crisis revives coal, IEA says",
+    "ja": "世界の石炭需要、2026年に過去最高89億トンへ　ホルムズ危機で石炭回帰とIEA",
+    "fr": "La demande mondiale de charbon atteindra un record de 8,9 milliards de tonnes en 2026, selon l'AIE"
+   },
+   "summary": {
+    "en": "Global coal demand is expected to reach a record 8.9 billion tonnes in 2026, 0.3% above 2025 and a sixth straight record, because the Middle East conflict and Strait of Hormuz disruption curtailed oil and gas flows and lifted gas prices, the International Energy Agency said in its Coal 2026 report on Dec. 17. India sees the largest growth by volume at 7%, Germany, Japan and South Korea also burn more coal to cut LNG imports, China's demand is flat for a second year at 4.94 billion tonnes or 55% of the world total, and US demand falls 8%. If LNG prices return to pre-conflict levels by early 2028, demand could fall to 8.64 billion tonnes by 2031.",
+    "ja": "国際エネルギー機関（IEA）は12月17日公表の年次報告「Coal 2026」で、世界の石炭需要が2026年に過去最高の89億トンに達し、2025年比0.3％増で6年連続の記録更新になると発表した。中東紛争とホルムズ海峡の混乱で石油・ガス供給が細り、ガス価格が上昇したためだ。増加量が最大なのは7％増のインドで、ドイツ、日本、韓国もLNG輸入削減のため石炭火力を増やし、中国は世界の55％に当たる49億4000万トンで2年連続横ばい、米国は8％減となる。LNG価格が2028年初めまでに紛争前の水準に戻れば、需要は2031年に86億4000万トンまで下がり得る。"
+   },
+   "sources": [
+    "IEA",
+    "Reuters",
+    "AFP"
+   ]
+  },
+  {
+   "id": "germany-ifo-907-dec17",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "German business morale rises for eighth straight month to 90.7 in December, ifo survey shows",
+    "ja": "ドイツifo景況感、12月は90.7へ8カ月連続上昇　2023年春以来の高水準",
+    "de": "Ifo-Geschäftsklima steigt im Dezember zum achten Mal in Folge auf 90,7 Punkte"
+   },
+   "summary": {
+    "en": "Germany's ifo business climate index rose to 90.7 in December from 90.6 in November, its eighth consecutive increase and highest level since spring 2023, in a survey of about 9,000 firms, Reuters and dpa reported on Dec. 17. Companies rated their current situation better at 89.9, up from 89.4, but expectations for the first half of 2027 slipped to 91.5, and ifo cut its GDP growth forecast to 1.2% for 2026 and 1.1% for 2027.",
+    "ja": "ドイツのifo景況感指数は11月の90.6から12月に90.7へ上昇し、8カ月連続の改善で2023年春以来の高水準となった。約9000社への調査結果をロイターとdpaが12月17日に報じた。現況評価は89.4から89.9へ改善したが、2027年上半期への期待は91.5へやや後退し、ifoはGDP成長率見通しを2026年1.2％、2027年1.1％へ引き下げた。"
+   },
+   "sources": [
+    "Reuters",
+    "dpa-AFX",
+    "ifo Institute"
+   ]
+  },
+  {
+   "id": "germany-bgh-laion-ecj-dec17",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Law",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "German top court sends AI-training copyright questions in photographer's LAION case to EU court",
+    "ja": "ドイツ連邦通常裁判所、AI学習の著作権問題をEU司法裁へ付託　写真家のLAION訴訟"
+   },
+   "summary": {
+    "en": "Germany's Federal Court of Justice on Dec. 17 suspended photographer Robert Kneschke's case against the Hamburg non-profit LAION and referred several questions on copyright in AI training datasets to the European Court of Justice, dpa reported. LAION's free dataset contains 5.85 billion text-image pairs as URL links rather than image files, and Hamburg's lower courts had dismissed the claim citing text-and-data-mining exceptions.",
+    "ja": "ドイツ連邦通常裁判所は12月17日、写真家ロベルト・クネシュケ氏がハンブルクの非営利団体LAIONを訴えた訴訟を中断し、AI学習用データセットの著作権に関する複数の質問をEU司法裁判所へ付託した。dpaが報じた。LAIONの無償データセットは画像ファイルではなくURL一覧として58億5000万件のテキスト・画像ペアを含み、下級審はテキスト・データマイニングの例外を理由に請求を棄却していた。"
+   },
+   "sources": [
+    "dpa-AFX",
+    "Bundesgerichtshof"
+   ]
+  },
+  {
+   "id": "korea-woori-bank-hack-14175-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Woori Bank hack leaks 14,175 records; SC Bank Korea discloses 236 customers exposed same day",
+    "ja": "ウリ銀行ハッキングで1万4175件流出　SC銀行韓国も顧客236人の流出を同日発表",
+    "ko": "우리은행 제휴시스템 AI 해킹, 개인정보 1만4,175건 유출…대부분 직원"
+   },
+   "summary": {
+    "en": "Woori Bank confirmed on Dec. 17 that an AI-assisted attack on an affiliate system leaked 14,175 personal records, 13,437 staff and 738 partner-service applicants, with no resident-registration or financial data included, Yonhap and the Korea Herald reported. The same day Standard Chartered Bank Korea said unusual access attempts on Dec. 13 exposed internet-banking user numbers and deposit account numbers of 236 customers, with the service suspended after detection on Dec. 14, making four of South Korea's five major commercial banks confirmed victims in the recent wave.",
+    "ja": "ウリ銀行は12月17日、系列システムへのAI支援型攻撃で個人情報1万4175件（職員1万3437人、提携サービス申込者738人）が流出したと確認した。住民登録番号や金融情報は含まれていないと聯合ニュースとコリア・ヘラルドが報じた。同日、スタンダード・チャータード銀行韓国は、13日の不審なアクセスで顧客236人のインターネットバンキング利用者番号と預金口座番号が流出し、14日の検知後にサービスを停止したと発表。韓国の主要商業銀行5行中4行が今回の攻撃の被害を受けたことになる。"
+   },
+   "sources": [
+    "Yonhap",
+    "Korea Herald",
+    "Korea Times",
+    "Maeil Business"
+   ]
+  },
+  {
+   "id": "japan-nuclear-submarine-wording",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan to decide on nuclear-powered submarines by fiscal 2027, ruling bloc agrees ahead of security documents",
+    "ja": "原子力潜水艦の導入可否、2027年度めどに結論　与党が安保3文書案を了承"
+   },
+   "summary": {
+    "en": "Japan's ruling LDP and Japan Innovation Party agreed on Dec. 17 to state that Japan will reach a conclusion on introducing nuclear-powered submarines around fiscal 2027, with cabinet approval of the three security documents expected Dec. 18, Yomiuri, Nikkei and Jiji reported. A chief cabinet secretary statement is being prepared stressing no prejudgment, an explicit exception for bringing nuclear weapons into Japan will not be written in, and a consultative body on extended deterrence will be set up.",
+    "ja": "自民党と日本維新の会は12月17日、原子力潜水艦の導入可否について2027年度をめどに結論を得ると明記することで合意し、安保3文書は18日に閣議決定される見通しとなった。読売、日経、時事が報じた。官房長官談話では結論を予断しない姿勢を示す方向で、核持ち込みの例外明記は見送られ、拡大抑止に関する協議体が設置される。"
+   },
+   "sources": [
+    "Yomiuri",
+    "Nikkei",
+    "Jiji",
+    "Kyodo"
    ]
   },
   {
@@ -5088,14 +5276,15 @@
     "ja": "イスラエル、シリアで国連平和維持要員4人死亡を受け北部砲撃を停止"
    },
    "summary": {
-    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law.",
-    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。"
+    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law. Nepal condemned the strike and demanded a full investigation on Dec. 17, Al Jazeera reported.",
+    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。ネパールは17日、砲撃を非難し完全な調査を要求したとアルジャジーラが報じた。"
    },
    "sources": [
     "CNN",
     "Times of Israel",
     "Haaretz",
-    "UNDOF"
+    "UNDOF",
+    "Al Jazeera"
    ]
   },
   {
@@ -5449,29 +5638,6 @@
     "El Espectador",
     "El País",
     "EFE via Swissinfo"
-   ]
-  },
-  {
-   "id": "korea-woori-bank-hack-14175-dec17",
-   "region": "Asia",
-   "place": "Seoul, South Korea",
-   "field": "Technology",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Woori Bank affiliate system hacked in AI-assisted attack; 14,175 personal records leaked, mostly staff",
-    "ja": "韓国ウリ銀行、提携申請システムがAI活用ハッキング被害　個人情報14,175件流出、大半は職員",
-    "ko": "우리은행 제휴시스템 AI 해킹, 개인정보 1만4,175건 유출…대부분 직원"
-   },
-   "summary": {
-    "en": "South Korea's Woori Bank said Dec. 17 its external affiliate-service application system was hacked, leaking 14,175 personal records: 13,437 bank staff and 738 affiliate applicants, Yonhap and Chosun reported. Names, user IDs, phone numbers and email addresses were exposed; resident registration numbers and financial information were not, and ordinary customers were not affected, the bank said. Attack IP addresses were traced to South America and Europe, AI tools were reportedly used, the system was shut down, and no secondary damage had been confirmed.",
-    "ja": "韓国ウリ銀行は17日、外部の提携サービス申請システムがハッキングされ、銀行職員13,437件と提携申請者738件の計14,175件の個人情報が流出したと発表した（聯合、朝鮮日報）。流出したのは氏名・ユーザーID・電話番号・メールアドレスで、住民登録番号や金融情報は含まれず、一般顧客の情報も流出していないという。攻撃IPは南米と欧州にありAIが使われたとみられ、システムは閉鎖され、二次被害は確認されていない。"
-   },
-   "sources": [
-    "Yonhap",
-    "Chosun Ilbo",
-    "Maeil Business",
-    "SBS"
    ]
   },
   {
@@ -12759,28 +12925,6 @@
    "sources": [
     "Tien Phong",
     "VietnamPlus"
-   ]
-  },
-  {
-   "id": "japan-nuclear-submarine-wording",
-   "region": "Asia",
-   "place": "Japan",
-   "field": "Defence",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Japan revises security-document wording to examine nuclear-powered submarines, ruling parties still split",
-    "ja": "政府、安保文書に原子力潜水艦の導入検討を明記へ　与党協議は決着せず",
-    "ko": "일본 정부, 안보 문서에 핵추진 잠수함 도입 검토 명기 추진…여당 협의는 계속"
-   },
-   "summary": {
-    "en": "Japan's government revised draft security-document wording on Dec 15 to state it will examine introducing nuclear-powered submarines and reach a conclusion swiftly, Kyodo reported. The LDP and Ishin did not agree on the wording, talks continue on Dec 16, and a cabinet decision is targeted for Dec 18. Single-wire report carried by regional papers; not yet independently confirmed.",
-    "ja": "政府は12月15日、安全保障関連文書の改定案に、原子力潜水艦の導入を検討し速やかに結論を得る旨を明記する方向で文案を修正したと共同通信が報じた。自民党と日本維新の会は文言で合意できず協議は12月16日も続き、閣議決定は12月18日を目指す。地方紙に掲載された単一通信社の報道で、独立確認はまだ取れていない。"
-   },
-   "sources": [
-    "Kyodo via Kobe Shimbun",
-    "Kyodo via Sakigake",
-    "Kyodo via Iwate Nippo"
    ]
   },
   {
