@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "turkey-rediscount-3675-dec17",
+   "region": "Middle East",
+   "place": "Ankara, Turkiye",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Turkey's central bank sets rediscount rate at 36.75%, advance rate at 37.75% from Dec. 17",
+    "ja": "トルコ中銀、再割引金利36.75％・貸付金利37.75％に（17日から）"
+   },
+   "sources": [
+    "Cumhuriyet",
+    "Haberler"
+   ]
+  },
+  {
+   "id": "us-senate-confirms-two-judges-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US Senate confirms two more Trump district judges in narrow party-line votes (tallies conflict between outlets)",
+    "ja": "米上院、トランプ氏指名の地裁判事2人を僅差で承認（票数は報道間で食い違い）"
+   },
+   "sources": [
+    "Bloomberg Law",
+    "Reuters via PolicyQuant"
+   ]
+  },
+  {
    "id": "spain-social-security-credit-1015m-dec16",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -227,16 +259,16 @@
    "place": "Bucaramanga, Colombia",
    "field": "Sport",
    "date": "2026-12-16",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Colombia Liga final second leg: Bucaramanga lead Santa Fe 3-1 on aggregate at 54 minutes, playing with 10 men",
-    "ja": "コロンビアリーグ決勝第2戦、ブカラマンガが54分時点で合計3-1リード、10人で戦う"
+    "en": "Santa Fe overturn 2-0 deficit, beat Bucaramanga 3-1 and win Colombian league on penalties 4-3",
+    "ja": "サンタフェ、0-2から逆転　ブカラマンガに3-1、PK戦4-3でコロンビアリーグ11度目の優勝",
+    "es": "Santa Fe remonta un 0-2, vence 3-1 a Bucaramanga y gana la liga colombiana en penales 4-3"
    },
    "sources": [
-    "Sportradar live",
-    "Claro Sports",
-    "Minuto60",
-    "Semana"
+    "El Colombiano via CloudFront",
+    "Sportradar",
+    "Infobae"
    ]
   },
   {
@@ -4566,9 +4598,92 @@
    ]
   }
  ],
- "edition": "2026-12-17 11:11 JST",
+ "edition": "2026-12-17 11:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-senate-chinese-car-ban-2042-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate unanimously passes ban on Chinese-linked cars until at least 2042",
+    "ja": "米上院、中国系自動車の販売禁止法案を全会一致で可決　少なくとも2042年まで",
+    "es": "El Senado de EE. UU. aprueba por unanimidad prohibir los coches vinculados a China hasta al menos 2042"
+   },
+   "summary": {
+    "en": "The Senate passed the Connected Vehicle Security Act of 2026 without objection on Dec. 16, barring import, sale and manufacture of Chinese-linked vehicles until at least 2042. Amendments set the Chinese-ownership threshold at 25% or more until 2029, then 20% or more from 2030. The House, which passed an earlier version Dec. 9, must vote again on the amended text.",
+    "ja": "上院は16日、中国系自動車の輸入・販売・製造を少なくとも2042年まで禁じる法案を異議なく可決した。中国資本比率の基準は2029年まで25％以上、2030年から20％以上。9日に旧案を可決した下院の再可決が必要になる。"
+   },
+   "sources": [
+    "The Statesman",
+    "Reuters via CamboNewsKH"
+   ]
+  },
+  {
+   "id": "tokyo-gondola-fall-koiwa-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Gondola falls onto Tokyo building roof; 3 trapped, 2 reported unconscious (single source)",
+    "ja": "東京・小岩でゴンドラ落下、3人挟まれ2人意識不明か（単一ソース）"
+   },
+   "summary": {
+    "en": "Emergency services received a report before 11:00 JST on Dec. 17 that a gondola had fallen onto the fifth-floor roof of a building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, trapping three people, two reportedly unconscious. Rescue work was continuing; casualty figures are provisional and from one source so far.",
+    "ja": "17日午前11時前、江戸川区南小岩（JR小岩駅の南約200m）でゴンドラが建物5階屋根部分に落下し3人が挟まれたと通報があり、2人が意識不明との情報で救助が続いている。数字は暫定で、現時点で単一ソース。"
+   },
+   "sources": [
+    "TBS News Dig"
+   ]
+  },
+  {
+   "id": "korea-csat-cheaters-barred-10y-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Education",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Six caught cheating with smart devices barred from South Korea's CSAT for 10 years",
+    "ja": "韓国、スマート機器で不正の6人を大学入試10年受験禁止に",
+    "ko": "스마트 기기 부정행위 6명, 수능 10년 응시 제한"
+   },
+   "summary": {
+    "en": "South Korea's education ministry said on Dec. 17 it will bar six test-takers caught using smart devices, described as AI-assisted cheating, in this year's college entrance exam from the test for 10 years. Korean reporting puts total detected CSAT misconduct cases at 475.",
+    "ja": "韓国教育部は17日、今年の大学修学能力試験でスマート機器を使った不正（AIカンニング）が見つかった6人について、今後10年間の受験を禁止すると発表した。不正行為の摘発は計475件と報じられている。"
+   },
+   "sources": [
+    "Korea Herald",
+    "Newsis",
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "us-cuba-top-trade-partner-13bn-dec16",
+   "region": "Caribbean",
+   "place": "Havana, Cuba",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US becomes Cuba's top trade partner with $1.3bn in exports, NYT reports",
+    "ja": "米国がキューバ最大の貿易相手に、輸出13億ドル＝NYT報道",
+    "es": "EE. UU. se convierte en el principal socio comercial de Cuba, con 1.300 millones de dólares en exportaciones, según el NYT"
+   },
+   "summary": {
+    "en": "The United States has become Cuba's main trading partner and sole external fuel supplier for the first time since 1959, with US exports reaching $1.3 billion through October 2026, the New York Times reported Dec. 16, after sanctions and tariff threats cut other suppliers. Separately, the Pentagon is reportedly planning training exercises at Guantanamo with possibly hundreds of troops.",
+    "ja": "ニューヨーク・タイムズは16日、米国の対キューバ輸出が2026年10月までに13億ドルに達し、米国が1959年以来初めてキューバ最大の貿易相手で唯一の外部燃料供給源になったと報じた。別途、国防総省がグアンタナモで数百人規模の訓練を計画しているとも報じられている。"
+   },
+   "sources": [
+    "New York Times via La Hora",
+    "Cuestion Entrerriana"
+   ]
+  },
   {
    "id": "colombia-us-tariff-deal-81pct-dec16",
    "region": "South America",
@@ -7411,19 +7526,18 @@
    "region": "Global",
    "place": "London, United Kingdom",
    "field": "Economy",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Brent rebounds about 3% to $85.52 by 13:30 GMT after tanker attacks and surprise 1.43m-barrel US stock draw",
-    "ja": "ブレント原油約3%反発し85.52ドル　タンカー攻撃と米在庫143万バレル減で"
+    "en": "Brent rises to $86.68 as tanker attacks near Hormuz and Basra revive supply fears",
+    "ja": "タンカー攻撃で原油上昇、ブレント86.68ドル　ホルムズ・バスラ情勢を警戒"
    },
    "summary": {
-    "en": "Oil rose nearly 3% on Dec. 16 from four-month lows: Brent futures were up $2.35 (2.8%) at $85.52 a barrel by 13:30 GMT and WTI up 2.5% at $78, Reuters reported, after a drone struck a fuel-loading tanker near Iraq's Basra port on Dec. 15 and a tanker was hit east of Saudi Arabia's Ras Al Khafji on Dec. 16. API data showed US crude stocks fell 1.43 million barrels in the week to Dec. 11 against expectations of a build. Intraday figures, not a settled close; single Reuters wire.",
-    "ja": "原油は12月16日、4カ月ぶり安値から約3%反発した。ロイターによると13時30分GMT時点でブレント先物は2.35ドル（2.8%）高の85.52ドル、WTIは2.5%高の78ドル。15日にイラク・バスラ沖で燃料積載中のタンカーがドローン攻撃を受け、16日にはサウジ・ラスアルカフジ東方でもタンカーが被弾した。APIの米原油在庫は12月11日までの週に143万バレル減と予想外の取り崩し。終値ではなく日中の値で、ロイター単独配信。"
+    "en": "Brent futures rose 50 cents (0.6%) to $86.68 a barrel by 01:03 GMT on Dec. 17 and WTI rose 57 cents to $78.91. Iran's Revolutionary Guards Navy said four tankers were on fire in the Strait of Hormuz on Dec. 16, a claim Reuters could not independently verify; separately, drone attacks hit two tankers near Basra, setting one ablaze and forcing both crews to evacuate. US crude stocks fell 2.1 million barrels to 422.5 million in the week ended Dec. 11.",
+    "ja": "17日01:03 GMT時点でブレント先物は0.6％高の1バレル86.68ドル、WTIは78.91ドル。イラン革命防衛隊海軍は16日、ホルムズ海峡でタンカー4隻が炎上したと発表したが、ロイターは独自確認できていない。バスラ近郊でもタンカー2隻がドローン攻撃を受け1隻が炎上し、乗組員が避難した。"
    },
    "sources": [
-    "Reuters via Dawn",
-    "Reuters via Euronext"
+    "Reuters"
    ]
   },
   {
@@ -9121,18 +9235,19 @@
    "region": "Americas",
    "place": "Piura, Peru",
    "field": "Weather / El Niño",
-   "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Peru warns new rain pulse Dec. 16-17 could drop up to 100mm on Piura, where 40mm may reflood saturated ground",
-    "ja": "ペルー、16〜17日に最大100ミリの新たな豪雨を警告　ピウラは40ミリでも再浸水の恐れ"
+    "en": "Red-alert rains flood Peru's Piura; Senamhi warns of 10-90 mm a day, worse to Dec. 20",
+    "ja": "ペルー北部ピウラで洪水、赤色警報　1日10〜90ミリ、20日まで警戒"
    },
    "summary": {
-    "en": "Senamhi forecasts 10-90mm a day on Dec. 16 and 10-100mm a day on Dec. 17 on Peru's north coast, peaking Dec. 17 around Sullana, El Alamor, Tambogrande and the Tumbes-Piura border. Cenepred's Miguel Yamasaki warned saturated soils mean only 40-60mm could flood Piura again, well below the 150mm previously needed. Single-source reporting of official quotes.",
-    "ja": "ペルー気象庁Senamhiは北部沿岸で16日に10〜90ミリ／日、17日に10〜100ミリ／日の雨を予報し、17日がピークとみている。防災機関Cenepredは土壌が飽和しているため、従来の150ミリではなく40〜60ミリでもピウラが再び浸水し得ると警告した。当局者発言を伝える単一ソース報道。"
+    "en": "Heavy rain flooded streets in Piura on the night of Dec. 16 under a red-level Senamhi warning of 10-90 mm per day for Piura and Tumbes and gusts to 45 km/h. A further red warning runs Dec. 18-20 with up to 100 mm a day on Dec. 20 across 15 departments.",
+    "ja": "ピウラでは16日夜の大雨で道路が冠水した。セナムヒはピウラとトゥンベスに1日10〜90ミリ、突風45km/hの赤色警報を出し、18〜20日にも最大100ミリの雨を予想している。"
    },
    "sources": [
-    "El Comercio"
+    "El Comercio",
+    "Infobae Peru"
    ]
   },
   {
