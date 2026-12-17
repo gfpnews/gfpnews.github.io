@@ -1,6 +1,23 @@
 {
  "briefs": [
   {
+   "id": "germany-gender-pay-gap-15pct-dec16",
+   "region": "Europe",
+   "place": "Wiesbaden, Germany",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Germany gender pay gap narrows to 15% in 2026 from 16%; women averaged 23.80 euros an hour vs men’s 27.92: Destatis",
+    "ja": "ドイツ男女賃金格差、2026年は15％に縮小（前年16％）　女性時給23.80ユーロ、男性27.92ユーロ＝連邦統計庁",
+    "de": "Gender Pay Gap 2026: Frauen verdienen 15 % weniger als Männer"
+   },
+   "sources": [
+    "Destatis",
+    "dpa"
+   ]
+  },
+  {
    "id": "germany-factory-order-backlog-oct-dec17",
    "region": "Europe",
    "place": "Wiesbaden, Germany",
@@ -4843,9 +4860,76 @@
    ]
   }
  ],
- "edition": "2026-12-17 16:11 JST",
+ "edition": "2026-12-17 16:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "eu-india-fta-signed-brussels-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EU and India sign free trade agreement in Brussels covering about 2 billion people and a quarter of global GDP",
+    "ja": "EUとインド、ブリュッセルで自由貿易協定に署名　対象約20億人・世界GDPの4分の1",
+    "hi": "EU और भारत ने ब्रुसेल्स में मुक्त व्यापार समझौते पर हस्ताक्षर किए, करीब 2 अरब लोग दायरे में"
+   },
+   "summary": {
+    "en": "India and the EU signed their free trade agreement in Brussels on Dec. 16 during Prime Minister Narendra Modi’s visit, roughly two decades after talks began in 2007. Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic signed before Modi, Commission President Ursula von der Leyen and Council President Antonio Costa. The joint statement says trade will be liberalised for over 96% of EU exports to India and over 99% of Indian exports to the EU; annual goods-and-services trade exceeds 180 billion euros. Signing is not entry into force: European Parliament consent and ratification remain, with officials aiming for mid-2027.",
+    "ja": "インドとEUは12月16日、モディ首相のブリュッセル訪問に合わせ、2007年の交渉開始から約20年を経て自由貿易協定に署名した。ゴヤル商工相とシェフチョビッチ欧州委員が署名し、モディ氏、フォンデアライエン欧州委員長、コスタ欧州理事会議長が立ち会った。共同声明ではEUの対インド輸出の96％超、インドの対EU輸出の99％超で貿易が自由化され、財・サービスの年間貿易は1,800億ユーロを超える。発効には欧州議会の同意と批准が残り、当局は2027年半ばを目指す。"
+   },
+   "sources": [
+    "The Hindu",
+    "Press Information Bureau (India)",
+    "Bernama",
+    "EU Insider"
+   ]
+  },
+  {
+   "id": "ukraine-girls-groomed-poison-soldiers-dec17",
+   "region": "Europe",
+   "place": "Rivne / Kyiv / Kharkiv, Ukraine",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Ukraine police say Russian agents groomed teenage girls on Telegram to poison soldiers; 60 deaths this year, Moscow denies",
+    "ja": "ウクライナ警察「ロシア工作員がTelegramで少女を手なずけ兵士毒殺」今年60人死亡、モスクワは否定"
+   },
+   "summary": {
+    "en": "Ukrainian police told the BBC in reporting published Dec. 17 that Russian agents groomed vulnerable teenage girls over Telegram to lure soldiers on fake dates and poison them, linking the campaign to 60 soldier deaths this year, with seven suspects who were children at the time. In Rivne a girl aged about 14 allegedly drugged a 27-year-old soldier and strangled him while an FSB handler directed her by video call; police say payments offered were typically $1,000 and up to $5,000, and the SBU says 365 minors were recruited for sabotage in 2024-2026. Russia rejected the allegations and accused Kyiv of recruiting children instead; the figures are Ukrainian official claims, not independently verified.",
+    "ja": "ウクライナ警察は12月17日公表のBBC報道で、ロシア工作員がTelegramで弱い立場の少女を手なずけ、偽のデートで兵士を誘い出して毒殺させたと説明し、今年の兵士死亡60人と結び付けた。容疑者のうち7人は当時子どもだったという。リウネでは約14歳の少女が27歳兵士に薬物を盛り、FSB担当者がビデオ通話で指示する中、絞殺したとされる。報酬は通常1,000ドル、最大5,000ドルで、SBUは2024〜26年に未成年365人が破壊工作に勧誘されたとする。ロシアは否定し、逆にキーウが子どもを勧誘していると主張した。数字はウクライナ当局の主張で、独立した裏付けはない。"
+   },
+   "sources": [
+    "BBC via The Morning",
+    "Haberler (BBC)",
+    "TOB News"
+   ]
+  },
+  {
+   "id": "france-dec19-high-risk-protests-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France braces for \"high-risk\" Saturday protests on Dec. 19; up to 100,000 expected outside Paris, about 1,500 actions announced",
+    "ja": "フランス、19日土曜の抗議を「高リスク」と警戒　パリ圏外で最大10万人、約1,500件の行動予告",
+    "fr": "19 décembre : journée « à haut risque », jusqu’à 100 000 manifestants attendus hors région parisienne"
+   },
+   "summary": {
+    "en": "Interior Minister Laurent Nunez warned prefects in a Dec. 15 telegram, reported by AFP, franceinfo, BFM and Europe 1 on Dec. 16-17, that Saturday Dec. 19 \"presents as high risk\", ordering a robust and reactive security posture. Authorities anticipate up to 100,000 people in the streets outside the Paris agglomeration, with about 1,500 actions announced including some 500 demonstrations, called by student groups and yellow-vest networks against the cost of living. Intelligence fears a repeat of Oct. 17, when the Interior Ministry counted 550,000 demonstrators and shops were looted in Paris, Marseille and other cities; no official police deployment figure had been published.",
+    "ja": "ヌニェス内相は12月15日付の知事宛て電報で、19日土曜が「高リスク」だと警告し、強固で即応的な警備態勢を指示したとAFP、franceinfo、BFM、Europe 1が16〜17日に報じた。当局はパリ都市圏外で最大10万人の参加を見込み、約500件のデモを含む約1,500件の行動が予告されている。学生団体や黄色いベスト系が生活費高騰に抗議して呼びかけた。情報機関は、内務省集計で55万人が参加しパリやマルセイユなどで略奪が起きた10月17日の再来を懸念する。警官配置数は公表されていない。"
+   },
+   "sources": [
+    "AFP via Al Jazeera Arabic",
+    "BFMTV via Orange",
+    "Europe 1",
+    "Le Journal des Français"
+   ]
+  },
   {
    "id": "india-chinakuri-mine",
    "region": "Asia",
