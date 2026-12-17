@@ -1,6 +1,42 @@
 {
  "briefs": [
   {
+   "id": "india-goyal-three-trade-deals-dec17",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India says three trade deals in six days cover 30 countries and half of global GDP",
+    "ja": "インド、6日間で3件の貿易協定　30カ国・世界GDPの半分をカバーと商工相",
+    "hi": "भारत: छह दिनों में तीन व्यापार समझौते, 30 देश और वैश्विक GDP का आधा हिस्सा शामिल"
+   },
+   "sources": [
+    "Dainik Bhaskar",
+    "Navabharat",
+    "Lokmat"
+   ]
+  },
+  {
+   "id": "spain-redsys-bde-six-measures-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Finance",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bank of Spain sets six measures after Redsys breach exposed about 500,000 cards",
+    "ja": "スペイン中銀、Redsys漏えいで約50万枚のカード露出を受け6項目の措置を提示",
+    "es": "El Banco de España fija seis medidas tras la exposición de unas 500.000 tarjetas en Redsys"
+   },
+   "sources": [
+    "El Pais",
+    "Roams",
+    "El Riu"
+   ]
+  },
+  {
    "id": "mexico-passenger-rail-progress-dec17",
    "region": "North America",
    "place": "Mexico City, Mexico",
@@ -5647,7 +5683,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 01:41 JST",
+ "edition": "2026-12-18 02:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -5671,6 +5707,49 @@
     "CNN",
     "USA Today",
     "AP"
+   ]
+  },
+  {
+   "id": "germany-helsing-hx2-6000-drones-ukraine-dec17",
+   "region": "Europe",
+   "place": "Munich, Germany",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany reportedly funds about 6,000 Helsing HX-2 strike drones for Ukraine, deliveries from 2027",
+    "ja": "独、ウクライナ向けHelsing製HX-2攻撃ドローン約6,000機に資金拠出か　納入は2027年から",
+    "de": "Deutschland finanziert laut Bericht rund 6.000 Helsing-HX-2-Drohnen für die Ukraine, Lieferungen ab 2027"
+   },
+   "summary": {
+    "en": "Germany is funding about 6,000 HX-2 strike drones from Munich-based Helsing for Ukraine, with deliveries beginning in 2027, the Sueddeutsche Zeitung reported on Dec. 17 citing unnamed military sources; Helsing declined to comment. Earlier government papers put strike-drone procurement from Helsing and Stark Defence at 536 million euros within a 4.3 billion euro framework, Reuters noted.",
+    "ja": "ドイツはミュンヘンのHelsing製HX-2攻撃ドローン約6,000機をウクライナ向けに資金拠出し、納入は2027年に始まる見通しだと、匿名の軍関係者を引用して南ドイツ新聞が12月17日に報じた。Helsingはコメントを控えた。ロイターによると、政府文書ではHelsingとStark Defenceからの攻撃ドローン調達は43億ユーロの枠組みの中で5億3,600万ユーロとされていた。"
+   },
+   "sources": [
+    "Sueddeutsche Zeitung via Reuters",
+    "Global Banking & Finance"
+   ]
+  },
+  {
+   "id": "china-civilian-nuclear-roadmap-2030-dec17",
+   "region": "Asia-Pacific",
+   "place": "Beijing, China",
+   "field": "Science",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China issues civilian nuclear-technology roadmap to 2030 and 2035 across 13 agencies",
+    "ja": "中国、13機関で民生用原子力技術の2030・2035年ロードマップを発表",
+    "zh": "中国13部门发布民用核技术2030年和2035年发展路线图"
+   },
+   "summary": {
+    "en": "Thirteen Chinese agencies published guidance on Dec. 17 for non-power nuclear applications including isotopes, radiotherapy, food irradiation, industrial inspection and chip manufacturing. Beijing targets stable, self-reliant basic supply and internationally leading positions in some fields by 2030, and a high-level modern industrial system by 2035, supported by a proposed industry fund, the China Atomic Energy Authority and Xinhua reported.",
+    "ja": "中国の13機関は12月17日、同位体、放射線治療、食品照射、工業検査、半導体製造など非発電分野の原子力応用に関する指針を発表した。2030年までに基礎供給の安定・自立と一部分野での国際的先行を目指し、2035年までに高水準の現代産業体系を構築する目標で、産業基金の設立も提案されたと国家原子能機構と新華社が伝えた。"
+   },
+   "sources": [
+    "China Atomic Energy Authority",
+    "Xinhua",
+    "CCTV via Ifeng"
    ]
   },
   {
@@ -8604,20 +8683,23 @@
    "region": "Africa",
    "place": "Nigeria",
    "field": "Energy",
-   "date": "2026-12-16",
-   "tag": "CONFIRMED",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Nigeria grid collapses after 838.8 MW loss, generation falls to 0.5 MW",
-    "ja": "ナイジェリア送電網が崩壊、838.8MW喪失で発電量0.5MWに"
+    "en": "Nigeria's national grid collapses twice in under 24 hours, fourth failure of 2026",
+    "ja": "ナイジェリア送電網、24時間以内に2度崩壊　2026年4度目",
+    "fr": "Le réseau électrique nigérian s'effondre deux fois en moins de 24 heures, quatrième panne de 2026"
    },
    "summary": {
-    "en": "System operator NISO said Ughelli-Benin and Ughelli-Sapele 330 kV lines tripped at 13:05 on Dec. 16, removing 408.9 MW from Delta, while Okpai-Onitsha lines removed another 429 MW. Generation fell from 2,830.75 MW at 13:00 to 0.50 MW at 14:00; distribution allocation had recovered only to 300 MW by 16:41. The cause remains under investigation.",
-    "ja": "系統運用者NISOによると12月16日13時05分、330kV送電線の遮断でDeltaから408.9MW、Okpaiから429MWが失われた。発電量は13時の2,830.75MWから14時に0.50MWへ急落し、16時41分時点の配電割当は300MWまでしか回復しなかった。原因は調査中。"
+    "en": "Nigeria suffered a second nationwide grid collapse on Dec. 17, less than 24 hours after four 330 kV lines tripped on Dec. 16 and removed over 838 MW from a roughly 5,000 MW grid, taking generation to 0.5 MW. It was the fourth grid failure of 2026; installed capacity is about 13,000 MW, yet nearly 86 million Nigerians lack electricity access, figures cited by Reuters and the African Development Bank show, and restoration was still under way.",
+    "ja": "ナイジェリアでは12月17日、全国送電網が再び崩壊した。前日16日に330kV送電線4本が遮断され、約5,000MWの系統から838MW超が失われて発電量が0.5MWまで落ちてから24時間以内、2026年で4度目の崩壊となった。設備容量は約13,000MWある一方、約8,600万人が電力アクセスを欠くとロイターやアフリカ開発銀行の数値が示しており、復旧作業が続いていた。"
    },
    "sources": [
-    "Punch (NISO statement)",
-    "Vanguard",
-    "ThisDay"
+    "Al Jazeera/Reuters",
+    "AP via La Nacion",
+    "NISO via Nigerian outlets",
+    "Punch",
+    "Vanguard"
    ]
   },
   {
