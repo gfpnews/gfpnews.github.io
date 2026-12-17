@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "india-kolkata-shipping-corporation-fire-dec17",
+   "region": "Asia",
+   "place": "Kolkata, India",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Fire breaks out at Shipping Corporation building on Kolkata's Strand Road on Thursday morning; fire brigade at scene, casualties not yet reported",
+    "ja": "コルカタ・ストランド通りの海運公社ビルで木曜朝に火災　消防隊が現場へ、死傷者は未報告"
+   },
+   "sources": [
+    "Telegraph India",
+    "Aaj Tak"
+   ]
+  },
+  {
+   "id": "korea-cho-heedae-hearing",
+   "region": "Asia",
+   "place": "South Korea",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea Constitutional Court holds first full-bench deliberation on Chief Justice Cho Hee-dae impeachment, all nine justices meeting from 10 a.m.",
+    "ja": "韓国憲法裁、曺喜大最高裁長官弾劾で初の全員評議　裁判官9人全員が午前10時から協議"
+   },
+   "sources": [
+    "Korea Herald",
+    "SBS",
+    "Yonhap"
+   ]
+  },
+  {
    "id": "germany-mpox-828-four-year-high-dec17",
    "region": "Europe",
    "place": "Berlin, Germany",
@@ -31,25 +63,6 @@
     "La Prensa Panama citing INEC",
     "UN News (ECLAC regional context)"
    ]
-  },
-  {
-   "id": "us-epstein-act-ii-deadline-dec16",
-   "region": "Americas",
-   "place": "United States",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Trump strongly considering veto of Epstein Files Act II hours before midnight deadline, CNN reports; no veto announced by late evening",
-    "ja": "トランプ氏、深夜期限直前にエプスタイン文書法IIへの拒否権を強く検討とCNN　夜遅くまで発表なし"
-   },
-   "sources": [
-    "CNN",
-    "Reuters"
-   ],
-   "summary": {
-    "en": "CNN reported Dec. 16, citing two sources familiar with the matter, that President Trump was strongly considering vetoing the Epstein Files Transparency Act II hours before it would become law at midnight ET without his signature; no final decision was confirmed. The bill passed the House 419-4 on Dec. 1 and the Senate by unanimous consent Dec. 2, and would let victims, state attorneys general and members of Congress sue the Justice Department over withheld records. No signature or veto announcement was found through late Wednesday evening ET.",
-    "ja": "CNNは12月16日、事情に詳しい2人の話として、署名なしで東部時間深夜に成立するエプスタイン文書透明化法IIに対し、トランプ大統領が期限数時間前に拒否権行使を強く検討していると報じた。最終決定は確認されていない。同法案は12月1日に下院を419対4、12月2日に上院を全会一致で通過し、被害者・州司法長官・議員が司法省の非開示を提訴できるようにする。16日夜遅くまで署名・拒否権の発表は確認できなかった。"
-   }
   },
   {
    "id": "australia-nz-adelaide-toss-dec17",
@@ -3254,22 +3267,6 @@
    ]
   },
   {
-   "id": "korea-cho-heedae-hearing",
-   "region": "Asia",
-   "place": "South Korea",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Constitutional Court to hold first full-bench deliberation Dec. 17 on Chief Justice Cho Hee-dae impeachment; preparatory hearing Dec. 29",
-    "ja": "韓国憲法裁、17日に曺喜大最高裁長官弾劾の初の全員評議へ　29日に弁論準備期日"
-   },
-   "sources": [
-    "Yonhap",
-    "SBS",
-    "JoongAng Ilbo"
-   ]
-  },
-  {
    "id": "vietnam-fuel-decree",
    "region": "Asia",
    "place": "Vietnam",
@@ -4750,9 +4747,55 @@
    ]
   }
  ],
- "edition": "2026-12-17 13:41 JST",
+ "edition": "2026-12-17 14:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-epstein-act-ii-veto-dec16",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Trump vetoes Epstein Files Act II minutes before midnight deadline; House override vote expected Thursday",
+    "ja": "トランプ氏、深夜期限の数分前にエプスタイン文書法IIへ拒否権　下院は木曜に覆す投票へ",
+    "es": "Trump veta la Ley de Archivos Epstein II minutos antes del plazo de medianoche; la Camara votara el jueves para anular el veto",
+    "pt": "Trump veta a Lei dos Arquivos Epstein II minutos antes do prazo da meia-noite; Camara deve votar na quinta para derrubar o veto"
+   },
+   "summary": {
+    "en": "President Donald Trump late on Wednesday, Dec. 16, vetoed the Epstein Files Transparency Act II just before it would have become law at midnight ET without his signature, and the House clerk read the veto message on the floor, AP, CNN and USA TODAY reported. Trump called the bill unconstitutional in his message to Congress, AP reported. The bill passed the House 419-4 on Dec. 1 and the Senate by unanimous consent on Dec. 2; it would let survivors, state attorneys general and members of Congress sue the Justice Department over withheld Epstein records. The initial transparency law led to the release of 3.5 million pages, with about 2.5 million still not publicly released, CNN reported. Overriding the veto needs two-thirds of both chambers; the House was expected to take up an override on Thursday morning, AP reported, with the Senate possibly following quickly.",
+    "ja": "トランプ大統領は12月16日（水）夜遅く、署名なしで東部時間深夜に成立する直前だったエプスタイン文書透明化法IIに拒否権を行使し、下院書記官が本会議場で拒否権メッセージを読み上げた。AP、CNN、USA TODAYが報じた。APによるとトランプ氏は議会へのメッセージで同法案を違憲と主張した。同法案は12月1日に下院を419対4、12月2日に上院を全会一致で通過し、被害者・州司法長官・議員が司法省のエプスタイン文書非開示を提訴できるようにする内容。CNNによると当初の透明化法で350万ページが公開された一方、約250万ページが未公開のまま。拒否権を覆すには両院で3分の2が必要で、APによると下院は木曜午前に覆す投票に入る見通しで、上院も速やかに続く可能性がある。"
+   },
+   "sources": [
+    "Associated Press",
+    "CNN",
+    "USA TODAY",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "philippines-duterte-closing-verdict-dec17",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Sara Duterte impeachment verdict vote under way in Manila; 14 of 20 senator-judges needed to convict, judgment expected by evening",
+    "ja": "サラ・ドゥテルテ副大統領弾劾、評決投票がマニラで進行中　有罪には議員判事20人中14票、夕方に判断見通し"
+   },
+   "summary": {
+    "en": "The Philippine Senate impeachment court resumed at 1 p.m. Manila time on Dec. 17 to vote on whether to convict or acquit Vice President Sara Duterte over alleged unexplained wealth of about 817.9 million pesos, ABS-CBN, GMA and the Inquirer reported. Twenty senator-judges are expected to take part, so 14 guilty votes are needed to convict and seven votes against conviction would acquit her; each senator-judge may explain their vote for up to 15 minutes, with Senate President Sherwin Gatchalian voting last. The court spokesperson expected proceedings to run about five hours, with judgment around 6:00-6:30 p.m. Manila time, GMA reported. Conviction would remove Duterte and could permanently bar her from public office; the charge is the sole remaining article after closing arguments on Dec. 16, day 50 of the trial.",
+    "ja": "フィリピン上院の弾劾法廷は12月17日13時（マニラ時間）に再開し、約8億1,790万ペソの説明できない資産をめぐりサラ・ドゥテルテ副大統領を有罪とするか無罪とするかの評決投票に入った。ABS-CBN、GMA、インクワイアラーが報じた。参加する議員判事は20人の見通しで、有罪には14票が必要、無罪側7票で無罪となる。各議員判事は最大15分まで投票理由を説明でき、シャーウィン・ガチャリアン上院議長が最後に投票する。GMAによると法廷報道官は手続きが約5時間かかり、判断はマニラ時間18時〜18時30分ごろになるとの見通しを示した。有罪なら失職し、公職永久追放もあり得る。訴因は、審理50日目の16日に最終弁論が終わった残り1件のみ。"
+   },
+   "sources": [
+    "Philstar",
+    "ABS-CBN",
+    "GMA News",
+    "Inquirer (Cebu Daily News)"
+   ]
+  },
   {
    "id": "us-house-fisa-333-88-ndaa-205-216-dec16",
    "region": "North America",
@@ -10505,26 +10548,6 @@
     "JTBC",
     "Newsis",
     "Edaily / Korea Herald"
-   ]
-  },
-  {
-   "id": "philippines-duterte-closing-verdict-dec17",
-   "region": "Asia",
-   "place": "Philippines",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Sara Duterte impeachment closing ends; Senate vote set 1 p.m. Dec. 17 over alleged ₱817.9m unexplained wealth",
-    "ja": "サラ・ドゥテルテ副大統領弾劾、最終弁論終了　約8億1790万ペソの説明不能資産めぐり17日13時評決"
-   },
-   "summary": {
-    "en": "Closing arguments ran Dec. 16, day 50 of the trial, with 18 senator-judges present; lead prosecutor Gerville Luistro centred the case on the sworn asset declaration behind the ₱817m unexplained-wealth charge, the sole remaining article, while the defence attacked the forensic accountant's assumptions. Voting starts at 13:00 Manila time on Dec. 17; reporting indicates 20 participating senator-judges and a likely conviction threshold of 14, subject to final determination (15 if 22 are eligible). Conviction would mean removal and possible lifetime disqualification. Closing arguments ended on Dec. 16 (Day 50), adjourning at 5:10 p.m. PHT; prosecutors cited ₱85.34m combined after-tax income for Duterte and her husband in 2007-2025 against ₱817.87m in allegedly undeclared assets in 2022-2025, while the defence called the forensic estimate unreliable and sought acquittal. Senator-judges vote at 1 p.m. PHT on Dec. 17.",
-    "ja": "弾劾裁判50日目の12月16日、議員判事18人が出席して最終弁論が行われた。訴追側は8億1,700万ペソの説明できない資産をめぐる資産申告を中心に主張し、弁護側は法医学会計士の前提を批判した。評決投票は17日13時（マニラ時間）開始で、参加20人なら有罪には14票が必要となる見通しだが、最終確定は投票前（対象22人なら15票）。最終弁論は16日（審理50日目）17時10分（比時間）に終わった。訴追側は2007〜25年の夫妻の税引後所得計8,534万ペソに対し、2022〜25年に約8億1,787万ペソの未申告資産があると主張し、弁護側は鑑定推計の信頼性を否定して無罪を求めた。評決は17日13時（比時間）。"
-   },
-   "sources": [
-    "Philstar",
-    "ABS-CBN"
    ]
   },
   {
