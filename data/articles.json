@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "india-bsf-intruder-ferozepur-dec17",
+   "region": "Asia",
+   "place": "Ferozepur, India",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India's BSF says it killed armed intruder at Pakistan border in Ferozepur fog, recovering pistol and Pakistani ID",
+    "ja": "インド国境警備隊、濃霧のフィーローズプルで武装侵入者1人を射殺と発表　拳銃とパキスタンの身分証回収",
+    "hi": "बीएसएफ ने फिरोजपुर में घने कोहरे में सशस्त्र घुसपैठिए को मार गिराया, पिस्तौल और पाकिस्तानी पहचान पत्र बरामद"
+   },
+   "sources": [
+    "The Hindu",
+    "PTI",
+    "Economic Times"
+   ]
+  },
+  {
+   "id": "sudan-west-kordofan-drone-9-dec17",
+   "region": "Africa",
+   "place": "West Kordofan, Sudan",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Drone strike on passenger vehicle kills 9 civilians in Sudan's West Kordofan, local reports say (aggregator sourcing)",
+    "ja": "スーダン西コルドファンで乗用車へのドローン攻撃、民間人9人死亡と現地報道（集約ソース）"
+   },
+   "sources": [
+    "Sudan Tribune via roundup",
+    "Radio Dabanga via roundup"
+   ]
+  },
+  {
+   "id": "italy-budget-2027-maxi-amendment-dec17",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy rewrites 2027 budget in maxi-amendment; Chamber timetable slips two days, local reports say",
+    "ja": "イタリア、2027年予算を大型修正案で書き換え　下院日程は2日ずれ込みと現地報道",
+    "it": "Italia, manovra 2027 riscritta con maxi-emendamento; calendario della Camera slitta di due giorni"
+   },
+   "sources": [
+    "Italia Today"
+   ]
+  },
+  {
    "id": "europe-stoxx-rebound-tech-dec17",
    "region": "Europe",
    "place": "Europe",
@@ -150,14 +200,16 @@
    "place": "Germany",
    "field": "Politics",
    "date": "2026-12-17",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Bundestag reported to pass tenant-protection reform capping index-rent rises (single source so far)",
-    "ja": "独連邦議会、指数連動家賃の上限など借家人保護改革を可決と報道（現時点で単一ソース）"
+    "en": "Bundestag passes tenant-protection reform: furnished surcharge capped, index rents limited above 3% inflation",
+    "ja": "独連邦議会、借家人保護改革を可決　家具付き割増に上限、指数連動家賃も制限",
+    "de": "Bundestag beschließt Mieterschutzreform: Zuschlag für möblierte Wohnungen gedeckelt, Indexmieten begrenzt"
    },
    "sources": [
-    "Deutscher Mieterbund",
-    "dpa-AFX"
+    "Reuters",
+    "dpa-AFX",
+    "Deutscher Mieterbund"
    ]
   },
   {
@@ -182,14 +234,16 @@
    "region": "Africa",
    "place": "Ituri / North Kivu, DR Congo",
    "field": "Health",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "DR Congo Ebola outbreak enters eighth month with 13,377 cases and 6,682 deaths, CIDRAP reports (single source)",
-    "ja": "コンゴ民主共和国エボラ、8か月目に　感染1万3377人・死者6682人＝CIDRAP（単一ソース）"
+    "en": "DR Congo Ebola tallies conflict: 13,346 cases/6,678 deaths vs 13,392/6,710 in Dec. 17 INSP-based reports",
+    "ja": "コンゴ民主共和国エボラ、集計が食い違う　感染1万3346人・死者6678人と1万3392人・6710人の両報道"
    },
    "sources": [
-    "CIDRAP"
+    "SPA/QNA",
+    "Europa Press",
+    "IRC/ReliefWeb"
    ]
   },
   {
@@ -5082,7 +5136,7 @@
    ]
   }
  ],
- "edition": "2026-12-17 18:41 JST",
+ "edition": "2026-12-17 19:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -5111,6 +5165,28 @@
    ]
   },
   {
+   "id": "gaza-storm-floods-206-sites-dec17",
+   "region": "Middle East",
+   "place": "Gaza Strip",
+   "field": "Humanitarian",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Storm floods 206 displacement sites in Gaza; 2 killed, 28 wounded in Israeli attacks, reports say",
+    "ja": "ガザ、嵐で避難所206か所が浸水　イスラエル軍攻撃で2人死亡・28人負傷と報道",
+    "ar": "عاصفة تغمر 206 مواقع نزوح في غزة؛ قتيلان و28 جريحا في هجمات إسرائيلية بحسب تقارير"
+   },
+   "summary": {
+    "en": "Gaza's Winter Emergency Committee said on Dec. 17 that rainwater and sewage overflow had flooded 206 displacement sites, with civil defence handling 802 distress calls and 125 field missions, Al Jazeera Arabic and Anadolu reported. Gaza's government media office put the number affected since winter began above 500,000 displaced people in more than 120,000 families, with over 160,000 tents flooded in recent storms; an Al Jazeera correspondent put storm-related deaths at 18. Separately, medical sources reported 2 Palestinians killed and 28 wounded in Israeli attacks on Wednesday, and the Gaza Health Ministry reported 1,786 killed and 6,471 wounded since the October 2025 ceasefire, figures not independently verified.",
+    "ja": "ガザの冬季緊急委員会は12月17日、雨水と下水のあふれで避難所206か所が浸水し、民間防衛隊が救援要請802件と現場出動125件に対応したと発表したと、アルジャジーラ（アラビア語）とアナドル通信が報じた。ガザ政府メディア局は、冬の始まり以来の影響を避難民50万人超・12万世帯超、最近の嵐で浸水したテント16万張超とした。アルジャジーラ特派員は嵐関連の死者を18人とした。別に医療筋は水曜のイスラエル軍攻撃でパレスチナ人2人死亡・28人負傷と伝え、ガザ保健当局は2025年10月の停戦以降の死者1,786人・負傷者6,471人と発表した。これらの数字は独立に裏付けられていない。"
+   },
+   "sources": [
+    "Al Jazeera Arabic",
+    "Anadolu",
+    "Palestine Chronicle"
+   ]
+  },
+  {
    "id": "iea-coal-record-89bn-dec17",
    "region": "Global",
    "place": "Paris (IEA)",
@@ -5130,6 +5206,29 @@
     "IEA",
     "Reuters",
     "AFP"
+   ]
+  },
+  {
+   "id": "euro-area-cpi-final-37-nov-dec17",
+   "region": "Europe",
+   "place": "Euro area",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Euro-area inflation confirmed at 3.7% in November final reading, core 2.4%, Eurostat says",
+    "ja": "ユーロ圏11月インフレ率、確定値3.7％　コア2.4％＝ユーロスタット",
+    "fr": "Inflation en zone euro confirmée à 3,7 % en novembre, 2,4 % en sous-jacent, selon Eurostat",
+    "de": "Inflation im Euroraum im November bei 3,7 Prozent bestätigt, Kernrate 2,4 Prozent"
+   },
+   "summary": {
+    "en": "Eurostat's final release on Dec. 17 confirmed euro-area annual inflation at 3.7% in November, unchanged from the flash estimate and down from 4.0% in October, with prices down 0.6% month on month and core inflation at 2.4%, down from 2.6%. EU annual inflation was also 3.7%. The confirmation came hours before the European Central Bank's Dec. 17 rate decision, at which all 73 economists in a Reuters poll expected a 25-basis-point rise in the deposit rate to 2.75%.",
+    "ja": "ユーロスタットが12月17日に発表した確定値で、ユーロ圏の11月のインフレ率は前年同月比3.7％と速報値から変わらず、10月の4.0％から低下した。前月比は0.6％下落、コアインフレ率は2.4％で2.6％から下がった。EU全体も3.7％だった。発表は同日の欧州中央銀行（ECB）の金利決定の数時間前で、ロイター調査のエコノミスト73人全員が預金金利の0.25ポイント引き上げ（2.75％へ）を予想していた。"
+   },
+   "sources": [
+    "Eurostat",
+    "LiveSquawk",
+    "Reuters"
    ]
   },
   {
@@ -5220,6 +5319,26 @@
    ]
   },
   {
+   "id": "taiwan-china-xiamen-airport-kinmen-dec17",
+   "region": "Asia",
+   "place": "Kinmen / Xiamen",
+   "field": "Aviation",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan and China agree flight-safety measures for Xiamen airport 3 km from Kinmen",
+    "ja": "台湾と中国、金門島から3キロの廈門新空港で飛行安全措置に合意",
+    "zh": "台灣與中國就距金門3公里的廈門新機場達成飛航安全措施"
+   },
+   "summary": {
+    "en": "Taiwan announced on Dec. 17 that it had agreed flight-safety coordination with China for Xiamen's Xiang'an International Airport, which opens on Jan. 21, 2027 about 3 km from Taiwan-controlled Kinmen at the closest point and under 10 km from Kinmen's airport, Reuters reported. Taiwan air-traffic controllers visited Xiamen in April, a coordination mechanism was signed in November, and strict altitude separation and fixed routes were set; China's Taiwan Affairs Office said on Dec. 16 that multiple consultations had been held. Single-wire report carrying official statements from both sides.",
+    "ja": "台湾は12月17日、2027年1月21日に開港する廈門・翔安国際空港について中国と飛行安全の調整に合意したと発表したとロイターが報じた。同空港は台湾が実効支配する金門島に最短約3キロ、金門空港から10キロ未満の位置にある。台湾の航空管制官は4月に廈門を訪れ、11月に調整メカニズムが署名され、厳格な高度分離と固定経路が定められた。中国国務院台湾事務弁公室は16日、複数回の協議が行われたと述べた。両側の公式発表を伝える単一通信社の報道。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
    "id": "taiwan-cbc-hike-2125-dec17",
    "region": "Asia",
    "place": "Taiwan",
@@ -5276,15 +5395,16 @@
     "ja": "イスラエル、シリアで国連平和維持要員4人死亡を受け北部砲撃を停止"
    },
    "summary": {
-    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law. Nepal condemned the strike and demanded a full investigation on Dec. 17, Al Jazeera reported.",
-    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。ネパールは17日、砲撃を非難し完全な調査を要求したとアルジャジーラが報じた。"
+    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law. Nepal condemned the strike and demanded a full investigation on Dec. 17, Al Jazeera reported. UNDOF said on Dec. 17 that 11 injured peacekeepers were under treatment, 4 hospitalised in Israel and 7 at its Camp Faouar medical facility in Syria, Anadolu reported.",
+    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。ネパールは17日、砲撃を非難し完全な調査を要求したとアルジャジーラが報じた。 UNDOFは12月17日、負傷した隊員11人が治療中で、4人がイスラエルで入院、7人がシリアのファウアール駐屯地医療施設で治療を受けていると述べたとアナドル通信が報じた。"
    },
    "sources": [
     "CNN",
     "Times of Israel",
     "Haaretz",
     "UNDOF",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Anadolu"
    ]
   },
   {
@@ -5295,18 +5415,18 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "19 rescued, 7 missing after Saudi-linked tanker Lilac sinks off Djibouti",
-    "ja": "ジブチ沖でサウジ系タンカー沈没、19人救助・7人不明"
+    "en": "19 rescued after tanker Lilac sinks off Djibouti; missing count disputed, 4 or 7",
+    "ja": "ジブチ沖でタンカー「ライラック」沈没、19人救助　行方不明は4人か7人か情報錯綜"
    },
    "summary": {
-    "en": "Djibouti said on Dec. 17 that 19 of the 26 people aboard the Dominica-flagged tanker MT Lilac, 23 sailors and 3 security personnel, had been rescued and search continued for seven, after an unknown projectile struck it about 61 km northeast of Djibouti near Bab el-Mandeb and it sank, Reuters and AP reported. The Saudi Bakri Group-linked vessel had discharged its petroleum cargo at Djibouti and was bound for Fujairah; no party has claimed the attack.",
-    "ja": "ドミニカ船籍タンカー「MT Lilac」がジブチ北東約61キロのバブ・エル・マンデブ海峡近くで正体不明の飛翔体を受けて沈没し、乗員26人（船員23人、警備員3人）のうち19人が救助され、7人の捜索が続いているとジブチ当局が17日に発表した。ロイターとAPが報じた。サウジのバクリ・グループ系の船で、ジブチで石油貨物を降ろしフジャイラへ向かう途中だった。攻撃を主張する者はいない。"
+    "en": "Nineteen people were rescued after the tanker MT Lilac sank off Djibouti near Bab el-Mandeb after being struck by an unknown projectile on Dec. 16, but reports conflict on how many remain missing. Djibouti said 19 of 26 aboard (23 sailors and 3 security personnel) were rescued with seven still sought, Reuters and AP reported; India's shipping minister and foreign ministry said on Dec. 17 that 23 were aboard, 19 rescued and 4 missing, including 2 of 12 Indian nationals, with a Djibouti Coast Guard search continuing. Flag and operator descriptions also conflict between reports and are not asserted here.",
+    "ja": "12月16日に未知の飛翔体を受けてバブ・エル・マンデブ海峡近くのジブチ沖で沈没したタンカー「ライラック」から19人が救助されたが、行方不明者数は情報が錯綜している。ジブチ側は乗船26人（船員23人・警備員3人）中19人を救助し7人を捜索中と述べたとロイターとAPが報じた一方、インドの海運相と外務省は17日、乗船23人・救助19人・行方不明4人（インド人12人中2人を含む）とし、ジブチ沿岸警備隊の捜索が続いていると述べた。船籍や運航者に関する説明も報道間で食い違うため、ここでは断定しない。"
    },
    "sources": [
     "Reuters",
     "AP",
-    "Al Jazeera",
-    "UKMTO"
+    "Deccan Herald",
+    "Telegraph India"
    ]
   },
   {
