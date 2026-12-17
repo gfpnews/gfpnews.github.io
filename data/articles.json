@@ -1,6 +1,53 @@
 {
  "briefs": [
   {
+   "id": "drcongo-ebola-8th-month-13377-dec16",
+   "region": "Africa",
+   "place": "Ituri / North Kivu, DR Congo",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "DR Congo Ebola outbreak enters eighth month with 13,377 cases and 6,682 deaths, CIDRAP reports (single source)",
+    "ja": "コンゴ民主共和国エボラ、8か月目に　感染1万3377人・死者6682人＝CIDRAP（単一ソース）"
+   },
+   "sources": [
+    "CIDRAP"
+   ]
+  },
+  {
+   "id": "iran-pezeshkian-talks-hormuz-dec16",
+   "region": "Middle East",
+   "place": "Tehran / Strait of Hormuz, Iran",
+   "field": "War / Energy",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran's Pezeshkian open to talks but says Tehran will never bow; oil and Hormuz mine claims disputed",
+    "ja": "イラン大統領、協議には前向きも「決して屈しない」　石油販売とホルムズ機雷の主張は対立"
+   },
+   "sources": [
+    "Al Jazeera citing IRNA",
+    "Tasnim"
+   ]
+  },
+  {
+   "id": "france-business-climate-95-dec17",
+   "region": "Europe",
+   "place": "France",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France business climate edges up to 95 in December, still below 100 long-run average, INSEE says",
+    "ja": "フランス企業景況感、12月は95に小幅上昇　長期平均100には届かず＝INSEE"
+   },
+   "sources": [
+    "INSEE",
+    "Zone Bourse / AOF"
+   ]
+  },
+  {
    "id": "australia-jobs-nov-17900-dec17",
    "region": "Oceania",
    "place": "Canberra, Australia",
@@ -204,24 +251,6 @@
    "sources": [
     "La Prensa Panama citing INEC",
     "UN News (ECLAC regional context)"
-   ]
-  },
-  {
-   "id": "australia-nz-adelaide-toss-dec17",
-   "region": "Oceania",
-   "place": "Adelaide, Australia",
-   "field": "Sport",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Adelaide Test day 1: New Zealand pass 166 for two as Latham falls for 82 after 134-run opening stand",
-    "ja": "アデレード第2テスト初日、NZは166/2超　レイサム82点でアウト、オープニング134ラン"
-   },
-   "sources": [
-    "CNA / Reuters",
-    "Fox Sports Australia",
-    "ESPNcricinfo",
-    "Cricket Addictor"
    ]
   },
   {
@@ -430,12 +459,13 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Adelaide Test: New Zealand 167 for three, Latham 82 out to Starc, Conway 61",
-    "ja": "アデレード・テスト、NZは167/3　レイサム82でスタークに倒れ、コンウェイ61"
+    "en": "Adelaide Test day 1: New Zealand 240 for four at stumps after record 134-run opening stand",
+    "ja": "アデレード第2テスト初日、NZは240/4で終了　オープニング134ランは豪州でのNZ記録"
    },
    "sources": [
-    "ESPNcricinfo",
-    "Straits Times"
+    "CNA / Reuters / AAP",
+    "Fox Sports Australia",
+    "Cricket World"
    ]
   },
   {
@@ -4890,9 +4920,99 @@
    ]
   }
  ],
- "edition": "2026-12-17 17:11 JST",
+ "edition": "2026-12-17 17:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "france-trafficker-freed-court-delay-dec17",
+   "region": "Europe",
+   "place": "Conde-sur-Sarthe / Paris, France",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Major drug trafficker freed in France after appeal court rules two days past legal deadline; minister orders inquiry",
+    "ja": "フランス、麻薬密売の大物が釈放　控訴院の判断が法定期限を2日超過、法相が調査指示",
+    "fr": "Un gros trafiquant de drogue libere en France apres une decision de la cour d'appel rendue deux jours trop tard; enquete ordonnee"
+   },
+   "summary": {
+    "en": "A man sentenced to 12 years for drug trafficking and held in the high-security Conde-sur-Sarthe prison was automatically released on Dec. 10 because the Paris appeal court ruled on his release request two days after the legal two-month deadline, which expired at midnight on Dec. 8, Le Monde reported on Dec. 16 and French morning media led with on Dec. 17. Justice Minister Gerald Darmanin has ordered an internal inquiry through the Inspectorate General of Justice.",
+    "ja": "麻薬密売で懲役12年の刑を受け、厳重警備のコンデ＝シュル＝サルト刑務所に収容されていた男が12月10日に自動釈放された。パリ控訴院が釈放請求への判断を、12月8日深夜に切れた2か月の法定期限の2日後に下したためで、ル・モンド紙が16日に報じ、17日朝のフランス各メディアが大きく扱った。ジェラルド・ダルマナン法相は司法監察総局による内部調査を指示した。"
+   },
+   "sources": [
+    "Le Monde",
+    "Europe 1",
+    "BFM"
+   ]
+  },
+  {
+   "id": "zaporizhzhia-strikes-dec17",
+   "region": "Europe",
+   "place": "Zaporizhzhia, Ukraine",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Russia launches 152 drones at Ukraine overnight; 105 downed, Zaporizhzhia strike kills 1, injures 23",
+    "ja": "ロシア、夜間に無人機152機でウクライナ攻撃　105機撃墜・制圧、ザポリージャでは1人死亡・23人負傷"
+   },
+   "summary": {
+    "en": "Russia launched 152 strike drones at Ukraine overnight on Dec. 16-17, including 90 jet-powered Shaheds plus Gerbera and Parodiya decoys, and Ukrainian air defences shot down or suppressed 105 by 08:30 Kyiv time, the Ukrainian Air Force said, with impacts at 19 locations and debris at 8. In Zaporizhzhia, strikes killed one person and injured 23, including 2 children, regional officials and emergency services said; Kharkiv region reported 4 killed and 36 affected over 24 hours. Russia denies deliberately targeting civilians.",
+    "ja": "ロシアは16日夜から17日にかけて、ジェット推進型シャヘド90機とジェルベラ、パロディヤの囮機を含む攻撃無人機152機でウクライナを攻撃し、ウクライナ防空部隊はキーウ時間17日午前8時30分までに105機を撃墜または制圧したとウクライナ空軍が発表した。着弾は19か所、残骸落下は8か所。ザポリージャでは1人が死亡し、子ども2人を含む23人が負傷したと州当局と緊急当局が発表した。ハルキウ州では24時間で4人が死亡、36人が影響を受けた。ロシアは民間人を意図的に狙うことを否定している。"
+   },
+   "sources": [
+    "Ukrainian Air Force via Ukrainska Pravda",
+    "Hromadske",
+    "RBC-Ukraine",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "peru-huancavelica-landslide-dec16",
+   "region": "Americas",
+   "place": "Ascension, Huancavelica, Peru",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Peru Huancavelica landslide toll rises to 13 dead, 10 injured, 4 missing; 23 homes destroyed",
+    "ja": "ペルー・ワンカベリカ土砂崩れ、死者13人に　負傷10人・不明4人、住宅23棟全壊",
+    "es": "Deslizamiento en Huancavelica, Peru: sube a 13 muertos, 10 heridos y 4 desaparecidos; 23 viviendas destruidas",
+    "pt": "Deslizamento em Huancavelica, no Peru: sobe para 13 mortos, 10 feridos e 4 desaparecidos; 23 casas destruidas"
+   },
+   "summary": {
+    "en": "The death toll from the Dec. 16 evening landslide in Ascension, Huancavelica, rose to 13, with 10 injured and 4 missing, Peru's national emergency operations centre (COEN/INDECI) said in an update reported Dec. 17; 68 people were left destitute and 127 affected, with 23 homes destroyed, 54 damaged and 500 metres of local road cut. Earlier regional reports still carried 6 dead, so the count is a rising official tally, not a settled final figure.",
+    "ja": "16日夕方にペルー・ワンカベリカ州アセンシオンで起きた土砂崩れの死者は13人に増え、負傷10人、不明4人となったと、国家緊急対策センター（COEN/INDECI）の更新を17日に各紙が報じた。被災で住まいを失った人は68人、影響を受けた人は127人、住宅23棟が全壊、54棟が損壊し、地方道500メートルが寸断された。州当局の当初の集計は死者6人で、数字はなお上昇中の公式集計であり最終確定ではない。"
+   },
+   "sources": [
+    "Infobae (COEN/INDECI)",
+    "EFE",
+    "Diario Correo",
+    "Caretas",
+    "RPP"
+   ]
+  },
+  {
+   "id": "philippines-duterte-closing-verdict-dec17",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Duterte impeachment vote narrows: 11 guilty, 3 not guilty, 1 abstain; 14 of 20 needed to convict",
+    "ja": "ドゥテルテ副大統領弾劾投票、接戦に　有罪11・無罪3・棄権1、有罪には20人中14票必要"
+   },
+   "summary": {
+    "en": "Fifteen of 20 eligible senator-judges had voted by late afternoon Manila time on Dec. 17 in Vice President Sara Duterte's impeachment trial: 11 guilty, 3 not guilty and 1 abstention (Alan Peter Cayetano's mistrial vote), GMA News and Reuters reported. Conviction on Article II, alleging 817.87 million pesos in undeclared or unexplained wealth, requires 14 guilty votes, so prosecutors need 3 of the remaining 5; anything below 14 acquits. The final verdict had not yet been reached.",
+    "ja": "サラ・ドゥテルテ副大統領の弾劾裁判で、マニラ時間17日夕方までに投票資格のある20人の上院議員判事のうち15人が投票し、有罪11票、無罪3票、棄権1票となったとGMAニュースとロイターが報じた。8億1787万ペソの申告漏れ・説明不能な資産を問う第2条で有罪とするには14票が必要で、訴追側は残り5票のうち3票を要する。14票未満なら無罪となる。最終評決はまだ出ていない。"
+   },
+   "sources": [
+    "GMA News",
+    "Reuters",
+    "SunStar"
+   ]
+  },
   {
    "id": "berlin-rigaer94-final-132-detained-dec16",
    "region": "Europe",
@@ -5009,19 +5129,22 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine toll rises to 33 as 15 more bodies located; 29 still feared trapped in West Bengal",
-    "ja": "西ベンガル・チナクリ炭鉱、さらに15人の遺体位置を確認し死者33人に　29人が依然閉じ込められた恐れ",
+    "en": "Chinakuri mine toll 33, manager arrested as third accused; 29 still feared trapped in West Bengal",
+    "ja": "西ベンガル・チナクリ炭鉱、死者33人　鉱山責任者を3人目の容疑者として逮捕、29人が依然閉じ込められた恐れ",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund.",
-    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。"
+    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44.",
+    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。"
    },
    "sources": [
     "PTI via The Week",
     "Reuters",
     "Times of India",
-    "Assam Tribune"
+    "Assam Tribune",
+    "The Hindu",
+    "Outlook India",
+    "News18"
    ]
   },
   {
@@ -5223,28 +5346,6 @@
    ]
   },
   {
-   "id": "peru-huancavelica-landslide-dec16",
-   "region": "Americas",
-   "place": "Ascension, Huancavelica, Peru",
-   "field": "Disaster",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Landslide buries 5 homes in Peru's Huancavelica; at least 6 dead, 4 missing, 10 injured",
-    "ja": "ペルー・ワンカベリカで土砂崩れ、住宅5棟埋没　少なくとも6人死亡・4人不明・10人負傷",
-    "es": "Deslizamiento sepulta 5 viviendas en Huancavelica, Peru; al menos 6 muertos, 4 desaparecidos y 10 heridos",
-    "pt": "Deslizamento soterra 5 casas em Huancavelica, no Peru; pelo menos 6 mortos, 4 desaparecidos e 10 feridos"
-   },
-   "summary": {
-    "en": "A mud-and-rock slide at about 18:30 local time on Dec. 16 in Ascension, Huancavelica, buried five homes, killing six members of one family, leaving four people missing and injuring ten, RPP and EFE reported, citing the regional emergency operations centre. Officials preliminarily attributed the slide to the collapse of a stream conduit, and rescue work continued overnight.",
-    "ja": "12月16日現地時間18時30分ごろ、ペルー・ワンカベリカ州アセンシオンで泥と岩の土砂崩れが発生し住宅5棟が埋没、1家族の6人が死亡、4人が行方不明、10人が負傷した。RPPとEFEが州緊急対策センターの情報として報じた。当局は小川の導水路の崩壊が原因との見方を暫定的に示し、救助活動は夜通し続いた。"
-   },
-   "sources": [
-    "RPP",
-    "EFE"
-   ]
-  },
-  {
    "id": "china-space-safety-centres-dec17",
    "region": "Asia-Pacific",
    "place": "Beijing, China",
@@ -5286,28 +5387,6 @@
     "Yonhap",
     "YTN",
     "Newsis"
-   ]
-  },
-  {
-   "id": "philippines-duterte-closing-verdict-dec17",
-   "region": "Asia",
-   "place": "Philippines",
-   "field": "Politics",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Duterte impeachment vote: 7 guilty, 1 acquit, 1 abstain so far; 14 of 20 needed to convict",
-    "ja": "ドゥテルテ副大統領弾劾投票、途中経過は有罪7・無罪1・棄権1　有罪には20人中14票必要"
-   },
-   "summary": {
-    "en": "By about 3:01 p.m. Manila time on Dec. 17, senator-judges Aquino, Pia Cayetano, Ejercito, Escudero, Hontiveros, Lacson and Lapid had voted guilty on Article II (817.87 million pesos of allegedly unexplained wealth, 2022-25); Bong Go voted to acquit and Alan Peter Cayetano's mistrial vote was recorded as an abstention. Four senators were ruled unable to participate, fixing the conviction threshold at 14 of 20. The final verdict had not yet been reached.",
-    "ja": "マニラ時間17日15時01分ごろまでに有罪7票、無罪1票、棄権1票となった。ピア・カエタノ議員は多数派以外で初めて有罪に投票した。4議員が投票不可とされ、有罪ラインは20人中14票。最終判決はまだ出ていない。"
-   },
-   "sources": [
-    "Inquirer",
-    "Philstar",
-    "GMA News Online",
-    "SunStar"
    ]
   },
   {
@@ -5757,25 +5836,6 @@
     "teleSUR / AFP",
     "El Pais Colombia",
     "Cambio Colombia"
-   ]
-  },
-  {
-   "id": "zaporizhzhia-strikes-dec17",
-   "region": "Europe",
-   "place": "Zaporizhzhia, Ukraine",
-   "field": "War",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Russian overnight strikes kill one, injure 23 including 2 children in Zaporizhzhia",
-    "ja": "ザポリージャ夜間攻撃で1人死亡、子ども2人含む23人負傷（単一ワイヤー）"
-   },
-   "summary": {
-    "en": "Russian strikes overnight killed one person and injured 23 in the southeastern Ukrainian city of Zaporizhzhia, regional Governor Mykhailo Semikin said on Telegram on Dec. 17, Reuters reported. Two children were among the injured. Russia denies deliberately targeting civilians. This rests on the governor's statement via a single wire and is labelled accordingly.",
-    "ja": "ウクライナ南東部ザポリージャへのロシアの夜間攻撃で1人が死亡し、子ども2人を含む23人が負傷したと、セミキン州知事が17日にTelegramで発表したとロイターが報じた。ロシアは民間人を意図的に狙うことを否定している。州知事発表に基づく単一ワイヤーのため、その旨を明記する。"
-   },
-   "sources": [
-    "Reuters"
    ]
   },
   {
