@@ -1,6 +1,102 @@
 {
  "briefs": [
   {
+   "id": "peru-vizcarra-appeal-postponed-dec17",
+   "region": "Americas",
+   "place": "Lima, Peru",
+   "field": "Politics / Justice",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Peru court postpones Vizcarra appeal ruling on 14-year bribery sentence to Friday Dec. 18",
+    "ja": "ペルー裁判所、ビスカラ元大統領の懲役14年控訴審判決を18日に延期",
+    "es": "Tribunal peruano aplaza al viernes 18 el fallo de la apelación de Vizcarra contra su condena de 14 años"
+   },
+   "sources": [
+    "EFE via ABC Color"
+   ]
+  },
+  {
+   "id": "uk-burnham-smartphones-under11-dec17",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Society / Technology",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK PM Burnham to consult on guidance advising no smartphones for children under 11",
+    "ja": "英バーナム首相、11歳未満へのスマートフォン禁止指針を諮問へ",
+    "fr": "Le Premier ministre britannique Burnham consultera sur l'interdiction des smartphones avant 11 ans"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "india-diesel-windfall-tax-cut-dec17",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy / Energy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India cuts diesel export windfall tax from Rs 8 to Rs 0.50 a litre, aviation fuel tax to zero",
+    "ja": "インド、ディーゼル輸出の棚ぼた税を1リットル8ルピーから0.5ルピーに引き下げ",
+    "hi": "भारत ने डीजल निर्यात विंडफॉल टैक्स 8 रुपये से घटाकर 0.50 रुपये प्रति लीटर किया"
+   },
+   "sources": [
+    "Reuters (government order)"
+   ]
+  },
+  {
+   "id": "australia-gst-108bn-dec17",
+   "region": "Oceania",
+   "place": "Canberra, Australia",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Australia to distribute A$108.4 billion in GST this year, every state's share rising, treasurer says",
+    "ja": "豪州、今年度のGST分配は1,084億豪ドル、全州の取り分が増加と財務相",
+    "es": "Australia distribuirá 108.400 millones de dólares australianos del GST este año, según el tesorero"
+   },
+   "sources": [
+    "Australian Treasurer release Dec. 17"
+   ]
+  },
+  {
+   "id": "china-crossborder-166tn-november-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China November cross-border receipts and payments total $1.66 trillion, up 28% year on year",
+    "ja": "中国の11月のクロスボーダー受払総額1.66兆ドル、前年比28%増",
+    "zh": "中国11月跨境收支总额1.66万亿美元，同比增长28%"
+   },
+   "sources": [
+    "CCTV News citing SAFE data"
+   ]
+  },
+  {
+   "id": "france-serge-moati-dies-80-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Culture",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "French journalist and documentarist Serge Moati dies aged 80",
+    "ja": "フランスのジャーナリスト、ドキュメンタリー作家セルジュ・モアティ氏が80歳で死去",
+    "fr": "Le journaliste et documentariste Serge Moati est mort à 80 ans"
+   },
+   "sources": [
+    "AFP"
+   ]
+  },
+  {
    "id": "spain-handover-meeting-moncloa-dec17",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -5804,7 +5900,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 04:41 JST",
+ "edition": "2026-12-18 05:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -5831,6 +5927,89 @@
     "Reuters",
     "Al Jazeera",
     "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "taiwan-foxconn-nvidia-chips-stolen-dec17",
+   "region": "Asia",
+   "place": "Hsinchu, Taiwan",
+   "field": "Technology / Crime",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nearly 100 Nvidia chips worth over $600,000 stolen from Foxconn subsidiary in Taiwan, reports say",
+    "ja": "台湾の鴻海子会社からNVIDIAチップ約100個、60万ドル超相当が盗難か",
+    "zh": "台湾鸿海子公司近100颗英伟达芯片被盗，价值逾60万美元，据报道"
+   },
+   "summary": {
+    "en": "Foxconn said on Dec. 17 it had reported irregularities to police and dismissed staff after Taiwan's TVBS reported that nearly 100 Nvidia chips worth more than NT$20 million ($604,833) were stolen from subsidiary Ingrasys's Hsinchu factory and sold to Hong Kong and China, with at least 10 people including managers suspected. Reuters said it could not independently verify the theft details; Taiwan authorities confirmed an active investigation is under way.",
+    "ja": "鴻海（フォックスコン）は12月17日、台湾TVBSが子会社イングラシスの新竹工場から2,000万台湾ドル（60万4,833ドル）超相当のNVIDIAチップ約100個が盗まれ香港・中国に売却されたと報じたことを受け、警察に通報し従業員を解雇したと発表した。管理職を含む少なくとも10人が関与を疑われている。ロイターは盗難の詳細を独自に確認できていないとし、台湾当局は捜査中であることを認めた。"
+   },
+   "sources": [
+    "Reuters",
+    "TVBS"
+   ]
+  },
+  {
+   "id": "south-sudan-unmiss-500-killed-dec17",
+   "region": "Africa",
+   "place": "South Sudan / United Nations",
+   "field": "Conflict / Human rights",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "More than 500 civilians killed in South Sudan in three months, UN mission reports",
+    "ja": "南スーダンで3か月に民間人500人超が死亡、国連ミッション報告",
+    "fr": "Plus de 500 civils tués au Soudan du Sud en trois mois, selon la mission de l'ONU"
+   },
+   "summary": {
+    "en": "More than 500 civilians were killed in South Sudan over a three-month period, the UN Mission in South Sudan (UNMISS) reported on Dec. 17, as fighting between government and opposition-aligned forces spread. Separately the same day, Britain froze assets and imposed travel bans on four South Sudanese military leaders over atrocities and announced 6.5 million pounds in additional aid ahead of the February 2027 election.",
+    "ja": "南スーダンで3か月間に500人を超える民間人が死亡したと、国連南スーダン派遣団（UNMISS）が12月17日に報告した。政府軍と反政府系勢力の戦闘が広がっている。同日、英国は残虐行為を理由に南スーダンの軍幹部4人の資産凍結と渡航禁止を科し、2027年2月の選挙を前に650万ポンドの追加支援を発表した。"
+   },
+   "sources": [
+    "UN News (UNMISS report)",
+    "UK government via UN reporting"
+   ]
+  },
+  {
+   "id": "france-road-deaths-november-203-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "203 people died on mainland French roads in November, down 26% from a year earlier",
+    "ja": "フランス本土の11月の交通事故死者203人、前年比26%減",
+    "fr": "203 morts sur les routes de France métropolitaine en novembre, en baisse de 26 % sur un an"
+   },
+   "summary": {
+    "en": "A provisional toll published on Dec. 17 put deaths on mainland French roads in November at 203, down 26% from November 2025, with a further 20 people killed in overseas territories, AFP reported citing official road-safety figures.",
+    "ja": "12月17日に公表された暫定集計によると、フランス本土で11月に交通事故で死亡した人は203人で、2025年11月から26%減少した。海外領土ではさらに20人が死亡した。AFPが公式の交通安全統計を引用して報じた。"
+   },
+   "sources": [
+    "AFP via Boursorama",
+    "Sud Ouest"
+   ]
+  },
+  {
+   "id": "belarus-lukashenko-ukraine-grain-dec17",
+   "region": "Europe",
+   "place": "Minsk, Belarus",
+   "field": "Politics / War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lukashenko says US plan for Ukraine grain exports via Belarus needs Putin's approval",
+    "ja": "ルカシェンコ氏、ベラルーシ経由のウクライナ穀物輸出案はプーチン氏の承認が必要と表明",
+    "de": "Lukaschenko: US-Plan für ukrainische Getreideexporte über Belarus braucht Putins Zustimmung"
+   },
+   "summary": {
+    "en": "Belarusian President Alexander Lukashenko said on Dec. 17 that a US proposal to export Ukrainian grain through Belarus would need Russian President Vladimir Putin's approval, and that the European Union should also be brought into the arrangement, Reuters reported.",
+    "ja": "ベラルーシのルカシェンコ大統領は12月17日、ウクライナ産穀物をベラルーシ経由で輸出する米国の提案にはロシアのプーチン大統領の承認が必要で、欧州連合（EU）も関与させるべきだと述べた。ロイターが報じた。"
+   },
+   "sources": [
+    "Reuters"
    ]
   },
   {
@@ -6064,13 +6243,14 @@
     "ar": "إيران أصابت 8 ناقلات نفط على الأقل خلال 24 ساعة، وهو أكبر عدد يومي منذ بدء الحرب، بحسب مصادر بحرية"
    },
    "summary": {
-    "en": "Maritime security sources said on Dec. 17 that Iran struck at least eight tankers across the Middle East in 24 hours, the most in one day since the US-Israeli war began in February; six were carrying crude. Incidents included two drone-hit tankers off Basra, at least two damaged near ship-to-ship transfers off Fujairah, and one hit by an unknown projectile crossing Hormuz, UKMTO reported. The IRGC Navy separately claimed two tankers exploded east of Hormuz after hitting naval mines, which Reuters could not independently verify.",
-    "ja": "海事安全関係者は12月17日、イランが24時間で中東全域のタンカー少なくとも8隻を攻撃したと明らかにした。2月に米・イスラエルとの戦争が始まって以来、1日としては最多で、うち6隻は原油を積んでいた。バスラ沖でドローン攻撃を受けた2隻、フジャイラ沖の積み替え付近で損傷した少なくとも2隻、ホルムズ海峡通過中に正体不明の飛翔体を受けた1隻が含まれる（UKMTO）。革命防衛隊海軍は別途、ホルムズ東方で機雷に触れて爆発したタンカー2隻を主張したが、ロイターは独自に確認できていない。"
+    "en": "Maritime security sources said on Dec. 17 that Iran struck at least eight tankers across the Middle East in 24 hours, the most in one day since the US-Israeli war began in February; six were carrying crude. Incidents included two drone-hit tankers off Basra, at least two damaged near ship-to-ship transfers off Fujairah, and one hit by an unknown projectile crossing Hormuz, UKMTO reported. The IRGC Navy separately claimed two tankers exploded east of Hormuz after hitting naval mines, which Reuters could not independently verify. Later on Dec. 17 the British maritime authority reported projectile debris fell on ship decks at Fujairah in the UAE causing minor damage, Iran's army via IRNA claimed a ship caught fire east of Hormuz after hitting a sea mine, and Foreign Minister Abbas Araghchi said no serious negotiation process with the United States currently exists, Al Jazeera reported.",
+    "ja": "海事安全関係者は12月17日、イランが24時間で中東全域のタンカー少なくとも8隻を攻撃したと明らかにした。2月に米・イスラエルとの戦争が始まって以来、1日としては最多で、うち6隻は原油を積んでいた。バスラ沖でドローン攻撃を受けた2隻、フジャイラ沖の積み替え付近で損傷した少なくとも2隻、ホルムズ海峡通過中に正体不明の飛翔体を受けた1隻が含まれる（UKMTO）。革命防衛隊海軍は別途、ホルムズ東方で機雷に触れて爆発したタンカー2隻を主張したが、ロイターは独自に確認できていない。その後17日、英海事当局はUAEフジャイラで船舶の甲板に飛翔体の破片が落下し軽微な損傷が出たと報告し、イラン軍はIRNAを通じてホルムズ海峡東方で船舶が機雷に触れて炎上したと主張、アラグチ外相は米国との本格的な交渉プロセスは現在存在しないと述べたとアルジャジーラが報じた。"
    },
    "sources": [
     "Reuters via Al Jazeera",
     "Jerusalem Post",
-    "UKMTO via Gulf News"
+    "UKMTO via Gulf News",
+    "Al Jazeera live blog (IRNA/UKMTO)"
    ]
   },
   {
@@ -7581,21 +7761,23 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Peru Huancavelica landslide toll rises to 13 dead, 10 injured, 4 missing; 23 homes destroyed",
-    "ja": "ペルー・ワンカベリカ土砂崩れ、死者13人に　負傷10人・不明4人、住宅23棟全壊",
+    "en": "Peru Huancavelica landslide toll rises to 13 dead, 12 injured, 4 missing; 23 homes destroyed",
+    "ja": "ペルー・ワンカベリカ地滑り、死者13人・負傷12人・行方不明4人に　住宅23棟倒壊",
     "es": "Deslizamiento en Huancavelica, Peru: sube a 13 muertos, 10 heridos y 4 desaparecidos; 23 viviendas destruidas",
     "pt": "Deslizamento em Huancavelica, no Peru: sobe para 13 mortos, 10 feridos e 4 desaparecidos; 23 casas destruidas"
    },
    "summary": {
-    "en": "The death toll from the Dec. 16 evening landslide in Ascension, Huancavelica, rose to 13, with 10 injured and 4 missing, Peru's national emergency operations centre (COEN/INDECI) said in an update reported Dec. 17; 68 people were left destitute and 127 affected, with 23 homes destroyed, 54 damaged and 500 metres of local road cut. Earlier regional reports still carried 6 dead, so the count is a rising official tally, not a settled final figure.",
-    "ja": "16日夕方にペルー・ワンカベリカ州アセンシオンで起きた土砂崩れの死者は13人に増え、負傷10人、不明4人となったと、国家緊急対策センター（COEN/INDECI）の更新を17日に各紙が報じた。被災で住まいを失った人は68人、影響を受けた人は127人、住宅23棟が全壊、54棟が損壊し、地方道500メートルが寸断された。州当局の当初の集計は死者6人で、数字はなお上昇中の公式集計であり最終確定ではない。"
+    "en": "The death toll from the Dec. 16 evening landslide in Ascension, Huancavelica, rose to 13, with 12 injured (7 seriously) and 4 missing, Peru's national emergency operations centre (COEN/INDECI) said in updates reported Dec. 17; 68 people were left destitute and 127 affected, with 23 homes destroyed and 54 damaged. One regional report cited 15 missing, so the missing count remains disputed; the mayor requested an emergency declaration on Dec. 17.",
+    "ja": "ペルー・ワンカベリカ州アセンシオンで16日夜に起きた地滑りの死者は13人に増え、負傷者は12人（うち7人重傷）、行方不明者は4人となったと、国家緊急対策センター（COEN/INDECI）の更新を17日の報道が伝えた。68人が家を失い127人が被災、住宅23棟が倒壊し54棟が損壊した。地元紙の一つは行方不明15人と伝えており、人数には食い違いがある。市長は17日に非常事態宣言を求めた。"
    },
    "sources": [
     "Infobae (COEN/INDECI)",
     "EFE",
     "Diario Correo",
     "Caretas",
-    "RPP"
+    "RPP",
+    "El Pais",
+    "El Comercio"
    ]
   },
   {
@@ -7632,11 +7814,12 @@
     "it": "Stellantis crolla del 9% ai minimi dal 2021, pagamenti ai fornitori rinviati al 2027"
    },
    "summary": {
-    "en": "Stellantis shares dropped 9% in Milan on Dec. 16 to 2.582 euros, their lowest since the company's creation in 2021 and down more than 70% this year, after Bloomberg reported at least four suppliers had payments delayed into 2027, one worth more than 50 million euros, Euronews reported. Production at Melfi is to halt from Dec. 21 to Feb. 10 after 2026 output fell to 60,000 units against historical capacity above 200,000, and unions are demanding a government meeting on jobs. Single reporting chain (Euronews citing Bloomberg); no company confirmation was in the sources checked.",
-    "ja": "ステランティス株は12月16日、ミラノ市場で9％下落して2.582ユーロとなり、2021年の会社設立以来の安値を付けた。今年に入って70％超の下落。ブルームバーグが、少なくとも4社の仕入先への支払いが2027年に延期され、うち1件は5,000万ユーロ超だと報じたことを受けた、とEuronewsが伝えた。メルフィ工場は12月21日から2月10日まで生産を止める予定で、2026年の生産は過去の能力20万台超に対し6万台に落ち込んだ。労組は雇用を巡る政府との協議を求めている。報道経路はEuronews（ブルームバーグ引用）の単一系統で、会社側の確認は確認した出典にはなかった。"
+    "en": "Stellantis shares dropped 9% in Milan on Dec. 16 to 2.582 euros, their lowest since the company's creation in 2021 and down more than 70% this year, after Bloomberg reported at least four suppliers had payments delayed into 2027, one worth more than 50 million euros, Euronews reported. Production at Melfi is to halt from Dec. 21 to Feb. 10 after 2026 output fell to 60,000 units against historical capacity above 200,000, and unions are demanding a government meeting on jobs. Single reporting chain (Euronews citing Bloomberg); no company confirmation was in the sources checked. On Dec. 17 the shares hit their lowest since the company's 2021 creation, down more than 70% this year, valuing Stellantis at about 7.5 billion euros, below Renault despite roughly three times its shipments and revenue in the first nine months; the company said it holds 43 billion euros in industrial liquidity including 12.3 billion in unused credit lines and denied capital-raise rumours, Reuters reported.",
+    "ja": "ステランティス株は12月16日、ミラノ市場で9％下落して2.582ユーロとなり、2021年の会社設立以来の安値を付けた。今年に入って70％超の下落。ブルームバーグが、少なくとも4社の仕入先への支払いが2027年に延期され、うち1件は5,000万ユーロ超だと報じたことを受けた、とEuronewsが伝えた。メルフィ工場は12月21日から2月10日まで生産を止める予定で、2026年の生産は過去の能力20万台超に対し6万台に落ち込んだ。労組は雇用を巡る政府との協議を求めている。報道経路はEuronews（ブルームバーグ引用）の単一系統で、会社側の確認は確認した出典にはなかった。17日には株価が2021年の会社設立以来の最安値を付け、年初来で70%超下落し、時価総額は約75億ユーロと、最初の9か月の出荷・売上高が約3倍あるルノーを下回った。同社は未使用の信用枠123億ユーロを含む430億ユーロの産業流動性を保有するとし、増資の噂を否定したとロイターが報じた。"
    },
    "sources": [
-    "Euronews via 8to5 (citing Bloomberg)"
+    "Euronews via 8to5 (citing Bloomberg)",
+    "Reuters"
    ]
   },
   {
@@ -8423,20 +8606,20 @@
    "region": "North America",
    "place": "Washington, United States",
    "field": "Trade",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "US Senate unanimously passes ban on Chinese-linked cars until at least 2042",
-    "ja": "米上院、中国系自動車の販売禁止法案を全会一致で可決　少なくとも2042年まで",
-    "es": "El Senado de EE. UU. aprueba por unanimidad prohibir los coches vinculados a China hasta al menos 2042"
+    "en": "US House clears ban on Chinese-linked cars until at least 2042 by 405-7, sending it to Trump",
+    "ja": "米下院、中国系自動車の2042年までの禁止法案を405対7で可決、大統領へ送付",
+    "es": "La Cámara de EE. UU. aprueba por 405-7 prohibir los coches vinculados a China hasta al menos 2042"
    },
    "summary": {
-    "en": "The Senate passed the Connected Vehicle Security Act of 2026 without objection on Dec. 16, barring import, sale and manufacture of Chinese-linked vehicles until at least 2042. Amendments set the Chinese-ownership threshold at 25% or more until 2029, then 20% or more from 2030. The House, which passed an earlier version Dec. 9, must vote again on the amended text.",
-    "ja": "上院は16日、中国系自動車の輸入・販売・製造を少なくとも2042年まで禁じる法案を異議なく可決した。中国資本比率の基準は2029年まで25％以上、2030年から20％以上。9日に旧案を可決した下院の再可決が必要になる。"
+    "en": "The US House of Representatives voted 405-7 on Dec. 17 to clear the Connected Vehicle Security Act, banning Chinese-linked cars until at least 2042, after the Senate passed it unanimously on Dec. 16; the bill now goes to President Donald Trump and is not yet law. The ban, which also covers Russia, Iran and North Korea, extends to Chinese heavy-duty trucks and buses by 2032, and the Commerce Department may extend it indefinitely on national-security grounds. Chinese-ownership thresholds are above 25% through 2029 and above 20% from 2030.",
+    "ja": "米下院は12月17日、中国系自動車を少なくとも2042年まで禁止する「コネクテッド車両安全法」を405対7で可決した。上院は16日に全会一致で可決しており、法案はトランプ大統領に送付されるが、まだ成立していない。ロシア、イラン、北朝鮮も対象で、中国製大型トラック・バスにも2032年までに拡大される。商務省は安全保障上の理由で無期限に延長できる。中国資本の出資比率の基準は2029年まで25%超、2030年から20%超。"
    },
    "sources": [
-    "The Statesman",
-    "Reuters via CamboNewsKH"
+    "Reuters",
+    "Al Jazeera"
    ]
   },
   {
@@ -17154,20 +17337,21 @@
    "region": "Europe",
    "place": "Serbia / EU",
    "field": "Disaster",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL / REPORTED",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "EU chief to visit Serbia Dec 17 after explosives-plant blasts killed 14, injured over 1,700",
-    "ja": "EU委員長、爆薬工場爆発で14人死亡・1,700人超負傷のセルビアを17日に訪問へ"
+    "en": "EU mobilises 60 million euros to clean up Serbia ammunition-plant blasts that killed 14",
+    "ja": "EU、死者14人のセルビア弾薬工場爆発の復旧に6,000万ユーロを拠出",
+    "de": "EU stellt 60 Millionen Euro für Aufräumarbeiten nach Explosion in serbischer Munitionsfabrik bereit"
    },
    "summary": {
-    "en": "European Commission President Ursula von der Leyen announced on Dec 15 she will visit Serbia on Thursday Dec 17 after blasts at the Prva Iskra explosives plant in Barič on Dec 12 killed 14 people and injured or treated more than 1,700. Serbia activated the EU Civil Protection Mechanism on Dec 14, enabling EU experts and mobile laboratories; smoke was still rising on Dec 15, the fourth day.",
-    "ja": "欧州委員会のフォン・デア・ライエン委員長は12月15日、12月12日にバリチのプルヴァ・イスクラ爆薬工場で起きた爆発（死者14人、負傷・治療1,700人超）を受け、17日木曜にセルビアを訪問すると発表した。セルビアは14日にEU市民保護メカニズムを発動し、EUの専門家と移動実験室の支援を受ける。15日も4日目となる煙が上がり続けていた。"
+    "en": "The European Union mobilised 60 million euros on Dec. 17 to clean up and rebuild after the Dec. 12 blasts at the Prva Iskra ammunition plant in Baric, Serbia, which killed 14 people, injured 1,727 and forced about 6,000 evacuations, with the cause still unclear. Commission President Ursula von der Leyen visited Belgrade the same day; about 80 EU experts are on site testing air, water and soil, and more than 225 million euros in EU reform funds are to be disbursed in January.",
+    "ja": "欧州連合（EU）は12月17日、セルビア・バリチのプルバ・イスクラ弾薬工場で12日に起き、14人が死亡、1,727人が負傷、約6,000人が避難した爆発事故の浄化と再建に6,000万ユーロを拠出すると発表した。原因は依然不明。同日、フォンデアライエン欧州委員長がベオグラードを訪問し、約80人のEU専門家が現地で大気・水・土壌を検査している。1月には2億2,500万ユーロ超のEU改革資金も支払われる予定。"
    },
    "sources": [
-    "AP",
-    "vreme.com",
-    "European Western Balkans"
+    "Reuters",
+    "EU Delegation to Serbia",
+    "AP"
    ]
   },
   {
