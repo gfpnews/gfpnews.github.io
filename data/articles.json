@@ -1,6 +1,73 @@
 {
  "briefs": [
   {
+   "id": "guatemala-homicides-2927-nov-dec17",
+   "region": "Americas",
+   "place": "Guatemala",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Guatemala homicides reach 2,927 through November amid gang turf wars, EFE reports",
+    "ja": "グアテマラの殺人、11月までに2,927件　ギャングの縄張り争い激化とEFE",
+    "es": "Guatemala suma 2.927 homicidios hasta noviembre en medio de disputas territoriales entre pandillas, según EFE"
+   },
+   "sources": [
+    "EFE via Minuto Latino",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "france-toulouse-third-city-insee-dec17",
+   "region": "Europe",
+   "place": "Toulouse, France",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Toulouse overtakes Lyon as France's third most populous city, INSEE figures show",
+    "ja": "トゥールーズがリヨンを抜き仏第3の都市に　INSEE統計",
+    "fr": "Toulouse devient officiellement la troisième ville de France devant Lyon, selon l'Insee"
+   },
+   "sources": [
+    "INSEE via Sud Ouest",
+    "Europe 1"
+   ]
+  },
+  {
+   "id": "france-70000-police-saturday-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France to mobilise 70,000 police and gendarmes Saturday; Paris march route banned",
+    "ja": "仏、土曜に警察・憲兵7万人動員　パリのデモ行進ルート禁止",
+    "fr": "70 000 forces de l'ordre mobilisées samedi en France ; le parcours parisien République-Nation interdit"
+   },
+   "sources": [
+    "Europe 1",
+    "Ouest-France"
+   ]
+  },
+  {
+   "id": "poland-borsuk-18-early-dec17",
+   "region": "Europe",
+   "place": "Stalowa Wola, Poland",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland's Borsuk infantry fighting vehicles ahead of schedule: 18 more ready early, ministry says",
+    "ja": "ポーランドのBorsuk歩兵戦闘車、前倒しで追加18両完成と国防省",
+    "pl": "Borsuki przed terminem: kolejnych 18 wozów gotowych wcześniej, podaje MON"
+   },
+   "sources": [
+    "Polish Ministry of National Defence"
+   ]
+  },
+  {
    "id": "india-goyal-three-trade-deals-dec17",
    "region": "Asia",
    "place": "New Delhi, India",
@@ -5683,8 +5750,8 @@
    ]
   }
  ],
- "edition": "2026-12-18 02:11 JST",
- "edition_date": "2026-12-17",
+ "edition": "2026-12-18 02:41 JST",
+ "edition_date": "2026-12-18",
  "stories": [
   {
    "id": "us-epstein-act-ii-veto-dec16",
@@ -5707,6 +5774,115 @@
     "CNN",
     "USA Today",
     "AP"
+   ]
+  },
+  {
+   "id": "iran-eight-tankers-24h-dec17",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Iran hit at least eight oil tankers in 24 hours, biggest daily total of the war, maritime sources say",
+    "ja": "イラン、24時間で石油タンカー少なくとも8隻を攻撃　戦争開始以来最大と海事関係者",
+    "ar": "إيران أصابت 8 ناقلات نفط على الأقل خلال 24 ساعة، وهو أكبر عدد يومي منذ بدء الحرب، بحسب مصادر بحرية"
+   },
+   "summary": {
+    "en": "Maritime security sources said on Dec. 17 that Iran struck at least eight tankers across the Middle East in 24 hours, the most in one day since the US-Israeli war began in February; six were carrying crude. Incidents included two drone-hit tankers off Basra, at least two damaged near ship-to-ship transfers off Fujairah, and one hit by an unknown projectile crossing Hormuz, UKMTO reported. The IRGC Navy separately claimed two tankers exploded east of Hormuz after hitting naval mines, which Reuters could not independently verify.",
+    "ja": "海事安全関係者は12月17日、イランが24時間で中東全域のタンカー少なくとも8隻を攻撃したと明らかにした。2月に米・イスラエルとの戦争が始まって以来、1日としては最多で、うち6隻は原油を積んでいた。バスラ沖でドローン攻撃を受けた2隻、フジャイラ沖の積み替え付近で損傷した少なくとも2隻、ホルムズ海峡通過中に正体不明の飛翔体を受けた1隻が含まれる（UKMTO）。革命防衛隊海軍は別途、ホルムズ東方で機雷に触れて爆発したタンカー2隻を主張したが、ロイターは独自に確認できていない。"
+   },
+   "sources": [
+    "Reuters via Al Jazeera",
+    "Jerusalem Post",
+    "UKMTO via Gulf News"
+   ]
+  },
+  {
+   "id": "germany-israel-missiles-5bn-dec17",
+   "region": "Europe",
+   "place": "Koblenz, Germany",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Germany signs about $5 billion precision-missile deal with Israel, production line to be built in Germany",
+    "ja": "独、イスラエルと約50億ドルの精密ミサイル契約　独国内に生産ライン建設へ",
+    "de": "Deutschland unterzeichnet rund 5-Milliarden-Dollar-Vertrag mit Israel über Präzisionsraketen, Produktionslinie in Deutschland geplant"
+   },
+   "summary": {
+    "en": "Germany and Israel signed a precision-missile deal worth about $5 billion in Koblenz on Dec. 17: a roughly $955 million government-to-government agreement to supply the Bundeswehr until a German production line is built, plus a roughly $4 billion Elbit Systems–Diehl Defence contract for joint production infrastructure and serial production in Germany. The surface-to-surface and training missiles have a range of up to 150 km and are launched from EuroPULS systems, the Israeli defence ministry said.",
+    "ja": "ドイツとイスラエルは12月17日、コブレンツで約50億ドル規模の精密ミサイル契約に署名した。独国内の生産ラインが完成するまで連邦軍に供給する約9億5,500万ドルの政府間合意と、Elbit SystemsとDiehl Defenceによる共同生産インフラ・量産のための約40億ドルの契約からなる。地対地・訓練用ミサイルは射程最大150kmで、EuroPULSから発射される（イスラエル国防省）。"
+   },
+   "sources": [
+    "Israeli Ministry of Defense via Times of Israel",
+    "Sueddeutsche Zeitung",
+    "EFE via swissinfo",
+    "dpa"
+   ]
+  },
+  {
+   "id": "iran-gdp-minus108-halfyear-dec17",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran's GDP contracted 10.8% in the half year to late September amid war with the US",
+    "ja": "イランGDP、9月下旬までの半年で10.8%縮小　米国との戦争下で",
+    "ar": "انكمش الناتج المحلي الإيراني 10.8% في نصف العام حتى أواخر سبتمبر وسط الحرب مع الولايات المتحدة"
+   },
+   "summary": {
+    "en": "Iran's official statistics centre reported on Dec. 17 that GDP contracted 10.8% from late March to late September 2026 during the ongoing war with the United States. The same day President Masoud Pezeshkian announced an economic-war council and said Tehran is open to dialogue but will not accept US demands or dictates, while Iran said efforts to break the US naval blockade are underway.",
+    "ja": "イランの公式統計機関は12月17日、米国との戦争が続く中、2026年3月下旬から9月下旬までのGDPが10.8%縮小したと発表した。同日ペゼシュキアン大統領は経済戦争評議会の設置を発表し、対話には開かれているが米国の要求や押し付けは受け入れないと述べた。イランは米海軍封鎖を破る取り組みが進行中だとしている。"
+   },
+   "sources": [
+    "Statistical Centre of Iran via Gulf News",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "france-bayrou-acquitted-appeal-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France's ex-PM Bayrou acquitted again on appeal in MoDem assistants case",
+    "ja": "仏バイルー元首相、MoDem議員秘書事件で控訴審も無罪",
+    "fr": "François Bayrou de nouveau relaxé en appel dans l'affaire des assistants du MoDem"
+   },
+   "summary": {
+    "en": "The Paris Court of Appeal acquitted former prime minister François Bayrou on Dec. 17, finding an absence of sufficient proof, although prosecutors had sought a two-year suspended sentence, a €50,000 fine and three years' ineligibility. The case concerned European Parliament-paid assistants allegedly working for the UDF/MoDem between 2005 and 2017; three former MEPs, an accountant and two successive treasurers were convicted as at first instance, and MoDem was fined €200,000.",
+    "ja": "パリ控訴院は12月17日、十分な証拠がないとしてバイルー元首相に無罪を言い渡した。検察は執行猶予付き禁錮2年、罰金5万ユーロ、被選挙権停止3年を求めていた。事件は2005〜2017年に欧州議会が給与を払う秘書がUDF/MoDemのために働いていたとされるもの。元欧州議員3人、会計担当者、歴代財務担当2人は一審同様に有罪となり、MoDemには20万ユーロの罰金が科された。"
+   },
+   "sources": [
+    "Le Figaro",
+    "AFP via Boursorama",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "israel-west-bank-3000-homes-dec17",
+   "region": "Middle East",
+   "place": "West Bank",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israel advances plans for more than 3,000 settler homes in the West Bank under Eisenkot government",
+    "ja": "イスラエル、アイゼンコット政権下でヨルダン川西岸の入植住宅3,000戸超の計画を推進",
+    "ar": "إسرائيل تدفع خطط أكثر من 3000 منزل استيطاني في الضفة الغربية في عهد حكومة آيزنكوت"
+   },
+   "summary": {
+    "en": "Israel's Defense Ministry advanced plans for more than 3,000 settler homes in the occupied West Bank on Dec. 17, a sharp turn from Prime Minister Gadi Eisenkot's promises to improve Israel's international standing, Naharnet reported. The same day Eisenkot's office announced his first meeting with US President Donald Trump on Tuesday in Florida, while former PM Benjamin Netanyahu urged nationwide protests against Eisenkot's week-old coalition.",
+    "ja": "イスラエル国防省は12月17日、占領下のヨルダン川西岸で入植者住宅3,000戸超の計画を進めた。国際的地位の改善を約束したアイゼンコット首相の方針からの大きな転換だとナハルネットが報じた。同日、首相府は火曜日にフロリダでトランプ米大統領と初の会談を行うと発表し、ネタニヤフ前首相は発足1週間のアイゼンコット連立政権への全国抗議を呼びかけた。"
+   },
+   "sources": [
+    "Naharnet",
+    "Gulf News"
    ]
   },
   {
