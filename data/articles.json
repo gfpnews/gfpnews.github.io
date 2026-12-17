@@ -1,6 +1,147 @@
 {
  "briefs": [
   {
+   "id": "colombia-bucaramanga-santafe-final-live-dec16",
+   "region": "South America",
+   "place": "Bucaramanga, Colombia",
+   "field": "Sport",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Colombia Liga final second leg under way: Bucaramanga 0-0 Santa Fe early, hosts lead 2-0 on aggregate",
+    "ja": "コロンビア・リーガ決勝第2戦開始、ブカラマンガ対サンタフェは序盤0-0、合計はブカラマンガが2-0リード"
+   },
+   "sources": [
+    "Claro Sports",
+    "Infobae Colombia",
+    "Noticias RCN"
+   ]
+  },
+  {
+   "id": "malaysia-drugs-seized-overseas-61-dec16",
+   "region": "Asia",
+   "place": "Kuala Lumpur, Malaysia",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Malaysia-linked drug seizures overseas reach 1,927.5kg in 61 cases in 2026, ministry says (single-source)",
+    "ja": "マレーシア関連の海外薬物押収、2026年61件・1,927.5キロ　内務省（単独報道）"
+   },
+   "sources": [
+    "Straits Times (single-source)"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-toss-dec17",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "New Zealand win toss and bat first in Adelaide Test as Smith captains injury-hit Australia",
+    "ja": "アデレード・テスト、NZがトスに勝ち先攻　豪はスミス主将"
+   },
+   "sources": [
+    "Reuters",
+    "Channel NewsAsia (Reuters)"
+   ]
+  },
+  {
+   "id": "spain-vox-moncloa-transition-meeting-dec16",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vox to enter Moncloa institutionally for first time in Spain power-transition talks on Dec. 17",
+    "ja": "スペイン政権移行協議、Vox代表が17日に初めて制度的にモンクロア入りへ"
+   },
+   "sources": [
+    "El Cronista (EFE)",
+    "Swissinfo (EFE)"
+   ]
+  },
+  {
+   "id": "france-housing-relance-law-dec16",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Housing",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "French deputies adopt housing revival bill in new reading; Senate to take it up Jan. 13 (239 votes minister-announced)",
+    "ja": "フランス下院、住宅再建法案を新読会で採択、上院審議は1月13日から（賛成239票は大臣発表）"
+   },
+   "sources": [
+    "AFP via Immolemedia"
+   ]
+  },
+  {
+   "id": "drcongo-frn-uvira-offensive-dec16",
+   "region": "Africa",
+   "place": "Uvira, South Kivu, DR Congo",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kabila-led FRN rebels push to within a few km of Uvira, a year after M23 seized the city; capture unconfirmed",
+    "ja": "カビラ率いるFRN反政府勢力、ウビラ数キロ圏に迫る　制圧は未確認"
+   },
+   "sources": [
+    "Inside Africa",
+    "Africanews"
+   ]
+  },
+  {
+   "id": "gaza-dialysis-citric-acid-683-patients-dec16",
+   "region": "Middle East",
+   "place": "Gaza Strip",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Gaza health ministry warns dialysis supplies for 683 kidney patients will last 14 days",
+    "ja": "ガザ保健省、腎臓病患者683人の透析資材は14日分と警告"
+   },
+   "sources": [
+    "Al Mayadeen English (health ministry statement)"
+   ]
+  },
+  {
+   "id": "mexico-pemex-unexplained-crude-118353-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Pemex cannot account for 118,353 barrels a day of crude, about 7% of output, report finds (single-source)",
+    "ja": "メキシコ国営ペメックス、原油日量11万8,353バレル（生産の約7%）の行方不明と報道（単独報道）"
+   },
+   "sources": [
+    "El Economista (single-source)"
+   ]
+  },
+  {
+   "id": "mexico-peso-1999-banxico-preview-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexican peso closes at 19.99 per dollar on US trade tensions, ahead of Dec. 17 Banxico decision",
+    "ja": "メキシコペソ、対米貿易緊張で1ドル19.99ペソで終了、17日の中銀決定を前に"
+   },
+   "sources": [
+    "Ambito Mexico",
+    "Publimetro Mexico"
+   ]
+  },
+  {
    "id": "brazil-agro-exports-record-nov-dec16",
    "region": "South America",
    "place": "Brasilia, Brazil",
@@ -4206,9 +4347,297 @@
    ]
   }
  ],
- "edition": "2026-12-17 09:11 JST",
+ "edition": "2026-12-17 09:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "australia-unemployment-48-nov-dec17",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Australia unemployment falls to 4.8% in November as part-time jobs offset full-time losses",
+    "ja": "豪11月失業率4.8％に低下　パート増がフルタイム減を相殺"
+   },
+   "summary": {
+    "en": "Australia's unemployment rate fell to 4.8% in November from 4.9% in October, beating forecasts for an unchanged 4.9%, the Australian Bureau of Statistics said on Dec. 17. Employment rose by 17,900, below the 25,000 consensus, after falling 43,500 in October; part-time employment rose 59,700 while full-time employment fell 41,800.",
+    "ja": "豪統計局が12月17日発表した11月の失業率は4.8％で、10月の4.9％から低下し、横ばい4.9％の市場予想を下回った。就業者数は1万7,900人増と予想2万5,000人増には届かず、10月の4万3,500人減から反転した。パートタイムが5万9,700人増え、フルタイムは4万1,800人減った。"
+   },
+   "sources": [
+    "Australian Bureau of Statistics via FXStreet",
+    "Spaceconomics (ABS figures)"
+   ]
+  },
+  {
+   "id": "un-north-korea-rights-vote-95-dec16",
+   "region": "Asia",
+   "place": "New York, US / North Korea",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UN adopts North Korea human-rights resolution 95-13 in first vote since 2015 as US abstains",
+    "ja": "国連、北朝鮮人権決議を95対13で採択　2015年以来の表決、米は棄権"
+   },
+   "summary": {
+    "en": "The UN General Assembly adopted a resolution condemning North Korea's systematic human-rights violations on Dec. 16 by 95 votes to 13, with 63 abstentions, its first vote on the text since 2015 and 22nd straight annual adoption. The United States requested the vote and abstained over language suggesting the Security Council consider an International Criminal Court referral, and did not co-sponsor for the first time since 2005; South Korea, Japan, Britain, France and Germany voted in favour, while China, Russia and Iran voted against.",
+    "ja": "国連総会は12月16日、北朝鮮の組織的な人権侵害を非難する決議を賛成95、反対13、棄権63で採択した。表決は2015年以来で、採択は22年連続。米国は安全保障理事会が国際刑事裁判所への付託を検討し得るとする文言を問題視して表決を求め棄権し、2005年以来初めて共同提案国から外れた。韓国、日本、英国、フランス、ドイツは賛成し、中国、ロシア、イランは反対した。"
+   },
+   "sources": [
+    "Korea Times (Yonhap)",
+    "Korea JoongAng Daily (Yonhap)",
+    "Chosun Biz"
+   ]
+  },
+  {
+   "id": "us-doj-emergency-alert-hack-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Hackers breach US Justice Department emergency alert system in AI-powered wave hitting about 80 agencies",
+    "ja": "米司法省の緊急警報システムに侵入、AI活用の攻撃波は約80機関に拡大"
+   },
+   "summary": {
+    "en": "Hackers broke into a Justice Department emergency alert system over the past week as part of an AI-powered campaign exploiting a Microsoft Internet Information Services flaw disclosed Dec. 9, Reuters reported Dec. 16. The DOJ said the incident hit a legacy system being decommissioned, now taken offline and under investigation, with no significant service disruption. Security firm Gambit said phone numbers and text communications were stolen, a data-theft claim the department has not confirmed; about 80 federal, state and local agencies were hit in the wave.",
+    "ja": "12月9日に公表されたMicrosoftのIISの脆弱性を悪用したAI活用型攻撃の一環で、米司法省の緊急警報システムに過去1週間で侵入があったとReutersが12月16日に報じた。司法省は、廃止予定だった旧システムが被害を受け、現在はオフラインで調査中、重大な業務支障はないと説明。セキュリティ企業Gambitは電話番号やテキスト通信が盗まれたと主張するが、司法省はデータ窃取を確認していない。攻撃波の被害は連邦・州・地方の約80機関に及ぶ。"
+   },
+   "sources": [
+    "Reuters",
+    "Channel NewsAsia (Reuters)"
+   ]
+  },
+  {
+   "id": "us-pennsylvania-measles-11-deaths-dec16",
+   "region": "North America",
+   "place": "Pennsylvania, United States",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Pennsylvania measles deaths rise to 11, cases reach 1,961 across 46 counties",
+    "ja": "ペンシルベニア州のはしか死者11人に、感染者は46郡で1,961人"
+   },
+   "summary": {
+    "en": "Pennsylvania's Department of Health confirmed on Dec. 16 two more measles-associated deaths, unvaccinated residents of Lancaster and Mifflin counties, bringing the state's 2026 toll to 11. Confirmed cases stand at 1,961 across 46 counties, up 31 since the Dec. 14 update, with 432 hospitalizations. Reuters noted Pennsylvania is among the worst-hit states in the national outbreak.",
+    "ja": "ペンシルベニア州保健局は12月16日、ランカスター郡とミフリン郡のワクチン未接種住民2人がはしか関連で死亡したと確認し、2026年の州内死者は11人となった。確定感染者は46郡で1,961人と12月14日時点から31人増え、入院は432人。Reutersは同州が全国的な流行で最も被害の大きい州の一つだと伝えた。"
+   },
+   "sources": [
+    "Pennsylvania Department of Health",
+    "Reuters",
+    "CIDRAP"
+   ]
+  },
+  {
+   "id": "eu-council-ukraine-conclusions-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU leaders adopt Ukraine conclusions in Brussels, defer extra 45bn euro loan decision",
+    "ja": "EU首脳、ブリュッセルでウクライナ結論文書を採択、追加450億ユーロ融資は先送り"
+   },
+   "summary": {
+    "en": "EU heads of state and government met in Brussels on the evening of Dec. 16, shortened from a planned two-day summit after the long-term budget debate was postponed to January at Spain's request, and adopted 25-point conclusions focused on Ukraine, with President Volodymyr Zelenskyy joining late in the session. The conclusions call for urgently increased bilateral military support, especially air and missile defence, welcome agreement on a 22nd sanctions package against Russia, and look to opening remaining EU accession clusters by year-end. German reporting said leaders did not agree new financial aid, deferring a further 45 billion euro loan decision (single-source for the loan figure).",
+    "ja": "EU首脳は12月16日夜ブリュッセルで会合し、スペインの要請で長期予算協議を1月に延期して1夜に短縮した首脳会議で、ウクライナ中心の25項目の結論文書を採択した。ゼレンスキー大統領も終盤に参加した。結論文書は防空・ミサイル防衛を中心とする二国間軍事支援の緊急拡大、対ロシア第22次制裁への合意歓迎、年内の残り加盟交渉クラスター開始への期待を盛り込んだ。ドイツ報道では新たな資金援助では合意せず、追加450億ユーロ融資の決定は先送りされた（融資額は単独報道）。"
+   },
+   "sources": [
+    "Adnkronos",
+    "dpa-AFX",
+    "Straits Times (Reuters)"
+   ]
+  },
+  {
+   "id": "psg-sundowns-intercontinental-cup-2-0-dec16",
+   "region": "Europe",
+   "place": "Al Rayyan, Qatar",
+   "field": "Sport",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "PSG beat Mamelodi Sundowns 2-0 to retain FIFA Intercontinental Cup",
+    "ja": "PSG、マメロディ・サンダウンズを2-0で破りFIFAインターコンチネンタル杯連覇"
+   },
+   "summary": {
+    "en": "Paris Saint-Germain beat South Africa's Mamelodi Sundowns 2-0 in the FIFA Intercontinental Cup final at Ahmad bin Ali Stadium on Dec. 16 to retain the title for a second successive year. Ferran Torres scored in the 44th minute, his 10th goal of the season, and 19-year-old substitute Quentin Ndjantou sealed the win in the 87th minute, three minutes after coming on. Sundowns, CAF Champions League winners, had reached the final by beating Brazil's Palmeiras on penalties and became only the third African club to reach a FIFA club competition final; Reuters put prize money at $5 million before about 39,000 fans.",
+    "ja": "パリ・サンジェルマンは12月16日、アフマド・ビン・アリ・スタジアムのFIFAインターコンチネンタル杯決勝で南アフリカのマメロディ・サンダウンズを2-0で破り、2年連続で優勝した。フェラン・トーレスが44分に今季10点目、19歳の途中出場カンタン・ンジャントゥが87分に決めた。CAF王者サンダウンズは準決勝でブラジルのパルメイラスをPK戦で破って進出し、アフリカ勢として史上3クラブ目のFIFAクラブ大会決勝進出だった。ロイターは賞金500万ドル、観衆約39,000人と伝えた。"
+   },
+   "sources": [
+    "Reuters",
+    "AP",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "korea-us-opcon-target-year-2027-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea / Washington, US",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea and US aim to announce wartime command transfer target year in early 2027",
+    "ja": "韓米、戦時作戦統制権移管の目標年を2027年初めに発表へ"
+   },
+   "summary": {
+    "en": "South Korea and the United States aim to announce a target year for transferring wartime operational control of South Korean troops from Washington to Seoul at the 58th Security Consultative Meeting in the US in early 2027, a joint statement said. Defence Minister Kang Shin-chul and US Defense Secretary Pete Hegseth discussed the transfer at the Pentagon on Dec. 15; Seoul seeks to complete the handover before President Lee Jae Myung's term ends in 2030, but no target year was set yet.",
+    "ja": "韓国と米国は、戦時作戦統制権を米国から韓国へ移管する目標年を、2027年初めに米国で開く第58回安保協議会合で発表することを目指すと共同声明で示した。姜信哲国防相とヘグセス米国防長官が15日に国防総省で協議した。韓国側は李在明大統領の任期が終わる2030年までの完了を目指すが、目標年自体はまだ決まっていない。"
+   },
+   "sources": [
+    "Reuters",
+    "Korea Herald (Yonhap)",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "japan-nikkei-open-58525-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nikkei opens up 0.85% at 58,525.82 as AI and chip shares rebound",
+    "ja": "日経平均、AI・半導体株高で0.85％高の5万8,525円82銭で寄り付き"
+   },
+   "summary": {
+    "en": "The Nikkei average opened 492.71 yen, or 0.85%, higher at 58,525.82 on Dec. 17 and briefly widened its gain beyond 800 yen, reaching 58,855.07 by 9:15 a.m. Tokyo time. AI and semiconductor shares led after the Philadelphia Semiconductor Index rose nearly 6% overnight, while Toyota and some other major stocks were soft.",
+    "ja": "12月17日の日経平均は前日比492円71銭（0.85％）高の5万8,525円82銭で寄り付き、上げ幅は一時800円を超え、午前9時15分には5万8,855円07銭となった。前日の米フィラデルフィア半導体株指数が約6％上昇した流れでAI・半導体株が買われた一方、トヨタなど主力株の一部は軟調だった。"
+   },
+   "sources": [
+    "Reuters Japan",
+    "Nikkei",
+    "Kyodo via 47NEWS"
+   ]
+  },
+  {
+   "id": "korea-bank-delinquency-065-oct-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Finance",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea bank loan delinquency rises to 0.65% in October, highest for month in 10 years",
+    "ja": "韓国銀行貸出延滞率、10月末0.65％　同月としては10年ぶり高水準"
+   },
+   "summary": {
+    "en": "South Korean banks' won-loan delinquency ratio rose 0.06 percentage point to 0.65% at end-October, the highest October level since 0.81% in 2016, the Financial Supervisory Service said on Dec. 17. New delinquencies rose to 2.9 trillion won from 2.4 trillion won a month earlier, while disposals fell to 1.4 trillion won; corporate delinquency reached 0.79%, small incorporated firms 1.02% and household loans 0.45%.",
+    "ja": "韓国金融監督院が12月17日発表した10月末の国内銀行ウォン貸出延滞率は0.65％で、前月末から0.06ポイント上昇し、2016年10月の0.81％以来、同月として10年ぶりの高水準となった。新規延滞発生額は前月の2兆4,000億ウォンから2兆9,000億ウォンへ増え、延滞債権の整理額は1兆4,000億ウォンへ減った。企業向けは0.79％、中小法人向けは1.02％、家計向けは0.45％だった。"
+   },
+   "sources": [
+    "Financial Supervisory Service via eToday",
+    "Donga Ilbo",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "brazil-apprentice-statute-243-155-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Labour",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Chamber passes Apprentice Statute 243-155, keeping Senate exemptions and halving quota fine to R$1,500",
+    "ja": "ブラジル下院、見習い法を243対155で可決、上院の除外規定維持し罰金は1,500レアルに半減"
+   },
+   "summary": {
+    "en": "Brazil's Chamber of Deputies approved the Apprentice Statute on Dec. 16 by 243 votes to 155, accepting Senate changes and sending the text to President Lula for sanction. The law consolidates rules for apprentices aged 14 to under 24, with quotas of 5% to 15% in medium and large firms, but excludes agricultural, hazardous, night, external and specialized roles from the quota calculation. The fine for missing the minimum quota falls from R$3,000 to R$1,500 per unhired apprentice.",
+    "ja": "ブラジル下院は12月16日、見習い法（Estatuto do Aprendiz）を243対155で可決し、上院の修正を受け入れてルーラ大統領の裁可へ送った。14歳から24歳未満の見習い制度を一本化し、中・大企業に5〜15%の雇用枠を課すが、農業、危険・夜間業務、外部勤務、専門職は枠の算定から除外される。最低枠未達の罰金は見習い1人あたり3,000レアルから1,500レアルに半減する。"
+   },
+   "sources": [
+    "UOL Noticias",
+    "Portal do Comercio (CNC)"
+   ]
+  },
+  {
+   "id": "brazil-alckmin-vetoes-bible-bill-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil government vetoes bill banning changes to the Bible, citing unconstitutional state interference in religion",
+    "ja": "ブラジル政府、聖書改変禁止法案に拒否権「宗教への国家介入で違憲」"
+   },
+   "summary": {
+    "en": "Vice-President Geraldo Alckmin, acting as president while Lula attended the G20 in Miami, fully vetoed bill PL 4.606/2019, which would have banned any alteration, adaptation or addition to Bible texts; the veto was signed Dec. 15 and published in the official gazette on Dec. 16. The government called the bill unconstitutional interference in religious matters harming freedom and diversity of belief. Congress, which approved the bill on Dec. 2, can override only with at least 257 deputies and 41 senators.",
+    "ja": "ルーラ大統領がマイアミのG20出席中のため大統領代行を務めるジェラルド・アルキミン副大統領が、聖書本文の改変・翻案・追加を一切禁じる法案PL 4.606/2019に全面的拒否権を行使し、12月15日署名、16日に官報掲載された。政府は宗教事項への違憲な国家介入で、信仰の自由と多様性を損なうと説明。12月2日に同法案を可決した議会が覆すには、下院257票以上と上院41票以上が必要。"
+   },
+   "sources": [
+    "UOL Noticias",
+    "Viva"
+   ]
+  },
+  {
+   "id": "ecuador-luisa-gonzalez-appeal-postponed-dec16",
+   "region": "South America",
+   "place": "Quito, Ecuador",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ecuador court postpones ruling on ex-candidate Luisa Gonzalez's detention appeal after prosecutor's vacation",
+    "ja": "エクアドル裁判所、ゴンサレス元大統領候補の勾留抗告判断を検察官の休暇で延期"
+   },
+   "summary": {
+    "en": "A Pichincha provincial court on Dec. 16 postponed announcing its ruling on former presidential candidate Luisa Gonzalez's appeal against preventive detention in the 'Laberinto' money-laundering case over 2023 campaign financing. The hearing, set for 11:00, could not proceed because prosecutor Maria Belen Luna was on authorized vacation from Dec. 8 to 18, and no new date was set. Gonzalez, detained since Oct. 22, remains in Riobamba prison; there is no conviction against her.",
+    "ja": "ピチンチャ県裁判所は12月16日、2023年選挙資金をめぐるマネーロンダリング事件「ラベリント」で勾留中のルイサ・ゴンサレス元大統領候補の抗告に対する判断の言い渡しを延期した。11時開始予定だった審理は、担当検察官マリア・ベレン・ルナが12月8〜18日の認可休暇中だったため開けず、新期日も未定。10月22日から勾留されているゴンサレスはリオバンバ刑務所に留まり、有罪判決は出ていない。"
+   },
+   "sources": [
+    "El Universo",
+    "Ecuavisa",
+    "Prensa Latina"
+   ]
+  },
+  {
+   "id": "brazil-chamber-blocks-party-fund-urgency-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Chamber rejects fast-track for bill that could enlarge R$1.2bn party fund",
+    "ja": "ブラジル下院、政党基金拡大につながる法案の緊急手続きを否決"
+   },
+   "summary": {
+    "en": "Brazil's Chamber of Deputies on Dec. 16 rejected, in a symbolic vote with all parties against, urgency for bill PL 6.063/2026, which would move the party fund's budget line from the Electoral Justice to the Executive, potentially enlarging its calculation base. The fund received R$1.2 billion in public money in 2026, with R$1.54 billion proposed for 2027; the electoral court would still control distribution. The bill itself can still be voted on under normal procedure in both houses.",
+    "ja": "ブラジル下院は12月16日、全党反対の象徴投票で、政党基金の予算枠を選挙司法から行政府へ移し算定基盤の拡大につながり得る法案PL 6.063/2026の緊急手続きを否決した。政党基金は2026年に公費12億レアルを受け、2027年予算案では15億4,000万レアルが計上されている。配分は引き続き選挙裁判所が管理する。法案自体は通常手続きで両院審議が可能。"
+   },
+   "sources": [
+    "UOL Noticias",
+    "Poder360"
+   ]
+  },
+  {
+   "id": "bolivia-oas-ambassador-agenda-dec16",
+   "region": "South America",
+   "place": "La Paz, Bolivia",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolivia's new OAS ambassador names Venezuela, Nicaragua, Cuba and Haiti as bloc's 2027 challenges",
+    "ja": "ボリビア新OAS大使、2027年の課題にベネズエラ・ニカラグア・キューバ・ハイチを挙げる"
+   },
+   "summary": {
+    "en": "Guido Anez was sworn in on Dec. 16 as Bolivia's ambassador to the Organization of American States and said the bloc must address in 2027 a political transition and clean elections in Venezuela, competitive elections in Nicaragua, Cuba's situation and gang violence in Haiti. Anez, a former Chamber of Deputies president, pledged Bolivia would work so all countries in the Americas are democratic, and cited integration through Urupabol, Mercosur and the Andean Community.",
+    "ja": "グイド・アニェス氏が12月16日、ボリビアの米州機構（OAS）大使に就任し、2027年にOASが取り組むべき課題として、ベネズエラの政治移行と公正な選挙、ニカラグアの競争的選挙、キューバ情勢、ハイチのギャング暴力を挙げた。元下院議長のアニェス氏は、米州全ての国が民主的になるようボリビアが貢献すると述べ、ウルパボルやメルコスール、アンデス共同体を通じた統合にも言及した。"
+   },
+   "sources": [
+    "ABC Color (EFE)",
+    "Agencia de Noticias Fides"
+   ]
+  },
   {
    "id": "us-google-ftc-1bn-gemini-children-dec16",
    "region": "North America",
@@ -4417,7 +4846,9 @@
    "sources": [
     "eToday",
     "YTN",
-    "Newsis"
+    "Newsis",
+    "Korea Herald",
+    "Korea JoongAng Daily"
    ]
   },
   {
@@ -6586,20 +7017,20 @@
    "place": "Southern Syria",
    "field": "Diplomacy",
    "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Syria demands Israeli withdrawal after UNDOF shelling, ahead of UN mandate vote",
-    "ja": "シリア、UNDOF砲撃を受けイスラエル軍撤退を要求、国連委任投票前に",
-    "es": "Siria exige la retirada israelí tras el bombardeo a la UNDOF"
+    "en": "Israeli shell kills four Nepalese UNDOF peacekeepers in southern Syria; 12 wounded in UN count, Syria demands withdrawal",
+    "ja": "シリア南部でイスラエル軍の砲弾がUNDOFネパール人隊員4人を殺害、国連集計で負傷12人　シリアは撤退要求"
    },
    "summary": {
-    "en": "Syria's foreign ministry condemned the Dec. 16 Israeli shell strike on a UN UNDOF position that killed Nepalese peacekeepers (toll later rose to four; wounded reported at 6-12), said failure to return to the 1974 Disengagement Agreement undermines regional stability, and called for urgent international action, a halt to Israeli attacks and withdrawal from Syrian territory entered. The strike came on the eve of a scheduled UN Security Council vote to renew UNDOF for six more months.",
-    "ja": "シリア外務省は12月16日、ネパール人平和維持要員が死亡した（死者は後に4人に増加、負傷者は6〜12人と報道）国連UNDOF拠点へのイスラエル軍砲撃を非難し、1974年の兵力引き離し協定への復帰がなければ地域の安定が損なわれるとして、緊急の国際行動、イスラエルの攻撃停止、シリア領内からの撤退を求めた。砲撃はUNDOFの6カ月延長を巡る国連安保理投票の前日に起きた。"
+    "en": "An Israeli artillery shell struck a permanent UNDOF position in southern Syria on Dec. 16, killing four Nepalese peacekeepers. UN Secretary-General Antonio Guterres first confirmed two dead and 12 wounded; a third died during evacuation and a fourth was later confirmed dead, while some reports put wounded at up to 15, so the wounded count remains divergent. Israel called the hit unintended, apologised and opened an investigation; Nepal condemned the strike and demanded a full inquiry, and Syria demanded Israeli withdrawal ahead of the UN mandate vote.",
+    "ja": "12月16日、シリア南部のUNDOF常設拠点にイスラエル軍の砲弾が命中し、ネパール人平和維持要員4人が死亡した。グテーレス国連事務総長は当初2人死亡・12人負傷と確認し、その後搬送中などに死者が4人に増えた。負傷者数は国連の12人に対し最大15人とする報道もあり、なお食い違う。イスラエルは意図しない命中として謝罪し調査を開始、ネパールは非難し徹底調査を求め、シリアは国連の任務更新表決を前にイスラエルの撤退を要求した。"
    },
    "sources": [
+    "Al Jazeera (UN/Guterres)",
     "Times of Israel",
-    "Roya News",
-    "Jerusalem Post"
+    "Jerusalem Post",
+    "Reuters via Swissinfo"
    ]
   },
   {
