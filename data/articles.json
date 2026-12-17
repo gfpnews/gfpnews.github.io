@@ -6030,9 +6030,95 @@
    ]
   }
  ],
- "edition": "2026-12-18 07:11 JST",
+ "edition": "2026-12-18 07:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "ecuador-opposition-guayaquil-fraud-claim-dec17",
+   "region": "South America",
+   "place": "Quito / Guayaquil, Ecuador",
+   "field": "Politics / Elections",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Ecuador opposition alleges fraud in Guayaquil mayoral count, demands 319 ballot boxes be opened",
+    "ja": "エクアドル野党、グアヤキル市長選の集計に不正主張　投票箱319個の開封を要求",
+    "es": "La oposicion de Ecuador denuncia presunto fraude en Guayaquil y pide abrir 319 urnas"
+   },
+   "summary": {
+    "en": "Ecuador's opposition Revolucion Ciudadana and the Socialist Party alleged on Dec. 17 that the Nov. 29 sectional elections were rigged in Guayaquil and Duran, demanding 315 ballot boxes in Guayaquil and four in Duran be opened, EFE and Primicias reported. Preliminary official results give ruling-party candidate Cynthia Viteri 506,908 votes against Fiorella Icaza's 502,971, a margin of 3,937 votes or 0.29%; the opposition says 315 tally sheets with about 90,000 votes lack complete signatures or contain inconsistencies and could recover about 6,300 votes. The Guayas electoral board refused to open the boxes; the alliance said it would challenge the decision before the National Electoral Council. The fraud claim is unproven.",
+    "ja": "エクアドルの野党・市民革命運動と社会党は12月17日、11月29日の地方選挙がグアヤキルとドゥランで不正に操作されたと主張し、グアヤキル315個とドゥラン4個の投票箱の開封を求めたとEFEとPrimiciasが報じた。公式の暫定結果では与党候補シンシア・ビテリ氏が506,908票、フィオレラ・イカサ氏が502,971票で、差は3,937票（0.29%）。野党側は、約9万票を含む315枚の集計表に署名の欠落や不整合があり、約6,300票を回復できると主張している。グアヤス選挙委員会は開封を拒否し、野党連合は国家選挙評議会に異議を申し立てると述べた。不正の主張は証明されていない。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Primicias",
+    "Ecuavisa"
+   ]
+  },
+  {
+   "id": "un-envoys-israel-leave-syria-undof-dec17",
+   "region": "Middle East",
+   "place": "New York, United States / Golan",
+   "field": "War / Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UN envoys led by Russia and France demand Israel leave Syria after shell kills four peacekeepers",
+    "ja": "ロシア・フランス主導の国連使節、平和維持要員4人死亡を受けイスラエルにシリア撤退を要求"
+   },
+   "summary": {
+    "en": "UN envoys including those from Russia and France called on Israel on Dec. 17 to withdraw its forces from southern Syria and the UN buffer zone after an Israeli artillery shell killed four Nepalese peacekeepers, as the Security Council unanimously renewed the UNDOF mandate, Reuters via The Times of Israel reported. Israel said the Dec. 16 shell inadvertently struck the UN position near Mount Hermon and halted artillery and mortar fire in the area pending investigation; Nepal said there must be no impunity for attacks on peacekeepers. UNDOF has monitored the buffer zone since 1974 with about 1,000 peacekeepers, Nepal the largest contributor.",
+    "ja": "ロシアやフランスを含む国連使節は12月17日、イスラエルの砲弾でネパール人平和維持要員4人が死亡したことを受け、イスラエルにシリア南部と国連緩衝地帯からの撤退を求めた。安全保障理事会は同日、UNDOFの任務延長を全会一致で決議したと、Reutersを引用してThe Times of Israelが報じた。イスラエルは12月16日の砲弾がヘルモン山付近の国連拠点を誤って直撃したと述べ、調査が終わるまで同地域での砲撃・迫撃砲射撃を停止した。ネパールは平和維持要員への攻撃に不処罰があってはならないと述べた。UNDOFは1974年から約1,000人の要員で緩衝地帯を監視し、ネパールが最大の派遣国である。"
+   },
+   "sources": [
+    "Reuters via The Times of Israel",
+    "Jerusalem Post",
+    "CNN"
+   ]
+  },
+  {
+   "id": "cuba-176-transformations-parliament-dec17",
+   "region": "North America",
+   "place": "Havana, Cuba",
+   "field": "Economy / Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cuba says all rules approved to implement 176 economic transformations, backed by 259 legal norms",
+    "ja": "キューバ、176の経済改革を実施する全規則を承認　259の法規範で裏付け",
+    "es": "Cuba dice que estan aprobadas todas las normas para implementar las 176 transformaciones economicas"
+   },
+   "summary": {
+    "en": "Cuban Prime Minister Manuel Marrero told the National Assembly on Dec. 17 that all policies and procedures needed to implement the 176 economic and social transformations approved in June are now in place, backed by 259 legal norms, state media Cubadebate and Granma reported. The government plans to cut the profit tax from 35% to 30% in 2027, has removed 46 previously prohibited activities for non-state actors and authorised 36 new ones, and says 6,659 new private small businesses and cooperatives have been approved since June, taking the total to 19,087 private mipymes. Marrero acknowledged effective implementation remains the main challenge; the figures are the government's own.",
+    "ja": "キューバのマヌエル・マレーロ首相は12月17日、国民議会で、6月に承認された176の経済・社会改革を実施するために必要なすべての政策と手続きが整い、259の法規範で裏付けられていると述べたと、国営メディアCubadebateとGranmaが報じた。政府は2027年に利益税を35%から30%に引き下げる計画で、非国家主体に禁止されていた46の活動を撤廃し36の新規活動を認めた。6月以降に6,659の新たな民間中小企業・協同組合が承認され、民間ミピメスの総数は19,087に達したという。マレーロ首相は実効的な実施が最大の課題だと認めた。数値は政府自身の発表である。"
+   },
+   "sources": [
+    "Cubadebate",
+    "Granma",
+    "Prensa Latina via Radio Rebelde"
+   ]
+  },
+  {
+   "id": "india-navy-amini-dsc-a22-dec18",
+   "region": "Asia",
+   "place": "Visakhapatnam, India",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indian Navy to commission anti-submarine craft Amini and diving support craft DSC A22 on Dec. 18",
+    "ja": "インド海軍、対潜水艦艇アミニと潜水支援艇DSC A22を12月18日に就役",
+    "hi": "Bharatiya Nausena 18 December ko Amini aur DSC A22 ko seva mein shamil karegi"
+   },
+   "summary": {
+    "en": "The Indian Navy will commission two indigenously built vessels at Visakhapatnam on Dec. 18: the anti-submarine warfare shallow water craft Amini (P75) and the diving support craft DSC A22, the Defence Ministry said on Dec. 17 via the Press Information Bureau. Amini, built by Garden Reach Shipbuilders at L&T's Kattupalli yard and delivered on Nov. 5, is part of a 16-ship project estimated at nearly Rs 13,000 crore; DSC A22, built by Titagarh Rail Systems, was delivered on Dec. 15. The ceremony will be presided over by Vice Admiral Sanjay Bhalla.",
+    "ja": "インド海軍は12月18日、ビシャーカパトナムで国産艦艇2隻、対潜水艦浅海域戦闘艇アミニ（P75）と潜水支援艇DSC A22を就役させると、国防省が12月17日に報道情報局を通じて発表した。アミニはガーデン・リーチ造船がL&Tのカットゥパリ造船所で建造し11月5日に引き渡されたもので、約1兆3,000億ルピー規模の16隻建造計画の一隻。DSC A22はティタガル・レール・システムズが建造し12月15日に引き渡された。式典はサンジャイ・バラ中将が主宰する。"
+   },
+   "sources": [
+    "Press Information Bureau, Government of India",
+    "Tribune India"
+   ]
+  },
   {
    "id": "us-canada-auto-tariff-delay-possible-dec17",
    "region": "North America",
