@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "latvia-guard-spying-russia-8y10m-dec16",
+   "region": "Europe",
+   "place": "Riga, Latvia",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Latvian shop guard jailed 8 years 10 months for spying for Russia on Ukraine supporters and border defences",
+    "ja": "ラトビアの店員警備員、ロシアのためにウクライナ支援者や国境防衛をスパイし懲役8年10月"
+   },
+   "sources": [
+    "LETA via Straits Times",
+    "BBC via syndication"
+   ]
+  },
+  {
    "id": "indonesia-bi-hike-625-dec16",
    "region": "Asia-Pacific",
    "place": "Jakarta, Indonesia",
@@ -135,13 +151,14 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 1 tea: New Zealand 161 for one (Latham 82*, Conway 61) after record 134-run opening stand",
-    "ja": "アデレード第2テスト初日ティー、NZは161/1（レイサム82点、コンウェイ61点）　オープニング134ランはNZの豪州記録"
+    "en": "Adelaide Test day 1: New Zealand pass 166 for two as Latham falls for 82 after 134-run opening stand",
+    "ja": "アデレード第2テスト初日、NZは166/2超　レイサム82点でアウト、オープニング134ラン"
    },
    "sources": [
     "CNA / Reuters",
     "Fox Sports Australia",
-    "ESPNcricinfo"
+    "ESPNcricinfo",
+    "Cricket Addictor"
    ]
   },
   {
@@ -4810,9 +4827,78 @@
    ]
   }
  ],
- "edition": "2026-12-17 15:11 JST",
+ "edition": "2026-12-17 15:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "india-chinakuri-mine",
+   "region": "Asia",
+   "place": "India",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Chinakuri mine toll rises to 33 as 15 more bodies located; 29 still feared trapped in West Bengal",
+    "ja": "西ベンガル・チナクリ炭鉱、さらに15人の遺体位置を確認し死者33人に　29人が依然閉じ込められた恐れ",
+    "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
+   },
+   "summary": {
+    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund.",
+    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。"
+   },
+   "sources": [
+    "PTI via The Week",
+    "Reuters",
+    "Times of India",
+    "Assam Tribune"
+   ]
+  },
+  {
+   "id": "korea-woori-bank-hack-14175-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Woori Bank affiliate system hacked in AI-assisted attack; 14,175 personal records leaked, mostly staff",
+    "ja": "韓国ウリ銀行、提携申請システムがAI活用ハッキング被害　個人情報14,175件流出、大半は職員",
+    "ko": "우리은행 제휴시스템 AI 해킹, 개인정보 1만4,175건 유출…대부분 직원"
+   },
+   "summary": {
+    "en": "South Korea's Woori Bank said Dec. 17 its external affiliate-service application system was hacked, leaking 14,175 personal records: 13,437 bank staff and 738 affiliate applicants, Yonhap and Chosun reported. Names, user IDs, phone numbers and email addresses were exposed; resident registration numbers and financial information were not, and ordinary customers were not affected, the bank said. Attack IP addresses were traced to South America and Europe, AI tools were reportedly used, the system was shut down, and no secondary damage had been confirmed.",
+    "ja": "韓国ウリ銀行は17日、外部の提携サービス申請システムがハッキングされ、銀行職員13,437件と提携申請者738件の計14,175件の個人情報が流出したと発表した（聯合、朝鮮日報）。流出したのは氏名・ユーザーID・電話番号・メールアドレスで、住民登録番号や金融情報は含まれず、一般顧客の情報も流出していないという。攻撃IPは南米と欧州にありAIが使われたとみられ、システムは閉鎖され、二次被害は確認されていない。"
+   },
+   "sources": [
+    "Yonhap",
+    "Chosun Ilbo",
+    "Maeil Business",
+    "SBS"
+   ]
+  },
+  {
+   "id": "uk-warmest-year-2026-metoffice-dec17",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Climate",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "2026 will be UK's warmest year on record, Met Office says; projected mean 10.24C beats 2025's 10.10C",
+    "ja": "2026年は英国史上最も暖かい年になる見通し　気象庁、平均10.24度で2025年の10.10度を上回る",
+    "fr": "2026 sera l'année la plus chaude jamais enregistrée au Royaume-Uni, selon le Met Office (10,24 °C projetés)"
+   },
+   "summary": {
+    "en": "The Met Office said Dec. 17 that 2026 will be the UK's warmest year on record, with the mean temperature to Dec. 14 tracking at 10.53C and a projected full-year mean of 10.24C if the rest of December is average, above the 10.10C record set in 2025. It would be the second consecutive record year and only the third year above 10C; England is tracking toward about 11.38C against its 10.95C record. Full statistics are due Jan. 4, 2027.",
+    "ja": "英気象庁は17日、2026年が英国で観測史上最も暖かい年になると発表した。12月14日までの平均気温は10.53度で、残りが平年並みなら年間平均は10.24度となり、2025年の記録10.10度を上回る。2年連続の記録更新で、10度を超えるのは3年目。イングランドは約11.38度と記録10.95度を大きく上回る見通し。確定値は2027年1月4日に公表される。"
+   },
+   "sources": [
+    "Met Office",
+    "AFP via BSS",
+    "Straits Times",
+    "Le Temps"
+   ]
+  },
   {
    "id": "us-epstein-act-ii-veto-dec16",
    "region": "Americas",
@@ -5083,19 +5169,22 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Nikkei up 1,548 points at 59,581 by 14:00 as chip shares rebound; Kospi trims 3% open to +1.5%",
-    "ja": "日経平均、14時時点で1,548円高の59,581円　半導体株反発、韓国KOSPIは3%高から+1.5%に縮小"
+    "en": "Nikkei closes up 1,733 points at 59,766; Kospi ends up 2.26% at 5,153.66 as chip shares rebound",
+    "ja": "日経平均、1,733円高の59,766円で終了　韓国KOSPIも2.26%高の5,153.66、半導体株反発",
+    "ko": "닛케이 1,733포인트 오른 59,766 마감; 코스피 2.26% 오른 5,153.66, 반도체주 반등"
    },
    "summary": {
-    "en": "The Nikkei 225 stood at 59,580.89 at 14:00 JST on Dec. 17, up 1,547.78 points (about 2.7%), with TOPIX up 58.79 at 3,807.13, Kyodo reported; AP put SoftBank Group up 9.9% and Tokyo Electron up 4.6% after US semiconductor gains. The Kospi was up 75.91 points (1.51%) at 5,115.60 at 14:10 KST after opening at 5,192.30, as foreigners net-sold 508.9 billion won against 677.7 billion won of institutional buying, BloomingBit reported.",
-    "ja": "17日前場の日経平均は前日比1491円97銭（2.57％）高の5万9525円08銭で終了し、一時1500円超高となった。米半導体株高を受けAI・半導体株に買い戻しが入った。TOPIXは56.73ポイント高の3805.07。ソウルのKOSPIは3.03％高の5192.30で寄り付き、午前11時23分時点で2.21％高の5151.11と5100台を維持した。"
+    "en": "The Nikkei 225 closed Dec. 17 up 1,732.85 points at 59,765.96 in Tokyo, Jiji and FNN reported, as AI and semiconductor shares rebounded after US gains. In Seoul the Kospi closed up 113.97 points (2.26%) at 5,153.66 and the Kosdaq up 1.49% at 743.46, Yonhap and Newsis reported, after opening at 5,192.30.",
+    "ja": "17日の東京株式市場で日経平均は前日比1,732円85銭高の59,765円96銭で終了した（時事、FNN）。米半導体株高を受けAI・半導体株に買い戻しが入った。ソウルのKOSPIは113.97ポイント（2.26%）高の5,153.66、KOSDAQは1.49%高の743.46で終了した（聯合、ニューシス）。"
    },
    "sources": [
     "Kyodo",
     "Jiji",
     "Reuters Japan",
     "Money Today",
-    "Yonhap"
+    "Yonhap",
+    "FNN",
+    "Newsis"
    ]
   },
   {
@@ -12700,30 +12789,6 @@
    "sources": [
     "SBT News",
     "UOL"
-   ]
-  },
-  {
-   "id": "india-chinakuri-mine",
-   "region": "Asia",
-   "place": "India",
-   "field": "Disaster",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "UPDATE: Bengal mine manager arrested as toll stands at 18 and about 40 miners remain missing",
-    "ja": "続報：西ベンガル炭鉱爆発、鉱山責任者を逮捕　死者18人、約40人が依然行方不明"
-   },
-   "summary": {
-    "en": "The manager of the Chinakuri No. 3 colliery near Asansol was arrested on Dec. 17, after two people from the private operator had earlier been arrested, The Hindu reported. Rescuers had found 10 more bodies on Dec. 16, raising confirmed deaths from Sunday's underground explosion to 18, while about 40 miners remained unaccounted for. Rescue work continued overnight amid toxic gas, heat and damaged ventilation.",
-    "ja": "アサンソル近郊のチナクリ第3炭鉱の責任者が12月17日に逮捕されたとザ・ヒンドゥーが報じた。民間運営会社の関係者2人は既に逮捕されていた。16日に新たに10人の遺体が見つかり、日曜日の坑内爆発による死者は18人に増えた一方、約40人の行方が依然分かっていない。有毒ガスや熱、損傷した換気設備の中で救助は夜通し続いた。"
-   },
-   "sources": [
-    "Channel News Asia / Reuters",
-    "Times of India",
-    "India TV",
-    "ANI",
-    "The Hindu",
-    "Prothom Alo / AFP"
    ]
   },
   {
