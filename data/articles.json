@@ -1,6 +1,70 @@
 {
  "briefs": [
   {
+   "id": "spain-social-security-credit-1015m-dec16",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Spain approves 1,015.17 million euro social-security credit as contributory pensions rise 3.5% in 2027",
+    "ja": "スペイン、社会保障に10億1517万ユーロの補正　2027年の年金は3.5％引き上げ"
+   },
+   "sources": [
+    "Acento Europa",
+    "Lector del BOE"
+   ]
+  },
+  {
+   "id": "bank-indonesia-rate-625-dec16",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bank Indonesia raises rate 25bp to 6.25%, fifth hike of 2026, as rupiah hit record low 18,440 per dollar on Dec. 15",
+    "ja": "インドネシア中銀、0.25％利上げで6.25％に　2026年5回目、ルピアは15日に最安値1ドル＝1万8440"
+   },
+   "sources": [
+    "Nikkei Asia",
+    "Straits Times/Reuters"
+   ]
+  },
+  {
+   "id": "thailand-sirikit-relic-ceremony-dec17",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand holds royal relic-collection ceremony for Queen Mother Sirikit at Sanam Luang; 11 Bangkok roads closed 00:01-12:00",
+    "ja": "タイ、シリキット王太后の遺骨収集式典をサナームルアンで実施　バンコクの11道路を0時1分〜正午に閉鎖"
+   },
+   "sources": [
+    "Thai PBS",
+    "Thai Enquirer"
+   ]
+  },
+  {
+   "id": "aus-nz-second-test-adelaide-dec17",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Australia-New Zealand 2nd Test in Adelaide: NZ bat first; Swepson first frontline wrist-spinner in a home Test for Australia in 19 years",
+    "ja": "豪NZ第2テスト（アデレード）、NZが先攻　スウェプソンは豪州ホームで19年ぶりの本格派リストスピナー"
+   },
+   "sources": [
+    "Channel News Asia",
+    "cricket.com.au"
+   ]
+  },
+  {
    "id": "turkiye-erdogan-f35-kaan-dec16",
    "region": "Middle East",
    "place": "Ankara, Turkiye",
@@ -597,15 +661,20 @@
    "id": "japan-security-docs-agreement-dec17",
    "region": "Asia",
    "place": "Tokyo, Japan",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Japan ruling parties near broad agreement Dec. 17 on security documents, narrowing gaps on non-nuclear principles and nuclear submarines",
-    "ja": "与党、安保3文書で17日にも大筋合意へ　非核三原則・原潜で歩み寄り"
+    "en": "Japan ruling parties broadly approve revised security strategy; Cabinet decision set for Dec. 18",
+    "ja": "安保3文書改定、与党が政府案を大筋了承　18日に閣議決定へ"
    },
    "sources": [
-    "Kyodo via Toonippo"
-   ]
+    "Sankei",
+    "47NEWS/Kyodo"
+   ],
+   "summary": {
+    "en": "The LDP and Japan Innovation Party broadly approved the government draft revising Japan's three security documents on Dec. 17. After internal party procedures, the government plans Cabinet approval on Dec. 18, despite earlier differences over the three non-nuclear principles and wording on studying nuclear-powered submarines.",
+    "ja": "自民党と日本維新の会は17日、安全保障関連3文書改定の政府案を大筋了承した。非核三原則や原子力潜水艦の導入検討の書きぶりで意見の隔たりもあったが歩み寄り、政府は18日に閣議決定する方針だ。"
+   }
   },
   {
    "id": "korea-gangwon-heavy-snow-dec16",
@@ -4250,16 +4319,20 @@
    "id": "ukraine-eu-clusters",
    "region": "Europe",
    "place": "Ukraine / EU",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "COELA ends without consensus on opening Ukraine’s final two EU accession clusters; Hungary and Slovakia still hold reservations, next meetings Dec 17 and 18",
-    "ja": "COELA、ウクライナEU加盟の最後の2クラスター開始で合意に至らず　ハンガリーとスロバキアが留保維持、次回は12月17・18日"
+    "en": "EU leaders back opening Ukraine and Moldova's final 2 of 6 accession clusters by end-2026",
+    "ja": "EU首脳、ウクライナとモルドバの加盟交渉「残り2分野」を2026年末までに開く方針を支持"
    },
    "sources": [
-    "Suspilne",
-    "Ukrainska Pravda/European Pravda"
-   ]
+    "Kyiv Independent",
+    "Barlekha Today"
+   ],
+   "summary": {
+    "en": "European Council leaders supported opening the remaining two accession clusters for Ukraine and Moldova by the end of 2026, after Hungary and Slovakia dropped objections that had blocked consensus days earlier. Each country's EU process has six clusters of required reforms. President Zelenskyy attended the Brussels meeting.",
+    "ja": "欧州理事会は、ウクライナとモルドバのEU加盟交渉で残る2分野を2026年末までに開くことを支持した。数日前まで合意を阻んでいたハンガリーとスロバキアが反対を取り下げたためで、交渉分野は各国とも全6分野ある。"
+   }
   },
   {
    "id": "germany-reforms",
@@ -4493,9 +4566,114 @@
    ]
   }
  ],
- "edition": "2026-12-17 10:41 JST",
+ "edition": "2026-12-17 11:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "colombia-us-tariff-deal-81pct-dec16",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia-US deal to exempt 81% of exports from reciprocal tariff, up from 69%",
+    "ja": "コロンビア・米国合意、対米輸出の81％が追加関税免除へ（現行69％）",
+    "es": "Colombia y EE. UU. acuerdan eximir del arancel recíproco al 81% de las exportaciones, frente al 69% actual"
+   },
+   "summary": {
+    "en": "Colombia and the United States concluded a reciprocal trade negotiation removing the additional 12.5% tariff on about US$2,099.5 million of exports, including flowers, clothing, palm oil and emeralds. Other goods fall from 12.5% to 10%. Legal review, translation, signature and domestic procedures remain before entry into force.",
+    "ja": "両国は追加関税12.5％を約21億ドル分の輸出で撤廃する交渉を終えた。花、衣料、パーム油、エメラルドなどが対象で、他品目は10％に下がる。発効には法的審査・署名・国内手続きが残る。"
+   },
+   "sources": [
+    "Colombia Ministry of Commerce",
+    "Reuters",
+    "El Espectador"
+   ]
+  },
+  {
+   "id": "osaka-seven-vehicle-pileup-11-injured-dec17",
+   "region": "Asia",
+   "place": "Osaka, Japan",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "11 injured in 7-vehicle Osaka pileup; van driver flees scene",
+    "ja": "大阪・浪速区で7台絡む事故、男女11人重軽傷　運転手は逃走"
+   },
+   "summary": {
+    "en": "A van slammed into a taxi and other vehicles near an intersection in Osaka's Naniwa Ward in the early hours of Dec. 17, injuring 11 people aged in their 20s to 60s, later reports said; an earlier report put the injured at 14. The van driver fled and police are investigating it as a hit-and-run.",
+    "ja": "17日未明、大阪市浪速区の交差点付近でワンボックス車がタクシーなど計6台に追突し、20〜60代の男女11人が重軽傷を負った（初期報道では14人）。運転していた人物は逃走し、警察がひき逃げ事件として捜査している。"
+   },
+   "sources": [
+    "MBS/TBS News Dig",
+    "Kyodo",
+    "FNN"
+   ]
+  },
+  {
+   "id": "sao-paulo-rain-22-dead-extreme-alert-dec16",
+   "region": "South America",
+   "place": "Sao Paulo, Brazil",
+   "field": "Disaster",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Sao Paulo gets extreme rain alert after 123 mm in 72 hours; state toll reaches 22 since Oct. 15",
+    "ja": "サンパウロに豪雨の「極端警報」　72時間で123mm、州内の死者は10月15日以降22人",
+    "pt": "São Paulo recebe alerta extremo de chuva após 123 mm em 72 horas; mortes no estado chegam a 22 desde 15 de outubro"
+   },
+   "summary": {
+    "en": "Civil Defence sent an extreme cellphone alert as the Tiete River overflowed and parts of Marginal Tiete closed. The capital's 123 mm in 72 hours equalled about 20 days of December rain, traffic exceeded 1,000 km at peak reports, and rain was forecast to persist until at least Friday.",
+    "ja": "チエテ川が氾濫し幹線道路の一部が閉鎖され、防災当局は携帯電話に極端警報を送った。123mmは12月の約20日分に相当し、雨は少なくとも金曜まで続く予報。"
+   },
+   "sources": [
+    "UOL/Estadao",
+    "Manchete Online"
+   ]
+  },
+  {
+   "id": "iran-household-power-cuts-2h-dec16",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran plans 2-hour daily household power cuts, with 60 winter energy plans prepared",
+    "ja": "イラン、家庭向けに1日2時間の計画停電へ　冬季エネルギー対策60案を用意"
+   },
+   "summary": {
+    "en": "Iran's Energy Ministry plans two-hour power cuts for households amid winter shortages, Deputy Minister Mostafa Rajabi Mashhadi said via ISNA. Temperatures are forecast to fall about 2.5C next week, and households were urged to keep rooms at 18-20C to free gas for power plants. Schools and universities have moved online in recent days to limit consumption.",
+    "ja": "イラン・エネルギー省は冬季の供給不足を受け、家庭向けに2時間の停電を計画していると副大臣がISNAを通じて述べた。来週は約2.5度冷え込む見通しで、発電用ガスを確保するため室温18〜20度が呼びかけられた。"
+   },
+   "sources": [
+    "Anadolu",
+    "Roya News",
+    "Alef/ISNA"
+   ]
+  },
+  {
+   "id": "peru-school-year-185-days-el-nino-dec16",
+   "region": "South America",
+   "place": "Lima, Peru",
+   "field": "Education",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru extends 2027 school year to 185 days, from 160, amid El Nino preparations (single official source)",
+    "ja": "ペルー、2027年度の授業日数を160日から185日へ延長（公式単一ソース）",
+    "es": "Perú amplía el año escolar 2027 a 185 días, desde 160, ante El Niño (fuente oficial única)"
+   },
+   "summary": {
+    "en": "President Keiko Fujimori announced teaching weeks rising from 36 to 39 and class days from 160 to 185 in 2027. The plan also adds civic education and S/460 million for schools at high El Nino risk, per the presidency release; no independent second source was found in this run.",
+    "ja": "授業週は36週から39週になる。エルニーニョ高リスク校向けに4億6000万ソルも示され、市民教育の強化も発表した。大統領府発表のみで、独立した第2ソースは今回確認できていない。"
+   },
+   "sources": [
+    "Peru Presidency"
+   ]
+  },
   {
    "id": "brazil-budget-committee-slips-dec16",
    "region": "South America",
