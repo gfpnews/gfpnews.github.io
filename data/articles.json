@@ -1,6 +1,24 @@
 {
  "briefs": [
   {
+   "id": "spain-pate-toxic-seeds-alert-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Health",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Spain warns against pates possibly containing toxic Abrus seeds, distributed in five countries",
+    "ja": "スペイン、有毒種子混入疑いのパテに警報　5か国に流通",
+    "es": "Consumo alerta de patés con posibles semillas venenosas vendidos en cinco países"
+   },
+   "sources": [
+    "AESAN via El Pais",
+    "Cadena SER",
+    "Infobae"
+   ]
+  },
+  {
    "id": "china-protest-japan-taiwan-pact-dec17",
    "region": "Asia",
    "place": "Beijing, China",
@@ -152,21 +170,6 @@
    "sources": [
     "ABP Live",
     "Business Today Bazaar"
-   ]
-  },
-  {
-   "id": "ecb-rate-preview-dec17",
-   "region": "Europe",
-   "place": "Frankfurt, Germany",
-   "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "ECB rate decision due 22:15 JST today; deposit rate expected to rise 25bp to 2.75% in Reuters poll",
-    "ja": "ECBの金利決定は本日22時15分（日本時間）　預金金利2.75%への0.25ポイント利上げ見通し＝Reuters調査"
-   },
-   "sources": [
-    "Reuters polls"
    ]
   },
   {
@@ -5416,9 +5419,77 @@
    ]
   }
  ],
- "edition": "2026-12-17 22:11 JST",
+ "edition": "2026-12-17 22:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "ecb-hikes-deposit-275-dec17",
+   "region": "Europe",
+   "place": "Frankfurt, Germany",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ECB raises deposit rate to 2.75% in third hike of 2026, lifts 2027 inflation forecast to 3.1%",
+    "ja": "ECB、預金金利を2.75%に利上げ　2026年3回目、2027年インフレ予測3.1%に引上げ",
+    "de": "EZB hebt Einlagezins auf 2,75 Prozent an – dritte Erhöhung 2026",
+    "fr": "La BCE relève son taux de dépôt à 2,75 %, troisième hausse de 2026",
+    "es": "El BCE sube el tipo de depósito al 2,75 %, tercera subida de 2026"
+   },
+   "summary": {
+    "en": "The European Central Bank on Dec. 17 raised its three key rates by 25 basis points, taking the deposit facility rate from 2.50% to 2.75%, main refinancing to 2.90% and marginal lending to 3.15% from Dec. 23, in its third hike of 2026, the ECB said. New Eurosystem projections put headline inflation at 3.1% in both 2026 and 2027, 2.3% in 2028 and 2.0% in 2029, with growth of 1.1% in 2026 and 1.4% a year in 2027-29. The Council said it is not pre-committing to a rate path; President Christine Lagarde was to explain the decision from 14:45 CET, and the next decision is Feb. 4, 2027.",
+    "ja": "欧州中央銀行（ECB）は12月17日、3つの主要金利をいずれも0.25ポイント引き上げ、預金ファシリティ金利を2.50%から2.75%、主要リファイナンス金利を2.90%、限界貸出金利を3.15%とし、12月23日から適用すると発表した。2026年3回目の利上げ。新たなユーロシステム予測では総合インフレ率は2026年・2027年とも3.1%、2028年2.3%、2029年2.0%、成長率は2026年1.1%、2027〜29年は各1.4%。理事会は金利経路に事前コミットしないとし、ラガルド総裁が14時45分（中央欧州時間）から説明する予定。次回決定は2027年2月4日。"
+   },
+   "sources": [
+    "European Central Bank monetary policy decisions Dec. 17",
+    "Reuters",
+    "Associated Press"
+   ]
+  },
+  {
+   "id": "us-jobless-claims-181k-housing-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US jobless claims fall to 181,000 as housing starts and permits drop about 7-8% in November",
+    "ja": "米新規失業保険申請18万1,000件に減少　11月住宅着工・許可は約7〜8%減",
+    "es": "Las solicitudes de desempleo en EE. UU. caen a 181.000 y la vivienda se enfría"
+   },
+   "summary": {
+    "en": "US initial jobless claims fell by 14,000 to 181,000 in the week ending Dec. 12, below about 194,000 expected, while continuing claims rose 30,000 to 1.683 million in the week ending Dec. 5, Labour Department data reported Dec. 17 showed. Housing starts fell 7.1% in November to a 1.191 million annual rate and building permits fell 8.2% to 1.191 million, 15.8% below a year earlier, Census data showed, though the starts margin of error was wider than the decline. The Philadelphia Fed manufacturing index eased to 2.3 in December from 6.3, below a forecast of 12.",
+    "ja": "米労働省データによると、12月12日までの週の新規失業保険申請は1万4,000件減の18万1,000件で、予想約19万4,000件を下回った。12月5日までの週の継続申請は3万件増の168万3,000件。商務省国勢調査局によると11月の住宅着工は7.1%減の年率換算119万1,000戸、建築許可は8.2%減の119万1,000件で前年比15.8%減だった。ただし着工の誤差範囲は減少幅より大きい。12月のフィラデルフィア連銀製造業指数は6.3から2.3へ低下し、予想12を下回った。"
+   },
+   "sources": [
+    "US Department of Labor via FXStreet",
+    "US Census Bureau via FinanceUnc",
+    "Philadelphia Fed via ProGold"
+   ]
+  },
+  {
+   "id": "icc-venezuela-arrest-warrants-dec17",
+   "region": "South America",
+   "place": "The Hague, Netherlands",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ICC unseals arrest warrants for two Venezuelan military commanders over alleged crimes against humanity",
+    "ja": "ICC、ベネズエラ軍幹部2人に逮捕状を公開　人道に対する罪の疑い",
+    "es": "La CPI hace públicas órdenes de arresto contra dos mandos militares venezolanos"
+   },
+   "summary": {
+    "en": "The International Criminal Court on Dec. 17 made public arrest warrants, issued secretly on Oct. 20, 2025, for former Venezuelan military counter-intelligence director Ivan Rafael Hernandez Dala and special affairs chief Alexander Enrique Granko Arteaga, EFE and Noticias Caracol reported. Pre-Trial Chamber I found grounds to believe they bear responsibility for alleged crimes against humanity including imprisonment, torture and sexual violence at Boleita and clandestine sites near Caracas from March 2017 to May 2020; the allegations are unproven and the ICC depends on member states to make arrests. Venezuela's notified Rome Statute withdrawal takes effect July 24, 2027 and does not end existing proceedings, the court said.",
+    "ja": "国際刑事裁判所（ICC）は12月17日、2025年10月20日に非公開で発付したベネズエラ軍防諜部門の元長官イバン・ラファエル・エルナンデス・ダラ氏と特殊業務責任者アレクサンデル・エンリケ・グランコ・アルテアガ氏への逮捕状を公開したとEFEとNoticias Caracolが伝えた。予審裁判部Iは、2017年3月から2020年5月にカラカス近郊のボレイタ収容施設や秘密施設で起きたとされる拘禁・拷問・性的暴力など人道に対する罪について責任を信じる根拠があるとした。容疑は未証明で、逮捕は加盟国に依存する。ベネズエラが通告したローマ規程脱退は2027年7月24日に効力を持ち、既存手続きは終わらないとICCは述べた。"
+   },
+   "sources": [
+    "International Criminal Court via EFE/Swissinfo",
+    "Noticias Caracol",
+    "NTN24"
+   ]
+  },
   {
    "id": "brazil-central-bank-rpm-2027-dec17",
    "region": "South America",
