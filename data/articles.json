@@ -1,6 +1,104 @@
 {
  "briefs": [
   {
+   "id": "norway-norges-bank-hold-45-dec17",
+   "region": "Europe",
+   "place": "Norway",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Norges Bank keeps policy rate unchanged at 4.5%; November core inflation 3.0%",
+    "ja": "ノルウェー中銀、政策金利4.5％で据え置き　11月の基調インフレ3.0％"
+   },
+   "sources": [
+    "Norges Bank",
+    "Newsquawk"
+   ]
+  },
+  {
+   "id": "portugal-cp-train-strike-christmas-dec17",
+   "region": "Europe",
+   "place": "Portugal",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Portuguese train drivers begin Christmas strike series to Jan. 1, 24-hour national stoppage Friday",
+    "ja": "ポルトガル列車運転士、1月1日までクリスマス・ストライキ開始　金曜に24時間全国停止"
+   },
+   "sources": [
+    "EFE",
+    "Postal do Algarve"
+   ]
+  },
+  {
+   "id": "japan-ehime-training-plane-recovered-dec17",
+   "region": "Asia",
+   "place": "Ehime, Japan",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Three crew recovered without vital signs from crashed training plane off Ehime at 66 metres depth",
+    "ja": "愛媛沖の訓練機墜落、水深66メートルから乗員3人を心肺停止で収容"
+   },
+   "sources": [
+    "FNN",
+    "Sankei",
+    "NTV"
+   ]
+  },
+  {
+   "id": "japan-jiji-poll-food-tax-54-dec17",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "54% of Japanese say food consumption-tax cut will not curb inflation, Jiji poll finds; Takaichi approval 43.2%",
+    "ja": "食品消費税減税「物価対策にならない」54％＝時事通信世論調査、高市内閣支持43.2％"
+   },
+   "sources": [
+    "Jiji Press",
+    "nippon.com"
+   ]
+  },
+  {
+   "id": "germany-bundestag-tenant-reform-dec17",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bundestag reported to pass tenant-protection reform capping index-rent rises (single source so far)",
+    "ja": "独連邦議会、指数連動家賃の上限など借家人保護改革を可決と報道（現時点で単一ソース）"
+   },
+   "sources": [
+    "Deutscher Mieterbund",
+    "dpa-AFX"
+   ]
+  },
+  {
+   "id": "hormuz-tanker-projectile-dec17",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tanker struck by unknown projectile outbound through Strait of Hormuz, crew safe, UKMTO says",
+    "ja": "ホルムズ海峡を出航中のタンカーに不明飛翔体、乗員無事＝UKMTO"
+   },
+   "sources": [
+    "UKMTO",
+    "Gulf News",
+    "Al Jazeera"
+   ]
+  },
+  {
    "id": "drcongo-ebola-8th-month-13377-dec16",
    "region": "Africa",
    "place": "Ituri / North Kivu, DR Congo",
@@ -500,23 +598,6 @@
    ]
   },
   {
-   "id": "taiwan-cbc-decision-preview-dec17",
-   "region": "Asia",
-   "place": "Taipei, Taiwan",
-   "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Taiwan central bank faces split call on ending 10-quarter rate hold at 2% (18 of 29 economists expect 12.5bp hike to 2.125%)",
-    "ja": "台湾中銀、10四半期続く2%据え置き終了か判断割れる（29人中18人が0.125ポイント利上げ予想）"
-   },
-   "sources": [
-    "ETtoday Finance (Bloomberg survey)",
-    "UDN",
-    "Reuters"
-   ]
-  },
-  {
    "id": "boe-ecb-rate-preview-dec17",
    "region": "Europe",
    "place": "London, UK / Frankfurt, Germany",
@@ -901,14 +982,16 @@
    "region": "North America",
    "place": "United States",
    "field": "Immigration",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "DHS terminates Temporary Protected Status for Sudan, effective Feb. 15, 2027, affecting under 1,800 people (single source)",
-    "ja": "米国土安全保障省、スーダン人への一時的保護資格を終了へ　対象1800人弱（単一ソース）"
+    "en": "US ends Temporary Protected Status for 2,018 Sudanese, protection expiring mid-February 2027",
+    "ja": "米国、スーダン人2018人の一時的保護資格を終了へ　2027年2月中旬に失効"
    },
    "sources": [
-    "Daily Caller"
+    "DHS",
+    "Al Jazeera",
+    "AP"
    ]
   },
   {
@@ -4920,9 +5003,123 @@
    ]
   }
  ],
- "edition": "2026-12-17 17:41 JST",
+ "edition": "2026-12-17 18:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "philippines-duterte-closing-verdict-dec17",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Sara Duterte convicted and removed as Philippine vice president in historic impeachment vote",
+    "ja": "サラ・ドゥテルテ副大統領、弾劾裁判で有罪・罷免　フィリピン史上初の現職副大統領弾劾評決",
+    "es": "Sara Duterte, condenada y destituida como vicepresidenta de Filipinas en un voto histórico de destitución",
+    "pt": "Sara Duterte é condenada e afastada da vice-presidência das Filipinas em votação histórica de impeachment"
+   },
+   "summary": {
+    "en": "The Philippine Senate impeachment court reached the 14-vote conviction threshold on the afternoon of Dec. 17 Manila time, with 14 senator-judges voting guilty under Article II over at least 817 million pesos in allegedly undeclared wealth, 4 voting not guilty and Alan Peter Cayetano abstaining, Philstar, GMA and the Manila Times reported. Conviction removes Duterte, 48, from office, cutting short a term due to end in June 2028, after more than five months of proceedings in the first impeachment trial of a sitting Philippine vice president. Whether a perpetual ban from public office follows by separate vote was still being reported inconsistently at posting time.",
+    "ja": "フィリピン上院の弾劾裁判はマニラ時間12月17日午後に有罪に必要な14票に達した。少なくとも8億1700万ペソの申告漏れ資産を問う第2条で有罪14票、無罪4票、アラン・ピーター・カエタノ議員が棄権したとPhilstar、GMA、マニラ・タイムズが報じた。有罪により48歳のドゥテルテ氏は罷免され、2028年6月までの任期が途中で終わる。現職副大統領に対する初の弾劾裁判で、審理は5か月余りに及んだ。公職への永久追放が別投票で決まるかは、報道時点で食い違いが残っていた。"
+   },
+   "sources": [
+    "Philstar",
+    "GMA News",
+    "Manila Times",
+    "ABS-CBN",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "taiwan-cbc-hike-2125-dec17",
+   "region": "Asia",
+   "place": "Taiwan",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan central bank raises rates 12.5bp to 2.125%, first hike in over two years and an 18-year high",
+    "ja": "台湾中央銀行、2年余りぶり利上げ　0.125ポイント引き上げ2.125％、18年ぶり高水準",
+    "zh": "台湾央行升息12.5个基点至2.125%，为逾两年首次加息，创18年新高"
+   },
+   "summary": {
+    "en": "Taiwan's central bank unanimously raised its benchmark discount rate by 12.5 basis points to 2.125% on Dec. 17, effective Dec. 18, its first hike since March 2024 after ten straight holds, taking the rate to its highest in 18 years. The bank raised its 2026 growth forecast to 13.50%, after 14.36% growth in the first three quarters on AI-driven exports, put 2027 growth at 7.08% and 2026 inflation at 2.07%, and loosened selective housing credit controls.",
+    "ja": "台湾の中央銀行は12月17日、政策金利である重貼現率を0.125ポイント引き上げて2.125％とすることを全会一致で決めた。18日から適用され、2024年3月以来2年余りぶりの利上げで、10回連続の据え置きを終え、18年ぶりの高水準となる。2026年の成長率見通しは13.50％に引き上げられた。第1〜第3四半期はAI関連輸出を背景に14.36％成長していた。2027年は7.08％、2026年の物価上昇率は2.07％と見込み、不動産向け選択的信用規制も緩和した。"
+   },
+   "sources": [
+    "Central Bank of the Republic of China (Taiwan)",
+    "Liberty Times",
+    "WSJ",
+    "SETN"
+   ]
+  },
+  {
+   "id": "china-germany-superconductor-270k-dec17",
+   "region": "Asia",
+   "place": "China / Germany",
+   "field": "Science",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chinese and German teams report superconductivity above 270K near freezing point, but only under extreme pressure",
+    "ja": "中独チーム、氷点近く270K超の超伝導を報告　ただし極端な高圧下のみ",
+    "ko": "중국·독일 연구팀, 빙점 가까운 270K 이상 초전도 보고…극한 고압에서만"
+   },
+   "summary": {
+    "en": "Two Jilin University teams and a Max Planck Institute team published three Nature papers reporting superconducting transitions above 270K, about minus 3 degrees Celsius, in lanthanum-scandium-hydrogen compounds observed in more than a dozen samples, Xinhua and Chosun Biz reported. The effect required pressure of roughly two million atmospheres in diamond-anvil cells, so there is no practical application yet; reported zero-resistance temperatures were lower, around 262K at best on cooling, and full Meissner-effect validation is still pending.",
+    "ja": "吉林大学の2チームとマックス・プランク研究所のチームが、ランタン・スカンジウム・水素化合物で270K（約マイナス3度）を超える超伝導転移を十数試料で観測したとNature誌に3本の論文を発表したと新華社と朝鮮ビズが報じた。ただしダイヤモンドアンビルセルで約200万気圧という極端な高圧が必要で、実用化はまだ先だ。電気抵抗ゼロの温度は冷却時で最高約262Kと低く、マイスナー効果の完全な検証も未了とされる。"
+   },
+   "sources": [
+    "Xinhua",
+    "Chosun Biz",
+    "Nature"
+   ]
+  },
+  {
+   "id": "syria-demands-israeli-withdrawal-undof-dec16",
+   "region": "Middle East",
+   "place": "Southern Syria",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Israel halts northern artillery fire after shell kills four UN peacekeepers in Syria",
+    "ja": "イスラエル、シリアで国連平和維持要員4人死亡を受け北部砲撃を停止"
+   },
+   "summary": {
+    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law.",
+    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。"
+   },
+   "sources": [
+    "CNN",
+    "Times of Israel",
+    "Haaretz",
+    "UNDOF"
+   ]
+  },
+  {
+   "id": "djibouti-tanker-sinks-projectile-dec16",
+   "region": "Africa",
+   "place": "Gulf of Aden off Djibouti",
+   "field": "Conflict",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "19 rescued, 7 missing after Saudi-linked tanker Lilac sinks off Djibouti",
+    "ja": "ジブチ沖でサウジ系タンカー沈没、19人救助・7人不明"
+   },
+   "summary": {
+    "en": "Djibouti said on Dec. 17 that 19 of the 26 people aboard the Dominica-flagged tanker MT Lilac, 23 sailors and 3 security personnel, had been rescued and search continued for seven, after an unknown projectile struck it about 61 km northeast of Djibouti near Bab el-Mandeb and it sank, Reuters and AP reported. The Saudi Bakri Group-linked vessel had discharged its petroleum cargo at Djibouti and was bound for Fujairah; no party has claimed the attack.",
+    "ja": "ドミニカ船籍タンカー「MT Lilac」がジブチ北東約61キロのバブ・エル・マンデブ海峡近くで正体不明の飛翔体を受けて沈没し、乗員26人（船員23人、警備員3人）のうち19人が救助され、7人の捜索が続いているとジブチ当局が17日に発表した。ロイターとAPが報じた。サウジのバクリ・グループ系の船で、ジブチで石油貨物を降ろしフジャイラへ向かう途中だった。攻撃を主張する者はいない。"
+   },
+   "sources": [
+    "Reuters",
+    "AP",
+    "Al Jazeera",
+    "UKMTO"
+   ]
+  },
   {
    "id": "france-trafficker-freed-court-delay-dec17",
    "region": "Europe",
@@ -4990,27 +5187,6 @@
     "Diario Correo",
     "Caretas",
     "RPP"
-   ]
-  },
-  {
-   "id": "philippines-duterte-closing-verdict-dec17",
-   "region": "Asia",
-   "place": "Philippines",
-   "field": "Politics",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Duterte impeachment vote narrows: 11 guilty, 3 not guilty, 1 abstain; 14 of 20 needed to convict",
-    "ja": "ドゥテルテ副大統領弾劾投票、接戦に　有罪11・無罪3・棄権1、有罪には20人中14票必要"
-   },
-   "summary": {
-    "en": "Fifteen of 20 eligible senator-judges had voted by late afternoon Manila time on Dec. 17 in Vice President Sara Duterte's impeachment trial: 11 guilty, 3 not guilty and 1 abstention (Alan Peter Cayetano's mistrial vote), GMA News and Reuters reported. Conviction on Article II, alleging 817.87 million pesos in undeclared or unexplained wealth, requires 14 guilty votes, so prosecutors need 3 of the remaining 5; anything below 14 acquits. The final verdict had not yet been reached.",
-    "ja": "サラ・ドゥテルテ副大統領の弾劾裁判で、マニラ時間17日夕方までに投票資格のある20人の上院議員判事のうち15人が投票し、有罪11票、無罪3票、棄権1票となったとGMAニュースとロイターが報じた。8億1787万ペソの申告漏れ・説明不能な資産を問う第2条で有罪とするには14票が必要で、訴追側は残り5票のうち3票を要する。14票未満なら無罪となる。最終評決はまだ出ていない。"
-   },
-   "sources": [
-    "GMA News",
-    "Reuters",
-    "SunStar"
    ]
   },
   {
@@ -8414,30 +8590,6 @@
    ]
   },
   {
-   "id": "djibouti-tanker-sinks-projectile-dec16",
-   "region": "Africa",
-   "place": "Gulf of Aden off Djibouti",
-   "field": "Conflict",
-   "date": "2026-12-16",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "Four crew missing after tanker LILAC sinks off Djibouti; 19 of 23 rescued",
-    "ja": "ジブチ沖で沈没のタンカーLILAC、乗組員23人中19人救助・4人不明"
-   },
-   "summary": {
-    "en": "UKMTO Warning 250-26 said a tanker struck by an unknown projectile 33 nautical miles northeast of Djibouti at 13:37 UTC on Dec. 16 suffered major damage, multiple casualties, and sank. The EU naval mission's MSCIO said a yacht evacuated 19 crew, with injuries reported. The vessel, flag and attacker were not identified in the reports, and no exact death toll was given; Houthi involvement was not confirmed. The vessel was identified as the Dominica-flagged oil/chemical tanker LILAC, struck at 13:37 UTC 33 nautical miles north-east of Djibouti; of 23 crew, 19 were rescued by a sailing yacht and 4 remain missing, with Djibouti's Coast Guard coordinating the search. Houthi responsibility is a Vanguard Tech assessment only and is not confirmed.",
-    "ja": "UKMTO警報250-26によると、16日13:37 UTCにジブチ北東33海里で正体不明の飛翔体を受けたタンカーが大きな損傷と複数の死傷者を出し沈没した。EU海軍作戦のMSCIOはヨットが乗員19人を避難させ負傷者が出たと伝えた。船名・船籍・攻撃者は報道で特定されておらず、正確な死者数は示されていない。フーシ派の関与は未確認。 船はドミニカ船籍の石油・ケミカルタンカーLILACと特定され、13:37 UTCにジブチ北東33海里で被弾。乗組員23人中19人がヨットに救助され4人が不明で、ジブチ沿岸警備隊が捜索を調整している。フーシ派の関与はVanguard Techの評価のみで未確認。"
-   },
-   "sources": [
-    "UKMTO via gCaptain",
-    "Al Jazeera",
-    "Gulf News",
-    "EU MSCIO",
-    "AFP via Gulf News",
-    "UKMTO"
-   ]
-  },
-  {
    "id": "israeli-shell-un-peacekeepers-syria-dec16",
    "region": "Middle East",
    "place": "Southern Syria",
@@ -8863,28 +9015,6 @@
    "sources": [
     "S&P Global via investingLive",
     "HCAMag"
-   ]
-  },
-  {
-   "id": "syria-demands-israeli-withdrawal-undof-dec16",
-   "region": "Middle East",
-   "place": "Southern Syria",
-   "field": "Diplomacy",
-   "date": "2026-12-16",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Israeli shell kills four Nepalese UNDOF peacekeepers in southern Syria; 12 wounded in UN count, Syria demands withdrawal",
-    "ja": "シリア南部でイスラエル軍の砲弾がUNDOFネパール人隊員4人を殺害、国連集計で負傷12人　シリアは撤退要求"
-   },
-   "summary": {
-    "en": "An Israeli artillery shell struck a permanent UNDOF position in southern Syria on Dec. 16, killing four Nepalese peacekeepers. UN Secretary-General Antonio Guterres first confirmed two dead and 12 wounded; a third died during evacuation and a fourth was later confirmed dead, while some reports put wounded at up to 15, so the wounded count remains divergent. Israel called the hit unintended, apologised and opened an investigation; Nepal condemned the strike and demanded a full inquiry, and Syria demanded Israeli withdrawal ahead of the UN mandate vote.",
-    "ja": "12月16日、シリア南部のUNDOF常設拠点にイスラエル軍の砲弾が命中し、ネパール人平和維持要員4人が死亡した。グテーレス国連事務総長は当初2人死亡・12人負傷と確認し、その後搬送中などに死者が4人に増えた。負傷者数は国連の12人に対し最大15人とする報道もあり、なお食い違う。イスラエルは意図しない命中として謝罪し調査を開始、ネパールは非難し徹底調査を求め、シリアは国連の任務更新表決を前にイスラエルの撤退を要求した。"
-   },
-   "sources": [
-    "Al Jazeera (UN/Guterres)",
-    "Times of Israel",
-    "Jerusalem Post",
-    "Reuters via Swissinfo"
    ]
   },
   {
