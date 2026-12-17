@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "china-consumption-tradein-22tn-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China trade-in programmes drive over 2.2 trillion yuan in sales by end-November, Xinhua says (single source)",
+    "ja": "中国、買い替え促進の販売額が11月末までに2.2兆元超と新華社（単一出典）",
+    "zh": "新华社：中国以旧换新带动销售额至11月底超2.2万亿元"
+   },
+   "sources": [
+    "Xinhua"
+   ]
+  },
+  {
+   "id": "indonesia-yearend-stimulus-dec16",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia year-end stimulus: wage subsidy for 12.2 million workers, rice for 33.24 million families (single source)",
+    "ja": "インドネシア年末刺激策、労働者1,220万人に賃金補助、3,324万世帯にコメ（単一出典）"
+   },
+   "sources": [
+    "ANTARA"
+   ]
+  },
+  {
    "id": "peru-vizcarra-appeal-postponed-dec17",
    "region": "Americas",
    "place": "Lima, Peru",
@@ -1936,8 +1967,8 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil budget committee approves 2027 budget with R$68.7bn in amendments; joint-session vote still pending",
-    "ja": "ブラジル合同予算委、2027年予算を承認　議員修正枠687億レアル、合同会議の採決はこれから",
+    "en": "Brazil budget committee approves R$7.5tn 2027 budget, R$68.7bn in amendments; joint-session vote pending",
+    "ja": "ブラジル合同予算委、7.5兆レアルの2027年予算を承認　議員修正枠687億レアル、合同会議採決は未了",
     "pt": "CMO aprova Orçamento de 2027 com R$ 68,7 bi em emendas; votação em sessão conjunta ainda pendente"
    },
    "sources": [
@@ -1945,7 +1976,8 @@
     "Agencia Senado",
     "UOL Economia",
     "g1",
-    "CNN Brasil"
+    "CNN Brasil",
+    "Agencia Brasil"
    ]
   },
   {
@@ -5900,7 +5932,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 05:11 JST",
+ "edition": "2026-12-18 05:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -5927,6 +5959,137 @@
     "Reuters",
     "Al Jazeera",
     "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "paraguay-itaipu-tariff-1928-dec17",
+   "region": "South America",
+   "place": "Asuncion, Paraguay",
+   "field": "Energy / Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Paraguay asks Brazil to keep Itaipu tariff at $19.28 per kW-month through 2027",
+    "ja": "パラグアイ、イタイプ料金を2027年も1kW月19.28ドルに維持するようブラジルに提案",
+    "es": "Paraguay pide a Brasil mantener la tarifa de Itaipu en 19,28 dolares por kW/mes durante 2027"
+   },
+   "summary": {
+    "en": "Paraguay said on Dec. 17 it will propose to Brazil extending the April 2024 operating agreement for the binational Itaipu dam through 2027, keeping the tariff Brazil pays for surplus energy at $19.28 per kW-month instead of the $12.76 provisionally set by Brazil's Aneel, a 27.7% cut. Industry minister Marco Riquelme said the proposal would be sent in writing and hoped for agreement before year-end, when the current deal expires on Dec. 31; keeping $19.28 would leave Paraguay a little over $500 million for social funds.",
+    "ja": "パラグアイは12月17日、二国間ダムのイタイプについて、2024年4月の合意を2027年まで延長し、ブラジルが余剰電力に支払う料金を1kW月19.28ドルに維持するよう提案すると発表した。ブラジル電力庁アネエルが暫定設定した12.76ドル（27.7%引き下げ）とは対立する。リケルメ産業商業相は提案を文書で送り、現行合意が切れる12月31日までの合意を目指すとし、19.28ドル維持ならパラグアイに5億ドル強の社会基金が残ると述べた。"
+   },
+   "sources": [
+    "EFE via ABC Color",
+    "La Nacion (Paraguay)",
+    "1000 Noticias"
+   ]
+  },
+  {
+   "id": "argentina-november-surplus-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina posts November primary surplus of 2.03 trillion pesos, 1.5% of GDP in 11 months",
+    "ja": "アルゼンチン、11月基礎的黒字2.03兆ペソ、1〜11月でGDP比1.5%",
+    "es": "Argentina registra superavit primario de 2,03 billones de pesos en noviembre, 1,5% del PIB en 11 meses"
+   },
+   "summary": {
+    "en": "Argentina's national public sector ran a November primary surplus of 2,025,404 million pesos and, after 1,992,256 million pesos in net debt interest, a financial surplus of 33,148 million pesos, the Economy Ministry said on Dec. 17. The 11-month primary surplus reached about 1.5% of GDP, above the 1.4% full-year IMF target, with the financial surplus at about 0.4%.",
+    "ja": "アルゼンチン経済省は12月17日、11月の基礎的黒字が2兆254億ペソ、債務利子1兆9,923億ペソ支払い後の財政黒字が331億ペソだったと発表した。1〜11月の基礎的黒字はGDP比約1.5%でIMFの通年目標1.4%を上回り、財政黒字は同約0.4%だった。"
+   },
+   "sources": [
+    "La Nacion",
+    "El Cronista",
+    "Clarin",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "france-constitutional-council-police-firearms-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics / Law",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France's Constitutional Council upholds presumption of lawful firearms use by police",
+    "ja": "フランス憲法院、警察の武器使用「適法推定」法を合憲と判断",
+    "fr": "Le Conseil constitutionnel valide la presomption d'usage legitime des armes par les policiers"
+   },
+   "summary": {
+    "en": "In decision 2026-916 DC on Dec. 17, France's Constitutional Council upheld, with two interpretive reservations, the law adopted on Nov. 20 creating a presumption that police and gendarmes used their weapons lawfully. The presumption applies only on duty with a service weapon and can be rebutted by factual elements suggesting the legal conditions were not met.",
+    "ja": "フランス憲法院は12月17日、決定2026-916 DCで、11月20日採択の警察・憲兵の武器使用適法推定法を、2つの解釈留保付きで合憲とした。推定は勤務中の支給武器使用に限られ、法的条件を満たさなかった可能性を示す事実で反証できる。"
+   },
+   "sources": [
+    "Conseil constitutionnel",
+    "Le Monde"
+   ]
+  },
+  {
+   "id": "korea-green-book-solid-growth-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea keeps 'solid growth' call as exports double but consumption stalls",
+    "ja": "韓国、輸出倍増でも消費は停滞　政府は「堅調な成長」維持",
+    "ko": "한국, 수출 두 배에도 소비 정체…정부 '견조한 성장' 유지"
+   },
+   "summary": {
+    "en": "South Korea's finance ministry December Green Book, released Dec. 17, kept its 'solid growth' assessment for a second month while downgrading consumption from 'gradually improving' to 'somewhat stalling.' November exports rose 100.2% year on year to $121.64 billion (semiconductors +265%, computers +410%), but October retail sales fell 4.2% month on month and November job gains narrowed to 94,000.",
+    "ja": "韓国財政経済部が12月17日に公表した12月グリーンブックは「堅調な成長」判断を2か月連続で維持しつつ、消費評価を「緩やかに改善」から「やや停滞」へ引き下げた。11月輸出は前年同月比100.2%増の1,216億4,000万ドル（半導体265%増、コンピューター410%増）だった一方、10月小売販売は前月比4.2%減、11月の就業者増加幅は9万4,000人に縮小した。"
+   },
+   "sources": [
+    "Yonhap",
+    "Seoul Economic Daily",
+    "eToday"
+   ]
+  },
+  {
+   "id": "colombia-us-reciprocal-trade-dec16",
+   "region": "South America",
+   "place": "Bogota, Colombia / Washington",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia-US reciprocal trade deal to zero 12.5% surcharge on $2.1bn of exports",
+    "ja": "コロンビアと米国、21億ドル分の輸出への12.5%追加関税をゼロにする貿易合意",
+    "es": "Colombia y EE. UU. acuerdan eliminar el recargo del 12,5% a exportaciones por 2.100 millones de dolares"
+   },
+   "summary": {
+    "en": "Colombia and the United States concluded a reciprocal trade agreement on Dec. 16 under which about $2.1 billion of Colombian exports - flowers, textiles, palm oil, emeralds and crafts - would drop from a 12.5% surcharge to zero, lifting the surcharge-free share from 69% to about 81%, officials said in reports on Dec. 17. The text still needs finalisation and signature in coming weeks, with application expected from 2027, so current surcharges remain in place.",
+    "ja": "コロンビアと米国は12月16日、花卉・繊維・パーム油・エメラルド・工芸品など約21億ドル分のコロンビア輸出品への12.5%追加関税をゼロにする互恵貿易協定の交渉を終え、免除割合は69%から約81%へ上がる見通しとなったと、17日の報道が伝えた。最終文案と署名は数週間先で適用は2027年からの見込みのため、現行の追加関税は当面続く。"
+   },
+   "sources": [
+    "Canal 1",
+    "Europa Press",
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "vietnam-provinces-double-digit-growth-dec17",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vietnam nears double-digit growth: 20 of 34 provinces seen above 10% in 2026",
+    "ja": "ベトナム、二桁成長に接近　34省・市のうち20が10%超見込み",
+    "vi": "Viet Nam gan tang truong hai chu so: 20/34 tinh thanh du kien tren 10% nam 2026"
+   },
+   "summary": {
+    "en": "VietnamNet reported on Dec. 17, citing finance ministry estimates, that 20 of 34 provinces and cities are expected to post double-digit GRDP growth in 2026, led by Quang Ninh at 13.19%, with Hanoi at 10.26% and Ho Chi Minh City at 10.12%. State-budget investment in the first 11 months reached about 913.7 trillion dong, up 20.1% year on year; 2026 state budget revenue is estimated at 3,055.7 trillion dong, 20.8% above estimate.",
+    "ja": "VietnamNetは12月17日、財務省推計として2026年に34省・市のうち20が二桁のGRDP成長を達成する見込みで、クアンニンが13.19%で首位、ハノイ10.26%、ホーチミン市10.12%だと報じた。1〜11月の国家予算投資は約913.7兆ドンで前年同期比20.1%増。2026年の国家予算収入は3,055.7兆ドンと推計され、予算比20.8%上振れする見通し。"
+   },
+   "sources": [
+    "VietnamNet",
+    "Bao Tin Tuc"
    ]
   },
   {
@@ -7897,13 +8060,13 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine toll rises to 36 late Dec. 17, about 26 still missing in West Bengal",
-    "ja": "チナクリ炭鉱、死者36人に（17日夜）　約26人が依然行方不明",
+    "en": "Chinakuri mine toll disputed at 33-36, 29 feared trapped; Modi airport welcome cancelled",
+    "ja": "チナクリ炭鉱、死者33〜36人と食い違い29人閉じ込めか　モディ首相出迎え中止",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33.",
-    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。"
+    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33. Late on Dec. 17 the toll remained disputed - The Hindu reported 36 killed with about 26-29 still missing or feared trapped, while PTI via ThePrint and Mathrubhumi put deaths at 33 with 29 feared trapped - and ministers' planned Dec. 18 morning welcome for Prime Minister Narendra Modi at Delhi airport was cancelled because of the disaster.",
+    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。17日夜時点で死者数は食い違っており、The Hinduは36人死亡・約26〜29人行方不明／閉じ込め、PTI（ThePrint経由）とMathrubhumiは33人死亡・29人閉じ込めと伝えた。18日朝にデリー空港で予定されていた閣僚によるモディ首相の出迎えは、この事故を受けて中止された。"
    },
    "sources": [
     "PTI via The Week",
@@ -7912,7 +8075,9 @@
     "Assam Tribune",
     "The Hindu",
     "Outlook India",
-    "News18"
+    "News18",
+    "PTI via ThePrint",
+    "Mathrubhumi"
    ]
   },
   {
@@ -8483,17 +8648,19 @@
    "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Madrid-Seville high-speed line reopens today at 60% service; first AVE scheduled 06:05 from Santa Justa",
-    "ja": "マドリード〜セビリア高速線が本日再開、通常の60%運行・初便は6時05分発予定"
+    "en": "Madrid-Seville high-speed line reopens after 50 days; first AVE stopped 18 minutes by fault",
+    "ja": "マドリード〜セビリア高速線、50日ぶり再開も初便AVEが故障で18分停車"
    },
    "summary": {
-    "en": "Commercial service resumes Thursday Dec. 17, 50 days after the Oct. 28 Urda collision killed 69, starting at about 60% of normal trains and rising to 100% in roughly two months, with a temporary 160 km/h limit on the repaired section. The first scheduled departure is a Renfe AVE from Seville Santa Justa at 06:05 CET (14:05 JST, not yet departed at this edition), arriving Madrid 08:53 after 2h48m. Renfe plans 117 weekly circulations to Seville and 113 to Malaga, Iryo ten daily and Ouigo eight daily.",
-    "ja": "69人が死亡した10月28日のウルダ衝突から50日ぶりに、マドリード〜セビリア高速線の営業運転が12月17日に再開する。当初は通常の約60%で、約2か月で100%に戻す計画で、復旧区間には160km/hの臨時速度制限が残る。初便はセビリア・サンタフスタ発06:05（日本時間14:05、本号時点では未発車）のRenfe AVEでマドリード着08:53、所要2時間48分。Renfeはセビリア週117本・マラガ週113本、Iryoは1日10本、Ouigoは1日8本を予定する。"
+    "en": "Commercial service resumes Thursday Dec. 17, 50 days after the Oct. 28 Urda collision killed 69, starting at about 60% of normal trains and rising to 100% in roughly two months, with a temporary 160 km/h limit on the repaired section. The first scheduled departure is a Renfe AVE from Seville Santa Justa at 06:05 CET (14:05 JST, not yet departed at this edition), arriving Madrid 08:53 after 2h48m. Renfe plans 117 weekly circulations to Seville and 113 to Malaga, Iryo ten daily and Ouigo eight daily. The first AVE on reopening day was stopped for 18 minutes near Adamuz by a technical fault, EFE reported.",
+    "ja": "69人が死亡した10月28日のウルダ衝突から50日ぶりに、マドリード〜セビリア高速線の営業運転が12月17日に再開する。当初は通常の約60%で、約2か月で100%に戻す計画で、復旧区間には160km/hの臨時速度制限が残る。初便はセビリア・サンタフスタ発06:05（日本時間14:05、本号時点では未発車）のRenfe AVEでマドリード着08:53、所要2時間48分。Renfeはセビリア週117本・マラガ週113本、Iryoは1日10本、Ouigoは1日8本を予定する。再開当日の初便AVEはアダムス近くで技術的故障により18分停車したとEFEが報じた。"
    },
    "sources": [
     "Cadena SER",
     "El Pais",
-    "Reuters Spanish"
+    "Reuters Spanish",
+    "EFE",
+    "Onda Capital"
    ]
   },
   {
