@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "colombia-extraordinary-sessions-dec17-21",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia's president calls Congress into extraordinary session Dec. 17-21 for tax reform (single source: La Silla Vacia)",
+    "ja": "コロンビア大統領、税制改革で12月17〜21日の臨時国会を招集（単一ソース：La Silla Vacia）",
+    "es": "El presidente de Colombia convoca al Congreso a sesiones extraordinarias del 17 al 21 de diciembre para la reforma tributaria (fuente unica: La Silla Vacia)"
+   },
+   "sources": [
+    "La Silla Vacia (single source)"
+   ]
+  },
+  {
    "id": "india-kolkata-shipping-corporation-fire-dec17",
    "region": "Asia",
    "place": "Kolkata, India",
@@ -72,13 +88,13 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 1: New Zealand 105 without loss (Conway 54*, Latham 46*) against Australia",
-    "ja": "アデレード第2テスト初日、NZが無失点で105点到達（コンウェイ54点・レイサム46点）"
+    "en": "Adelaide Test day 1 tea: New Zealand 161 for one (Latham 82*, Conway 61) after record 134-run opening stand",
+    "ja": "アデレード第2テスト初日ティー、NZは161/1（レイサム82点、コンウェイ61点）　オープニング134ランはNZの豪州記録"
    },
    "sources": [
-    "ESPNcricinfo",
-    "CNA",
-    "Straits Times"
+    "CNA / Reuters",
+    "Fox Sports Australia",
+    "ESPNcricinfo"
    ]
   },
   {
@@ -4747,7 +4763,7 @@
    ]
   }
  ],
- "edition": "2026-12-17 14:11 JST",
+ "edition": "2026-12-17 14:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -4772,6 +4788,29 @@
     "CNN",
     "USA TODAY",
     "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "korea-lim-woongsoon-foreign-minister-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Korea's Lee appoints Lim Woong-soon foreign minister; Lim flies to US same day for Dec. 18 summit",
+    "ja": "韓国・李大統領、林雄淳氏を外交部長官に任命　任命当日に米韓首脳会談へ訪米",
+    "ko": "이 대통령, 임웅순 외교부 장관 임명…임명 당일 한미정상회담 위해 출국"
+   },
+   "summary": {
+    "en": "President Lee Jae Myung, visiting Peru, approved Lim Woong-soon's appointment as foreign minister on Dec. 16 local time (Dec. 17 KST) after the National Assembly did not adopt a confirmation-hearing report by the Dec. 16 deadline, Yonhap and YTN reported. Lim, previously second deputy chief of the National Security Office, left for Miami the same day without an inauguration ceremony to attend the Lee-Trump summit at Mar-a-Lago on Dec. 18 local time (Dec. 19 KST), where nuclear-powered submarines and nuclear cooperation are expected on the agenda.",
+    "ja": "ペルー訪問中の李在明大統領は現地16日（韓国時間17日）、国会が16日の期限までに人事聴聞経過報告書を採択しなかったため、林雄淳氏の外交部長官任命を再裁可した（聯合ニュース、YTN）。国家안보室第2次長だった林氏は就任式を行わず任命当日にマイアミへ出発し、現地18日（韓国時間19日）にマールアラーゴで開かれる李・トランプ首脳会談に同席する。原子力潜水艦や原子力協力が議題になる見通し。",
+    "ko": "페루를 방문 중인 이재명 대통령은 현지 16일(한국시간 17일), 국회가 16일 기한까지 인사청문경과보고서를 채택하지 않자 임웅순 외교부 장관 임명안을 재가했다(연합뉴스, YTN). 국가안보실 2차장이던 임 장관은 취임식 없이 임명 당일 마이애미로 출국해 현지 18일(한국시간 19일) 마러라고에서 열리는 이 대통령과 트럼프 대통령의 한미정상회담에 배석한다."
+   },
+   "sources": [
+    "Yonhap",
+    "YTN",
+    "Newsis"
    ]
   },
   {
@@ -4867,19 +4906,20 @@
    "place": "Tokyo, Japan",
    "field": "Disaster",
    "date": "2026-12-17",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Two workers dead, one critical after gondola falls from 29-storey Tokyo tower block",
-    "ja": "東京・小岩の29階建てマンションでゴンドラ落下、作業員2人死亡・1人重体"
+    "en": "Three workers dead after gondola falls from 29-storey Tokyo tower block",
+    "ja": "東京・小岩の29階建てマンションでゴンドラ落下、作業員3人死亡"
    },
    "summary": {
-    "en": "A work gondola fell onto the fifth-floor roof of a 29-storey apartment building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, with the emergency call made at about 10:50 a.m. on Dec. 17. Sankei, citing the Tokyo Fire Department, reports two men confirmed dead and a third man unconscious in critical condition; police are investigating the cause. Earlier reports said three injured, two unconscious, so the death confirmation is the new development.",
-    "ja": "17日午前10時50分ごろ、JR小岩駅から南約200メートルの江戸川区南小岩の29階建てマンションで作業用ゴンドラが5階屋根部分に落下した。産経新聞は東京消防庁の話として男性2人の死亡が確認され、男性1人が意識不明の重体と報じ、警視庁が状況を調べている。午前中の速報は「3人けが・2人意識不明」だったため、死亡確認が続報となる。"
+    "en": "Three male workers in their 20s to 50s died after a work gondola fell to around the sixth floor of a 29-storey apartment building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, with the emergency call made at about 10:50 a.m. on Dec. 17, Asahi, FNN and Nikkei (Kyodo) reported. The men were doing exterior-wall work; the third worker, earlier reported critical, was also confirmed dead, bringing the toll to three, and police are investigating the cause, including possible professional negligence.",
+    "ja": "17日午前10時50分ごろ、JR小岩駅から南約200メートルの江戸川区南小岩の29階建てマンションで作業用ゴンドラが6階部分へ落下し、外壁工事中だった20〜50代の男性作業員3人が死亡した（朝日新聞、FNN、日経＝共同）。重体と報じられていた3人目も死亡が確認され、死者は計3人となった。警視庁は業務上過失致死の疑いも視野に原因を調べている。"
    },
    "sources": [
+    "Asahi Shimbun",
+    "FNN",
     "Sankei Shimbun",
-    "TVBS",
-    "TBS / ANN / Jiji"
+    "Nikkei / Kyodo"
    ]
   },
   {
