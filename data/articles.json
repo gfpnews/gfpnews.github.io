@@ -1,6 +1,92 @@
 {
  "briefs": [
   {
+   "id": "mexico-passenger-rail-progress-dec17",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Infrastructure",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico says Mexico City-Querétaro passenger rail 43% built, Pachuca line 50%",
+    "ja": "メキシコ、旅客鉄道メキシコ市―ケレタロ線43％・パチューカ線50％完成と発表",
+    "es": "México reporta 43% de avance en el tren México-Querétaro y 50% en el México-Pachuca"
+   },
+   "sources": [
+    "Eje Central",
+    "24 Horas"
+   ]
+  },
+  {
+   "id": "colombia-rescue-bill-78pct-undebated-dec17",
+   "region": "South America",
+   "place": "Bogotá, Colombia",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia's economic rescue tax bill still has 78% of articles undebated with Dec. 21 deadline, expected yield cut to 53 trillion pesos",
+    "ja": "コロンビア経済救済法案、条文の78％が未審議のまま21日期限　期待税収は80兆ペソから53兆ペソに縮小",
+    "es": "Ley de Rescate Económico: más del 78% del articulado sigue sin debatirse y el recaudo esperado baja a $53 billones"
+   },
+   "sources": [
+    "Infobae Colombia",
+    "La República",
+    "Bloomberg Línea"
+   ]
+  },
+  {
+   "id": "mali-local-delegations-18-months-dec17",
+   "region": "Africa",
+   "place": "Bamako, Mali",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Mali transition council lets appointed local delegations stay up to 18 months, unanimously",
+    "ja": "マリ暫定議会、任命制地方代表団の任期を最長18カ月に延長、全会一致で可決",
+    "fr": "Mali : le CNT autorise des délégations spéciales locales jusqu'à 18 mois, à l'unanimité"
+   },
+   "sources": [
+    "AMAP",
+    "Malijet",
+    "L'Essor"
+   ]
+  },
+  {
+   "id": "nz-tauranga-council-guilty-landslide-dec17",
+   "region": "Oceania",
+   "place": "Tauranga, New Zealand",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Tauranga council pleads guilty to all 3 WorkSafe charges over landslide that killed 6",
+    "ja": "タウランガ市議会、6人死亡の土砂崩れで労働安全3件すべてに有罪認める"
+   },
+   "sources": [
+    "Tauranga City Council",
+    "1News",
+    "RNZ"
+   ]
+  },
+  {
+   "id": "vietnam-malaysia-trade-2249bn-dec17",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vietnam-Malaysia trade hits $22.49 billion in 11 months, passing 2030 target four years early",
+    "ja": "ベトナム・マレーシア貿易、11カ月で224.9億ドル　2030年目標を4年前倒し達成"
+   },
+   "sources": [
+    "VNA via Stockbiz",
+    "Vietnam.vn"
+   ]
+  },
+  {
    "id": "australia-anthropic-sydney-datacentre-lease-dec15",
    "region": "Oceania",
    "place": "Macquarie Park, Sydney, Australia",
@@ -1613,16 +1699,16 @@
    "id": "brazil-budget-vote-dec17",
    "region": "South America",
    "place": "Brasilia, Brazil",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil Congress to vote 2027 budget guidelines and budget Dec. 17; CMO outcome pending",
-    "ja": "ブラジル議会、17日に2027年予算方針・予算案を採決へ　委員会結果は未確認",
-    "pt": "Congresso vota LDO e Orcamento de 2027 em 17 de dezembro; resultado da CMO pendente"
+    "en": "Brazil joint session on 2027 budget and 36 vetoes opens at noon; result pending",
+    "ja": "ブラジル、2027年予算と拒否権36件の合同会議が正午開会　結果はこれから",
+    "pt": "Sessão conjunta do Orçamento de 2027 e dos 36 vetos abre ao meio-dia; resultado pendente"
    },
    "sources": [
-    "Agencia Camara",
-    "UOL Economia"
+    "Agência Senado",
+    "Times Brasil/CNBC"
    ]
   },
   {
@@ -2016,15 +2102,17 @@
    "id": "chile-cabinet-reshuffle-reported-dec16",
    "region": "Americas",
    "place": "Santiago, Chile",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Chile government reported weighing cabinet reshuffle amid unemployment near 10%, no official confirmation",
-    "ja": "チリ政府、失業率約10％で内閣改造検討と報道、公式確認なし"
+    "en": "Chile's Kast accepts labour minister's resignation in fourth cabinet reshuffle in nine months, ceremony set for Friday",
+    "ja": "チリ・カスト政権、9か月で4度目の内閣改造　失業率約10％で労働相辞任、式典は18日朝",
+    "es": "Kast acepta la renuncia de Rau y prepara su cuarto cambio de gabinete en nueve meses"
    },
    "sources": [
-    "Radio Agricultura",
-    "Pauta"
+    "BioBioChile",
+    "El Líbero",
+    "Cooperativa"
    ]
   },
   {
@@ -3584,14 +3672,16 @@
    "region": "South America",
    "place": "Brazil",
    "field": "Economy",
-   "date": "2026-12-15",
-   "tag": "ONGOING",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Brazil Chamber puts Simples small-business tax-ceiling rise on agenda despite government opposition; no vote yet",
-    "ja": "ブラジル下院、政府反対の中小企業税制上限引上げを議題化　採決はまだ"
+    "en": "Brazil finance minister warns small-business tax ceiling rise could cost R$100 billion a year, threatens Supreme Court challenge",
+    "ja": "ブラジル財務相、中小企業税制上限引き上げは年最大1000億レアルの財政影響と警告　最高裁提訴も",
+    "pt": "Durigan estima impacto de até R$ 100 bilhões por ano com reajuste do Simples e ameaça ir ao STF"
    },
    "sources": [
-    "UOL"
+    "UOL Economia",
+    "SpaceMoney"
    ]
   },
   {
@@ -5573,9 +5663,98 @@
    ]
   }
  ],
- "edition": "2026-12-18 00:41 JST",
+ "edition": "2026-12-18 01:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-epstein-act-ii-veto-dec16",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US House overrides Trump's Epstein-files veto 415-5, sending bill to Senate",
+    "ja": "米下院、エプスタイン文書法案へのトランプ氏の拒否権を415対5で覆す　上院へ",
+    "es": "La Cámara de EE. UU. anula el veto de Trump a la ley de archivos Epstein por 415-5; pasa al Senado",
+    "pt": "Câmara dos EUA derruba veto de Trump à lei dos arquivos Epstein por 415 a 5; texto vai ao Senado"
+   },
+   "summary": {
+    "en": "The House voted 415-5 on Dec. 17 to override President Donald Trump's veto of the Epstein Files Transparency Act II, far above the two-thirds required, with five Republicans voting no. The bill, which passed the House 419-4 and the Senate unanimously earlier in December, now goes to the Senate, where Majority Leader John Thune said it would be taken up 'as soon as we can', with no time set. Trump vetoed it minutes before a midnight deadline on Dec. 16 and said on Dec. 17 he would veto it again, though the Constitution provides no second veto once Congress overrides.",
+    "ja": "米下院は12月17日、エプスタイン文書透明化法IIに対するトランプ大統領の拒否権を415対5で覆した。必要な3分の2を大きく上回り、反対は共和党5人のみ。法案は12月初めに下院419対4、上院全会一致で可決されており、次は上院の採決に移る。共和党のスーン院内総務は「できるだけ早く」取り上げると述べたが時期は未定。トランプ氏は16日深夜、期限直前に拒否権を行使し、17日には再び拒否すると述べたが、議会が覆せば憲法上2度目の拒否権はない。"
+   },
+   "sources": [
+    "CNN",
+    "USA Today",
+    "AP"
+   ]
+  },
+  {
+   "id": "argentina-biofuels-law-145-69-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Argentina enacts 15-year biofuels law 145-69, raising ethanol blend to 15% and biodiesel to 10%",
+    "ja": "アルゼンチン、バイオ燃料新法が145対69で成立　エタノール混合15％・バイオディーゼル10％へ",
+    "es": "Diputados sanciona la ley de biocombustibles por 145 votos: el corte sube al 15% en bioetanol y al 10% en biodiésel"
+   },
+   "summary": {
+    "en": "Argentina's Chamber of Deputies passed the Senate's biofuels bill unchanged in the early hours of Dec. 17 by 145 votes to 69, with 23 abstentions, making it law pending promulgation. The 15-year regime raises mandatory blending to 15% ethanol in petrol (from 12%) and 10% biodiesel in diesel (from 7.5%) within a year, replacing the 2021 framework; the Senate had approved it 41-25 on Sept. 17.",
+    "ja": "アルゼンチン下院は12月17日未明、上院案のバイオ燃料法案を無修正で145対69（棄権23）で可決し、公布待ちの成立となった。15年間の新制度で、ガソリンへのエタノール混合率は12％から15％、軽油へのバイオディーゼルは7.5％から10％へ1年以内に段階的に引き上げられ、2021年の枠組みを置き換える。上院は9月17日に41対25で可決していた。"
+   },
+   "sources": [
+    "La Nación",
+    "Infobae/EFE",
+    "Clarín"
+   ]
+  },
+  {
+   "id": "germany-spd-schwesig-heil-coleaders-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany's SPD picks Schwesig and Heil as co-leaders; Schwesig pledges loyalty to Merz coalition",
+    "ja": "ドイツSPD新共同党首にシュヴェーズィヒ氏とハイル氏内定　連立維持を明言、正式選出は1月党大会",
+    "de": "Schwesig und Heil sollen SPD führen – Schwesig bekennt sich zur schwarz-roten Koalition mit Merz"
+   },
+   "summary": {
+    "en": "The SPD has settled on Mecklenburg-Vorpommern premier Manuela Schwesig and former labour minister Hubertus Heil as its new co-leaders after Bärbel Bas's resignation, with formal election at the Jan. 16-17 Bremen party congress. Schwesig told ARD on Dec. 17 she stands by the black-red coalition and Chancellor Friedrich Merz, who is to lunch with her on Friday ahead of a joint press conference.",
+    "ja": "ドイツSPDは、バーベル・バス氏の辞任後の新共同党首に、メクレンブルク＝フォアポンメルン州首相マヌエラ・シュヴェーズィヒ氏と元労働相フーベルトゥス・ハイル氏を内定した。正式選出は1月16〜17日のブレーメン党大会。シュヴェーズィヒ氏は12月17日にARDで黒赤連立とメルツ首相への支持を明言し、18日には首相との昼食と共同記者会見が予定されている。"
+   },
+   "sources": [
+    "Reuters",
+    "dpa",
+    "Süddeutsche Zeitung"
+   ]
+  },
+  {
+   "id": "china-hainan-visa-free-81-dec17",
+   "region": "Asia",
+   "place": "Hainan, China",
+   "field": "Travel",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China adds 20 countries to Hainan visa-free entry from Dec. 18, taking total to 81",
+    "ja": "中国、12月18日から海南島ビザ免除に20カ国追加、対象は81カ国に",
+    "zh": "中国12月18日起新增20国海南免签入境，覆盖国家增至81个"
+   },
+   "summary": {
+    "en": "China's National Immigration Administration announced six Hainan free-trade-port measures on Dec. 17; four take effect Dec. 18, including 30-day visa-free stays for citizens of 20 added countries (among them Moldova, Laos, Nepal, Jordan, Tanzania and Zambia), taking Hainan's total to 81 countries, or 108 combined with national schemes. Medical stays of up to 180 days with up to two companions are also covered, and two further measures follow on Feb. 1, 2027.",
+    "ja": "中国国家移民管理局は12月17日、海南自由貿易港に関する6措置を発表した。うち4措置は18日から施行され、モルドバ、ラオス、ネパール、ヨルダン、タンザニア、ザンビアなど20カ国の国民への30日間ビザ免除が加わり、海南島の対象は81カ国（全国制度と合わせ108カ国）となる。付き添い2人までで最長180日の医療滞在も対象で、残り2措置は2027年2月1日から。"
+   },
+   "sources": [
+    "National Immigration Administration",
+    "Xinhua",
+    "Lianhe Zaobao"
+   ]
+  },
   {
    "id": "iran-downs-us-mqm170-qeshm-dec17",
    "region": "Middle East",
@@ -5834,29 +6013,6 @@
     "EFE",
     "The Diplomat in Spain",
     "Your Gibraltar TV"
-   ]
-  },
-  {
-   "id": "us-epstein-act-ii-veto-dec16",
-   "region": "Americas",
-   "place": "Washington, United States",
-   "field": "Politics",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Congress moves to override Trump's Epstein-files veto; House vote set for Thursday morning",
-    "ja": "米議会、エプスタイン文書法案へのトランプ氏の拒否権覆しへ　下院は木曜午前に採決予定",
-    "es": "El Congreso de EE. UU. busca anular el veto de Trump a la ley de archivos Epstein; votación el jueves",
-    "pt": "Congresso dos EUA tenta derrubar veto de Trump à lei dos arquivos Epstein; votação na quinta de manhã"
-   },
-   "summary": {
-    "en": "Congress moved on Dec. 17 to override President Donald Trump's last-minute veto of legislation requiring release of more Justice Department files on Jeffrey Epstein, with the Republican-controlled House scheduling a vote for 10:15 a.m. ET, The Straits Times reported; whether and when the Senate would act was unclear. Trump vetoed the bill minutes before it would have become law at midnight, saying it would force disclosure of sensitive victim information without consent. The bill passed the House 419-4 and the Senate unanimously, both above the two-thirds needed to override. Trump said on Dec. 17 he would veto it again and again, but the Constitution provides no second veto if both chambers override.",
-    "ja": "米議会は12月17日、ジェフリー・エプスタイン氏に関する司法省文書のさらなる公開を求める法案へのトランプ大統領の土壇場の拒否権を覆す動きに入り、共和党が多数を占める下院は東部時間午前10時15分に採決を予定したとThe Straits Timesが伝えた。上院がいつ動くかは不明。トランプ氏は真夜中に自動成立する直前に拒否権を行使し、被害者の同意なく機微情報の開示を迫るものだと主張した。法案は下院419対4、上院全会一致で可決しており、いずれも覆すのに必要な3分の2を超える。トランプ氏は17日に何度でも拒否すると述べたが、両院が覆せば憲法上2度目の拒否権はない。"
-   },
-   "sources": [
-    "The Straits Times",
-    "NPR via KDLG",
-    "Business Today"
    ]
   },
   {
@@ -7918,20 +8074,19 @@
    "region": "Middle East",
    "place": "Nuseirat, Gaza",
    "field": "War",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Son of Hamas political bureau member killed in Israeli strike in central Gaza, Palestinian sources say",
-    "ja": "ハマス政治局員の息子、ガザ中部のイスラエル空爆で死亡とパレスチナ筋"
+    "en": "IDF confirms killing Hamas political bureau member's son in Nuseirat and naval commander in Khan Younis",
+    "ja": "イスラエル軍、ハマス政治局員の息子と海軍部隊指揮官の殺害を確認"
    },
    "summary": {
-    "en": "Palestinian sources reported Abdul Rahman Kamal Abu Aoun, 33, son of Hamas political bureau member Kamal Abu Aoun, was killed when Israeli aircraft struck a residential apartment near Al-Ahli Club south of Nuseirat camp on Dec. 16. Anadolu, citing Al-Awda Hospital, reported 1 Palestinian killed and 2 injured in central and northern Gaza, while QNA reported 1 killed and 3 injured in the Nuseirat strike and a girl seriously wounded by gunfire in Jabalia; no Israeli military comment was found. Anadolu cited Gaza Health Ministry totals of 1,786 killed and 6,471 injured in ceasefire violations since Oct. 10, 2025.",
-    "ja": "パレスチナ筋によると、ハマス政治局員カマル・アブ・アウン氏の息子アブドルラフマン氏（33）が12月16日、ヌセイラート難民キャンプ南部のアルアハリ・クラブ近くで住宅がイスラエル軍機に攻撃され死亡した。Anadoluはアルアウダ病院を引用しガザ中部・北部で1人死亡2人負傷、QNAはヌセイラートで1人死亡3人負傷とジャバリアで少女が重傷と報じた。イスラエル軍のコメントは確認できていない。Anadoluはガザ保健当局の集計として、2025年10月10日以降の停戦違反で死者1,786人、負傷者6,471人と伝えた。"
+    "en": "The IDF confirmed on Dec. 17 that the Dec. 16 Nuseirat strike killed Abdel Rahman Abu Awan, son of Hamas political bureau member Kamal Abu Awan, and that a Dec. 14 Khan Younis strike killed naval platoon commander Nidal Fuad Mahmoud Abdullah, saying both were advancing attacks. This supersedes the earlier 'no Israeli comment' reporting on the Nuseirat strike.",
+    "ja": "イスラエル軍は12月17日、16日のヌセイラート空爆でハマス政治局員カマル・アブ・アワン氏の息子アブデルラフマン・アブ・アワン氏を、14日のハンユニス空爆で海軍小隊指揮官ニダル・フアード・マフムード・アブドラ氏を殺害したと確認した。いずれも攻撃を準備していたとしている。ヌセイラート空爆について「イスラエル側のコメントなし」とした従来報道を更新する。"
    },
    "sources": [
-    "Anadolu Agency",
-    "QNA",
-    "Dooz (Shehab)"
+    "Times of Israel",
+    "IDF statement via Daijiworld"
    ]
   },
   {
@@ -10480,20 +10635,21 @@
    "region": "Americas",
    "place": "Brasilia, Brazil",
    "field": "Economy",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil Congress sets Dec. 17 noon session to vote 2027 budget guidelines and budget law",
-    "ja": "ブラジル国会、17日正午に2027年予算指針法と予算法の採決へ"
+    "en": "Brazil Congress opens joint session on 2027 budget with R$68.9 billion in earmarks and 36 presidential vetoes; vote pending",
+    "ja": "ブラジル議会、2027年予算と大統領拒否権36件の合同会議を開会　議員修正予算は689億レアル、採決はこれから",
+    "pt": "Congresso abre sessão conjunta do Orçamento de 2027 com R$ 68,9 bilhões em emendas e 36 vetos; votação pendente"
    },
    "summary": {
-    "en": "Brazil's Congress will meet Thursday Dec. 17 from noon to vote the 2027 budget guidelines law (LDO) and the 2027 annual budget law (LOA), Agencia Camara reported Dec. 16, with presidential vetoes also possibly on the agenda. The LDO, already approved by the joint budget committee (CMO), sets a primary-surplus target of 73.22 billion reais, 0.5% of GDP, with a tolerance band of 36.61 billion reais either way. The budget law itself still depends on the CMO approving the rapporteur's final report on Dec. 16; the preliminary report projected a minimum wage of 1,741 reais and up to 57.5 billion reais in parliamentary amendments. The joint budget committee (CMO) cancelled its Dec. 15-16 meetings and moved its vote on rapporteur Eduardo Braga's final budget report to Dec. 17 at 10:00, immediately before the noon joint session, so no Dec. 16 CMO result exists.",
-    "ja": "ブラジル国会は17日木曜正午から本会議を開き、2027年予算指針法（LDO）と2027年予算法（LOA）を採決する見通しとなったとカマラ通信が16日に報じた。大統領拒否権案件も議題に入る可能性がある。予算合同委員会（CMO）が承認済みのLDOは、基礎的財政黒字目標をGDP比0.5%に当たる732億2,000万レアル、許容幅を366億1,000万レアルと定める。予算法自体は16日のCMOでの最終報告承認が前提で、予備報告では最低賃金1,741レアル、議員修正枠最大575億レアルが見込まれていた。 予算合同委員会（CMO）は15〜16日の会合を中止し、エドゥアルド・ブラガ報告者の最終報告への採決を17日10時、正午の合同本会議直前に移したため、16日のCMO結果は存在しない。"
+    "en": "Rapporteur Eduardo Braga presented the final 2027 budget report on Dec. 17 with R$68.9 billion in parliamentary earmarks and a projected R$108.5 billion surplus, above the R$73.2 billion target (0.5% of GDP). The joint session opened at noon BRT to vote the budget guidelines, the R$7.449 trillion budget law and 36 presidential vetoes (30 partial, six total); overturning a veto needs 257 deputies and 41 senators. No result had been reported by early afternoon Brasilia time.",
+    "ja": "報告者のブラガ上院議員は12月17日、議員修正予算689億レアルを盛り込み、黒字見通しを目標732億レアル（GDP比0.5％）を上回る1085億レアルとする2027年予算の最終報告を提示した。合同会議は正午（ブラジリア時間）に開会し、予算編成方針、総額7.449兆レアルの予算法、大統領拒否権36件（部分30・全面6）を審議する。拒否権を覆すには下院257票・上院41票が必要。午後早い時点では採決結果の報道はなかった。"
    },
    "sources": [
-    "Agencia Camara",
-    "UOL Economia",
-    "Times Brasil | CNBC"
+    "Times Brasil/CNBC",
+    "Agência Senado",
+    "UOL Economia"
    ]
   },
   {
@@ -11442,19 +11598,20 @@
    "region": "Americas",
    "place": "Ottawa, Canada",
    "field": "Diplomacy",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Singapore PM Wong in Ottawa Dec. 16-17, first such visit since 1995, as Canada-Singapore trade hit $5bn in 2025",
-    "ja": "シンガポール首相ウォン氏が12月16〜17日にオタワ訪問、1995年以来初、カナダとの貿易は2025年に50億ドル"
+    "en": "Canada and Singapore launch six-pillar economic partnership framework; Singapore to open Ottawa high commission in 2027",
+    "ja": "カナダとシンガポール、6分野の経済連携枠組みを発足　シンガポールは2027年にオタワ高等弁務官事務所を開設へ"
    },
    "summary": {
-    "en": "Lawrence Wong meets Mark Carney on Parliament Hill on Dec. 16 for a welcoming ceremony, meeting and dinner, arriving from the G20 in Miami. The two are to exchange a Canada-Singapore Economic Partnership Framework and a joint supply-chain-resilience statement, plus sustainable-finance and quantum-technology agreements. Merchandise trade was $5bn in 2025, up from $3.7bn in 2024.",
-    "ja": "ウォン氏は12月16日に議会でカーニー首相と会い、歓迎式・会談・夕食会を行う。マイアミのG20から到着。両首脳は経済連携枠組みとサプライチェーン強靱化の共同声明、持続可能金融・量子技術の合意を交わす予定。物品貿易は2024年の37億ドルから2025年に50億ドルへ増えた。"
+    "en": "Prime Ministers Mark Carney and Lawrence Wong announced in Ottawa on Dec. 17 a Canada-Singapore Economic Partnership Framework, signed Dec. 16, covering six pillars including emerging technologies, energy security and supply-chain resilience, plus substantial conclusion of nuclear-cooperation and tax-treaty modernisation negotiations. Canada will launch its first international digital-trade pilot with Singapore in 2027, Singapore will open a high commission in Ottawa in 2027, and both sides reaffirmed prioritising an ASEAN-Canada free-trade signing in 2027. The framework is not legally binding and creates no financial commitments; merchandise trade was $5 billion in 2025.",
+    "ja": "カナダのカーニー首相とシンガポールのウォン首相は12月17日オタワで、16日に署名したカナダ・シンガポール経済連携枠組みを発表した。新興技術、エネルギー安全保障、サプライチェーン強靱化など6分野を柱とし、原子力協力と租税条約近代化の交渉も実質合意した。カナダは2027年にシンガポールと初の国際デジタル貿易パイロットを開始し、シンガポールは2027年にオタワに高等弁務官事務所を開設、両国は2027年のASEAN・カナダFTA署名を優先することも再確認した。枠組みに法的拘束力や財政負担はなく、物品貿易は2025年に50億ドルだった。"
    },
    "sources": [
-    "HighOnCity Ottawa",
-    "RedHot.sg"
+    "Prime Minister of Canada (pm.gc.ca)",
+    "Singapore MFA",
+    "Business Times"
    ]
   },
   {
@@ -15625,20 +15782,20 @@
    "region": "Oceania",
    "place": "Australia",
    "field": "Business",
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Woolworths cyberattacks exposed about 14 million customer records; online shopping still halted, A$180m hit disclosed",
-    "ja": "ウールワースへのサイバー攻撃で顧客記録約1,400万件が流出　オンライン販売は停止続き、損失1億8,000万豪ドル"
+    "en": "Australia warns against panic buying as Woolworths hack empties shelves; opposition seeks parliamentary hearing",
+    "ja": "豪政府、ウールワース攻撃で買い占め自制呼びかけ　野党は議会公聴会要求"
    },
    "summary": {
-    "en": "Attacks on Dec 4 and 8 forced online shopping offline with no resumption timeline. Supplier Inghams withdrew its FY2027 outlook on Dec 15, citing a hit of up to AU$20 million. Woolworths New Zealand online is also down, with no NZ data exposed. Woolworths said on Dec. 16 that online services will not be restored until the new year, with DoorDash delivery offered in Australia and parts of New Zealand.",
-    "ja": "12月4日と8日の攻撃でオンライン販売が止まり、再開時期は示されていない。納入業者のインガムズは12月15日に2027年度見通しを撤回し、最大2,000万豪ドルの影響を示した。ニュージーランドのオンライン販売も停止中だが、同国のデータ流出はない。 ウールワースは12月16日、オンラインサービスの再開は年明け以降になると発表し、豪州とNZ一部でDoorDash配送を提供している。"
+    "en": "Cybersecurity minister Tony Burke warned on Dec. 17 against panic buying after Woolworths said online systems are unlikely to return before the new year, over a week after attacks on Dec. 4 and 8 exposed about 14 million customer records, with a disclosed sales hit of about A$180 million. Opposition senator James Paterson said executives will highly likely face a parliamentary hearing early in 2027, and Prime Minister Albanese called a federal-state leaders' meeting for next week.",
+    "ja": "オーストラリアのバーク・サイバーセキュリティ相は12月17日、ウールワースのオンラインシステムが年内に復旧する見通しが立たないことを受け、買い占めの自制を呼びかけた。12月4日と8日の攻撃では顧客記録約1,400万件が流出し、売上影響は約1億8,000万豪ドルと公表されている。野党のパターソン上院議員は経営陣が2027年初めに議会公聴会に呼ばれる可能性が高いとし、アルバニージー首相は来週、連邦・州首脳会議を開くとした。"
    },
    "sources": [
-    "AP via WAMC",
     "Reuters",
-    "1News NZ"
+    "Straits Times",
+    "BusinessWorld"
    ]
   },
   {
