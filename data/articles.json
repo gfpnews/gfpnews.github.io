@@ -1,6 +1,74 @@
 {
  "briefs": [
   {
+   "id": "germany-vw-sprint-costs-dec17",
+   "region": "Europe",
+   "place": "Wolfsburg, Germany",
+   "field": "Business",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Volkswagen pulls 2028-2030 cost targets into 2027 sprint programme, dpa reports",
+    "ja": "独VW、2028〜2030年のコスト目標を2027年の集中プログラムに前倒し、dpa報道",
+    "de": "VW zieht Sparziele aus 2028-2030 in Sprintprogramm 2027 vor, berichtet dpa"
+   },
+   "sources": [
+    "dpa-AFX via Ariva",
+    "finanzen.ch"
+   ]
+  },
+  {
+   "id": "brazil-bolsonaro-sentence-reduction-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolsonaro defence asks Supreme Court to cut sentence from 27 years 3 months to 22 years 1 month",
+    "ja": "ボルソナロ元大統領の弁護団、最高裁に刑期27年3か月から22年1か月への短縮を請求",
+    "pt": "Defesa de Bolsonaro pede ao STF reducao da pena de 27 anos e 3 meses para 22 anos e 1 mes"
+   },
+   "sources": [
+    "Blog do Jener radar",
+    "Exame via O Fio"
+   ]
+  },
+  {
+   "id": "nigeria-train-fares-half-dec17",
+   "region": "Africa",
+   "place": "Abuja, Nigeria",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria halves eligible train fares for 33 days from Dec. 17 to Jan. 18",
+    "ja": "ナイジェリア、12月17日から1月18日まで33日間、対象列車の運賃を半額に"
+   },
+   "sources": [
+    "Daily Trust",
+    "Leadership",
+    "Punch"
+   ]
+  },
+  {
+   "id": "ghana-vaccines-46m-2027-dec15",
+   "region": "Africa",
+   "place": "Accra, Ghana",
+   "field": "Health",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ghana to spend about $46 million on child vaccines in 2027 as Gavi support winds down, Mahama says",
+    "ja": "ガーナ、Gavi支援縮小で2027年に子ども向けワクチンへ約4,600万ドル支出へ、マハマ大統領"
+   },
+   "sources": [
+    "3News",
+    "Citi Newsroom",
+    "Ghana Guardian"
+   ]
+  },
+  {
    "id": "korea-visitors-japan-10m-dec16",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -5455,9 +5523,78 @@
    ]
   }
  ],
- "edition": "2026-12-17 23:11 JST",
+ "edition": "2026-12-17 23:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-epstein-act-ii-veto-dec16",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Congress moves to override Trump's Epstein-files veto; House vote set for Thursday morning",
+    "ja": "米議会、エプスタイン文書法案へのトランプ氏の拒否権覆しへ　下院は木曜午前に採決予定",
+    "es": "El Congreso de EE. UU. busca anular el veto de Trump a la ley de archivos Epstein; votación el jueves",
+    "pt": "Congresso dos EUA tenta derrubar veto de Trump à lei dos arquivos Epstein; votação na quinta de manhã"
+   },
+   "summary": {
+    "en": "Congress moved on Dec. 17 to override President Donald Trump's last-minute veto of legislation requiring release of more Justice Department files on Jeffrey Epstein, with the Republican-controlled House scheduling a vote for 10:15 a.m. ET, The Straits Times reported; whether and when the Senate would act was unclear. Trump vetoed the bill minutes before it would have become law at midnight, saying it would force disclosure of sensitive victim information without consent. The bill passed the House 419-4 and the Senate unanimously, both above the two-thirds needed to override. Trump said on Dec. 17 he would veto it again and again, but the Constitution provides no second veto if both chambers override.",
+    "ja": "米議会は12月17日、ジェフリー・エプスタイン氏に関する司法省文書のさらなる公開を求める法案へのトランプ大統領の土壇場の拒否権を覆す動きに入り、共和党が多数を占める下院は東部時間午前10時15分に採決を予定したとThe Straits Timesが伝えた。上院がいつ動くかは不明。トランプ氏は真夜中に自動成立する直前に拒否権を行使し、被害者の同意なく機微情報の開示を迫るものだと主張した。法案は下院419対4、上院全会一致で可決しており、いずれも覆すのに必要な3分の2を超える。トランプ氏は17日に何度でも拒否すると述べたが、両院が覆せば憲法上2度目の拒否権はない。"
+   },
+   "sources": [
+    "The Straits Times",
+    "NPR via KDLG",
+    "Business Today"
+   ]
+  },
+  {
+   "id": "brazil-lula-elias-rosa-defence-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lula names trade minister Marcio Elias Rosa as defence minister from January 2027",
+    "ja": "ブラジルのルラ大統領、エリアス・ローザ産業貿易相を2027年1月から国防相に指名",
+    "pt": "Lula anuncia Marcio Elias Rosa como ministro da Defesa a partir de janeiro de 2027",
+    "es": "Lula nombra a su ministro de Comercio, Marcio Elias Rosa, como titular de Defensa desde enero de 2027"
+   },
+   "summary": {
+    "en": "President Luiz Inacio Lula da Silva confirmed on Dec. 17 that Marcio Elias Rosa, currently minister of development, industry, trade and services, will become defence minister in January 2027 for Lula's fourth term, the Planalto palace said, Reuters and UOL reported. Elias Rosa, a former Sao Paulo chief prosecutor and ally of Vice-President Geraldo Alckmin, replaces Jose Mucio Monteiro, in the post since January 2023. He is the third minister announced for the new term, after Luiz Carlos Trabuco for finance and Alckmin for public security.",
+    "ja": "ブラジルのルラ大統領は12月17日、現在の開発・産業・貿易・サービス相マルシオ・エリアス・ローザ氏が2027年1月から第4期政権の国防相に就くと確認したと大統領府が発表し、ReutersとUOLが伝えた。サンパウロ州の元検事総長でアルキミン副大統領の盟友であるエリアス・ローザ氏は、2023年1月から務めるジョゼ・ムシオ・モンテイロ氏の後任。新政権の閣僚発表は財務相トラブーコ氏、公安相アルキミン氏に次いで3人目。"
+   },
+   "sources": [
+    "Reuters",
+    "UOL",
+    "EFE via ABC Color"
+   ]
+  },
+  {
+   "id": "finland-supo-russia-signal-dec17",
+   "region": "Europe",
+   "place": "Helsinki, Finland",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Finland says Russian intelligence tried to hijack officials' Signal accounts",
+    "ja": "フィンランド、ロシア情報機関が政府職員のSignalアカウント乗っ取りを試みたと発表",
+    "fr": "La Finlande accuse le renseignement russe d'avoir tente de pirater les comptes Signal de fonctionnaires",
+    "de": "Finnland: Russischer Geheimdienst versuchte, Signal-Konten von Regierungsmitarbeitern zu kapern"
+   },
+   "summary": {
+    "en": "Finland's security and intelligence service Supo said on Dec. 17 that Russian intelligence services had tried to hijack instant-messaging accounts of Finnish users, particularly Signal accounts of central-government staff working on foreign and security policy and managers of defence companies, Reuters and AP reported. Supo said it knew of several phishing campaigns using messages posing as Signal Support or as a known contact with a link or QR code. It did not say whether any attempt succeeded; Signal and the Russian embassy in Finland did not immediately comment.",
+    "ja": "フィンランドの治安情報機関Supoは12月17日、ロシアの情報機関がフィンランド利用者のメッセージアカウント、特に対外・安全保障政策を担当する中央政府職員や防衛企業の経営層のSignalアカウントの乗っ取りを試みたと発表したとReutersとAPが伝えた。Supoは、Signalサポートや知人を装いリンクやQRコードを送るフィッシングが複数確認されたとした。成功した事例があるかは明かさず、Signalと在フィンランド・ロシア大使館は直ちにコメントしなかった。"
+   },
+   "sources": [
+    "Reuters",
+    "AP",
+    "Supo statement"
+   ]
+  },
   {
    "id": "uk-burnham-hope-for-britain-plan-dec17",
    "region": "Europe",
@@ -6720,30 +6857,6 @@
     "AFP via BSS",
     "Straits Times",
     "Le Temps"
-   ]
-  },
-  {
-   "id": "us-epstein-act-ii-veto-dec16",
-   "region": "Americas",
-   "place": "Washington, United States",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Trump vetoes Epstein Files Act II minutes before midnight deadline; House override vote expected Thursday",
-    "ja": "トランプ氏、深夜期限の数分前にエプスタイン文書法IIへ拒否権　下院は木曜に覆す投票へ",
-    "es": "Trump veta la Ley de Archivos Epstein II minutos antes del plazo de medianoche; la Camara votara el jueves para anular el veto",
-    "pt": "Trump veta a Lei dos Arquivos Epstein II minutos antes do prazo da meia-noite; Camara deve votar na quinta para derrubar o veto"
-   },
-   "summary": {
-    "en": "President Donald Trump late on Wednesday, Dec. 16, vetoed the Epstein Files Transparency Act II just before it would have become law at midnight ET without his signature, and the House clerk read the veto message on the floor, AP, CNN and USA TODAY reported. Trump called the bill unconstitutional in his message to Congress, AP reported. The bill passed the House 419-4 on Dec. 1 and the Senate by unanimous consent on Dec. 2; it would let survivors, state attorneys general and members of Congress sue the Justice Department over withheld Epstein records. The initial transparency law led to the release of 3.5 million pages, with about 2.5 million still not publicly released, CNN reported. Overriding the veto needs two-thirds of both chambers; the House was expected to take up an override on Thursday morning, AP reported, with the Senate possibly following quickly.",
-    "ja": "トランプ大統領は12月16日（水）夜遅く、署名なしで東部時間深夜に成立する直前だったエプスタイン文書透明化法IIに拒否権を行使し、下院書記官が本会議場で拒否権メッセージを読み上げた。AP、CNN、USA TODAYが報じた。APによるとトランプ氏は議会へのメッセージで同法案を違憲と主張した。同法案は12月1日に下院を419対4、12月2日に上院を全会一致で通過し、被害者・州司法長官・議員が司法省のエプスタイン文書非開示を提訴できるようにする内容。CNNによると当初の透明化法で350万ページが公開された一方、約250万ページが未公開のまま。拒否権を覆すには両院で3分の2が必要で、APによると下院は木曜午前に覆す投票に入る見通しで、上院も速やかに続く可能性がある。"
-   },
-   "sources": [
-    "Associated Press",
-    "CNN",
-    "USA TODAY",
-    "Wall Street Journal"
    ]
   },
   {
