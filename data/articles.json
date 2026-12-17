@@ -1,6 +1,40 @@
 {
  "briefs": [
   {
+   "id": "france-parcoursup-2027-open-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Education",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France opens Parcoursup 2027 with 25,000 courses, detailed criteria and 30,000 extra places planned",
+    "ja": "仏パルクルスプ2027開始、2万5,000課程と選考基準明示　3万枠追加予定",
+    "fr": "Parcoursup 2027 ouvre avec 25 000 formations et des critères détaillés"
+   },
+   "sources": [
+    "French ministries via Service Public",
+    "Ma vigilance"
+   ]
+  },
+  {
+   "id": "germany-bundestag-telecom-reform-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bundestag passes telecoms reform to speed fibre and mobile rollout, Bundesrat approval still needed",
+    "ja": "独連邦議会、光回線・携帯網整備を加速する通信法改革を可決　連邦参議院承認が残る",
+    "de": "Bundestag beschließt Telekom-Reform für schnelleren Glasfaserausbau"
+   },
+   "sources": [
+    "dpa-AFX via ARIVA",
+    "Bundestag press service"
+   ]
+  },
+  {
    "id": "spain-vox-eppo-documents-dec17",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -5365,9 +5399,136 @@
    ]
   }
  ],
- "edition": "2026-12-17 21:11 JST",
+ "edition": "2026-12-17 21:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "eu-tiktok-fine-191bn-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU fines TikTok record €1.91 billion over addictive design, orders infinite scroll disabled",
+    "ja": "EU、TikTokに過去最大19.1億ユーロの制裁金　依存性のある設計で無限スクロール停止を命令",
+    "fr": "L'UE inflige à TikTok une amende record de 1,91 milliard d'euros pour conception addictive",
+    "es": "La UE multa a TikTok con un récord de 1.910 millones de euros por su diseño adictivo"
+   },
+   "summary": {
+    "en": "EU regulators fined TikTok €1.91 billion ($2.04 billion) on Dec. 17 for harmful addictive designs, the biggest penalty so far under the Digital Services Act, Reuters and AP reported. The Commission cited infinite scroll, autoplay, short videos and personalised feeds, with public data showing users watching over 500 videos a day and 15% of minors spending over four hours daily among 189 million EU users. TikTok must submit an action plan by late May, including disabling key addictive features, screen-time breaks and blocking minors at night, or risk daily fines up to 5% of average worldwide turnover; the company said it strongly disagrees and will appeal.",
+    "ja": "EU規制当局は12月17日、有害な依存性設計を理由にTikTokへ19.1億ユーロ（20.4億ドル）の制裁金を科したとReutersとAPが伝えた。デジタルサービス法下で過去最大。欧州委員会は無限スクロール、自動再生、短尺動画、個別化フィードを挙げ、1日500本超を視聴する利用者や、EUの1億8,900万利用者の中で1日4時間超を使う未成年が15%いるとの公的データを引用した。TikTokは5月下旬までに、主要な依存性機能の停止、画面時間の休止、未成年の夜間利用防止を含む行動計画を提出しなければ、世界売上高平均の最大5%の日次制裁金リスクを負う。同社は強く反対し提訴するとした。"
+   },
+   "sources": [
+    "Reuters",
+    "AP",
+    "European Commission"
+   ]
+  },
+  {
+   "id": "poland-orlen-cyberattack-dec17",
+   "region": "Europe",
+   "place": "Plock, Poland",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Poland's Orlen confirms cyberattack, halts gas trading as Plock refinery runs in island mode",
+    "ja": "ポーランド石油大手オルレンにサイバー攻撃、ガス取引停止　製油所は切り離し運転"
+   },
+   "summary": {
+    "en": "Polish refiner Orlen confirmed a cyberattack on its IT systems on Dec. 17, forcing its Plock refinery to disconnect from IT systems and run in island mode while refining continued, Reuters reported. Orlen halted gas trading on the Polish power exchange and warned card payments at some petrol stations could be disrupted. A spokesperson said the attack was probably from the East; attribution is a claim, not established.",
+    "ja": "ポーランドの石油会社オルレンは12月17日、ITシステムへのサイバー攻撃を確認し、プウォツク製油所をITから切り離して「アイランド」運転に移したとReutersが伝えた。精製は継続している。オルレンはポーランド電力取引所でのガス取引を停止し、一部給油所でカード決済が乱れる可能性を警告した。広報担当は「おそらく東から」と述べたが、帰属は主張であり確定していない。"
+   },
+   "sources": [
+    "Reuters",
+    "TVP World"
+   ]
+  },
+  {
+   "id": "uk-poundland-rescue-10500-dec17",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Business",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Poundland rescued in last-minute deal saving 10,500 jobs and about 600 stores",
+    "ja": "英パウンドランド、土壇場の救済合意で1万500人の雇用と約600店舗を維持",
+    "pt": "Poundland é resgatada em acordo de última hora que salva 10.500 empregos"
+   },
+   "summary": {
+    "en": "British discount retailer Poundland, which collapsed into administration on Nov. 25, was sold on Dec. 17 to an investment group led by Blackburn property investor Salim Patel of Adhan Group, administrators AlixPartners said, saving 10,500 jobs. The deal covers about 600 stores in the UK and Ireland, Dealz stores in Ireland, distribution centres and offices, and is expected to complete in about six weeks; Sky News reported a £50 million investment commitment. US firm Gordon Brothers had bought Poundland for a nominal £1 last year.",
+    "ja": "11月25日に管財手続きに入った英ディスカウント店パウンドランドは12月17日、ブラックバーンの不動産投資家サリム・パテル氏が率いるAdhan Groupの投資グループに売却され、1万500人の雇用が守られたと管財人AlixPartnersが発表した。英・アイルランドの約600店舗、アイルランドのDealz、物流拠点と事務所が対象で、完了は約6週間後の見込み。Sky Newsは5,000万ポンドの投資約束を伝えた。米Gordon Brothersは昨年、名目1ポンドで同社を買収していた。"
+   },
+   "sources": [
+    "Reuters",
+    "BBC News",
+    "AlixPartners"
+   ]
+  },
+  {
+   "id": "uk-bbc-universal-levy-150-dec16",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Media",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK to replace BBC licence fee with £150 levy on every household from 2028, Burnham says",
+    "ja": "英、BBC受信料を2028年から全世帯年150ポンドの負担金に　バーナム首相"
+   },
+   "summary": {
+    "en": "Prime Minister Andy Burnham said on Dec. 16 that the BBC licence fee will fall from £180 to a £150 universal levy paid by every UK household from 2028, whether they watch or not, with a £100 concessionary rate and hardship help, The Times and The Hindu reported. The plan, set out in a white paper and needing parliamentary approval, would extend payment to about six million households that do not currently pay, move BBC headquarters out of London from 2028, and grant a permanent charter. Opposition leader Kemi Badenoch called it a poll tax on every family.",
+    "ja": "アンディ・バーナム首相は12月16日、BBC受信料を年180ポンドから、視聴の有無にかかわらず全世帯が払う150ポンドの普遍的負担金に2028年から切り替えると述べたとThe TimesとThe Hinduが伝えた。優遇料金は100ポンドで困窮支援もある。白書で示され議会承認が必要なこの計画は、現在払っていない約600万世帯にも支払いを広げ、2028年からBBC本部をロンドン外へ移し、恒久的な勅許を与える。野党党首ベーデノック氏は「全家庭への人頭税」と批判した。"
+   },
+   "sources": [
+    "The Times",
+    "The Hindu",
+    "BBC"
+   ]
+  },
+  {
+   "id": "un-sg-successor-deadlock-11th-dec16",
+   "region": "Global",
+   "place": "New York, United States",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UN Security Council fails for 11th time to agree Guterres successor, caretaker likely Jan. 1",
+    "ja": "国連安保理、グテーレス事務総長の後任で11回目の不一致　1月1日から暫定体制の公算",
+    "es": "El Consejo de Seguridad fracasa por undécima vez en acordar al sucesor de Guterres"
+   },
+   "summary": {
+    "en": "The UN Security Council failed for an 11th time on Dec. 16 to agree a successor to Secretary-General Antonio Guterres, whose 10-year term ends Dec. 31, Al Jazeera and AP reported via The Hindu. Costa Rica's Rebeca Grynspan led with 10 encourage votes but two discourage votes from veto powers; UAE diplomat Lana Nusseibeh had eight encourage and one discourage, and IAEA chief Rafael Grossi eight and three. None of seven candidates has all five permanent members' support, and Guterres said a caretaker would probably take over on Jan. 1.",
+    "ja": "国連安全保障理事会は12月16日、12月31日に10年の任期を終えるグテーレス事務総長の後任について11回目の合意失敗となったとAl JazeeraとAP（The Hindu経由）が伝えた。コスタリカのグリンスパン氏が「支持」10票で首位だが拒否権保有国から「不支持」2票、UAEのヌサイベ氏は支持8・不支持1、IAEAのグロッシ氏は支持8・不支持3だった。候補7人の誰も常任理事国5カ国すべての支持を得ておらず、グテーレス氏は1月1日から暫定責任者が引き継ぐ公算と述べた。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "AP via The Hindu"
+   ]
+  },
+  {
+   "id": "ukraine-zelensky-brussels-peace2027-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zelensky in Brussels wishes for peace in 2027 as EU moves to open final Ukraine accession areas",
+    "ja": "ゼレンスキー氏、ブリュッセルで「2027年は平和を」　EUは加盟交渉の最終分野開始へ"
+   },
+   "summary": {
+    "en": "Ukrainian President Volodymyr Zelensky arrived in Brussels on Dec. 17 to meet European Council President Antonio Costa and Commission President Ursula von der Leyen, answering peace when asked his wish for 2027 after accusing Trump of taking Russia's side, AFP reported. EU officials confirmed the bloc will open the remaining areas of Ukraine's membership talks on Dec. 18 after Hungary and Slovakia dropped objections, following the leaders' summit the previous evening.",
+    "ja": "ウクライナのゼレンスキー大統領は12月17日、コスタ欧州理事会議長とフォン・デア・ライエン欧州委員長と会うためブリュッセルに到着し、トランプ氏が「ロシア側についている」と非難したうえで、2027年への願いを問われ「平和」と答えたとAFPが伝えた。EU当局者は、ハンガリーとスロバキアが反対を取り下げたため、前夜の首脳会議を受けて12月18日にウクライナ加盟交渉の残りの分野を開始すると確認した。"
+   },
+   "sources": [
+    "AFP via Straits Times",
+    "AFP via New Indian Express"
+   ]
+  },
   {
    "id": "uk-boe-holds-4pct-5-4-dec17",
    "region": "Europe",
