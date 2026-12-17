@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "brazil-agro-exports-record-nov-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil farm exports hit November record $15.4bn, up 16.3% year on year; Jan-Nov $164.6bn, soy complex $3.3bn leads",
+    "ja": "ブラジル農産物輸出、11月は過去最高154億ドル、前年比16.3%増　1～11月1,646億ドル"
+   },
+   "sources": [
+    "Dinheiro Rural",
+    "Revista Cultivar",
+    "SBA1 (citing Mapa)"
+   ]
+  },
+  {
+   "id": "eu-court-nvidia-runai-dec16",
+   "region": "Europe",
+   "place": "Luxembourg",
+   "field": "Technology law",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU General Court annuls decision to probe Nvidia's Run:ai takeover as Italy referred it too late, while confirming power to review small deals (single source)",
+    "ja": "EU一般裁判所、NvidiaのRun:ai買収審査決定を取り消し　付託遅れが理由、小規模案件の審査権限は確認（単一出典）"
+   },
+   "sources": [
+    "Dow Jones via Morningstar"
+   ]
+  },
+  {
    "id": "northern-marianas-rota-water-emergency-dec16",
    "region": "Oceania",
    "place": "Rota, Northern Mariana Islands",
@@ -4174,9 +4206,410 @@
    ]
   }
  ],
- "edition": "2026-12-17 08:41 JST",
+ "edition": "2026-12-17 09:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-google-ftc-1bn-gemini-children-dec16",
+   "region": "North America",
+   "place": "Washington / San Francisco, US",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Google to pay record $1bn FTC settlement over Gemini for under-13s, schools get AI-off search",
+    "ja": "Google、13歳未満向けGeminiでFTCに記録的10億ドル、学校・保護者にAIなし検索を提供へ"
+   },
+   "summary": {
+    "en": "The FTC said Dec. 16 Google will pay $1 billion, its largest Children's Online Privacy Protection Rule penalty, to settle claims it turned Gemini and Gemini-powered search on by default for under-13s without adequate parental notice or consent. The proposed order, approved 2-0 and filed in Northern California with judge approval pending, requires an AI-free search version for schools and parents and a Gemini off-switch; Google confirmed K-12 controls are coming in coming months.",
+    "ja": "FTCは16日、Googleが13歳未満にGemini等を既定で有効化し保護者への通知・同意が不十分だった件で、児童プライバシー規則では過去最大の10億ドルを支払うと発表した。和解案（委員会2対0、カリフォルニア連邦地裁に提出、裁判官承認待ち）は学校・保護者向けAIなし検索とGemini停止機能を求め、Googleも数か月以内の提供を確認した。"
+   },
+   "sources": [
+    "FTC",
+    "Reuters",
+    "Wall Street Journal",
+    "Engadget"
+   ]
+  },
+  {
+   "id": "nigeria-grid-collapse-dec16",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nigeria grid collapses after 838.8 MW loss, generation falls to 0.5 MW",
+    "ja": "ナイジェリア送電網が崩壊、838.8MW喪失で発電量0.5MWに"
+   },
+   "summary": {
+    "en": "System operator NISO said Ughelli-Benin and Ughelli-Sapele 330 kV lines tripped at 13:05 on Dec. 16, removing 408.9 MW from Delta, while Okpai-Onitsha lines removed another 429 MW. Generation fell from 2,830.75 MW at 13:00 to 0.50 MW at 14:00; distribution allocation had recovered only to 300 MW by 16:41. The cause remains under investigation.",
+    "ja": "系統運用者NISOによると12月16日13時05分、330kV送電線の遮断でDeltaから408.9MW、Okpaiから429MWが失われた。発電量は13時の2,830.75MWから14時に0.50MWへ急落し、16時41分時点の配電割当は300MWまでしか回復しなかった。原因は調査中。"
+   },
+   "sources": [
+    "Punch (NISO statement)",
+    "Vanguard",
+    "ThisDay"
+   ]
+  },
+  {
+   "id": "korea-kospi-open-5192-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kospi opens up 3.03% at 5,192.30 as chip shares surge",
+    "ja": "KOSPI、半導体株高で3.03％高の5,192.30で寄り付き"
+   },
+   "summary": {
+    "en": "The Kospi opened 152.61 points higher at 5,192.30 on Dec. 17, then eased to about 5,165-5,176 in early trade. Samsung Electronics rose about 3.5% to 180,000 won and SK hynix about 5%, after a 5.99% jump in the Philadelphia Semiconductor Index.",
+    "ja": "12月17日のKOSPIは152.61ポイント高の5,192.30で寄り付き、その後5,165～5,176前後へやや戻した。サムスン電子は約3.5％高の18万ウォン、SKハイニックスは約5％高で、米フィラデルフィア半導体指数の5.99％上昇を受けた。"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis",
+    "News1"
+   ]
+  },
+  {
+   "id": "venezuela-petrocarabobo-repsol-reliance-ongc-dec16",
+   "region": "South America",
+   "place": "Caracas / Orinoco Belt, Venezuela",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Venezuela signs $7.5bn Petrocarabobo deal with Repsol, Reliance and ONGC, targeting 210,000 bpd",
+    "ja": "ベネズエラ、Repsol・Reliance・ONGCと75億ドルのPetrocarabobo契約、日産21万バレル目標"
+   },
+   "summary": {
+    "en": "PDVSA signed a productive-participation contract Dec. 16 for the Carabobo 1 Centro-Norte block; Repsol, Reliance and ONGC Videsh each take one-third via a joint operator to invest, extract and sell oil, aiming to raise output to 210,000 barrels a day. Interim president Delcy Rodriguez put long-term investment at about $7.5 billion and called it the country's 91st such hydrocarbon contract this year.",
+    "ja": "PDVSAは16日、オリノコ地帯Carabobo 1区画の生産参加契約を締結。Repsol、Reliance、ONGC Videshが各3分の1を保有し共同運営、日産21万バレルへの増産を目指す。ロドリゲス暫定大統領は長期投資を約75億ドルとし、今年91件目の炭化水素契約と述べた。"
+   },
+   "sources": [
+    "Reuters",
+    "El Pais",
+    "Repsol",
+    "El Diario"
+   ]
+  },
+  {
+   "id": "italy-under13-social-media-ban-dec16",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Italy bans social-media accounts for under-13s; independent accounts only from 15",
+    "ja": "イタリア、13歳未満のSNSアカウント禁止　独立アカウントは15歳から"
+   },
+   "summary": {
+    "en": "The security decree approved Dec. 16 bars under-13s from social-media accounts, allows ages 13-14 only through parent-linked accounts, and permits independent accounts from 15. Platforms must verify age under AGCOM guidelines to be drawn up within nine months; educational apps are exempt.",
+    "ja": "12月16日に承認された治安法令は13歳未満のSNSアカウントを禁じ、13～14歳は親と連携したアカウントのみ、独立アカウントは15歳からとした。事業者は9か月以内にAGCOMが定める指針で年齢確認を行い、教育アプリは対象外。"
+   },
+   "sources": [
+    "Reuters",
+    "Channel NewsAsia"
+   ]
+  },
+  {
+   "id": "taiwan-ctbc-antai-31bn-dec16",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Finance",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "CTBC to buy all of Antai Bank for NT$31 billion, creating Taiwan's largest bank by combined assets",
+    "ja": "中信金、安泰銀行を310億台湾ドルで完全買収へ　合算資産で国内最大に"
+   },
+   "summary": {
+    "en": "CTBC Financial said late Dec. 16 it will acquire 100% of Antai Bank for about NT$31 billion, at 0.86 times book value, subject to shareholder approval on Mar. 12, 2027 and regulatory approval. Combined bank assets would exceed NT$8.1 trillion with 210 branches; closing is expected around late June to early July 2027 and the bank merger about a year later.",
+    "ja": "中信金控は12月16日夜、安泰銀行の全株式を約310億台湾ドル、純資産倍率0.86倍で取得すると発表した。2027年3月12日の株主総会と当局認可が条件で、合算資産は8.1兆台湾ドル超、店舗は210店となる。完了は2027年6月末～7月初め、銀行合併はその約1年後の見通し。"
+   },
+   "sources": [
+    "CNA",
+    "Economic Daily News (UDN)",
+    "SETN iNEWS"
+   ]
+  },
+  {
+   "id": "brazil-chamber-pep-bank-bill-final-dec16",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Chamber passes bank-discrimination bill 410-19, restoring protection for people under investigation",
+    "ja": "ブラジル下院、銀行差別禁止法案を410対19で可決、捜査対象者への保護を復活"
+   },
+   "summary": {
+    "en": "The Chamber approved PL 2.720/2023 on Dec. 16 (base text 410-19, seven abstentions), sending it to Lula for sanction or veto. It fines banks R$10,000 a day for missing written-justification deadlines (five business days; client appeal 30, bank reply 15) and, reversing the Senate's Dec. 15 version passed 42-30, re-extends protection to people under preliminary, criminal, civil or administrative investigation; eight financial-sector bodies protested it weakens anti-fraud and anti-money-laundering work.",
+    "ja": "下院は16日、法案PL 2.720/2023を可決（基本文410対19、棄権7）し、ルラ大統領の裁可・拒否権へ送付した。書面理由提示（5営業日、異議30日、回答15日）の遅延には1日1万レアルの罰金。15日の上院版（42対30）を覆し、捜査・調査対象者への保護を復活させたため、金融8団体は詐欺・マネロン対策の弱体化と反発した。"
+   },
+   "sources": [
+    "Reuters",
+    "UOL Economia",
+    "D7 Portal"
+   ]
+  },
+  {
+   "id": "china-trump-xi-taiwan-claim-dec16",
+   "region": "Asia",
+   "place": "Beijing, China / Taipei, Taiwan",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump tells Reuters Taiwan was not discussed much with Xi, after Beijing quoted him as not supporting Taiwan leader",
+    "ja": "トランプ氏、習氏と台湾はあまり議論せずとロイターに　中国側発表と温度差"
+   },
+   "summary": {
+    "en": "Jiji reported on Dec. 17 that President Trump told Reuters Taiwan was not discussed much with President Xi, and that he is willing to cooperate with China on non-cutting-edge semiconductors. That sits against Beijing's readout, which quoted Trump as not supporting the Taiwan leader's ideas or actions and which Taiwan disputes; no White House readout had been issued in the reports seen.",
+    "ja": "時事通信は12月17日、トランプ大統領がロイターに習主席と台湾についてはあまり議論しなかったと述べたと報じ、最先端でない半導体で中国と協力する用意があると述べたと伝えた。台湾指導者の考えや行動を支持しないとした中国側発表（台湾側は反論）とは温度差があり、ホワイトハウス発表は確認できていない。"
+   },
+   "sources": [
+    "Jiji citing Reuters",
+    "SCMP",
+    "Lianhe Zaobao"
+   ]
+  },
+  {
+   "id": "us-doj-debanking-report-five-banks-dec16",
+   "region": "North America",
+   "place": "Washington, US",
+   "field": "Finance",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "DOJ report accuses five big US banks of debanking over politics and religion, but says no federal law broken",
+    "ja": "米司法省報告、大手5行が政治・宗教理由で口座解約と主張も「連邦法違反なし」"
+   },
+   "summary": {
+    "en": "US Attorney Jeanine Pirro's office released a 38-page report Dec. 16 naming JPMorgan Chase, Capital One, Bank of America, Wells Fargo and TD Bank, after subpoenaing seven banks; it says Capital One closed more than 300 Trump-linked accounts in 2021. Pirro said no federal law prohibits the conduct, brought no charges, and sent the report to Congress; banks deny wrongdoing.",
+    "ja": "ピロ連邦検事事務所は16日、7行への召喚状調査に基づく38ページの報告を公表し、JPMorgan Chase、Capital One、Bank of America、Wells Fargo、TD Bankの5行を名指しした。Capital Oneが2021年にトランプ氏関連300超の口座を閉鎖したとする。ピロ氏は連邦法違反はなく起訴もせず議会に送付し、銀行側は不正を否定している。"
+   },
+   "sources": [
+    "Fox Business",
+    "New York Post",
+    "CBS News"
+   ]
+  },
+  {
+   "id": "korea-integrated-korean-air-launch-dec17",
+   "region": "Asia",
+   "place": "Incheon, South Korea",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Integrated Korean Air formally launches, six years after deciding to acquire Asiana",
+    "ja": "統合大韓航空が正式発足　アシアナ買収決定から6年1カ月"
+   },
+   "summary": {
+    "en": "Korean Air formally launched as the integrated carrier on Dec. 17, six years and one month after deciding to acquire Asiana. One outlet put the combined operation at 230 aircraft and 28,100 employees connecting 126 cities in 41 countries; those figures await confirmation by a second outlet.",
+    "ja": "大韓航空は12月17日、アシアナ航空買収決定から6年1カ月を経て統合航空会社として正式発足した。航空機230機、従業員2万8,100人で41カ国126都市を結ぶとする報道があるが、その数字は他社の確認待ち。"
+   },
+   "sources": [
+    "eToday",
+    "YTN",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "korea-distressed-firms-308-dec16",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea's distressed firms jump 39.4% to 308, most since financial-crisis aftermath",
+    "ja": "韓国の経営難企業、39.4％増の308社　金融危機後で最多"
+   },
+   "summary": {
+    "en": "The Financial Supervisory Service said Dec. 16 creditor banks classified 308 firms as distressed (C/D grades) in 2026, up 87 from 221 a year earlier and above 300 for the first time in 17 years. Real-estate firms more than doubled to 82; bank credit exposure was 3.7 trillion won at end-September, 0.1% of bank credit.",
+    "ja": "金融監督院は12月16日、債権銀行が2026年に経営難企業（C・D等級）と判定した企業が308社と、前年の221社から87社増え17年ぶりに300社を超えたと発表した。不動産業は82社と倍増し、9月末の銀行与信は3.7兆ウォンで全体の0.1％だった。"
+   },
+   "sources": [
+    "Yonhap",
+    "YTN",
+    "Chosun Ilbo"
+   ]
+  },
+  {
+   "id": "canada-carney-us-trade-talks-no-deal-dec16",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Carney says Canada-US trade talks continue in coming days, no deal yet ahead of Jan. 1 auto-tariff threat",
+    "ja": "カーニー首相、米加貿易協議は今後数日継続・合意なし、1月1日の自動車関税脅し迫る"
+   },
+   "summary": {
+    "en": "At a Dec. 16 year-end press conference, Prime Minister Mark Carney said officials held detailed talks with USTR Jamieson Greer at the Miami G20 on Dec. 15 and will meet again in coming days, with no agreement yet on steel, aluminium and auto tariffs. Trump has threatened to double the tariff on Canadian-assembled vehicles to 50% on Jan. 1; Carney said Canada will not be rushed into a poor deal.",
+    "ja": "カーニー首相は16日の年末会見で、15日のマイアミG20でグリアUSTR代表と詳細協議し今後数日も協議するが、鉄鋼・アルミ・自動車関税で合意はないと述べた。トランプ氏は1月1日にカナダ組立車への関税を50%へ倍増と脅しており、カーニー氏は不利な合意を急がないとした。"
+   },
+   "sources": [
+    "Reuters",
+    "Dow Jones/Morningstar",
+    "CBC"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-us-trade-not-substitute-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Trade",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sheinbaum says Brazil-Canada pact will not replace US trade, rules out FTA with Brazil",
+    "ja": "シェインバウム大統領、ブラジル・カナダ連携は対米貿易の代替でない、ブラジルFTAも否定"
+   },
+   "summary": {
+    "en": "On Dec. 16 Sheinbaum said the new Canada-Mexico-Brazil framework announced at the G20 does not seek to substitute Mexico-US trade, that Mexico plans no free-trade deal with Brazil over agriculture concerns, and that USMCA runs at least 10 more years with a possible six-year renewal. Mexico still seeks a provisional deal cutting US auto, steel and aluminium tariffs; USTR Greer said he aims for progress in the year's last two weeks.",
+    "ja": "シェインバウム大統領は16日、G20で発表したカナダ・メキシコ・ブラジル枠組みは対米貿易の代替ではなく、農業への影響からブラジルとのFTAも考えていないと述べた。USMCAは少なくともあと10年続き6年更新も可能。自動車・鉄鋼・アルミ関税削減の暫定合意をなお目指し、グリア代表は年内2週間での進展を掲げた。"
+   },
+   "sources": [
+    "Reuters",
+    "AP",
+    "Excelsior",
+    "CNN Espanol"
+   ]
+  },
+  {
+   "id": "colombia-alcocer-narcotics-investigation-dec16",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Crime",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Colombia opens narcotics investigation into ex-first lady Veronica Alcocer over official-plane claims",
+    "ja": "コロンビア、元大統領夫人アルコセル氏を公式機薬物疑惑で捜査開始"
+   },
+   "summary": {
+    "en": "Attorney General Luz Adriana Camargo confirmed a specialised anti-narcotics investigation into Veronica Alcocer, ex-wife of Gustavo Petro, after former aide Eva Ferrer alleged drugs and cash were moved on official flights to Venezuela, including a claimed $2.5 million return in January 2023. Alcocer is under investigation but not charged, may be called for questioning, and has denied illegal activity; a separate corruption inquiry also exists.",
+    "ja": "カマルゴ検事総長は、ペトロ前大統領の元妻ベロニカ・アルコセル氏に対する麻薬専門捜査を確認した。元側近エバ・フェレール氏が、ベネズエラへの公式機で薬物・現金が運ばれ2023年1月に250万ドルが持ち込まれたと主張した。アルコセル氏は被疑者段階で起訴されておらず、不正を否定している。別の汚職捜査も並行する。"
+   },
+   "sources": [
+    "AFP via SWI swissinfo",
+    "Colombia.com",
+    "El Informador"
+   ]
+  },
+  {
+   "id": "syria-saudi-joint-training-dec16",
+   "region": "Middle East",
+   "place": "Damascus, Syria",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Syria says joint military training courses with Saudi Arabia will begin soon",
+    "ja": "シリア、サウジアラビアとの共同軍事訓練課程を近く開始と発表"
+   },
+   "summary": {
+    "en": "Syria's Defence Ministry said Dec. 16 that reciprocal courses with Saudi Arabia, including counter-terrorism and border protection, will start soon under the military-cooperation agreement signed Nov. 4. It gave no start date, location or participant numbers; a military source denied any plan to intervene in Yemen's war.",
+    "ja": "シリア国防省は12月16日、11月4日の軍事協力協定に基づき、対テロや国境防護を含むサウジアラビアとの相互訓練課程を近く始めると発表した。開始日・場所・参加人数は未公表で、軍関係者はイエメン戦争への介入計画を否定した。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Al Jazeera Arabic",
+    "The National"
+   ]
+  },
+  {
+   "id": "turkiye-egypt-defence-roadmap-dec15",
+   "region": "Middle East",
+   "place": "Cairo, Egypt",
+   "field": "Defence",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Turkiye and Egypt sign defence-cooperation roadmap in Cairo",
+    "ja": "トルコとエジプト、カイロで防衛協力ロードマップに署名"
+   },
+   "summary": {
+    "en": "Turkish Defence Minister Yasar Guler and Egyptian Defence Minister Ashraf Salem Zaher signed a defence-cooperation roadmap in Cairo on Dec. 15 after delegation talks. Ankara did not disclose scope, projects or timetable; Egypt described industrial cooperation as a focus.",
+    "ja": "トルコのギュレル国防相とエジプトのザーヘル国防相は12月15日、カイロで代表団協議の後に防衛協力ロードマップに署名した。トルコ側は範囲・事業・日程を公表せず、エジプト側は産業協力を焦点と説明した。"
+   },
+   "sources": [
+    "Daily Sabah",
+    "Hurriyet Daily News",
+    "A News"
+   ]
+  },
+  {
+   "id": "afreximbank-dangote-fuel-facility-dec16",
+   "region": "Africa",
+   "place": "Cairo, Egypt",
+   "field": "Energy finance",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Afreximbank backs fuel facility with $10bn programme, Dangote to supply first volumes",
+    "ja": "アフリカ輸出入銀行、100億ドル枠で燃料融資を支援　ダンゴテが初期供給"
+   },
+   "summary": {
+    "en": "Afreximbank said Dec. 16 its $10 billion Gulf Crisis Response Programme backs a fuel-financing facility designed to cut participating countries' immediate foreign-exchange needs for petroleum imports by up to 75%, with first-year supplies paid entirely in domestic currencies. Initial fuel comes from Dangote Refinery via ATMIN. The facility was first presented to AU Executive Council members on Nov. 13; its standalone size and participating countries were not disclosed.",
+    "ja": "アフリカ輸出入銀行は12月16日、100億ドルの湾岸危機対応プログラムで燃料融資を支援すると発表した。参加国の石油輸入に必要な外貨を最大75％削減し、初年度は自国通貨のみで支払う設計で、初期供給はダンゴテ製油所が担う。11月13日にAU執行理事会へ提示済みで、融資自体の規模と参加国は未公表。"
+   },
+   "sources": [
+    "Afreximbank press release via APO",
+    "BusinessDay Nigeria",
+    "Nairametrics"
+   ]
+  },
+  {
+   "id": "iran-rezaei-break-blockade-corsair-dec16",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "Security",
+   "date": "2026-12-15",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran says steps to break US naval blockade are underway, claims third US drone boat seized",
+    "ja": "イラン、米海上封鎖を破る措置を開始と主張　米無人艇3隻目拿捕も主張"
+   },
+   "summary": {
+    "en": "Supreme National Security Council secretary Mohsen Rezaei said Dec. 15 that measures to neutralise and break the US naval blockade were already underway on a set timeline. The IRGC claimed it seized a US Corsair unmanned vessel in the Strait of Hormuz, its third claimed capture; CENTCOM had not confirmed it, so the seizure is an unverified claim.",
+    "ja": "最高国家安全保障会議のレザイー書記は12月15日、米海上封鎖を無力化し破る措置が予定表に沿って始まっていると述べた。革命防衛隊はホルムズ海峡で米無人艇Corsairを拿捕したと主張したが、CENTCOMの確認はなく、拿捕は未検証の主張として扱う。"
+   },
+   "sources": [
+    "AP via China Daily HK",
+    "Hurriyet Daily News",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "nz-mcert-417-roles-dec16",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "New Zealand mega-ministry confirms 417 roles to go, a quarter of planned workforce",
+    "ja": "NZ統合省、417職削減を確定　計画人員の4分の1"
+   },
+   "summary": {
+    "en": "The Ministry for Cities, Environment, Regions and Transport confirmed final decisions cutting roles from 1,668 to 1,251, with 371 of the 417 roles vacant, for a net loss of 46 filled jobs. The new structure takes effect July 5, 2027 and must save NZ$50 million by 2028-29, while the Public Service Association urged a pause during caretaker government.",
+    "ja": "都市・環境・地域・交通省は人員を1,668から1,251へ減らす最終決定を確認した。削減417職のうち371は欠員で、実職の純減は46。2027年7月5日に新体制となり、2028～29年度までに5,000万NZドルの削減が求められる一方、公務員組合は暫定政権下での停止を求めた。"
+   },
+   "sources": [
+    "The Post",
+    "Public Service Association via LiveNews",
+    "Newstalk ZB"
+   ]
+  },
   {
    "id": "japan-takaichi-returns-g20-dec17",
    "region": "Asia",
@@ -4708,26 +5141,6 @@
     "U.S. Department of Commerce",
     "Reuters",
     "Wall Street Journal"
-   ]
-  },
-  {
-   "id": "china-trump-xi-taiwan-claim-dec16",
-   "region": "Asia",
-   "place": "Beijing, China / Taipei, Taiwan",
-   "field": "Diplomacy",
-   "date": "2026-12-16",
-   "tag": "CLAIM",
-   "headline": {
-    "en": "China says Trump told Xi he does not support Taiwan leader's ideas or actions; Taiwan disputes account",
-    "ja": "中国「トランプ氏は台湾指導者を支持せず」　台湾は歪曲と反発"
-   },
-   "summary": {
-    "en": "China's Foreign Ministry said President Trump told Xi Jinping in Miami on Dec. 15 that U.S. Taiwan policy is unchanged and he does not support the Taiwan leader's ideas or actions, at their fourth meeting this year. Taiwan's foreign ministry on Dec. 16 accused Beijing of cognitive warfare and distorting facts, so the wording remains a Chinese claim, not a U.S.-confirmed quote; a planned $14 billion U.S. arms sale to Taiwan is in the background.",
-    "ja": "中国外務省は、トランプ米大統領が15日の習近平主席との会談で「台湾指導者の考えや行動を支持しない」と述べたと発表した。台湾外交部は16日、認知戦による事実歪曲だと反発しており、米側確認のない中国側主張として扱う。背景には140億ドルの米対台湾武器売却計画がある。"
-   },
-   "sources": [
-    "Kyodo",
-    "TBS"
    ]
   },
   {
@@ -7045,28 +7458,6 @@
    "sources": [
     "European Commission via EFE (abc.com.py)",
     "elfolio.es"
-   ]
-  },
-  {
-   "id": "brazil-senate-pep-bank-bill-dec15",
-   "region": "Americas",
-   "place": "Brazil",
-   "field": "Economy",
-   "date": "2026-12-15",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Brazil Senate passes bill barring banks from refusing accounts to politically exposed persons, 42-30",
-    "ja": "ブラジル上院、政治的要職者への口座開設拒否を禁じる法案を42対30で可決",
-    "es": "El Senado de Brasil aprueba por 42-30 el proyecto que prohíbe a los bancos negar cuentas a personas políticamente expuestas",
-    "pt": "Senado aprova por 42 a 30 projeto que proíbe bancos de negar contas a pessoas politicamente expostas"
-   },
-   "summary": {
-    "en": "Brazil's Senate approved PL 2.720/2023 on Dec. 15 by 42 votes to 30, barring banks from refusing accounts or credit solely because a client is a politically exposed person. Banks must justify any refusal in writing within five business days, with a fine of R$10,000 a day for delay; the text returns to the Chamber of Deputies because the Senate removed a prison penalty and cut post-office PEP status from five years to 180 days.",
-    "ja": "ブラジル上院は12月15日、政治的要職者（PEP）であることだけを理由に銀行が口座開設や融資を拒否することを禁じる法案PL 2.720/2023を42対30で可決した。拒否する場合は5営業日以内に書面で理由を示す必要があり、遅延には1日1万レアルの罰金。上院が懲役刑を削除し、退任後のPEP扱いを5年から180日に短縮したため、法案は下院に戻る。"
-   },
-   "sources": [
-    "noticias.uol.com.br",
-    "Times Brasil / CNBC"
    ]
   },
   {
