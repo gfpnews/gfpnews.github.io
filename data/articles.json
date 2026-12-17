@@ -1,6 +1,36 @@
 {
  "briefs": [
   {
+   "id": "australia-jobs-nov-17900-dec17",
+   "region": "Oceania",
+   "place": "Canberra, Australia",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Australia adds 17,900 jobs in November vs 25,000 expected; unemployment 4.8% but full-time jobs fall 41,800 (single chain)",
+    "ja": "豪州11月雇用、1万7,900人増で予想2万5,000人を下回る　失業率4.8％、フルタイムは4万1,800人減（単一系統）"
+   },
+   "sources": [
+    "investingLive"
+   ]
+  },
+  {
+   "id": "uzbekistan-tripp-150m-us-nuclear-dec17",
+   "region": "Asia",
+   "place": "Miami, United States / Tashkent, Uzbekistan",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Uzbekistan ready to invest at least $150m in TRIPP infrastructure, signs US peaceful-nuclear declaration in Miami (single source: Interfax)",
+    "ja": "ウズベキスタン、TRIPPインフラに少なくとも1億5,000万ドル投資の用意　マイアミで米と原子力平和利用宣言（単一出典Interfax）"
+   },
+   "sources": [
+    "Interfax"
+   ]
+  },
+  {
    "id": "germany-gender-pay-gap-15pct-dec16",
    "region": "Europe",
    "place": "Wiesbaden, Germany",
@@ -4860,9 +4890,50 @@
    ]
   }
  ],
- "edition": "2026-12-17 16:41 JST",
+ "edition": "2026-12-17 17:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "berlin-rigaer94-final-132-detained-dec16",
+   "region": "Europe",
+   "place": "Berlin-Friedrichshain, Germany",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Berlin Rigaer Strasse 94 eviction ends with 132 detentions and 17 officers injured, police report",
+    "ja": "ベルリン・リーガー通り94番地の強制退去終了　拘束132人、警官17人負傷＝警察",
+    "de": "Rigaer Straße 94: Räumung endet mit 132 Festnahmen und 17 verletzten Polizisten"
+   },
+   "summary": {
+    "en": "Berlin police concluded the court-ordered eviction of four apartments at Rigaer Strasse 94 in Friedrichshain on Dec. 16, in an operation involving roughly 3,000 officers, German morning digests reported on Dec. 17. Police reported 132 detentions or custody measures, 17 injured officers and 120 criminal complaints, updating earlier counts of 56 detained and 8 officers injured during the operation. The building has long been a symbol of Berlin's squatter scene; the figures are police-reported and protester injury counts were not given in the sources checked.",
+    "ja": "ベルリン警察は12月16日、フリードリヒスハインのリーガー通り94番地で裁判所命令による4戸の強制退去を完了した。警官約3,000人が投入されたとドイツの朝刊ダイジェストが17日に報じた。警察発表では拘束・身柄確保132人、警官17人負傷、刑事告訴120件で、作戦途中の拘束56人・警官負傷8人から更新された。同建物はベルリンのスクワット運動の象徴とされてきた。数字は警察発表によるもので、抗議側の負傷者数は確認した出典にはなかった。"
+   },
+   "sources": [
+    "Germany Times",
+    "Das Deutsche Blatt"
+   ]
+  },
+  {
+   "id": "italy-stellantis-shares-minus9-supplier-payments-dec16",
+   "region": "Europe",
+   "place": "Milan, Italy",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Stellantis shares fall 9% to post-2021 low as supplier payments are delayed into 2027, Bloomberg reports",
+    "ja": "ステランティス株9％下落し2021年以来の安値　仕入先への支払い2027年へ延期と報道",
+    "it": "Stellantis crolla del 9% ai minimi dal 2021, pagamenti ai fornitori rinviati al 2027"
+   },
+   "summary": {
+    "en": "Stellantis shares dropped 9% in Milan on Dec. 16 to 2.582 euros, their lowest since the company's creation in 2021 and down more than 70% this year, after Bloomberg reported at least four suppliers had payments delayed into 2027, one worth more than 50 million euros, Euronews reported. Production at Melfi is to halt from Dec. 21 to Feb. 10 after 2026 output fell to 60,000 units against historical capacity above 200,000, and unions are demanding a government meeting on jobs. Single reporting chain (Euronews citing Bloomberg); no company confirmation was in the sources checked.",
+    "ja": "ステランティス株は12月16日、ミラノ市場で9％下落して2.582ユーロとなり、2021年の会社設立以来の安値を付けた。今年に入って70％超の下落。ブルームバーグが、少なくとも4社の仕入先への支払いが2027年に延期され、うち1件は5,000万ユーロ超だと報じたことを受けた、とEuronewsが伝えた。メルフィ工場は12月21日から2月10日まで生産を止める予定で、2026年の生産は過去の能力20万台超に対し6万台に落ち込んだ。労組は雇用を巡る政府との協議を求めている。報道経路はEuronews（ブルームバーグ引用）の単一系統で、会社側の確認は確認した出典にはなかった。"
+   },
+   "sources": [
+    "Euronews via 8to5 (citing Bloomberg)"
+   ]
+  },
   {
    "id": "eu-india-fta-signed-brussels-dec16",
    "region": "Europe",
