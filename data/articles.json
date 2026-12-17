@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "germany-factory-order-backlog-oct-dec17",
+   "region": "Europe",
+   "place": "Wiesbaden, Germany",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "German factory order backlog rises 0.4% in October, up 10.8% year on year; coverage steady at 8.9 months: Destatis",
+    "ja": "ドイツ製造業の受注残、10月は前月比+0.4％・前年比+10.8％　消化期間は8.9カ月で横ばい＝連邦統計庁",
+    "de": "Auftragsbestand im Verarbeitenden Gewerbe im Oktober 2026: +0,4 % zum Vormonat"
+   },
+   "sources": [
+    "Destatis"
+   ]
+  },
+  {
    "id": "latvia-guard-spying-russia-8y10m-dec16",
    "region": "Europe",
    "place": "Riga, Latvia",
@@ -367,12 +383,12 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Australia-New Zealand 2nd Test in Adelaide: NZ bat first; Swepson first frontline wrist-spinner in a home Test for Australia in 19 years",
-    "ja": "豪NZ第2テスト（アデレード）、NZが先攻　スウェプソンは豪州ホームで19年ぶりの本格派リストスピナー"
+    "en": "Adelaide Test: New Zealand 167 for three, Latham 82 out to Starc, Conway 61",
+    "ja": "アデレード・テスト、NZは167/3　レイサム82でスタークに倒れ、コンウェイ61"
    },
    "sources": [
-    "Channel News Asia",
-    "cricket.com.au"
+    "ESPNcricinfo",
+    "Straits Times"
    ]
   },
   {
@@ -4827,7 +4843,7 @@
    ]
   }
  ],
- "edition": "2026-12-17 15:41 JST",
+ "edition": "2026-12-17 16:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -4851,6 +4867,134 @@
     "Reuters",
     "Times of India",
     "Assam Tribune"
+   ]
+  },
+  {
+   "id": "saudi-coalition-2-houthi-missiles-dec17",
+   "region": "Middle East",
+   "place": "Eastern Province, Saudi Arabia",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saudi-led coalition says air defences destroyed 2 Houthi ballistic missiles fired toward eastern Saudi Arabia",
+    "ja": "サウジ主導連合、東部へ向けたフーシ派の弾道ミサイル2発を迎撃・破壊と発表",
+    "ar": "التحالف يعلن اعتراض وتدمير صاروخين باليستيين باتجاه شرقي السعودية"
+   },
+   "summary": {
+    "en": "Coalition spokesman Turki al-Malki announced before dawn on Dec. 17 that air defences intercepted and destroyed two ballistic missiles launched by the Houthis toward the eastern part of the kingdom, giving no further details; one Arabic report said no damage was recorded. The claim has no independent verification yet and is distinct from the Dec. 16 cruise missile toward Riyadh and the Jazan power-plant projectile.",
+    "ja": "連合報道官トゥルキ・アル＝マルキは12月17日未明、防空部隊がフーシ派から王国東部へ発射された弾道ミサイル2発を迎撃・破壊したと発表した。詳細は示されず、被害なしとの報道もある。独立した裏付けはまだなく、16日のリヤド向け巡航ミサイル、ジャザン発電所への飛翔体とは別件。"
+   },
+   "sources": [
+    "SPA via Al-Madina",
+    "AFP via The Hindu",
+    "Dawn"
+   ]
+  },
+  {
+   "id": "japan-household-assets-2522tn-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan household financial assets hit record 2,522 trillion yen at end-September, up 8.8% year on year: BOJ",
+    "ja": "家計の金融資産、9月末2522兆円で過去最高　前年比8.8％増―日銀"
+   },
+   "summary": {
+    "en": "BOJ flow-of-funds data released Dec. 17 put household financial assets at 2,522 trillion yen at end-September 2026, a record for the sixth straight quarter. Equities rose 37.4% to 493 trillion yen and investment trusts 26.5% to 194 trillion yen, both records; cash and deposits were 1,122 trillion yen. Household liabilities also hit a record 420 trillion yen, up 4.1%.",
+    "ja": "日銀が17日発表した7〜9月期資金循環統計で、家計金融資産は9月末2522兆円と6四半期連続で過去最高となった。株式等493兆円（37.4％増）、投資信託194兆円（26.5％増）はいずれも過去最高で、現金・預金は1122兆円。家計負債も420兆円と過去最高だった。"
+   },
+   "sources": [
+    "Reuters",
+    "Nikkei",
+    "Jiji",
+    "Sankei"
+   ]
+  },
+  {
+   "id": "korea-lee-approval-below30-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea President Lee's approval falls below 30% in three polls, to 29.1% in latest",
+    "ja": "韓国・李大統領支持率、3調査で30％割れ　最新29.1％"
+   },
+   "summary": {
+    "en": "Reuters reported Dec. 17 that three polls in two days put Lee Jae-myung below 30%: Korea Information Research (released Dec. 17, 1,001 respondents, Dec. 14-15) at 29.1%, down 6.9 points in a week, with disapproval at 70.4%; Jowon C&I at 29.4% and Hangil Research at 29.8% (both Dec. 16). Pollsters linked the drop to the Dec. 10 impeachment vote against Chief Justice Cho Hee-dae and the Han Jun-ho interior minister appointment.",
+    "ja": "ロイターによると、李在明大統領の支持率は2日間で公表された3調査すべてで30％を下回り、最新は29.1％（不支持70.4％、回答1001人）。曺喜大最高裁長官の弾劾可決と韓俊鎬行政安全相の任命が逆風とされる。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "mexico-fatf-enhanced-followup-dec17",
+   "region": "North America",
+   "place": "Mexico",
+   "field": "Crime-Finance",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "FATF keeps Mexico under enhanced follow-up: only 152 money-laundering convictions in 2018-2024",
+    "ja": "FATF、メキシコを強化フォローアップ継続　マネロン有罪は2018〜24年で152件",
+    "es": "GAFI mantiene a México en seguimiento reforzado: solo 152 condenas por lavado de dinero entre 2018 y 2024"
+   },
+   "summary": {
+    "en": "The FATF and its Latin America arm downgraded some of Mexico's effectiveness ratings versus 2018 in a report released Dec. 17, giving low effectiveness on asset recovery and on investigating and prosecuting money laundering, and the lowest possible ratings for oversight of risky businesses such as real estate and for identifying companies' real owners. Mexico, placed alongside the US in enhanced follow-up, has a three-year reform plan.",
+    "ja": "FATFと中南米部門は17日公表の報告で、メキシコの有効性評価の一部を2018年審査から引き下げ、資産回収とマネロン捜査・訴追を「低」、不動産など高リスク業種の監督と企業の実質所有者特定を最低評価とした。米国と並んで強化フォローアップ対象となり、3年間の改革計画が課された。"
+   },
+   "sources": [
+    "Reuters",
+    "Bloomberg via The Edge Singapore"
+   ]
+  },
+  {
+   "id": "venezuela-fifth-dialogue-tsj-dec16",
+   "region": "South America",
+   "place": "Caracas, Venezuela",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Venezuela government and opposition open fifth dialogue round focused on renewing Supreme Court; 1,343 aspirants for magistrate posts",
+    "ja": "ベネズエラ政府と野党、第5回対話開始　最高裁刷新が焦点、判事候補は1,343人",
+    "es": "Gobierno y oposición de Venezuela inician quinto ciclo de diálogo centrado en renovar el TSJ; 1.343 aspirantes a magistrados"
+   },
+   "summary": {
+    "en": "Delegations led by National Assembly president Jorge Rodríguez and 2015-Assembly leader Dinorah Figuera began the fifth round on the afternoon of Dec. 16 at Caracas's Hotel Tamanaco, six days late. Candidate interviews continue; Figuera hopes the new Supreme Court is named before year-end, though an NGO warns it could slip to 2027. The fourth round closed Nov. 23 with an eight-point agreement.",
+    "ja": "ホルヘ・ロドリゲス国会議長と2015年国会側のディノラ・フィゲラ代表の両代表団は12月16日午後、カラカスのホテル・タマナコで6日遅れの第5回対話を開始した。候補者面接は継続中で、フィゲラ氏は年内の新最高裁任命を期待するが、2027年へのずれ込みを警告するNGOもある。第4回は11月23日に8項目合意で閉幕した。"
+   },
+   "sources": [
+    "Infobae",
+    "Ecuavisa",
+    "teleSUR"
+   ]
+  },
+  {
+   "id": "colombia-sincelejo-mayor-captured-dec16",
+   "region": "South America",
+   "place": "Sincelejo, Colombia",
+   "field": "Crime-Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia captures Sincelejo mayor Yahir Acuña over alleged irregularities in COP 6.146bn fire-service agreements",
+    "ja": "コロンビア、シンセレホ市長ヤヒル・アクーニャ氏を拘束　消防向け61億4,600万ペソ協定の不正疑惑",
+    "es": "Capturan al alcalde de Sincelejo, Yahir Acuña, por presuntas irregularidades en convenios de COP 6.146 millones para Bomberos"
+   },
+   "summary": {
+    "en": "DIJIN police captured mayor Yahir Fernando Acuña, 46, on the afternoon of Dec. 16 under a Fiscalía arrest order. Prosecutors examine two 2024-2025 cooperation agreements worth COP 6.146 billion (about $1.7 million) from the fire-service surtax, alleging state contracting procedures were bypassed and part of the funds reached third parties. Charges had not yet been filed at capture.",
+    "ja": "司法警察DIJINは12月16日午後、検察の逮捕命令に基づきヤヒル・フェルナンド・アクーニャ市長（46）を拘束した。検察は2024〜25年の消防税を財源とする61億4,600万ペソ（約170万ドル）の協力協定2件を調べ、国家契約手続きの回避と資金の一部が第三者に渡った疑いを指摘する。拘束時点では未起訴。"
+   },
+   "sources": [
+    "El Espectador",
+    "El País",
+    "EFE via Swissinfo"
    ]
   },
   {
@@ -4997,18 +5141,18 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Sara Duterte impeachment verdict vote under way in Manila; 14 of 20 senator-judges needed to convict, judgment expected by evening",
-    "ja": "サラ・ドゥテルテ副大統領弾劾、評決投票がマニラで進行中　有罪には議員判事20人中14票、夕方に判断見通し"
+    "en": "Duterte impeachment vote: 7 guilty, 1 acquit, 1 abstain so far; 14 of 20 needed to convict",
+    "ja": "ドゥテルテ副大統領弾劾投票、途中経過は有罪7・無罪1・棄権1　有罪には20人中14票必要"
    },
    "summary": {
-    "en": "The Philippine Senate impeachment court resumed at 1 p.m. Manila time on Dec. 17 to vote on whether to convict or acquit Vice President Sara Duterte over alleged unexplained wealth of about 817.9 million pesos, ABS-CBN, GMA and the Inquirer reported. Twenty senator-judges are expected to take part, so 14 guilty votes are needed to convict and seven votes against conviction would acquit her; each senator-judge may explain their vote for up to 15 minutes, with Senate President Sherwin Gatchalian voting last. The court spokesperson expected proceedings to run about five hours, with judgment around 6:00-6:30 p.m. Manila time, GMA reported. Conviction would remove Duterte and could permanently bar her from public office; the charge is the sole remaining article after closing arguments on Dec. 16, day 50 of the trial.",
-    "ja": "フィリピン上院の弾劾法廷は12月17日13時（マニラ時間）に再開し、約8億1,790万ペソの説明できない資産をめぐりサラ・ドゥテルテ副大統領を有罪とするか無罪とするかの評決投票に入った。ABS-CBN、GMA、インクワイアラーが報じた。参加する議員判事は20人の見通しで、有罪には14票が必要、無罪側7票で無罪となる。各議員判事は最大15分まで投票理由を説明でき、シャーウィン・ガチャリアン上院議長が最後に投票する。GMAによると法廷報道官は手続きが約5時間かかり、判断はマニラ時間18時〜18時30分ごろになるとの見通しを示した。有罪なら失職し、公職永久追放もあり得る。訴因は、審理50日目の16日に最終弁論が終わった残り1件のみ。"
+    "en": "By about 3:01 p.m. Manila time on Dec. 17, senator-judges Aquino, Pia Cayetano, Ejercito, Escudero, Hontiveros, Lacson and Lapid had voted guilty on Article II (817.87 million pesos of allegedly unexplained wealth, 2022-25); Bong Go voted to acquit and Alan Peter Cayetano's mistrial vote was recorded as an abstention. Four senators were ruled unable to participate, fixing the conviction threshold at 14 of 20. The final verdict had not yet been reached.",
+    "ja": "マニラ時間17日15時01分ごろまでに有罪7票、無罪1票、棄権1票となった。ピア・カエタノ議員は多数派以外で初めて有罪に投票した。4議員が投票不可とされ、有罪ラインは20人中14票。最終判決はまだ出ていない。"
    },
    "sources": [
+    "Inquirer",
     "Philstar",
-    "ABS-CBN",
-    "GMA News",
-    "Inquirer (Cebu Daily News)"
+    "GMA News Online",
+    "SunStar"
    ]
   },
   {
@@ -13448,20 +13592,21 @@
    "region": "Middle East",
    "place": "Iraq",
    "field": "Security",
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Kataib Hezbollah refuses to leave Jurf al-Sakhar as Baghdad's Dec 15 deadline for full state control expires",
-    "ja": "カタイブ・ヒズボラ、ジュルフ・アッ＝サハルからの撤退を拒否　国家管理の12月15日期限が失効"
+    "en": "Iraq orders 9th Armoured Division toward Jurf al-Sakhar as Kataib Hezbollah brigades face 72-hour integration deadline",
+    "ja": "イラク、第9機甲師団にジャルフ・サハル進出を命令　カターイブ・ヒズボラ3旅団に72時間の統合期限",
+    "ar": "الزيدي يوجه بتحرك الفرقة المدرعة التاسعة باتجاه جرف الصخر"
    },
    "summary": {
-    "en": "A Kataib Hezbollah source told AFP the group will not hand over Jurf al-Sakhar or leave. Prime Minister al-Zaidi has ordered its brigades restructured for integration into state forces; the factions’ arms deadline stands at 30 June 2027.",
-    "ja": "カタイブ・ヒズボラ関係者はAFPに、同地を引き渡さず撤退もしないと述べた。ザイディ首相は同組織の旅団を国家部隊へ統合するため再編を命じており、各派閥の武装解除期限は2027年6月30日。"
+    "en": "PM Ali Faleh al-Zaidi ordered the army's 9th Armoured Division to move toward Jurf al-Nasr overnight Dec. 16-17, the Iraqi News Agency reported via a security source, after dissolving Kataib Hezbollah-linked Brigades 45, 46 and 47 and giving members 72 hours to report to Popular Mobilisation camps and hand over headquarters, weapons and vehicles. The government said about 4,000 members had joined other PMF formations and about 6,000 displaced families await return from Jan. 2; reports conflict on the withdrawal deadline date.",
+    "ja": "アリー・ファーレフ・ザイディ首相は12月16日夜〜17日未明、陸軍第9機甲師団にジャルフ・ナスルへの進出を命令したとイラク国営通信が報じた。カターイブ・ヒズボラ系第45・46・47旅団は解散され、隊員には72時間以内の出頭と司令部・武器・車両の引き渡しが指示された。政府は約4,000人が他部隊へ合流し、避難民約6,000世帯が1月2日からの帰還を待つと説明する。"
    },
    "sources": [
-    "AFP via Al Arabiya TV",
-    "AFP via Swissinfo",
-    "Sky News Arabia"
+    "Al Arabiya",
+    "Al-Mashhad",
+    "INA via Shorouk"
    ]
   },
   {
