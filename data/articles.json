@@ -1,6 +1,24 @@
 {
  "briefs": [
   {
+   "id": "france-kolinka-homage-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France holds national homage to Auschwitz survivor Ginette Kolinka at Les Invalides; family attends despite far-right presence row",
+    "ja": "アウシュビッツ生還者ジネット・コリンカ氏の国民追悼式、アンヴァリッドで開催　極右出席を巡る論争の中、遺族も参列",
+    "fr": "Hommage national à Ginette Kolinka aux Invalides, la famille présente malgré la polémique sur le RN"
+   },
+   "sources": [
+    "BFM",
+    "Europe 1",
+    "Le Figaro"
+   ]
+  },
+  {
    "id": "india-bsf-intruder-ferozepur-dec17",
    "region": "Asia",
    "place": "Ferozepur, India",
@@ -5136,9 +5154,56 @@
    ]
   }
  ],
- "edition": "2026-12-17 19:11 JST",
+ "edition": "2026-12-17 19:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "france-pandas-beauval-china-dec17",
+   "region": "Europe",
+   "place": "Saint-Aignan, France",
+   "field": "Animals",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France's last giant pandas leave Beauval for Chengdu, leaving country without one for first time since 2012",
+    "ja": "フランス最後のジャイアントパンダ双子、ボーバルを出発し成都へ　2012年以来初めて国内にパンダ不在に",
+    "fr": "Les derniers pandas géants de France quittent Beauval pour Chengdu, une première absence depuis 2012",
+    "es": "Los últimos pandas gigantes de Francia salen de Beauval hacia Chengdu; el país queda sin ninguno por primera vez desde 2012",
+    "pt": "Últimos pandas-gigantes da França deixam Beauval rumo a Chengdu; país fica sem nenhum pela primeira vez desde 2012"
+   },
+   "summary": {
+    "en": "Twin giant pandas Yuandudu and Huanlili, born at ZooParc de Beauval in August 2021, left the zoo at 5:40 a.m. on Dec. 17 under police escort for Paris Charles de Gaulle Airport and a midday flight to the Chengdu conservation centre, AFP and EFE reported. Their parents, who arrived in 2012, returned to China in late 2025, so France now has no giant panda for the first time since 2012. A new pair, four-year-old male Ziyu and three-year-old female Xingyun, is due in January 2027 under a renewed ten-year Franco-Chinese agreement, with public presentation planned for early February.",
+    "ja": "2021年8月にボーバル動物園で生まれた双子のジャイアントパンダ、ユアンドゥドゥとファンリリが12月17日午前5時40分、警察の護衛で園を出発し、パリのシャルル・ド・ゴール空港から成都の保護センターへ向かったとAFPとEFEが報じた。2012年に来仏した両親は2025年末に帰国しており、フランス国内にジャイアントパンダがいなくなるのは2012年以来初めて。更新された10年間の仏中協定により、4歳の雄ズユーと3歳の雌シンユンが2027年1月に来仏し、2月初旬に一般公開される予定。"
+   },
+   "sources": [
+    "AFP via Orange",
+    "EFE via Infobae",
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "senegal-grand-yoff-arrests-dec17",
+   "region": "Africa",
+   "place": "Dakar, Senegal",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Three arrested over Dakar building collapse that killed eight; owner sought as president orders emergency plan",
+    "ja": "ダカール倒壊で8人死亡、3人を逮捕・所有者を捜索　大統領は危険建物の緊急計画を指示",
+    "fr": "Trois arrestations après l'effondrement mortel de Grand-Yoff à Dakar; le propriétaire recherché",
+    "es": "Tres detenidos por el derrumbe en Dakar que mató a ocho personas; buscan al propietario"
+   },
+   "summary": {
+    "en": "Senegalese police arrested three people on Dec. 16 over the Dec. 11 collapse of a four-storey building in Dakar's Grand-Yoff district, which killed eight people and injured twelve, Seneweb and Senegal Direct reported; the owner and a contractor who added floors without authorisation are being sought on charges including involuntary homicide. The 1980s two-storey building had been raised to four storeys. President Bassirou Diomaye Faye ordered an emergency plan for buildings at risk of collapse at the Dec. 16 cabinet meeting, Senego reported.",
+    "ja": "セネガル警察は12月16日、ダカールのグラン・ヨフ地区で12月11日に4階建て建物が倒壊し8人が死亡、12人が負傷した件で3人を逮捕したとSenewebとSenegal Directが報じた。無許可で増築したとされる所有者と業者は業務上過失致死などの容疑で捜索中。1980年代築の2階建てが4階建てに増築されていた。ファイ大統領は16日の閣議で倒壊危険建物への緊急計画を指示したとSenegoが報じた。"
+   },
+   "sources": [
+    "Seneweb",
+    "Senegal Direct",
+    "Senego"
+   ]
+  },
   {
    "id": "philippines-duterte-closing-verdict-dec17",
    "region": "Asia",
