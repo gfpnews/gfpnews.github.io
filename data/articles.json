@@ -1,6 +1,125 @@
 {
  "briefs": [
   {
+   "id": "us-epstein-act-ii-deadline-dec16",
+   "region": "Americas",
+   "place": "United States",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump strongly considering veto of Epstein Files Act II hours before midnight deadline, CNN reports; no veto announced by late evening",
+    "ja": "トランプ氏、深夜期限直前にエプスタイン文書法IIへの拒否権を強く検討とCNN　夜遅くまで発表なし"
+   },
+   "sources": [
+    "CNN",
+    "Reuters"
+   ],
+   "summary": {
+    "en": "CNN reported Dec. 16, citing two sources familiar with the matter, that President Trump was strongly considering vetoing the Epstein Files Transparency Act II hours before it would become law at midnight ET without his signature; no final decision was confirmed. The bill passed the House 419-4 on Dec. 1 and the Senate by unanimous consent Dec. 2, and would let victims, state attorneys general and members of Congress sue the Justice Department over withheld records. No signature or veto announcement was found through late Wednesday evening ET.",
+    "ja": "CNNは12月16日、事情に詳しい2人の話として、署名なしで東部時間深夜に成立するエプスタイン文書透明化法IIに対し、トランプ大統領が期限数時間前に拒否権行使を強く検討していると報じた。最終決定は確認されていない。同法案は12月1日に下院を419対4、12月2日に上院を全会一致で通過し、被害者・州司法長官・議員が司法省の非開示を提訴できるようにする。16日夜遅くまで署名・拒否権の発表は確認できなかった。"
+   }
+  },
+  {
+   "id": "australia-nz-adelaide-toss-dec17",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Adelaide Test day 1: New Zealand 105 without loss (Conway 54*, Latham 46*) against Australia",
+    "ja": "アデレード第2テスト初日、NZが無失点で105点到達（コンウェイ54点・レイサム46点）"
+   },
+   "sources": [
+    "ESPNcricinfo",
+    "CNA",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "thailand-sirikit-relic-ceremony-dec17",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "King leads procession carrying Queen Mother Sirikit's relics from Sanam Luang to Grand Palace; ceremony completed",
+    "ja": "シリキット王太后の遺骨収集儀式終了、国王らが大王宮へ行列"
+   },
+   "sources": [
+    "Thai PBS",
+    "Thairath",
+    "Manager Online"
+   ]
+  },
+  {
+   "id": "france-televisions-strike-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Media",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France Televisions staff strike 24 hours as board votes 2027 budget with 170m euro savings and 101 AI-linked job cuts",
+    "ja": "フランス・テレビジョンズで24時間スト、理事会は1.7億ユーロ削減・AI関連101人削減含む2027年予算を採決",
+    "fr": "France Televisions en greve 24 heures le jour du vote du budget 2027"
+   },
+   "sources": [
+    "Le Monde",
+    "CGT France Televisions",
+    "TVMag / Public Senat"
+   ]
+  },
+  {
+   "id": "china-pboc-yuan-fixing-67087-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "PBOC sets yuan midpoint at 6.7087, firmer than expected for first time since March (Reuters/Bloomberg estimates 6.7241-6.7244)",
+    "ja": "中国人民銀行、人民元基準値を6.7087元に設定　予想より元高は3月以来初"
+   },
+   "sources": [
+    "Reuters",
+    "Bloomberg",
+    "Xinhua"
+   ]
+  },
+  {
+   "id": "china-social-insurance-crackdown-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China warnings to firms over unpaid social insurance reach at least 268, more than double 2025 (single source: Reuters review)",
+    "ja": "中国、社保未納企業への警告268件以上で前年の2倍超（単一ソース＝ロイター集計）"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "sudan-wad-banda-drone-7-9-dead-dec15",
+   "region": "Africa",
+   "place": "Wad Banda, West Kordofan, Sudan",
+   "field": "War",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Drone strike on civilian vehicle in Sudan's Wad Banda kills seven to nine, local officials say (reported Dec. 16-17)",
+    "ja": "スーダン西部ワド・バンダで民間車両に無人機攻撃、7〜9人死亡と地元当局"
+   },
+   "sources": [
+    "The Sudan Times",
+    "NSNA Media"
+   ]
+  },
+  {
    "id": "mexico-monthly-aid-ship-cuba-dec16",
    "region": "North America",
    "place": "Mexico City, Mexico",
@@ -34,22 +153,6 @@
     "MDIC via Mundo Positivo",
     "Times Brasil",
     "BRZ News"
-   ]
-  },
-  {
-   "id": "france-televisions-strike-dec17",
-   "region": "Europe",
-   "place": "Paris, France",
-   "field": "Media",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "France Televisions staff strike 24 hours as board votes 2027 budget after 47m euro funding cut",
-    "ja": "フランス・テレビジョン、交付金4700万ユーロ削減に反発し24時間スト",
-    "fr": "France Televisions en greve 24 heures le jour du vote du budget 2027"
-   },
-   "sources": [
-    "Le Monde"
    ]
   },
   {
@@ -129,22 +232,6 @@
    "sources": [
     "Nikkei Asia",
     "Straits Times/Reuters"
-   ]
-  },
-  {
-   "id": "thailand-sirikit-relic-ceremony-dec17",
-   "region": "Asia",
-   "place": "Bangkok, Thailand",
-   "field": "Society",
-   "date": "2026-12-17",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "Thailand holds royal relic-collection ceremony for Queen Mother Sirikit at Sanam Luang; 11 Bangkok roads closed 00:01-12:00",
-    "ja": "タイ、シリキット王太后の遺骨収集式典をサナームルアンで実施　バンコクの11道路を0時1分〜正午に閉鎖"
-   },
-   "sources": [
-    "Thai PBS",
-    "Thai Enquirer"
    ]
   },
   {
@@ -351,23 +438,6 @@
    },
    "sources": [
     "Straits Times (single-source)"
-   ]
-  },
-  {
-   "id": "australia-nz-adelaide-toss-dec17",
-   "region": "Oceania",
-   "place": "Adelaide, Australia",
-   "field": "Sport",
-   "date": "2026-12-17",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "New Zealand 22 without loss early in Adelaide Test; Swepson is Australia's first frontline home wrist-spinner in 19 years",
-    "ja": "アデレード・テスト、NZ序盤22点無失点　豪は19年ぶり本格リストスピナー起用"
-   },
-   "sources": [
-    "Reuters",
-    "cricket.com.au",
-    "ESPNcricinfo"
    ]
   },
   {
@@ -1880,23 +1950,6 @@
    },
    "sources": [
     "Yonhap"
-   ]
-  },
-  {
-   "id": "us-epstein-act-ii-deadline-dec16",
-   "region": "Americas",
-   "place": "United States",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Epstein Files Transparency Act II set to become law at midnight ET without Trump signature; DOJ calls it deeply flawed",
-    "ja": "エプスタイン文書第2法案、署名なしで深夜に成立見通し 司法省は「重大な欠陥」と反発"
-   },
-   "sources": [
-    "USA Today",
-    "Newsweek",
-    "Reuters Dec. 16",
-    "Al Jazeera"
    ]
   },
   {
@@ -4665,9 +4718,326 @@
    ]
   }
  ],
- "edition": "2026-12-17 12:41 JST",
+ "edition": "2026-12-17 13:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-house-fisa-333-88-ndaa-205-216-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "House passes six-month FISA Section 702 extension 333-88, rejects $1.15tn defence bill 205-216 for third time",
+    "ja": "米下院、FISA702条の6か月延長を333対88で可決　1.15兆ドル国防法案は205対216で3度目の否決",
+    "es": "La Camara de EE. UU. prorroga FISA 702 por seis meses (333-88) y rechaza por tercera vez la ley de defensa de 1,15 billones (205-216)"
+   },
+   "summary": {
+    "en": "The House voted 333-88 late Dec. 16 to extend FISA Section 702 through June 17, 2027, under a last-minute Johnson-Jeffries deal requiring a full, unredacted accounting of the Justice Department Judgment Fund within 45 days. In the same late-night series it rejected the $1.15 trillion National Defense Authorization Act 205-216, with 15 Republicans voting no and four Democrats yes, likely ending the 65-year annual NDAA streak in this Congress. The FISA bill goes to the Senate, where Sen. Mike Lee vowed procedural opposition over the lack of a warrant requirement.",
+    "ja": "米下院は12月16日夜、FISA第702条を2027年6月17日まで延長する法案を333対88で可決した。ジョンソン議長とジェフリーズ院内総務の直前合意で、司法省の判決基金について45日以内の完全な明細開示が義務付けられる。同じ採決で1.15兆ドルの国防授権法案は205対216で否決され、65年続いた毎年の成立が今議会で途切れる公算が大きくなった。FISA法案は上院へ送られるが、令状要件がないとしてリー上院議員が手続き的阻止を表明している。"
+   },
+   "sources": [
+    "Washington Examiner",
+    "CNN",
+    "Daily Caller / The Hill"
+   ]
+  },
+  {
+   "id": "tokyo-gondola-fall-koiwa-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two workers dead, one critical after gondola falls from 29-storey Tokyo tower block",
+    "ja": "東京・小岩の29階建てマンションでゴンドラ落下、作業員2人死亡・1人重体"
+   },
+   "summary": {
+    "en": "A work gondola fell onto the fifth-floor roof of a 29-storey apartment building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, with the emergency call made at about 10:50 a.m. on Dec. 17. Sankei, citing the Tokyo Fire Department, reports two men confirmed dead and a third man unconscious in critical condition; police are investigating the cause. Earlier reports said three injured, two unconscious, so the death confirmation is the new development.",
+    "ja": "17日午前10時50分ごろ、JR小岩駅から南約200メートルの江戸川区南小岩の29階建てマンションで作業用ゴンドラが5階屋根部分に落下した。産経新聞は東京消防庁の話として男性2人の死亡が確認され、男性1人が意識不明の重体と報じ、警視庁が状況を調べている。午前中の速報は「3人けが・2人意識不明」だったため、死亡確認が続報となる。"
+   },
+   "sources": [
+    "Sankei Shimbun",
+    "TVBS",
+    "TBS / ANN / Jiji"
+   ]
+  },
+  {
+   "id": "japan-takaichi-koike-tax-meeting-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Takaichi and Tokyo governor Koike agree to expand redistribution of Tokyo corporate tax to regions",
+    "ja": "高市首相と小池都知事、都法人事業税の地方再配分拡大で合意"
+   },
+   "summary": {
+    "en": "Prime Minister Sanae Takaichi and Tokyo Governor Yuriko Koike met at the Prime Minister's Office on Dec. 17 and agreed to expand the scheme that redistributes part of Tokyo's corporate enterprise tax to other prefectures, to be written into the ruling parties' FY2027 tax reform outline due around Dec. 18. Koike, who had fiercely opposed the plan, said Tokyo's requests - reviewing the local allocation tax and making redistributed funds' use transparent - had largely been met. The final redistribution share and amount were not disclosed; pre-meeting adjustment reports put the share rising from about 30% to about 50%, worth roughly 500 billion yen a year extra from Tokyo, but that figure is not confirmed as final.",
+    "ja": "高市早苗首相と小池百合子都知事は17日、首相官邸で会談し、都の法人事業税を地方に再配分する仕組みを拡大することで合意した。与党が18日にも決める2027年度税制改正大綱に盛り込む。小池知事は地方交付税見直しの検討や再配分税収の「見える化」など都の要望が反映されたとして受け入れを表明した。最終的な割合・金額は未公表で、会談前の調整案とされた「約3割から約5割、年約5千億円追加」は確定値ではない。"
+   },
+   "sources": [
+    "Asahi Shimbun",
+    "Jiji Press"
+   ]
+  },
+  {
+   "id": "argentina-malvinas-law-debate-dec16",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Argentina lower house approves 'Malvinas law' 138-110, hardening sanctions for unauthorised South Atlantic resource exploitation",
+    "ja": "アルゼンチン下院、「マルビナス法」を138対110で可決　南大西洋の無許可資源開発への制裁強化"
+   },
+   "summary": {
+    "en": "Deputies gave the National Sovereignty Defence bill, known as the Malvinas law, half-sanction by 138 votes to 110 with no abstentions after midnight local time, then approved its nine titles, the strategic-council title passing with exactly the 129 votes required. The text sets fines equivalent to 150,000 to 3 million barrels of oil plus criminal penalties for unauthorised exploitation of natural resources in the South Atlantic, and creates a Strategic Affairs Council under the president. It now goes to the Senate, with no session date set and treatment likely next year.",
+    "ja": "アルゼンチン下院は国家主権防衛法案、いわゆる「マルビナス法」を138対110、棄権なしで可決し、9編すべてを承認した。戦略評議会の編は必要な129票ちょうどで通過した。南大西洋で無許可の天然資源開発には石油15万〜300万バレル相当の罰金と刑事罰を科し、大統領直轄の戦略問題評議会を新設する。法案は上院へ送られるが審議日程は未定で、来年になる見通し。"
+   },
+   "sources": [
+    "Infobae",
+    "La Nacion",
+    "El Cronista",
+    "TN"
+   ]
+  },
+  {
+   "id": "japan-nikkei-open-58525-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nikkei ends morning up 1,492 points at 59,525; Kospi holds above 5,100 after 3% open",
+    "ja": "日経平均前引け1492円高の5万9525円、韓国KOSPIは5100台維持"
+   },
+   "summary": {
+    "en": "The Nikkei 225 closed the Dec. 17 morning session up 1,491.97 points (2.57%) at 59,525.08, briefly gaining over 1,500 points, as AI and semiconductor shares were bought back after US chip stocks rose; TOPIX rose 56.73 points to 3,805.07. In Seoul, the Kospi opened up 3.03% at 5,192.30 and was still up 2.21% at 5,151.11 at 11:23 a.m. KST, with institutions net buyers and foreigners still selling.",
+    "ja": "17日前場の日経平均は前日比1491円97銭（2.57％）高の5万9525円08銭で終了し、一時1500円超高となった。米半導体株高を受けAI・半導体株に買い戻しが入った。TOPIXは56.73ポイント高の3805.07。ソウルのKOSPIは3.03％高の5192.30で寄り付き、午前11時23分時点で2.21％高の5151.11と5100台を維持した。"
+   },
+   "sources": [
+    "Kyodo",
+    "Jiji",
+    "Reuters Japan",
+    "Money Today",
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "us-sentinel-icbm-185bn-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US Air Force resets Sentinel nuclear missile baseline at $155-185bn, more than double 2020 estimate",
+    "ja": "米空軍、核ミサイル「センチネル」の総費用を1550億〜1850億ドルに再設定　2020年見積もりの2倍超"
+   },
+   "summary": {
+    "en": "The Air Force on Dec. 16 approved the restructured LGM-35A Sentinel programme's re-entry into engineering and manufacturing development, setting total acquisition cost at $155 billion to $185 billion in 2020 dollars, versus $77.7 billion projected in 2020. The $185 billion resourcing baseline implies about $281 million per missile across 659 missiles and 450 silos, with first pad launch in summer 2027 and operational capability in the early-to-mid 2030s. Reuters noted the $185 billion figure would be about $240 billion in current-year dollars.",
+    "ja": "米空軍は12月16日、再編したLGM-35A「センチネル」計画の開発段階への復帰を承認し、総取得費用を2020年ドルで1550億〜1850億ドルと設定した。2020年の見積もり777億ドルの2倍超である。1850億ドル基準ではミサイル659基・サイロ450基で1基当たり約2億8100万ドルとなり、初発射試験は2027年夏、運用開始は2030年代前半〜半ばの見通し。ロイターは現在ドルでは約2400億ドルに相当すると伝えた。"
+   },
+   "sources": [
+    "US Air Force / STRATCOM",
+    "Reuters",
+    "WSJ"
+   ]
+  },
+  {
+   "id": "sudan-gedaref-drones-toll-disputed-dec16",
+   "region": "Africa",
+   "place": "Gedaref, Sudan",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Drones hit Sudan's Gedaref near Ethiopia border; governor says no losses, residents report one killed",
+    "ja": "スーダン東部ゲダレフに無人機攻撃、知事は「損失なし」・住民は1人死亡と報告"
+   },
+   "summary": {
+    "en": "Drones attributed by Gedaref Governor Mohamed Ahmed Hassan to the RSF targeted the army's 2nd Infantry Division headquarters in Gedaref on Dec. 16, a day after G7/EU warnings over a military build-up on the Ethiopia-Sudan border. The governor said air defences repelled the attack with no human or material losses, but Radio Dabanga, citing residents, reported a military intelligence officer killed by shrapnel at the division gate and others injured; Al Jazeera reported four drones downed and a child hurt in the market, while Sudanese military sources told Sudan Tribune six drones were brought down, two inside the headquarters. Drone counts and casualties remain disputed; the RSF had not commented.",
+    "ja": "エチオピア国境に近いスーダン東部ゲダレフで12月16日、陸軍第2歩兵師団司令部を狙った無人機攻撃があり、州知事は即応支援部隊（RSF）の攻撃を防空部隊が撃退し人的・物的損失はないと発表した。一方、住民の話としてラジオ・ダバンガは師団門前で軍情報将校1人が破片で死亡し負傷者も出たと伝え、アルジャジーラは無人機4機撃墜と市場で子ども1人負傷、スーダン・トリビューンは軍筋の話として6機撃墜（うち2機が司令部内）と報じた。機数と被害は食い違っており、RSFのコメントはない。"
+   },
+   "sources": [
+    "Al Jazeera Arabic",
+    "Radio Dabanga",
+    "Sudan Tribune",
+    "Asharq al-Awsat"
+   ]
+  },
+  {
+   "id": "oil-brent-rebound-tanker-attacks-dec16",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brent extends gains to $87.99, up 2.1%, as Hormuz and Basra tanker attacks revive supply fears (single wire)",
+    "ja": "ブレント原油2.1%高の87.99ドル、ホルムズ・バスラのタンカー攻撃で供給懸念（単一ワイヤー）"
+   },
+   "summary": {
+    "en": "Brent futures climbed $1.81 (2.1%) to $87.99 a barrel by 03:39 GMT on Dec. 17 (12:39 JST), extending Wednesday's roughly 3% gain, while WTI rose $1.56 (2.0%) to $79.90, Reuters reported. Iran's Revolutionary Guards Navy said four tankers were on fire in the Strait of Hormuz, a claim Reuters could not independently verify; separately, drone attacks hit two tankers loading near Basra, setting one ablaze and forcing both crews to evacuate, and a third tanker carrying Iraqi crude was attacked more than 100 nautical miles from Basra.",
+    "ja": "12月17日03:39 GMT（日本時間12:39）時点でブレント原油先物は1.81ドル（2.1%）高の87.99ドルまで上昇し、WTIも2.0%高の79.90ドルとなったとロイターが報じた。イラン革命防衛隊海軍はホルムズ海峡でタンカー4隻が炎上したと主張したがロイターは未確認とし、バスラ近郊でもタンカー2隻が無人機攻撃を受け1隻が炎上、乗組員が避難したほか、イラク原油を積んだ3隻目もバスラから100海里超の地点で攻撃された。"
+   },
+   "sources": [
+    "Reuters via Channel NewsAsia"
+   ]
+  },
+  {
+   "id": "eu-russian-combatant-visa-ban-dec16",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU leaders call for swift visa ban on Russian combatants and sharp cut in non-essential Russian travel",
+    "ja": "EU首脳、ロシア戦闘員へのビザ禁止の早期実施と不要不急の渡航大幅削減を要請"
+   },
+   "summary": {
+    "en": "European Council conclusions adopted Dec. 16 call for swift implementation of a visa ban on current and former Russian combatants and timely, consistent application of the Commission's updated visa guidelines to substantially reduce non-essential travel by Russian citizens, respecting national competences, with a Commission proposal to amend the visa code expected soon. The conclusions fall short of Denmark's push to end all non-essential Russian travel, which France, Italy and Spain opposed; about 679,000 short-stay Schengen visa applications were submitted in Russia in 2025, according to reporting on the Dec. 14 foreign-ministers' meeting.",
+    "ja": "12月16日に採択された欧州理事会結論は、現・元ロシア戦闘員へのビザ禁止の早期実施と、欧州委員会の更新指針を一貫して適用してロシア国民の不要不急の渡航を大幅に減らすことを求め、ビザコード改正案も近く提示されるとした。不要不急渡航の全面停止を求めたデンマーク案には届かず、フランス・イタリア・スペインが反対した。2025年にロシアで提出された短期シェンゲンビザ申請は約67万9000件と報じられている。"
+   },
+   "sources": [
+    "European Council conclusions via Adnkronos / Jiji",
+    "AFP via SCMP",
+    "Agence Europe"
+   ]
+  },
+  {
+   "id": "north-korea-crypto-theft-741bn-dec15",
+   "region": "Asia",
+   "place": "North Korea",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "North Korean hackers stole record $7.41bn in crypto in 2026, 83% of global total: TRM Labs",
+    "ja": "北朝鮮ハッカーの2026年暗号資産窃取、過去最高74.1億ドルで世界全体の83％＝TRM",
+    "ko": "북한 해커 2026년 가상자산 탈취 사상 최대 74억1천만 달러, 전 세계 83%=TRM"
+   },
+   "summary": {
+    "en": "North Korean hacking operations stole a record $7.41 billion in cryptocurrency in 2026 through Dec. 7, accounting for 83% of the worldwide value stolen through crypto hacking, up from $1.82 billion and 63% in 2025, according to blockchain firm TRM Labs (reported Dec. 15-16). The surge was driven by the $6.36 billion theft from exchange Binance in October, which TRM attributes to the North Korean unit TraderTraitor. Excluding Binance, North Korea-linked theft was about $1.05 billion; TRM puts cumulative North Korea-attributed theft since 2017 at about $12.8 billion. These are one firm's estimates and attribution.",
+    "ja": "ブロックチェーン分析会社TRM Labsによると、北朝鮮系ハッカー集団は2026年12月7日までに過去最高の74億1000万ドル相当の暗号資産を窃取し、世界全体の暗号資産ハッキング被害額の83％を占めた（12月15〜16日報）。2025年は18億2000万ドルで63％だった。主因は10月の取引所バイナンスからの63億6000万ドルの窃取で、TRMは北朝鮮の部隊TraderTraitorの犯行とみている。推計と帰属は同社の分析に基づく。"
+   },
+   "sources": [
+    "Yonhap",
+    "Korea Times / Korea JoongAng Daily",
+    "TechCrunch",
+    "TRM Labs"
+   ]
+  },
+  {
+   "id": "colombia-padilla-massacre",
+   "region": "Americas",
+   "place": "Colombia",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Padilla massacre toll confirmed at 15 as forensic institute reports gunshot and machete wounds",
+    "ja": "コロンビア・パディージャ虐殺、死者15人で確定　銃創と鉈傷を確認"
+   },
+   "summary": {
+    "en": "Colombia's National Institute of Legal Medicine raised the Dec. 13 Yarumales, Padilla massacre toll to 15, resolving earlier counts of 13 and 14, and said bodies showed gunshot and machete-type wounds. Padilla officials told EFE on Dec. 16 the police station had been attacked three times, including Nov. 25 when two patrol officers were killed, and asked the government for a dialogue table. The defence minister's preliminary hypothesis is retaliation by the Dagoberto Ramos front against another FARC-dissident structure; responsibility is not officially established, and a 100 million peso reward remains offered.",
+    "ja": "コロンビア国立法医学研究所は、12月13日にカウカ県パディージャのヤルマレスで起きた虐殺の死者を15人と確定し、遺体に銃創と鉈などによる傷があったと発表した。初期集計は13人、県知事発表は14人だった。パディージャ当局は16日、警察署が3回襲撃され11月25日には巡査2人が殺されたとして、政府に対話の場を求めた。国防相の予備的見立てはダゴベルト・ラモス戦線による別のFARC離反組織への報復だが、責任は公式には確定しておらず、1億ペソの懸賞金が出ている。"
+   },
+   "sources": [
+    "EFE via Swissinfo / El Comercio",
+    "Occidente.co"
+   ]
+  },
+  {
+   "id": "venezuela-foro-penal-225-released-dec16",
+   "region": "South America",
+   "place": "Venezuela",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Venezuela prisoner releases rise to 229 verified by Foro Penal; second NGO counts 270, 163 still detained",
+    "ja": "ベネズエラ政治囚釈放、フォロ・ペナル確認で229人に　別NGOは270人・残り163人と集計"
+   },
+   "summary": {
+    "en": "Foro Penal updated its verified list to 229 political-prisoner releases from Dec. 14-16 by about 17:20 local time Dec. 16, up from 225 that morning, after interim President Delcy Rodriguez announced a pardon for more than 1,000 people, over 300 of them in prison. A second NGO, Justicia, Encuentro y Perdon, said at 20:00 it had confirmed 270 releases with 163 people still detained, so counts conflict and neither is an official total. Releases were still continuing Wednesday night, including military detainees.",
+    "ja": "ベネズエラのNGOフォロ・ペナルは12月16日17時20分ごろまでに、14〜16日の政治囚釈放確認数を朝の225人から229人に更新した。デルシー・ロドリゲス暫定大統領は1000人超への恩赦を発表し、うち300人超が収監中としていた。別のNGO「正義・出会い・許し」は20時時点で270人の釈放と163人の残留を確認したとし、集計が食い違うため公式総数ではない。16日夜も軍関係者を含む釈放が続いていた。"
+   },
+   "sources": [
+    "El Universo",
+    "El Cooperante",
+    "TalCual"
+   ]
+  },
+  {
+   "id": "brazil-stf-dallagnol-diplomacao-fux-dino-dec16",
+   "region": "South America",
+   "place": "Brasilia-Curitiba, Brazil",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Parana electoral court says it will certify Dallagnol on Dec. 17 after Fux order, as eligibility ruling slips toward 2027",
+    "ja": "パラナ州選挙裁判所、フックス判事命令を受け17日にダラニョル氏を認定へ　資格判断は2027年へずれ込み"
+   },
+   "summary": {
+    "en": "TRE-PR said Dec. 16 it had been notified of Justice Luiz Fux's order suspending Justice Flavio Dino's block and will certify senator-elect Deltan Dallagnol at 15:00 on Dec. 17 in Curitiba, on equal terms with other winners. Dallagnol won 2,904,594 votes, 25.14% in Parana, after TRE-PR authorised his candidacy 4-3, but the TSE has not finally ruled on eligibility and is not expected to take the case at its last 2026 session on Dec. 17. Justice Andre Mendonca requested more time, halting the Second Panel's review; if the TSE later cancels the registration, a new Senate election would be required.",
+    "ja": "パラナ州地域選挙裁判所は12月16日、ジーノ判事の停止命令をフックス判事が覆した決定の通知を受け、17日15時にクリチバでダラニョル上院議員当選者を他の当選者と同条件で認定すると発表した。同氏はパラナ州で290万4594票、25.14%を得て、州裁判所は4対3で立候補を認めたが、最高選挙裁判所の資格最終判断は未了で、17日の年内最終審議にも入らない見通し。メンドンサ判事が検討時間を求めて最高裁第2小法廷の審査は止まっており、後に登録が取り消されれば上院再選挙が必要になる。"
+   },
+   "sources": [
+    "UOL",
+    "Agencia Brasil"
+   ]
+  },
+  {
+   "id": "drcongo-ruzizi-clashes-uvira-dec16",
+   "region": "Africa",
+   "place": "Ruzizi plain, South Kivu, DR Congo",
+   "field": "War",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "About 20 bodies buried at Luberizi as cholera alert reports seven deaths amid Ruzizi fighting",
+    "ja": "ルジジ平原の戦闘下、ルベリジで約20遺体埋葬・コレラ警報で7人死亡報告"
+   },
+   "summary": {
+    "en": "Local reporting from Dec. 16 fighting between Congolese forces/Wazalendo and FRN fighters in the Luberizi groupement says about twenty bodies were buried at Luberizi after the violence. A cholera alert at Kibirizi and Rwenena reports seven deaths and twenty people contaminated among displaced families with limited water and sanitation, but Radio Ndenga News states the figures still await confirmation by health authorities; no official casualty toll was published. Each side reportedly kept its positions by evening (FARDC at Mutarule, FRN at Luberizi). A Western contact group has demanded the FRN halt its advance on Uvira.",
+    "ja": "12月16日にコンゴ軍・ワザレンドとFRNが衝突したルベリジ地区で、暴力の後に約20遺体が埋葬されたと地元報道が伝えた。キビリジとルウェネナではコレラ警報が出て7人死亡・20人感染とされるが、保健当局の確認待ちで、公式の死傷者数は公表されていない。夕方時点で両軍とも陣地を維持したとの報道もある。西側コンタクトグループはFRNにウビラへの進軍停止を求めている。"
+   },
+   "sources": [
+    "Express Medias",
+    "Radio Ndenga News",
+    "Actualite.cd"
+   ]
+  },
+  {
+   "id": "spain-madrid-seville-rail-reopen-dec17",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Madrid-Seville high-speed line reopens today at 60% service; first AVE scheduled 06:05 from Santa Justa",
+    "ja": "マドリード〜セビリア高速線が本日再開、通常の60%運行・初便は6時05分発予定"
+   },
+   "summary": {
+    "en": "Commercial service resumes Thursday Dec. 17, 50 days after the Oct. 28 Urda collision killed 69, starting at about 60% of normal trains and rising to 100% in roughly two months, with a temporary 160 km/h limit on the repaired section. The first scheduled departure is a Renfe AVE from Seville Santa Justa at 06:05 CET (14:05 JST, not yet departed at this edition), arriving Madrid 08:53 after 2h48m. Renfe plans 117 weekly circulations to Seville and 113 to Malaga, Iryo ten daily and Ouigo eight daily.",
+    "ja": "69人が死亡した10月28日のウルダ衝突から50日ぶりに、マドリード〜セビリア高速線の営業運転が12月17日に再開する。当初は通常の約60%で、約2か月で100%に戻す計画で、復旧区間には160km/hの臨時速度制限が残る。初便はセビリア・サンタフスタ発06:05（日本時間14:05、本号時点では未発車）のRenfe AVEでマドリード着08:53、所要2時間48分。Renfeはセビリア週117本・マラガ週113本、Iryoは1日10本、Ouigoは1日8本を予定する。"
+   },
+   "sources": [
+    "Cadena SER",
+    "El Pais",
+    "Reuters Spanish"
+   ]
+  },
   {
    "id": "china-korean-chip-engineer-eight-years-dec17",
    "region": "Asia",
@@ -4811,25 +5181,6 @@
    "sources": [
     "The Statesman",
     "Reuters via CamboNewsKH"
-   ]
-  },
-  {
-   "id": "tokyo-gondola-fall-koiwa-dec17",
-   "region": "Asia",
-   "place": "Tokyo, Japan",
-   "field": "Disaster",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Gondola falls onto Tokyo building roof; 3 trapped, 2 reported unconscious (single source)",
-    "ja": "東京・小岩でゴンドラ落下、3人挟まれ2人意識不明か（単一ソース）"
-   },
-   "summary": {
-    "en": "Emergency services received a report before 11:00 JST on Dec. 17 that a gondola had fallen onto the fifth-floor roof of a building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, trapping three people, two reportedly unconscious. Rescue work was continuing; casualty figures are provisional and from one source so far.",
-    "ja": "17日午前11時前、江戸川区南小岩（JR小岩駅の南約200m）でゴンドラが建物5階屋根部分に落下し3人が挟まれたと通報があり、2人が意識不明との情報で救助が続いている。数字は暫定で、現時点で単一ソース。"
-   },
-   "sources": [
-    "TBS News Dig"
    ]
   },
   {
@@ -5019,28 +5370,6 @@
     "Nation Press",
     "Prokerala",
     "Herald Business"
-   ]
-  },
-  {
-   "id": "drcongo-ruzizi-clashes-uvira-dec16",
-   "region": "Africa",
-   "place": "Ruzizi plain, South Kivu, DR Congo",
-   "field": "War",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Fighting returns to Ruzizi plain as Western contact group demands FRN halt advance on Uvira",
-    "ja": "ルジジ平原で戦闘再燃、西側連絡グループがFRNにウビラ進攻停止を要求"
-   },
-   "summary": {
-    "en": "Local reporting said Congolese forces and Wazalendo clashed with FRN fighters from about 05:00 on Dec. 16 at Mutarule and other points on National Road 5 linking Bukavu to Uvira, and repelled an FRN offensive on the Nyakabere-Luvungi axis by midday. A France-chaired international contact group demanded the FRN immediately stop its offensive toward Uvira, said it had taken Luvungi about 65 km north of Uvira while Sange remained government-held, demanded unconditional withdrawal of Rwandan forces, and cited more than 1,725 displaced people, mostly children, fleeing to Burundi since late November. Local casualty figures remain unverified.",
-    "ja": "地元報道によると12月16日午前5時ごろ、ブカブとウビラを結ぶ国道5号沿いのムタルレなどでコンゴ軍・ワザレンドとFRNが衝突し、正午までにニャカベレ―ルブンギ軸のFRN攻勢を退けた。フランス主導の国際連絡グループはFRNにウビラへの攻勢即時停止を要求し、ウビラの北約65kmのルブンギを制圧した一方サングェは政府側が保持していると指摘、ルワンダ軍の無条件撤退を求め、11月下旬以降ブルンジへ逃れた避難民が子ども中心に1,725人超と伝えた。地元の死傷者数は未確認。"
-   },
-   "sources": [
-    "Express Medias",
-    "Enquete.cd",
-    "Zone Armee (Defense Post)",
-    "Inside Africa"
    ]
   },
   {
@@ -5256,28 +5585,6 @@
    ]
   },
   {
-   "id": "argentina-malvinas-law-debate-dec16",
-   "region": "South America",
-   "place": "Buenos Aires, Argentina",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Argentina lower house debates 'Malvinas law' into the night after suspending 2027 primaries",
-    "ja": "アルゼンチン下院、「マルビナス法」審議を深夜まで継続　最終採決は未確認"
-   },
-   "summary": {
-    "en": "After approving the suspension of the 2027 primaries 139-113, Argentina's lower house moved on Dec. 16 to debate the National Sovereignty Defence bill, known as the Malvinas law, tightening penalties for unauthorised resource activity around the Malvinas/Falkland Islands and creating foreign-interference offences; one title needs 129 votes and sanctions can reach 20 years in prison. No final vote had been found by the evening check, with the marathon session expected to run into early Dec. 17 before any Senate stage.",
-    "ja": "アルゼンチン下院は2027年予備選の停止を139対113で可決した後、12月16日に「マルビナス法」と呼ばれる国家主権防衛法案の審議に入った。マルビナス（フォークランド）諸島周辺の無許可資源開発への罰則を強化し、外国干渉罪を新設する内容で、一部条項には129票が必要、制裁は最長20年の禁錮に及ぶ。夜の確認時点では最終採決は確認できず、審議は17日未明まで続く見通しで、可決すれば上院へ送られる。"
-   },
-   "sources": [
-    "Infobae",
-    "TN",
-    "La Nacion",
-    "El Cronista"
-   ]
-  },
-  {
    "id": "australia-unemployment-48-nov-dec17",
    "region": "Oceania",
    "place": "Australia",
@@ -5424,28 +5731,6 @@
     "Reuters",
     "Korea Herald (Yonhap)",
     "Straits Times"
-   ]
-  },
-  {
-   "id": "japan-nikkei-open-58525-dec17",
-   "region": "Asia",
-   "place": "Tokyo, Japan",
-   "field": "Markets",
-   "date": "2026-12-17",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Nikkei extends gain to 1.6% by mid-morning as Asian tech rally broadens; Kospi trims early 3% surge",
-    "ja": "日経平均、午前中に1.6%高へ拡大しアジアのハイテク株高が広がる　コスピは序盤の3%高から縮小"
-   },
-   "summary": {
-    "en": "Reuters reported Japan's Nikkei 225 up 1.6% by mid-morning Dec. 17, extending its 0.85% opening gain to 58,525.82, with MSCI Asia-Pacific ex-Japan up 1.2% and Taiwan shares up 3.2%. South Korea's Kospi, after opening up 3.03% at 5,192.30, trimmed to about 1.55% at 5,117.86 by 09:15 KST, Yonhap reported; figures are intraday and move.",
-    "ja": "Reutersによると日経平均は12月17日午前中に1.6%高へ上げ幅を拡大し、寄り付きの0.85%高（58,525.82円）を上回った。MSCIアジア太平洋（日本除く）は1.2%高、台湾株は3.2%高。韓国コスピは3.03%高の5,192.30で始まった後、午前9時15分時点で1.55%高の5,117.86まで縮小したと聯合ニュースが報じた。いずれも場中の数値。"
-   },
-   "sources": [
-    "Reuters Japan",
-    "Nikkei",
-    "Kyodo via 47NEWS",
-    "Yonhap"
    ]
   },
   {
@@ -6017,26 +6302,6 @@
    ]
   },
   {
-   "id": "brazil-stf-dallagnol-diplomacao-fux-dino-dec16",
-   "region": "South America",
-   "place": "Brasilia-Curitiba, Brazil",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Brazil Supreme Court justices clash over Dallagnol Senate certification, Fux restores Dec. 17 ceremony after Dino suspension",
-    "ja": "ブラジル最高裁、ダリャニョル上院議員当選認定で判事同士が対立　フックス判事が17日の認定式を復活"
-   },
-   "summary": {
-    "en": "Justice Luiz Fux suspended Justice Flavio Dino's order barring certification of senator-elect Deltan Dallagnol (Novo-PR), restoring the Dec. 17, 15:00 ceremony in Curitiba while his candidacy registration remains authorised. Fux sent his ruling to the Second Panel, where Andre Mendonca requested more time, leaving Fux's order in force; eligibility itself still awaits the electoral court's plenary, with no date set. Dallagnol won 25.14% (2,904,594 votes) in Parana.",
-    "ja": "フックス最高裁判事は、ジノ判事によるダリャニョル上院議員当選者（パラナ州）の認定停止命令を差し止め、12月17日15時にクリチバで開かれる認定式を復活させた。判断は第2小法廷に回されたがメンドンサ判事が検討時間を求め、当面は有効のまま。被選挙資格自体は選挙裁判所本会議の判断待ちで日程未定。ダリャニョルの得票率は25.14%（2,904,594票）。"
-   },
-   "sources": [
-    "UOL",
-    "Agencia Brasil"
-   ]
-  },
-  {
    "id": "brazil-lula-disapproval-505-atlas-dec16",
    "region": "South America",
    "place": "Brazil",
@@ -6318,26 +6583,6 @@
    "sources": [
     "Reuters",
     "Associated Press"
-   ]
-  },
-  {
-   "id": "venezuela-foro-penal-225-released-dec16",
-   "region": "South America",
-   "place": "Venezuela",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Foro Penal verifies 225 political-prisoner releases in Venezuela, says about 94 remain",
-    "ja": "ベネズエラ、政治犯225人の釈放を確認　残り約94人とNGO"
-   },
-   "summary": {
-    "en": "NGO Foro Penal said Dec. 16 it had verified 225 releases since acting president Delcy Rodriguez announced a Dec. 14 pardon for more than 1,000 people, over 300 of them in custody. It estimated about 94 political prisoners remained, plus cases still under evaluation; no official name list was published.",
-    "ja": "NGO「Foro Penal」は16日、デルシー・ロドリゲス大統領代行が14日に発表した1,000人超（うち拘束中300人超）への恩赦以降、225人の釈放を確認したと発表した。残る政治犯は約94人＋評価中の事案と推計。政府の公式名簿は公表されていない。"
-   },
-   "sources": [
-    "EFE via El Comercio",
-    "El Diario"
    ]
   },
   {
@@ -6769,26 +7014,6 @@
    "sources": [
     "Cricket Australia",
     "BBC Sport"
-   ]
-  },
-  {
-   "id": "japan-takaichi-koike-tax-meeting-dec17",
-   "region": "Asia",
-   "place": "Tokyo, Japan",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Takaichi to meet Tokyo governor Koike as early as Dec. 17 over local tax redistribution plan",
-    "ja": "高市首相、17日にも小池都知事と会談へ　地方税収の偏在是正で最終判断"
-   },
-   "summary": {
-    "en": "Prime Minister Sanae Takaichi is arranging to meet Tokyo governor Yuriko Koike as early as Dec. 17 over a plan to raise the share of corporate enterprise tax collected for redistribution from about 30% to the 50% range in the FY2027 tax reform, Jiji and Sankei reported Dec. 16. Tokyo opposes the change, which would collect an additional 500-600 billion yen from the capital.",
-    "ja": "高市首相は、法人事業税収から地方再配分のために徴収する割合を約3割から5割台へ引き上げる2027年度税制改正案をめぐり、17日にも小池都知事と会談する方向で調整していると時事通信と産経新聞が16日に報じた。東京都は追加で5000億〜6000億円を徴収されることに反発している。"
-   },
-   "sources": [
-    "Jiji Press",
-    "Sankei Shimbun"
    ]
   },
   {
@@ -7710,25 +7935,6 @@
     "Channel News Asia",
     "Economic Times",
     "YourStory"
-   ]
-  },
-  {
-   "id": "oil-brent-rebound-tanker-attacks-dec16",
-   "region": "Global",
-   "place": "London, United Kingdom",
-   "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Brent rises to $86.68 as tanker attacks near Hormuz and Basra revive supply fears",
-    "ja": "タンカー攻撃で原油上昇、ブレント86.68ドル　ホルムズ・バスラ情勢を警戒"
-   },
-   "summary": {
-    "en": "Brent futures rose 50 cents (0.6%) to $86.68 a barrel by 01:03 GMT on Dec. 17 and WTI rose 57 cents to $78.91. Iran's Revolutionary Guards Navy said four tankers were on fire in the Strait of Hormuz on Dec. 16, a claim Reuters could not independently verify; separately, drone attacks hit two tankers near Basra, setting one ablaze and forcing both crews to evacuate. US crude stocks fell 2.1 million barrels to 422.5 million in the week ended Dec. 11.",
-    "ja": "17日01:03 GMT時点でブレント先物は0.6％高の1バレル86.68ドル、WTIは78.91ドル。イラン革命防衛隊海軍は16日、ホルムズ海峡でタンカー4隻が炎上したと発表したが、ロイターは独自確認できていない。バスラ近郊でもタンカー2隻がドローン攻撃を受け1隻が炎上し、乗組員が避難した。"
-   },
-   "sources": [
-    "Reuters"
    ]
   },
   {
@@ -9804,27 +10010,6 @@
     "The Hindu",
     "Business Standard",
     "Outlook India"
-   ]
-  },
-  {
-   "id": "spain-madrid-seville-rail-reopen-dec17",
-   "region": "Europe",
-   "place": "Spain",
-   "field": "Transport",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "Spain to reopen Madrid-Seville high-speed line Dec. 17 at 60% service, 50 days after Urda crash killed 69",
-    "ja": "スペイン、マドリード―セビリア高速鉄道を17日に再開　死者69人のウルダ事故から50日、運行は当面60％"
-   },
-   "summary": {
-    "en": "Rail infrastructure manager Adif announced on Dec. 15 that commercial service on the Madrid-Seville high-speed line, also covering Madrid-Malaga, will resume on Thursday Dec. 17, 50 days after the Oct. 28 Urda (Toledo) collision between a Renfe AVE and a stopped Iryo train killed 69 people. Services will start at about 60% of normal and rise to 100% over roughly two months, after what Adif called an extraordinary inspection campaign and a full review of the LZB signalling system, with a new fallback procedure in force since Dec. 9.",
-    "ja": "鉄道インフラ管理者Adifは12月15日、マドリード―セビリア高速線（マドリード―マラガ間を含む）の営業運転を17日に再開すると発表した。10月28日にウルダ（トレド）でRenfeのAVEと停車中のIryo列車が衝突し69人が死亡してから50日後の再開となる。運行は通常の約60％で開始し、約2か月で100％へ引き上げる。Adifは大規模点検とLZB信号システムの全面見直しを終えたとし、12月9日から新たな代替手順も導入している。"
-   },
-   "sources": [
-    "El Pais",
-    "Reuters Spanish",
-    "EFE via Infobae"
    ]
   },
   {
@@ -14004,27 +14189,6 @@
     "kormany.hu",
     "orszaggyuleskarzat.hu",
     "CDS News"
-   ]
-  },
-  {
-   "id": "colombia-padilla-massacre",
-   "region": "Americas",
-   "place": "Colombia",
-   "field": "Society",
-   "date": "2026-12-14",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Padilla massacre in Colombia's Cauca: 14 dead, 7 wounded officially",
-    "ja": "コロンビア・カウカ県パディージャで虐殺　公式14人死亡、7人負傷"
-   },
-   "summary": {
-    "en": "Officials put the toll of the Padilla, Cauca massacre at 14 dead and 7 wounded, with victims mostly aged 18-23 and a reward of up to 100 million pesos offered. The government hypothesis is retaliation by FARC dissidents of the Dagoberto Ramos front. Indepaz counts it as the 119th massacre of 2026, with 462 deaths; hospital reports suggest the toll may rise.",
-    "ja": "コロンビア・カウカ県パディージャの虐殺について、当局は14人死亡、7人負傷とし、被害者は主に18〜23歳、最大1億ペソの懸賞金が提示された。政府はFARC離反派ダゴベルト・ラモス戦線の報復との見方を示す。インデパスは2026年119件目の虐殺で死者462人と数える。病院側の報告では死傷者が増える可能性もある。"
-   },
-   "sources": [
-    "El Pais America",
-    "El Heraldo",
-    "La FM"
    ]
   },
   {
