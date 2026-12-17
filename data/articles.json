@@ -5804,7 +5804,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 04:11 JST",
+ "edition": "2026-12-18 04:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -5831,6 +5831,50 @@
     "Reuters",
     "Al Jazeera",
     "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "us-census-negative-net-migration-dec17",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "More people left the US than moved in, first net migration loss in 72 years, Census Bureau says",
+    "ja": "米国、転出が転入を上回り72年ぶりの純移住マイナス　国勢調査局",
+    "es": "Más personas salieron de EE. UU. que las que entraron: primera migración neta negativa en 72 años, según el Censo"
+   },
+   "summary": {
+    "en": "Net international migration to the United States turned negative by 28,344 people between July 1, 2025 and July 1, 2026, the first such loss in 72 years, the Census Bureau said on Dec. 17. Total population grew by only 507,881, or 0.15%, to 342.3 million, down from 0.52% growth and a 1.3 million migration gain the previous year; net migration had been about 2.7 million in 2024. Seventeen states and the District of Columbia lost population, the most since 1945. Census researcher Eric Jensen linked the fall to restrictive immigration policies, more deportations and fewer arrivals.",
+    "ja": "米国への純国際移住は2025年7月1日から2026年7月1日までの1年間で2万8,344人のマイナスとなり、72年ぶりの流出超過になったと国勢調査局が12月17日に発表した。総人口の増加は50万7,881人（0.15%）にとどまり3億4,230万人。前年は0.52%増で移住は130万人のプラス、2024年は約270万人のプラスだった。17州とコロンビア特別区で人口が減り、1945年以来最多。同局のエリック・ジェンセン研究員は、厳格化した移民政策、強制送還の増加、入国者の減少を要因に挙げた。"
+   },
+   "sources": [
+    "U.S. Census Bureau",
+    "Reuters",
+    "AP"
+   ]
+  },
+  {
+   "id": "us-congress-parks-18bn-dec17",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Environment",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Congress approves $1.8 billion a year for national park and public land repairs",
+    "ja": "米議会、国立公園・公有地の修繕に年18億ドルを承認",
+    "es": "El Congreso de EE. UU. aprueba 1.800 millones de dólares al año para reparar parques nacionales y tierras públicas"
+   },
+   "summary": {
+    "en": "Congress passed the America the Beautiful Act on Dec. 17, reauthorizing the Legacy Restoration Fund at up to $1.8 billion a year for two years, $3.6 billion in total, for deferred maintenance at national parks, forests and other public lands. The House approved it 408-15 late on Dec. 16 after Senate passage by unanimous consent, and the Senate gave final approval on Dec. 17; the bill goes to President Donald Trump, who is expected to sign it. The maintenance shortfall has reached $24 billion at national parks alone, with about 1,500 projects undone.",
+    "ja": "米議会は12月17日、国立公園や国有林など公有地の先送り修繕に充てる「レガシー復元基金」を年最大18億ドル、2年間で計36億ドル再認可する「アメリカ・ザ・ビューティフル法」を可決した。下院は16日夜に408対15で可決し、上院は全会一致の同意手続きを経て17日に最終承認。法案はトランプ大統領に送られ、署名が見込まれる。国立公園だけでも修繕不足は240億ドルに達し、約1,500件の事業が未実施となっている。"
+   },
+   "sources": [
+    "AP",
+    "Outdoor Alliance",
+    "Trust for Public Land"
    ]
   },
   {
