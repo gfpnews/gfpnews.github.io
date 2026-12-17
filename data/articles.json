@@ -1,6 +1,115 @@
 {
  "briefs": [
   {
+   "id": "boe-ecb-rate-preview-dec17",
+   "region": "Europe",
+   "place": "London, UK / Frankfurt, Germany",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "BoE and ECB expected to raise rates 25bp today, to 4.25% and 2.75% deposit rate; decisions due 21:00 and 22:15 JST",
+    "ja": "英中銀とECB、本日ともに0.25ポイント利上げ見通し　決定は日本時間21時と22時15分"
+   },
+   "sources": [
+    "CNBC (LSEG pricing)",
+    "Reuters polls"
+   ]
+  },
+  {
+   "id": "bologna-coppa-italia-palermo-dec16",
+   "region": "Europe",
+   "place": "Bologna, Italy",
+   "field": "Sport",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Skorupski saves four penalties as Bologna beat Palermo 2-1 on spot-kicks after 1-1 draw to reach Coppa Italia quarter-finals",
+    "ja": "ボローニャ、GKスコルプスキがPK4本阻止　パレルモを下しコッパ・イタリア準々決勝へ"
+   },
+   "sources": [
+    "Gazzetta dello Sport / ANSA / Eurosport via italien.news",
+    "Vigevano24"
+   ]
+  },
+  {
+   "id": "germany-smartphone-licence-dec16",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany launches smartphone driving licence in free i-Kfz app, transport minister says",
+    "ja": "ドイツ、スマートフォン運転免許証を無料i-Kfzアプリで開始"
+   },
+   "sources": [
+    "Pocket German",
+    "Immobilien-Henke roundup"
+   ]
+  },
+  {
+   "id": "vietnam-public-investment-869-dec17",
+   "region": "Asia",
+   "place": "Vietnam",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam public-investment disbursement reaches 86.9% of prime minister's plan by Dec. 10, 841,959.5bn dong (single-source digest)",
+    "ja": "ベトナム公共投資執行、12月10日時点で計画の86.9％、8,419億5,950万ドン（単独の朝刊ダイジェスト）"
+   },
+   "sources": [
+    "Bao Dau Thau morning digest (single-source)"
+   ]
+  },
+  {
+   "id": "southafrica-wally-serote-dies-dec16",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Culture",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South African poet and anti-apartheid activist Mongane Wally Serote dies aged 82 (aggregator reports)",
+    "ja": "南アフリカの詩人で反アパルトヘイト活動家モンガネ・ウォリー・セローテ氏、82歳で死去（集約報道）"
+   },
+   "sources": [
+    "Mail & Guardian / SABC News via AfriquesPlus"
+   ]
+  },
+  {
+   "id": "us-ice-shooting-guilty-plea-dec16",
+   "region": "North America",
+   "place": "Austin, Texas, US",
+   "field": "Courts",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Venezuelan man shot by ICE agent pleads guilty to simple assault, sentenced to time served (single-source)",
+    "ja": "ICE職員に撃たれたベネズエラ人男性、単純暴行で有罪答弁、拘束期間を刑期とする判決（単独報道）"
+   },
+   "sources": [
+    "Reuters (single-source)"
+   ]
+  },
+  {
+   "id": "indonesia-bmkg-awas-rain-dec17",
+   "region": "Asia",
+   "place": "South Sumatra / Lampung / East Java, Indonesia",
+   "field": "Weather",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia's BMKG issues highest 'Awas' extreme-rain warning for South Sumatra, Lampung and East Java",
+    "ja": "インドネシア気象庁、南スマトラ・ランプン・東ジャワに最高レベルの豪雨警報「アワス」"
+   },
+   "sources": [
+    "ANTARA",
+    "Liputan6"
+   ]
+  },
+  {
    "id": "colombia-bucaramanga-santafe-final-live-dec16",
    "region": "South America",
    "place": "Bucaramanga, Colombia",
@@ -8,13 +117,14 @@
    "date": "2026-12-16",
    "tag": "ONGOING",
    "headline": {
-    "en": "Colombia Liga final second leg under way: Bucaramanga 0-0 Santa Fe early, hosts lead 2-0 on aggregate",
-    "ja": "コロンビア・リーガ決勝第2戦開始、ブカラマンガ対サンタフェは序盤0-0、合計はブカラマンガが2-0リード"
+    "en": "Colombia Liga final second leg: Bucaramanga down to 10 men, still 0-0 and 2-0 up on aggregate vs Santa Fe at 42 minutes",
+    "ja": "コロンビアリーグ決勝第2戦、ブカラマンガは退場者を出しながら42分時点で0-0、合計2-0でリード"
    },
    "sources": [
+    "Sportradar live",
     "Claro Sports",
-    "Infobae Colombia",
-    "Noticias RCN"
+    "Minuto60",
+    "Semana"
    ]
   },
   {
@@ -40,12 +150,13 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "New Zealand win toss and bat first in Adelaide Test as Smith captains injury-hit Australia",
-    "ja": "アデレード・テスト、NZがトスに勝ち先攻　豪はスミス主将"
+    "en": "New Zealand 22 without loss early in Adelaide Test; Swepson is Australia's first frontline home wrist-spinner in 19 years",
+    "ja": "アデレード・テスト、NZ序盤22点無失点　豪は19年ぶり本格リストスピナー起用"
    },
    "sources": [
     "Reuters",
-    "Channel NewsAsia (Reuters)"
+    "cricket.com.au",
+    "ESPNcricinfo"
    ]
   },
   {
@@ -87,12 +198,13 @@
    "date": "2026-12-16",
    "tag": "REPORTED",
    "headline": {
-    "en": "Kabila-led FRN rebels push to within a few km of Uvira, a year after M23 seized the city; capture unconfirmed",
-    "ja": "カビラ率いるFRN反政府勢力、ウビラ数キロ圏に迫る　制圧は未確認"
+    "en": "Western contact group demands FRN halt Uvira offensive; rebels reported in Luvungi 65km north, over 1,725 displaced to Burundi, Uvira capture unconfirmed",
+    "ja": "西側連絡グループ、FRNにウビラ攻勢停止を要求　ルブンギ制圧報道、ブルンジへ避難1,725人超、ウビラ制圧は未確認"
    },
    "sources": [
+    "Zone Armee citing Defense Post",
     "Inside Africa",
-    "Africanews"
+    "Enquete.cd"
    ]
   },
   {
@@ -4151,20 +4263,6 @@
    ]
   },
   {
-   "id": "jakarta-flood",
-   "region": "Asia",
-   "place": "Indonesia",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL / ONGOING",
-   "headline": {
-    "en": "Ciliwung River flooding submerges 35 Jakarta neighbourhoods, water up to 1.4 metres",
-    "ja": "ジャカルタ、チリウン川氾濫で35地区が浸水　水深最大1.4メートル"
-   },
-   "sources": [
-    "BPBD DKI Jakarta via NTV News"
-   ]
-  },
-  {
    "date": "2026-12-14",
    "headline": {
     "en": "Khartoum drone attack kills one woman; Sudan claims launch from Ethiopia, Ethiopia denies support",
@@ -4347,9 +4445,222 @@
    ]
   }
  ],
- "edition": "2026-12-17 09:41 JST",
+ "edition": "2026-12-17 10:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "jt-altria-imperial-2854bn-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan / London, UK",
+   "field": "Business",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Japan Tobacco and Altria raise Imperial Brands takeover proposal to 28.54bn pounds after two rejections",
+    "ja": "JTと米アルトリア、英インペリアル買収提案を285億ポンドに引き上げ　2度拒否受け"
+   },
+   "summary": {
+    "en": "Japan Tobacco and Altria raised their non-binding cash proposal for Imperial Brands to 38 pounds per share, valuing the British tobacco group at about 28.54 billion pounds ($36.42 billion), Reuters reported, and JT confirmed the proposal on the morning of Dec. 17. Earlier proposals of 36.40 pounds on Dec. 12 and 37.40 pounds on Dec. 15 were rejected without engagement. JT would take Imperial's US operations and Altria the non-US business; under UK takeover rules the pair must make a firm offer or walk away by Dec. 24.",
+    "ja": "日本たばこ産業（JT）と米アルトリアは、英インペリアル・ブランズへの拘束力のない現金買収提案を1株38ポンドに引き上げ、評価額は約285億4,000万ポンド（364億2,000万ドル）となったとReutersが報じ、JTも12月17日朝に提案を認めた。12日の36.40ポンド、15日の37.40ポンドの提案は協議なしに拒否されていた。JTが米事業、アルトリアが米国外事業を引き取る構想で、英買収規則により12月24日までに正式提案するか撤退しなければならない。"
+   },
+   "sources": [
+    "Reuters",
+    "Nikkei",
+    "Jiji",
+    "Sankei (Kyodo)",
+    "WSJ"
+   ]
+  },
+  {
+   "id": "canada-carney-ethics-fine-100-dec16",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada ethics commissioner fines PM Carney C$100 for failing to disclose friendship with Telesat CEO",
+    "ja": "カナダ首相カーニー氏、衛星企業CEOとの交友未申告で100カナダドルの罰金"
+   },
+   "summary": {
+    "en": "Canada's ethics commissioner Konrad von Finckenstein fined Prime Minister Mark Carney C$100 ($69) for a violation by omission of the Conflict of Interest Act, after Carney failed to disclose his friendship with Telesat chief executive Daniel Goldberg in his confidential report. Telesat received a C$2.3 billion contract in August to provide satellite services to the Canadian military. Carney disclosed the relationship on Nov. 4, requested a conflict screen and recusal arrangement, and has paid the penalty; the maximum is C$500.",
+    "ja": "カナダの倫理委員コンラッド・フォン・フィンケンシュタイン氏は12月16日、マーク・カーニー首相が衛星企業テレサットのダニエル・ゴールドバーグCEOとの交友を機密報告書に申告しなかったとして、利益相反法の不作為違反で100カナダドル（69米ドル）の罰金を科した。テレサットは8月にカナダ軍向け衛星通信で23億カナダドルの契約を得ていた。カーニー氏は11月4日に関係を申告して関与回避策を求め、罰金を支払った。法定上限は500カナダドル。"
+   },
+   "sources": [
+    "Reuters",
+    "CBC News",
+    "SpaceQ"
+   ]
+  },
+  {
+   "id": "jakarta-flood-79-neighbourhoods-dec17",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Jakarta flooding spreads to 79 neighbourhoods, water up to 210cm, as rivers overflow",
+    "ja": "ジャカルタ洪水、79地区に拡大　水深最大210センチ、21人避難"
+   },
+   "summary": {
+    "en": "Flooding in Jakarta spread to 79 neighbourhood units and two road sections by 07:00 local time on Dec. 17, the capital's disaster agency BPBD said, with 48 units in South Jakarta and 31 in East Jakarta and water 10 to 210 centimetres deep. Seven families, 21 people, were evacuated in Pejaten Timur after the Ciliwung, Krukut and Pulo rivers overflowed following heavy rain since Dec. 16, up from 35 neighbourhoods submerged earlier in the week.",
+    "ja": "ジャカルタ首都圏防災局（BPBD）によると、12月17日午前7時時点で市内の洪水は79地区と道路2区間に広がり、南ジャカルタ48地区、東ジャカルタ31地区で水深は10〜210センチに達した。16日からの大雨でチリウン川、クルクット川、プロ川が氾濫し、ペジャテン・ティムールでは7世帯21人が避難した。今週初めの35地区から拡大している。"
+   },
+   "sources": [
+    "BPBD DKI Jakarta",
+    "NTVNews.id",
+    "CNN Indonesia"
+   ]
+  },
+  {
+   "id": "korea-free-ai-agents-launch-dec15",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Korea launches three free state-backed AI agents for all citizens",
+    "ja": "韓国、国民向け無料AIエージェント3種を開始　2027年に2,500億ウォン投入へ"
+   },
+   "summary": {
+    "en": "South Korea launched three free state-backed AI agents for all citizens on Dec. 15: SK Telecom's A.ll, KT's EeumCube and Kakao's Dr. TalkTalk, usable by app and web, phone and text, KakaoTalk and TV. Yonhap reported the government plans 250 billion won ($188.98 million) of spending next year and unlimited general and public-service access at least until 2030; the Korea Herald reported launch-day disruptions and response errors.",
+    "ja": "韓国は12月15日、全国民向けの無料AIエージェント3種を開始した。SKテレコムの「A.ll」、KTの「EeumCube」、カカオの「Dr. TalkTalk」で、アプリ・ウェブ、電話・文字、KakaoTalk、テレビで利用できる。聯合ニュースによると政府は来年2,500億ウォン（1億8,898万ドル）を投入し、少なくとも2030年まで一般・公共サービスへの無制限アクセスを計画する。コリア・ヘラルドは開始当日の障害や応答エラーを報じた。"
+   },
+   "sources": [
+    "Yonhap",
+    "Korea Times",
+    "Korea Herald",
+    "Chosun"
+   ]
+  },
+  {
+   "id": "renesas-sharp-kameyama-85bn-dec15",
+   "region": "Asia",
+   "place": "Kameyama, Mie, Japan",
+   "field": "Business",
+   "date": "2026-12-15",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Renesas to buy Sharp's Kameyama No.2 plant for 85bn yen for AI data-centre power chips",
+    "ja": "ルネサス、シャープ亀山第2工場を850億円で買収　AI向けパワー半導体拠点に"
+   },
+   "summary": {
+    "en": "Renesas Electronics signed a contract on Dec. 15 to buy Sharp's Kameyama No.2 plant in Mie Prefecture for 85 billion yen, with transfer planned for April 9, 2027. The site covers about 120,000 square metres with about 310,000 square metres of floor area; Renesas plans an integrated 300mm front-to-back-end line centred on power semiconductors for AI data centres, with production starting around 2028-29.",
+    "ja": "ルネサスエレクトロニクスは12月15日、シャープの亀山第2工場（三重県）を850億円で買収する契約を結んだ。引き渡しは2027年4月9日の予定。敷地面積約12万平方メートル、延床面積約31万平方メートルで、AIデータセンター向けパワー半導体を中心とする300ミリ前工程・後工程一体ラインを構築し、2028〜29年ごろの生産開始を見込む。"
+   },
+   "sources": [
+    "Sankei (Kyodo)",
+    "MONOist",
+    "EE Times Japan",
+    "nippon.com"
+   ]
+  },
+  {
+   "id": "france-lepen-appeal-march4-dec16",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Law",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France's top court dismisses Le Pen constitutional challenges, sets March 4 appeal hearing",
+    "ja": "フランス最高裁、ルペン氏の憲法異議を退け3月4日に上訴審理へ　大統領選第1回投票の数週間前に判断"
+   },
+   "summary": {
+    "en": "France's Cour de Cassation dismissed Marine Le Pen's constitutional challenges and cleared the way to examine her embezzlement appeal on March 4, issuing a ruling about four weeks later, the Straits Times reported on Dec. 16. That timetable would put the decision roughly two to three weeks before the April 18, 2027 presidential first round, potentially deciding her eligibility and path to the presidency.",
+    "ja": "フランス破毀院はマリーヌ・ルペン氏の憲法上の異議を退け、公金流用事件の上訴を3月4日に審理し、約4週間後に判断を示す道を開いたとストレーツ・タイムズが12月16日に報じた。この日程では、2027年4月18日の大統領選第1回投票の約2〜3週間前に判断が出ることになり、同氏の出馬資格と大統領への道を左右し得る。"
+   },
+   "sources": [
+    "Straits Times",
+    "NewsSumm recap"
+   ]
+  },
+  {
+   "id": "houthi-jazan-power-plant-dec17",
+   "region": "Middle East",
+   "place": "Jazan, Saudi Arabia",
+   "field": "Conflict",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Houthi attack on Jazan power plant causes limited outage, Saudi agency says (single live source)",
+    "ja": "フーシ派がサウジ・ジャザンの発電所を攻撃、一部で停電とサウジ国営通信（単独の速報報道）"
+   },
+   "summary": {
+    "en": "A Houthi attack on a power plant in Jazan caused an electricity outage for a limited number of subscribers in the area, the Saudi Press Agency said on Dec. 17, in Al Jazeera's live coverage; an Eastern Province alert was later lifted. The same coverage reported a Houthi-media claim of an airstrike on Yemen's Ras Isa oil port and Yemeni forces hitting Houthi positions in Marib and al-Jawf. No casualty or damage total was given for Jazan, and this rests on a single live source so far.",
+    "ja": "サウジ国営通信は12月17日、フーシ派によるジャザンの発電所への攻撃で同地区の一部加入者に停電が起きたと伝え、アルジャジーラの速報が報じた。東部州の警報はその後解除された。同じ速報では、イエメンのラスイーサ石油港への空爆というフーシ派メディアの主張や、マアリブとジャウフのフーシ派拠点へのイエメン軍の攻撃も伝えられた。ジャザンの死傷者・被害総数は示されておらず、現時点では単独の速報報道に基づく。"
+   },
+   "sources": [
+    "Al Jazeera live (Saudi Press Agency / Civil Defence)"
+   ]
+  },
+  {
+   "id": "gaza-conjoined-twins-die-dec16",
+   "region": "Middle East",
+   "place": "Gaza Strip",
+   "field": "Health",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Conjoined twins die at al-Shifa aged four days amid resource shortages; Gaza reports 1 killed, 28 wounded in 24 hours",
+    "ja": "ガザの結合双生児、生後4日で死亡　資源不足と移送困難が理由とシファ病院、24時間で1人死亡・28人負傷"
+   },
+   "summary": {
+    "en": "Conjoined twins born in Gaza four days earlier died at al-Shifa Hospital, which attributed the deaths to a lack of resources and difficulty transferring them outside Gaza, Al Jazeera reported on Dec. 16. Gaza's health ministry separately reported one person killed and 28 wounded in 24 hours, while WAFA and al-Awda reported a Palestinian killed in an Israeli strike on an apartment south of Nuseirat.",
+    "ja": "ガザで4日前に生まれた結合双生児がシファ病院で死亡し、病院は資源不足とガザ外への移送の困難が理由だと説明したとアルジャジーラが12月16日に報じた。ガザ保健省は別に24時間で1人死亡・28人負傷と発表し、WAFAとアルアウダ病院はヌセイラート南部の集合住宅へのイスラエル軍の攻撃でパレスチナ人1人が死亡したと伝えた。"
+   },
+   "sources": [
+    "Al Jazeera live",
+    "Drop Site News",
+    "Al Mayadeen",
+    "WAFA"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-denies-fracking-dec16",
+   "region": "North America",
+   "place": "Mexico City / Coahuila, Mexico",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Sheinbaum denies Pemex has begun fracking in Coahuila, says wells study deep groundwater",
+    "ja": "シェインバウム大統領、コアウイラ州でのフラッキング開始を否定　深さ3,000メートルの地下水調査と説明"
+   },
+   "summary": {
+    "en": "President Claudia Sheinbaum denied on Dec. 16 that Pemex has begun fracking in Coahuila, rejecting environmental groups' Dec. 14 allegation that the state oil company illegally prepared the Xikau-1 unconventional-gas well near Hidalgo, clearing 4.2 hectares. She said wells are being drilled to identify the quality of groundwater 3,000 metres deep, results may come in January-February 2027, and any gas exploitation would require a public consultation; she also promised a decree banning unconventional oil and gas work in Chicontepec.",
+    "ja": "クラウディア・シェインバウム大統領は12月16日、国営ペメックスがコアウイラ州でフラッキングを始めたとの見方を否定した。環境団体は14日、イダルゴ近郊で非在来型ガス井「Xikau-1」が無許可で準備され4.2ヘクタールが伐採されたと主張していた。大統領は深さ3,000メートルの地下水の質を調べる井戸だと説明し、結果は2027年1〜2月に出る見通しで、ガス開発には住民協議が必要だと述べた。チコンテペクでの非在来型石油・ガス開発を禁じる政令も約束した。"
+   },
+   "sources": [
+    "Infobae",
+    "Animal Politico via BajaNews",
+    "88.9 Noticias"
+   ]
+  },
+  {
+   "id": "argentina-malvinas-law-debate-dec16",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Argentina lower house debates 'Malvinas law' into the night after suspending 2027 primaries",
+    "ja": "アルゼンチン下院、「マルビナス法」審議を深夜まで継続　最終採決は未確認"
+   },
+   "summary": {
+    "en": "After approving the suspension of the 2027 primaries 139-113, Argentina's lower house moved on Dec. 16 to debate the National Sovereignty Defence bill, known as the Malvinas law, tightening penalties for unauthorised resource activity around the Malvinas/Falkland Islands and creating foreign-interference offences; one title needs 129 votes and sanctions can reach 20 years in prison. No final vote had been found by the evening check, with the marathon session expected to run into early Dec. 17 before any Senate stage.",
+    "ja": "アルゼンチン下院は2027年予備選の停止を139対113で可決した後、12月16日に「マルビナス法」と呼ばれる国家主権防衛法案の審議に入った。マルビナス（フォークランド）諸島周辺の無許可資源開発への罰則を強化し、外国干渉罪を新設する内容で、一部条項には129票が必要、制裁は最長20年の禁錮に及ぶ。夜の確認時点では最終採決は確認できず、審議は17日未明まで続く見通しで、可決すれば上院へ送られる。"
+   },
+   "sources": [
+    "Infobae",
+    "TN",
+    "La Nacion",
+    "El Cronista"
+   ]
+  },
   {
    "id": "australia-unemployment-48-nov-dec17",
    "region": "Oceania",
@@ -4438,19 +4749,21 @@
    "place": "Brussels, Belgium",
    "field": "Diplomacy",
    "date": "2026-12-16",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "EU leaders adopt Ukraine conclusions in Brussels, defer extra 45bn euro loan decision",
-    "ja": "EU首脳、ブリュッセルでウクライナ結論文書を採択、追加450億ユーロ融資は先送り"
+    "en": "EU sets Jan. 21 extraordinary summit to decide 45bn euro Ukraine loan and 2028-34 budget; demands Russian energy ceasefire first",
+    "ja": "EU、450億ユーロ対ウクライナ融資と2028〜34年予算を1月21日の臨時首脳会議で決定へ　ロシアにまずエネルギー停戦要求"
    },
    "summary": {
-    "en": "EU heads of state and government met in Brussels on the evening of Dec. 16, shortened from a planned two-day summit after the long-term budget debate was postponed to January at Spain's request, and adopted 25-point conclusions focused on Ukraine, with President Volodymyr Zelenskyy joining late in the session. The conclusions call for urgently increased bilateral military support, especially air and missile defence, welcome agreement on a 22nd sanctions package against Russia, and look to opening remaining EU accession clusters by year-end. German reporting said leaders did not agree new financial aid, deferring a further 45 billion euro loan decision (single-source for the loan figure).",
-    "ja": "EU首脳は12月16日夜ブリュッセルで会合し、スペインの要請で長期予算協議を1月に延期して1夜に短縮した首脳会議で、ウクライナ中心の25項目の結論文書を採択した。ゼレンスキー大統領も終盤に参加した。結論文書は防空・ミサイル防衛を中心とする二国間軍事支援の緊急拡大、対ロシア第22次制裁への合意歓迎、年内の残り加盟交渉クラスター開始への期待を盛り込んだ。ドイツ報道では新たな資金援助では合意せず、追加450億ユーロ融資の決定は先送りされた（融資額は単独報道）。"
+    "en": "EU leaders meeting in Brussels on Dec. 16 adopted 25-point Ukraine conclusions and set an extraordinary summit for Jan. 21 to decide a further 45 billion euro loan for 2027 and the 2028-34 budget, postponed at Spain's request pending its new government. Commission President Ursula von der Leyen said: \"we have proposed another 45 billion euro loan for 2027. We will discuss this in January.\" Existing 90 billion euro loan disbursements continue, while the Commission puts Ukraine's extra 2027 financing gap at about 70 billion euros. The conclusions demand a Russian energy ceasefire and safe Black Sea civilian shipping as first steps, then a full unconditional ceasefire, and opening remaining Ukraine and Moldova accession clusters by end-2026.",
+    "ja": "EU首脳は12月16日ブリュッセルでウクライナに関する25項目の結論文書を採択し、2027年向け追加450億ユーロ融資と2028〜34年予算を決める臨時首脳会議を1月21日に開くことを決めた。スペインの政権移行を理由に延期された。フォン・デア・ライエン欧州委員長は「2027年向けにさらに450億ユーロの融資を提案した。1月に協議する」と述べた。既存900億ユーロ融資の実行は続き、欧州委はウクライナの2027年の追加資金不足を約700億ユーロと見積もる。結論文書は第一歩としてロシアのエネルギー停戦と黒海の民間船舶の安全確保、その後の無条件全面停戦、年内のウクライナ・モルドバ加盟交渉残りクラスター開始を求めた。"
    },
    "sources": [
-    "Adnkronos",
-    "dpa-AFX",
-    "Straits Times (Reuters)"
+    "European Commission statement via 1848.nl",
+    "World News Monitor",
+    "Business Daily",
+    "EFE via La Patilla",
+    "Adnkronos"
    ]
   },
   {
@@ -10002,18 +10315,19 @@
    "date": "2026-12-15",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Border Patrol agent charged with 2 counts of second-degree murder in Alex Pretti killing; nationwide warrant issued",
-    "ja": "米国境警備隊員、プレッティ氏射殺で第2級殺人2件で起訴　全米逮捕状"
+    "en": "Minnesota urges charged Border Patrol agent in Alex Pretti killing to surrender; Texas authorities say he is not in custody",
+    "ja": "プレッティ氏射殺で起訴された国境警備隊員、テキサスで未逮捕　ミネソタ州は出頭要求"
    },
    "summary": {
-    "en": "Hennepin County charged Jesus Ochoa, 44, who allegedly fired 8 of the 10 shots that killed ICU nurse Alex Pretti, 37, on Jan. 24; each count carries up to 40 years. It is the first murder charge against an immigration officer from Operation Metro Surge; Ochoa, believed to be in Texas, was not in custody.",
-    "ja": "ヘネピン郡は、1月24日に集中治療室看護師アレックス・プレッティ氏（37）を殺した10発中8発を発射したとされるヘスス・オチョア隊員（44）を起訴した。各訴因の最高刑は40年で、移民取締作戦「メトロ・サージ」関連で移民担当官が殺人罪に問われるのは初めて。テキサス州にいるとみられる同隊員の身柄は拘束されていない。"
+    "en": "Border Patrol agent Jesus Ochoa, 44, charged with two counts of second-degree murder over Alex Pretti's Jan. 24 death, remained at large in Texas on Dec. 16: local police and sheriff said they had not arrested him and court records say his whereabouts are unknown. Minnesota urged him to surrender but faces federal-jurisdiction, immunity and extradition hurdles; the Texas governor's office said no extradition request had been received by Dec. 16 (single-wire update).",
+    "ja": "アレックス・プレッティ氏の1月24日の死亡をめぐり第2級殺人2件で起訴された国境警備隊員ヘスス・オチョア被告（44）は12月16日時点でテキサス州で未逮捕のままだった。地元警察と保安官は逮捕していないとし、裁判記録では所在不明とされる。ミネソタ州は出頭を求めたが、連邦管轄・免責・身柄引き渡しの壁が残り、テキサス州知事室は16日時点で引き渡し要請を受けていないと述べた（単独通信社の続報）。"
    },
    "sources": [
     "USA Today",
     "Wall Street Journal",
     "CNN",
-    "Reuters via Channel NewsAsia"
+    "Reuters via Channel NewsAsia",
+    "Reuters via Straits Times"
    ]
   },
   {
@@ -11388,23 +11702,20 @@
    "place": "Thailand",
    "field": "Society",
    "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Thailand cremates Queen Mother Sirikit at Sanam Luang; 15 countries' royals attend, rites run to Dec. 19",
-    "ja": "タイ、シリキット王太后をサナーム・ルアンで火葬　15か国の王族参列、儀礼は19日まで"
+    "en": "Thailand begins collecting Queen Sirikit's royal relics at Sanam Luang, to be conveyed to Grand Palace",
+    "ja": "シリキット王太后の遺骨収集の儀、バンコクで開始　王宮へ移送へ"
    },
    "summary": {
-    "en": "The official schedule (Royal Gazette, via Thai PBS and Sanook) was: 16:30 ICT merit-making ceremony, 17:30 symbolic cremation rite on the Royal Crematorium at Sanam Luang (Nation Thailand reports the King placed sandalwood flowers at about 18:20), 21:00 preparations behind closed screens and 22:00 the actual cremation rite with the Royal Family. The 16:30 in some English reports is the ceremony start, not the cremation. Representatives of 15 countries attended and Dec. 16 was a special public holiday; Sirikit died on Oct. 24, 2025, aged 93. The actual cremation took place at 22:12 ICT on Dec. 16 after the 17:30 ceremonial rite, with royal guests from 15 countries including Bhutan's King and Queen and Japan's Crown Prince Akishino and Crown Princess Kiko; public performances ran 18:00 Dec. 16 to 06:00 Dec. 17, relics are collected at 08:00 Dec. 17, and enshrinement rites conclude Dec. 19.",
-    "ja": "公式日程は16:30 ICT読経、17:30象徴的火葬儀礼（国王の白檀花献上は約18:20とNation報道）、21:00準備、22:00実際の火葬儀礼。一部の英語報道の「16:30」は儀式開始時刻であり火葬時刻ではない。15か国の代表が参列し、16日は特別公休日だった。シリキット王太后は2025年10月24日に93歳で死去した。 実際の火葬は16日17:30の儀礼的点火の後、22:12 ICTに行われ、ブータン国王夫妻や秋篠宮ご夫妻ら15か国の王族・代表が参列。公演は16日18時から17日6時まで行われ、17日8時に遺骨収集、19日に奉安儀礼で締めくくられる。"
+    "en": "Thailand began collecting the royal relics of Queen Mother Sirikit at Sanam Luang at 08:00 local time on Dec. 17, the third day of Dec. 15-19 funeral rites, with the relics to be gathered into six gold enamel diamond-decorated urns and conveyed to the Dusit Maha Prasat Throne Hall in the Grand Palace; ashes are to be temporarily enshrined at Phra Si Rattana Chedi in Wat Phra Si Rattana Satsadaram. Completion of the transfer had not been confirmed at the morning check.",
+    "ja": "タイでは12月17日午前8時（現地時間）、サナームルアンでシリキット王太后の遺骨収集の儀が始まった。15〜19日の葬儀の3日目で、遺骨はダイヤモンド装飾の金七宝の壺6基に納められ、王宮のドゥシット・マハ・プラサート玉座の間へ移送される。遺灰はワット・プラ・シー・ラッタナ・サートサダーラームのプラ・シー・ラッタナ・チェーディーに一時安置される予定。移送完了は朝の確認時点では未確認。"
    },
    "sources": [
-    "Thai PBS",
-    "Sanook",
+    "TNN / LINE Today",
     "Nation Thailand",
-    "People's Daily",
-    "Nation/Jiji",
-    "Khaosod English",
-    "NHK World"
+    "Royal Gazette schedule via Siam Rath",
+    "queensirikit.th"
    ]
   },
   {
