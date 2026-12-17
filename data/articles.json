@@ -1,6 +1,60 @@
 {
  "briefs": [
   {
+   "id": "france-adp-strike-called-off-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Paris airports strike called off: ADP unions lift Dec. 17-20 notice at Roissy and Orly after agreement",
+    "ja": "パリ空港スト中止　ADP労組、合意を受け12月17〜20日のロワシー・オルリー予告を撤回",
+    "fr": "Grève annulée à Roissy et Orly : la CGT et FO lèvent leur préavis du 17 au 20 décembre après un accord chez ADP"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "BFMTV/AFP via VolClaim",
+    "Air Journal"
+   ]
+  },
+  {
+   "id": "switzerland-vaud-tax-shield-report-dec17",
+   "region": "Europe",
+   "place": "Lausanne, Switzerland",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vaud audit committee: tax shield unlawfully applied 2009-2021, no intent to deceive but many shortcomings; loss put near CHF 203 million",
+    "ja": "ヴォー州監査委、税シールド2009〜2021年の違法適用を確認　「欺く意図なし」も欠陥多数、損失約2億300万フラン",
+    "fr": "Bouclier fiscal vaudois : la Coges confirme une application illégale de 2009 à 2021, sans volonté de tromperie"
+   },
+   "sources": [
+    "Le Temps",
+    "RTS",
+    "RTN"
+   ]
+  },
+  {
+   "id": "bolivia-curahuara-chapel-reopens-dec16",
+   "region": "South America",
+   "place": "Curahuara de Carangas, Bolivia",
+   "field": "Culture",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolivia's 'Sistine Chapel of the Andes' reopens after seven-month, $66,240 US-funded restoration of thatched roof and walls",
+    "ja": "ボリビア「アンデスのシスティーナ礼拝堂」が再開　米資金6万6240ドル、7か月の茅葺き屋根・壁修復を終え",
+    "es": "Reabre la «Capilla Sixtina de los Andes» en Bolivia tras siete meses de restauración financiada por EE. UU. con 66.240 dólares"
+   },
+   "sources": [
+    "La Razón",
+    "El Diario (Bolivia)",
+    "Radio Atlántica"
+   ]
+  },
+  {
    "id": "france-kolinka-homage-dec17",
    "region": "Europe",
    "place": "Paris, France",
@@ -5154,9 +5208,33 @@
    ]
   }
  ],
- "edition": "2026-12-17 19:41 JST",
+ "edition": "2026-12-17 20:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-optimum-drahi-chapter11-dec17",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Business",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Drahi's Optimum files prepackaged Chapter 11 to cut debt by $17.9 billion; creditors to own 95.55%",
+    "ja": "ドラヒ氏の米Optimum、事前合意型チャプター11申請　179億ドルの債務削減、債権者が95.55%保有へ",
+    "fr": "Optimum, de Patrick Drahi, dépose un Chapter 11 pré-négocié pour effacer 17,9 milliards de dollars de dette",
+    "es": "Optimum, de Patrick Drahi, entra en Chapter 11 pactado para recortar 17.900 millones de dólares de deuda",
+    "pt": "Optimum, de Patrick Drahi, pede Chapter 11 pré-acordado para cortar US$ 17,9 bilhões em dívidas"
+   },
+   "summary": {
+    "en": "Optimum Communications, controlled by billionaire Patrick Drahi, filed a prepackaged Chapter 11 case in the Southern District of Texas on Dec. 17 under a restructuring agreement reached Dec. 16, Reuters and the company said. The plan cuts total funded debt by about 70%, from roughly $25.3 billion to $7.4 billion, a $17.9 billion reduction; holders of CSC Holdings debt would own 95.55% of the reorganised company and existing shareholders 4.45%, ending Drahi's control. The agreement has support from holders of more than two-thirds of CSC's nearly $22 billion of funded debt and more than 65% of common shares. Operations continue as usual; a confirmation hearing is expected by late January 2027, with emergence anticipated in mid-2027 after regulatory approvals and exit financing.",
+    "ja": "億万長者パトリック・ドラヒ氏が支配する米通信Optimum Communicationsは12月17日、16日に合意した再建協定に基づき、テキサス南部地区で事前合意型（プレパッケージ型）の連邦破産法11条を申請したとReutersと同社が発表した。計画では有利子負債総額を約253億ドルから74億ドルへ約70%削減し、削減額は179億ドル。CSC Holdingsの債権者が再建後の会社の95.55%を保有し、既存株主は4.45%となり、ドラヒ氏の支配は終わる。協定はCSCの約220億ドルの負債保有者の3分の2超と普通株式の65%超の支持を得ている。事業は通常通り継続し、計画認可審理は2027年1月下旬まで、破産手続きからの脱却は規制当局の承認と出口融資を経て2027年半ばが見込まれる。"
+   },
+   "sources": [
+    "Reuters",
+    "Optimum Communications (Business Wire)",
+    "Le Figaro"
+   ]
+  },
   {
    "id": "france-pandas-beauval-china-dec17",
    "region": "Europe",
