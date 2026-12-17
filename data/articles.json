@@ -1,6 +1,42 @@
 {
  "briefs": [
   {
+   "id": "korea-visitors-japan-10m-dec16",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Tourism",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korean visitors to Japan pass 10 million in Jan-Nov, first single market to do so, JNTO says",
+    "ja": "訪日韓国人、1〜11月で初の1,000万人突破　単独市場で史上初、JNTO",
+    "ko": "일본 찾은 한국인 1~11월 1,026만 명, 단일 시장 최초 1천만 돌파"
+   },
+   "sources": [
+    "JNTO via Asahi Shimbun",
+    "Hankyoreh",
+    "SBS"
+   ]
+  },
+  {
+   "id": "egypt-remittances-record-425bn-dec16",
+   "region": "Africa",
+   "place": "Cairo, Egypt",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Egypt remittances hit record $42.5 billion in first 10 months of 2026, central bank says",
+    "ja": "エジプト海外送金、2026年1〜10月で過去最高425億ドル　中央銀行",
+    "ar": "تحويلات المصريين بالخارج تسجل رقما قياسيا 42.5 مليار دولار في أول 10 أشهر من 2026"
+   },
+   "sources": [
+    "Central Bank of Egypt via Ahram Online",
+    "Egypt Independent",
+    "Forbes Middle East"
+   ]
+  },
+  {
    "id": "spain-pate-toxic-seeds-alert-dec17",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -5419,9 +5455,78 @@
    ]
   }
  ],
- "edition": "2026-12-17 22:41 JST",
+ "edition": "2026-12-17 23:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "uk-burnham-hope-for-britain-plan-dec17",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Burnham unveils 202-page 10-year plan with 20 billion pounds for social housing and a rail fare cap",
+    "ja": "英バーナム首相、202ページの10年計画発表　社会住宅に200億ポンド、鉄道運賃に上限",
+    "fr": "Burnham dévoile un plan décennal de 202 pages : 20 milliards de livres pour le logement social",
+    "es": "Burnham presenta un plan de 10 años de 202 páginas con 20.000 millones de libras para vivienda social"
+   },
+   "summary": {
+    "en": "Prime Minister Andy Burnham on Dec. 17 unveiled 'Hope for Britain', a 202-page 10-year plan promising an extra 20 billion pounds for social housing over a decade within a 60 billion pound fund, a 60p-per-mile cap on long-distance rail fares, and free bus travel in England for 16- and 17-year-olds from April 2028 at about 220 million pounds a year, Reuters and The Times reported. The plan also targets defence spending of 3% of GDP by 2030 and abolition or replacement of the House of Lords. Burnham said reforms would be paid for by spending cuts and reprioritisation, including cancelling further carbon-capture investment, with no tax-cut path in the plan.",
+    "ja": "アンディ・バーナム英首相は12月17日、202ページの10年計画「Hope for Britain」を発表した。600億ポンドの基金の中で社会住宅に10年で追加200億ポンド、長距離鉄道運賃に1マイル60ペンスの上限、2028年4月からイングランドで16〜17歳のバス無料化（年約2億2,000万ポンド）を約束したとReutersとThe Timesが伝えた。2030年までに防衛費をGDP比3%とし、貴族院の廃止・置換も掲げる。財源は炭素回収への追加投資中止など歳出削減と優先順位の見直しで賄い、減税の道筋は示されていない。"
+   },
+   "sources": [
+    "Reuters",
+    "The Times",
+    "LabourList"
+   ]
+  },
+  {
+   "id": "belgium-de-wever-constitutional-route-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Belgium caretaker PM De Wever tells Chamber constitutional revision is best route to possible early elections",
+    "ja": "ベルギー暫定首相デウェーフェル、憲法改正宣言が早期選挙への最良の道と下院で表明",
+    "fr": "Belgique : De Wever juge la révision constitutionnelle la meilleure voie vers d'éventuelles élections anticipées",
+    "nl": "De Wever noemt grondwetsherziening beste route naar mogelijke vervroegde verkiezingen"
+   },
+   "summary": {
+    "en": "Caretaker Prime Minister Bart De Wever appeared in Belgium's Chamber on Dec. 17 for the first time since resigning on Dec. 12, after the five-party 'Arizona' coalition collapsed over a budget dispute with about 10 billion euros to find by 2029, Belgian reporting said. He named two exits: a new government with a robust majority, or elections via a declaration of constitutional revision, which he called the most appropriate route, adding that an inter-cabinet working group has already begun drafting that declaration. No election date has been set.",
+    "ja": "ベルギーのバルト・デウェーフェル暫定首相は12月17日、12月12日の辞任後初めて下院に姿を見せた。2029年までに約100億ユーロの財源確保を巡る予算対立で5党連立「アリゾナ」が崩壊したためとベルギー各紙が伝えた。出口として、強固な多数派を持つ新政権か、憲法改正宣言を通じた選挙かの2つを挙げ、後者が最も適切な道だとし、省庁間作業部会が宣言文案の作成を既に始めたと述べた。選挙日は未定。"
+   },
+   "sources": [
+    "pal.be",
+    "Belga via DH",
+    "OchtendKrant"
+   ]
+  },
+  {
+   "id": "moderna-merck-bladder-vaccine-trial-dec17",
+   "region": "North America",
+   "place": "Cambridge, United States",
+   "field": "Health",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Moderna jumps in premarket trade after bladder-cancer vaccine trial with Merck meets expansion criteria",
+    "ja": "モデルナ株、メルクと膀胱がんワクチン試験が拡大基準達成で時間外急騰",
+    "es": "Moderna se dispara antes de la apertura tras el ensayo de vacuna contra el cáncer de vejiga con Merck",
+    "pt": "Moderna dispara no pré-mercado após ensaio de vacina contra câncer de bexiga com a Merck"
+   },
+   "summary": {
+    "en": "Moderna and Merck said on Dec. 17 that their Phase 2 INTerpath-005 trial, testing Moderna's intismeran autogene vaccine plus Merck's Keytruda in about 200 patients with resected high-risk muscle-invasive urothelial (bladder) cancer, met its preset interim efficacy threshold for expansion, Barron's and MarketWatch reported. No hazard ratio or disease-free-survival figures were disclosed. Moderna rose roughly 27-41% in premarket trading depending on the snapshot, and Merck about 5-7%; the companies cite more than 635,000 new bladder-cancer cases worldwide each year.",
+    "ja": "モデルナとメルクは12月17日、切除後の高リスク筋層浸潤性尿路上皮（膀胱）がん患者約200人を対象に、モデルナのintismeran autogeneワクチンとメルクのキイトルーダを併用する第2相INTerpath-005試験が、事前に定めた中間有効性の拡大基準を満たしたと発表したとBarron'sとMarketWatchが伝えた。ハザード比や無病生存期間の数値は公表されていない。モデルナ株は時間外取引で時点により約27〜41%上昇し、メルクも約5〜7%上げた。両社は世界の膀胱がん新規症例が年63万5,000件超だとしている。"
+   },
+   "sources": [
+    "Barron's",
+    "MarketWatch",
+    "Economic Times/Reuters"
+   ]
+  },
   {
    "id": "ecb-hikes-deposit-275-dec17",
    "region": "Europe",
@@ -5437,8 +5542,8 @@
     "es": "El BCE sube el tipo de depósito al 2,75 %, tercera subida de 2026"
    },
    "summary": {
-    "en": "The European Central Bank on Dec. 17 raised its three key rates by 25 basis points, taking the deposit facility rate from 2.50% to 2.75%, main refinancing to 2.90% and marginal lending to 3.15% from Dec. 23, in its third hike of 2026, the ECB said. New Eurosystem projections put headline inflation at 3.1% in both 2026 and 2027, 2.3% in 2028 and 2.0% in 2029, with growth of 1.1% in 2026 and 1.4% a year in 2027-29. The Council said it is not pre-committing to a rate path; President Christine Lagarde was to explain the decision from 14:45 CET, and the next decision is Feb. 4, 2027.",
-    "ja": "欧州中央銀行（ECB）は12月17日、3つの主要金利をいずれも0.25ポイント引き上げ、預金ファシリティ金利を2.50%から2.75%、主要リファイナンス金利を2.90%、限界貸出金利を3.15%とし、12月23日から適用すると発表した。2026年3回目の利上げ。新たなユーロシステム予測では総合インフレ率は2026年・2027年とも3.1%、2028年2.3%、2029年2.0%、成長率は2026年1.1%、2027〜29年は各1.4%。理事会は金利経路に事前コミットしないとし、ラガルド総裁が14時45分（中央欧州時間）から説明する予定。次回決定は2027年2月4日。"
+    "en": "The European Central Bank on Dec. 17 raised its three key rates by 25 basis points, taking the deposit facility rate from 2.50% to 2.75%, main refinancing to 2.90% and marginal lending to 3.15% from Dec. 23, in its third hike of 2026, the ECB said. New Eurosystem projections put headline inflation at 3.1% in both 2026 and 2027, 2.3% in 2028 and 2.0% in 2029, with growth of 1.1% in 2026 and 1.4% a year in 2027-29. The Council said it is not pre-committing to a rate path; At her Dec. 17 press conference President Christine Lagarde said the March energy shock has proved more persistent, will add near-term inflation pressure and is still unfolding, while repeating that the ECB is data-dependent, decides meeting by meeting and is not pre-committing to a rate path; the next decision is Feb. 4, 2027.",
+    "ja": "欧州中央銀行（ECB）は12月17日、3つの主要金利をいずれも0.25ポイント引き上げ、預金ファシリティ金利を2.50%から2.75%、主要リファイナンス金利を2.90%、限界貸出金利を3.15%とし、12月23日から適用すると発表した。2026年3回目の利上げ。新たなユーロシステム予測では総合インフレ率は2026年・2027年とも3.1%、2028年2.3%、2029年2.0%、成長率は2026年1.1%、2027〜29年は各1.4%。理事会は金利経路に事前コミットしないとし、ラガルド総裁は12月17日の記者会見で、3月のエネルギーショックはより持続的で、目先のインフレ圧力を強め、影響はなお進行中だと述べつつ、ECBはデータ依存で会合ごとに判断し金利経路に事前コミットしないと繰り返した。次回決定は2027年2月4日。"
    },
    "sources": [
     "European Central Bank monetary policy decisions Dec. 17",
