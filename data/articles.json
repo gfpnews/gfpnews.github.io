@@ -1,6 +1,124 @@
 {
  "briefs": [
   {
+   "id": "spain-vox-eppo-documents-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU prosecutors send police to Vox headquarters for documents in alleged European Parliament funds fraud probe",
+    "ja": "欧州検察、スペインVox本部に警察派遣し文書要求　欧州議会資金の不正疑惑で",
+    "es": "La Fiscalía Europea envía a la policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Cadena SER",
+    "El País"
+   ]
+  },
+  {
+   "id": "syria-5142-israeli-violations-claim-dec17",
+   "region": "Middle East",
+   "place": "Damascus, Syria",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Syria says it documented 5,142 Israeli violations since Assad's fall, demands accountability over UNDOF strike",
+    "ja": "シリア、アサド政権崩壊後のイスラエルの違反5,142件を記録と主張　UNDOF攻撃で責任追及要求",
+    "ar": "سوريا تقول إنها وثّقت 5142 انتهاكًا إسرائيليًا منذ سقوط الأسد وتطالب بالمحاسبة على هجوم اليونيدوف"
+   },
+   "sources": [
+    "SANA",
+    "Anadolu Agency",
+    "Roya News"
+   ]
+  },
+  {
+   "id": "mexico-cjng-el-ruso-captured-dec16",
+   "region": "North America",
+   "place": "Zapopan, Mexico",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexican special forces capture CJNG logistics and finance operator 'El Ruso' in Zapopan, defence ministry says",
+    "ja": "メキシコ特殊部隊、サポパンでCJNGの物流・資金担当「エル・ルソ」を拘束＝国防省",
+    "es": "Fuerzas especiales capturan en Zapopan a 'El Ruso', operador logístico y financiero del CJNG, según Defensa"
+   },
+   "sources": [
+    "Excélsior",
+    "La Jornada",
+    "El Financiero"
+   ]
+  },
+  {
+   "id": "us-dc-initiative87-25-wage-ballot-dec16",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "DC certifies $25 minimum-wage Initiative 87 for April 6, 2027 ballot with 24,392 valid signatures, above 22,471 needed",
+    "ja": "ワシントンDC、最低賃金25ドルのイニシアチブ87を2027年4月6日投票へ認定　有効署名2万4,392筆で必要数2万2,471筆を上回る"
+   },
+   "sources": [
+    "Washingtonian",
+    "Washington Examiner"
+   ]
+  },
+  {
+   "id": "nigeria-train-fares-halved-dec17",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria halves train fares Dec. 17-Jan. 18 across five rail corridors for festive season, discount taking effect today",
+    "ja": "ナイジェリア、12月17日〜1月18日に鉄道5路線の運賃を半額に　割引開始"
+   },
+   "sources": [
+    "Daily Trust",
+    "BusinessDay"
+   ]
+  },
+  {
+   "id": "india-air-india-a350-1000-service-dec17",
+   "region": "Asia",
+   "place": "Delhi-Mumbai, India",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Air India's first A350-1000, 358 seats, starts commercial flights Delhi-Mumbai",
+    "ja": "エア・インディア初のA350-1000（358席）、デリー―ムンバイで商業運航開始",
+    "hi": "एयर इंडिया का पहला A350-1000, 358 सीटों के साथ, दिल्ली-मुंबई वाणिज्यिक उड़ानें शुरू"
+   },
+   "sources": [
+    "ABP Live",
+    "Business Today Bazaar"
+   ]
+  },
+  {
+   "id": "ecb-rate-preview-dec17",
+   "region": "Europe",
+   "place": "Frankfurt, Germany",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "ECB rate decision due 22:15 JST today; deposit rate expected to rise 25bp to 2.75% in Reuters poll",
+    "ja": "ECBの金利決定は本日22時15分（日本時間）　預金金利2.75%への0.25ポイント利上げ見通し＝Reuters調査"
+   },
+   "sources": [
+    "Reuters polls"
+   ]
+  },
+  {
    "id": "korea-parental-leave-record-279499-dec17",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -871,22 +989,6 @@
    },
    "sources": [
     "Bao Dau Thau"
-   ]
-  },
-  {
-   "id": "boe-ecb-rate-preview-dec17",
-   "region": "Europe",
-   "place": "London, UK / Frankfurt, Germany",
-   "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "BoE and ECB expected to raise rates 25bp today, to 4.25% and 2.75% deposit rate; decisions due 21:00 and 22:15 JST",
-    "ja": "英中銀とECB、本日ともに0.25ポイント利上げ見通し　決定は日本時間21時と22時15分"
-   },
-   "sources": [
-    "CNBC (LSEG pricing)",
-    "Reuters polls"
    ]
   },
   {
@@ -4348,22 +4450,6 @@
    ]
   },
   {
-   "id": "trump-eisenkot-visit",
-   "region": "Middle East",
-   "place": "Israel / United States",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Trump says Eisenkot likely to visit US next week, Iran path to be decided at meeting; no date announced",
-    "ja": "トランプ氏「アイゼンコート首相が来週訪米へ、イラン対応を決める」　日程未発表"
-   },
-   "sources": [
-    "USA Today",
-    "Jerusalem Post",
-    "Times of Israel"
-   ]
-  },
-  {
    "id": "apple-intelligence-china",
    "region": "Asia",
    "place": "China",
@@ -5279,9 +5365,139 @@
    ]
   }
  ],
- "edition": "2026-12-17 20:41 JST",
+ "edition": "2026-12-17 21:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "uk-boe-holds-4pct-5-4-dec17",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bank of England holds Bank Rate at 4% in 5-4 vote, defying expected hike to 4.25%; February rise left open",
+    "ja": "英中銀、政策金利を4%に据え置き　5対4の僅差、利上げ予想を覆す　2月利上げの可能性残す",
+    "es": "El Banco de Inglaterra mantiene el tipo en el 4% por 5-4, contra la subida esperada al 4,25%",
+    "pt": "Banco da Inglaterra mantém taxa em 4% por 5 a 4, contrariando alta esperada para 4,25%"
+   },
+   "summary": {
+    "en": "The Bank of England's Monetary Policy Committee voted 5-4 on Dec. 17 to keep Bank Rate at 4%, with four members backing a 0.25-point rise to 4.25%, after markets had priced roughly a 70-74% chance of a hike, The Times and WSJ reported. Governor Andrew Bailey called it a close decision. The Bank cut its expected inflation peak to around 4% in mid-2027, from about 5%, as oil prices fell about a fifth since November, and flagged a possible rise at the next decision on Feb. 4, 2027.",
+    "ja": "英中銀は12月17日、金融政策委員会で5対4により政策金利を4%に据え置いたとThe TimesとWSJが伝えた。4人は4.25%への0.25ポイント利上げを支持し、市場は利上げ確率を約70〜74%と見ていた。ベイリー総裁は「僅差の決定」と述べ、原油価格が11月以降約5分の1下落したためインフレのピーク見通しを2027年半ばの約4%（従来約5%）に引き下げ、次回2027年2月4日の利上げ可能性も残した。"
+   },
+   "sources": [
+    "The Times",
+    "WSJ",
+    "FXStreet"
+   ]
+  },
+  {
+   "id": "eu-22nd-russia-sanctions-adopted-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU adopts 22nd Russia sanctions package, extends economic sanctions 36 months to end-2029 and activates combatant visa ban",
+    "ja": "EU、第22次対ロシア制裁を正式採択　経済制裁を2029年末まで36か月延長、戦闘員への査証禁止も発動",
+    "fr": "L'UE adopte son 22e paquet de sanctions contre la Russie, prolongé jusqu'à fin 2029"
+   },
+   "summary": {
+    "en": "The Council of the EU adopted the 22nd sanctions package on Dec. 17, extending economic sanctions for 36 months to the end of December 2029. It freezes assets of six more Russian banks, imposes a transaction ban on a further 63 Russian and third-country financial institutions, activates the crypto anti-circumvention tool against Kyrgyzstan for the first time, designates 20 energy-sector actors, bars Russian athletes from representing Russia in the EU (neutral individual participation allowed) and activates the visa ban on current and former Russian combatants, the Council and Reuters said.",
+    "ja": "EU理事会は12月17日に第22次対ロシア制裁を正式採択し、経済制裁を2029年12月末まで36か月延長した。ロシアの銀行6行を追加で資産凍結し、ロシアおよび第三国の金融機関63機関に取引禁止を課した。暗号資産による制裁回避対策をキルギスに初めて適用し、エネルギー部門の20主体を指定、EU内でのロシア代表としての選手出場を禁止（中立の個人参加は可）、ロシア戦闘員・元戦闘員への査証禁止も発動したとEU理事会とReutersが伝えた。"
+   },
+   "sources": [
+    "Council of the EU",
+    "Reuters",
+    "Interfax-Ukraine"
+   ]
+  },
+  {
+   "id": "us-cantor-nvidia-hedges-claim-dec16",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Finance",
+   "date": "2026-12-16",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Cantor Fitzgerald says over 99% of its Nvidia position was client-swap hedges, as reported holding fell over 70% in year to September",
+    "ja": "カンター・フィッツジェラルド、Nvidia保有の99%超は顧客スワップのヘッジと主張　9月までの1年で保有は70%超減少",
+    "es": "Cantor Fitzgerald dice que más del 99% de su posición en Nvidia eran coberturas de swaps de clientes"
+   },
+   "summary": {
+    "en": "Ahead of Commerce Secretary Howard Lutnick's Senate Banking Committee testimony on Dec. 17, his former firm Cantor Fitzgerald said nearly all its Nvidia trades since he joined the Commerce Department were hedges for client security-based swaps, rejecting congressional investigators' allegation that Lutnick propped up the shares while Cantor cut holdings, Reuters reported. Filings cited show about 3.6 million shares worth $479.2 million plus options on $833.5 million at Dec. 31, 2024, down to about 1 million shares worth over $225 million plus options on $322 million at end-Q3. Nvidia closed Wednesday at $123.28, down from an Oct. 6 high of $239.25.",
+    "ja": "ハワード・ラトニック商務長官の12月17日の上院銀行委員会証言を前に、旧所属のカンター・フィッツジェラルドは、入閣後のNvidia取引のほぼ全てが顧客向けセキュリティ・ベースド・スワップのヘッジだったと主張し、株価を支えながら保有を減らしたとの議会調査側の指摘を否定したとReutersが伝えた。引用された開示では2024年12月31日時点で約360万株（4億7920万ドル）と8億3350万ドル分のオプションだった保有が、第3四半期末には約100万株（2億2500万ドル超）と3億2200万ドル分のオプションまで減少した。Nvidiaは水曜終値123.28ドルで、10月6日の高値239.25ドルから下落している。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "israel-eisenkot-trump-dec22-dec17",
+   "region": "Middle East",
+   "place": "Palm Beach, United States / Israel",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Israel's Eisenkot to meet Trump Dec. 22 at Mar-a-Lago in flash visit, PM's office says",
+    "ja": "イスラエルのアイゼンコット首相、12月22日にマー・ア・ラゴでトランプ氏と会談へ　首相府発表",
+    "ar": "إيزنكوت يلتقي ترامب في 22 ديسمبر في مارالاغو في زيارة خاطفة، بحسب مكتب رئيس الوزراء الإسرائيلي"
+   },
+   "summary": {
+    "en": "Prime Minister Gadi Eisenkot's office said on Dec. 17 he will meet President Donald Trump on Tuesday, Dec. 22 at 4 p.m. ET at Mar-a-Lago and return to Israel immediately after, Reuters and Times of Israel reported. It will be his first meeting with Trump since becoming prime minister on Dec. 10.",
+    "ja": "アイゼンコット首相府は12月17日、12月22日午後4時（米東部時間）にマー・ア・ラゴでトランプ大統領と会談し、直後に帰国すると発表したとReutersとTimes of Israelが伝えた。12月10日の首相就任後、初の対面会談となる。"
+   },
+   "sources": [
+    "Reuters",
+    "Times of Israel",
+    "Arab News"
+   ]
+  },
+  {
+   "id": "malaysia-anwar-topple-bid-on-hold-dec17",
+   "region": "Asia",
+   "place": "Shah Alam, Malaysia",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Malaysia's Anwar says bid to topple his government is 'on hold', without naming party",
+    "ja": "マレーシアのアンワル首相、政権転覆の動きは「保留」　政党名は明かさず"
+   },
+   "summary": {
+    "en": "Prime Minister Anwar Ibrahim said on Dec. 17 an attempt days earlier to bring down his unity government had failed to win majority backing inside the unnamed party behind it, after he briefed the king for three hours on Dec. 16, Reuters, Bernama and CNA reported. UMNO's deputy president said late Dec. 16 the party had not discussed leaving the government. Malaysia's next election is due by February 2028.",
+    "ja": "アンワル首相は12月17日、数日前にあった政権転覆の試みが、名指ししなかった政党内部で多数派の支持を得られず失敗したと述べ、16日に国王へ3時間説明したことを明かしたとReuters、Bernama、CNAが伝えた。UMNO副総裁は16日夜、連立離脱は議論していないとしている。次期総選挙は2028年2月までに実施される。"
+   },
+   "sources": [
+    "Reuters",
+    "Bernama",
+    "CNA"
+   ]
+  },
+  {
+   "id": "europe-ees-border-queues-warning-dec17",
+   "region": "Europe",
+   "place": "EU airports",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Airlines and airports warn EU border queues routinely run 60-90 minutes, over 3 hours at some hubs, ahead of Christmas rush",
+    "ja": "航空・空港団体、EU入出国システムの行列に警告　主要空港で常時60〜90分、一部で3時間超",
+    "fr": "Compagnies et aéroports alertent sur des files de 60 à 90 minutes aux frontières de l'UE, plus de 3 heures par endroits"
+   },
+   "summary": {
+    "en": "ACI EUROPE, Airlines for Europe, ERAA and IATA jointly urged the European Commission and member states on Dec. 17 to fix the Entry/Exit System, saying queues at many large airports routinely exceed 60-90 minutes and top three hours at some locations, Reuters reported. Nearly 25,000 flights a day are expected from Dec. 21 to Jan. 10, up 3.5% year on year. The groups cite WTTC research putting up to 41 million visitor arrivals and $45.4 billion in tourism spending at risk.",
+    "ja": "ACI EUROPE、Airlines for Europe、ERAA、IATAの4団体は12月17日、EU入出国システムの是正を欧州委員会と加盟国に要請したとReutersが伝えた。主要空港の国境審査の待ち時間は常時60〜90分、一部では3時間超とし、12月21日〜1月10日は1日平均約2万5000便（前年比3.5%増）が見込まれる。WTTCの調査では最大4100万人の訪問者と454億ドルの観光支出が脅かされるとした。"
+   },
+   "sources": [
+    "Reuters",
+    "Travel Weekly",
+    "Business Travel News Europe"
+   ]
+  },
   {
    "id": "png-papua-lng-fid-1385bn-dec17",
    "region": "Oceania",
@@ -16002,27 +16218,6 @@
     "ja": "UKMTOによると、12月14日17時（GMT）にオマーンのハサブ西方11海里で出航中のLNGタンカーが正体不明の飛翔体に被弾し機関室で火災が発生したが、乗員は全員無事だった。ナキラートは共同所有のアル・ハルサー号が同日ホルムズ海峡で正体不明の物体により損傷し、乗員に負傷者はいないと確認した。UKMTOは別のタンカー1隻も正体不明の飛翔体に被弾したが大きな損傷はなかったと報告した。カタール外務省はこの標的化を敵対行為と非難し、イランに近隣諸国への敵対行為の即時停止を求めた。イラン革命防衛隊海軍は夜間にタンカー2隻が機雷に触れて炎上したと主張したが、船名は示されておらず独立した裏付けはない。"
    },
    "tag": "ONGOING"
-  },
-  {
-   "date": "2026-12-14",
-   "field": "Politics",
-   "headline": {
-    "en": "EU agrees 22nd Russia sanctions package: 160+ listings, 74 more shadow-fleet ships",
-    "ja": "EU、第22次対ロシア制裁で合意　160超の指定と影の船団74隻追加"
-   },
-   "id": "eu-sanctions",
-   "place": "European Union / Russia",
-   "region": "Europe",
-   "sources": [
-    "Infobae / EFE",
-    "People's Daily French",
-    "Newsis"
-   ],
-   "summary": {
-    "en": "EU governments reached political agreement on a 22nd sanctions package: over 160 persons and entities, 74 more shadow-fleet vessels (735 total), visa bans on Russian combatants, and economic sanctions extended from six months to three years. Formal adoption is expected around Dec 17; a Danish-led tourist entry ban did not pass.",
-    "ja": "EU各国は第22次制裁で政治合意。160超の個人・団体、影の船団74隻追加（計735隻）、ロシア戦闘員への査証禁止、経済制裁の延長期間を6か月から3年に。正式採択は12月17日頃の見通しで、デンマーク主導の観光客入域禁止は通らなかった。"
-   },
-   "tag": "CONFIRMED"
   },
   {
    "date": "2026-12-15",
