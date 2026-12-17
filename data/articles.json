@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "france-televisions-strike-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Media",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France Televisions staff strike 24 hours as board votes 2027 budget after 47m euro funding cut",
+    "ja": "フランス・テレビジョン、交付金4700万ユーロ削減に反発し24時間スト",
+    "fr": "France Televisions en greve 24 heures le jour du vote du budget 2027"
+   },
+   "sources": [
+    "Le Monde"
+   ]
+  },
+  {
+   "id": "southsudan-pibor-fighting-dec16",
+   "region": "Africa",
+   "place": "Greater Pibor, South Sudan",
+   "field": "Conflict",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Fighting in South Sudan's Greater Pibor kills many, displaces thousands, officials say (single source)",
+    "ja": "南スーダン・ピボールで戦闘、多数死亡・数千人避難と当局（単一ソース）"
+   },
+   "sources": [
+    "AFP via World Today Journal"
+   ]
+  },
+  {
    "id": "turkey-rediscount-3675-dec17",
    "region": "Middle East",
    "place": "Ankara, Turkiye",
@@ -4598,9 +4629,50 @@
    ]
   }
  ],
- "edition": "2026-12-17 11:41 JST",
+ "edition": "2026-12-17 12:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "taiwan-gnss-stations-47-camps-dec17",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan identifies 47 navigation stations covering about 70 military camps",
+    "ja": "台湾、軍事施設約70か所をカバーするGNSS基準站47か所を特定",
+    "zh": "台灣特定47處導航基準站，覆蓋約70處軍事營區"
+   },
+   "summary": {
+    "en": "Taiwan's National Security Bureau said an overseas operator paid residents to install rooftop GNSS reference stations and that all 47 identified sites would face a crackdown. The bureau judged the network a national-security concern because it covered roughly 70 military camps.",
+    "ja": "台湾の国家安全局は、境外業者が金銭で住民を誘い屋上にGNSS基準站を設置させたとし、47か所を特定して全面取締りを行うと発表した。対象範囲には軍事営区約70か所が含まれるという。"
+   },
+   "sources": [
+    "Liberty Times",
+    "RTI"
+   ]
+  },
+  {
+   "id": "germany-gas-tender-213gw-storage-4495-dec16",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Energy",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany tenders 21.3 GW of extra gas supply as storage hits EU-low 44.95% (single source)",
+    "ja": "ドイツ、ガス貯蔵率44.95％でEU最低、21.3GWの追加調達入札へ（単一ソース）",
+    "de": "Deutschland schreibt 21,3 GW zusätzliches Gas aus, Speicherstand mit 44,95 % EU-Tief"
+   },
+   "summary": {
+    "en": "Germany's economy ministry announced on Dec. 16 a tender for additional gas supply options of 21.3 gigawatts for the second half of January, with bidding Dec. 17-22. German gas storage stood at 44.95%, the lowest of any EU member, Reuters reported citing the ministry and Gas Infrastructure Europe.",
+    "ja": "ドイツ経済省は16日、1月下旬向けに21.3ギガワットのガス追加供給オプションの入札を発表した。入札期間は17〜22日。ドイツのガス貯蔵率は44.95％でEU加盟国中最低だとロイターが報じた。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
   {
    "id": "us-senate-chinese-car-ban-2042-dec16",
    "region": "North America",
@@ -8240,21 +8312,19 @@
    "region": "Europe",
    "place": "Paris, France",
    "date": "2026-12-16",
-   "tag": "ONGOING",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Lecornu government survives all four Dec. 16 censure votes (145, 169, 134, 167; 288 needed); final budget adoption still pending",
-    "ja": "フランス、16日の不信任案4件すべて否決（145・169・134・167票、必要288票）　予算の最終成立は未完",
-    "fr": "Le gouvernement Lecornu survit aux quatre motions de censure du 16 décembre (145, 169, 134, 167 voix ; 288 requises)"
+    "en": "French government survives four censure motions (145/169/134/167 of 288 needed); 2027 budgets deemed adopted",
+    "ja": "フランス政府、4件の不信任案を退け2027年予算が採択扱いに",
+    "fr": "Le gouvernement survit a quatre motions de censure; les budgets 2027 reputes adoptes"
    },
    "sources": [
-    "Reuters (fr)",
-    "Anadolu",
-    "L'Internaute"
+    "Anadolu Agency"
    ],
    "field": "Politics",
    "summary": {
-    "en": "All four Dec. 16 censure motions against PM Sébastien Lecornu failed: social-security budget motions drew 145 and 169 votes, state-budget motions 134 and 167, against the 288 required, with the RN abstaining. Both texts are deemed adopted in new reading and went to the Senate on Dec. 16 afternoon; final reading back in the Assembly with a last 49.3 on each text was expected the same evening, with resulting censure votes on Friday Dec. 18, so final adoption is not yet complete.",
-    "ja": "16日のルコルニュ首相への不信任案4件はすべて否決された。社会保障予算で145票・169票、国家予算で134票・167票と、いずれも倒閣に必要な288票に届かず、国民連合（RN）は棄権した。両法案は新読会で可決扱いとなり16日午後に上院へ送られた。国民議会での最終読会と各法案への最後の49.3は同日夜、続く不信任案は18日金曜の見通しで、最終成立はまだ完了していない。"
+    "en": "The National Assembly rejected all four censure motions on Dec. 16 after the 49.3 procedure, with 145, 169, 134 and 167 votes against the 288 needed to topple the government, clearing the state and social-security budgets in new reading. The government has survived ten censure motions since Dec. 11.",
+    "ja": "国民議会は16日、49.3条手続き後の不信任案4件をいずれも否決した。賛成は145、169、134、167票で、政府打倒に必要な288票に届かなかった。これで国家予算と社会保障予算が採択扱いとなった。"
    }
   },
   {
@@ -8262,20 +8332,19 @@
    "region": "Asia",
    "place": "Japan",
    "field": "Politics",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Japan to add China, Russia and North Korea nuclear-trends section to revised defence strategy; cabinet decision aimed Dec. 18",
-    "ja": "日本、防衛戦略改定案に中露北朝鮮の核動向の節を新設へ　閣議決定は18日目標"
+    "en": "Japan ruling parties broadly approve revised security documents; nuclear-submarine conclusion eyed around fiscal 2027",
+    "ja": "与党、安保3文書改定案を大筋了承　原潜は27年度めどに結論案"
    },
    "summary": {
-    "en": "Japan's government on Dec. 16 presented a revised draft of its three security documents adding a new section on Chinese, Russian and North Korean nuclear weapons, citing China's arsenal rising from over 600 warheads now to possibly over 1,000 by 2030. The ruling LDP and Japan Innovation Party were expected to broadly agree on Dec. 17, with a Cabinet decision aimed for Dec. 18; the three non-nuclear principles are to be retained as policy, and a nuclear-submarine deadline is to be written in.",
-    "ja": "政府は12月16日、安全保障関連3文書の改定案を提示し、中国・ロシア・北朝鮮の核兵器に関する節を新設した。中国の核弾頭は現在の600発超から2030年までに1,000発超になる可能性が挙げられた。自民党と日本維新の会は17日に大筋合意し、18日の閣議決定を目指す見通し。非核三原則は政策として維持され、原子力潜水艦の期限も明記される予定。"
+    "en": "The LDP and Japan Innovation Party broadly accepted the government's revision of Japan's three security documents on Dec. 17, 47NEWS/Kyodo reported, with cabinet approval being arranged as early as Friday. A conclusion on nuclear-powered submarines is proposed for around fiscal 2027.",
+    "ja": "自民党と日本維新の会は17日の実務者協議で、安全保障関連3文書改定の政府案を大筋了承した。政府は早ければ金曜日の閣議決定を目指し、原子力潜水艦については2027年度をめどに結論を出す案が示された。"
    },
    "sources": [
-    "Sankei",
-    "Tokyo Shimbun",
-    "Yonhap (Kyodo)"
+    "47NEWS/Kyodo",
+    "Kyodo News"
    ]
   },
   {
