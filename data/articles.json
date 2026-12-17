@@ -1,6 +1,23 @@
 {
  "briefs": [
   {
+   "id": "australia-antisemitism-royal-commission-due-dec18",
+   "region": "Oceania",
+   "place": "Sydney, Australia",
+   "field": "Society / Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Australia's antisemitism royal commission final report due Dec. 18 after 348 witnesses and 20,000 submissions; release not yet confirmed",
+    "ja": "豪州の反ユダヤ主義に関する王立委員会、証人348人・意見2万件超を経て最終報告を12月18日に提出予定　公表は未確認"
+   },
+   "sources": [
+    "ABC News",
+    "SBS News",
+    "Straits Times"
+   ]
+  },
+  {
    "id": "taiwan-ex-dpp-spying-10y-dec18",
    "region": "Asia",
    "place": "Taipei, Taiwan",
@@ -6013,9 +6030,114 @@
    ]
   }
  ],
- "edition": "2026-12-18 06:41 JST",
+ "edition": "2026-12-18 07:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "us-canada-auto-tariff-delay-possible-dec17",
+   "region": "North America",
+   "place": "Toronto / Ottawa, Canada",
+   "field": "Trade / Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US ambassador says Jan. 1 50% tariff on Canadian vehicles could be delayed if talks progress",
+    "ja": "米大使、カナダ車への1月1日からの50%関税は協議進展なら延期もあり得ると発言",
+    "fr": "L'ambassadeur americain dit que le droit de 50% sur les vehicules canadiens prevu le 1er janvier pourrait etre reporte si les negociations avancent"
+   },
+   "summary": {
+    "en": "US Ambassador to Canada Pete Hoekstra said on Dec. 17 that the Trump administration could delay its Jan. 1 deadline to raise tariffs on Canadian cars, trucks and parts to 50% if trade negotiations make progress, AP reported. Prime Minister Mark Carney said talks at the Florida G20 on Dec. 15-16 made no progress and Canada will not accept a bad deal; the United States still bought about 70% of Canada's goods exports in September. No executive order implementing the 50% rate had been reported as of Dec. 17.",
+    "ja": "駐カナダ米大使ピート・フークストラ氏は12月17日、カナダの自動車・トラック・部品への関税を50%に引き上げる1月1日の期限について、通商協議が進展すればトランプ政権が延期する可能性もあると述べたとAPが報じた。マーク・カーニー首相は12月15〜16日のフロリダG20での協議は進展がなく、カナダは不利な合意を受け入れないと述べた。米国は9月時点でカナダの財輸出の約70%を購入していた。50%税率を実施する大統領令は12月17日時点で報じられていない。"
+   },
+   "sources": [
+    "AP via La Nacion",
+    "MotorQuant"
+   ]
+  },
+  {
+   "id": "italy-social-media-under13-ban-dec16",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Society / Technology",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Italy bans social media accounts for children under 13; ages 13-14 only via parent-linked accounts",
+    "ja": "イタリア、13歳未満のSNSアカウントを禁止　13〜14歳は親連携アカウントのみ"
+   },
+   "summary": {
+    "en": "Italy on Dec. 16 banned children under 13 from having social media accounts under a broader security decree from Prime Minister Giorgia Meloni's government, Reuters and AFP reported. Children aged 13 and 14 may use social media only through accounts linked to their parents, and independent accounts are permitted from age 15. Platforms must verify users' ages under guidelines communications regulator AGCOM will draw up within nine months; educational apps are exempt and the measures will not take effect immediately.",
+    "ja": "イタリアは12月16日、ジョルジャ・メローニ首相の政権による治安法令の一環として、13歳未満の子どもがSNSアカウントを持つことを禁止したとReutersとAFPが報じた。13〜14歳は親のアカウントに連携したアカウントでのみ利用でき、単独アカウントは15歳から認められる。事業者は、通信規制当局AGCOMが9か月以内に策定する指針に基づき年齢確認を行う必要があり、教育用アプリは対象外で、措置は即時には施行されない。"
+   },
+   "sources": [
+    "Reuters via Channel News Asia",
+    "AFP via Straits Times",
+    "The Hindu"
+   ]
+  },
+  {
+   "id": "pakistan-airspace-ban-india-jan24-dec17",
+   "region": "Asia",
+   "place": "Islamabad, Pakistan",
+   "field": "Politics / Transport",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Pakistan extends airspace ban on Indian aircraft to Jan. 24, 2027",
+    "ja": "パキスタン、インド機への領空閉鎖を2027年1月24日まで延長",
+    "hi": "Pakistan ne Bharatiya vimanon par vayu kshetra pratibandh 24 January 2027 tak badhaya"
+   },
+   "summary": {
+    "en": "Pakistan on Dec. 17 extended its ban on Indian aircraft using its airspace for another month, until 04:59 Pakistan time on Jan. 24, 2027, in a Notice to Airmen from the Pakistan Airports Authority, Dawn and The Hindu reported. The previous extension was due to expire on Dec. 24. The ban covers Indian-registered aircraft and aircraft owned, operated or leased by Indian airlines or operators, including military flights, across both the Karachi and Lahore flight information regions.",
+    "ja": "パキスタンは12月17日、パキスタン空港当局の航空情報（NOTAM）により、インド機の領空使用禁止をさらに1か月、2027年1月24日午前4時59分（パキスタン時間）まで延長したとDawnとThe Hinduが報じた。前回の延長は12月24日に期限を迎える予定だった。禁止対象はインド登録機と、インドの航空会社・運航者が所有・運航・リースする航空機で、軍用機を含み、カラチとラホールの両飛行情報区に及ぶ。"
+   },
+   "sources": [
+    "Dawn",
+    "The Hindu",
+    "Express Tribune"
+   ]
+  },
+  {
+   "id": "un-loss-damage-fund-first-836m-dec17",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "field": "Climate / Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN loss and damage fund approves first $83.6m for five countries",
+    "ja": "国連の損失・損害基金、5か国向けに初の8,360万ドルを承認"
+   },
+   "summary": {
+    "en": "The Fund for Responding to Loss and Damage, set up under the UN climate convention in 2022, approved its first funding requests totalling $83.6 million at its board meeting in Manila on Dec. 17, AFP and the fund reported: $20 million each for Somalia and Jamaica, $19 million for Ivory Coast, $18.2 million for Vanuatu and $6.4 million for Armenia. The fund said 70% would go to small island nations and least developed countries, with the next round of approvals due in March 2027; no money has yet been paid out.",
+    "ja": "2022年に国連気候変動枠組条約の下で設立された損失・損害対応基金は12月17日、マニラでの理事会で初の資金申請として総額8,360万ドルを承認したとAFPと基金が報じた。内訳はソマリアとジャマイカが各2,000万ドル、コートジボワール1,900万ドル、バヌアツ1,820万ドル、アルメニア640万ドル。基金によると70%が小島嶼国と後発開発途上国向けで、次回の承認は2027年3月の予定。資金はまだ支払われていない。"
+   },
+   "sources": [
+    "AFP via ABS-CBN",
+    "Fund for Responding to Loss and Damage",
+    "BBC via The Nation Africa"
+   ]
+  },
+  {
+   "id": "nz-record-opening-stand-adelaide-dec17",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Latham and Conway set record opening stand as New Zealand reach 240-4 in Adelaide Test",
+    "ja": "レーサムとコンウェイが記録的なオープニングパートナーシップ、NZはアデレードで240-4"
+   },
+   "summary": {
+    "en": "New Zealand closed day one of the second Test against Australia at Adelaide Oval on 240-4 on Dec. 17, after Tom Latham (82) and Devon Conway (61) put on 134, New Zealand's best-ever opening partnership in a Test against Australia, AFP reported. Mitchell Starc took 2-46 but limped off late; Australia are already without Pat Cummins and Josh Hazlewood, and New Zealand have not won a Test in Australia since 2011.",
+    "ja": "ニュージーランドは12月17日、アデレード・オーバルでのオーストラリアとの第2テスト初日を240-4で終えた。トム・レーサム（82）とデボン・コンウェイ（61）が134点を挙げ、対オーストラリアのテストにおけるNZ史上最高のオープニングパートナーシップとなったとAFPが報じた。ミッチェル・スタークは2-46を記録したが終盤に足を引きずって退場。オーストラリアはすでにパット・カミンズとジョシュ・ヘイズルウッドを欠いており、NZは2011年以来オーストラリアでテストに勝っていない。"
+   },
+   "sources": [
+    "AFP via The Daily Star",
+    "Cricket World"
+   ]
+  },
   {
    "id": "australia-duggan-extradited-us-dec17",
    "region": "Oceania",
