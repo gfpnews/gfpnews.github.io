@@ -6031,9 +6031,75 @@
    ]
   }
  ],
- "edition": "2026-12-18 08:11 JST",
+ "edition": "2026-12-18 08:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-security-docs-nuclear-sub-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics / Defence",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan ruling parties approve revised security documents; nuclear-submarine decision by fiscal 2027, cabinet adoption set for Dec. 18",
+    "ja": "安保3文書改定、与党が政府案了承　原潜導入は2027年度めどに結論、18日に閣議決定へ",
+    "es": "Los partidos gobernantes de Japón aprueban los documentos de seguridad revisados; decisión sobre submarinos nucleares en el año fiscal 2027"
+   },
+   "summary": {
+    "en": "The LDP and Japan Innovation Party approved the government's draft revision of the three security documents on Dec. 17, with cabinet adoption planned for Dec. 18. On nuclear-powered submarines the draft says a conclusion will be reached around fiscal 2027 after examining consistency with the Atomic Energy Basic Act, technical feasibility and cost; a VLS-equipped submarine is envisaged if adopted. The three non-nuclear principles are stated as maintained, with no explicit emergency exception for nuclear introduction, while wording on strengthening US extended deterrence was added.",
+    "ja": "自民党と日本維新の会は12月17日の実務者協議で安保関連3文書改定の政府案を了承し、政府は18日に閣議決定する方針。原子力潜水艦については、原子力基本法との整合性や技術的実現可能性、経費を検討し、2027年度をめどに結論を得ると明記。導入する場合は垂直ミサイル発射システム搭載潜水艦の動力化が想定される。非核三原則は「堅持する」とのみ記し、持ち込み例外の明文化は見送る一方、米国の拡大抑止の実効性強化の文言が追加された。"
+   },
+   "sources": [
+    "Nikkei",
+    "Kyodo via Okinawa Times",
+    "Sankei News",
+    "nippon.com (Jiji)"
+   ]
+  },
+  {
+   "id": "spain-vox-hq-eppo-search-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics / Justice",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU prosecutors send Spanish police into Vox headquarters in Madrid over suspected EU-budget fraud",
+    "ja": "欧州検察、EU予算詐欺の疑いでスペインVox本部に警察を派遣　マドリードで10時間超の捜索",
+    "es": "La Fiscalía Europea envía a la Policía a la sede de Vox en Madrid por presunto fraude al presupuesto de la UE"
+   },
+   "summary": {
+    "en": "Spain's UDEF economic-crime police spent more than ten hours at the Madrid headquarters of the far-right Vox party on Dec. 17 at the request of the European Public Prosecutor's Office, which is investigating possible fraud against the EU budget, misappropriation of public funds and document forgery. Investigators sought documentation and emails on the hiring of three advisers, examining whether EU funds paid staff in Spain who did not work for Vox MEPs. A day earlier the EPPO had asked the European Parliament to lift the immunity of Vox delegation head Jorge Buxade. Vox said it would cooperate fully and denied irregularities.",
+    "ja": "スペイン警察の経済・財政犯罪捜査部隊（UDEF）は12月17日、欧州検察庁（EPPO）の要請でマドリードの右派政党Vox本部に10時間超入り、EU予算に対する詐欺、公金横領、文書偽造の疑いを捜査した。焦点は顧問3人の雇用に関する文書とメールで、欧州議会議員のために働いていないスペイン国内スタッフにEU資金が支払われていないかを調べている。前日、EPPOはVox代表団長ホルヘ・ブクサデ氏の免責特権解除を欧州議会に要請していた。Voxは全面協力の姿勢を示し、不正を否定している。"
+   },
+   "sources": [
+    "Reuters via La Nacion",
+    "El Pais",
+    "Infobae / Europa Press"
+   ]
+  },
+  {
+   "id": "india-modi-welcome-cancelled-mine-dec17",
+   "region": "Asia",
+   "place": "New Delhi / Asansol, India",
+   "field": "Politics / Disaster",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India cancels ministers' airport welcome for Modi's Dec. 18 return after Bengal mine explosion",
+    "ja": "インド、モディ首相帰国時の閣僚出迎えを中止　西ベンガル炭鉱爆発を受け",
+    "hi": "बंगाल खदान विस्फोट के बाद मोदी के स्वागत कार्यक्रम को रद्द किया गया"
+   },
+   "summary": {
+    "en": "The planned welcome by Union ministers for Prime Minister Narendra Modi at Delhi's IGI Airport on the morning of Dec. 18 was cancelled because of the Dec. 13 explosion at the Chinakuri No. 3 underground mine in West Bengal's Asansol area, official sources said on Dec. 17. Modi returns from a four-nation tour during which India signed trade deals with Canada, the US and the EU. Death tolls differed between reports on Dec. 17: The Hindu reported 36 workers killed with 29 feared trapped, while PTI via ThePrint reported 33 killed and 29 trapped.",
+    "ja": "インド政府関係者は12月17日、モディ首相が18日朝にデリーのIGI空港へ帰国する際の閣僚による出迎え行事を、西ベンガル州アサンソールのチナクリ第3炭鉱で13日に起きた爆発事故を受けて中止したと明らかにした。モディ首相はカナダ、米国、EUと貿易協定を結んだ4か国歴訪からの帰国。死者数は17日時点で報道により異なり、ヒンドゥー紙は36人死亡・29人閉じ込めの恐れ、PTI（ザ・プリント経由）は33人死亡・29人閉じ込めと伝えた。"
+   },
+   "sources": [
+    "The Hindu",
+    "PTI via ThePrint"
+   ]
+  },
   {
    "id": "ukraine-152-drones-12-killed-dec17",
    "region": "Europe",
