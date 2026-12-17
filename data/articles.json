@@ -1840,14 +1840,16 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil 2027 budget final report sets R$68.9bn in parliamentary amendments, R$108.5bn surplus; vote Dec. 17",
-    "ja": "ブラジル2027年予算の最終報告、議員修正枠689億レアル・黒字1,085億レアル　17日に採決へ",
-    "pt": "Relatório final do Orçamento de 2027 prevê R$ 68,9 bi em emendas e superávit de R$ 108,5 bi; votação nesta quinta"
+    "en": "Brazil budget committee approves 2027 budget with R$68.7bn in amendments; joint-session vote still pending",
+    "ja": "ブラジル合同予算委、2027年予算を承認　議員修正枠687億レアル、合同会議の採決はこれから",
+    "pt": "CMO aprova Orçamento de 2027 com R$ 68,7 bi em emendas; votação em sessão conjunta ainda pendente"
    },
    "sources": [
     "Times Brasil/CNBC",
     "Agencia Senado",
-    "UOL Economia"
+    "UOL Economia",
+    "g1",
+    "CNN Brasil"
    ]
   },
   {
@@ -5802,9 +5804,79 @@
    ]
   }
  ],
- "edition": "2026-12-18 03:41 JST",
+ "edition": "2026-12-18 04:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "us-epstein-act-ii-veto-dec16",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Congress overrides Trump's Epstein-files veto: House 415-5, Senate 98-1, bill becomes law",
+    "ja": "米議会、エプスタイン文書法案へのトランプ氏の拒否権を覆す　下院415対5・上院98対1で成立",
+    "es": "El Congreso de EE. UU. anula el veto de Trump a la ley de archivos Epstein: 415-5 y 98-1; ya es ley",
+    "pt": "Congresso dos EUA derruba veto de Trump à lei dos arquivos Epstein: 415 a 5 e 98 a 1; texto vira lei"
+   },
+   "summary": {
+    "en": "Congress overrode President Donald Trump's veto of the Epstein Files Transparency Act II on Dec. 17, the House voting 415-5 and the Senate 98-1 hours later, far above the two-thirds required in each chamber; the bill became law without his signature. Senator Tommy Tuberville of Alabama cast the lone Senate no vote. The law lets Epstein survivors, state attorneys general and district attorneys, and members of Congress sue the Justice Department over withheld or improperly redacted records. It is the first veto override of Trump's second term. Attorney General Todd Blanche said the department may challenge the law in court.",
+    "ja": "米議会は12月17日、エプスタイン文書透明化法IIへのトランプ大統領の拒否権を覆した。下院は415対5、上院は数時間後に98対1で、いずれも必要な3分の2を大きく上回り、法案は大統領の署名なしに成立した。上院で反対したのはアラバマ州選出のトミー・タバービル議員のみ。新法により、被害者、州司法長官・地方検事、連邦議員は、司法省が開示を拒んだり不適切に黒塗りした文書について提訴できる。トランプ政権2期目で初の拒否権覆しとなる。ブランチ司法長官は法廷で争う可能性を示した。"
+   },
+   "sources": [
+    "CNN",
+    "USA Today",
+    "AP",
+    "Reuters",
+    "Al Jazeera",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "mexico-banxico-holds-625-dec17",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Banxico holds benchmark rate at 6.25% in final decision of 2026",
+    "ja": "メキシコ中銀、政策金利6.25%で据え置き　2026年最後の決定",
+    "es": "Banxico mantiene la tasa de referencia en 6,25% en su última decisión de 2026"
+   },
+   "summary": {
+    "en": "The Bank of Mexico kept its overnight interbank rate unchanged at 6.25% on Dec. 17, its eighth and final monetary-policy decision of 2026, after a 25-basis-point cut in November that had split the board 3-2. November inflation stood at 3.88% year on year, inside the bank's 3% target band of plus or minus one point, and the peso traded near 20 per dollar. It was the last decision for deputy governor Jonathan Heath after eight years on the board; minutes are due Jan. 7, 2027.",
+    "ja": "メキシコ銀行（中銀）は12月17日、政策金利を6.25%で据え置いた。2026年8回目で最後の金融政策決定で、11月には3対2の僅差で0.25ポイント利下げしていた。11月のインフレ率は前年比3.88%で、目標3%±1ポイントの範囲内。ペソは1ドル20ペソ近辺で推移した。8年在任したジョナサン・ヒース副総裁にとって最後の決定となり、議事要旨は2027年1月7日公表予定。"
+   },
+   "sources": [
+    "N+",
+    "El Economista",
+    "Bloomberg Linea"
+   ]
+  },
+  {
+   "id": "france-ecj-nitrates-drinking-water-dec17",
+   "region": "Europe",
+   "place": "Luxembourg / Paris, France",
+   "field": "Environment",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EU court condemns France over nitrate levels in drinking water in 102 supply units",
+    "ja": "EU司法裁、飲料水の硝酸塩濃度でフランスに違反判決　102の給水区域",
+    "fr": "La CJUE condamne la France pour les nitrates dans l'eau potable de 102 unités de distribution"
+   },
+   "summary": {
+    "en": "The Court of Justice of the European Union ruled on Dec. 17 that France failed its drinking-water obligations, not ensuring compliance with the 50 mg/litre nitrate limit in 102 of the 107 distribution units covered by the Commission's 2024 proceedings across seven regions. The court said corrective measures were not taken as quickly as possible in the 107 units and that in four of them the health of pregnant women and infants was not protected. France must also pay two-thirds of the Commission's costs; financial sanctions could follow in a later judgment.",
+    "ja": "欧州連合司法裁判所は12月17日、フランスが飲料水の義務を果たしていないと判決した。欧州委員会が2024年に提訴した7地域107の給水区域のうち102で、硝酸塩の上限50mg/Lへの適合が確保されていなかった。裁判所は107区域で是正措置が可能な限り速やかに取られず、うち4区域では妊婦と乳児の健康が守られなかったとした。フランスは委員会側費用の3分の2も負担し、制裁金は後の判決で課される可能性がある。"
+   },
+   "sources": [
+    "Le Monde",
+    "franceinfo",
+    "Politika/Tanjug"
+   ]
+  },
   {
    "id": "france-child-sex-crimes-imprescriptible-dec17",
    "region": "Europe",
@@ -5933,31 +6005,6 @@
     "UOL Tilt",
     "Xinhua Portuguese",
     "BRA1"
-   ]
-  },
-  {
-   "id": "us-epstein-act-ii-veto-dec16",
-   "region": "Americas",
-   "place": "Washington, United States",
-   "field": "Politics",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "US House overrides Trump's Epstein-files veto 415-5, sending bill to Senate",
-    "ja": "米下院、エプスタイン文書法案へのトランプ氏の拒否権を415対5で覆す　上院へ",
-    "es": "La Cámara de EE. UU. anula el veto de Trump a la ley de archivos Epstein por 415-5; pasa al Senado",
-    "pt": "Câmara dos EUA derruba veto de Trump à lei dos arquivos Epstein por 415 a 5; texto vai ao Senado"
-   },
-   "summary": {
-    "en": "The House voted 415-5 on Dec. 17 to override President Donald Trump's veto of the Epstein Files Transparency Act II, far above the two-thirds required, with five Republicans voting no. The bill, which passed the House 419-4 and the Senate unanimously earlier in December, now goes to the Senate, where Majority Leader John Thune said it would be taken up 'as soon as we can', with no time set. Trump vetoed it minutes before a midnight deadline on Dec. 16 and said on Dec. 17 he would veto it again, though the Constitution provides no second veto once Congress overrides. Attorney General Todd Blanche said on Dec. 17 the Justice Department may legally challenge parts of the bill if Congress completes the override, Reuters reported. The Senate began its override vote on the afternoon of Dec. 17; no tally had been reported by early Dec. 18 JST, and two-thirds (67 of 100 senators) is required to complete the override.",
-    "ja": "米下院は12月17日、エプスタイン文書透明化法IIに対するトランプ大統領の拒否権を415対5で覆した。必要な3分の2を大きく上回り、反対は共和党5人のみ。法案は12月初めに下院419対4、上院全会一致で可決されており、次は上院の採決に移る。共和党のスーン院内総務は「できるだけ早く」取り上げると述べたが時期は未定。トランプ氏は16日深夜、期限直前に拒否権を行使し、17日には再び拒否すると述べたが、議会が覆せば憲法上2度目の拒否権はない。 ブランシュ司法長官は17日、議会が拒否権覆しを完了すれば司法省が法案の一部を法的に争う可能性があると述べたとロイターが報じた。 上院は17日午後に拒否権覆しの投票を開始したが、18日未明（日本時間）時点で票数は報じられていない。成立には3分の2（100議席中67票）が必要。"
-   },
-   "sources": [
-    "CNN",
-    "USA Today",
-    "AP",
-    "Reuters",
-    "Al Jazeera"
    ]
   },
   {
