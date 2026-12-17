@@ -8,11 +8,11 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Australia's antisemitism royal commission final report due Dec. 18 after 348 witnesses and 20,000 submissions; release not yet confirmed",
-    "ja": "豪州の反ユダヤ主義に関する王立委員会、証人348人・意見2万件超を経て最終報告を12月18日に提出予定　公表は未確認"
+    "en": "Australia's antisemitism royal commission delivers final report Dec. 18 after 348 witnesses and 20,203 submissions; findings not yet public",
+    "ja": "豪州の反ユダヤ主義に関する王立委員会、証人348人・意見20,203件を経て12月18日に最終報告を提出　内容は未公表"
    },
    "sources": [
-    "ABC News",
+    "ABC News (live coverage)",
     "SBS News",
     "Straits Times"
    ]
@@ -5555,12 +5555,13 @@
    "date": "2026-12-14",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "US Senate advances five-year farm bill 83-6; SNAP cost-sharing delayed two years, final vote expected this week",
-    "ja": "米上院、5年農業法案を83対6で前進　SNAP費用分担は2年延期、最終採決は今週の見通し"
+    "en": "US Senate advances five-year farm bill 92-7 in cloture vote; final passage vote timing not announced",
+    "ja": "米上院、5年間の農業法案を92対7で前進　最終採決の日程は未発表"
    },
    "sources": [
-    "The Hill",
-    "Agri-Pulse"
+    "Reuters",
+    "Agri-Pulse",
+    "Senate Daily Press"
    ]
   },
   {
@@ -6030,9 +6031,77 @@
    ]
   }
  ],
- "edition": "2026-12-18 07:41 JST",
+ "edition": "2026-12-18 08:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "ukraine-152-drones-12-killed-dec17",
+   "region": "Europe",
+   "place": "Kyiv / Zaporizhzhia / Kharkiv, Ukraine",
+   "field": "War / Ukraine",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russia launches 152 drones overnight; 12 killed and 73 injured across Ukraine, seven regions lose power",
+    "ja": "ロシア、夜間にドローン152機　ウクライナ全土で12人死亡・73人負傷、7州で停電",
+    "es": "Rusia lanza 152 drones en una noche; 12 muertos y 73 heridos en Ucrania y siete regiones sin electricidad"
+   },
+   "summary": {
+    "en": "Russia launched 152 drones, including 90 jet-powered, overnight Dec. 16-17; Ukraine's air force said 105 were downed or suppressed by 08:30, with hits at 19 locations and debris at 8, leaving consumers without power in seven oblasts. The Kyiv Independent tallied 12 killed, including a child, and at least 73 injured, including four children; Zaporizhzhia Oblast reported 748 drone and artillery attacks on 47 settlements, and Kharkiv Oblast four killed and 25 injured. No tally for the night of Dec. 17-18 had been published by the morning of Dec. 18 JST.",
+    "ja": "ロシアは12月16日夜から17日にかけて、ジェット推進型90機を含むドローン152機を発射した。ウクライナ空軍によると午前8時30分までに105機を撃墜・無力化したが、19か所に着弾、8か所に残骸が落下し、7州で停電が発生した。キーウ・インディペンデント集計では子ども1人を含む12人が死亡、子ども4人を含む少なくとも73人が負傷。ザポリージャ州では47集落に748回のドローン・砲撃、ハルキウ州では4人死亡・25人負傷とされる。17日夜〜18日の集計は日本時間18日朝時点で未公表。"
+   },
+   "sources": [
+    "Kyiv Independent",
+    "Kyiv Post",
+    "Ukrainian Air Force via press"
+   ]
+  },
+  {
+   "id": "philippines-bsp-hike-575-dec17",
+   "region": "Asia-Pacific",
+   "place": "Manila, Philippines",
+   "field": "Economy / Central bank",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Philippines central bank raises rate 25bp to 5.75%, fifth straight hike as inflation stays at 7.4%",
+    "ja": "フィリピン中銀、0.25%利上げで5.75%に　5会合連続、インフレ率7.4%の高止まりで",
+    "es": "El banco central de Filipinas sube la tasa 25 puntos basicos al 5,75%, quinta subida seguida con inflacion del 7,4%"
+   },
+   "summary": {
+    "en": "The Bangko Sentral ng Pilipinas raised its benchmark rate by 25 basis points to 5.75% on Dec. 17, its fifth consecutive increase and a cumulative 150bp of tightening in 2026, with deposit and lending facilities at 5.25% and 6.25%. November inflation was 7.4% year on year (October 7.8%) and core inflation 5.4%; the bank cut its 2026 inflation forecast to 5.9% from 6.1%.",
+    "ja": "フィリピン中央銀行は12月17日、政策金利を0.25ポイント引き上げて5.75%とした。5会合連続の利上げで、2026年の累計引き上げ幅は1.50ポイント。預金・貸出ファシリティは5.25%と6.25%。11月のインフレ率は前年比7.4%（10月7.8%）、コアは5.4%。中銀は2026年のインフレ見通しを6.1%から5.9%に下方修正した。"
+   },
+   "sources": [
+    "Rappler",
+    "Philippine Daily Inquirer",
+    "Channel NewsAsia / Reuters"
+   ]
+  },
+  {
+   "id": "brazil-congress-overrides-lula-vetoes-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics / Economy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Congress overrides Lula vetoes, restoring 8% pay rises for judiciary and prosecution staff in 2027 and 2028",
+    "ja": "ブラジル議会、ルーラ大統領の拒否権を覆す　司法・検察職員の2027年・28年各8%昇給を復活",
+    "pt": "Congresso derruba vetos de Lula e restaura reajustes de 8% para servidores do Judiciario e do MPU em 2027 e 2028",
+    "es": "El Congreso de Brasil anula vetos de Lula y restaura subidas del 8% para el Poder Judicial y la fiscalia en 2027 y 2028"
+   },
+   "summary": {
+    "en": "In its last joint session of 2026 on Dec. 17, Brazil's Congress overrode President Lula's vetoes blocking 8% pay rises for federal judiciary and public-prosecution staff in July 2027 and July 2028. The judiciary veto fell by 445 and 444 votes in the Chamber and 64 in the Senate, and the prosecution veto by 444 and 444 in the Chamber and 64 in the Senate, far above the 257/41 constitutional thresholds. Reports put the wider tally at 11 vetoes overturned, 6 partially overturned and 23 upheld, though one outlet counted 12; other restored items reportedly include semiconductor incentives extended to 2073. The final joint-session result on the 2027 budget (LOA) and budget guidelines law (LDO) had not yet been reported.",
+    "ja": "ブラジル議会は12月17日、2026年最後の合同会議で、連邦司法職員と検察職員の2027年7月・2028年7月の各8%昇給を止めていたルーラ大統領の拒否権を覆した。司法分は下院445票・444票、上院64票、検察分は下院444票・444票、上院64票で、いずれも憲法上の要件（下院257票・上院41票）を大きく上回った。全体では拒否権11件が覆され、6件が部分的に覆され、23件が維持されたとの報道がある（12件とする報道もあり）。半導体優遇の2073年までの延長も復活したとされる。2027年予算（LOA）と予算指針法（LDO）の合同会議の最終結果は未報。",
+    "pt": "Na ultima sessao conjunta de 2026, em 17 de dezembro, o Congresso derrubou os vetos do presidente Lula que barravam reajustes de 8% para servidores do Judiciario federal e do Ministerio Publico da Uniao em julho de 2027 e julho de 2028. O veto do Judiciario caiu por 445 e 444 votos na Camara e 64 no Senado; o do MPU, por 444 e 444 na Camara e 64 no Senado, bem acima dos minimos constitucionais de 257 e 41. Relatos apontam 11 vetos derrubados, 6 parcialmente derrubados e 23 mantidos, embora um veiculo tenha contado 12. O resultado final da votacao conjunta do Orcamento de 2027 (LOA) e da LDO ainda nao havia sido divulgado."
+   },
+   "sources": [
+    "O Segundo Noticias (Congresso Nacional / Agencia Senado)",
+    "ASSEJUS",
+    "g1 (tally via aggregators)"
+   ]
+  },
   {
    "id": "ecuador-opposition-guayaquil-fraud-claim-dec17",
    "region": "South America",
@@ -7258,20 +7327,18 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Maduro asks New York judge to dismiss drug and torture charges on sovereign-immunity grounds",
-    "ja": "マドゥロ氏、主権免除を理由に麻薬・拷問罪の棄却をNY連邦地裁に請求",
+    "en": "Maduro immunity hearing ends without ruling; New York judge reserves decision on drug and torture charges",
+    "ja": "マドゥーロ氏の免責審理、判断出ず　ニューヨークの判事が麻薬・拷問容疑の判断を保留",
     "es": "Maduro pide a una jueza de Nueva York desestimar los cargos por narcotráfico y tortura alegando inmunidad soberana"
    },
    "summary": {
-    "en": "Ousted Venezuelan President Nicolás Maduro and his wife Cilia Flores were due in Manhattan federal court at 11 a.m. ET Dec. 17 to argue sovereign immunity bars drug-trafficking and torture charges. Judge Analisa Torres, who took over after Judge Alvin Hellerstein died Oct. 28 at 92, has not ruled; trial is pencilled in for June 2027 and a conviction could mean life in prison. At the Dec. 17 hearing Judge Torres questioned the defence on Venezuela's current government not asserting immunity for Maduro, while prosecutors argued the US executive has determined neither defendant is entitled to it; she issued no ruling. Trial is set for June 14, 2027, and either side may appeal an adverse immunity decision, which would likely delay it, AP and Reuters reported.",
-    "ja": "失脚したベネズエラのマドゥロ前大統領と妻シリア・フローレス氏は12月17日11時（米東部）、マンハッタン連邦地裁で主権免除による麻薬密輸・拷問罪の棄却を求める審理に臨む予定。10月28日に92歳で死去したヘラースタイン判事の後任トーレス判事は未判断で、公判は2027年6月の見通し、有罪なら終身刑もあり得る。 17日の審理でトーレス判事は、ベネズエラ現政権がマドゥロ氏の免除を主張していない点を弁護側に問い、検察は米行政府が両被告とも免除なしと判断していると主張したが、判断は示されなかった。公判は2027年6月14日開始予定で、免除をめぐる不利な決定には控訴も可能であり、その場合は公判が遅れる見通しだとAPとロイターが報じた。"
+    "en": "Judge Analisa Torres heard arguments on Dec. 17 on whether Nicolas Maduro and Cilia Flores are immune from US drug-trafficking and torture charges and reserved her ruling, to be issued in due course. Prosecutors argue Washington has not recognised Maduro since 2019 and Venezuela's current government has not asserted immunity for him; the defence says non-recognition does not decide immunity under international law. Both plead not guilty to five counts and are held without bail in Brooklyn; trial is pencilled for June 14, 2027, and an appeal by either side would likely delay it.",
+    "ja": "アナリサ・トーレス判事は12月17日、ニコラス・マドゥーロ氏とシリア・フローレス氏に米国の麻薬密輸・拷問容疑からの免責があるか審理し、判断を保留した。検察は、ワシントンが2019年以降マドゥーロ氏を承認しておらず、ベネズエラ現政府も免責を主張していないと反論。弁護側は不承認が国際法上の免責を決めるものではないと主張する。両氏は5件の訴因に無罪を主張し、ブルックリンで保釈なしに拘束されている。公判は2027年6月14日予定で、控訴があれば遅れる見通し。"
    },
    "sources": [
-    "Reuters via Straits Times",
-    "Al Jazeera",
-    "AFP via Malay Mail",
-    "AP",
-    "Reuters"
+    "Reuters via ThePrint",
+    "Straits Times",
+    "Inner City Press"
    ]
   },
   {
