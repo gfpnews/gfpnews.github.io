@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "germany-mpox-828-four-year-high-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Health",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Confirmed mpox infections in Germany reach 828 this year, a four-year high, RKI data show (single source)",
+    "ja": "ドイツのエムポックス感染、今年828件で4年ぶりの高水準＝RKI（単一ソース）"
+   },
+   "sources": [
+    "The Berlin Eye citing Robert Koch Institute"
+   ]
+  },
+  {
+   "id": "panama-growth-61pct-jan-sep-dec17",
+   "region": "North America",
+   "place": "Panama City, Panama",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Panama economy grew 6.1% in January-September and 7.1% year-on-year in Q3, INEC figures show (single source)",
+    "ja": "パナマ経済、1〜9月6.1％成長・第3四半期は前年比7.1％増＝INEC（単一ソース）",
+    "es": "La economia de Panama crecio 6,1% entre enero y septiembre y 7,1% interanual en el tercer trimestre, segun el INEC"
+   },
+   "sources": [
+    "La Prensa Panama citing INEC",
+    "UN News (ECLAC regional context)"
+   ]
+  },
+  {
    "id": "us-epstein-act-ii-deadline-dec16",
    "region": "Americas",
    "place": "United States",
@@ -4718,7 +4750,7 @@
    ]
   }
  ],
- "edition": "2026-12-17 13:11 JST",
+ "edition": "2026-12-17 13:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -4741,6 +4773,49 @@
     "Washington Examiner",
     "CNN",
     "Daily Caller / The Hill"
+   ]
+  },
+  {
+   "id": "haiti-carrefour-operation",
+   "region": "North America",
+   "place": "Haiti",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "More than 30,000 flee gang violence around Port-au-Prince in two weeks, UN says; 297 killed in Carrefour operation",
+    "ja": "ハイチ首都近郊、2週間で3万人超が避難＝国連　カルフールの作戦で297人死亡",
+    "es": "ONU: 297 muertos y 150 heridos en una operación de nueve días contra pandillas cerca de Puerto Príncipe",
+    "fr": "ONU : 297 morts et 150 blessés lors d'une opération de neuf jours contre les gangs près de Port-au-Prince"
+   },
+   "summary": {
+    "en": "The UN said on Dec. 16 that more than 30,000 people have been displaced in Port-au-Prince and neighbouring Carrefour since Nov. 30, nearly double the roughly 17,000 counted on Dec. 13. An anti-gang operation in Carrefour by Haitian security forces, supported by Salvadoran troops and a private security firm, left at least 297 dead and 150 wounded between Dec. 2 and 10, and about 90% of schools there remained closed on Dec. 14, leaving more than 127,000 children out of class. Figures are preliminary UN counts.",
+    "ja": "国連は12月16日、11月30日以降にハイチの首都ポルトープランスと隣接するカルフールで避難した人が3万人を超え、12月13日時点の約1万7000人からほぼ倍増したと発表した。カルフールではエルサルバドル軍と民間警備会社の支援を受けた治安部隊の対ギャング作戦で12月2〜10日に少なくとも297人が死亡、150人が負傷し、14日時点で同地の学校の約9割が閉鎖され、12万7000人超の子どもが授業を受けられていない。いずれも国連の暫定集計である。"
+   },
+   "sources": [
+    "UN News",
+    "Infobae / EFE",
+    "El Nuevo Dia",
+    "Hoy (Dominican Republic)"
+   ]
+  },
+  {
+   "id": "japan-tax-revenue-90tn-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan national tax revenue to exceed 90 trillion yen for first time in FY2026 (single source: NHK)",
+    "ja": "国の税収、2026年度に初めて90兆円超えの見通し（単一ソース＝NHK）"
+   },
+   "summary": {
+    "en": "Japan's national tax revenue for fiscal 2026 is expected to exceed its initial estimate and top 90 trillion yen for the first time, NHK reported on Dec. 17, as strong corporate profits lift corporate tax receipts, with income and consumption tax revenue also rising. This is a single-source report of an outlook figure, not a final settlement; no second outlet had confirmed the 90 trillion yen threshold at publication time.",
+    "ja": "2026年度の国の税収が当初の見込みを上回り、初めて90兆円を超える見通しだとNHKが17日に報じた。好調な企業収益で法人税収が伸び、所得税・消費税収も増えているという。見通し段階の数字で、単一ソースの報道であり、決算確定値ではない。"
+   },
+   "sources": [
+    "NHK"
    ]
   },
   {
@@ -4782,6 +4857,27 @@
    "sources": [
     "Asahi Shimbun",
     "Jiji Press"
+   ]
+  },
+  {
+   "id": "japan-boj-hike-expected",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bank of Japan opens Dec. 17-18 meeting, expected to raise policy rate to about 1.5% on Friday",
+    "ja": "日銀、17日から金融政策決定会合　18日に政策金利1.5％程度へ利上げの見通し"
+   },
+   "summary": {
+    "en": "The Bank of Japan opened its Dec. 17-18 policy meeting on Thursday, with a rate hike expected for the first time in three months, lifting the policy rate to about 1.5% - a level unseen since 1995 - to head off further price rises, Japanese broadcasters reported. Governor Ueda's Dec. 18 press conference on the pace of further hikes is the focus. This remains an expectation, not a decision.",
+    "ja": "日本銀行は17日から金融政策決定会合を開いた。3カ月ぶりの利上げで政策金利を1.5％程度（1995年以来の水準）に引き上げ、物価上昇の加速を抑える見通しと報じられている。焦点は18日の植田総裁会見で示される追加利上げのペース観で、現時点では決定ではなく見通しである。"
+   },
+   "sources": [
+    "KBC Kyushu Asahi",
+    "khb Higashi Nippon Broadcasting",
+    "Reuters (earlier preview)"
    ]
   },
   {
@@ -12231,30 +12327,6 @@
    ]
   },
   {
-   "id": "haiti-carrefour-operation",
-   "region": "North America",
-   "place": "Haiti",
-   "field": "Security",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "UN: 297 killed, 150 wounded in nine-day anti-gang operation near Port-au-Prince",
-    "ja": "国連：ポルトープランス近郊の9日間のギャング掃討作戦で297人死亡、150人負傷",
-    "es": "ONU: 297 muertos y 150 heridos en una operación de nueve días contra pandillas cerca de Puerto Príncipe",
-    "fr": "ONU : 297 morts et 150 blessés lors d'une opération de neuf jours contre les gangs près de Port-au-Prince"
-   },
-   "summary": {
-    "en": "UN human-rights chief Volker Türk said the Dec 2-10 operation in Carrefour by Haitian security forces, supported by Salvadoran troops and a private security firm, killed at least 297 people and wounded 150, with the real toll possibly higher. More than 16,000 people had fled Carrefour by Dec 13.",
-    "ja": "国連人権高等弁務官フォルカー・テュルク氏は、エルサルバドル軍と民間警備会社の支援を受けたハイチ治安部隊が12月2〜10日にカルフールで実施した作戦で少なくとも297人が死亡、150人が負傷し、実際の犠牲者はさらに多い可能性があると述べた。12月13日までに1万6000人超がカルフールを逃れた。"
-   },
-   "sources": [
-    "UN News",
-    "Infobae/EFE",
-    "El Nuevo Día",
-    "Hoy (Dominican Republic)"
-   ]
-  },
-  {
    "id": "japan-elderly-copay",
    "region": "Asia",
    "place": "Japan",
@@ -12927,26 +12999,6 @@
     "Reuters",
     "Jerusalem Post",
     "Haaretz"
-   ]
-  },
-  {
-   "id": "japan-boj-hike-expected",
-   "region": "Asia",
-   "place": "Japan",
-   "field": "Economy",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Bank of Japan set to raise policy rate to 1.5%, a 31-year high, at Dec 17–18 meeting, Reuters reports",
-    "ja": "日銀、17〜18日会合で政策金利を1.5％へ引き上げへ　31年ぶり高水準、ロイター報道"
-   },
-   "summary": {
-    "en": "Reuters reports the Bank of Japan is expected to lift its policy rate 25 basis points from 1.25% to 1.5% on Friday Dec 18, a level unseen since 1995, while signalling conditions remain accommodative and further 2027 hikes are possible. This is an expectation reported ahead of the meeting, not a decision.",
-    "ja": "ロイターによると、日銀は18日金曜日に政策金利を1.25％から0.25ポイント引き上げ、1995年以来となる1.5％とする見通し。金融環境はなお緩和的と示し、2027年の追加利上げの可能性も残すとされる。会合前の報道であり、決定ではない。"
-   },
-   "sources": [
-    "Reuters",
-    "CNA (Reuters wire)"
    ]
   },
   {
