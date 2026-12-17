@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "australia-anthropic-sydney-datacentre-lease-dec15",
+   "region": "Oceania",
+   "place": "Macquarie Park, Sydney, Australia",
+   "field": "Technology",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Anthropic signs 15-year lease for 55MW Sydney data centre in deal worth over A$3 billion (announced Dec. 15)",
+    "ja": "Anthropic、シドニーの55MWデータセンターを15年契約　総額30億豪ドル超（12月15日発表）"
+   },
+   "sources": [
+    "Reuters via Channel NewsAsia",
+    "The Straits Times"
+   ]
+  },
+  {
    "id": "germany-basf-berlin-protest-dec17",
    "region": "Europe",
    "place": "Berlin, Germany",
@@ -5557,9 +5573,180 @@
    ]
   }
  ],
- "edition": "2026-12-18 00:11 JST",
+ "edition": "2026-12-18 00:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "iran-downs-us-mqm170-qeshm-dec17",
+   "region": "Middle East",
+   "place": "South of Qeshm Island, Strait of Hormuz, Iran",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran says it downed a US MQM-170 drone south of Qeshm Island with electronic warfare",
+    "ja": "イラン、ケシュム島南方で米無人機MQM-170を電子戦で撃墜と発表",
+    "ar": "إيران تقول إنها أسقطت طائرة مسيّرة أمريكية من طراز MQM-170 جنوب جزيرة قشم"
+   },
+   "summary": {
+    "en": "Iran's army said on Dec. 17 that domestically developed electronic-warfare systems in its integrated air-defence network brought down a US MQM-170 drone south of Qeshm Island, west of the Strait of Hormuz, and that it fell into the Persian Gulf. Anadolu notes the MQM-170 Outlaw is a low-cost target drone used in training, and that Iran's IRGC said on Dec. 13 it had seized a 12th drone of the same model intact near Hengam Island. No US confirmation was found, so this remains an Iranian claim.",
+    "ja": "イラン軍は12月17日、統合防空網の国産電子戦システムにより、ホルムズ海峡西側のケシュム島南方で米無人機MQM-170を撃墜し、ペルシャ湾に落下したと発表した。アナドル通信によるとMQM-170 Outlawは訓練用の低コスト標的機で、革命防衛隊は12月13日にもヘンガム島付近で同型機12機目を無傷で捕獲したとしていた。米側の確認は見つかっておらず、イラン側の主張として扱う。"
+   },
+   "sources": [
+    "Anadolu",
+    "Al Jazeera (Tasnim)",
+    "IRNA"
+   ]
+  },
+  {
+   "id": "asean-msci-bear-market-dec17",
+   "region": "Asia",
+   "place": "Southeast Asia",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "MSCI ASEAN index falls more than 20% from September peak into bear-market territory",
+    "ja": "MSCI ASEAN指数、9月高値から20％超下落し弱気相場入り",
+    "zh": "MSCI东盟指数自9月高点下跌逾20%，进入熊市区域"
+   },
+   "summary": {
+    "en": "The MSCI ASEAN Index fell as much as 1% on Thursday Dec. 17, extending its loss from a September peak to more than 20%, the technical bear-market threshold, Bloomberg reported via The Edge Malaysia and Lianhe Zaobao. Foreign investors have pulled a net total of more than US$14 billion from Southeast Asian stocks excluding Singapore this year, and the index trades at 12.6 times forward earnings versus a five-year average of nearly 14. Bloomberg Intelligence said a broad 2027 recovery faces a higher bar despite relatively solid fundamentals; the intraday crossing is confirmed, while the closing level was not yet verified.",
+    "ja": "MSCI ASEAN指数は12月17日に一時1％下落し、9月の高値からの下落率が20％を超えて技術的な弱気相場の水準に入ったと、ブルームバーグがThe Edge Malaysiaや聯合早報を通じて報じた。外国人投資家は今年、シンガポールを除く東南アジア株から差し引き140億ドル超を引き揚げており、指数の予想PERは12.6倍と過去5年平均の約14倍を下回る。ブルームバーグ・インテリジェンスは、ファンダメンタルズは比較的堅調でも2027年の本格回復のハードルは高いと指摘した。取引時間中の到達は確認できるが、終値は未確認。"
+   },
+   "sources": [
+    "Bloomberg via The Edge Malaysia",
+    "Lianhe Zaobao"
+   ]
+  },
+  {
+   "id": "nigeria-akk-pipeline-first-gas-abuja-dec17",
+   "region": "Africa",
+   "place": "Ajaokuta-Abuja-Kaduna-Kano, Nigeria",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria's 623-km AKK pipeline delivers first gas to Abuja; Tinubu orders Kaduna and Kano supply in 2027",
+    "ja": "ナイジェリア623kmのAKKパイプライン、アブジャへ初ガス供給　大統領は2027年のカドゥナ・カノ供給を指示",
+    "fr": "Le gazoduc nigérian AKK de 623 km livre son premier gaz à Abuja ; Tinubu exige Kaduna et Kano en 2027"
+   },
+   "summary": {
+    "en": "President Bola Tinubu said on Dec. 17 that first gas was injected on Dec. 14 from Ajaokuta to Abuja through the Ajaokuta-Kaduna-Kano pipeline, calling it a historic energy-security milestone and ordering NNPC to connect Kaduna and Kano on schedule in 2027 with no delay. The 623-kilometre project, begun in June 2020, is designed to carry up to 2.2 billion standard cubic feet of gas a day; ThisDay put its cost at about US$2.8 billion and said early delivery covers roughly 218 km of 40-inch line plus a 15-km spur to the Abuja power plant in Gwagwalada.",
+    "ja": "ボラ・ティヌブ大統領は12月17日、アジャオクタ＝カドゥナ＝カノ（AKK）パイプラインで12月14日にアジャオクタからアブジャへ初のガス注入が行われたと述べ、エネルギー安全保障上の歴史的節目として、NNPCに2027年予定どおり遅れなくカドゥナとカノへ接続するよう指示した。2020年6月着工の全長623kmの事業は日量最大22億立方フィートの輸送を想定し、ThisDayによると事業費は約28億ドル、先行供給区間は40インチ管約218kmとグワグワラダのアブジャ発電所への15km支線からなる。"
+   },
+   "sources": [
+    "Premium Times",
+    "Vanguard",
+    "ThisDay"
+   ]
+  },
+  {
+   "id": "venezuela-maduro-immunity-hearing-ny-dec17",
+   "region": "Americas",
+   "place": "New York, United States",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Maduro asks New York judge to dismiss drug and torture charges on sovereign-immunity grounds",
+    "ja": "マドゥロ氏、主権免除を理由に麻薬・拷問罪の棄却をNY連邦地裁に請求",
+    "es": "Maduro pide a una jueza de Nueva York desestimar los cargos por narcotráfico y tortura alegando inmunidad soberana"
+   },
+   "summary": {
+    "en": "Ousted Venezuelan President Nicolás Maduro and his wife Cilia Flores were due in Manhattan federal court at 11 a.m. ET Dec. 17 to argue sovereign immunity bars drug-trafficking and torture charges. Judge Analisa Torres, who took over after Judge Alvin Hellerstein died Oct. 28 at 92, has not ruled; trial is pencilled in for June 2027 and a conviction could mean life in prison.",
+    "ja": "失脚したベネズエラのマドゥロ前大統領と妻シリア・フローレス氏は12月17日11時（米東部）、マンハッタン連邦地裁で主権免除による麻薬密輸・拷問罪の棄却を求める審理に臨む予定。10月28日に92歳で死去したヘラースタイン判事の後任トーレス判事は未判断で、公判は2027年6月の見通し、有罪なら終身刑もあり得る。"
+   },
+   "sources": [
+    "Reuters via Straits Times",
+    "Al Jazeera",
+    "AFP via Malay Mail"
+   ]
+  },
+  {
+   "id": "france-senate-golden-rule-buried-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France Senate budget chief says Macron's constitutional 'golden rule' is buried",
+    "ja": "フランス上院予算報告者、マクロンの憲法「黄金律」は葬られたと表明",
+    "fr": "Budget : le Sénat enterre l'idée d'inscrire une « règle d'or » dans la Constitution"
+   },
+   "summary": {
+    "en": "LR senator Christine Lavarde, the Senate's general budget rapporteur, said on Dec. 17 that the plan to write a budgetary golden rule into the Constitution before the end of Macron's term in May is 'buried', after Senate president Gérard Larcher voiced serious doubts on Dec. 16. Lavarde said trust between the Senate and government is broken over the 2027 budget, so Senate votes needed for a constitutional revision 'will not be there'. A separate one-article golden-rule bill by Horizons deputy Henri Alfandari was also clearly rejected in the National Assembly law commission on Dec. 16, Le Monde reported; no official Elysée confirmation of abandonment has been given.",
+    "ja": "上院予算総報告者の共和党クリスティーヌ・ラヴァルド議員は12月17日、5月の任期終了前に財政「黄金律」を憲法に明記する計画は「葬られた」と述べた。前日には上院議長ジェラール・ラルシェも強い疑念を示していた。ラヴァルド氏は2027年予算を巡り上院と政府の信頼は崩れており、憲法改正に必要な上院票は得られないとした。国民議会法務委員会でも、オリゾンのアンリ・アルファンダリ議員による1条のみの黄金律案が12月16日に明確に否決されたとル・モンドが報じた。エリゼ宮による正式な断念確認はまだない。"
+   },
+   "sources": [
+    "Le Monde",
+    "France Inter"
+   ]
+  },
+  {
+   "id": "germany-care-needs-64m-dec17",
+   "region": "Europe",
+   "place": "Wiesbaden, Germany",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Germany care-dependent population reaches 6.4 million, up 13% in two years",
+    "ja": "ドイツの要介護者640万人、2年で13%増＝連邦統計局",
+    "de": "6,4 Millionen Pflegebedürftige zum Jahresende 2025"
+   },
+   "summary": {
+    "en": "Germany had just over 6.4 million people classified as care-dependent under long-term-care insurance in December 2025, 740,000 or 13% more than in December 2023, Destatis said in press release No. 444 on Dec. 17. Some 87% (5.6 million) were cared for at home, up 15% or 732,000, while 808,000 (13%) were in full residential care, up only 1.1%. The total has risen 3.6 million (+125%) since 2015, partly due to the broader care-dependency definition introduced Jan. 1, 2017; 76% were aged 65 or over and 34% at least 85.",
+    "ja": "ドイツで2025年12月に介護保険上の要介護者と認定された人は640万人強で、2023年12月より74万人、13%多かったと連邦統計局が12月17日のプレスリリース第444号で発表した。87%に当たる560万人が在宅介護で15%（73万2,000人）増えた一方、施設入所は80万8,000人（13%）で1.1%増にとどまった。総数は2015年以降360万人（125%）増えており、2017年1月1日導入の要介護定義拡大も一因で、65歳以上が76%、85歳以上が34%を占めた。"
+   },
+   "sources": [
+    "Destatis Pressemitteilung Nr. 444",
+    "Ärzte Zeitung"
+   ]
+  },
+  {
+   "id": "spain-energy-shield-one-month-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain caretaker government weighs extending energy shield by just one month",
+    "ja": "スペイン暫定政府、エネルギー支援策の1か月だけの延長を検討",
+    "es": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética"
+   },
+   "summary": {
+    "en": "Pedro Sánchez's caretaker government is discussing extending the September energy-aid package, which expires Dec. 31, for at least January instead of the usual quarterly renewal, El País reported Dec. 17 citing sources familiar with talks, with no decision yet taken. The only remaining slot to approve it is the Dec. 21 cabinet, covering the gap between the new Cortes forming Dec. 23 and an undated investiture vote. The package has cost €12 billion in total, the largest aid outlay in the EU, while November CPI fell to 4% from 4.9% in early autumn and petrol prices fell 15% in November, meaning the 20-cent fuel aid would end in January under current triggers.",
+    "ja": "サンチェス暫定政府は、12月31日に期限切れとなる9月のエネルギー支援策を、通常の四半期更新ではなく少なくとも1月分だけ延長することを検討していると、協議に詳しい関係者の話としてエル・パイスが12月17日に報じた。決定はまだされていない。承認できる機会は12月21日の閣議のみで、12月23日の新国会発足から未定の首相指名投票までの空白を埋める狙いだ。支援策の総額は120億ユーロでEU最大、11月の消費者物価は秋初めの4.9%から4%に低下し、ガソリン価格も11月に15%下落したため、現行条件では1リットル20セントの燃料支援は1月に終了する。"
+   },
+   "sources": [
+    "El País",
+    "EFE"
+   ]
+  },
+  {
+   "id": "germany-bamf-syrian-women-families-dec17",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany to review protection status of Syrian women and families next, BAMF says",
+    "ja": "ドイツ、次にシリア人女性・家族の保護資格を審査へ＝連邦移民難民庁",
+    "de": "BAMF überprüft Schutzstatus syrischer Frauen und Familien"
+   },
+   "summary": {
+    "en": "Germany's Federal Office for Migration and Refugees (BAMF) will next review, and possibly revoke, the protection status of lone-travelling Syrian women and families of Arab ethnicity and Sunni faith who are not especially vulnerable, prioritising welfare recipients, a BAMF spokesman told WDR on Dec. 17. Reviews of young, lone, able-bodied men from the same group began earlier this week; the women/families phase starts once men's cases are done, with no fixed date, and each case is examined individually including return risks. WDR noted over 1 million Syrians live in Germany, only 7 were deported to Syria from December 2025 to September 2026, and 5,468 returned voluntarily by end-October this year.",
+    "ja": "ドイツ連邦移民難民庁（BAMF）は次に、特に脆弱でないアラブ系・スンニ派の単身シリア人女性と家族の保護資格を審査し、場合により取り消す方針で、社会扶助受給者を優先すると、同庁報道官が12月17日にWDRに述べた。同集団の若い単身で就労可能な男性の審査は今週初めに始まっており、女性・家族は男性の案件終了後に開始するが時期は未定で、帰還時の危険も含め個別審査する。WDRによればドイツ在住シリア人は100万人超、2025年12月から2026年9月にシリアへ強制送還されたのは7人、今年10月末までの自発的帰還は5,468人だった。"
+   },
+   "sources": [
+    "WDR",
+    "DW"
+   ]
+  },
   {
    "id": "us-lutnick-nvidia-indictment-dec17",
    "region": "North America",
