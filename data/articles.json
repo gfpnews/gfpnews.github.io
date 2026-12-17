@@ -1,6 +1,70 @@
 {
  "briefs": [
   {
+   "id": "latam-currencies-rally-dec17",
+   "region": "South America",
+   "place": "Latin America",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Latin American currencies rise Dec. 17 as dollar eases; Brazilian real jumps 1.7% to 5.677 per dollar (single source)",
+    "ja": "中南米通貨が12月17日に上昇、ドル安でブラジルレアルは1.7%高の1ドル=5.677レアル（単一出典）",
+    "es": "Las monedas latinoamericanas suben el 17 de diciembre; el real brasileno escala 1,7% a 5,677 por dolar"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "argentina-ev-quota-50000-2027-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Trade",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina publishes distribution of 50,000 tariff-free EV and hybrid import slots for 2027; Ford gets 5,825, BYD 3,750 (single chain)",
+    "ja": "アルゼンチン、2027年のEV・HV無関税輸入枠5万台の配分を公表、フォード5,825台・BYD3,750台（単一系統）",
+    "es": "Argentina publica el reparto del cupo de 50.000 vehiculos electricos e hibridos sin arancel para 2027; Ford 5.825 y BYD 3.750"
+   },
+   "sources": [
+    "Infobae via Merca2.0"
+   ]
+  },
+  {
+   "id": "thailand-cold-spell-gulf-waves-dec17",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Weather",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand warns temperatures will fall 4-6C in the Northeast on Dec. 20-24, Gulf waves above 3 metres",
+    "ja": "タイ気象局、12月20〜24日に北東部で4〜6℃低下、タイ湾は波高3m超と警告"
+   },
+   "sources": [
+    "Nation Thailand",
+    "Nation TV"
+   ]
+  },
+  {
+   "id": "germany-autobahn-gmbh-borrowing-310-249-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Infrastructure / Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bundestag votes 310-249 to let Autobahn GmbH borrow on markets for road financing (single source)",
+    "ja": "ドイツ連邦議会、アウトバーン公社の市場借入を310対249で可決（単一出典）",
+    "de": "Bundestag beschliesst mit 310 zu 249 Stimmen begrenzte Kreditfaehigkeit der Autobahn GmbH"
+   },
+   "sources": [
+    "Bundestag report via coronafakt.de"
+   ]
+  },
+  {
    "id": "china-consumption-tradein-22tn-dec17",
    "region": "Asia",
    "place": "Beijing, China",
@@ -5688,16 +5752,18 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "EU leaders back opening Ukraine and Moldova's final 2 of 6 accession clusters by end-2026",
-    "ja": "EU首脳、ウクライナとモルドバの加盟交渉「残り2分野」を2026年末までに開く方針を支持"
+    "en": "All 27 EU states agree to open final two accession clusters for Ukraine and Moldova; formal opening set for Dec. 18",
+    "ja": "EU27か国全てがウクライナ・モルドバの最終2クラスター開放に合意、正式開放は12月18日"
    },
    "sources": [
     "Kyiv Independent",
-    "Barlekha Today"
+    "Barlekha Today",
+    "gov.ie (Irish Presidency)",
+    "Ukrainska Pravda"
    ],
    "summary": {
-    "en": "European Council leaders supported opening the remaining two accession clusters for Ukraine and Moldova by the end of 2026, after Hungary and Slovakia dropped objections that had blocked consensus days earlier. Each country's EU process has six clusters of required reforms. President Zelenskyy attended the Brussels meeting.",
-    "ja": "欧州理事会は、ウクライナとモルドバのEU加盟交渉で残る2分野を2026年末までに開くことを支持した。数日前まで合意を阻んでいたハンガリーとスロバキアが反対を取り下げたためで、交渉分野は各国とも全6分野ある。"
+    "en": "European Council leaders supported opening the remaining two accession clusters for Ukraine and Moldova by the end of 2026, after Hungary and Slovakia dropped objections that had blocked consensus days earlier. Each country's EU process has six clusters of required reforms. President Zelenskyy attended the Brussels meeting. EU ambassadors agreed on the morning of Dec. 17 to unlock clusters 4 (green agenda and connectivity) and 5 (resources, agriculture and cohesion) after Hungary and Slovakia withdrew objections, with intergovernmental conferences on Dec. 18 to formally open them; each of the 33 chapters still needs unanimous sign-off to close.",
+    "ja": "欧州理事会は、ウクライナとモルドバのEU加盟交渉で残る2分野を2026年末までに開くことを支持した。数日前まで合意を阻んでいたハンガリーとスロバキアが反対を取り下げたためで、交渉分野は各国とも全6分野ある。EU大使は17日朝、ハンガリーとスロバキアが反対を取り下げたことを受け、第4・第5クラスターの開放に合意した。正式開放は18日の政府間会議で、33章全ての終了には今後も全会一致が必要。"
    }
   },
   {
@@ -5932,9 +5998,181 @@
    ]
   }
  ],
- "edition": "2026-12-18 05:41 JST",
+ "edition": "2026-12-18 06:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "us-stocks-close-dec17-rally",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Markets",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US stocks surge Dec. 17: Nasdaq up 4.14% to 24,420.18, S&P 500 up 3.19%, Dow adds 1,057 points",
+    "ja": "米株が12月17日に急反発、ナスダック4.14%高の24,420.18、S&P500は3.19%高、ダウは1,057ドル高",
+    "es": "Wall Street se dispara el 17 de diciembre: Nasdaq +4,14% a 24.420,18, S&P 500 +3,19%, Dow +1.057 puntos"
+   },
+   "summary": {
+    "en": "The Nasdaq Composite rose 4.14% to 24,420.18 and the S&P 500 gained 3.19% to 7,196.60 on Dec. 17, while the Dow Jones Industrial Average added 1,057 points, or 2.21%, to 48,973.79, preliminary FactSet data showed. Chip stocks led the rally after Commerce Secretary Howard Lutnick's Senate testimony on Nvidia chips reaching China was seen as less damaging than feared; Nvidia closed up about 12% and the S&P 500 information-technology sector climbed 5.5%.",
+    "ja": "12月17日の米株は、ナスダック総合が4.14%高の24,420.18、S&P500が3.19%高の7,196.60、ダウ平均が1,057ドル（2.21%）高の48,973.79で引けた（FactSet速報値）。Nvidiaチップの中国流出を巡るラトニック商務長官の上院証言が懸念ほど悪化しなかったと受け止められ、半導体株が上昇を主導した。Nvidiaは約12%高で引け、S&P500の情報技術セクターは5.5%上昇した。"
+   },
+   "sources": [
+    "MarketWatch (FactSet)",
+    "CNN",
+    "AP"
+   ]
+  },
+  {
+   "id": "micron-record-q1-6361bn-dec17",
+   "region": "North America",
+   "place": "Boise, United States",
+   "field": "Technology / Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Micron posts record $63.61bn quarterly revenue, guides to $68bn, and plans $25bn New York HBM packaging site",
+    "ja": "Micron、四半期売上過去最高636.1億ドル、次期見通し680億ドル　NY州に250億ドルのHBM後工程拠点も計画",
+    "zh": "美光季度营收创纪录达636.1亿美元，下一季指引680亿美元，并计划在纽约投资250亿美元建HBM封装厂"
+   },
+   "summary": {
+    "en": "Micron said on Dec. 17 that fiscal first-quarter revenue hit a record $63.61 billion, up from $54.23 billion the prior quarter and $13.64 billion a year earlier, with non-GAAP earnings of $39.93 a share, both above the high end of guidance and consensus. It guided fiscal second-quarter revenue to $68.0 billion plus or minus $1.5 billion. The same day it announced a $25 billion first US advanced-packaging site for high-bandwidth memory in Marcy, New York, targeting production from 2031 and about 18,000 total jobs including 3,000 direct ones.",
+    "ja": "Micronは12月17日、2027年度第1四半期の売上が過去最高の636.1億ドル（前四半期542.3億ドル、前年同期136.4億ドル）、調整後EPSが39.93ドルとなり、いずれも会社見通しの上限と市場予想を上回ったと発表した。第2四半期の売上見通しは680億ドル±15億ドル。同日、ニューヨーク州マーシーに250億ドルを投じて米国初のHBM向け先端後工程拠点を建設し、2031年の生産開始、直接雇用3,000人を含む計約18,000人の雇用を見込む計画も発表した。"
+   },
+   "sources": [
+    "Micron (Globe Newswire)",
+    "MarketWatch",
+    "WSJ",
+    "Channel News Asia"
+   ]
+  },
+  {
+   "id": "nyc-delivery-protection-act-passed-dec17",
+   "region": "North America",
+   "place": "New York City, United States",
+   "field": "Labour / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "New York City Council passes Delivery Protection Act (Int. 518-A) to license last-mile delivery operators",
+    "ja": "ニューヨーク市議会、ラストマイル配送業者への免許制を導入するDelivery Protection Act（Int. 518-A）を可決",
+    "es": "El Concejo de Nueva York aprueba la Delivery Protection Act (Int. 518-A) para licenciar a los operadores de entrega de ultima milla"
+   },
+   "summary": {
+    "en": "The City Council passed Int. 518-A on Dec. 17; the revised text lets Amazon keep licensed, independently managed delivery subcontractors rather than hiring all drivers directly, while barring it from setting routes or hiring and firing subcontractor drivers. The rules cover operators making at least 3,000 monthly city stops or running facilities of at least 40,000 square feet, and five borough chambers of commerce said about 100 local delivery firms face uncertainty. Mayor Zohran Mamdani, who backed the revised bill, has 30 days to sign or veto it; the vote count was not confirmed in sources checked.",
+    "ja": "市議会は12月17日にInt. 518-Aを可決した。修正案はAmazonに全ドライバーの直接雇用を求めず、免許を持つ独立系配送下請けの継続を認める一方、配送ルートの設定や下請けドライバーの雇用・解雇への関与を禁じる。対象は月3,000回以上の市内配送か4万平方フィート以上の施設を持つ事業者で、5区の商工会議所は地元配送業者約100社が不透明感に直面しているとした。修正案を支持したマムダニ市長には30日以内の署名・拒否の判断が残る。賛否の票数は確認した範囲では未確認。"
+   },
+   "sources": [
+    "Manhattan Chamber of Commerce",
+    "Reuters",
+    "Fox Business via RUKUS"
+   ]
+  },
+  {
+   "id": "ecuador-elnino-12m-students-virtual-dec17",
+   "region": "South America",
+   "place": "Quito, Ecuador",
+   "field": "Weather / Education",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "More than 1.2 million Ecuadorian students move to virtual classes in 15 provinces as El Nino rains leave 63 dead",
+    "ja": "エクアドル、エルニーニョ豪雨で15県の120万人超がオンライン授業に、死者63人",
+    "es": "Mas de 1,2 millones de estudiantes en Ecuador pasan a clases virtuales en 15 provincias; las lluvias de El Nino dejan 63 muertos"
+   },
+   "summary": {
+    "en": "In-person classes were suspended on Dec. 17 at 2,043 schools in 15 of Ecuador's 24 provinces, affecting more than 1.2 million students, teachers and staff; 477 schools were damaged and 1,566 closed preventively. The national risk secretariat counts 63 dead, 82 injured and 246,339 people affected since August, of whom 127,795 were left homeless or heavily hit, under a 90-day national emergency.",
+    "ja": "12月17日、エクアドル24県中15県の2,043校で対面授業が停止され、児童生徒・教職員120万人超が影響を受けた。477校が被害を受け、1,566校は予防的措置だった。国家リスク管理庁によると8月以降の死者は63人、負傷者82人、被災者は246,339人でうち127,795人が家屋被害等を受けた。90日間の国家非常事態下にある。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "AP via La Nacion",
+    "Primicias"
+   ]
+  },
+  {
+   "id": "us-senate-nvidia-board-testimony-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Technology / Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Senate Banking leaders demand public testimony from Nvidia board chair and directors over China chip exports, threatening subpoenas",
+    "ja": "米上院銀行委の与野党トップ、中国向けチップ輸出でNvidia会長ら取締役に公聴会証言を要求、召喚も示唆"
+   },
+   "summary": {
+    "en": "Senate Banking Chair Tim Scott and ranking Democrat Elizabeth Warren wrote on Dec. 17 asking Nvidia board chair Harvey Jones, general counsel Tim Teter and the three directors on the board's national-security committee to testify publicly within about six weeks, with responses due Dec. 31. Scott said the committee would compel testimony if they refuse to appear voluntarily, and Commerce Under Secretary Jeffrey Kessler was also summoned.",
+    "ja": "上院銀行委員長のスコット氏（共和）と筆頭理事のウォーレン氏（民主）は12月17日、Nvidiaのジョーンズ会長、ティーター法務責任者、取締役会の国家安全保障委員会の3取締役に約6週間以内の公開証言を求める書簡を送り、12月31日までの回答を求めた。スコット氏は任意出頭を拒めば強制すると述べ、商務次官のケスラー氏も召喚対象となった。"
+   },
+   "sources": [
+    "Reuters via Virginia Business",
+    "TechCrunch"
+   ]
+  },
+  {
+   "id": "korea-tmoney-mobility-hack-62659-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Technology / Crime",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea's Tmoney Mobility says hack leaked 62,659 payment records, plus merchant and staff data",
+    "ja": "韓国Tmoney Mobility、不正アクセスで決済記録62,659件など流出と発表",
+    "ko": "티머니모빌리티 해킹으로 결제내역 6만2659건 유출"
+   },
+   "summary": {
+    "en": "Tmoney Mobility said on Dec. 17 that an external intrusion detected around 7 p.m. on Dec. 14 into its internal payment-gateway admin system leaked 62,659 payment records excluding duplicates (86,734 including duplicates), 141 merchant records and 60 employee records. Card and account numbers were masked or encrypted and the decryption key was not leaked, the company said, adding that consumer payment services and Seoul transit services were unaffected and no fraudulent-payment losses had been confirmed.",
+    "ja": "Tmoney Mobilityは12月17日、12月14日19時ごろに検知した内部の決済代行（PG）管理システムへの外部侵入で、重複を除く決済記録62,659件（重複込み86,734件）、加盟店情報141件、社員情報60件が流出したと発表した。カード番号や口座番号はマスキング・暗号化され復号鍵は流出していないとし、一般消費者の決済やソウル市の交通サービスへの影響はなく、不正決済の被害も確認されていないという。"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis",
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "id": "eu-japan-korea-ev-parts-exclusion-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Economy / Trade",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU presidency drops Japanese and Korean parts from 'Made in Europe' EV incentives in revised draft, reports say",
+    "ja": "EU議長国の修正案、「欧州製」EV優遇の対象から日本・韓国製部品を除外　報道"
+   },
+   "summary": {
+    "en": "Ireland, holding the EU Council presidency, presented a revised draft on Dec. 16 that would treat EVs made in the UK and EFTA states as 'European' for public procurement and tax incentives but remove Japanese and Korean auto parts from eligibility, reversing an earlier draft and a Dec. 14 European Parliament committee position that had allowed non-battery Japanese and Korean parts under conditions. Japan's chief cabinet secretary declined to comment on Dec. 17, saying Tokyo would keep discussing a resolution with the EU; the outcome of the Dec. 17 member-state meeting was not confirmed in sources checked.",
+    "ja": "EU議長国アイルランドは12月16日、公共調達や税優遇の条件となる「欧州製」判定で、英国やEFTA諸国製EVは欧州製と認める一方、日本・韓国製の自動車部品を対象から外す修正案を示したと報じられた。電池以外の日韓部品を条件付きで認めた12月14日の欧州議会委員会案からの後退となる。木原官房長官は17日、個別の動向へのコメントを避け、EU側と解決に向け議論すると述べた。17日の加盟国会合の結論は確認した範囲では未確認。"
+   },
+   "sources": [
+    "Newsweek Japan",
+    "Jiji",
+    "Sankei"
+   ]
+  },
+  {
+   "id": "nordic-air-power-250-jets-dec17",
+   "region": "Europe",
+   "place": "Stockholm, Sweden",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sweden, Denmark, Norway and Finland pool about 250 combat jets in joint Nordic Air Power grouping, Reuters reports",
+    "ja": "スウェーデン・デンマーク・ノルウェー・フィンランド、戦闘機約250機の共同「Nordic Air Power」編成へ＝Reuters"
+   },
+   "summary": {
+    "en": "The four Nordic NATO members are pooling roughly 250 modern combat aircraft, including F-35 and Gripen fighters, into a joint Nordic Air Power initiative aimed at deterring Russia, Reuters reported on Dec. 17. Norway's defence minister Tore Sandvik said the grouping would let the Nordics dominate their own airspace, unlike the contested skies over Ukraine. The report rests on a single wire origin carried by several outlets.",
+    "ja": "北欧のNATO加盟4か国は、F-35やグリペンを含む最新鋭戦闘機約250機を共同編成「Nordic Air Power」に統合し、ロシアへの抑止を強めると、Reutersが12月17日に報じた。ノルウェーのサンドヴィク国防相は「ウクライナと違い、我々は自国の空域を支配できる」と述べた。単一通信社の報道を複数媒体が転載した形。"
+   },
+   "sources": [
+    "Reuters via UATV",
+    "Reuters via LIGA.net"
+   ]
+  },
   {
    "id": "us-epstein-act-ii-veto-dec16",
    "region": "Americas",
@@ -6121,17 +6359,19 @@
    "date": "2026-12-17",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "More than 500 civilians killed in South Sudan in three months, UN mission reports",
-    "ja": "南スーダンで3か月に民間人500人超が死亡、国連ミッション報告",
+    "en": "UNMISS documents 515 civilians killed in South Sudan in July-September, up 37% on previous quarter",
+    "ja": "UNMISS、南スーダンで7〜9月に民間人515人死亡と公表、前四半期比37%増",
     "fr": "Plus de 500 civils tués au Soudan du Sud en trois mois, selon la mission de l'ONU"
    },
    "summary": {
-    "en": "More than 500 civilians were killed in South Sudan over a three-month period, the UN Mission in South Sudan (UNMISS) reported on Dec. 17, as fighting between government and opposition-aligned forces spread. Separately the same day, Britain froze assets and imposed travel bans on four South Sudanese military leaders over atrocities and announced 6.5 million pounds in additional aid ahead of the February 2027 election.",
-    "ja": "南スーダンで3か月間に500人を超える民間人が死亡したと、国連南スーダン派遣団（UNMISS）が12月17日に報告した。政府軍と反政府系勢力の戦闘が広がっている。同日、英国は残虐行為を理由に南スーダンの軍幹部4人の資産凍結と渡航禁止を科し、2027年2月の選挙を前に650万ポンドの追加支援を発表した。"
+    "en": "More than 500 civilians were killed in South Sudan over a three-month period, the UN Mission in South Sudan (UNMISS) reported on Dec. 17, as fighting between government and opposition-aligned forces spread. Separately the same day, Britain froze assets and imposed travel bans on four South Sudanese military leaders over atrocities and announced 6.5 million pounds in additional aid ahead of the February 2027 election. The documented total was 515 killed among 1,162 civilians affected in 140 incidents, with 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence; Warrap State accounted for 510 victims (44%) and community militias and civil defence groups for 73%.",
+    "ja": "南スーダンで3か月間に500人を超える民間人が死亡したと、国連南スーダン派遣団（UNMISS）が12月17日に報告した。政府軍と反政府系勢力の戦闘が広がっている。同日、英国は残虐行為を理由に南スーダンの軍幹部4人の資産凍結と渡航禁止を科し、2027年2月の選挙を前に650万ポンドの追加支援を発表した。確定値は140件の事案で被害を受けた民間人1,162人のうち515人死亡、489人負傷、105人拉致、53人が紛争関連の性暴力を受けた。ワラブ州が510人（44%）、地域民兵等が73%を占めた。"
    },
    "sources": [
     "UN News (UNMISS report)",
-    "UK government via UN reporting"
+    "UK government via UN reporting",
+    "Eye Radio",
+    "Sudans Post"
    ]
   },
   {
@@ -6413,7 +6653,8 @@
     "Reuters via Al Jazeera",
     "Jerusalem Post",
     "UKMTO via Gulf News",
-    "Al Jazeera live blog (IRNA/UKMTO)"
+    "Al Jazeera live blog (IRNA/UKMTO)",
+    "Reuters via TBS News"
    ]
   },
   {
@@ -8060,13 +8301,13 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine toll disputed at 33-36, 29 feared trapped; Modi airport welcome cancelled",
-    "ja": "チナクリ炭鉱、死者33〜36人と食い違い29人閉じ込めか　モディ首相出迎え中止",
+    "en": "Chinakuri mine toll reaches 36 as 18 more bodies located; 22-26 workers still feared trapped, India orders mine safety audit",
+    "ja": "チナクリ炭鉱、死者36人に　新たに18遺体確認、なお22〜26人閉じ込めか　インド政府は全国鉱山の安全監査を指示",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33. Late on Dec. 17 the toll remained disputed - The Hindu reported 36 killed with about 26-29 still missing or feared trapped, while PTI via ThePrint and Mathrubhumi put deaths at 33 with 29 feared trapped - and ministers' planned Dec. 18 morning welcome for Prime Minister Narendra Modi at Delhi airport was cancelled because of the disaster.",
-    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。17日夜時点で死者数は食い違っており、The Hinduは36人死亡・約26〜29人行方不明／閉じ込め、PTI（ThePrint経由）とMathrubhumiは33人死亡・29人閉じ込めと伝えた。18日朝にデリー空港で予定されていた閣僚によるモディ首相の出迎えは、この事故を受けて中止された。"
+    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33. Late on Dec. 17 the toll remained disputed - The Hindu reported 36 killed with about 26-29 still missing or feared trapped, while PTI via ThePrint and Mathrubhumi put deaths at 33 with 29 feared trapped - and ministers' planned Dec. 18 morning welcome for Prime Minister Narendra Modi at Delhi airport was cancelled because of the disaster. Late on Dec. 17 rescuers located 18 more bodies, taking the confirmed toll to 36, while estimates of workers still trapped differed between 22 and 26; police arrested a third person, the private operator's mine manager, with seven named in the case and lookout notices for two directors, and the federal coal minister announced a comprehensive safety audit of all public and private mines in India.",
+    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。17日夜時点で死者数は食い違っており、The Hinduは36人死亡・約26〜29人行方不明／閉じ込め、PTI（ThePrint経由）とMathrubhumiは33人死亡・29人閉じ込めと伝えた。18日朝にデリー空港で予定されていた閣僚によるモディ首相の出迎えは、この事故を受けて中止された。17日遅くに新たに18人の遺体が確認され死者は36人となった一方、閉じ込められたままの人数は22〜26人と食い違う。民間運営会社の鉱山管理者ら逮捕者は3人、立件7人、取締役2人に手配が出され、連邦石炭相はインド全土の公営・民間鉱山の包括的安全監査を発表した。"
    },
    "sources": [
     "PTI via The Week",
@@ -8077,7 +8318,9 @@
     "Outlook India",
     "News18",
     "PTI via ThePrint",
-    "Mathrubhumi"
+    "Mathrubhumi",
+    "Jagran",
+    "Daily Pioneer"
    ]
   },
   {
@@ -9050,12 +9293,12 @@
    "date": "2026-12-17",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Jakarta flooding spreads to 79 neighbourhoods, water up to 210cm, as rivers overflow",
-    "ja": "ジャカルタ洪水、79地区に拡大　水深最大210センチ、21人避難"
+    "en": "Jakarta flooding recedes from 79 to 52 neighbourhoods by late morning, water up to 170cm, disaster agency says",
+    "ja": "ジャカルタ洪水、浸水は79地区から52地区へ縮小　水位最大170cm＝防災当局"
    },
    "summary": {
-    "en": "Flooding in Jakarta spread to 79 neighbourhood units and two road sections by 07:00 local time on Dec. 17, the capital's disaster agency BPBD said, with 48 units in South Jakarta and 31 in East Jakarta and water 10 to 210 centimetres deep. Seven families, 21 people, were evacuated in Pejaten Timur after the Ciliwung, Krukut and Pulo rivers overflowed following heavy rain since Dec. 16, up from 35 neighbourhoods submerged earlier in the week.",
-    "ja": "ジャカルタ首都圏防災局（BPBD）によると、12月17日午前7時時点で市内の洪水は79地区と道路2区間に広がり、南ジャカルタ48地区、東ジャカルタ31地区で水深は10〜210センチに達した。16日からの大雨でチリウン川、クルクット川、プロ川が氾濫し、ペジャテン・ティムールでは7世帯21人が避難した。今週初めの35地区から拡大している。"
+    "en": "Flooding in Jakarta spread to 79 neighbourhood units and two road sections by 07:00 local time on Dec. 17, the capital's disaster agency BPBD said, with 48 units in South Jakarta and 31 in East Jakarta and water 10 to 210 centimetres deep. Seven families, 21 people, were evacuated in Pejaten Timur after the Ciliwung, Krukut and Pulo rivers overflowed following heavy rain since Dec. 16, up from 35 neighbourhoods submerged earlier in the week. By 10:00 WIB on Dec. 17 the flooding had receded to 52 neighbourhoods with depths of 30-170cm, East Jakarta accounting for 31 and South Jakarta 21, with seven families, 21 people, sheltering in a prayer hall in Pejaten Timur.",
+    "ja": "ジャカルタ首都圏防災局（BPBD）によると、12月17日午前7時時点で市内の洪水は79地区と道路2区間に広がり、南ジャカルタ48地区、東ジャカルタ31地区で水深は10〜210センチに達した。16日からの大雨でチリウン川、クルクット川、プロ川が氾濫し、ペジャテン・ティムールでは7世帯21人が避難した。今週初めの35地区から拡大している。17日10時（WIB）には浸水は52地区、水位30〜170cmまで縮小し、東ジャカルタ31地区・南ジャカルタ21地区が残った。南ジャカルタのPejaten Timurでは7世帯21人が礼拝所に避難した。"
    },
    "sources": [
     "BPBD DKI Jakarta",
@@ -11316,8 +11559,8 @@
     "ja": "イスラエル軍砲弾でネパール人国連平和維持要員4人死亡　ネパールは調査要求、負傷者数は報道に幅"
    },
    "summary": {
-    "en": "The death toll from the Dec. 16 Israeli artillery shell that struck UNDOF Post 12 near Mount Hermon rose to four Nepalese peacekeepers in evening updates: two died at the scene, a third on the way to hospital and a fourth was confirmed dead later, the Jerusalem Post and CNN reported, superseding UN Secretary-General Antonio Guterres' earlier confirmation of two dead and 12 wounded. Wounded figures diverge by source (Times of Israel 6, Ynet about 8, Guterres 12). Israel said the shell inadvertently struck the facility during operations in southern Syria's security zone; a preliminary probe found a reserve artillery shell veered about 1.3 km off target, and Prime Minister Gadi Eisenkot ordered a thorough investigation. Nepal's foreign minister called the attack unacceptable. Nepal's foreign minister Shisir Khanal called the attack unacceptable and demanded a thorough investigation; Israel's foreign minister Yair Lapid expressed sorrow in a call with Khanal. An IDF preliminary probe reported by Israeli outlets found a reserve artillery shell deviated about 1.3km from its target; Prime Minister Gadi Eisenkot ordered a thorough investigation. Wounded figures remained unreconciled late Dec. 16 (UN early count 12, Times of Israel implying 6 remaining, Jerusalem Post 10-15).",
-    "ja": "12月16日にヘルモン山付近のUNDOF第12拠点に命中したイスラエル軍砲弾による死者は、夜の続報でネパール人平和維持要員4人に増えた。2人が現場で、3人目が搬送中に死亡し、4人目の死亡が後に確認されたとエルサレム・ポストとCNNが報じ、グテーレス国連事務総長が当初確認した死者2人・負傷者12人を置き換えた。負傷者数は報道により6人（タイムズ・オブ・イスラエル）、約8人（Ynet）、12人（グテーレス氏）と幅がある。イスラエル側は南部シリア安全地帯での作戦中に誤って命中したとし、予備調査では予備役砲兵の砲弾が目標から約1.3キロそれたと判明。アイゼンコット首相は徹底調査を命じ、ネパール外相は「容認できない」と述べた。 ネパールのカナル外相は攻撃を「容認できない」とし徹底調査を要求。イスラエルのラピド外相は電話で哀悼を伝えた。イスラエル各紙が伝えた軍の予備調査では、予備役砲兵の砲弾が目標から約1.3km逸れたとされ、アイゼンコット首相は徹底調査を命じた。負傷者数は16日夜時点でも未統一（国連初期発表12人、タイムズ・オブ・イスラエルは残り6人示唆、エルサレム・ポストは10〜15人）。"
+    "en": "The death toll from the Dec. 16 Israeli artillery shell that struck UNDOF Post 12 near Mount Hermon rose to four Nepalese peacekeepers in evening updates: two died at the scene, a third on the way to hospital and a fourth was confirmed dead later, the Jerusalem Post and CNN reported, superseding UN Secretary-General Antonio Guterres' earlier confirmation of two dead and 12 wounded. Wounded figures diverge by source (Times of Israel 6, Ynet about 8, Guterres 12). Israel said the shell inadvertently struck the facility during operations in southern Syria's security zone; a preliminary probe found a reserve artillery shell veered about 1.3 km off target, and Prime Minister Gadi Eisenkot ordered a thorough investigation. Nepal's foreign minister called the attack unacceptable. Nepal's foreign minister Shisir Khanal called the attack unacceptable and demanded a thorough investigation; Israel's foreign minister Yair Lapid expressed sorrow in a call with Khanal. An IDF preliminary probe reported by Israeli outlets found a reserve artillery shell deviated about 1.3km from its target; Prime Minister Gadi Eisenkot ordered a thorough investigation. Wounded figures remained unreconciled late Dec. 16 (UN early count 12, Times of Israel implying 6 remaining, Jerusalem Post 10-15). A preliminary Israeli military investigation reported on Dec. 17 found the shell, fired from the Golan Heights about 10 km from the UN post, landed roughly 1.3 km short of its intended open-area target for reasons still unclear, and Northern Command ordered all artillery and mortar fire on the Syrian and Lebanese fronts stopped pending the investigation.",
+    "ja": "12月16日にヘルモン山付近のUNDOF第12拠点に命中したイスラエル軍砲弾による死者は、夜の続報でネパール人平和維持要員4人に増えた。2人が現場で、3人目が搬送中に死亡し、4人目の死亡が後に確認されたとエルサレム・ポストとCNNが報じ、グテーレス国連事務総長が当初確認した死者2人・負傷者12人を置き換えた。負傷者数は報道により6人（タイムズ・オブ・イスラエル）、約8人（Ynet）、12人（グテーレス氏）と幅がある。イスラエル側は南部シリア安全地帯での作戦中に誤って命中したとし、予備調査では予備役砲兵の砲弾が目標から約1.3キロそれたと判明。アイゼンコット首相は徹底調査を命じ、ネパール外相は「容認できない」と述べた。 ネパールのカナル外相は攻撃を「容認できない」とし徹底調査を要求。イスラエルのラピド外相は電話で哀悼を伝えた。イスラエル各紙が伝えた軍の予備調査では、予備役砲兵の砲弾が目標から約1.3km逸れたとされ、アイゼンコット首相は徹底調査を命じた。負傷者数は16日夜時点でも未統一（国連初期発表12人、タイムズ・オブ・イスラエルは残り6人示唆、エルサレム・ポストは10〜15人）。17日に報じられたイスラエル軍の予備調査では、国連哨所から約10kmのゴラン高原から発射された砲弾が原因不明のまま目標の約1.3km手前に落下したとされ、北部軍は調査終了までシリア・レバノン両戦線の砲撃・迫撃砲射撃停止を命じた。"
    },
    "sources": [
     "CNN",
@@ -11325,7 +11568,9 @@
     "Times of Israel",
     "Haaretz",
     "Ynet",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Shorouk News",
+    "WAFA"
    ]
   },
   {
