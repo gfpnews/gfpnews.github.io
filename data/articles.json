@@ -1,6 +1,41 @@
 {
  "briefs": [
   {
+   "id": "colombia-cne-budget-autonomy-extras-dec17",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Colombia Congress in Dec. 17-21 extraordinary session on rescue law and CNE budget autonomy",
+    "ja": "コロンビア議会、17〜21日の臨時会期で経済救済法と選挙当局CNEの予算自治を審議",
+    "es": "Congreso de Colombia sesiona en extras del 17 al 21 por la Ley de Rescate y la autonomía presupuestal del CNE"
+   },
+   "sources": [
+    "Infobae Colombia",
+    "El Espectador",
+    "El Nuevo Siglo"
+   ]
+  },
+  {
+   "id": "mexico-transparency-portal-january-dec17",
+   "region": "Americas",
+   "place": "Mexico City, Mexico",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico to launch transparency portal in January for contracts and public programmes, Sheinbaum says",
+    "ja": "メキシコ、1月に契約・公共事業の透明性ポータル開始へとシェインバウム大統領",
+    "es": "México presentará en enero un portal de transparencia de contratos y programas públicos, dice Sheinbaum"
+   },
+   "sources": [
+    "Infobae Mexico",
+    "Excelsior"
+   ]
+  },
+  {
    "id": "guatemala-homicides-2927-nov-dec17",
    "region": "Americas",
    "place": "Guatemala",
@@ -1789,13 +1824,14 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil joint session on 2027 budget and 36 vetoes opens at noon; result pending",
-    "ja": "ブラジル、2027年予算と拒否権36件の合同会議が正午開会　結果はこれから",
-    "pt": "Sessão conjunta do Orçamento de 2027 e dos 36 vetos abre ao meio-dia; resultado pendente"
+    "en": "Brazil 2027 budget final report sets R$68.9bn in parliamentary amendments, R$108.5bn surplus; vote Dec. 17",
+    "ja": "ブラジル2027年予算の最終報告、議員修正枠689億レアル・黒字1,085億レアル　17日に採決へ",
+    "pt": "Relatório final do Orçamento de 2027 prevê R$ 68,9 bi em emendas e superávit de R$ 108,5 bi; votação nesta quinta"
    },
    "sources": [
-    "Agência Senado",
-    "Times Brasil/CNBC"
+    "Times Brasil/CNBC",
+    "Agencia Senado",
+    "UOL Economia"
    ]
   },
   {
@@ -5750,9 +5786,53 @@
    ]
   }
  ],
- "edition": "2026-12-18 02:41 JST",
+ "edition": "2026-12-18 03:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "ecuador-coip-reform-86-62-dec17",
+   "region": "South America",
+   "place": "Quito, Ecuador",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ecuador Assembly passes anti-impunity penal-code reform 86-62, creating 70 new offences",
+    "ja": "エクアドル国会、不処罰対策の刑法改革を86対62で可決　新犯罪70件創設",
+    "es": "La Asamblea de Ecuador aprueba la reforma penal contra la impunidad por 86-62 y crea 70 nuevos delitos"
+   },
+   "summary": {
+    "en": "Ecuador's National Assembly approved the full anti-impunity reform of the COIP penal code on Dec. 17 by 86 votes to 62, above the 77 needed, with ADN, PSC, part of Pachakutik and independents in favour and Revolución Ciudadana against. The 131 reforming articles affect 174 COIP articles, create 70 new offences, modify 102 and repeal two; extortion rises to 7-10 years and complex-case preliminary investigations may extend to five years. The text now goes to President Daniel Noboa, who has 30 days to sanction or object.",
+    "ja": "エクアドル国会は12月17日、不処罰対策を掲げる刑法典COIPの改革案全体を86対62で可決した。必要な77票を上回り、ADN、PSC、パチャクティクの一部、無所属が賛成、市民革命が反対した。改革条文131条はCOIPの174条に影響し、新たな犯罪70件を創設、102条を修正、2条を廃止する。恐喝罪は7〜10年に引き上げられ、複雑事件の予備捜査は最長5年まで延長可能となる。法案はノボア大統領に送られ、30日以内に裁可か異議申し立てを行う。"
+   },
+   "sources": [
+    "El Universo",
+    "Ecuavisa",
+    "Ecuador Inmediato"
+   ]
+  },
+  {
+   "id": "brazil-bigtech-markets-law-39-34-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Technology",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Senate passes digital-markets law 39-34, giving Cade preventive power over big tech",
+    "ja": "ブラジル上院、デジタル市場法を39対34で可決　競争当局Cadeにビッグテックへの予防的規制権限",
+    "pt": "Senado aprova lei dos mercados digitais por 39 a 34 e dá ao Cade poder preventivo sobre big techs"
+   },
+   "summary": {
+    "en": "Brazil's Senate approved the digital-markets bill (PL 4,675/2025) unchanged on Dec. 16 by 39 votes to 34, sending it to President Lula for sanction or veto. It expands competition authority Cade with a special superintendency to designate systemically relevant platforms preventively; firms may be covered if global gross revenue exceeds R$50 billion or Brazilian revenue exceeds R$5 billion, plus qualitative criteria. Cade may not intervene in content moderation, Xinhua reported.",
+    "ja": "ブラジル上院は12月16日、デジタル市場法案（PL 4,675/2025）を修正なしで39対34で可決し、ルーラ大統領の裁可・拒否権判断に送った。競争当局Cadeに特別監督局を新設し、システム上重要なプラットフォームを予防的に指定できるようにする。対象は世界売上高500億レアル超またはブラジル国内売上高50億レアル超に定性基準を加えた企業で、Cadeはコンテンツモデレーションには介入できないと新華社が報じた。"
+   },
+   "sources": [
+    "UOL Tilt",
+    "Xinhua Portuguese",
+    "BRA1"
+   ]
+  },
   {
    "id": "us-epstein-act-ii-veto-dec16",
    "region": "Americas",
@@ -5767,13 +5847,15 @@
     "pt": "Câmara dos EUA derruba veto de Trump à lei dos arquivos Epstein por 415 a 5; texto vai ao Senado"
    },
    "summary": {
-    "en": "The House voted 415-5 on Dec. 17 to override President Donald Trump's veto of the Epstein Files Transparency Act II, far above the two-thirds required, with five Republicans voting no. The bill, which passed the House 419-4 and the Senate unanimously earlier in December, now goes to the Senate, where Majority Leader John Thune said it would be taken up 'as soon as we can', with no time set. Trump vetoed it minutes before a midnight deadline on Dec. 16 and said on Dec. 17 he would veto it again, though the Constitution provides no second veto once Congress overrides.",
-    "ja": "米下院は12月17日、エプスタイン文書透明化法IIに対するトランプ大統領の拒否権を415対5で覆した。必要な3分の2を大きく上回り、反対は共和党5人のみ。法案は12月初めに下院419対4、上院全会一致で可決されており、次は上院の採決に移る。共和党のスーン院内総務は「できるだけ早く」取り上げると述べたが時期は未定。トランプ氏は16日深夜、期限直前に拒否権を行使し、17日には再び拒否すると述べたが、議会が覆せば憲法上2度目の拒否権はない。"
+    "en": "The House voted 415-5 on Dec. 17 to override President Donald Trump's veto of the Epstein Files Transparency Act II, far above the two-thirds required, with five Republicans voting no. The bill, which passed the House 419-4 and the Senate unanimously earlier in December, now goes to the Senate, where Majority Leader John Thune said it would be taken up 'as soon as we can', with no time set. Trump vetoed it minutes before a midnight deadline on Dec. 16 and said on Dec. 17 he would veto it again, though the Constitution provides no second veto once Congress overrides. Attorney General Todd Blanche said on Dec. 17 the Justice Department may legally challenge parts of the bill if Congress completes the override, Reuters reported.",
+    "ja": "米下院は12月17日、エプスタイン文書透明化法IIに対するトランプ大統領の拒否権を415対5で覆した。必要な3分の2を大きく上回り、反対は共和党5人のみ。法案は12月初めに下院419対4、上院全会一致で可決されており、次は上院の採決に移る。共和党のスーン院内総務は「できるだけ早く」取り上げると述べたが時期は未定。トランプ氏は16日深夜、期限直前に拒否権を行使し、17日には再び拒否すると述べたが、議会が覆せば憲法上2度目の拒否権はない。 ブランシュ司法長官は17日、議会が拒否権覆しを完了すれば司法省が法案の一部を法的に争う可能性があると述べたとロイターが報じた。"
    },
    "sources": [
     "CNN",
     "USA Today",
-    "AP"
+    "AP",
+    "Reuters",
+    "Al Jazeera"
    ]
   },
   {
