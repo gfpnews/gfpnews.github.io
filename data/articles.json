@@ -1,6 +1,40 @@
 {
  "briefs": [
   {
+   "id": "germany-basf-berlin-protest-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Business",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "300 BASF staff protest in Berlin over planned move of jobs to India hub; union claims 2,000 of 2,800 Berlin jobs at risk",
+    "ja": "BASF従業員300人がベルリンで抗議、インド拠点への移転計画に　労組は2800人のうち2000人が危機と主張",
+    "de": "300 BASF-Beschäftigte protestieren in Berlin gegen geplante Verlagerung nach Indien; Gewerkschaft befürchtet 2.000 von 2.800 Stellen"
+   },
+   "sources": [
+    "dpa-AFX via ARIVA",
+    "IGBCE"
+   ]
+  },
+  {
+   "id": "south-africa-lamola-g20-silence-dec17",
+   "region": "Africa",
+   "place": "Pretoria, South Africa",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa faults Nigeria and Kenya for silence on its G20 exclusion, foreign minister Lamola says",
+    "ja": "南ア外相、G20排除への沈黙でナイジェリアとケニアを批判",
+    "fr": "L'Afrique du Sud reproche au Nigeria et au Kenya leur silence sur son exclusion du G20, dit Lamola"
+   },
+   "sources": [
+    "AP",
+    "TRT Afrika"
+   ]
+  },
+  {
    "id": "germany-vw-sprint-costs-dec17",
    "region": "Europe",
    "place": "Wolfsburg, Germany",
@@ -5523,9 +5557,98 @@
    ]
   }
  ],
- "edition": "2026-12-17 23:41 JST",
+ "edition": "2026-12-18 00:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "us-lutnick-nvidia-indictment-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Lutnick tells Senate Nvidia chip-diversion suspects will be indicted 'very, very soon'",
+    "ja": "ラトニック商務長官、Nvidiaチップ流用事件の容疑者は「ごく近く起訴」と上院で証言",
+    "es": "Lutnick dice al Senado que los sospechosos del desvío de chips Nvidia serán acusados «muy, muy pronto»",
+    "pt": "Lutnick diz ao Senado que suspeitos de desvio de chips da Nvidia serão indiciados «muito, muito em breve»"
+   },
+   "summary": {
+    "en": "Commerce Secretary Howard Lutnick testified on Dec. 17 before the Senate Banking Committee over the diversion of advanced Nvidia chips to China, saying Alice Huang and her husband Kang Wei would be indicted 'very, very soon', USA Today and AP reported. He called reports that he had blocked enforcement 'false' and 'bunk', and said Nvidia chief executive Jensen Huang had blamed export licensing for $40 billion in lost sales. The indictment timing and the $40 billion figure are Lutnick's claims, not independently confirmed outcomes.",
+    "ja": "ハワード・ラトニック商務長官は12月17日、先端Nvidiaチップの中国への流用をめぐり上院銀行委員会で証言し、アリス・ホアン氏と夫のカン・ウェイ氏は「ごく近く起訴される」と述べたとUSA TodayとAPが伝えた。取り締まりを妨げたとの報道は「虚偽」「でたらめ」と否定し、Nvidiaのジェンスン・フアンCEOが輸出許可制度による売上損失を400億ドルと語ったとも述べた。起訴の時期と400億ドルという数字はラトニック氏の主張で、独立に確認された結果ではない。"
+   },
+   "sources": [
+    "USA Today",
+    "AP",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "eu-spain-nextgen-suspend-1555-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium / Madrid, Spain",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU suspends €1.555 billion of Spain's final recovery-fund payment over seven unmet milestones",
+    "ja": "EU、スペイン復興基金の最終支払い15億5500万ユーロを停止　未達7項目で",
+    "es": "Bruselas suspende 1.555 millones de euros del último pago de fondos europeos a España por siete objetivos incumplidos"
+   },
+   "summary": {
+    "en": "The European Commission suspended €1.555 billion from Spain's seventh and final recovery-fund payment over seven unmet milestones and objectives, including the lobby register and the anti-abuse electronic bracelet system, Spanish media reported on Dec. 17. Spain met 93 of 97 milestones and 48 of 51 objectives for this tranche; the reduced payment is €17.192 billion in grants plus €4.130 billion in loans. Madrid has two months to submit evidence of compliance by the Aug. 31 deadline, but cannot adopt new measures now.",
+    "ja": "欧州委員会は、ロビイスト登録制度や虐待防止の電子ブレスレット制度を含む7つの未達項目を理由に、スペインへの復興基金の第7回・最終支払いから15億5500万ユーロを停止したとスペインのメディアが12月17日に伝えた。スペインは今回分の97項目中93、51目標中48を達成し、減額後の支払いは助成金171億9200万ユーロと融資41億3000万ユーロ。マドリードは8月31日の期限までに達成の証拠を2か月以内に提出できるが、新たな措置は今から採れない。"
+   },
+   "sources": [
+    "El Conciso",
+    "Demócrata / Europa Press",
+    "NewTimes"
+   ]
+  },
+  {
+   "id": "eu-ukraine-29bn-tranche-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU disburses €2.9 billion to Ukraine in tenth Ukraine Facility tranche",
+    "ja": "EU、ウクライナへ29億ユーロを拠出　ウクライナ・ファシリティ第10弾",
+    "fr": "L'UE verse 2,9 milliards d'euros à l'Ukraine, dixième tranche de la Facilité pour l'Ukraine"
+   },
+   "summary": {
+    "en": "The European Commission disbursed €2.9 billion to Ukraine on Dec. 17, including €2.2 billion under the €90 billion Ukraine Support Loan for 2026-2027, taking total Ukraine Plan support above €43 billion, the Commission said. Ursula von der Leyen and Volodymyr Zelenskyy also signed an EU-Ukraine defence-industry strategic partnership memorandum in Brussels the same day. The Commission said it intends to redirect €1 billion from the support loan to the Ukraine Support Instrument.",
+    "ja": "欧州委員会は12月17日、2026〜2027年の900億ユーロのウクライナ支援融資のうち22億ユーロを含む29億ユーロをウクライナに拠出したと発表した。ウクライナ計画への支援総額は430億ユーロを超えた。同日ブリュッセルでフォン・デア・ライエン委員長とゼレンスキー大統領はEU・ウクライナ防衛産業戦略パートナーシップの覚書にも署名した。委員会は支援融資から10億ユーロをウクライナ支援インストゥルメントへ振り替える意向も示した。"
+   },
+   "sources": [
+    "European Commission",
+    "Ukrinform",
+    "Report.az"
+   ]
+  },
+  {
+   "id": "gibraltar-first-woman-cm-dec17",
+   "region": "Europe",
+   "place": "Gibraltar",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Gemma Arias-Vasquez becomes Gibraltar's first woman chief minister as Picardo steps down after 15 years",
+    "ja": "ジブラルタル初の女性首相にアリアス＝バスケス氏　ピカルド氏は15年で退任",
+    "es": "Gemma Arias-Vasquez, primera mujer ministra principal de Gibraltar tras 15 años de Picardo"
+   },
+   "summary": {
+    "en": "Fabian Picardo handed over as chief minister of Gibraltar to Gemma Arias-Vasquez on Dec. 17, ending a tenure that began on Dec. 9, 2011, EFE reported. Arias-Vasquez, health and business minister and Gibraltar Socialist Labour Party leader since Dec. 1, is the first woman to hold the office. The handover comes while European Parliament ratification of the UK-EU Gibraltar treaty is postponed, with a vote pushed from December toward February.",
+    "ja": "ジブラルタルのファビアン・ピカルド首相が12月17日、ジェマ・アリアス＝バスケス氏に職を引き継ぎ、2011年12月9日に始まった在任を終えたとEFEが伝えた。保健・ビジネス相で12月1日からジブラルタル社会主義労働党党首を務めるアリアス＝バスケス氏は、同職初の女性。英EUジブラルタル条約の欧州議会批准は延期され、採決は12月から2月へずれ込む見通しの中での引き継ぎとなった。"
+   },
+   "sources": [
+    "EFE",
+    "The Diplomat in Spain",
+    "Your Gibraltar TV"
+   ]
+  },
   {
    "id": "us-epstein-act-ii-veto-dec16",
    "region": "Americas",
