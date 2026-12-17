@@ -1,6 +1,23 @@
 {
  "briefs": [
   {
+   "id": "china-protest-japan-taiwan-pact-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China lodges solemn protest with Japan over Taiwan economic framework pact, foreign ministry says",
+    "ja": "中国、日本と台湾の経済枠組み協定に厳重抗議　外務省",
+    "zh": "中国就日本与台湾经济框架协定向日方提出严正交涉"
+   },
+   "sources": [
+    "Xinhua via People's Daily",
+    "Chinese foreign ministry"
+   ]
+  },
+  {
    "id": "france-parcoursup-2027-open-dec17",
    "region": "Europe",
    "place": "Paris, France",
@@ -5399,9 +5416,76 @@
    ]
   }
  ],
- "edition": "2026-12-17 21:41 JST",
+ "edition": "2026-12-17 22:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "brazil-central-bank-rpm-2027-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil central bank halves 2027 growth forecast to 0.7%, sees inflation at 5.1%",
+    "ja": "ブラジル中銀、2027年成長予測を0.7%に半減　インフレ5.1%見通し",
+    "pt": "Banco Central corta pela metade previsão de crescimento de 2027, para 0,7%, e vê inflação de 5,1%",
+    "es": "El banco central de Brasil reduce a la mitad su previsión de crecimiento para 2027, al 0,7%"
+   },
+   "summary": {
+    "en": "Brazil's central bank on Dec. 17 cut its 2027 GDP growth projection from 1.4% to 0.7% and raised expected 2027 inflation from 3.9% to 5.1%, above the 4.5% ceiling of its 3% target band, in its quarterly Monetary Policy Report, Reuters and UOL reported. It also trimmed 2026 growth to 1.7% with inflation at 5.5%, put a 67% probability on inflation ending 2027 above the ceiling, and kept the Selic rate at 13.75%; the dollar fell about 1% to R$5.72 in early trading.",
+    "ja": "ブラジル中央銀行は12月17日、四半期金融政策報告書で2027年のGDP成長予測を1.4%から0.7%へ半減させ、2027年インフレ見通しを3.9%から5.1%へ引き上げたとReutersとUOLが伝えた。目標3%±1.5ポイントの上限4.5%を超える。2026年成長は1.7%、インフレは5.5%とし、2027年末にインフレが上限を超える確率を67%とした。政策金利Selicは13.75%で据え置き。ドルは序盤約1%安の5.72レアルとなった。"
+   },
+   "sources": [
+    "Banco Central do Brasil Monetary Policy Report",
+    "Reuters",
+    "UOL Economia"
+   ]
+  },
+  {
+   "id": "colombia-extraordinary-powers-105-52-dec16",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Colombia lower house backs six months of decree powers for president to reorganise state, 105-52",
+    "ja": "コロンビア下院、大統領に6カ月の国家再編権限を105対52で承認",
+    "es": "La Cámara aprueba facultades extraordinarias por seis meses para reorganizar el Estado, 105-52"
+   },
+   "summary": {
+    "en": "Colombia's Chamber of Representatives on Dec. 16 approved by 105 votes to 52 an article of the Economic Rescue Law granting President Abelardo de la Espriella six months of extraordinary powers to merge, abolish or split ministries and other national entities, Infobae and La Republica reported. The measure targets accumulated savings of at least 2% of GDP by 2030 but bars creating taxes or issuing statutory laws; the bill still needs further votes in both chambers, with debate resuming Dec. 17 and extraordinary sessions running to Dec. 21.",
+    "ja": "コロンビア下院は12月16日、経済救済法の条項を105対52で承認し、アベラルド・デ・ラ・エスプリエラ大統領に省庁などの統合・廃止・分割を行う6カ月の特別権限を与えたとInfobaeとLa Repúblicaが伝えた。2030年までにGDP比少なくとも2%の累積節減を目標とするが、新税創設や法定法の制定は禁じられる。法案は両院でさらなる採決が必要で、審議は12月17日に再開、臨時会期は12月21日まで。"
+   },
+   "sources": [
+    "Infobae",
+    "La Republica",
+    "El Universal"
+   ]
+  },
+  {
+   "id": "drcongo-c64-referendum-reject-dec17",
+   "region": "Africa",
+   "place": "Kinshasa, DR Congo",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Congo opposition rejects referendum law, threatens civil disobedience over constitution",
+    "ja": "コンゴ民主共和国、野党連合が国民投票法を拒否し市民的不服従を警告",
+    "fr": "RDC : l'opposition C64 rejette la loi sur le référendum et menace de désobéissance civile"
+   },
+   "summary": {
+    "en": "DR Congo's C64 opposition coalition, including Martin Fayulu, Moise Katumbi and Matata Ponyo, on Dec. 17 rejected the referendum law as unconstitutional in a four-page declaration and threatened major political action and civil disobedience against any constitutional change it says could let President Felix Tshisekedi stay beyond his second term ending with 2028 elections, Actualite.cd and 7sur7.cd reported. The coalition refused the government's popular consultations and demanded an inclusive national dialogue mediated by the Catholic CENCO and the Church of Christ in Congo.",
+    "ja": "コンゴ民主共和国の野党連合C64（ファユル、カテンビ、マタタ・ポニョ各氏ら）は12月17日、4ページの声明で国民投票法を違憲として拒否し、チセケディ大統領が2028年選挙で終わる2期目を超えて留まる可能性のある憲法改正には大規模な政治行動と市民的不服従で対抗すると警告したとActualite.cdと7sur7.cdが伝えた。連合は政府の国民協議を拒否し、カトリック教会CENCOとコンゴ・キリスト教会の仲介による包括的国民対話を求めた。"
+   },
+   "sources": [
+    "Actualite.cd",
+    "7sur7.cd",
+    "Reporter.cd"
+   ]
+  },
   {
    "id": "eu-tiktok-fine-191bn-dec17",
    "region": "Europe",
