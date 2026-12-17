@@ -1,6 +1,53 @@
 {
  "briefs": [
   {
+   "id": "indonesia-bi-hike-625-dec16",
+   "region": "Asia-Pacific",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bank Indonesia raises benchmark rate 25bp to 6.25% to defend rupiah",
+    "ja": "インドネシア中銀、ルピア防衛へ政策金利を0.25%引き上げ6.25%に"
+   },
+   "sources": [
+    "Bareksa",
+    "Bloomberg Technoz"
+   ]
+  },
+  {
+   "id": "sudan-tawila-child-malnutrition-dec17",
+   "region": "Africa",
+   "place": "Tawila, North Darfur, Sudan",
+   "field": "Humanitarian",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "At least 74 under-5s died of malnutrition complications in Tawila in Jan-Nov, nearly triple; WFP cuts 900,000 from food aid (single chain)",
+    "ja": "スーダン・タウィラで5歳未満少なくとも74人が栄養失調合併症で死亡（1〜11月、ほぼ3倍）　WFPは90万人を食料援助から除外（単一系統）"
+   },
+   "sources": [
+    "Associated Press via Sudan Times"
+   ]
+  },
+  {
+   "id": "china-liaoning-far-sea-two-months-dec17",
+   "region": "Asia-Pacific",
+   "place": "Western Pacific",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chinese carrier Liaoning group passes two months in far-sea training, a record, Global Times reports",
+    "ja": "中国空母「遼寧」部隊、遠海訓練が2か月超えで最長　環球時報"
+   },
+   "sources": [
+    "Global Times",
+    "Japan Defence Ministry"
+   ]
+  },
+  {
    "id": "colombia-extraordinary-sessions-dec17-21",
    "region": "South America",
    "place": "Bogota, Colombia",
@@ -4763,7 +4810,7 @@
    ]
   }
  ],
- "edition": "2026-12-17 14:41 JST",
+ "edition": "2026-12-17 15:11 JST",
  "edition_date": "2026-12-17",
  "stories": [
   {
@@ -4788,6 +4835,49 @@
     "CNN",
     "USA TODAY",
     "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "peru-huancavelica-landslide-dec16",
+   "region": "Americas",
+   "place": "Ascension, Huancavelica, Peru",
+   "field": "Disaster",
+   "date": "2026-12-16",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Landslide buries 5 homes in Peru's Huancavelica; at least 6 dead, 4 missing, 10 injured",
+    "ja": "ペルー・ワンカベリカで土砂崩れ、住宅5棟埋没　少なくとも6人死亡・4人不明・10人負傷",
+    "es": "Deslizamiento sepulta 5 viviendas en Huancavelica, Peru; al menos 6 muertos, 4 desaparecidos y 10 heridos",
+    "pt": "Deslizamento soterra 5 casas em Huancavelica, no Peru; pelo menos 6 mortos, 4 desaparecidos e 10 feridos"
+   },
+   "summary": {
+    "en": "A mud-and-rock slide at about 18:30 local time on Dec. 16 in Ascension, Huancavelica, buried five homes, killing six members of one family, leaving four people missing and injuring ten, RPP and EFE reported, citing the regional emergency operations centre. Officials preliminarily attributed the slide to the collapse of a stream conduit, and rescue work continued overnight.",
+    "ja": "12月16日現地時間18時30分ごろ、ペルー・ワンカベリカ州アセンシオンで泥と岩の土砂崩れが発生し住宅5棟が埋没、1家族の6人が死亡、4人が行方不明、10人が負傷した。RPPとEFEが州緊急対策センターの情報として報じた。当局は小川の導水路の崩壊が原因との見方を暫定的に示し、救助活動は夜通し続いた。"
+   },
+   "sources": [
+    "RPP",
+    "EFE"
+   ]
+  },
+  {
+   "id": "china-space-safety-centres-dec17",
+   "region": "Asia-Pacific",
+   "place": "Beijing, China",
+   "field": "Space",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China opens two national space-safety and surveillance centres",
+    "ja": "中国、国家宇宙安全・監視センター2か所を開設",
+    "zh": "中国设立两个国家航天安全与监测中心"
+   },
+   "summary": {
+    "en": "China has inaugurated two national centres, one to supervise the safety of Chinese spacecraft and coordinate incident responses and another to monitor space objects, Xinhua reported on Dec. 17. Chinese reporting says Beijing has collision-avoidance channels with more than 20 major spacefaring countries and international organisations and has conducted over 200 coordination cases.",
+    "ja": "中国は、自国宇宙機の安全監督と事故対応の調整を担うセンターと、宇宙物体を監視するセンターの2か所の国家センターを開設した。新華社が12月17日に報じた。中国メディアによると、北京は主要な宇宙開発国・国際機関20以上と衝突回避の連絡経路を持ち、200件超の調整を行ってきた。"
+   },
+   "sources": [
+    "Xinhua",
+    "Lianhe Zaobao"
    ]
   },
   {
@@ -4993,11 +5083,11 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Nikkei ends morning up 1,492 points at 59,525; Kospi holds above 5,100 after 3% open",
-    "ja": "日経平均前引け1492円高の5万9525円、韓国KOSPIは5100台維持"
+    "en": "Nikkei up 1,548 points at 59,581 by 14:00 as chip shares rebound; Kospi trims 3% open to +1.5%",
+    "ja": "日経平均、14時時点で1,548円高の59,581円　半導体株反発、韓国KOSPIは3%高から+1.5%に縮小"
    },
    "summary": {
-    "en": "The Nikkei 225 closed the Dec. 17 morning session up 1,491.97 points (2.57%) at 59,525.08, briefly gaining over 1,500 points, as AI and semiconductor shares were bought back after US chip stocks rose; TOPIX rose 56.73 points to 3,805.07. In Seoul, the Kospi opened up 3.03% at 5,192.30 and was still up 2.21% at 5,151.11 at 11:23 a.m. KST, with institutions net buyers and foreigners still selling.",
+    "en": "The Nikkei 225 stood at 59,580.89 at 14:00 JST on Dec. 17, up 1,547.78 points (about 2.7%), with TOPIX up 58.79 at 3,807.13, Kyodo reported; AP put SoftBank Group up 9.9% and Tokyo Electron up 4.6% after US semiconductor gains. The Kospi was up 75.91 points (1.51%) at 5,115.60 at 14:10 KST after opening at 5,192.30, as foreigners net-sold 508.9 billion won against 677.7 billion won of institutional buying, BloomingBit reported.",
     "ja": "17日前場の日経平均は前日比1491円97銭（2.57％）高の5万9525円08銭で終了し、一時1500円超高となった。米半導体株高を受けAI・半導体株に買い戻しが入った。TOPIXは56.73ポイント高の3805.07。ソウルのKOSPIは3.03％高の5192.30で寄り付き、午前11時23分時点で2.21％高の5151.11と5100台を維持した。"
    },
    "sources": [
@@ -5289,7 +5379,7 @@
    "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Russian overnight strikes kill one, injure 23 in Zaporizhzhia (single wire)",
+    "en": "Russian overnight strikes kill one, injure 23 including 2 children in Zaporizhzhia",
     "ja": "ザポリージャ夜間攻撃で1人死亡、子ども2人含む23人負傷（単一ワイヤー）"
    },
    "summary": {
@@ -9769,10 +9859,10 @@
    "place": "Gumuruk, South Sudan",
    "field": "Conflict",
    "date": "2026-12-15",
-   "tag": "REPORTED",
+   "tag": "CLAIM",
    "headline": {
-    "en": "Armed groups overrun Gumuruk county HQ in South Sudan; official says 35,000+ displaced",
-    "ja": "武装集団が南スーダン・グムルク郡庁を制圧、当局「3万5千人超が避難」"
+    "en": "South Sudan forces retake Gumuruk; official says about 48 bodies found, 35,000+ families displaced (unconfirmed)",
+    "ja": "南スーダン軍、グムルクを奪還　当局「約48遺体発見、3万5千世帯超が避難」（未確認）"
    },
    "summary": {
     "en": "Greater Pibor information minister Jacob Werchum Juok said armed youth from Jonglei and White Army members attacked three bomas, seized the county headquarters on Tuesday evening and forced government forces to withdraw. He put displacement toward Pibor town at over 35,000, mostly women, children and elderly; casualties were unknown amid continuing fighting. The displacement figure is one regional official's and unverified. UNMISS had warned on Dec. 14 about armed-youth mobilisation in Jonglei and Greater Pibor.",
@@ -11748,8 +11838,8 @@
    "date": "2026-12-15",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Chamber approves Desenrola 3.0 debt plan 365-105; up to R$15bn in debt purchases, Senate next",
-    "ja": "ブラジル下院、債務再交渉「デゼンローラ3.0」を365対105で承認　最大150億レアル、上院へ"
+    "en": "Brazil Desenrola 3.0 debt plan sent to Lula for sanction; up to R$15bn in debt purchases",
+    "ja": "ブラジル債務救済「デゼンロラ3.0」、ルラ大統領の裁可へ　最大150億レアルの債権買い取り"
    },
    "summary": {
     "en": "Deputies approved Desenrola Brasil 3.0, extending debt renegotiation to individuals and micro-entrepreneurs. If the Senate also approves, the federal government may buy up to R$15 billion of defaulted portfolios; the programme could run until June 30, 2028.",
