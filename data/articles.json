@@ -1,6 +1,42 @@
 {
  "briefs": [
   {
+   "id": "mexico-monthly-aid-ship-cuba-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Diplomacy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico confirms monthly aid ship to Cuba, rejects fuel blockade",
+    "ja": "メキシコ、キューバへの月1回の支援船を確認　燃料封鎖を批判",
+    "es": "Mexico confirma un barco mensual de ayuda a Cuba y rechaza el bloqueo de combustible"
+   },
+   "sources": [
+    "Infobae / EFE",
+    "N+",
+    "SinEmbargo"
+   ]
+  },
+  {
+   "id": "brazil-oil-export-tax-12pct-dec16",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil extends 12% crude oil export tax for up to 60 more days",
+    "ja": "ブラジル、原油輸出税12％を最大60日延長",
+    "pt": "Brasil prorroga imposto de 12% sobre exportacao de petroleo por ate 60 dias"
+   },
+   "sources": [
+    "MDIC via Mundo Positivo",
+    "Times Brasil",
+    "BRZ News"
+   ]
+  },
+  {
    "id": "france-televisions-strike-dec17",
    "region": "Europe",
    "place": "Paris, France",
@@ -4629,9 +4665,92 @@
    ]
   }
  ],
- "edition": "2026-12-17 12:11 JST",
+ "edition": "2026-12-17 12:41 JST",
  "edition_date": "2026-12-17",
  "stories": [
+  {
+   "id": "china-korean-chip-engineer-eight-years-dec17",
+   "region": "Asia",
+   "place": "Hefei, China",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seoul vows talks with Beijing after Korean chip engineer jailed 8 years in China for espionage",
+    "ja": "中国で韓国人半導体技術者にスパイ罪で懲役8年　韓国政府は北京との協議継続を表明",
+    "ko": "중국서 한국인 반도체 기술자 간첩죄로 징역 8년…정부, 베이징과 협의 계속"
+   },
+   "summary": {
+    "en": "South Korea's foreign ministry said Dec. 17 it will continue consular assistance and necessary communication with Beijing after a Korean engineer who worked at ChangXin Memory Technologies was sentenced Dec. 16 in Hefei to eight years in prison on espionage charges. Reuters, citing the engineer's daughter, reported he was also fined 100,000 yuan and was accused of sharing CXMT's organisational chart and some employee names with a South Korean intelligence official. Reuters said it could not independently verify the closed-door ruling.",
+    "ja": "韓国外務省は12月17日、中国の長鑫存儲技術（CXMT）で働いていた韓国人技術者が16日に合肥でスパイ罪により懲役8年の判決を受けたことを受け、領事支援と北京との必要な協議を続けると表明した。ロイターは技術者の娘の話として、罰金10万元も科され、CXMTの組織図や一部従業員名を韓国の情報機関関係者に渡したとされたと報じた。非公開審理のため判決内容は独立に確認できていない。"
+   },
+   "sources": [
+    "Korea Times / Yonhap",
+    "Reuters",
+    "Lianhe Zaobao"
+   ]
+  },
+  {
+   "id": "meta-scam-centre-accounts-myanmar-dec17",
+   "region": "Asia",
+   "place": "Myanmar",
+   "field": "Crime",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Meta removes over 245,000 accounts linked to Myanmar scam centres in joint operation",
+    "ja": "メタ、ミャンマーの詐欺拠点に関連する24万5000超のアカウントを削除"
+   },
+   "summary": {
+    "en": "Meta said it removed over 245,000 Facebook and Instagram accounts linked to scam centres in a joint operation with law-enforcement authorities, reported Dec. 17. The operation disrupted unauthorised internet connections to more than 18,000 IP addresses serving 40 criminal scam centres in Myanmar. Authorities identified 422 digital wallets, seized roughly $6.8 million, and arrested 50 people in connection with online fraud, according to the report.",
+    "ja": "メタは、各国法執行機関との共同作戦で、詐欺拠点に関連するフェイスブックとインスタグラムのアカウント24万5000超を削除したと発表したと12月17日に報じられた。作戦では、ミャンマーの犯罪詐欺拠点40カ所に使われていた1万8000超のIPアドレスへの不正なインターネット接続を遮断した。当局はデジタルウォレット422件を特定し、約680万ドルを押収、オンライン詐欺に関連して50人を逮捕したという。"
+   },
+   "sources": [
+    "The Malaysian Reserve",
+    "Singapore Police Force via Kiasu"
+   ]
+  },
+  {
+   "id": "colombia-drone-offensive-dec16",
+   "region": "South America",
+   "place": "Cauca, Colombia",
+   "field": "Security",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia drone attacks surge 140% as pre-Christmas offensive kills 11 and wounds over 120",
+    "ja": "コロンビア、爆弾ドローン攻撃140％増　クリスマス前の攻勢で11人死亡、120人超負傷",
+    "es": "Ataques con drones en Colombia suben 140% en ofensiva prenavideña: 11 muertos y mas de 120 heridos"
+   },
+   "summary": {
+    "en": "Colombia's Defence Ministry counted 358 explosive-drone attacks from January to November 2026, up 140% year on year, teleSUR reported Dec. 16 citing AFP. Between Dec. 9 and 15, official and press balances verified 11 dead - six military and five civilians including a 14-year-old - and 128 to 132 wounded across nine municipalities in six departments. In Inza, Cauca, explosives during a Dec. 15 festival left more than 60 wounded, the governor said; Padilla massacre tolls still conflict at 13 to 15, so that number is not fixed here.",
+    "ja": "テレスールがAFPを引用し16日に報じたところでは、コロンビア国防省は2026年1〜11月の爆弾ドローン攻撃を358件と数え、前年同期比140％増。12月9〜15日には6県9自治体で、軍人6人と14歳を含む民間人5人の計11人が死亡、128〜132人が負傷したことが公式・報道集計で確認された。カウカ県インサでは15日の祭り中の爆発で60人超が負傷したと知事が述べた。パディージャ虐殺の死者数は13〜15人と食い違うため固定しない。"
+   },
+   "sources": [
+    "teleSUR / AFP",
+    "El Pais Colombia",
+    "Cambio Colombia"
+   ]
+  },
+  {
+   "id": "zaporizhzhia-strikes-dec17",
+   "region": "Europe",
+   "place": "Zaporizhzhia, Ukraine",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian overnight strikes kill one, injure 23 in Zaporizhzhia (single wire)",
+    "ja": "ザポリージャ夜間攻撃で1人死亡、子ども2人含む23人負傷（単一ワイヤー）"
+   },
+   "summary": {
+    "en": "Russian strikes overnight killed one person and injured 23 in the southeastern Ukrainian city of Zaporizhzhia, regional Governor Mykhailo Semikin said on Telegram on Dec. 17, Reuters reported. Two children were among the injured. Russia denies deliberately targeting civilians. This rests on the governor's statement via a single wire and is labelled accordingly.",
+    "ja": "ウクライナ南東部ザポリージャへのロシアの夜間攻撃で1人が死亡し、子ども2人を含む23人が負傷したと、セミキン州知事が17日にTelegramで発表したとロイターが報じた。ロシアは民間人を意図的に狙うことを否定している。州知事発表に基づく単一ワイヤーのため、その旨を明記する。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
   {
    "id": "taiwan-gnss-stations-47-camps-dec17",
    "region": "Asia",
@@ -9713,19 +9832,21 @@
    "region": "Europe",
    "place": "France",
    "field": "Society",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "EU Commission clears France to proceed with under-15 social-media restrictions; Assembly debate set for Jan. 18-19",
-    "ja": "欧州委、フランスの15歳未満SNS制限法案の手続きを容認　国民議会審議は1月18〜19日"
+    "en": "France reworks under-15 social media ban, targets April 1 start; Assembly debate in week of Jan. 18",
+    "ja": "フランス、15歳未満SNS規制を練り直し4月1日施行目標　国民議会審議は1月18日の週"
    },
    "summary": {
-    "en": "The European Commission said on Dec. 14 that France need not postpone its revised bill restricting social-media access for under-15s, because Paris notified the draft on Sept. 14, before Brussels froze new national minors' social-media bans for at least a year in October; spokesperson Thomas Regnier said no postponement is required, a procedural clearance, not approval of content. The revised text targets risky design features such as infinite scrolling, autoplay and geolocation, would bar under-13s from such services and allow 13-14-year-olds only restricted accounts with parental consent, after the Constitutional Council struck down the earlier blanket ban on Aug. 14. The government plans National Assembly debate on Jan. 18-19; the bill is not yet law.",
-    "ja": "欧州委員会は12月14日、フランスの15歳未満SNS制限法案について延期は不要との見解を示した。パリが9月14日に草案を通知しており、10月に始まった各国の未成年SNS禁止法案の少なくとも1年間の凍結の対象外となるためで、内容の承認ではない。修正案は無限スクロールや自動再生、位置情報などの設計機能を対象とし、13歳未満の利用を禁じ、13〜14歳は保護者の同意がある場合に制限付きアカウントのみ認める。旧案は8月14日に憲法院が違憲とした。国民議会での審議は1月18〜19日の予定で、まだ法律ではない。"
+    "en": "The French presidency said on Dec. 16 it aims to enforce a reworked social-media ban for under-15s from April 1, after the Constitutional Council struck down an earlier blanket version in mid-August. The new bill targets platforms with at least one addictive feature - autoplay, infinite scroll, contact with unapproved accounts, recommendations or attention-seeking notifications - with a strict ban under 13 and parental consent for ages 13-15. It goes to cabinet on Dec. 17 and to the National Assembly in the week of Jan. 18, with a sunset clause once the EU Kids Act takes force; the European Commission earlier cleared France to proceed procedurally.",
+    "ja": "フランス大統領府は16日、15歳未満のSNS利用規制を練り直し、4月1日施行を目指すと発表した。旧案は8月中旬に憲法院に退けられていた。新案は自動再生、無限スクロール、未承認アカウントとの接触、推薦、注意を引く通知など中毒性のある機能を持つプラットフォームを対象とし、13歳未満は全面禁止、13〜15歳は保護者同意制とする。17日に閣議、1月18日の週に国民議会で審議し、EUのKids Act施行で失効する条項も入る。欧州委員会は手続き面で進行を容認していた。"
    },
    "sources": [
     "HuffPost FR / AFP",
-    "The Media Leader FR via AFP"
+    "The Media Leader FR via AFP",
+    "Japan Times / AFP",
+    "Khaleej Times"
    ]
   },
   {
@@ -12176,21 +12297,23 @@
    "region": "Asia",
    "place": "India",
    "field": "Disaster",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine death toll rises to 18, about 40 still trapped underground",
-    "ja": "インド炭鉱爆発、死者18人に　約40人がなお地下に"
+    "en": "UPDATE: Bengal mine manager arrested as toll stands at 18 and about 40 miners remain missing",
+    "ja": "続報：西ベンガル炭鉱爆発、鉱山責任者を逮捕　死者18人、約40人が依然行方不明"
    },
    "summary": {
-    "en": "The toll from the Dec. 13 methane explosion at the Chinakuri No.3 colliery in West Bengal rose to 18 on Dec. 16, and by Wednesday evening all 18 bodies had been brought to the surface. Owner Eastern Coalfields said 58 workers were underground, leaving about 40 still unaccounted for, with heat and toxic gases slowing rescue teams.",
-    "ja": "西ベンガル州チナクリ第3炭鉱で13日に起きたメタンガス爆発の死者は16日に18人となり、夜までに18人全員の遺体が地上へ運ばれた。地下には58人がおり約40人がなお不明で、高温と有毒ガスが救助を難航させている。"
+    "en": "The manager of the Chinakuri No. 3 colliery near Asansol was arrested on Dec. 17, after two people from the private operator had earlier been arrested, The Hindu reported. Rescuers had found 10 more bodies on Dec. 16, raising confirmed deaths from Sunday's underground explosion to 18, while about 40 miners remained unaccounted for. Rescue work continued overnight amid toxic gas, heat and damaged ventilation.",
+    "ja": "アサンソル近郊のチナクリ第3炭鉱の責任者が12月17日に逮捕されたとザ・ヒンドゥーが報じた。民間運営会社の関係者2人は既に逮捕されていた。16日に新たに10人の遺体が見つかり、日曜日の坑内爆発による死者は18人に増えた一方、約40人の行方が依然分かっていない。有毒ガスや熱、損傷した換気設備の中で救助は夜通し続いた。"
    },
    "sources": [
     "Channel News Asia / Reuters",
     "Times of India",
     "India TV",
-    "ANI"
+    "ANI",
+    "The Hindu",
+    "Prothom Alo / AFP"
    ]
   },
   {
