@@ -1,6 +1,40 @@
 {
  "briefs": [
   {
+   "id": "sudan-abyei-un-talks-dec18",
+   "region": "Africa",
+   "place": "Khartoum, Sudan",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sudan foreign minister meets UN peacekeeping chief Dec. 18, reaffirms Abyei demilitarisation and direct talks with South Sudan",
+    "ja": "スーダン外相、国連平和活動担当事務次長と12月18日に会談　アビエイ非武装維持と南スーダンとの直接対話を確認",
+    "ar": "وزير خارجية السودان يلتقي وكيل الامم المتحدة لعمليات السلام في 18 ديسمبر ويؤكد نزع سلاح ابيي والحوار المباشر مع جنوب السودان"
+   },
+   "sources": [
+    "Anadolu Arabic (Dec. 18)",
+    "SUNA via El Hasel (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-hokkaido-blizzard-dec18",
+   "region": "Asia",
+   "place": "Hokkaido, Japan",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Hokkaido braces for blizzard Dec. 18-19: gusts to 35 m/s forecast, up to 40 cm snow on Sea of Japan side",
+    "ja": "北海道、18日夜から19日にかけ猛吹雪警戒　最大瞬間風速35メートル、日本海側で40センチ降雪予想",
+    "ko": "홋카이도, 18일 밤부터 19일까지 눈보라 경계…순간풍속 35m, 동해 쪽 40cm 적설 예상"
+   },
+   "sources": [
+    "NTV News (Dec. 18)",
+    "KHB (Dec. 18)"
+   ]
+  },
+  {
    "id": "japan-takaichi-energy-support-march-dec18",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -212,14 +246,15 @@
    "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "Chile's Kast fourth reshuffle in nine months: Schalper to Labour, Rincon to Economy, Ramirez to Energy, reports say",
-    "ja": "チリのカスト大統領、9か月で4度目の内閣改造へ　労働相シャルペル氏、経済相リンコン氏と報道",
-    "es": "Cuarto cambio de gabinete de Kast en nueve meses: Schalper a Trabajo, Rincon a Economia y Ramirez a Energia, segun reportes"
+    "en": "Chile's Kast holds fourth cabinet reshuffle in nine months at La Moneda: Schalper to Labour, Rincon to Economy, Ramirez to Energy, reports say",
+    "ja": "チリのカスト大統領、9か月で4度目の内閣改造式典をラ・モネダで実施　労働相シャルペル氏、経済相リンコン氏と報道",
+    "es": "Kast encabeza en La Moneda su cuarto cambio de gabinete en nueve meses: Schalper a Trabajo, Rincon a Economia y Ramirez a Energia, segun reportes"
    },
    "sources": [
-    "Meganoticias",
-    "El Libero",
-    "Nuevo Poder"
+    "Emol (Dec. 18)",
+    "Meganoticias (Dec. 18)",
+    "Radio Agricultura (Dec. 18)",
+    "El Libero (Dec. 18)"
    ]
   },
   {
@@ -7230,9 +7265,36 @@
    ]
   }
  ],
- "edition": "2026-12-18 19:41 JST",
+ "edition": "2026-12-18 20:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "ukraine-crimean-bridge-strikes-claim-dec18",
+   "region": "Europe",
+   "place": "Kerch, Crimea",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ukraine strikes Crimean Bridge again overnight; Moscow-installed governor confirms, rail traffic suspended",
+    "ja": "ウクライナ、クリミア橋を再び攻撃　モスクワ任命の知事が確認、鉄道運行停止",
+    "uk": "Україна знову вдарила по Кримському мосту вночі; призначений Москвою губернатор підтвердив, рух поїздів зупинено",
+    "es": "Ucrania ataca de nuevo el puente de Crimea durante la noche; el gobernador impuesto por Moscu lo confirma y se suspende el trafico ferroviario"
+   },
+   "summary": {
+    "en": "Ukraine attacked the 19km Crimean (Kerch) Bridge again overnight on Dec. 18, Sergei Aksyonov, the Moscow-installed head of Crimea, confirmed on Telegram at about 09:30 Moscow time, saying traffic was suspended and emergency services were at the scene. Kerch-Taman suburban trains were halted in both directions and four long-distance trains to Crimea were delayed 3.5 to 4.5 hours at 09:00 Moscow time. Monitoring channels reported five or six hits on the railway arch, which reportedly remained standing; the extent of damage was not independently verified and Kyiv had not commented by midday. The road section has been closed since November strikes collapsed a span, leaving rail as the only crossing.",
+    "ja": "ウクライナは12月18日未明、長さ19キロのクリミア（ケルチ）橋を再び攻撃した。モスクワ任命のクリミア首長セルゲイ・アクショーノフ氏がモスクワ時間午前9時半ごろテレグラムで確認し、通行停止と緊急部隊の対応を発表した。ケルチ―タマン間の近郊列車は上下線とも運休し、クリミア行き長距離列車4本が同午前9時時点で3時間半〜4時間半遅れた。監視チャンネルは鉄道アーチに5〜6発命中しアーチは残ったと伝えたが、損害の程度は独立に確認されておらず、キーウは正午時点でコメントしていない。道路部分は11月の攻撃で橋桁が崩落して以来閉鎖され、鉄道だけが渡河手段となっていた。",
+    "uk": "Україна вночі 18 грудня знову атакувала 19-кілометровий Кримський (Керченський) міст, підтвердив у Telegram близько 09:30 за московським часом призначений Москвою глава Криму Сергій Аксьонов, повідомивши про зупинку руху та роботу аварійних служб. Приміські поїзди Керч-Тамань зупинили в обох напрямках, чотири далекі поїзди до Криму запізнювалися на 3,5-4,5 години станом на 09:00. Моніторингові канали повідомили про п'ять-шість влучань у залізничну арку, яка нібито встояла; масштаб пошкоджень незалежно не підтверджено.",
+    "es": "Ucrania ataco de nuevo en la noche del 18 de diciembre el puente de Crimea (Kerch), de 19 km, confirmo en Telegram hacia las 09:30 hora de Moscu Serguei Aksionov, jefe de Crimea impuesto por Moscu, quien anuncio la suspension del trafico. Los trenes suburbanos Kerch-Taman se detuvieron en ambos sentidos y cuatro trenes de larga distancia a Crimea llevaban retrasos de 3,5 a 4,5 horas a las 09:00. La magnitud de los danos no fue verificada de forma independiente."
+   },
+   "sources": [
+    "AAP (Dec. 18)",
+    "Xinhua (Dec. 18)",
+    "Interfax-Ukraine (Dec. 18)",
+    "Hromadske (Dec. 18)",
+    "Izvestia/Interfax (Dec. 18)"
+   ]
+  },
   {
    "id": "cote-divoire-thiam-pdci-annulled-dec17",
    "region": "Africa",
@@ -8260,30 +8322,6 @@
     "LA NACION",
     "Clarin",
     "El Cronista"
-   ]
-  },
-  {
-   "id": "ukraine-crimean-bridge-strikes-claim-dec18",
-   "region": "Europe",
-   "place": "Kerch, Crimea",
-   "field": "War",
-   "date": "2026-12-18",
-   "tag": "CLAIM",
-   "headline": {
-    "en": "Reports say 5-6 strikes hit Crimean Bridge rail arch overnight; no official confirmation",
-    "ja": "クリミア橋の鉄道アーチに5〜6発命中との報道、公式確認なし",
-    "uk": "Повідомляють про 5-6 влучань у залізничну арку Кримського мосту; офіційного підтвердження немає"
-   },
-   "summary": {
-    "en": "Explosions and Russian air-defence fire were reported around Kerch overnight on Dec. 18. Local accounts relayed by monitoring channels said five or six strikes hit the Crimean Bridge railway arch, which reportedly remained standing; neither Ukraine nor the occupation authorities had officially confirmed damage, so this remains an unverified claim. Commuter train services between Kerch and Taman were temporarily suspended on Dec. 18, the operator giving no reason, according to the Kyiv Independent.",
-    "ja": "12月18日未明、ケルチ周辺で爆発とロシア軍の防空射撃が報じられた。監視チャンネルが伝えた住民証言ではクリミア橋の鉄道アーチに5〜6発が命中したが、アーチは残ったとされる。ウクライナ側・占領当局とも損害を公式確認しておらず、未確認の主張にとどまる。 12月18日にはケルチ―タマン間の近郊列車が一時運休した。運行会社は理由を公表していない（キーウ・インディペンデント）。",
-    "uk": "У ніч на 18 грудня навколо Керчі повідомляли про вибухи та роботу російської ППО. Місцеві свідчення, передані моніторинговими каналами, говорять про п'ять-шість влучань у залізничну арку Кримського мосту, яка нібито встояла; ні Україна, ні окупаційна влада офіційно не підтвердили пошкоджень."
-   },
-   "sources": [
-    "Ukrainska Pravda",
-    "NV",
-    "RBC-Ukraine",
-    "Kyiv Independent"
    ]
   },
   {
@@ -11626,8 +11664,8 @@
     "pt": "Sara Duterte é condenada por 15 a 4 e afastada da vice-presidência das Filipinas; Marcos deve indicar sucessor"
    },
    "summary": {
-    "en": "The Philippine Senate impeachment court convicted Vice President Sara Duterte on Dec. 17 by a final tally of 15 guilty, 4 not guilty and 1 abstention, one vote above the 14 required, under Article II over at least 817 million pesos in allegedly undeclared wealth, ABS-CBN, Channel NewsAsia and the Straits Times reported. Removal and perpetual disqualification from public office were imposed, ending her term due to run to June 2028 and her expected 2028 presidential bid; her lawyer Michael Poa said she respects the decision. President Ferdinand Marcos Jr. must now nominate a replacement from Congress for majority confirmation by both chambers, with no constitutional deadline. President Marcos said on Dec. 17 he will nominate a successor from Congress in the coming days; Malacanang said on Dec. 18 there is no shortlist yet. The successor would serve until June 30, 2028.",
-    "ja": "フィリピン上院の弾劾裁判は12月17日、サラ・ドゥテルテ副大統領に有罪15票、無罪4票、棄権1票で有罪判決を言い渡した。必要な14票を1票上回り、少なくとも8億1700万ペソの申告漏れ資産を問う第2条によるものだとABS-CBN、チャンネル・ニュースアジア、ストレーツ・タイムズが報じた。罷免と公職への永久追放が言い渡され、2028年6月までの任期と2028年大統領選への出馬見通しは断たれた。弁護士マイケル・ポア氏は判決を尊重すると述べた。マルコス大統領は議会から後任を指名し両院の過半数承認を得る必要があるが、憲法上の期限はない。 マルコス大統領は12月17日、今後数日以内に議会から後任を指名すると述べたが、大統領府は18日、候補者リストはまだないとした。後任の任期は2028年6月30日まで。"
+    "en": "The Philippine Senate impeachment court convicted Vice President Sara Duterte on Dec. 17 by a final tally of 15 guilty, 4 not guilty and 1 abstention, one vote above the 14 required, under Article II over at least 817 million pesos in allegedly undeclared wealth, ABS-CBN, Channel NewsAsia and the Straits Times reported. Removal and perpetual disqualification from public office were imposed, ending her term due to run to June 2028 and her expected 2028 presidential bid; her lawyer Michael Poa said she respects the decision. President Ferdinand Marcos Jr. must now nominate a replacement from Congress for majority confirmation by both chambers, with no constitutional deadline. President Marcos said on Dec. 17 he will nominate a successor from Congress in the coming days; Malacanang said on Dec. 18 there is no shortlist yet. The successor would serve until June 30, 2028. The Senate impeachment court physically served the written judgment on Sara Duterte on Dec. 18, court clerk Renato Bantug Jr. said; President Marcos is expected to nominate a successor from among lawmakers within days.",
+    "ja": "フィリピン上院の弾劾裁判は12月17日、サラ・ドゥテルテ副大統領に有罪15票、無罪4票、棄権1票で有罪判決を言い渡した。必要な14票を1票上回り、少なくとも8億1700万ペソの申告漏れ資産を問う第2条によるものだとABS-CBN、チャンネル・ニュースアジア、ストレーツ・タイムズが報じた。罷免と公職への永久追放が言い渡され、2028年6月までの任期と2028年大統領選への出馬見通しは断たれた。弁護士マイケル・ポア氏は判決を尊重すると述べた。マルコス大統領は議会から後任を指名し両院の過半数承認を得る必要があるが、憲法上の期限はない。 マルコス大統領は12月17日、今後数日以内に議会から後任を指名すると述べたが、大統領府は18日、候補者リストはまだないとした。後任の任期は2028年6月30日まで。上院弾劾法廷は12月18日、書面判決をサラ・ドゥテルテ氏本人に直接送達したと書記官レナト・バントゥグ・ジュニア氏が発表した。マルコス大統領は数日以内に議員の中から後任を指名する見通し。"
    },
    "sources": [
     "ABS-CBN",
@@ -11635,7 +11673,8 @@
     "Straits Times",
     "Philstar",
     "BusinessWorld",
-    "GMA News"
+    "GMA News",
+    "Inquirer (Dec. 18)"
    ]
   },
   {
