@@ -1,6 +1,72 @@
 {
  "briefs": [
   {
+   "id": "korea-land-permit-zones-extended-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea extends land-transaction permit zones in all 25 Seoul districts and 12 Gyeonggi areas by six months to June 30, 2027",
+    "ja": "韓国、ソウル25区と京畿道12地域の土地取引許可区域を2027年6月30日まで6か月延長",
+    "ko": "서울 25개 구와 경기 12개 지역 토지거래허가구역, 2027년 6월 30일까지 6개월 연장"
+   },
+   "sources": [
+    "Korea.kr / Land Ministry (Dec. 18)",
+    "Hankyung (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-care-reform-organ-optout-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany Bundesrat lets care-insurance reform pass among 35 laws approved Dec. 18; organ-donation opt-out from early 2030",
+    "ja": "ドイツ連邦参議院、12月18日に承認した35法案の中で介護保険改革を通過　臓器提供は2030年初めからオプトアウト方式へ",
+    "de": "Bundesrat lasst Pflegereform passieren, eines von 35 am 18. Dezember gebilligten Gesetzen; Widerspruchslosung bei Organspende ab Anfang 2030"
+   },
+   "sources": [
+    "BundesratKOMPAKT 1071st session (Dec. 18)",
+    "ad-hoc-news.de (Dec. 18)"
+   ]
+  },
+  {
+   "id": "australia-southeast-heat-christmas-dec18",
+   "region": "Oceania",
+   "place": "Melbourne, Australia",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Southeastern Australia faces pre-Christmas heat spike near 40C in Melbourne, Adelaide and western Sydney early next week",
+    "ja": "オーストラリア南東部、来週初めにメルボルン・アデレード・シドニー西部で40度近いクリスマス前の熱波",
+    "fr": "Le sud-est de l'Australie face a un pic de chaleur pres de 40 degres avant Noel a Melbourne, Adelaide et l'ouest de Sydney"
+   },
+   "sources": [
+    "Weatherzone (Dec. 18)"
+   ]
+  },
+  {
+   "id": "vietnam-indonesia-trade-1825bn-dec18",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam-Indonesia trade reaches $18.25 billion in first 11 months of 2026, passing $18 billion target set for 2028 early",
+    "ja": "ベトナム・インドネシア貿易、2026年1〜11月で182億5,000万ドル　2028年目標180億ドルを前倒しで達成",
+    "id": "Perdagangan Vietnam-Indonesia mencapai US$ 18,25 miliar dalam 11 bulan pertama 2026, melampaui target 2028 lebih awal"
+   },
+   "sources": [
+    "VOV (Dec. 18)"
+   ]
+  },
+  {
    "id": "mexico-inegi-human-rights-census-dec16",
    "region": "North America",
    "place": "Mexico City, Mexico",
@@ -8147,9 +8213,98 @@
    ]
   }
  ],
- "edition": "2026-12-19 01:11 JST",
+ "edition": "2026-12-19 01:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "ukraine-russian-attacks-192-drones-dec18",
+   "region": "Europe",
+   "place": "Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian attacks kill 5 and injure at least 46 across Ukraine; 192 drones launched overnight, Kyiv says",
+    "ja": "ロシアの攻撃でウクライナ全土で5人死亡、少なくとも46人負傷　夜間にドローン192機とキーウ",
+    "uk": "Російські атаки вбили 5 і поранили щонайменше 46 людей по Україні; вночі запущено 192 дрони, каже Київ"
+   },
+   "summary": {
+    "en": "Regional authorities reported 5 people killed and at least 46 injured, including 3 children, in Russian attacks across Ukraine over Dec. 17-18, with Zaporizhzhia Oblast alone reporting 20 injured and 801 attacks on 57 settlements. Ukraine's Air Force said Russia launched 192 drones overnight on Dec. 18, including 131 jet-powered drones, of which 153 were downed or suppressed as of 07:30, with strikes recorded at 19 locations.",
+    "ja": "地方当局によると、12月17〜18日のロシアの攻撃でウクライナ全土で5人が死亡し、子ども3人を含む少なくとも46人が負傷した。ザポリージャ州だけでも負傷者20人、57集落への攻撃801回が報告された。ウクライナ空軍は、ロシアが12月18日夜間にジェット推進型131機を含むドローン192機を発射し、午前7時30分時点で153機を撃墜・無力化、19か所で着弾が記録されたと発表した。",
+    "uk": "Регіональна влада повідомила про 5 загиблих і щонайменше 46 поранених, серед них 3 дітей, внаслідок російських атак по Україні 17-18 грудня; лише Запорізька область повідомила про 20 поранених і 801 атаку на 57 населених пунктів. Повітряні сили України заявили, що Росія вночі 18 грудня запустила 192 дрони, з яких 153 було збито або подавлено."
+   },
+   "sources": [
+    "Kyiv Independent (Dec. 18)",
+    "Ukrinform (Dec. 18)",
+    "TRT World (Dec. 18)"
+   ]
+  },
+  {
+   "id": "taiwan-central-bank-rate-hike-dec17",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan central bank raises benchmark rate to 2.125%, highest in almost 20 years, lifts 2026 growth forecast to 13.5%",
+    "ja": "台湾中央銀行、政策金利を2.125%に引き上げ約20年ぶり高水準　2026年成長率見通しは13.5%へ",
+    "zh": "台灣央行升息至2.125%，近20年新高；2026年成長率預測上調至13.5%"
+   },
+   "summary": {
+    "en": "Taiwan's central bank on Dec. 17 unanimously raised its discount rate by 12.5 basis points to 2.125% in what it called a preventative move, its first hike since March 2024 and the highest level in almost 20 years. It lifted its 2026 consumer-price inflation forecast to 2.07% and raised its 2026 growth forecast to 13.5% from 11.48%, citing booming tech-driven exports.",
+    "ja": "台湾中央銀行は12月17日、予防的措置として割引率を0.125ポイント引き上げ2.125%とすることを全会一致で決めた。2024年3月以来の利上げで、約20年ぶりの高水準となる。2026年の消費者物価上昇率見通しは2.07%へ、成長率見通しはテクノロジー主導の輸出好調を背景に11.48%から13.5%へ引き上げた。",
+    "zh": "台灣中央銀行12月17日一致決議將重貼現率調升0.125個百分點至2.125%，為預防性升息，也是2024年3月以來首度升息、近20年新高。央行將2026年消費者物價漲幅預測上調至2.07%，經濟成長率預測由11.48%上調至13.5%，主因科技產品出口暢旺。"
+   },
+   "sources": [
+    "Reuters (Dec. 17)",
+    "Rti (Dec. 17)"
+   ]
+  },
+  {
+   "id": "argentina-reserves-51574bn-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina gross reserves reach $51.574 billion, highest since September 2019, after $845 million IMF disbursement",
+    "ja": "アルゼンチンの外貨準備、515億7,400万ドルで2019年9月以来の高水準　IMF融資8億4,500万ドル後",
+    "es": "Las reservas brutas de Argentina llegan a US$ 51.574 millones, maximo desde septiembre de 2019, tras desembolso del FMI de US$ 845 millones"
+   },
+   "summary": {
+    "en": "Argentina's gross reserves rose $1.326 billion to $51.574 billion on Dec. 17, helped by an $845 million IMF disbursement, the highest level since September 2019. On Dec. 18 the official dollar rose 5 pesos to 1,650 pesos for sale and the blue dollar fell 5 pesos to 1,690, a gap of 2.42%, while country risk stood at about 819 basis points in early trading.",
+    "ja": "アルゼンチンの外貨準備（グロス）は12月17日に13億2,600万ドル増えて515億7,400万ドルとなり、IMFの8億4,500万ドルの融資実行もあって2019年9月以来の高水準となった。12月18日には公式ドルが5ペソ高の1ドル=1,650ペソ（売値）、ブルードルが5ペソ安の1,690ペソで乖離は2.42%、カントリーリスクは序盤取引で約819ベーシスポイントだった。",
+    "es": "Las reservas brutas de Argentina subieron US$ 1.326 millones hasta US$ 51.574 millones el 17 de diciembre, impulsadas por un desembolso del FMI de US$ 845 millones, el nivel mas alto desde septiembre de 2019. El 18 de diciembre el dolar oficial subio 5 pesos a 1.650 para la venta y el blue bajo 5 pesos a 1.690, una brecha del 2,42%."
+   },
+   "sources": [
+    "El Cronista (Dec. 18)",
+    "Clarin (Dec. 18)"
+   ]
+  },
+  {
+   "id": "south-africa-nsfas-shortfall-2027-dec17",
+   "region": "Africa",
+   "place": "Pretoria, South Africa",
+   "field": "Education",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Africa student aid NSFAS says it cannot fund all eligible students in 2027 amid R12.2 billion shortfall",
+    "ja": "南アフリカ学生支援NSFAS、122億ランドの不足で2027年は対象学生全員を支援できないと表明",
+    "fr": "L'aide etudiante sud-africaine NSFAS dit ne pas pouvoir financer tous les etudiants eligibles en 2027, deficit de 12,2 milliards de rands"
+   },
+   "summary": {
+    "en": "South Africa's National Student Financial Aid Scheme said it will make no 2027 funding commitments beyond its approved R52.55 billion allocation, after a reconciled 2026 shortfall of about R12.2 billion and roughly R9.55 billion owed to universities. It has received over 1.4 million new applications and estimates about 800,000 applicants are eligible, while the allocation can support only a bit over 710,000 students.",
+    "ja": "南アフリカの国家学生財政支援制度（NSFAS）は、2026年の不足額が調整後で約122億ランド、大学への未払いが約95億5,000万ランドに達したため、2027年は承認済み配分525億5,000万ランドを超える支援約束はしないと表明した。新規申請は140万件超で、対象者は約80万人と見込まれるが、配分で支援できるのは71万人強にとどまるという。",
+    "fr": "Le fonds sud-africain d'aide financiere aux etudiants (NSFAS) a declare ne prendre aucun engagement de financement pour 2027 au-dela de son allocation approuvee de 52,55 milliards de rands, apres un deficit 2026 d'environ 12,2 milliards et quelque 9,55 milliards dus aux universites. Il a recu plus de 1,4 million de nouvelles demandes pour environ 800 000 eligibles, alors que l'allocation ne peut soutenir qu'un peu plus de 710 000 etudiants."
+   },
+   "sources": [
+    "Daily Maverick (Dec. 17)",
+    "IOL (Dec. 18)"
+   ]
+  },
   {
    "id": "france-bank-growth-forecast-cut-dec18",
    "region": "Europe",
@@ -8255,8 +8410,8 @@
     "ko": "일본 기상청, 홋카이도 앞바다 규모 7.2 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
@@ -9738,8 +9893,8 @@
     "tr": "Berlin'de E4+R4 sekiz dışişleri bakanı Karadeniz, Gazze ve Ukrayna'yı görüşüyor"
    },
    "summary": {
-    "en": "Germany, France, Britain and Italy (the E4) met Türkiye, Egypt, Pakistan and Saudi Arabia (the R4) in Berlin on Dec. 18, hosted by Foreign Minister Johann Wadephul, with Türkiye's Hakan Fidan also hosting the R4 session. German and Turkish statements put Black Sea ceasefire and shipping, navigation through Hormuz and Bab el-Mandeb, Gaza, the West Bank and Syria, and US-Iran diplomacy on the agenda. No outcome had been announced at the time of writing, and reports said tangible results were uncertain. The R4 ministers, hosted by Fidan, issued a joint statement after consultations on Palestine, Iran, the Gulf, Yemen, Lebanon, Hormuz and Bab el-Mandeb, reaffirming dialogue, sovereignty and regional ownership; no Black Sea ceasefire commitment or timeline was disclosed, and no E4+R4 joint outcome had been announced by late afternoon.",
-    "ja": "ドイツ・フランス・英国・イタリア（E4）は12月18日、ベルリンでトルコ・エジプト・パキスタン・サウジアラビア（R4）と外相会合を開いた。主催はヴァーデフール独外相で、トルコのフィダン外相もR4会合を主催した。独・トルコ両政府の発表では、黒海の停戦と航行、ホルムズ海峡とバブ・エル・マンデブ海峡の航行、ガザ・ヨルダン川西岸・シリア、米・イラン外交が議題とされた。執筆時点で成果の発表はなく、具体的な結果は不透明と報じられている。 フィダン外相主催のR4外相は、パレスチナ、イラン、湾岸、イエメン、レバノン、ホルムズ海峡、バブ・エル・マンデブ海峡を協議した後、対話、主権、地域主導を再確認する共同声明を出した。黒海停戦への約束や日程は示されず、夕方時点でE4+R4共同の成果発表はなかった。",
+    "en": "Germany, France, Britain and Italy (the E4) met Türkiye, Egypt, Pakistan and Saudi Arabia (the R4) in Berlin on Dec. 18, hosted by Foreign Minister Johann Wadephul, with Türkiye's Hakan Fidan also hosting the R4 session. German and Turkish statements put Black Sea ceasefire and shipping, navigation through Hormuz and Bab el-Mandeb, Gaza, the West Bank and Syria, and US-Iran diplomacy on the agenda. No outcome had been announced at the time of writing, and reports said tangible results were uncertain. The R4 ministers, hosted by Fidan, issued a joint statement after consultations on Palestine, Iran, the Gulf, Yemen, Lebanon, Hormuz and Bab el-Mandeb, reaffirming dialogue, sovereignty and regional ownership; no Black Sea ceasefire commitment or timeline was disclosed, and no E4+R4 joint outcome had been announced by late afternoon. The eight ministers then issued a Berlin joint statement calling for an immediate ceasefire for Black Sea grain exports, condemning Houthi attacks on Yemen and Saudi Arabia, expressing concern over the US/Israel-Iran conflict, backing a two-state solution, and agreeing to meet again in Egypt in early 2027, the German Foreign Office said.",
+    "ja": "ドイツ・フランス・英国・イタリア（E4）は12月18日、ベルリンでトルコ・エジプト・パキスタン・サウジアラビア（R4）と外相会合を開いた。主催はヴァーデフール独外相で、トルコのフィダン外相もR4会合を主催した。独・トルコ両政府の発表では、黒海の停戦と航行、ホルムズ海峡とバブ・エル・マンデブ海峡の航行、ガザ・ヨルダン川西岸・シリア、米・イラン外交が議題とされた。執筆時点で成果の発表はなく、具体的な結果は不透明と報じられている。 フィダン外相主催のR4外相は、パレスチナ、イラン、湾岸、イエメン、レバノン、ホルムズ海峡、バブ・エル・マンデブ海峡を協議した後、対話、主権、地域主導を再確認する共同声明を出した。黒海停戦への約束や日程は示されず、夕方時点でE4+R4共同の成果発表はなかった。その後8か国の外相はベルリン共同声明を出し、黒海の穀物輸出のための即時停戦を求め、イエメンとサウジアラビアへのフーシ派の攻撃を非難し、米国・イスラエルとイランの紛争への懸念を示し、二国家解決を支持して、2027年初めにエジプトで再び会合することで合意したとドイツ外務省が発表した。",
     "de": "Deutschland, Frankreich, Großbritannien und Italien (E4) trafen am 18. Dezember in Berlin mit der Türkei, Ägypten, Pakistan und Saudi-Arabien (R4) zusammen, ausgerichtet von Außenminister Johann Wadephul. Auf der Agenda standen laut deutschen und türkischen Angaben ein Waffenstillstand und die Schifffahrt im Schwarzen Meer, die Navigation durch Hormus und Bab al-Mandab, Gaza, das Westjordanland und Syrien sowie die US-Iran-Diplomatie. Ein Ergebnis war bei Redaktionsschluss nicht bekannt.",
     "tr": "Almanya, Fransa, İngiltere ve İtalya (E4), 18 Aralık'ta Berlin'de Türkiye, Mısır, Pakistan ve Suudi Arabistan (R4) ile bir araya geldi; ev sahipliğini Dışişleri Bakanı Johann Wadephul yaptı. Alman ve Türk açıklamalarına göre gündemde Karadeniz'de ateşkes ve deniz taşımacılığı, Hürmüz ve Babülmendep'te seyrüsefer, Gazze, Batı Şeria ve Suriye ile ABD-İran diplomasisi yer aldı. Yazım sırasında sonuç açıklanmamıştı."
    },
@@ -9748,7 +9903,10 @@
     "Anadolu Agency",
     "TRT Deutsch",
     "Huerriyet Daily News",
-    "Haber7 / Aksam (Dec. 18)"
+    "Haber7 / Aksam (Dec. 18)",
+    "German Federal Foreign Office joint press release (Dec. 18)",
+    "Daily Sabah (Dec. 18)",
+    "Reuters (Dec. 18)"
    ]
   },
   {
