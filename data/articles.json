@@ -1,6 +1,54 @@
 {
  "briefs": [
   {
+   "id": "japan-nikkei-morning-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Markets",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nikkei ends morning up 586 points at 60,352, back above 60,000 for first time in a week on chip rally",
+    "ja": "日経平均前引け586円高の6万352円、1週間ぶり6万円台回復　半導体株がけん引"
+   },
+   "sources": [
+    "Nikkei",
+    "Reuters Japan"
+   ]
+  },
+  {
+   "id": "canada-india-cepa-dec17",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Trade",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Carney hails Canada-India pact: duties scrapped on 97.77% of Canadian tariff lines, signing eyed in 2027 (single source)",
+    "ja": "カーニー首相、カナダ・インド協定を評価　関税品目の97.77%で撤廃、2027年署名目指す（単一出典）"
+   },
+   "sources": [
+    "Outlook India"
+   ]
+  },
+  {
+   "id": "bolivia-chile-police-dec17",
+   "region": "South America",
+   "place": "La Paz, Bolivia",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bolivia and Chile launch joint police agenda against organised crime despite broken ambassador ties since 1962",
+    "ja": "ボリビアとチリ、組織犯罪対策で警察協力開始　1962年以来の大使関係断絶下で",
+    "es": "Bolivia y Chile activan agenda policial conjunta contra el crimen organizado"
+   },
+   "sources": [
+    "EFE via SWI swissinfo",
+    "El Deber"
+   ]
+  },
+  {
    "id": "un-unifil-withdrawal-vote-dec18",
    "region": "Middle East",
    "place": "South Lebanon / United Nations",
@@ -6340,7 +6388,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 12:11 JST",
+ "edition": "2026-12-18 12:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6368,6 +6416,244 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "korea-us-investment-76bn-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea approves extra $7.6 billion for Texas gas plant, taking US strategic investment No.1 to $10 billion before construction",
+    "ja": "韓国、テキサス火力発電に76億ドル追加送金決定　対米投資1号は着工前に累計100億ドルへ",
+    "ko": "한국, 텍사스 가스발전에 76억달러 추가 송금 결정…대미 투자 1호 누적 100억달러"
+   },
+   "summary": {
+    "en": "South Korea's finance ministry and the Korea-US Strategic Investment Corporation voted on Dec. 18 to remit a second tranche of $7.6 billion by Dec. 22 (US Eastern) for the 6.5GW Encinal, Texas gas-fired plant supplying AI data centers, following a US Commerce Department capital call on Oct. 15. With September's first $2.4 billion, cumulative payments reach $10 billion — about 45% of the $22.3 billion project cost — before construction starts; phases 1-2 target operation in 2029. The decision came ahead of a Korea-US summit, with Foreign Minister Lim Woong-soon flying to Washington the same day he was appointed.",
+    "ja": "韓国財政経済部と韓米戦略投資公社は18日、AIデータセンター向け6.5GWのテキサス州エンシナル・ガス火力発電事業への第2次投資金76億ドルを、米東部時間22日までに送金することを議決した。10月15日の米商務省の払込請求に応じるもので、9月末の第1次24億ドルと合わせ累計100億ドル、総事業費223億ドルの約45％が着工前に送られる。1・2段階は2029年の運転開始目標。決定は韓米首脳会談を控えて行われた。"
+   },
+   "sources": [
+    "Yonhap",
+    "Yonhap News TV",
+    "News1"
+   ]
+  },
+  {
+   "id": "japan-ukraine-35bn-g7-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Diplomacy / Aid",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan pledges additional $3.5 billion in aid to Ukraine through World Bank at G7 finance meeting",
+    "ja": "日本、ウクライナへ35億ドルの追加支援を表明　G7財務相会合で、世界銀行経由",
+    "uk": "Японія пообіцяла додаткові $3,5 млрд допомоги Україні через Світовий банк на зустрічі G7"
+   },
+   "summary": {
+    "en": "Japan pledged an additional $3.5 billion in aid to Ukraine through the World Bank at an online meeting of Group of Seven finance chiefs on Dec. 17, Finance Minister Satsuki Katayama said, to help meet the war-hit country's financing needs next year. The aid will be offered through credit enhancement for World Bank loans to Ukraine. The G7 also handed its presidency from France to the United States for 2027, and Katayama said Japan and the US remain committed to their existing foreign-exchange agreement.",
+    "ja": "片山さつき財務相は17日、オンラインのG7財務相・中央銀行総裁会合で、ウクライナの来年の資金需要を支えるため世界銀行経由で35億ドルの追加支援を表明した。世銀のウクライナ向け融資への信用補完の形を取る。G7議長国はフランスから米国へ引き継がれ、片山氏は日米の為替に関する合意へのコミットメントは不変だと述べた。"
+   },
+   "sources": [
+    "Kyodo",
+    "Jiji Press / nippon.com",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "eu-ukraine-29bn-defence-pact-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Defence / Ukraine",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU disburses €2.9bn to Ukraine and signs defence-industry partnership to scale anti-drone and missile production",
+    "ja": "EU、ウクライナへ29億ユーロ拠出　防衛産業連携協定に署名、ドローン・ミサイル対抗生産を拡大へ",
+    "uk": "ЄС виплатив Україні €2,9 млрд і підписав оборонно-промислове партнерство"
+   },
+   "summary": {
+    "en": "The European Commission disbursed €2.9 billion on Dec. 17, including €2.2 billion under the Ukraine Facility component of the Ukraine Support Loan, after recognising fulfilment of 14 reform indicators. Commission President Ursula von der Leyen and President Volodymyr Zelenskyy also signed an EU-Ukraine Strategic Defence Industrial Partnership memorandum; €1 billion will be transferred from the Ukraine Support Loan to the Ukraine Support Instrument, with concrete results targeted from 2027. Ukraine has received about €16.6 billion under the Ukraine Facility this year.",
+    "ja": "欧州委員会は12月17日、改革指標14項目の達成を認め、ウクライナ支援融資のウクライナ・ファシリティ分22億ユーロを含む29億ユーロを拠出した。フォン・デア・ライエン委員長とゼレンスキー大統領はEU・ウクライナ戦略防衛産業連携の覚書にも署名し、支援融資から10億ユーロをウクライナ支援手段へ移す。具体的成果は2027年から目指す。ウクライナが今年同ファシリティで受け取った総額は約166億ユーロ。"
+   },
+   "sources": [
+    "European Commission",
+    "Kyiv Independent",
+    "Ukrinform"
+   ]
+  },
+  {
+   "id": "uk-burnham-lords-abolish-dec17",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UK PM Burnham plans to abolish 700-year-old House of Lords, replace it with elected Senate of Nations and Regions",
+    "ja": "英バーナム首相、700年の貴族院廃止を計画　選挙で選ぶ「国家・地域上院」へ、2029年総選挙後"
+   },
+   "summary": {
+    "en": "Prime Minister Andy Burnham said on Dec. 17 he plans to abolish the unelected House of Lords, which traces its roots to the Middle Ages and has about 800 appointed members, and replace it with an elected 'Senate of the Nations and Regions' derived from votes cast at the next general election, due by 2029, under a proportional list system. The proposal is part of his 202-page 10-year 'Hope for Britain' plan; the Commons would remain the main law-making body. Buckingham Palace said it is seeking assurances on practicalities and preserving the upper chamber's scrutiny strengths, and Lord Speaker Michael Forsyth warned of US-style gridlock.",
+    "ja": "アンディ・バーナム首相は17日、中世に起源を持ち約800人の任命議員からなる非公選の貴族院を廃止し、2029年までに実施される次期総選挙の得票に基づく比例代表制の「国家・地域上院」に置き換える計画を発表した。202ページの10年計画「Hope for Britain」の一環で、下院が主要な立法機関であり続ける。バッキンガム宮殿は実務面と上院の審査機能の維持について説明を求めていると述べ、フォーサイス貴族院議長は米国型のねじれを警告した。"
+   },
+   "sources": [
+    "Reuters / Straits Times",
+    "Al Jazeera",
+    "CNN",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "id": "germany-reservists-mandatory-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bundestag makes reservist drills mandatory, targets reserve growth from 60,000 to at least 200,000 by 2033",
+    "ja": "独連邦議会、予備役訓練を義務化　2033年までに6万人から少なくとも20万人へ増強目標"
+   },
+   "summary": {
+    "en": "Germany's Bundestag passed the Reserve Strengthening Act late on Dec. 17, abolishing 'dual voluntariness' under which both reservists and their employers had to consent to call-ups. Mandatory exercises will run 3-12 weeks a year depending on prior service, employers are to be notified eight weeks ahead, compensation for reservists and firms rises, and open-ended reserve service is allowed if the security situation worsens. The reserve is to grow from about 60,000 to at least 200,000 by 2033, on top of regular forces.",
+    "ja": "ドイツ連邦議会は12月17日夜、予備役強化法を可決し、予備役本人と雇用主双方の同意が必要だった「二重の任意性」を廃止した。義務訓練は従前の服務期間に応じ年3〜12週間、雇用主へは8週間前に通知し、予備役と企業への補償を引き上げる。安全保障情勢が悪化すれば無期限の予備役服務も可能。予備役は現在の約6万人から2033年までに少なくとも20万人へ、常備軍とは別に増やす目標。"
+   },
+   "sources": [
+    "dpa-AFX",
+    "Europa Press / dpa"
+   ]
+  },
+  {
+   "id": "indonesia-vp-amran-zhao-dec17",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Politics / Diplomacy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Indonesia's new VP Amran receives China's Zhao Leji as first state guest, six days after replacing resigned Gibran",
+    "ja": "インドネシア新副大統領アムラン、就任6日目に中国・趙楽際を初の国賓として迎える　ギブラン辞任の後任",
+    "id": "Wapres Amran terima Ketua NPC Tiongkok Zhao Leji sebagai tamu negara pertama, enam hari setelah menggantikan Gibran",
+    "zh": "印尼新副总统阿姆兰就职六天首迎国宾赵乐际，接替辞职的吉布兰"
+   },
+   "summary": {
+    "en": "Indonesian Vice President Andi Amran Sulaiman received Zhao Leji, chairman of China's National People's Congress Standing Committee, at the Vice Presidential Palace in Jakarta on Dec. 17 — his first state guest since being sworn in on Dec. 11. Amran, the former agriculture minister, was chosen by consensus in the MPR plenary after Gibran Rakabuming Raka resigned on Nov. 12 amid a diploma dispute; President Prabowo had nominated Amran and Sugiono under Article 8(2) of the constitution. Zhao's Dec. 16-18 visit is the first by an NPC chairman to Indonesia since 2010, and Amran pressed for faster ratification of bilateral deals and political support for Indonesia-China CEPA negotiations.",
+    "ja": "インドネシアのアンディ・アムラン・スライマン副大統領は17日、ジャカルタの副大統領宮殿で中国の趙楽際・全人代常務委員長を迎えた。12月11日の就任後、初の国賓受け入れとなる。アムラン氏は学歴証明書問題の渦中で11月12日に辞任したギブラン氏の後任で、プラボウォ大統領が憲法8条2項に基づき指名した2候補から、MPR本会議の全会一致で選ばれた。趙氏の12月16〜18日の訪問は2010年以来初の全人代委員長の訪イで、アムラン氏は二国間協定の批准加速とインドネシア・中国CEPA交渉への政治的支援を求めた。"
+   },
+   "sources": [
+    "NTV News Indonesia",
+    "Radar Jakarta",
+    "CNN Indonesia"
+   ]
+  },
+  {
+   "id": "korea-mbk-kim-indict-dec17",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Business / Justice",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "First-ever prosecution review panel recommends indicting MBK chairman Kim Byung-ju over Homeplus 82bn-won bond fraud allegations",
+    "ja": "公訴庁初の事件審議委、MBK金炳奏会長の起訴を勧告　ホームプラス820億ウォン電子短期社債事件",
+    "ko": "공소청 첫 사건심의위, MBK 김병주 회장 기소 권고…홈플러스 820억원 전자단기사채 사건"
+   },
+   "summary": {
+    "en": "The Seoul Metropolitan Prosecution Service's case review committee — convened for the first time since the October criminal-justice reform — voted on the evening of Dec. 17 to recommend indicting MBK Partners chairman Kim Byung-ju and other executives. They are accused of issuing 82 billion won in asset-backed electronic short-term bonds while concealing a likely Homeplus credit-rating downgrade, then filing for court receivership and inflicting losses on investors. The opinion is non-binding but prosecutors must respect it by law; the prosecution office's temporary direct-investigation authority expires Dec. 30, forcing a decision within days.",
+    "ja": "ソウル広域公訴庁の事件審議委員会は17日夜、10月の刑事司法改革後に初めて開かれた審議で、MBKパートナーズの金炳奏会長らの起訴意見を議決した。ホームプラスの信用格付け低下の可能性を隠して820億ウォン規模の資産流動化電子短期社債を発行し、企業回生を申請して投資者に損失を与えた疑い。審議意見に法的拘束力はないが検事は尊重義務を負い、公訴庁の直接捜査期限は12月30日に切れるため、処分判断は数日以内に迫られる。"
+   },
+   "sources": [
+    "Newsis",
+    "Kyunghyang Shinmun",
+    "Kyeonggi Ilbo"
+   ]
+  },
+  {
+   "id": "brazil-moraes-dosimetria-dec17",
+   "region": "South America",
+   "place": "Brasília, Brazil",
+   "field": "Justice / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil's Moraes begins recalculating Jan. 8 coup sentences; Bolsonaro and 454 others could see cuts",
+    "ja": "ブラジル最高裁モラエス判事、1月8日事件の量刑再計算を開始　ボルソナロら455人が対象",
+    "pt": "Moraes inicia recálculo das penas do 8 de janeiro; Bolsonaro e outros 454 podem ter redução"
+   },
+   "summary": {
+    "en": "Supreme Court justice Alexandre de Moraes on Dec. 17 began recalculating sentences of those convicted over the Jan. 8, 2023 coup attempt after the court upheld the Dosimetria law 8-2 on Dec. 15, prioritising imprisoned defendants and shorter sentences. The law bars summing coup and violent-abolition penalties from the same context and could cut terms for Jair Bolsonaro (defence asks 27 years 3 months to 22 years 1 month 10 days), Anderson Torres (24 years to 13 years 1 month 10 days) and Braga Netto (to 14 years 1 month 10 days), among 454 others.",
+    "ja": "連邦最高裁のアレシャンドレ・デ・モラエス判事は17日、量刑調整法（Dosimetria）を15日に8対2で合憲としたことを受け、2023年1月8日クーデター未遂事件の有罪者の量刑再計算を開始した。収監中の被告と短い刑期を優先する。同法は同一文脈でのクーデター罪と民主的法治国家暴力廃止罪の合算を禁じ、ボルソナロ（弁護側は27年3か月から22年1か月10日への減刑を請求）、アンデルソン・トーレス（24年から13年1か月10日）、ブラガ・ネット（14年1か月10日へ）ら計455人の減刑につながり得る。"
+   },
+   "sources": [
+    "UOL / Estadão Conteúdo"
+   ]
+  },
+  {
+   "id": "sudan-kigali-truce-fracture-dec17",
+   "region": "Africa",
+   "place": "Kigali, Rwanda / Sudan",
+   "field": "Diplomacy / War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sudan civilian groups back humanitarian truce at Kigali talks, but SAF-aligned bloc factions reject outcome as unauthorised",
+    "ja": "スーダン市民勢力、キガリ協議で人道停戦を支持　一方、国軍系ブロックの一部は「権限なし」と結果を拒否",
+    "ar": "قوى مدنية سودانية تؤيد هدنة إنسانية في محادثات كيغالي وفصائل من الكتلة الديمقراطية ترفض النتيجة"
+   },
+   "summary": {
+    "en": "Sudanese civilian and political groups at Quintet-organised consultations in Kigali on Dec. 15-16 endorsed an urgent humanitarian truce, civilian protection, unrestricted aid access and a preparatory committee of no more than 40 members for political dialogue. On Dec. 17, 11 organisations and figures from the SAF-aligned Democratic Bloc — including the Justice and Equality Movement — disavowed the outcome, saying participants lacked a formal mandate, while bloc spokesperson Nidal Hisham said participation had presidential-council approval. Neither warring party took part and the Sudan Founding Alliance (TASIS) stayed away, so this is not an army-RSF ceasefire.",
+    "ja": "12月15〜16日にキガリで開かれた「クインテット」主催協議で、スーダンの市民・政治勢力は緊急の人道停戦、市民保護、無制限の人道アクセス、政治対話に向けた最大40人の準備委員会設置を支持した。17日には国軍系「民主ブロック」の11団体・人物（正義と平等運動を含む）が、参加者に正式な権限がなかったとして結果を否認。一方、同ブロック報道官ニダル・ヒシャムは大統領評議会の承認があったと反論した。交戦当事者は参加しておらず、スーダン建国同盟（TASIS）も欠席したため、国軍とRSFの停戦合意ではない。"
+   },
+   "sources": [
+    "The Sudan Times",
+    "Radio Dabanga / Al Jazeera via Elhasel",
+    "Sudan Tribune via The Global Analyst"
+   ]
+  },
+  {
+   "id": "centcom-cooper-israel-dec17",
+   "region": "Middle East",
+   "place": "Jerusalem, Israel",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "CENTCOM chief Cooper holds first meetings with Israel's Eisenkot and Liberman on Iran, Lebanon and Gaza disarmament",
+    "ja": "米中央軍クーパー司令官、イスラエルのアイゼンコット首相・リーベルマン国防相と初会談　イラン・レバノン・ガザ武装解除を協議",
+    "ar": "قائد القيادة المركزية الأمريكية كوبر يجري أول لقاءات مع آيزنكوت وليبرمان حول إيران ولبنان ونزع سلاح غزة"
+   },
+   "summary": {
+    "en": "Adm. Brad Cooper, head of US Central Command, met Prime Minister Gadi Eisenkot in Jerusalem on Dec. 17 with IDF Chief of Staff Eyal Zamir and US Ambassador Mike Huckabee present; Eisenkot's office cited close IDF-CENTCOM cooperation and regional security challenges. Earlier Cooper held his first working meeting with Defence Minister Avigdor Liberman, who said they discussed joint operations against the Iranian threat, security arrangements regarding Lebanon, and implementing President Trump's Gaza plan with Hamas disarmament and demilitarisation as a condition for reconstruction.",
+    "ja": "米中央軍のブラッド・クーパー司令官は12月17日、エルサレムでガディ・アイゼンコット首相と会談し、イスラエル軍参謀総長エヤル・ザミールとマイク・ハッカビー米大使も同席した。首相府はイスラエル軍と中央軍の緊密な連携と地域の安全保障課題を挙げた。クーパーはこれに先立ちアビグドル・リーベルマン国防相とも初の実務会談を行い、リーベルマンはイランの脅威への共同作戦、レバノンに関する安全保障措置、ハマスの武装解除とガザ非武装化を復興条件とするトランプ大統領のガザ計画実施を協議したと説明した。"
+   },
+   "sources": [
+    "Times of Israel",
+    "Arab News",
+    "Al Jazeera Arabic"
+   ]
+  },
+  {
+   "id": "taiwan-zika-first-local-dec17",
+   "region": "Asia",
+   "place": "Taichung, Taiwan",
+   "field": "Health",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan confirms first locally acquired Zika case in 23 years of monitoring, in Taichung man in his 60s",
+    "ja": "台湾、監視23年で初の国内ジカウイルス感染　台中の60代男性、感染源不明",
+    "zh": "台灣監測23年首例本土茲卡病毒感染，台中60多歲男子感染源不明"
+   },
+   "summary": {
+    "en": "Taiwan's Centers for Disease Control announced on Dec. 17 the first indigenous Zika virus case in 23 years of monitoring: a man in his 60s in Taichung with body aches, fever and cough, confirmed after three medical visits and still hospitalised, with no overseas travel history. He frequently exercised on the Yaorengoukeng trail in Taiping District, where chemical control has been completed and the public is advised to avoid the area until Jan. 17. Seven cohabitants and close contacts show no symptoms; the infection source is still being investigated.",
+    "ja": "台湾疾病管制署は17日、監視開始から23年で初の国内感染ジカウイルス確定例を発表した。台中市の60代男性で、全身の痛み・発熱・咳があり3度の受診で確定、入院中。海外渡航歴はない。太平区の咬人狗坑歩道を頻繁に利用しており、同地の化学的防除は完了、1月17日まで立ち入り自粛が呼びかけられている。同居家族7人と濃厚接触者に症状はなく、感染源は調査中。"
+   },
+   "sources": [
+    "CNA (Central News Agency)",
+    "Liberty Times"
    ]
   },
   {
@@ -6903,8 +7189,8 @@
     "es": "El Senado argentino aprueba el Presupuesto 2027 modificado con 44 votos a favor y lo devuelve a Diputados"
    },
    "summary": {
-    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed.",
-    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。上院は17日22時42分（アルゼンチン時間）にSuper RIGI投資制度の審議を開始し、23時35分時点でも審議中で最終採決は報じられていない。修正案（最低投資10億ドル、最初の2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）は下院へ差し戻される。米国との戦略同盟・貿易協定の扱いは延期された。",
+    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed. As of 00:37 ART on Dec. 18 the Senate was still debating Super RIGI with no final tally reported; the amended regime targets new-industry projects of at least US$1 billion (20% disbursed in two years, at least 20% local suppliers, 15% corporate tax, five-year adhesion, 30-year stability) and must return to Deputies if passed with changes.",
+    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。上院は17日22時42分（アルゼンチン時間）にSuper RIGI投資制度の審議を開始し、23時35分時点でも審議中で最終採決は報じられていない。修正案（最低投資10億ドル、最初の2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）は下院へ差し戻される。米国との戦略同盟・貿易協定の扱いは延期された。 12月18日0時37分（アルゼンチン時間）時点でも上院のSuper RIGI審議は続き、最終採決は報じられていない。修正案は最低10億ドルの新規産業投資（2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）が対象で、修正可決なら下院へ戻る。",
     "es": "El Senado argentino aprobo el Presupuesto 2027 modificado la noche del 17 de diciembre con 44 votos a favor y una abstencion; los informes difieren sobre los votos en contra (25 o 27). Las modificaciones devuelven el texto a Diputados, previsto para el 22 de diciembre. No se informo aun la votacion final del Super RIGI."
    },
    "sources": [
@@ -9539,23 +9825,17 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Peru Huancavelica landslide toll rises to 13 dead, 12 injured, 4 missing; 23 homes destroyed",
-    "ja": "ペルー・ワンカベリカ地滑り、死者13人・負傷12人・行方不明4人に　住宅23棟倒壊",
-    "es": "Deslizamiento en Huancavelica, Peru: sube a 13 muertos, 10 heridos y 4 desaparecidos; 23 viviendas destruidas",
-    "pt": "Deslizamento em Huancavelica, no Peru: sobe para 13 mortos, 10 feridos e 4 desaparecidos; 23 casas destruidas"
+    "en": "Peru Huancavelica landslide toll rises to 19 dead, 15 missing; 9 injured",
+    "ja": "ペルー・ワンカベリカ地滑り、死者19人・行方不明15人に　負傷9人",
+    "es": "Suben a 19 los muertos por deslizamiento en Huancavelica, Perú; 15 desaparecidos y 9 heridos"
    },
    "summary": {
-    "en": "The death toll from the Dec. 16 evening landslide in Ascension, Huancavelica, rose to 13, with 12 injured (7 seriously) and 4 missing, Peru's national emergency operations centre (COEN/INDECI) said in updates reported Dec. 17; 68 people were left destitute and 127 affected, with 23 homes destroyed and 54 damaged. One regional report cited 15 missing, so the missing count remains disputed; the mayor requested an emergency declaration on Dec. 17.",
-    "ja": "ペルー・ワンカベリカ州アセンシオンで16日夜に起きた地滑りの死者は13人に増え、負傷者は12人（うち7人重傷）、行方不明者は4人となったと、国家緊急対策センター（COEN/INDECI）の更新を17日の報道が伝えた。68人が家を失い127人が被災、住宅23棟が倒壊し54棟が損壊した。地元紙の一つは行方不明15人と伝えており、人数には食い違いがある。市長は17日に非常事態宣言を求めた。"
+    "en": "The death toll from the Dec. 16 evening mud-and-rock slide at Quinta Boliviana, Ascensión, rose from 13 to 19 on Dec. 17, with 15 missing and 9 injured, regional health director Wendy Pompilio said; three children and two adolescents are among the dead and two bodies remain unidentified. About 60 homes were affected; Indeci's preliminary count lists 23 homes destroyed, 54 damaged and 500m of local road hit, while Pompilio put the displaced at 169 against Indeci's 68 displaced plus 127 affected — figures not yet reconciled. More than 300 police plus an armed-forces USAR team are searching. The injured count was revised down from an earlier 12 to 9.",
+    "ja": "16日夕方アセンシオンのキンタ・ボリビアーナで起きた土石流の死者は17日に13人から19人へ増え、行方不明15人、負傷9人となった（州保健局長ウェンディ・ポンピリオ氏）。死者には子ども3人と未成年2人が含まれ、2人の身元が未確認。約60戸が被災し、Indeci暫定集計では全壊23戸・損壊54戸・生活道路500m。被災者数は169人との発表と、Indeciの避難68人＋影響127人で食い違う。警察300人超と軍USAR部隊が捜索中。負傷者数は当初の12人から9人に修正された。"
    },
    "sources": [
-    "Infobae (COEN/INDECI)",
-    "EFE",
-    "Diario Correo",
-    "Caretas",
-    "RPP",
-    "El Pais",
-    "El Comercio"
+    "EFE via ABC Color",
+    "EFE via Infobae"
    ]
   },
   {
@@ -10179,20 +10459,21 @@
    "region": "South America",
    "place": "Venezuela",
    "field": "Politics",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Venezuela prisoner releases rise to 229 verified by Foro Penal; second NGO counts 270, 163 still detained",
-    "ja": "ベネズエラ政治囚釈放、フォロ・ペナル確認で229人に　別NGOは270人・残り163人と集計"
+    "en": "Foro Penal verifies 233 political-prisoner releases in Venezuela; six pardoned Colombians cross home",
+    "ja": "ベネズエラ政治犯釈放、確認233人に　恩赦のコロンビア人6人が帰国",
+    "es": "Foro Penal verifica 233 excarcelaciones en Venezuela; seis colombianos indultados regresan a casa"
    },
    "summary": {
-    "en": "Foro Penal updated its verified list to 229 political-prisoner releases from Dec. 14-16 by about 17:20 local time Dec. 16, up from 225 that morning, after interim President Delcy Rodriguez announced a pardon for more than 1,000 people, over 300 of them in prison. A second NGO, Justicia, Encuentro y Perdon, said at 20:00 it had confirmed 270 releases with 163 people still detained, so counts conflict and neither is an official total. Releases were still continuing Wednesday night, including military detainees.",
-    "ja": "ベネズエラのNGOフォロ・ペナルは12月16日17時20分ごろまでに、14〜16日の政治囚釈放確認数を朝の225人から229人に更新した。デルシー・ロドリゲス暫定大統領は1000人超への恩赦を発表し、うち300人超が収監中としていた。別のNGO「正義・出会い・許し」は20時時点で270人の釈放と163人の残留を確認したとし、集計が食い違うため公式総数ではない。16日夜も軍関係者を含む釈放が続いていた。"
+    "en": "NGO Foro Penal on Dec. 17 published a list of 233 political prisoners whose release it has verified since acting president Delcy Rodríguez announced a pardon decree on Dec. 14 covering over 1,000 people, more than 300 of them in custody. Six pardoned Colombians held over a year at El Rodeo I crossed the Atanasio Girardot bridge into Cúcuta on Dec. 17, one after two years and three months. Separately, US OFAC on Dec. 17 removed Daniella Cabello Contreras, daughter of Diosdado Cabello, from its sanctions list with no reason given, the sole name in that update.",
+    "ja": "NGO「Foro Penal」は17日、デルシー・ロドリゲス大統領代行が14日に発表した恩赦（対象1,000人超、うち拘束中300人超）以降に釈放を確認した政治犯233人の名簿を公表した。エル・ロデオI刑務所に1年超拘束された恩赦対象のコロンビア人6人は17日にアタナシオ・ヒラルード橋を渡りククタへ帰国し、最長は2年3か月だった。別に米OFACは17日、ディオスダド・カベージョ氏の娘ダニエラ・カベージョ・コントレラス氏を理由非公表で制裁リストから削除した（同日更新で唯一）。"
    },
    "sources": [
-    "El Universo",
-    "El Cooperante",
-    "TalCual"
+    "El Diario",
+    "EFE via SWI swissinfo",
+    "Foro Penal"
    ]
   },
   {
@@ -18299,13 +18580,15 @@
     "ja": "豪政府、ウールワース攻撃で買い占め自制呼びかけ　野党は議会公聴会要求"
    },
    "summary": {
-    "en": "Cybersecurity minister Tony Burke warned on Dec. 17 against panic buying after Woolworths said online systems are unlikely to return before the new year, over a week after attacks on Dec. 4 and 8 exposed about 14 million customer records, with a disclosed sales hit of about A$180 million. Opposition senator James Paterson said executives will highly likely face a parliamentary hearing early in 2027, and Prime Minister Albanese called a federal-state leaders' meeting for next week.",
-    "ja": "オーストラリアのバーク・サイバーセキュリティ相は12月17日、ウールワースのオンラインシステムが年内に復旧する見通しが立たないことを受け、買い占めの自制を呼びかけた。12月4日と8日の攻撃では顧客記録約1,400万件が流出し、売上影響は約1億8,000万豪ドルと公表されている。野党のパターソン上院議員は経営陣が2027年初めに議会公聴会に呼ばれる可能性が高いとし、アルバニージー首相は来週、連邦・州首脳会議を開くとした。"
+    "en": "Cybersecurity minister Tony Burke warned on Dec. 17 against panic buying after Woolworths said online systems are unlikely to return before the new year, over a week after attacks on Dec. 4 and 8 exposed about 14 million customer records, with a disclosed sales hit of about A$180 million. Opposition senator James Paterson said executives will highly likely face a parliamentary hearing early in 2027, and Prime Minister Albanese called a federal-state leaders' meeting for next week. On Dec. 18 Woolworths CEO Amanda Bardwell told customers that personal information of New Zealand shoppers — names, emails, phone numbers, addresses and dates of birth — may also have been accessed in the Dec. 8 attack, reversing earlier assurances NZ was unaffected; there is no current evidence card, bank or password data was taken, and NZ's National Cyber Security Centre and Privacy Commissioner have been notified.",
+    "ja": "オーストラリアのバーク・サイバーセキュリティ相は12月17日、ウールワースのオンラインシステムが年内に復旧する見通しが立たないことを受け、買い占めの自制を呼びかけた。12月4日と8日の攻撃では顧客記録約1,400万件が流出し、売上影響は約1億8,000万豪ドルと公表されている。野党のパターソン上院議員は経営陣が2027年初めに議会公聴会に呼ばれる可能性が高いとし、アルバニージー首相は来週、連邦・州首脳会議を開くとした。 18日にはバードウェルCEOが、12月8日の攻撃でNZ顧客の氏名・メール・電話番号・住所・生年月日もアクセスされた可能性があると公表し、NZは無事としていた説明を覆した。カード・銀行口座・パスワード情報の流出証拠は現時点でなく、NZ国家サイバーセキュリティセンターとプライバシー・コミッショナーに通知済み。"
    },
    "sources": [
     "Reuters",
     "Straits Times",
-    "BusinessWorld"
+    "BusinessWorld",
+    "NZ Herald",
+    "Otago Daily Times"
    ]
   },
   {
