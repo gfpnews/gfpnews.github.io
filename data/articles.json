@@ -1,6 +1,130 @@
 {
  "briefs": [
   {
+   "id": "germany-bayern-werder-2-0-dec18",
+   "region": "Europe",
+   "place": "Munich, Germany",
+   "field": "Football",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bayern Munich beat Werder Bremen 2-0 to move within one point of Dortmund",
+    "ja": "バイエルン、ブレーメンに2-0勝利で首位ドルトムントに1点差",
+    "de": "Bayern München schlägt Werder Bremen 2:0 und rückt bis auf einen Punkt an Dortmund heran"
+   },
+   "summary": {
+    "en": "Luis Diaz scored in the 13th minute and Dayot Upamecano headed the second after the break as Bayern Munich beat Werder Bremen 2-0 at home on Dec. 18, reaching 29 points in second place, one behind Borussia Dortmund's 30 before Dortmund's Saturday match.",
+    "ja": "バイエルン・ミュンヘンは12月18日、ルイス・ディアスの13分の得点と後半のウパメカノのヘディングでブレーメンに2-0で勝ち、勝ち点29の2位となり、土曜に試合を控える首位ドルトムント（30）に1点差に迫った。",
+    "de": "Luis Díaz traf in der 13. Minute und Dayot Upamecano köpfte nach der Pause das zweite Tor: Bayern München schlug Werder Bremen am 18. Dezember 2:0, steht mit 29 Punkten auf Platz zwei und liegt einen Punkt hinter Borussia Dortmund (30)."
+   },
+   "sources": [
+    "Flashscore (Dec. 18)",
+    "Der Spiegel via UA.NEWS (Dec. 18)"
+   ]
+  },
+  {
+   "id": "philippines-duterte-accepts-ouster-dec18",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sara Duterte says she accepts removal as Philippine vice president after 15-4 impeachment verdict",
+    "ja": "サラ・ドゥテルテ氏、弾劾有罪15対4による副大統領解任を受け入れると表明"
+   },
+   "summary": {
+    "en": "Sara Duterte said on Dec. 18 she accepts the Senate impeachment court's Dec. 17 verdict removing her as Philippine vice president and barring her from public office, while not ruling out further legal action, The Times reported. The vote was 15-4 with one abstention among 20 senator-judges present; President Marcos must nominate a replacement for the term ending June 30, 2028.",
+    "ja": "サラ・ドゥテルテ氏は12月18日、17日の上院弾劾裁判で副大統領解任と公職追放が決まった評決を受け入れると述べたと英タイムズが報じた。さらなる法的措置は排除していない。投票は出席20人中15対4、棄権1。マルコス大統領は2028年6月30日までの任期の後任を指名する必要がある。"
+   },
+   "sources": [
+    "The Times (Dec. 18)",
+    "CNN (Dec. 17)",
+    "Al Jazeera (Dec. 17)"
+   ]
+  },
+  {
+   "id": "japan-familymart-print-leak-360k-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Cybersecurity",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "FamilyMart Japan says about 360,000 copier-app print records may have leaked in unauthorized access",
+    "ja": "ファミリーマート、コピー機アプリの印刷情報約36万件が漏洩した恐れ"
+   },
+   "summary": {
+    "en": "FamilyMart announced on Dec. 18 that unauthorized third-party access to its in-store multi-copier printing app may have leaked part of users' print information, with about 360,000 records potentially affected, Nikkei reported (single source so far).",
+    "ja": "ファミリーマートは12月18日、店内マルチコピー機の印刷アプリへの第三者の不正アクセスにより、印刷情報の一部が漏洩した恐れがあり、対象は約36万件に上ると発表したと日経が報じた（現時点で単独ソース）。"
+   },
+   "sources": [
+    "Nikkei (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-bangkok-35roads-sirikit-dec19",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bangkok closes 35 roads on Dec. 19 afternoon for Queen Mother Sirikit cremation ceremony",
+    "ja": "バンコク、シリキット王太后火葬式で19日午後に35道路を閉鎖",
+    "th": "กรุงเทพฯ ปิดถนน 35 สาย บ่าย 19 ธ.ค. สำหรับพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระพันปีหลวง"
+   },
+   "summary": {
+    "en": "Bangkok Metropolitan Police announced closure of 35 roads (15 inner plus 20 additional; 25 remain open) from 14:00 to 21:00 on Dec. 19 for the royal cremation ceremony of Queen Mother Sirikit, Thairath reported (single source so far).",
+    "ja": "バンコク首都警察は、シリキット王太后の火葬式のため12月19日14時から21時まで35道路（内側15本＋追加20本、25本は通行可）を閉鎖すると発表したとタイラットが報じた（現時点で単独ソース）。",
+    "th": "ตำรวจนครบาลประกาศปิดถนน 35 สาย (ชั้นใน 15 สาย และเพิ่มเติม 20 สาย เปิด 25 สาย) วันที่ 19 ธันวาคม เวลา 14.00–21.00 น. สำหรับพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ตามรายงานไทยรัฐ"
+   },
+   "sources": [
+    "Thairath (Dec. 18)"
+   ]
+  },
+  {
+   "id": "australia-extreme-fire-danger-dec19",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Extreme fire danger forecast for six South Australian districts and parts of Victoria on Dec. 19",
+    "ja": "豪南オーストラリア州6地区とビクトリア州一部、19日に極端な火災危険予報"
+   },
+   "summary": {
+    "en": "Australia's Bureau of Meteorology forecast extreme fire danger on Saturday Dec. 19 for six South Australian districts (West Coast, Eastern Eyre Peninsula, Mid North, Mount Lofty Ranges, Yorke Peninsula, Upper South East) and Victoria's Mallee and Wimmera, amid a pre-Christmas heatwave up to 16 degrees above normal, with Adelaide forecast at 39C early next week.",
+    "ja": "オーストラリア気象局は12月19日土曜、南オーストラリア州の6地区（西海岸、東エア半島、中北部、マウントロフティ山地、ヨーク半島、上南東部）とビクトリア州マリー・ウィメラで極端な火災危険を予報した。平年を最大16度上回るクリスマス前の熱波の中で、アデレードは来週初め39度が予想される。"
+   },
+   "sources": [
+    "Bureau of Meteorology via Early Warning Network (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-coldwave-fog-dec19",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India weather office warns of dense fog and cold wave across northern states on Dec. 19; Delhi low near 7C",
+    "ja": "インド気象局、19日に北部各州で濃霧と寒波を警告、デリー最低約7度",
+    "hi": "मौसम विभाग ने 19 दिसंबर को उत्तरी राज्यों में घने कोहरे और शीतलहर की चेतावनी दी; दिल्ली में न्यूनतम करीब 7 डिग्री"
+   },
+   "summary": {
+    "en": "India's IMD issued dense-fog and cold-wave warnings for Dec. 19 across Delhi, Uttar Pradesh, Bihar, Punjab, Haryana and other northern states, with Delhi forecast at a maximum near 21C and minimum near 7C, and rain alerts for Jammu-Kashmir, Ladakh, Himachal Pradesh, Tamil Nadu and Kerala, Hindi media reported.",
+    "ja": "インド気象局（IMD）は12月19日、デリー、ウッタルプラデシュ、ビハール、パンジャブ、ハリヤナなど北部各州に濃霧と寒波の警報を出し、デリーは最高約21度・最低約7度の予報。ジャンムー・カシミール、ラダック、ヒマーチャルプラデシュ、タミルナドゥ、ケララには雨の警報も出ているとヒンディー語メディアが報じた。",
+    "hi": "भारतीय मौसम विभाग ने 19 दिसंबर को दिल्ली, उत्तर प्रदेश, बिहार, पंजाब, हरियाणा समेत उत्तरी राज्यों में घने कोहरे और शीतलहर की चेतावनी जारी की; दिल्ली में अधिकतम करीब 21 डिग्री और न्यूनतम करीब 7 डिग्री रहने का अनुमान है, जबकि जम्मू-कश्मीर, लद्दाख, हिमाचल प्रदेश, तमिलनाडु और केरल में बारिश का अलर्ट है।"
+   },
+   "sources": [
+    "Navbharat Times citing IMD (Dec. 18)",
+    "News18 Hindi citing IMD (Dec. 18)"
+   ]
+  },
+  {
    "id": "eu-safe-127bn-allocation-dec18",
    "region": "Europe",
    "place": "Brussels, Belgium",
@@ -2190,26 +2314,6 @@
    "sources": [
     "NewsWire NZ",
     "RNZ roundup via Downunder Voices"
-   ]
-  },
-  {
-   "id": "us-mangione-sentencing-dec18",
-   "region": "North America",
-   "place": "New York, United States",
-   "field": "Justice",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Mangione still awaits federal sentence after defence argues against life term; no term announced by mid-afternoon EST",
-    "ja": "マンジョーネ連邦量刑、弁護側が終身刑回避を主張も午後半ばまで刑未発表",
-    "es": "Mangione espera sentencia federal mientras la viuda de Thompson pide cadena perpetua; sin fallo a primera hora de la tarde"
-   },
-   "sources": [
-    "Al Jazeera",
-    "AFP via Sinar Daily",
-    "USA TODAY (Dec. 18)",
-    "Reuters (Dec. 18)",
-    "New York Post (Dec. 18)"
    ]
   },
   {
@@ -8610,9 +8714,79 @@
    ]
   }
  ],
- "edition": "2026-12-19 06:11 JST",
+ "edition": "2026-12-19 06:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-mangione-sentenced-425months-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Mangione sentenced to 425 months in federal prison for killing UnitedHealthcare CEO Brian Thompson",
+    "ja": "マンジョーネ被告に連邦刑425か月、ユナイテッドヘルスケアCEO殺害",
+    "es": "Mangione, condenado a 425 meses de prisión federal por matar al CEO de UnitedHealthcare"
+   },
+   "summary": {
+    "en": "U.S. District Judge Margaret Garnett sentenced Luigi Mangione, 28, to 425 months (35 years and 5 months) in federal prison plus five years of supervised release on Dec. 18 in Manhattan, after his August guilty plea to two federal stalking counts in the December 2024 killing of UnitedHealthcare CEO Brian Thompson. Prosecutors and Thompson's family had sought life; the defence asked for no more than 25 years, and the term exceeds the federal sentencing-guidelines maximum. Mangione must serve at least 85% of the sentence and still faces a New York state murder and weapons trial set for Feb. 9, 2027, carrying a possible 25 years to life.",
+    "ja": "ニューヨーク連邦地裁のマーガレット・ガーネット判事は12月18日、2024年12月のユナイテッドヘルスケアCEOブライアン・トンプソン氏殺害で連邦ストーキング罪2件に有罪答弁していたルイージ・マンジョーネ被告（28）に、連邦刑425か月（35年5か月）と釈放後監督5年を言い渡した。検察と遺族は終身刑を求め、弁護側は25年以下を求めていた。刑期は連邦量刑ガイドラインの上限を超え、少なくとも85%の服役が必要。2027年2月9日開始予定のニューヨーク州の殺人・武器裁判も残り、25年から終身刑の可能性がある。",
+    "es": "La jueza federal Margaret Garnett condenó el 18 de diciembre en Manhattan a Luigi Mangione, de 28 años, a 425 meses (35 años y 5 meses) de prisión federal más cinco años de libertad supervisada, tras su declaración de culpabilidad en agosto por dos cargos federales de acoso en el asesinato en diciembre de 2024 de Brian Thompson, CEO de UnitedHealthcare. La fiscalía y la familia pidieron cadena perpetua y la defensa no más de 25 años. Aún afronta un juicio estatal en Nueva York el 9 de febrero de 2027."
+   },
+   "sources": [
+    "New York Post (Dec. 18)",
+    "The Times (Dec. 18)",
+    "News9 / AP (Dec. 18)",
+    "1News NZ (Dec. 19)"
+   ]
+  },
+  {
+   "id": "unsc-monusco-extended-2027-dec18",
+   "region": "Africa",
+   "place": "Kinshasa, DR Congo",
+   "field": "Peacekeeping",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UN Security Council unanimously extends MONUSCO in DR Congo to Dec. 20, 2027",
+    "ja": "国連安保理、コンゴ民主共和国のMONUSCOを2027年12月20日まで全会一致で延長",
+    "fr": "Le Conseil de sécurité prolonge à l'unanimité la MONUSCO en RDC jusqu'au 20 décembre 2027"
+   },
+   "summary": {
+    "en": "The UN Security Council unanimously adopted French-drafted Resolution 2845 on Dec. 18, extending the MONUSCO peacekeeping mission in the Democratic Republic of Congo for another year to Dec. 20, 2027. Reports say the renewed mandate elevates ceasefire monitoring and verification and allows a conditional, gradual strengthening in South Kivu, with a Secretary-General implementation report due by July 1, 2027; final text details on conditions and force ceilings await the UN record.",
+    "ja": "国連安全保障理事会は12月18日、フランス起草の決議2845を全会一致で採択し、コンゴ民主共和国の国連平和維持部隊MONUSCOの任期を2027年12月20日まで1年延長した。更新された任務では停戦監視・検証が格上げされ、南キヴ州での条件付き段階的強化が可能になると報じられ、事務総長の実施報告は2027年7月1日までとされる。条件や部隊上限の最終文面は国連記録の確認待ち。",
+    "fr": "Le Conseil de sécurité de l'ONU a adopté à l'unanimité le 18 décembre la résolution 2845, rédigée par la France, prolongeant d'un an, jusqu'au 20 décembre 2027, la mission de maintien de la paix MONUSCO en République démocratique du Congo. Le mandat renouvelé renforcerait la surveillance et la vérification du cessez-le-feu et permettrait un renforcement conditionnel et graduel au Sud-Kivu."
+   },
+   "sources": [
+    "Actualite.cd (Dec. 18)",
+    "Anadolu (Dec. 18)",
+    "Congo24 (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-zhytomyr-strike-4injured-dec18",
+   "region": "Europe",
+   "place": "Zhytomyr, Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian strike on homes in Zhytomyr injures four, including a child, Ukrainian officials say",
+    "ja": "ジトーミルの住宅にロシアの攻撃、子ども含む4人負傷とウクライナ当局",
+    "uk": "Російський удар по житлових будинках у Житомирі: четверо поранених, серед них дитина"
+   },
+   "summary": {
+    "en": "Russian forces hit residential buildings in Zhytomyr on the evening of Dec. 18, injuring four people including a child, all hospitalised, regional administration head Vitalii Bunechko said via Ukrinform. Suspilne reported two private houses destroyed and an outbuilding burned, with 32 rescuers and eight vehicles responding. Explosions were also reported in Kaniv at 23:12 EET as missiles tracked toward the Cherkasy-region city; Kaniv damage or casualties were not confirmed.",
+    "ja": "ウクライナのジトーミルで12月18日夕、ロシア軍が住宅を攻撃し、子どもを含む4人が負傷して全員入院したと、州行政府長官ビタリー・ブネチコ氏がウクルインフォルムを通じて発表した。ススピーリネによると民家2棟が破壊され付属建物が焼け、救助隊員32人と車両8台が出動した。23時12分（EET）にはチェルカースィ州カーニウでも爆発が報告されたが、被害や死傷者は未確認。",
+    "uk": "Російські війська ввечері 18 грудня вдарили по житлових будинках у Житомирі, поранивши чотирьох людей, серед них дитину; усіх госпіталізовано, повідомив голова обласної адміністрації Віталій Бунечко через Укрінформ. Суспільне повідомляє про два зруйновані приватні будинки. О 23:12 також повідомляли про вибухи в Каневі; наслідки не підтверджені."
+   },
+   "sources": [
+    "Ukrinform (Dec. 18)",
+    "Suspilne Zhytomyr (Dec. 18)",
+    "Ukrainska Pravda (Dec. 18)"
+   ]
+  },
   {
    "id": "china-xinjiang-mers-3cases-dec18",
    "region": "Asia",
@@ -21330,21 +21504,25 @@
    "region": "Asia",
    "place": "South Korea / USA",
    "field": "Diplomacy",
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "South Korea's Lee to meet Trump again Dec. 19 KST at Mar-a-Lago, fourth summit, after Peru visit",
-    "ja": "韓国・李大統領、19日朝にマール・ア・ラーゴでトランプ氏と再会談へ　就任後4回目、ペルー訪問後",
-    "ko": "이재명 대통령, 19일 마러라고서 트럼프와 네 번째 정상회담"
+    "en": "Trump says Kim meeting to be scheduled next year as Lee talks open at Mar-a-Lago; no agreement announced yet",
+    "ja": "李在明–トランプ会談開始、トランプ氏「金正恩との会談は来年設定」、合意発表はまだなし",
+    "ko": "이재명-트럼프 마러라고 회담 시작, 트럼프 \"김정은 만남 내년 설정\"…합의 발표는 아직"
    },
    "summary": {
-    "en": "National Security Adviser Wi Sung-lac announced in Miami that President Lee Jae-myung, after a Dec. 16-17 official visit to Peru, will return to Miami at Trump's invitation for a summit at 16:00 Dec. 18 local (06:00 Dec. 19 KST). Nuclear-powered submarine construction, uranium enrichment, spent-fuel reprocessing and wartime operational-control transfer are expected agenda items, reported but not confirmed. Lee arrived back in Miami on the morning of Dec. 18 and the summit began at 16:00 local time at Mar-a-Lago, the first time Trump has hosted an Asian leader there in his second term (Yonhap); no readout had been published as of 06:11 JST on Dec. 19, and no joint press statement or leaders' dinner was planned, Korean media reported.",
-    "ja": "魏聖洛国家安保室長がマイアミで発表。李在明大統領は16〜17日のペルー公式訪問後、トランプ氏の招待でマイアミに戻り、現地18日16時（韓国19日6時）に会談する。原子力潜水艦建造、ウラン濃縮・使用済み燃料再処理、戦時作戦統制権移管などが議題とみられる。 李大統領は12月18日朝にマイアミへ戻り、会談は現地16時にマール・ア・ラーゴで始まった。トランプ氏が第2期にアジア首脳を同地に招くのは初（聯合ニュース）。12月19日06:11 JST時点で結果発表はなく、共同発表や首脳夕食会の予定もないと韓国メディアが報じている。"
+    "en": "South Korean President Lee Jae-myung met U.S. President Donald Trump at Mar-a-Lago from 16:00 EST on Dec. 18 (06:00 Dec. 19 KST/JST), their fourth summit. In opening remarks to reporters, Trump said a meeting with North Korea's Kim Jong Un would be scheduled sometime next year, that he is working on a deal keeping U.S. troops in South Korea, and complained the U.S. gives Seoul essentially free military protection while the trade deficit needs discussion. No concrete agreement on nuclear-powered submarines, wartime operational-control transfer, shipbuilding or the $350 billion investment package had been announced by about 16:24 EST; the closed session and any readout were still to come.",
+    "ja": "韓国の李在明大統領は12月18日16時（米東部時間、日本時間19日6時）からマールアラーゴでトランプ米大統領と4回目の首脳会談に臨んだ。冒頭、トランプ氏は北朝鮮の金正恩氏との会談を来年中に設定すると述べ、在韓米軍を維持する取引に取り組んでいるとした一方、米国が韓国に事実上無償で軍事的保護を与えていると不満を示し、貿易赤字の協議が必要だとした。原子力潜水艦、戦時作戦統制権移管、造船、3500億ドル投資に関する具体的合意は16時24分時点で発表されておらず、非公開協議と結果発表はこれから。",
+    "ko": "이재명 대통령은 12월 18일 오후 4시(미국 동부시간, 한국시간 19일 오전 6시) 마러라고에서 트럼프 미국 대통령과 네 번째 정상회담을 시작했다. 트럼프 대통령은 모두발언에서 김정은 북한 국무위원장과의 만남이 내년 중 설정될 것이라고 말하고, 주한미군을 유지하는 거래를 추진 중이라고 했으며, 미국이 한국에 사실상 무상으로 군사적 보호를 제공하고 있다고 불만을 표했다. 핵추진잠수함, 전시작전통제권 전환, 조선 협력, 3500억 달러 투자에 관한 구체적 합의는 오후 4시 24분까지 발표되지 않았다."
    },
    "sources": [
     "Yonhap",
     "YTN",
-    "News1"
+    "News1",
+    "FinancialJuice (Dec. 18)",
+    "ANSA (Dec. 18)",
+    "Times of Israel liveblog (Dec. 18)"
    ]
   },
   {
