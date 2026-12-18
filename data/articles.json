@@ -1,6 +1,105 @@
 {
  "briefs": [
   {
+   "id": "japan-fukushima-return-budget-841bn-dec18",
+   "region": "Asia",
+   "place": "Fukushima, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan reconstruction budget draft totals 558.4 billion yen, with 84.1 billion for Fukushima return zones",
+    "ja": "復興庁予算案総額5,584億円、福島の特定帰還居住区域整備に841億円"
+   },
+   "sources": [
+    "Kyodo News"
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah-rejects-us-initiative-dec17",
+   "region": "Middle East",
+   "place": "Beirut, Lebanon",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Hezbollah rejects US Lebanon Sovereignty Initiative, warns any force outside Resolution 1701 is an occupation force",
+    "ja": "ヒズボラ、米「レバノン主権イニシアチブ」を全面拒否　1701号決議外の部隊は「占領軍」と警告",
+    "ar": "حزب الله يرفض مبادرة السيادة اللبنانية الأمريكية ويحذر من أن أي قوة خارج القرار 1701 هي قوة احتلال"
+   },
+   "sources": [
+    "Naharnet",
+    "Arab News Japan",
+    "Al-Manar statement via reports"
+   ]
+  },
+  {
+   "id": "nepal-fm-syria-israel-visit-dec18",
+   "region": "Middle East",
+   "place": "Southern Syria",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nepal foreign minister to visit Syria and Israel Dec. 18 after four peacekeepers killed, 11 injured in Israeli shelling",
+    "ja": "ネパール外相、18日にシリア・イスラエル訪問へ　平和維持要員4人死亡・11人負傷を受け"
+   },
+   "sources": [
+    "The Hindu (Nepal MFA)",
+    "AP via ETV Bharat"
+   ]
+  },
+  {
+   "id": "saudi-coalition-2-houthi-drones-riyadh-dec17",
+   "region": "Middle East",
+   "place": "Riyadh, Saudi Arabia",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saudi-led coalition says it destroyed two Houthi drones toward Riyadh, after two ballistic missiles toward eastern kingdom",
+    "ja": "サウジ主導連合「リヤド向けフーシ派ドローン2機を破壊」　東部向け弾道ミサイル2発迎撃の後",
+    "ar": "التحالف بقيادة السعودية يقول إنه دمر مسيرتين حوثيتين باتجاه الرياض بعد صاروخين باليستيين نحو شرق المملكة"
+   },
+   "sources": [
+    "Coalition statement via Al Jazeera",
+    "Ajel",
+    "Youm7"
+   ]
+  },
+  {
+   "id": "morocco-agadir-dinghy-75-claim-dec17",
+   "region": "Africa",
+   "place": "Off Agadir, Morocco",
+   "field": "Migration",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "NGO says 75 people died after dinghy from Agadir capsized en route to Spain; no official confirmation",
+    "ja": "NGO「アガディール出航のゴムボート転覆で75人死亡」　当局確認なし",
+    "fr": "Une ONG affirme que 75 personnes sont mortes après le chavirement d'un canot parti d'Agadir vers l'Espagne ; aucune confirmation officielle"
+   },
+   "sources": [
+    "Horizon Sans Frontières via Seneweb/Senego/Rewmi (single source)"
+   ]
+  },
+  {
+   "id": "us-futures-dip-options-expiry-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Markets",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US futures dip before quarterly options expiry after Thursday's 3.2% S&P 500 surge to 7,197.45",
+    "ja": "米株先物、四半期オプション満期前に小幅安　前日はS&P500が3.2％急騰し7,197.45"
+   },
+   "sources": [
+    "Saxo Morning Brew",
+    "Yonhap Infomax"
+   ]
+  },
+  {
    "id": "gaza-baby-cold-death-dec18",
    "region": "Middle East",
    "place": "Gaza",
@@ -6927,9 +7026,147 @@
    ]
   }
  ],
- "edition": "2026-12-18 17:41 JST",
+ "edition": "2026-12-18 18:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "spain-puigdemont-parliament-resign-dec18",
+   "region": "Europe",
+   "place": "Barcelona, Spain",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Puigdemont returns to Catalan parliament after nine years, immediately resigns his seat",
+    "ja": "プッチデモン氏、9年ぶりにカタルーニャ議会へ復帰し、その場で議員辞職を表明",
+    "es": "Puigdemont vuelve al Parlament tras nueve años y anuncia que deja su escaño"
+   },
+   "summary": {
+    "en": "Former Catalan president and Junts leader Carles Puigdemont took his seat in the Parlament on Dec. 18 for the first time since 2017, six days after returning from Belgium under the amnesty, and announced in a roughly ten-minute speech that it was his last day as a deputy of this legislature. He said he needs more contact with citizens than a parliamentary seat allows and will tour Catalan districts before deciding on the spring 2028 election; Vox deputies walked out during the speech. His 14:00 CET meeting with President Salvador Illa had not yet taken place.",
+    "ja": "カタルーニャ自治州のプッチデモン前首相（Junts党首）は12月18日、恩赦適用を受けてベルギーから帰国した6日後、2017年以来初めて州議会の議席に就き、約10分の演説で今期の議員としては最後の日になると表明した。議席より市民との対話が必要だと述べ、2028年春の州議会選への対応を決める前に各地を回る意向を示した。演説中、Voxの議員は退席した。イリャ州首相との14時（CET）の会談は未実施だった。",
+    "es": "El expresidente de la Generalitat y líder de Junts, Carles Puigdemont, ocupó su escaño en el Parlament el 18 de diciembre por primera vez desde 2017, seis días después de regresar de Bélgica amparado por la amnistía, y anunció en un discurso de unos diez minutos que era su último día como diputado de esta legislatura. Dijo que necesita más contacto con la ciudadanía del que permite un escaño y que recorrerá las comarcas catalanas antes de decidir sobre las elecciones de primavera de 2028; los diputados de Vox abandonaron el hemiciclo durante el discurso. Su reunión de las 14:00 con el presidente Salvador Illa aún no se había celebrado."
+   },
+   "sources": [
+    "El País",
+    "Cadena SER",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "us-anthropic-claude-conjectures-dec17",
+   "region": "North America",
+   "place": "San Francisco, United States",
+   "field": "Science",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Anthropic publishes 270 AI biology conjectures, offers up to $100 million to test them",
+    "ja": "Anthropic、AIが見つけた生物学の仮説270件を公開　検証に最大1億ドル助成",
+    "es": "Anthropic publica 270 conjeturas biológicas de su IA y ofrece hasta 100 millones de dólares para probarlas"
+   },
+   "summary": {
+    "en": "Anthropic on Dec. 17 launched Claude Conjectures, an open catalog of 270 biological research candidates generated by thousands of Claude agents mining public genomic and protein data, and offered up to $100 million in grants for academic and nonprofit scientists to test them, Reuters and Nature reported. Accepted projects receive $120,000 in cash plus $100,000 in Claude credits, with reviews starting in January 2027. Anthropic says preliminary lab evidence supports four conjectures, including FRIDGE, a family of RNA-guided DNA-cutting enzymes, but cautions none is yet a proven discovery and some will prove false.",
+    "ja": "Anthropicは12月17日、数千のClaudeエージェントが公開ゲノム・タンパク質データを掘って生成した生物学研究候補270件の公開カタログ「Claude Conjectures」を発表し、大学・非営利の研究者が検証するための助成金として最大1億ドルを提供すると表明したとロイターとNatureが報じた。採択課題には現金12万ドルとClaudeクレジット10万ドルが付き、審査は2027年1月に始まる。RNA誘導DNA切断酵素群FRIDGEを含む4件には予備的な実験証拠があるとするが、いずれも証明された発見ではなく、一部は誤りと判明するだろうと同社は注意を促している。",
+    "es": "Anthropic lanzó el 17 de diciembre Claude Conjectures, un catálogo abierto de 270 candidatas a investigación biológica generadas por miles de agentes Claude que exploraron datos genómicos y de proteínas públicos, y ofreció hasta 100 millones de dólares en subvenciones para que científicos académicos y sin ánimo de lucro las pongan a prueba, según Reuters y Nature. Los proyectos aceptados reciben 120.000 dólares en efectivo más 100.000 en créditos de Claude, con revisión desde enero de 2027. Anthropic afirma que hay evidencia preliminar de laboratorio para cuatro conjeturas, incluida FRIDGE, una familia de enzimas cortadoras de ADN guiadas por ARN, pero advierte de que ninguna es aún un descubrimiento probado y algunas resultarán falsas."
+   },
+   "sources": [
+    "Reuters",
+    "Nature"
+   ]
+  },
+  {
+   "id": "tunisia-protest-march-saied-dec17",
+   "region": "Africa",
+   "place": "Tunis, Tunisia",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Thousands march in Tunis against Saied on 16th anniversary of uprising, over prices, jobs and freedoms",
+    "ja": "チュニスで数千人がサイード大統領に抗議行進　蜂起16周年、物価・雇用・自由制限に反発",
+    "fr": "Des milliers de personnes marchent à Tunis contre Saïed, 16 ans après le soulèvement, sur fond de vie chère et de chômage"
+   },
+   "summary": {
+    "en": "Several thousand people marched in central Tunis on Dec. 17, called by nine national organisations including the UGTT union, the lawyers' order, the human-rights league and the journalists' union, and backed by at least 15 parties. Protesters targeted the 2027 finance law and new taxes; unemployment stands at about 15% and youth unemployment about 40%, and the finance minister has warned pensions in 2027 may be unpayable without new revenue.",
+    "ja": "12月17日、UGTT労働組合、弁護士会、人権連盟、ジャーナリスト組合など9団体が呼びかけ、少なくとも15政党が支持して、チュニス中心部を数千人が行進した。2027年財政法と増税が標的となり、失業率は約15％、若年失業率は約40％で、財務相は新たな歳入がなければ2027年の年金支払いが困難になり得ると警告している。",
+    "fr": "Plusieurs milliers de personnes ont manifesté le 17 décembre dans le centre de Tunis, à l'appel de neuf organisations nationales dont le syndicat UGTT, l'ordre des avocats, la Ligue des droits de l'homme et le syndicat des journalistes, avec le soutien d'au moins 15 partis. Les manifestants visaient la loi de finances 2027 et les nouvelles taxes ; le chômage avoisine 15 % et celui des jeunes 40 %, et la ministre des Finances a averti que les pensions de 2027 pourraient être impayables sans nouvelles recettes."
+   },
+   "sources": [
+    "Reuters",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "rwanda-eu-deportee-pilot-dec17",
+   "region": "Africa",
+   "place": "Kigali, Rwanda",
+   "field": "Migration",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Rwanda says first EU deportee pilot group could arrive by mid-2027 after January memorandum with five EU states",
+    "ja": "ルワンダ、EU5カ国と1月に覚書へ　強制送還者の第1陣は2027年半ば受け入れ可能と表明",
+    "fr": "Le Rwanda dit pouvoir accueillir un premier groupe pilote d'expulsés de l'UE d'ici mi-2027, après un protocole en janvier avec cinq États"
+   },
+   "summary": {
+    "en": "Interior Minister Vincent Biruta said on Dec. 17 that Rwanda aims to sign a memorandum in January 2027 with Austria, Denmark, Germany, Greece and the Netherlands, then separate bilateral deals, before receiving a first pilot group of rejected asylum seekers by mid-2027. The number of deportees is not yet clear, and the scheme is criticised by rights groups.",
+    "ja": "ビルタ内相は12月17日、オーストリア、デンマーク、ドイツ、ギリシャ、オランダのEU5カ国と2027年1月に覚書を結び、その後各国と個別協定を結んで、2027年半ばまでに庇護申請を却下された人々の第1陣を受け入れる考えを示した。人数は未定で、この仕組みには人権団体から批判が出ている。",
+    "fr": "Le ministre de l'Intérieur Vincent Biruta a déclaré le 17 décembre que le Rwanda vise un protocole d'accord en janvier 2027 avec l'Autriche, le Danemark, l'Allemagne, la Grèce et les Pays-Bas, puis des accords bilatéraux, avant d'accueillir un premier groupe pilote de demandeurs d'asile déboutés d'ici mi-2027. Le nombre de personnes concernées n'est pas encore clair et le dispositif est critiqué par les organisations de défense des droits."
+   },
+   "sources": [
+    "Reuters",
+    "Anadolu Agency",
+    "The New Times (Rwanda)"
+   ]
+  },
+  {
+   "id": "peru-moyano-social-inclusion-minister-dec17",
+   "region": "South America",
+   "place": "Lima, Peru",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru's Keiko Fujimori swears in senator Martha Moyano as social inclusion minister",
+    "ja": "ペルーのケイコ・フジモリ大統領、モヤノ上院議員を開発・社会包摂相に任命",
+    "es": "Keiko Fujimori toma juramento a la senadora Martha Moyano como ministra de Desarrollo e Inclusión Social"
+   },
+   "summary": {
+    "en": "President Keiko Fujimori swore in Fuerza Popular senator Martha Lupe Moyano Delgado on the night of Dec. 17 to head the Ministry of Development and Social Inclusion (Midis), replacing Maritza Canales Martínez, who resigned for health and personal reasons. It is the second cabinet change of the Fujimori government; Moyano takes over social programmes including Cuna Más, Juntos, Pensión 65 and school meals as El Niño bonus measures are prepared.",
+    "ja": "ケイコ・フジモリ大統領は12月17日夜、フエルサ・ポプラル党のマルタ・モヤノ上院議員を開発・社会包摂相（Midis）に任命した。健康上の理由で辞任したカナレス前大臣の後任で、同政権で2人目の閣僚交代。エルニーニョ対策の給付準備が進む中、Cuna Más、Juntos、Pensión 65、学校給食などの社会プログラムを統括する。",
+    "es": "La presidenta Keiko Fujimori tomó juramento la noche del 17 de diciembre a la senadora de Fuerza Popular Martha Lupe Moyano Delgado como ministra de Desarrollo e Inclusión Social (Midis), en reemplazo de Maritza Canales Martínez, quien renunció por motivos de salud y personales. Es el segundo cambio de gabinete del gobierno Fujimori; Moyano asume programas como Cuna Más, Juntos, Pensión 65 y la alimentación escolar mientras se preparan bonos por El Niño."
+   },
+   "sources": [
+    "gob.pe (Presidencia/Midis)",
+    "Andina",
+    "RPP",
+    "El Peruano"
+   ]
+  },
+  {
+   "id": "sudan-adikong-drone-strike-dec17",
+   "region": "Africa",
+   "place": "Adikong, West Darfur, Sudan",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sudanese army drone strikes Adikong fuel market near Chad border; civilian toll disputed, fifth such attack in 2026",
+    "ja": "スーダン軍ドローンがチャド国境アディコンを攻撃　燃料市場破壊、民間人被害数は食い違い、今年5回目",
+    "ar": "مسيرة للجيش السوداني تضرب سوق وقود في أدكونق قرب حدود تشاد؛ حصيلة المدنيين متنازع عليها، وهي الخامسة في 2026"
+   },
+   "summary": {
+    "en": "Witnesses said an army drone fired about three missiles on Dec. 17 at a crowded fuel market in Adikong, West Darfur, destroying the market and causing civilian casualties; one local account put deaths at at least nine with 16 injured, another at 10 dead and more than 30 injured, figures not independently confirmed. Emergency Lawyers said it was the fifth documented drone attack on the area in 2026, near the Adre aid crossing where OCHA said 4,000 trucks had crossed.",
+    "ja": "目撃者によると12月17日、軍ドローンが西ダルフール州アディコンの混雑した燃料市場に約3発のミサイルを発射し、市場を破壊して民間人に被害が出た。地元情報の一つは少なくとも9人死亡・16人負傷とし、別の一つは10人死亡・30人超負傷としており、数字は未確認。緊急弁護士団は同地へのドローン攻撃として2026年5回目だとし、近くのアドレ援助回廊ではOCHAがトラック4,000台の通過を発表したばかりだった。",
+    "ar": "قال شهود إن مسيرة للجيش أطلقت نحو ثلاثة صواريخ في 17 ديسمبر على سوق وقود مزدحم في أدكونق بغرب دارفور، فدمرت السوق وأوقعت ضحايا مدنيين؛ وأفاد مصدر محلي بمقتل تسعة على الأقل وإصابة 16، بينما قال آخر إن القتلى 10 والجرحى أكثر من 30، وهي أرقام غير مؤكدة بشكل مستقل. وقالت هيئة محامي الطوارئ إن هذا هو الهجوم الخامس الموثق بالمسيرات على المنطقة في 2026، قرب معبر أدري للإغاثة حيث قال مكتب تنسيق الشؤون الإنسانية إن 4,000 شاحنة عبرت."
+   },
+   "sources": [
+    "Sudan Tribune",
+    "Radio Dabanga",
+    "Independent Arabia",
+    "Sudan War Monitor"
+   ]
+  },
   {
    "id": "japan-boj-hike-expected",
    "region": "Asia",
@@ -7113,19 +7350,19 @@
    "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "Four dead, 32 rescued after migrant dinghy hits rocks off Lampedusa",
-    "ja": "ランペドゥーザ沖で移民ボートが岩礁に衝突、4人死亡・32人救助",
-    "it": "Quattro morti e 32 salvati dopo che un gommone di migranti si è schiantato sugli scogli a Lampedusa"
+    "en": "Lampedusa dinghy toll rises to ten dead, including three children; 32 rescued, six unaccounted for",
+    "ja": "ランペドゥーザ沖ボート事故、死者は子ども3人を含む10人に　32人救助、6人不明",
+    "it": "Sale a dieci morti, tra cui tre bambini, il bilancio del gommone a Lampedusa; 32 salvati, sei dispersi"
    },
    "summary": {
-    "en": "Four bodies and 32 survivors were found among rocks and water at Cala Maluk, Lampedusa, after a rubber dinghy struck rocks approaching shore overnight Dec. 17-18, ANSA reported. Three survivors were taken to the local health centre and sea searches continued, the dinghy probably sunk. LaPresse additionally reported about 12 missing, a figure not in ANSA, Reuters or EFE versions and not yet confirmed.",
-    "ja": "イタリア・ランペドゥーザ島のカラ・マルークで12月17〜18日夜、ゴムボートが接岸の際に岩礁に衝突し、遺体4体と生存者32人が岩場や海中で発見されたとANSAが報じた。生存者3人が地元の医療施設に運ばれ、海上捜索が続いている。ボートは沈没したとみられる。LaPresseは約12人が行方不明とも報じたが、ANSAやロイター、EFEの報道にはなく未確認。",
-    "it": "Quattro corpi e 32 superstiti sono stati trovati tra gli scogli e in mare a Cala Maluk, a Lampedusa, dopo che un gommone si è schiantato sugli scogli avvicinandosi alla costa nella notte tra il 17 e il 18 dicembre, ha riferito l'ANSA. Tre superstiti sono stati portati al poliambulatorio locale e le ricerche in mare proseguono; il gommone sarebbe affondato. LaPresse ha inoltre riferito di circa 12 dispersi, cifra non presente nelle versioni ANSA, Reuters o EFE e non ancora confermata."
+    "en": "The death toll from the rubber dinghy that struck rocks at Cala Maluk, Lampedusa, overnight Dec. 17-18 rose from the four bodies first reported by ANSA to ten dead, including three children, a person with knowledge of the matter told Reuters. Thirty-two people were rescued, three taken to the island clinic; survivors said 48 were aboard, leaving six unaccounted for as searches continued. The boat had left Zuwarah, Libya, on Wednesday with passengers from Ethiopia, Ghana, Nigeria, Sudan and Somalia. A secondary report putting the toll at 14 is unconfirmed.",
+    "ja": "12月17〜18日夜にランペドゥーザ島カラ・マルクで岩礁に衝突したゴムボートの死者は、ANSAが当初報じた4人から、子ども3人を含む10人に増えたと関係者がロイターに語った。32人が救助され3人が島の診療所へ搬送された。生存者によると乗船者は48人で6人の行方が分かっておらず、捜索が続いている。船は水曜日にリビアのズワラを出発し、エチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身者が乗っていた。死者14人とする二次報道は未確認。",
+    "it": "Il bilancio del gommone schiantatosi sugli scogli a Cala Maluk, Lampedusa, nella notte tra il 17 e il 18 dicembre è salito dai quattro corpi inizialmente riferiti dall'ANSA a dieci morti, tra cui tre bambini, ha detto a Reuters una persona a conoscenza dei fatti. Trentadue persone sono state salvate, tre portate al poliambulatorio; secondo i superstiti a bordo erano 48, quindi sei risultano dispersi mentre le ricerche proseguono. La barca era partita mercoledì da Zuwarah, in Libia, con passeggeri di Etiopia, Ghana, Nigeria, Sudan e Somalia. Un bilancio di 14 morti riferito da una fonte secondaria non è confermato."
    },
    "sources": [
-    "ANSA via Reuters",
-    "EFE",
-    "LaPresse (missing figure only)"
+    "Reuters (updated toll)",
+    "ANSA",
+    "EFE"
    ]
   },
   {
@@ -8684,21 +8921,20 @@
    "place": "Brussels, Belgium",
    "field": "Politics / EU",
    "date": "2026-12-18",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "EU to formally open last accession clusters for Ukraine and Moldova on Dec. 18, completing all six",
-    "ja": "EU、ウクライナとモルドバの加盟交渉で最後のクラスターを18日に正式開始へ　全6分野が開く",
-    "uk": "ЄС 18 грудня офіційно відкриє останні кластери переговорів про вступ України та Молдови"
+    "en": "Ukraine formally opens final two EU accession clusters in Brussels, completing all six",
+    "ja": "ウクライナ、EU加盟交渉の最後の2クラスターを正式開始　全6分野が交渉入り",
+    "uk": "Україна офіційно відкрила останні два кластери переговорів про вступ до ЄС у Брюсселі, завершивши всі шість"
    },
    "summary": {
-    "en": "EU accession conferences in Brussels on Dec. 18 were scheduled to formally open clusters 4 and 5 for Ukraine and Moldova, completing all six negotiating clusters, after all 27 member states agreed on Dec. 17 when Hungary and Slovakia lifted objections. Cluster 4 covers the green agenda and sustainable connectivity; cluster 5 covers resources, agriculture and cohesion. Albania's Chapter 21 on trans-European networks was also set for provisional closure, its seventh. Commission roadmaps envisage Moldova provisionally closing 25 chapters in 2027 and Ukraine seven.",
-    "ja": "ブリュッセルで12月18日に開かれるEU加盟会議で、ウクライナとモルドバについて第4・第5クラスターが正式に開始され、全6クラスターが開く予定。ハンガリーとスロバキアが反対を取り下げ、17日に加盟27か国すべてが合意した。第4はグリーン課題と持続可能な連結性、第5は資源・農業・結束を扱う。アルバニアについては欧州横断ネットワークの第21章が暫定終了する見通しで、7章目となる。欧州委員会の行程では、モルドバは2027年に25章、ウクライナは7章の暫定終了が見込まれる。"
+    "en": "Ukraine formally opened clusters 4 (green agenda and sustainable connectivity) and 5 (resources, agriculture and cohesion) at an intergovernmental conference in Brussels on Dec. 18, so all six negotiating clusters are now open after Hungary and Slovakia lifted objections on Dec. 16-17. No accession date is set, and each of the 33 chapters still needs unanimous sign-off to close. Moldova's parallel conference (11:00 CET) and Albania's Chapter 21 provisional closure (12:30 CET) were still to come at the time of checking.",
+    "ja": "ウクライナは12月18日、ブリュッセルでの政府間会議でクラスター4（グリーン・アジェンダと持続可能な連結性）と5（資源・農業・結束）を正式に開始し、全6クラスターが交渉入りした。ハンガリーとスロバキアが16〜17日に反対を取り下げたことを受けたもので、加盟時期は未定、全33章の終了には加盟国の全会一致が必要。モルドバの会議（11時CET）とアルバニアの第21章暫定終了（12時30分CET）は確認時点でこれからだった。",
+    "uk": "Україна 18 грудня на міжурядовій конференції в Брюсселі офіційно відкрила кластери 4 (зелений порядок денний і стала сполученість) та 5 (ресурси, сільське господарство і згуртованість), тож усі шість переговорних кластерів тепер відкриті після того, як Угорщина та Словаччина зняли заперечення 16–17 грудня. Дати вступу не встановлено, а закриття кожного з 33 розділів потребує одностайності. Паралельна конференція Молдови (11:00 CET) і тимчасове закриття розділу 21 для Албанії (12:30 CET) на момент перевірки ще мали відбутися."
    },
    "sources": [
-    "Council of the EU",
-    "Ukrainska Pravda",
-    "dpa-AFX",
-    "Euronews Albania"
+    "Kyiv Independent",
+    "Irish government (gov.ie)"
    ]
   },
   {
@@ -11844,14 +12080,15 @@
     "ko": "북한 해커 2026년 가상자산 탈취 사상 최대 74억1천만 달러, 전 세계 83%=TRM"
    },
    "summary": {
-    "en": "North Korean hacking operations stole a record $7.41 billion in cryptocurrency in 2026 through Dec. 7, accounting for 83% of the worldwide value stolen through crypto hacking, up from $1.82 billion and 63% in 2025, according to blockchain firm TRM Labs (reported Dec. 15-16). The surge was driven by the $6.36 billion theft from exchange Binance in October, which TRM attributes to the North Korean unit TraderTraitor. Excluding Binance, North Korea-linked theft was about $1.05 billion; TRM puts cumulative North Korea-attributed theft since 2017 at about $12.8 billion. These are one firm's estimates and attribution.",
-    "ja": "ブロックチェーン分析会社TRM Labsによると、北朝鮮系ハッカー集団は2026年12月7日までに過去最高の74億1000万ドル相当の暗号資産を窃取し、世界全体の暗号資産ハッキング被害額の83％を占めた（12月15〜16日報）。2025年は18億2000万ドルで63％だった。主因は10月の取引所バイナンスからの63億6000万ドルの窃取で、TRMは北朝鮮の部隊TraderTraitorの犯行とみている。推計と帰属は同社の分析に基づく。"
+    "en": "North Korean hacking operations stole a record $7.41 billion in cryptocurrency in 2026 through Dec. 7, accounting for 83% of the worldwide value stolen through crypto hacking, up from $1.82 billion and 63% in 2025, according to blockchain firm TRM Labs (reported Dec. 15-16). The surge was driven by the $6.36 billion theft from exchange Binance in October, which TRM attributes to the North Korean unit TraderTraitor. Excluding Binance, North Korea-linked theft was about $1.05 billion; TRM puts cumulative North Korea-attributed theft since 2017 at about $12.8 billion. These are one firm's estimates and attribution. Chainalysis, in a report released Dec. 18, put the figure higher still: nearly $8 billion stolen by North Korea-linked hackers across 41 hacks in 2026, about 86% of crypto-service hack losses, as total crypto theft topped a record $10 billion; the October Binance hack ($6.4 billion) accounts for roughly 65% of the total.",
+    "ja": "ブロックチェーン分析会社TRM Labsによると、北朝鮮系ハッカー集団は2026年12月7日までに過去最高の74億1000万ドル相当の暗号資産を窃取し、世界全体の暗号資産ハッキング被害額の83％を占めた（12月15〜16日報）。2025年は18億2000万ドルで63％だった。主因は10月の取引所バイナンスからの63億6000万ドルの窃取で、TRMは北朝鮮の部隊TraderTraitorの犯行とみている。推計と帰属は同社の分析に基づく。 Chainalysisは12月18日公表の報告書でさらに高い推計を示し、北朝鮮系ハッカーが2026年に41件の攻撃で約80億ドルを盗み、暗号資産サービス被害額の約86％を占めたとした。全体の窃盗額は過去最高の100億ドル超で、10月のBinance事件（64億ドル）が約65％を占める。"
    },
    "sources": [
     "Yonhap",
     "Korea Times / Korea JoongAng Daily",
     "TechCrunch",
-    "TRM Labs"
+    "TRM Labs",
+    "Chainalysis 2027 Crypto Crime Report via SCMP/Seoul Economic Daily (Dec. 18)"
    ]
   },
   {
