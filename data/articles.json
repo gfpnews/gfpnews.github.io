@@ -6436,7 +6436,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 14:11 JST",
+ "edition": "2026-12-18 14:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6464,6 +6464,73 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "romania-russian-sabotage-foiled-dec17",
+   "region": "Europe",
+   "place": "Bucharest, Romania",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Romania says it foiled Russian-coordinated sabotage plots at NATO base, drone and explosives plants",
+    "ja": "ルーマニア、NATO基地やドローン・爆薬工場へのロシア連携の破壊工作を阻止と発表"
+   },
+   "summary": {
+    "en": "Romania's defence ministry and intelligence service said on Dec. 17 that authorities had prevented multiple Russian-coordinated sabotage attempts since late November. Targets included the Mihail Kogalniceanu air base, which hosts NATO troops, state and private drone and explosives makers, and energy infrastructure in Bucharest and three counties. Recruiters allegedly used Telegram job ads aimed at foreign citizens and promised cryptocurrency payments, first for photos and video, then arson. Bucharest said the sabotage risk remains high and patrols have been stepped up; no suspect numbers were published.",
+    "ja": "ルーマニア国防省と情報機関は12月17日、11月下旬以降、ロシアが調整したとされる複数の破壊工作の試みを阻止したと発表した。標的にはNATO部隊が駐留するミハイル・コガルニチャーヌ空軍基地、国営・民間のドローンおよび爆薬メーカー、ブカレストと3県のエネルギー施設が含まれていた。勧誘は外国人を対象としたTelegramの求人広告で行われ、写真・動画撮影、次いで放火に対し暗号資産での支払いが約束されたとされる。ルーマニア政府は破壊工作のリスクは依然高いとして警戒を強化した。容疑者数は公表されていない。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "AP via La Nacion",
+    "Reuters via Straits Times"
+   ]
+  },
+  {
+   "id": "argentina-five-treaties-arti-delayed-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Argentina Senate ratifies five US-alliance treaties but delays trade deal ARTI to Dec. 22",
+    "ja": "アルゼンチン上院、対米同盟の5条約を承認　通商協定ARTIは22日へ延期",
+    "es": "El Senado ratifica cinco tratados de la alianza con EE.UU. y posterga el acuerdo comercial ARTI al 22 de diciembre"
+   },
+   "summary": {
+    "en": "Argentina's Senate split the government's eight-treaty US-alliance package overnight on Dec. 17-18, ratifying five intellectual-property, trademark, design and satellite-signal treaties (Budapest, Singapore, Madrid, Brussels and Geneva) by about 41-22 each. The ARTI trade agreement with the United States, covering most-favoured-nation treatment on 1,675 products in exchange for tariff elimination on 221, was postponed to the Dec. 22 session for lack of consensus; the Board of Peace charter also remained unapproved.",
+    "ja": "アルゼンチン上院は12月17日夜から18日未明、政府の対米同盟8条約パッケージを分割し、知的財産・商標・意匠・衛星信号に関する5条約（ブダペスト、シンガポール、マドリード、ブリュッセル、ジュネーブ）を各41対22前後で承認した。1,675品目の最恵国待遇と引き換えに221品目の関税撤廃を含む米国との通商協定ARTIは合意不足のため12月22日の会期へ延期され、和平評議会憲章も未承認のままとなった。",
+    "es": "El Senado argentino dividió en la noche del 17 al 18 de diciembre el paquete de ocho tratados de la alianza con Estados Unidos y ratificó cinco tratados de propiedad intelectual, marcas, diseños y señales satelitales (Budapest, Singapur, Madrid, Bruselas y Ginebra) por unos 41 votos contra 22 cada uno. El acuerdo comercial ARTI con Estados Unidos quedó postergado a la sesión del 22 de diciembre por falta de consenso."
+   },
+   "sources": [
+    "TN",
+    "Parlamentario",
+    "El Cronista"
+   ]
+  },
+  {
+   "id": "brazil-stf-pautas-bomba-7-0-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Brazil Supreme Court reaches 7-0 on 'budget bomb' ban, one vote short of binding precedent",
+    "ja": "ブラジル最高裁、「財政爆弾」規制で7対0　拘束判例成立まであと1票",
+    "pt": "STF chega a 7 a 0 contra as 'pautas-bomba', a um voto da tese vinculante"
+   },
+   "summary": {
+    "en": "Brazil's Supreme Federal Court reached seven votes to none by the evening of Dec. 17 in a virtual plenary session on a binding precedent that would declare unconstitutional laws raising spending or cutting taxes without a funding source and impact estimates, the so-called 'pautas-bomba'. Eight votes are needed; three justices had yet to vote before the session closes at 23:59 on Dec. 18.",
+    "ja": "ブラジル連邦最高裁は12月17日夕方までに、財源と影響試算を伴わない支出増・減税法（いわゆる「pautas-bomba＝財政爆弾」）を違憲とする拘束判例案について、バーチャル本会議で7対0に達した。成立には8票が必要で、12月18日23時59分の締切までに3人の判事が未投票だった。",
+    "pt": "O Supremo Tribunal Federal chegou a sete votos a zero na noite de 17 de dezembro, em plenário virtual, sobre a tese vinculante que declara inconstitucionais leis que aumentam gastos ou cortam impostos sem fonte de custeio e estimativa de impacto, as chamadas 'pautas-bomba'. São necessários oito votos; três ministros ainda não haviam votado antes do encerramento às 23h59 de 18 de dezembro."
+   },
+   "sources": [
+    "UOL",
+    "Times Brasil/CNBC",
+    "Claudio Dantas"
    ]
   },
   {
@@ -6502,14 +6569,15 @@
     "uk": "Повідомляють про 5-6 влучань у залізничну арку Кримського мосту; офіційного підтвердження немає"
    },
    "summary": {
-    "en": "Explosions and Russian air-defence fire were reported around Kerch overnight on Dec. 18. Local accounts relayed by monitoring channels said five or six strikes hit the Crimean Bridge railway arch, which reportedly remained standing; neither Ukraine nor the occupation authorities had officially confirmed damage, so this remains an unverified claim.",
-    "ja": "12月18日未明、ケルチ周辺で爆発とロシア軍の防空射撃が報じられた。監視チャンネルが伝えた住民証言ではクリミア橋の鉄道アーチに5〜6発が命中したが、アーチは残ったとされる。ウクライナ側・占領当局とも損害を公式確認しておらず、未確認の主張にとどまる。",
+    "en": "Explosions and Russian air-defence fire were reported around Kerch overnight on Dec. 18. Local accounts relayed by monitoring channels said five or six strikes hit the Crimean Bridge railway arch, which reportedly remained standing; neither Ukraine nor the occupation authorities had officially confirmed damage, so this remains an unverified claim. Commuter train services between Kerch and Taman were temporarily suspended on Dec. 18, the operator giving no reason, according to the Kyiv Independent.",
+    "ja": "12月18日未明、ケルチ周辺で爆発とロシア軍の防空射撃が報じられた。監視チャンネルが伝えた住民証言ではクリミア橋の鉄道アーチに5〜6発が命中したが、アーチは残ったとされる。ウクライナ側・占領当局とも損害を公式確認しておらず、未確認の主張にとどまる。 12月18日にはケルチ―タマン間の近郊列車が一時運休した。運行会社は理由を公表していない（キーウ・インディペンデント）。",
     "uk": "У ніч на 18 грудня навколо Керчі повідомляли про вибухи та роботу російської ППО. Місцеві свідчення, передані моніторинговими каналами, говорять про п'ять-шість влучань у залізничну арку Кримського мосту, яка нібито встояла; ні Україна, ні окупаційна влада офіційно не підтвердили пошкоджень."
    },
    "sources": [
     "Ukrainska Pravda",
     "NV",
-    "RBC-Ukraine"
+    "RBC-Ukraine",
+    "Kyiv Independent"
    ]
   },
   {
@@ -7180,20 +7248,22 @@
    "place": "Mykolaiv, Ukraine",
    "field": "War",
    "date": "2026-12-18",
-   "tag": "ONGOING",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Ukraine under overnight Shahed attack toward Dnipro, Zaporizhzhia and Mykolaiv; no official tally yet",
-    "ja": "ウクライナに夜間シャヘド攻撃　ドニプロ、ザポリージャ、ムィコラーイウ方面、公式集計は未発表",
+    "en": "Five injured as Ukraine says 11 drones downed over Dnipropetrovsk region overnight",
+    "ja": "ドニプロ周辺で5人負傷、無人機11機撃墜と州当局",
     "uk": "Україна під нічною атакою «Шахедів» у напрямку Дніпра, Запоріжжя та Миколаєва; офіційного підсумку ще немає"
    },
    "summary": {
-    "en": "On the night of Dec. 17-18, Ukrainian air alerts covered jet-powered Shahed-type drones heading toward Dnipro, Zaporizhzhia, Zhytomyr, Kharkiv, Mykolaiv and Kryvyi Rih, with a ballistic-missile threat from the south reported at 00:22 Kyiv time on Dec. 18. Explosions were heard in Mykolaiv at 23:07, 23:09, 23:37, 00:07 and 00:19, and an evening drone attack on Dnipro on Dec. 17 reportedly injured one person. No official overnight launch or interception total had been published by early Dec. 18 Kyiv time; the previous night's tally was 105 of 152 drones neutralised.",
-    "ja": "12月17日夜から18日未明にかけて、ウクライナではジェット推進型シャヘド系ドローンがドニプロ、ザポリージャ、ジトーミル、ハルキウ、ムィコラーイウ、クルィヴィーイ・リーフ方面へ向かい空襲警報が出た。18日0時22分（キーウ時間）には南方からの弾道ミサイルの脅威も報告された。ムィコラーイウでは23時07分、23時09分、23時37分、0時07分、0時19分に爆発音が聞かれ、17日夕のドニプロへのドローン攻撃では1人が負傷したとされる。夜間の発射・迎撃の公式集計は18日未明時点で未発表。前夜は152機中105機が無力化された。"
+    "en": "Dnipropetrovsk regional authorities said more than 20 drones and FPV aircraft headed toward the region overnight on Dec. 17-18, with 11 shot down across five districts. Five people were injured region-wide, at least three of them in central Dnipro, and homes, a school, a church, administrative buildings and infrastructure were damaged. No nationwide official interception tally for the night had been published at the time of writing.",
+    "ja": "ドニプロペトロウシク州当局によると、12月17日夜から18日にかけて20機超の無人機・FPV機が州に向かい、5地区で11機が撃墜された。州全体で5人が負傷し、うち少なくとも3人はドニプロ市中心部で、住宅・学校・教会・行政建物・インフラが損傷した。この夜の全国規模の公式迎撃集計は執筆時点で公表されていない。"
    },
    "sources": [
     "NV",
     "Suspilne Mykolaiv",
-    "TSN"
+    "TSN",
+    "Ukrinform",
+    "Kyiv Post"
    ]
   },
   {
@@ -10344,16 +10414,16 @@
    "region": "Asia",
    "place": "India",
    "field": "Disaster",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine toll reaches 36 as 18 more bodies located; 22-26 workers still feared trapped, India orders mine safety audit",
-    "ja": "チナクリ炭鉱、死者36人に　新たに18遺体確認、なお22〜26人閉じ込めか　インド政府は全国鉱山の安全監査を指示",
+    "en": "Chinakuri mine toll rises to 42 as six more bodies found; Modi reviews rescue",
+    "ja": "インド・チナクリ炭鉱爆発、死者42人に　モディ首相が救助を協議",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33. Late on Dec. 17 the toll remained disputed - The Hindu reported 36 killed with about 26-29 still missing or feared trapped, while PTI via ThePrint and Mathrubhumi put deaths at 33 with 29 feared trapped - and ministers' planned Dec. 18 morning welcome for Prime Minister Narendra Modi at Delhi airport was cancelled because of the disaster. Late on Dec. 17 rescuers located 18 more bodies, taking the confirmed toll to 36, while estimates of workers still trapped differed between 22 and 26; police arrested a third person, the private operator's mine manager, with seven named in the case and lookout notices for two directors, and the federal coal minister announced a comprehensive safety audit of all public and private mines in India. Rescue teams had reached about 2,990 metres underground by Dec. 18, with about 720 metres of gas-filled tunnel remaining, and Prime Minister Modi chaired a high-level rescue review after landing in Delhi on Dec. 18.",
-    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。17日夜時点で死者数は食い違っており、The Hinduは36人死亡・約26〜29人行方不明／閉じ込め、PTI（ThePrint経由）とMathrubhumiは33人死亡・29人閉じ込めと伝えた。18日朝にデリー空港で予定されていた閣僚によるモディ首相の出迎えは、この事故を受けて中止された。17日遅くに新たに18人の遺体が確認され死者は36人となった一方、閉じ込められたままの人数は22〜26人と食い違う。民間運営会社の鉱山管理者ら逮捕者は3人、立件7人、取締役2人に手配が出され、連邦石炭相はインド全土の公営・民間鉱山の包括的安全監査を発表した。 救助隊は12月18日までに地下約2,990メートルに到達し、ガスが充満した坑道が約720メートル残っている。モディ首相は18日、デリー到着後に救助に関する高レベル会議を主宰した。"
+    "en": "The death toll from the Dec. 13 blast at the Chinakuri mine in Asansol, West Bengal, rose to 42 on Dec. 18 after rescue teams located six more bodies underground, reaching about 3,000 metres inside the 3.1km mine. Estimates of workers still missing differ between reports (15 to 21). Prime Minister Narendra Modi chaired a high-level review of the rescue after returning to Delhi; compensation of 9.9 million rupees per family was reported.",
+    "ja": "西ベンガル州アサンソルのチナクリ炭鉱で12月13日に起きた爆発の死者は、12月18日に地下でさらに6人の遺体が見つかり42人となった。救助隊は全長3.1kmの坑道の約3,000m地点まで到達した。行方不明者の推定は報道により15人から21人と食い違う。モディ首相はデリー帰着後、救助活動のハイレベル協議を主宰した。1家族あたり990万ルピーの補償が報じられている。"
    },
    "sources": [
     "PTI via The Week",
@@ -10367,7 +10437,9 @@
     "Mathrubhumi",
     "Jagran",
     "Daily Pioneer",
-    "Aaj Tak"
+    "Aaj Tak",
+    "Business Today",
+    "India TV"
    ]
   },
   {
