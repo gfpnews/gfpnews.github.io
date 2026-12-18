@@ -1,6 +1,170 @@
 {
  "briefs": [
   {
+   "id": "indonesia-savu-quake-dec18",
+   "region": "Asia",
+   "place": "Savu Sea, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Magnitude 6.3 quake off eastern Indonesia shakes Bali; BMKG revises from 6.8, no tsunami threat",
+    "ja": "インドネシア東部沖でM6.3の地震、バリ島でも揺れ　BMKGはM6.8から修正、津波の心配なし",
+    "id": "Gempa magnitudo 6,3 di lepas Indonesia timur mengguncang Bali; BMKG merevisi dari 6,8, tidak ada ancaman tsunami"
+   },
+   "sources": [
+    "BMKG via Bernama (Dec. 18)",
+    "Straits Times (Dec. 18)",
+    "Xinhua (Dec. 18)"
+   ]
+  },
+  {
+   "id": "spacex-starship-florida-pad-dec17",
+   "region": "North America",
+   "place": "Kennedy Space Center, United States",
+   "field": "Science",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "SpaceX puts first Starship booster on Florida launch pad 39A for ground tests ahead of early-2027 launch",
+    "ja": "SpaceX、Starshipブースターを初めてフロリダの39A発射台へ　2027年初頭の打ち上げに向け地上試験"
+   },
+   "sources": [
+    "Spaceflight Now (Dec. 18)",
+    "SpaceX statement"
+   ]
+  },
+  {
+   "id": "italy-strikes-dec18",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Labour",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy school and freight strikes run Friday as firefighters call off Dec. 19 action after 11 million euro pledge",
+    "ja": "イタリアで学校・貨物輸送ストが金曜に実施　消防士は1100万ユーロの約束を受け19日のストを中止",
+    "it": "Scioperi di scuola e trasporto merci venerdi in Italia; i vigili del fuoco revocano lo sciopero del 19 dicembre dopo l'impegno di 11 milioni di euro"
+   },
+   "sources": [
+    "businessonline.it / sindacato.it strike lists (Dec. 18)",
+    "CONAPO release (Dec. 18), single union source"
+   ]
+  },
+  {
+   "id": "dc-sues-trump-construction-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Washington DC sues to block Dec. 31 vote fast-tracking Trump construction projects",
+    "ja": "ワシントンDC、トランプ氏の建設事業を急ぐ12月31日の採決差し止めを求め提訴"
+   },
+   "sources": [
+    "AP via Straits Times (Dec. 18)",
+    "CNN (Dec. 18)"
+   ]
+  },
+  {
+   "id": "dominica-election-skerrit-dec16",
+   "region": "North America",
+   "place": "Dominica",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Skerrit wins sixth straight election in Dominica with 16 of 21 seats as opposition returns",
+    "ja": "ドミニカ、スケリット首相が6連勝　21議席中16議席、野党も議席回復"
+   },
+   "sources": [
+    "Dominica News Online (Dec. 17)",
+    "Nation News / CMC (Dec. 17)"
+   ]
+  },
+  {
+   "id": "prabowo-returns-g20-dec18",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Prabowo returns from G20 Miami and chairs limited meeting; trip yielded 7 business MoUs worth $3.4 billion",
+    "ja": "プラボウォ大統領、G20マイアミから帰国し限定会議を主宰　訪米で34億ドルの企業MOU7件",
+    "id": "Prabowo kembali dari G20 Miami dan memimpin rapat terbatas; kunjungan menghasilkan 7 MoU bisnis senilai 3,4 miliar dolar AS"
+   },
+   "sources": [
+    "Presidential Secretariat via Investor.id (Dec. 18)",
+    "Bakom RI (Dec. 17)"
+   ]
+  },
+  {
+   "id": "lee-arrives-miami-dec18",
+   "region": "North America",
+   "place": "Miami, United States",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Korea's Lee arrives in Miami for Mar-a-Lago summit with Trump on nuclear submarines",
+    "ja": "韓国・李大統領、マイアミ到着　原子力潜水艦などを巡りトランプ氏とマールアラーゴで首脳会談へ",
+    "ko": "이재명 대통령 마이애미 도착, 마러라고에서 트럼프와 핵잠수함 등 정상회담 예정"
+   },
+   "sources": [
+    "Yonhap (Dec. 18)",
+    "Yonhap Infomax (Dec. 18)"
+   ]
+  },
+  {
+   "id": "yamagata-record-gusts-dec18",
+   "region": "Asia",
+   "place": "Yamagata, Japan",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Yamagata records December record gusts at 4 sites, 39.0 m/s at Tobishima; roofs damaged, trains delayed",
+    "ja": "山形県内4地点で12月の最大瞬間風速を更新、飛島で39.0メートル　屋根被害や列車遅延"
+   },
+   "sources": [
+    "YBC / NNN (Dec. 18)"
+   ]
+  },
+  {
+   "id": "asx-close-dec18",
+   "region": "Oceania",
+   "place": "Sydney, Australia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "ASX 200 rises 0.73% to 8,788.3 on US tech rebound but falls 1.0% for second straight week",
+    "ja": "豪ASX200、米テック反発で0.73%高の8,788.3　週間では2週連続の下落"
+   },
+   "sources": [
+    "MarketIndex Evening Wrap (Dec. 18)",
+    "Reuters via Business Recorder (Dec. 18)"
+   ]
+  },
+  {
+   "id": "bbl-stars-strikers-dec18",
+   "region": "Oceania",
+   "place": "Melbourne, Australia",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Melbourne Stars 157/5 beat Adelaide Strikers 155/5 by five wickets in Big Bash; Maxwell 53 off 34",
+    "ja": "ビッグバッシュ、メルボルン・スターズがアデレードに5ウィケット勝ち　マクスウェル53点"
+   },
+   "sources": [
+    "Sportradar (Dec. 18)",
+    "Cricbuzz via Rooster Post (Dec. 18)"
+   ]
+  },
+  {
    "id": "poland-cyber-contracts-fbio-dec18",
    "region": "Europe",
    "place": "Warsaw, Poland",
@@ -7432,9 +7596,98 @@
    ]
   }
  ],
- "edition": "2026-12-18 21:11 JST",
+ "edition": "2026-12-18 21:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "russia-central-bank-hold-14-dec18",
+   "region": "Europe",
+   "place": "Moscow, Russia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bank of Russia holds key rate at 14% for third meeting, warns next move could be a rise",
+    "ja": "ロシア中銀、政策金利14%を3会合連続で据え置き　次は利上げの可能性もと警告",
+    "ru": "Банк России сохранил ключевую ставку на уровне 14% третье заседание подряд и предупредил о возможном повышении"
+   },
+   "summary": {
+    "en": "The Bank of Russia kept its key rate at 14.00% on Dec. 18 for a third straight meeting, but replaced its neutral wording with a pledge to assess whether an increase is needed at upcoming meetings. Annual inflation was 7.8% on Dec. 14, above the bank's 4% target and near the top of its October forecast range, with household inflation expectations at 13.8% in December. The rate had been cut from a mid-2025 high of 21% to 14% by July 24 before the pause began in September. The next decision is on Feb. 12, 2027.",
+    "ja": "ロシア中央銀行は12月18日、政策金利を14.00%で3会合連続で据え置いたが、中立的な表現を改め、今後の会合で利上げが必要かどうかを検討すると表明した。年間インフレ率は12月14日時点で7.8%と、目標の4%を上回り、10月時点の予測レンジ上限付近にある。家計のインフレ期待は12月に13.8%だった。金利は2025年半ばの高水準21%から7月24日までに14%へ引き下げられ、その後9月から据え置きが続いている。次回決定は2027年2月12日。"
+   },
+   "sources": [
+    "Bank of Russia statement (Dec. 18)",
+    "Interfax (Dec. 18)",
+    "Reuters (Dec. 18)",
+    "Dow Jones via Morningstar (Dec. 18)"
+   ]
+  },
+  {
+   "id": "novo-glemway-fda-dec17",
+   "region": "North America",
+   "place": "United States",
+   "field": "Health",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "FDA approves Novo Nordisk's Glemway, first GLP-1-plus-amylin obesity drug, with 20.4% mean weight loss",
+    "ja": "米FDA、Novo Nordiskの肥満症薬「Glemway」を承認　GLP-1とアミリン併用で平均20.4%減量",
+    "da": "FDA godkender Novo Nordisks Glemway, første GLP-1- og amylin-kombination mod fedme, med 20,4% vægttab"
+   },
+   "summary": {
+    "en": "The US Food and Drug Administration approved Novo Nordisk's Glemway (semaglutide and cagrilintide) on Dec. 17, the first treatment combining a GLP-1 receptor agonist with an amylin analog for adults with obesity. In the 68-week REDEFINE 1 trial of 3,417 adults without diabetes, mean weight loss was 20.4% versus 2.8% on placebo regardless of whether participants stayed on treatment, and 22.7% if all stayed on it; 92.2% lost at least 5%. Self-pay pricing starts at $149 for a first fill, then $299 a month, with broad US availability planned for early January 2027. The label carries a boxed warning on thyroid tumours.",
+    "ja": "米食品医薬品局（FDA）は12月17日、Novo Nordiskの「Glemway」（セマグルチドとカグリリンチド）を承認した。GLP-1受容体作動薬とアミリン類似体を組み合わせた成人肥満症治療薬は初めて。糖尿病のない成人3,417人を対象とした68週間のREDEFINE 1試験では、治療継続の有無にかかわらず平均20.4%の減量（プラセボ2.8%）、全員が継続した場合の推定では22.7%だった。92.2%が5%以上の減量を達成した。自費価格は初回149ドル、その後月299ドルで、2027年1月初旬に米国で広く供給される予定。甲状腺腫瘍に関する枠付き警告がある。"
+   },
+   "sources": [
+    "Novo Nordisk / PR Newswire (Dec. 17)",
+    "HCPLive (Dec. 17)",
+    "WSJ (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-producer-prices-dec18",
+   "region": "Europe",
+   "place": "Wiesbaden, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "German producer prices jump 8.5% in November, fastest since February 2023, as consumer mood sinks to -31.2",
+    "ja": "ドイツ生産者物価、11月に8.5%上昇し2023年2月以来の伸び　消費者心理はマイナス31.2に悪化",
+    "de": "Deutsche Erzeugerpreise steigen im November um 8,5 Prozent, stärkstes Plus seit Februar 2023; Konsumklima sinkt auf minus 31,2"
+   },
+   "summary": {
+    "en": "German producer prices rose 8.5% year on year in November, up from 8.1% in October and the fastest pace since February 2023, the federal statistics office Destatis said on Dec. 18. Energy prices rose 19.5% and petroleum products 45.9%, which Destatis linked to the Iran war; excluding energy, producer prices rose 3.8%. Food prices fell 2.4%, with butter down 20.5%. Separately, the GfK/NIM consumer-climate forecast for January fell to -31.2 points from a revised -30.1.",
+    "ja": "ドイツ連邦統計局（Destatis）は12月18日、11月の生産者物価が前年同月比8.5%上昇したと発表した。10月の8.1%から加速し、2023年2月以来の伸びとなった。エネルギー価格は19.5%、石油製品は45.9%上昇し、Destatisはイラン戦争の影響と説明した。エネルギーを除く上昇率は3.8%。食品価格は2.4%下落し、バターは20.5%安かった。別に、GfK/NIMの1月消費者心理予測は改定後のマイナス30.1からマイナス31.2ポイントへ悪化した。"
+   },
+   "sources": [
+    "Destatis press release No. 447 (Dec. 18)",
+    "Reuters (Dec. 18)",
+    "Anadolu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-cuba-operation-plans-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US officials draw up high-level plans for possible Cuba operation, CNN reports; no operation ordered",
+    "ja": "米当局、キューバ作戦の可能性について高官級計画を策定とCNN報道　実行命令は出ていない",
+    "es": "Funcionarios de EE. UU. elaboran planes de alto nivel para una posible operacion en Cuba, segun CNN; no hay orden de ejecutarla"
+   },
+   "summary": {
+    "en": "US officials have drawn up high-level plans for a possible operation in Cuba, CNN reported on Dec. 17-18, citing three current and one former US official. A meeting this week was chaired by Defense Secretary Pete Hegseth's chief of staff Ricky Buria with Southern Command head Gen. Frank Donovan and JSOC head Lt. Gen. Jonathan Braga, and planning leaned heavily on special operations forces; goals and timing were unclear and no operation has been ordered, CNN said. US cargo flights to Guantanamo nearly tripled in recent weeks by CNN's flight-data analysis. The Pentagon said it does not speculate on hypothetical situations. This is a single-origin report; other outlets cited CNN.",
+    "ja": "米当局者がキューバでの作戦の可能性について高官級の計画を策定したと、CNNが12月17〜18日に現職3人と元当局者1人を引用して報じた。今週の会合はヘグセス国防長官の首席補佐官リッキー・ブリア氏が議長を務め、南方軍司令官フランク・ドノバン大将と統合特殊作戦コマンド司令官ジョナサン・ブラガ中将が参加し、計画は特殊作戦部隊に大きく依存していたという。目的や時期は不明で、作戦の実行命令は出ていないとCNNは伝えた。グアンタナモへの米軍貨物便はここ数週間でほぼ3倍になったとCNNの飛行データ分析は示した。国防総省は仮定の話にはコメントしないとした。単一発信元の報道で、他媒体はCNNを引用している。"
+   },
+   "sources": [
+    "CNN (Dec. 17-18), single origin",
+    "Times of India citing CNN",
+    "Economic Times citing CNN"
+   ]
+  },
   {
    "id": "netflix-world-cup-us-rights-dec17",
    "region": "North America",
@@ -7641,13 +7894,14 @@
     "de": "Bundesrat stimmt Spritpreisbremse zu: Regierung darf Hoechstpreise setzen, Bussgelder bis 100.000 Euro"
    },
    "summary": {
-    "en": "Germany's Bundesrat on Dec. 18 approved the fuel price cap (\"Spritpreisbremse\"), rejecting calls for a mediation committee, dts reported at 10:35 CET. The federal government may set maximum pump prices by ordinance, with fines up to 100,000 euros; ordinances run initially four months and can be extended by three months at a time, with the scheme lasting until end-2027. The one-price-rise-per-day rule in force since April 1, 2026 is abolished, and the paper-receipt duty ends in 2028. An accompanying Bundesrat resolution criticised an opt-out clause for the states.",
-    "ja": "ドイツ連邦参議院は12月18日、燃料価格上限（「シュプリットプライスブレムゼ」）を承認し、両院協議会の招集要求を退けたとdtsが10時35分（中央ヨーロッパ時間）に報じた。連邦政府は政令で給油価格の上限を設定でき、罰金は最大10万ユーロ。政令は当初4か月で3か月ずつ延長でき、制度は2027年末まで続く。2026年4月1日からの一日一回値上げルールは廃止され、紙レシート義務は2028年に終わる。連邦参議院は付随決議で州の離脱条項を批判した。",
+    "en": "Germany's Bundesrat on Dec. 18 approved the fuel price cap (\"Spritpreisbremse\"), rejecting calls for a mediation committee, dts reported at 10:35 CET. The federal government may set maximum pump prices by ordinance, with fines up to 100,000 euros; ordinances run initially four months and can be extended by three months at a time, with the scheme lasting until end-2027. The one-price-rise-per-day rule in force since April 1, 2026 is abolished, and the paper-receipt duty ends in 2028. An accompanying Bundesrat resolution criticised an opt-out clause for the states. The cap first applies on Jan. 6, calculated daily by the Cartel Office, with a 35-cent-per-litre allowance at motorway stations; the 12-o'clock price rule and the roughly 17-cent-per-litre fuel tax rebate both expire on Dec. 31, Reuters reported.",
+    "ja": "ドイツ連邦参議院は12月18日、燃料価格上限（「シュプリットプライスブレムゼ」）を承認し、両院協議会の招集要求を退けたとdtsが10時35分（中央ヨーロッパ時間）に報じた。連邦政府は政令で給油価格の上限を設定でき、罰金は最大10万ユーロ。政令は当初4か月で3か月ずつ延長でき、制度は2027年末まで続く。2026年4月1日からの一日一回値上げルールは廃止され、紙レシート義務は2028年に終わる。連邦参議院は付随決議で州の離脱条項を批判した。上限価格は1月6日から適用され、連邦カルテル庁が毎日算定する。高速道路の給油所には1リットル当たり35セントの上乗せが認められる。正午価格ルールと1リットル当たり約17セントの燃料税還付はいずれも12月31日に終了するとReutersが報じた。",
     "de": "Der Bundesrat hat am 18. Dezember die Spritpreisbremse gebilligt und Antraege auf Anrufung des Vermittlungsausschusses abgelehnt, meldete dts um 10:35 Uhr. Die Bundesregierung darf per Verordnung Hoechstpreise an Tankstellen festsetzen, Bussgelder bis 100.000 Euro; Verordnungen laufen zunaechst vier Monate und koennen um je drei Monate verlaengert werden, die Regelung gilt bis Ende 2027. Die 12-Uhr-Regelung seit 1. April 2026 faellt, die Papierbonpflicht endet 2028."
    },
    "sources": [
     "dts via business-panorama (Dec. 18)",
-    "DATEV citing Bundesrat"
+    "DATEV citing Bundesrat",
+    "Reuters German (Dec. 18)"
    ]
   },
   {
@@ -14467,13 +14721,14 @@
     "ja": "陸自「私的訓練」で3尉死亡、指導役OBら5人を傷害容疑で逮捕"
    },
    "summary": {
-    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death.",
-    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。"
+    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death. On Dec. 18, Prime Minister Takaichi said she was first briefed on Dec. 8, about two and a half months after the September death, called it a very grave case and ordered recurrence-prevention measures to be examined as quickly as possible, Kyodo reported.",
+    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。高市首相は12月18日、9月の死亡から約2か月半後の12月8日に初めて報告を受けたと明らかにし、「大変重い事案」と述べ、再発防止策をできるだけ速やかに検討するよう指示したと共同通信が報じた。"
    },
    "sources": [
     "Kyodo",
     "Asahi Shimbun",
-    "Nikkei"
+    "Nikkei",
+    "Kyodo via 47NEWS (Dec. 18)"
    ]
   },
   {
