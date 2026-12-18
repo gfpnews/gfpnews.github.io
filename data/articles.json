@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "japan-shibuya-smoke-yamanote-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Transport",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gas cylinder fire near Shibuya Station halts Yamanote and other lines about 40 minutes, affecting 26,000 (single source)",
+    "ja": "渋谷駅近くでガスボンベ燃焼、山手線など約40分運転見合わせ　約2万6千人に影響（単一出典）"
+   },
+   "sources": [
+    "FNN"
+   ]
+  },
+  {
    "id": "trump-warsh-disappointed-dec17",
    "region": "North America",
    "place": "Florida, United States",
@@ -6045,9 +6060,96 @@
    ]
   }
  ],
- "edition": "2026-12-18 09:41 JST",
+ "edition": "2026-12-18 10:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-fy2027-budget-140tn-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan FY2027 budget to top ¥140 trillion, a third straight record; tax revenue seen above ¥90 trillion",
+    "ja": "2027年度予算案、140兆円超で3年連続過去最大へ　税収は90兆円以上見込み",
+    "ko": "일본 2027회계연도 예산안 140조엔 초과 전망…3년 연속 최대치"
+   },
+   "summary": {
+    "en": "Japan's fiscal 2027 general-account spending will exceed ¥140 trillion, Kyodo reported on Dec. 17, well above the ¥122.3 trillion initial budget for fiscal 2026 and a third straight record, driven by higher defence spending and public-private investment. Combined with a second fiscal 2026 supplementary budget, the total is likely to exceed ¥150 trillion. Tax revenue is expected above ¥90 trillion in both years, with new bond issuance held near ¥40 trillion. Defence spending is seen rising from about ¥9 trillion to ¥11-12 trillion in fiscal 2027, within about ¥66.3 trillion over five years. Cabinet approval is targeted for late December.",
+    "ja": "政府が編成中の2027年度予算案の一般会計歳出が140兆円を超えることが12月17日に分かったと共同通信が報じた。2026年度当初予算122兆3千億円を大きく上回り、3年連続で過去最大を更新する見通し。防衛費増加や官民投資拡大が要因で、2026年度第2次補正予算案と合わせると150兆円超となる公算が大きい。税収は両年度とも90兆円以上、国債発行は40兆円程度に抑える見込み。防衛費は2027年度に9兆円規模から11兆〜12兆円規模へ拡大し、5年間で約66兆3千億円とされる。閣議決定は12月下旬を目指す。"
+   },
+   "sources": [
+    "Kyodo",
+    "Yonhap"
+   ]
+  },
+  {
+   "id": "china-us-trade-truce-extension-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy / Trade",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China says US trade truce will be extended further past Jan. 10 expiry; length not disclosed",
+    "ja": "中国商務部、米中関税休戦のさらなる延期を表明　1月10日期限、延長期は未公表",
+    "zh": "中国商务部称中美贸易休战将进一步延期，期限未披露"
+   },
+   "summary": {
+    "en": "China's Commerce Ministry said on Dec. 17 that Chinese and US trade teams will implement a further extension of the Kuala Lumpur joint arrangements, without disclosing how long. The current pause, covering among other measures suspension of the additional 24% US reciprocal tariff on Chinese goods, was extended in September to Jan. 10, 2027. US Trade Representative Jamieson Greer said on Dec. 15 he was confident of an extension before expiry and favoured a shorter one. The announcement followed the Dec. 15 Trump-Xi meeting in Miami.",
+    "ja": "中国商務部は12月17日、中米の経済貿易チームがクアラルンプール協議の共同取り決めをさらに延期すると表明した。延長期は公表されていない。中国製品への追加24%の相互関税停止などを含む現在の休戦は、9月に2027年1月10日まで延長されていた。米通商代表部グリア代表は15日、期限前の延長に自信を示し、短期の延長を望む考えを示していた。発表は15日のマイアミでの米中首脳会談を受けたもの。"
+   },
+   "sources": [
+    "Xinhua",
+    "CNA",
+    "Lianhe Zaobao"
+   ]
+  },
+  {
+   "id": "hachimura-nuggets-trade-dec17",
+   "region": "North America",
+   "place": "Denver, United States",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nuggets acquire Rui Hachimura from Clippers in five-player trade; Denver tax bill falls to $29m",
+    "ja": "八村塁、クリッパーズからナゲッツへ移籍　5選手絡むトレード、背番号8",
+    "pt": "Nuggets adquirem Rui Hachimura dos Clippers em troca com cinco jogadores"
+   },
+   "summary": {
+    "en": "The Denver Nuggets confirmed on Dec. 17 they acquired Rui Hachimura, Derrick Jones Jr. and Kris Dunn from the LA Clippers for Aaron Gordon, Zeke Nnaji, Cleveland's 2031 first-round pick and a 2032 second-round pick. Hachimura, 28, is averaging a career-high 14.4 points and about 6.3 rebounds, shooting 41.4% from three. The deal takes Denver below the second apron and cuts its luxury-tax bill from $75.3 million to $29 million, ESPN's Bobby Marks reported. Japanese reports said Hachimura will wear No. 8 in Denver.",
+    "ja": "デンバー・ナゲッツは12月17日、LAクリッパーズから八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得し、アーロン・ゴードン、ジーク・ナジ、2031年1巡目指名権（クリーブランド経由）と2032年2巡目指名権を送るトレードを正式発表した。28歳の八村は今季平均14.4得点、約6.3リバウンド、3点成功率41.4%と自己最高の得点ペース。取引でデンバーはセカンドエプロンを下回り、ぜいたく税は7,530万ドルから2,900万ドルに減るとESPNが伝えた。日本の報道では背番号は8とされる。"
+   },
+   "sources": [
+    "Denver Nuggets",
+    "ESPN",
+    "NBC Sports",
+    "theScore"
+   ]
+  },
+  {
+   "id": "india-navy-amini-commissioning-dec18",
+   "region": "Asia",
+   "place": "Visakhapatnam, India",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indian Navy commissions anti-submarine ship Amini and diving craft DSC A22 at Visakhapatnam on Dec. 18",
+    "ja": "インド海軍、対潜艦「アミニ」と潜水支援艇を12月18日に就役",
+    "hi": "भारतीय नौसेना ने 18 दिसंबर को विशाखापत्तनम में अमिनी और DSC A22 को कमीशन किया"
+   },
+   "summary": {
+    "en": "The Indian Navy was to commission two indigenously built platforms at Visakhapatnam on Dec. 18: anti-submarine shallow-water craft Amini (P75) and Diving Support Craft DSC A22, the Defence Ministry said on Dec. 17. Amini, built by GRSE at L&T Kattupalli and delivered on Nov. 5, is named after Amini Island in Lakshadweep and revives a name retired in 2002. DSC A22, built by Titagarh Rail Systems, was delivered on Dec. 15. Vice Admiral Sanjay Bhalla was to preside.",
+    "ja": "インド海軍は12月18日、ビシャーカパトナムで国産2隻、対潜浅水艦「アミニ」（P75）と潜水支援艇DSC A22を就役させると国防省が17日に発表した。アミニはGRSEがL&Tカトゥパリで建造し11月5日に引き渡された。ラクシャドウィープのアミニ島にちなみ、2002年に退役した同名艦の名を受け継ぐ。DSC A22はティタガル・レール・システムズ建造で12月15日に引き渡された。式典はサンジャイ・バラ中将が主宰する予定。"
+   },
+   "sources": [
+    "Press Information Bureau (India)",
+    "Ministry of Defence (India)"
+   ]
+  },
   {
    "id": "australia-royal-commission-findings-dec18",
    "region": "Oceania",
