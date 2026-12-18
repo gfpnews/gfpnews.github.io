@@ -8151,29 +8151,6 @@
  "edition_date": "2026-12-18",
  "stories": [
   {
-   "id": "anthropic-claude-conjectures-biology-dec17",
-   "region": "North America",
-   "place": "San Francisco, United States",
-   "field": "Science",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Anthropic publishes hundreds of AI-generated biology 'conjectures', offers up to $100 million to test them",
-    "ja": "Anthropic、AIが生成した生物学の「予想」数百件を公開　検証に最大1億ドルの助成金",
-    "es": "Anthropic publica cientos de 'conjeturas' de biologia generadas por IA y ofrece hasta 100 millones de dolares para probarlas"
-   },
-   "summary": {
-    "en": "Anthropic on Dec. 17 launched Claude Conjectures, an open catalog of several hundred biological research candidates identified by thousands of Claude agents scanning public genomic and protein-structure data, and offered up to $100 million in grants for outside scientists to test them. The company stresses the conjectures are supported by computational analysis but not yet experimentally confirmed; its own lab reports preliminary evidence for four, including FRIDGE, a family of RNA-guided DNA-cutting enzymes. Accepted academic or nonprofit projects receive $120,000 in cash and $100,000 in Claude credits, with reviews starting in January.",
-    "ja": "Anthropicは12月17日、数千のClaudeエージェントが公開ゲノム・タンパク質構造データを走査して見つけた生物学研究候補数百件の公開カタログ「Claude Conjectures」を発表し、外部科学者による検証に最大1億ドルの助成金を提示した。同社は、これらは計算解析で裏付けられてはいるが実験では未確認だと強調する。自社ラボでは、RNA誘導型DNA切断酵素群FRIDGEを含む4件で予備的証拠が得られたという。採択された大学・非営利プロジェクトには現金12万ドルとClaudeクレジット10万ドルが支給され、審査は1月に始まる。",
-    "es": "Anthropic lanzo el 17 de diciembre Claude Conjectures, un catalogo abierto de varios cientos de candidatos de investigacion biologica identificados por miles de agentes Claude que escanearon datos publicos genomicos y de estructuras proteicas, y ofrecio hasta 100 millones de dolares en becas para que cientificos externos los prueben. La empresa subraya que las conjeturas estan respaldadas por analisis computacional pero aun no confirmadas experimentalmente; su propio laboratorio reporta evidencia preliminar para cuatro, incluida FRIDGE, una familia de enzimas cortadoras de ADN guiadas por ARN."
-   },
-   "sources": [
-    "Nature (Dec. 17)",
-    "Reuters (Dec. 17)",
-    "Wired (Dec. 17)"
-   ]
-  },
-  {
    "id": "france-bank-growth-forecast-cut-dec18",
    "region": "Europe",
    "place": "Paris, France",
