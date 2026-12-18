@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "france-censure-votes-budget-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "France votes on four final no-confidence motions from 16:00 on Dec. 18; rejection would definitively adopt 2027 budgets",
+    "ja": "フランス国民議会、18日16時から内閣不信任案4件を採決へ　否決なら2027年予算が確定"
+   },
+   "sources": [
+    "AFP via Orange",
+    "Assemblee nationale records"
+   ]
+  },
+  {
    "id": "australia-antisemitism-royal-commission-due-dec18",
    "region": "Oceania",
    "place": "Sydney, Australia",
@@ -6031,9 +6047,100 @@
    ]
   }
  ],
- "edition": "2026-12-18 08:41 JST",
+ "edition": "2026-12-18 09:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-core-cpi-26-nov-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan core inflation accelerates to 2.6% in November, above BOJ target for third month, hours before rate decision",
+    "ja": "11月のコアCPI、前年比2.6%上昇　10月の2.2%から拡大、日銀会合の結果公表を控え",
+    "es": "La inflación subyacente de Japón se acelera al 2,6% en noviembre, antes de la decisión del Banco de Japón"
+   },
+   "summary": {
+    "en": "Japan's core consumer prices, excluding fresh food, rose 2.6% in November from a year earlier, the Statistics Bureau said on Dec. 18, accelerating from 2.2% in October and matching the median market forecast. Headline inflation was 2.5% and core-core inflation, excluding fresh food and energy, held at 2.2%. Energy prices jumped 7.7% after electricity and gas subsidies ended. Core inflation has exceeded the Bank of Japan's 2% target for three straight months; the BOJ decision was due around midday Dec. 18, with markets expecting a hike to 1.50% from 1.25%.",
+    "ja": "総務省が12月18日発表した11月の全国消費者物価指数は、生鮮食品を除く総合（コアCPI）が前年同月比2.6%上昇し、10月の2.2%から伸びが拡大、市場予想と一致した。総合は2.5%、生鮮食品とエネルギーを除く総合は2.2%だった。電気・ガス料金の補助終了でエネルギーは7.7%上昇した。日銀の物価目標2%を上回るのは3カ月連続。日銀の金融政策決定は18日昼ごろ公表予定で、市場では1.25%から1.50%への利上げが予想されている。"
+   },
+   "sources": [
+    "Statistics Bureau of Japan",
+    "Reuters",
+    "NHK",
+    "Jiji",
+    "Nikkei"
+   ]
+  },
+  {
+   "id": "egypt-gaza-police-training-deal-dec17",
+   "region": "Middle East",
+   "place": "Cairo, Egypt / Gaza",
+   "field": "Politics / Security",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Egypt signs deal to train new Gaza police force: about 400 recruits, 10-week course from mid-January",
+    "ja": "エジプト、ガザ新警察の訓練協定に署名　約400人、1月中旬から10週間",
+    "ar": "مصر توقع اتفاقا لتدريب قوة شرطة جديدة في غزة: نحو 400 مجند ودورة من 10 أسابيع"
+   },
+   "summary": {
+    "en": "The Board of Peace and the National Committee for the Administration of Gaza signed an agreement with Egypt on Dec. 17 to train a new Palestinian civilian police force for Gaza, Egyptian sources and the Board confirmed. About 400 Palestinians already in Egypt, vetted by Egypt and Israel, are to start a 10-week course in mid-January at Egyptian Interior Ministry facilities. Reports differ on the eventual force size, with Reuters sources citing about 3,000 trainees expected in Egypt and another report about 4,000; no deployment date was stated.",
+    "ja": "「平和評議会」とガザ行政国家委員会は12月17日、ガザ向けの新たなパレスチナ市民警察を訓練する協定をエジプトと結んだと、エジプト側関係者と評議会が確認した。すでにエジプトにいる約400人が、エジプトとイスラエルの審査を経て、1月中旬からエジプト内務省施設で10週間の訓練を受ける。最終的な規模については報道が分かれ、ロイター関係者はエジプトで約3,000人の訓練を見込む一方、約4,000人との報道もある。展開時期は示されていない。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Reuters via Straits Times",
+    "Times of Israel",
+    "Jerusalem Post"
+   ]
+  },
+  {
+   "id": "eu-ukraine-moldova-clusters-4-5-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Politics / EU",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "EU to formally open last accession clusters for Ukraine and Moldova on Dec. 18, completing all six",
+    "ja": "EU、ウクライナとモルドバの加盟交渉で最後のクラスターを18日に正式開始へ　全6分野が開く",
+    "uk": "ЄС 18 грудня офіційно відкриє останні кластери переговорів про вступ України та Молдови"
+   },
+   "summary": {
+    "en": "EU accession conferences in Brussels on Dec. 18 were scheduled to formally open clusters 4 and 5 for Ukraine and Moldova, completing all six negotiating clusters, after all 27 member states agreed on Dec. 17 when Hungary and Slovakia lifted objections. Cluster 4 covers the green agenda and sustainable connectivity; cluster 5 covers resources, agriculture and cohesion. Albania's Chapter 21 on trans-European networks was also set for provisional closure, its seventh. Commission roadmaps envisage Moldova provisionally closing 25 chapters in 2027 and Ukraine seven.",
+    "ja": "ブリュッセルで12月18日に開かれるEU加盟会議で、ウクライナとモルドバについて第4・第5クラスターが正式に開始され、全6クラスターが開く予定。ハンガリーとスロバキアが反対を取り下げ、17日に加盟27か国すべてが合意した。第4はグリーン課題と持続可能な連結性、第5は資源・農業・結束を扱う。アルバニアについては欧州横断ネットワークの第21章が暫定終了する見通しで、7章目となる。欧州委員会の行程では、モルドバは2027年に25章、ウクライナは7章の暫定終了が見込まれる。"
+   },
+   "sources": [
+    "Council of the EU",
+    "Ukrainska Pravda",
+    "dpa-AFX",
+    "Euronews Albania"
+   ]
+  },
+  {
+   "id": "korea-university-chief-justice-vote-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Korea University students vote 2,166 to 9 overnight to condemn Chief Justice impeachment",
+    "ja": "高麗大学の学生総会、深夜に最高裁長官弾劾への反対決議を採択　賛成2,166・反対9",
+    "ko": "고려대 학생총회, 대법원장 탄핵 규탄 결의안 가결… 찬성 2166, 반대 9"
+   },
+   "summary": {
+    "en": "Korea University students passed a resolution condemning the impeachment of Chief Justice Jo Hee-dae at about 02:58 on Dec. 18, with 2,166 in favour, nine against and 26 abstentions among 2,201 voting, Segye Ilbo reported. The student assembly, the first in two years, reached its 2,000 quorum around 01:04, eight days after the National Assembly passed the impeachment motion.",
+    "ja": "高麗大学の学生総会は12月18日午前2時58分ごろ、趙熙大（チョ・ヒデ）大法院長（最高裁長官）の弾劾を糾弾する決議を、投票者2,201人中賛成2,166、反対9、棄権26で採択したと世界日報が伝えた。学生総会の開催は2年ぶりで、午前1時4分ごろに定足数2,000人に達した。国会が弾劾訴追案を可決してから8日後の動き。"
+   },
+   "sources": [
+    "Segye Ilbo",
+    "Newsis"
+   ]
+  },
   {
    "id": "japan-security-docs-nuclear-sub-dec17",
    "region": "Asia",
