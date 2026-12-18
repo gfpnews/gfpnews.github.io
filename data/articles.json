@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "china-broad-fiscal-spending-nov-dec18",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China broad government spending falls 4.2% year-on-year in November, land-sale revenue down 22.5% Jan-Nov (single source)",
+    "ja": "中国、11月の広義財政支出が前年比4.2％減　1〜11月の土地売却収入は22.5％減（単一出典）",
+    "zh": "中国11月广义财政支出同比下降4.2%（单一来源）"
+   },
+   "sources": [
+    "Bloomberg calculations via The Edge Singapore (Dec. 18)"
+   ]
+  },
+  {
    "id": "us-maniac-murder-cult-fto-dec18",
    "region": "North America",
    "place": "Washington, United States",
@@ -8340,9 +8356,77 @@
    ]
   }
  ],
- "edition": "2026-12-19 02:41 JST",
- "edition_date": "2026-12-18",
+ "edition": "2026-12-19 03:11 JST",
+ "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-cory-mills-ethics-doj-referral-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics / Justice",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "House Ethics panel refers Rep. Cory Mills to Justice Department over $450,000 in unexplained cash",
+    "ja": "米下院倫理委、コリー・ミルズ議員を司法省に付託　出所不明の45万ドル超の現金が対象",
+    "es": "El Comité de Ética de la Cámara remite al republicano Cory Mills al Departamento de Justicia por más de 450.000 dólares en efectivo de origen desconocido"
+   },
+   "summary": {
+    "en": "The bipartisan House Ethics Committee on Dec. 18 referred outgoing Florida Republican Cory Mills to the Justice Department for possible criminal investigation into more than $450,000 in cash from an unknown source received while in Congress, after reviewing more than 4,800 documents and interviewing over 30 witnesses. Bank records showed ATM deposits in increments under the $10,000 reporting threshold, frequently within days of each other and at least nine times multiple deposits on the same day since 2023; the total received is unknown. The committee also ordered Mills to repay $11,159.82 for impermissible gifts. A referral is not an indictment; Mills, who lost his primary, has denied allegations about his conduct.",
+    "ja": "米下院倫理委員会は12月18日、フロリダ州選出で退任予定の共和党コリー・ミルズ議員について、在任中に受け取った出所不明の45万ドル超の現金をめぐり、刑事捜査の可能性を司法省に付託した。4,800件超の文書と30人超の証言を調べた結果で、銀行記録では報告義務の基準1万ドル未満のATM入金が数日おきに繰り返され、2023年以降、同じ日に複数回入金されたことが少なくとも9回あったという。委員会は不適切な贈答11,159.82ドルの返還も命じた。付託は起訴ではなく、予備選で敗れたミルズ氏は疑惑を否定している。",
+    "es": "El Comité de Ética de la Cámara remitió el 18 de diciembre al republicano saliente de Florida Cory Mills al Departamento de Justicia por más de 450.000 dólares en efectivo de origen desconocido recibidos durante su mandato, tras revisar más de 4.800 documentos y entrevistar a más de 30 testigos. Los depósitos en cajeros eran inferiores al umbral de 10.000 dólares; la remisión no es una acusación formal."
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "CNN (Dec. 18)",
+    "Wall Street Journal (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-stf-tagliaferro-majority-11y4m-dec18",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Supreme Court panel forms majority to jail ex-aide Tagliaferro for 11 years 4 months over leaked messages",
+    "ja": "ブラジル最高裁小法廷、漏洩事件の元補佐官タグリアフェッロ氏に懲役11年4月の有罪多数形成",
+    "pt": "1ª Turma do STF forma maioria para condenar Tagliaferro a 11 anos e 4 meses de prisão"
+   },
+   "summary": {
+    "en": "The First Panel of Brazil's Supreme Federal Court (STF) formed a majority on Dec. 18 to convict Eduardo Tagliaferro, former head of the electoral court's anti-disinformation unit under Justice Alexandre de Moraes, to 11 years and 4 months in prison, with Flavio Dino and Cristiano Zanin joining rapporteur Moraes and Carmen Lucia's vote still outstanding until 23:59. The sentence covers attempted violent abolition of the democratic rule of law (5 years 4 months), obstructing a criminal-organisation investigation (4 years), coercion during proceedings (1 year 4 months) and breach of official secrecy (8 months), plus ineligibility under the Clean Record law. Tagliaferro lives in Italy, whose Catanzaro appeals court denied his extradition in October.",
+    "ja": "ブラジル最高裁（STF）第1小法廷は12月18日、選挙裁判所でアレシャンドレ・デ・モラエス判事の下で偽情報対策部門を率いた元補佐官エドゥアルド・タグリアフェッロ氏について、懲役11年4月の有罪とする多数を形成した。ジノ、ザニン両判事が報告判事モラエス氏に同調し、カルメン・ルシア判事の投票が23時59分まで残っている。民主的法治国家の暴力的廃止未遂5年4月、犯罪組織捜査妨害4年、手続き中の強要1年4月、職務上秘密漏洩8月で構成され、被選挙権も停止される。タグリアフェッロ氏はイタリア在住で、同国控訴裁は10月に身柄引き渡しを拒否した。",
+    "pt": "A Primeira Turma do STF formou maioria em 18 de dezembro para condenar Eduardo Tagliaferro, ex-chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE, a 11 anos e 4 meses de prisão, com Flávio Dino e Cristiano Zanin acompanhando o relator Alexandre de Moraes; falta o voto de Cármen Lúcia até as 23h59. Tagliaferro vive na Itália, que negou sua extradição em outubro."
+   },
+   "sources": [
+    "UOL Noticias (Dec. 18)",
+    "CG em Foco (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-zelenskiy-denies-rubio-calls-dec18",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "Diplomacy / War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zelenskiy denies report Rubio stopped taking his calls, says he never initiated one",
+    "ja": "ゼレンスキー大統領、ルビオ国務長官が電話に出ないとの報道を否定　「自分からかけたことはない」",
+    "uk": "Зеленський заперечив повідомлення, що Рубіо перестав відповідати на його дзвінки"
+   },
+   "summary": {
+    "en": "Ukrainian President Volodymyr Zelenskiy on Dec. 18 denied a Politico report, citing unnamed sources, that US Secretary of State Marco Rubio had stopped taking his calls amid deteriorating Kyiv-Washington relations. Zelenskiy said he had never initiated a call with Rubio, whose counterpart is Foreign Minister Andrii Sybiha, and that their one phone conversation, at Rubio's request, covered air defence, intelligence and Starlink. He said the United States remains an important strategic partner and he would continue seeking defence support and stronger sanctions pressure on Russia.",
+    "ja": "ウクライナのゼレンスキー大統領は12月18日、関係悪化の中でルビオ米国務長官が自分の電話に出なくなったとするポリティコの報道を否定した。ルビオ氏の相手方はシビハ外相であり、自分から電話をかけたことは一度もないと述べた。ルビオ氏の要請で行われた一度の電話会談では防空、情報、スターリンクを話し合ったという。米国は重要な戦略的パートナーだとして、防衛支援と対ロシア制裁強化を求め続ける考えを示した。",
+    "uk": "Президент Володимир Зеленський 18 грудня заперечив повідомлення Politico про те, що держсекретар США Марко Рубіо перестав відповідати на його дзвінки. Він сказав, що ніколи сам не ініціював дзвінок Рубіо, чиїм візаві є міністр закордонних справ Андрій Сибіга."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "Ukrainska Pravda (Dec. 18)",
+    "Kyiv Independent (Dec. 18)"
+   ]
+  },
   {
    "id": "canada-scc-random-stops-luamba-dec18",
    "region": "North America",
@@ -8670,13 +8754,13 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Japan issues follow-up quake advisory for 182 municipalities after M7.2 off Hokkaido; one week of vigilance",
-    "ja": "気象庁、北海道・三陸沖後発地震注意情報を発表　7道県182市町村に1週間の警戒呼びかけ",
-    "ko": "일본 기상청, 홋카이도 앞바다 규모 7.2 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
+    "en": "Japan issues follow-up quake advisory for 182 municipalities after M7.4 off Hokkaido; one week of vigilance, no injuries reported",
+    "ja": "気象庁、北海道東方沖M7.4で後発地震注意情報を発表　7道県182市町村に1週間の警戒、けが人報告なし",
+    "ko": "일본 기상청, 홋카이도 앞바다 규모 7.4 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
@@ -8689,7 +8773,8 @@
     "NHK (Dec. 19)",
     "Asahi Shimbun (Dec. 19)",
     "Hokkaido Shimbun (Dec. 19)",
-    "Nikkei (Dec. 19)"
+    "Nikkei (Dec. 19)",
+    "Kyodo News (Dec. 19)"
    ]
   },
   {
@@ -10321,19 +10406,20 @@
    "date": "2026-12-17",
    "tag": "ONGOING",
    "headline": {
-    "en": "Brazil Supreme Court reaches 7-0 on 'budget bomb' ban, one vote short of binding precedent",
+    "en": "Brazil Supreme Court forms majority for binding rule barring unfunded spending laws",
     "ja": "ブラジル最高裁、「財政爆弾」規制で7対0　拘束判例成立まであと1票",
     "pt": "STF chega a 7 a 0 contra as 'pautas-bomba', a um voto da tese vinculante"
    },
    "summary": {
-    "en": "Brazil's Supreme Federal Court reached seven votes to none by the evening of Dec. 17 in a virtual plenary session on a binding precedent that would declare unconstitutional laws raising spending or cutting taxes without a funding source and impact estimates, the so-called 'pautas-bomba'. Eight votes are needed; three justices had yet to vote before the session closes at 23:59 on Dec. 18.",
+    "en": "Brazil's Supreme Federal Court reached seven votes to none by the evening of Dec. 17 in a virtual plenary session on a binding precedent that would declare unconstitutional laws raising spending or cutting taxes without a funding source and impact estimates, the so-called 'pautas-bomba'. Eight votes are needed; three justices had yet to vote before the session closes at 23:59 on Dec. 18. On Dec. 18 reporting listed eight ministers in favour, the two-thirds quorum for a binding precedent (sumula vinculante) against laws creating mandatory spending or tax breaks without budget-impact estimates and compensation; formal proclamation was still to be confirmed (ConJur, single source for the Dec. 18 tally).",
     "ja": "ブラジル連邦最高裁は12月17日夕方までに、財源と影響試算を伴わない支出増・減税法（いわゆる「pautas-bomba＝財政爆弾」）を違憲とする拘束判例案について、バーチャル本会議で7対0に達した。成立には8票が必要で、12月18日23時59分の締切までに3人の判事が未投票だった。",
     "pt": "O Supremo Tribunal Federal chegou a sete votos a zero na noite de 17 de dezembro, em plenário virtual, sobre a tese vinculante que declara inconstitucionais leis que aumentam gastos ou cortam impostos sem fonte de custeio e estimativa de impacto, as chamadas 'pautas-bomba'. São necessários oito votos; três ministros ainda não haviam votado antes do encerramento às 23h59 de 18 de dezembro."
    },
    "sources": [
     "UOL",
     "Times Brasil/CNBC",
-    "Claudio Dantas"
+    "Claudio Dantas",
+    "ConJur (Dec. 18)"
    ]
   },
   {
