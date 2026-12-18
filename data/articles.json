@@ -1,6 +1,89 @@
 {
  "briefs": [
   {
+   "id": "belgium-mons-jailbreak-dec18",
+   "region": "Europe",
+   "place": "Mons, Belgium",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Two inmates saw through bars and escape Mons prison with bedsheet rope, second Belgian jailbreak in two weeks",
+    "ja": "ベルギー・モンス刑務所で受刑者2人が鉄格子を切りシーツで脱獄　2週間で2件目",
+    "fr": "Deux détenus scient leurs barreaux et s'évadent de la prison de Mons avec des draps"
+   },
+   "sources": [
+    "AFP via Channel NewsAsia (Dec. 18)",
+    "Belga / dpa via Bernama (Dec. 18)"
+   ]
+  },
+  {
+   "id": "argentina-wholesale-inflation-zero-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina wholesale inflation 0% in November, lowest since May 2025, INDEC says; 27.7% year on year",
+    "ja": "アルゼンチン卸売物価、11月は0%で2025年5月以来の低さ（INDEC）　前年比27.7%",
+    "es": "La inflación mayorista fue del 0% en noviembre y acumuló un 24,7% en el año, según el INDEC"
+   },
+   "sources": [
+    "INDEC via Noticias Argentinas (Dec. 18)",
+    "INDEC via El Expreso de Salta (Dec. 18)"
+   ]
+  },
+  {
+   "id": "spain-bank-growth-forecast-dec18",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bank of Spain holds 2026 growth at 2.6%, cuts inflation to 3.6%, raises unemployment above 10%",
+    "ja": "スペイン銀行、2026年成長率2.6%維持　インフレ3.6%へ下方修正、失業率は10%超へ",
+    "es": "El Banco de España mantiene el crecimiento de 2026 en el 2,6% y baja la inflación al 3,6%"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 18)",
+    "bkg.news (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-benefit-station-hack-dec18",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Benefit Station hack leaks gift-certificate codes for 2,161 users, some already fraudulently redeemed",
+    "ja": "ベネフィット・ステーション不正アクセス、2161人分のギフト券コード流出　一部は不正利用済み"
+   },
+   "sources": [
+    "KFB Fukushima Broadcasting (Dec. 18)",
+    "ASCII via Yahoo! News Japan (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ethiopia-women-abducted-ransom-dec17",
+   "region": "Africa",
+   "place": "Arba Minch, South Ethiopia",
+   "field": "Crime",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gunmen abduct 22 women for ransom in southern Ethiopia, local official says; OLA denies involvement",
+    "ja": "エチオピア南部で武装集団が女性22人を身代金目的で拉致と地元当局　OLAは関与否定"
+   },
+   "sources": [
+    "AFP via Africanews (Dec. 17)",
+    "AFP via News Central TV (Dec. 17)"
+   ]
+  },
+  {
    "id": "spain-oscar-freire-prison-dec18",
    "region": "Europe",
    "place": "Torrelavega, Spain",
@@ -7916,9 +7999,93 @@
    ]
   }
  ],
- "edition": "2026-12-18 23:11 JST",
+ "edition": "2026-12-18 23:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "brazil-gripen-16-more-dec18",
+   "region": "South America",
+   "place": "Brasilia, Brazil / Stockholm, Sweden",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil orders 16 more Gripen E fighters for about $2.15 billion, taking fleet to 52 by 2036",
+    "ja": "ブラジル、グリペンE戦闘機16機を追加発注　約21億5000万ドル、2036年までに計52機へ",
+    "pt": "Brasil encomenda mais 16 caças Gripen E por cerca de US$ 2,15 bilhões; frota chegará a 52 até 2036"
+   },
+   "summary": {
+    "en": "Saab said on Dec. 18 it signed a contract amendment with Brazil's Ministry of Defence, through the Aeronautics Command COMAER, for 16 additional single-seat Gripen E jets worth about SEK 22.6 billion ($2.15 billion). The order raises Brazil's total from 36 aircraft under the 2014 deal to 52 (44 Gripen E and eight twin-seat Gripen F), with deliveries extending to 2036. Saab did not say how many of the new jets will be assembled in Brazil, where the first locally assembled Gripen E flew in October.",
+    "ja": "サーブは12月18日、ブラジル国防省（航空コマンドCOMAER経由）と単座グリペンE戦闘機16機の追加契約を結んだと発表した。契約額は約226億スウェーデンクローナ（約21億5000万ドル）。2014年の36機から計52機（グリペンE44機、複座F8機）となり、納入は2036年まで続く。追加機のうち何機がブラジルで組み立てられるかは公表されていない。ブラジル組立の初号機は10月に初飛行した。"
+   },
+   "sources": [
+    "Saab via PR Newswire (Dec. 18)",
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-electricity-tax-cut-2027-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Germany cuts electricity tax to EU minimum for all households and firms in 2027; sugar tax from 2028",
+    "ja": "ドイツ、2027年に全世帯・企業の電気税をEU最低水準へ　2028年から飲料糖税も導入",
+    "de": "Bundesrat billigt Stromsteuersenkung für alle 2027; Zuckersteuer auf Getränke ab 2028"
+   },
+   "summary": {
+    "en": "The Bundesrat on Dec. 18 approved the companion law to the 2027 budget, cutting electricity tax to the EU minimum of 0.1 cent per kWh for all private households and the whole economy from Jan. 1 to Dec. 31, 2027, with about EUR5 billion in forgone revenue. The same law introduces a sugar tax on drinks such as cola, lemonade, iced tea and energy drinks from early 2028 in three bands by sugar content, raises spirits tax rates by 20% from 2027, and extends the alcopop tax to drinks up to 15% alcohol.",
+    "ja": "ドイツ連邦参議院（Bundesrat）は12月18日、2027年予算の付随法を承認し、2027年1月1日から12月31日まで全世帯と全経済部門の電気税をEU最低水準の1kWh当たり0.1セントへ引き下げる。税収減は約50億ユーロと見積もられる。同法は2028年初めからコーラやレモネード、アイスティー、エナジードリンクなどへの糖税を糖分に応じた3段階で導入し、2027年から蒸留酒税を20%引き上げ、アルコポップ税の対象をアルコール度数15%まで広げる。"
+   },
+   "sources": [
+    "dpa via NZZ (Dec. 18)",
+    "dpa via nau.ch (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-russia-recruits-35-dec18",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Thailand says at least 35 citizens recruited or deceived into fighting for Russia in Ukraine, 1 dead, 1 missing",
+    "ja": "タイ外相、ロシア側で戦うよう勧誘・欺かれたタイ人が少なくとも35人　1人死亡、1人行方不明",
+    "th": "ไทยเผยมีคนไทยอย่างน้อย 35 คนถูกชักชวนหรือหลอกลวงไปรบให้รัสเซียในยูเครน เสียชีวิต 1 สูญหาย 1"
+   },
+   "summary": {
+    "en": "Foreign Minister Sihasak Phuangketkeow said on Dec. 18 Thailand has identified at least 35 cases of citizens recruited or deceived into fighting for Russia in Ukraine, up from more than 20 earlier in the week. One death was confirmed after Russia notified the Thai embassy in Moscow in September, one person is missing, and some of the remaining 33 appear to be at the front. Bangkok has asked Moscow to help locate them and end contracts where applicable, shut recruitment websites, and says the labour ministry will act against suspected agencies.",
+    "ja": "タイのシハサック外相は12月18日、ウクライナでロシア側に立って戦うよう勧誘・欺かれたタイ人の事例を少なくとも35件確認したと発表した。週初めの「20人超」から増えた。9月にロシアがモスクワのタイ大使館へ通知した1人の死亡が確認され、1人が行方不明で、残り33人の一部は前線にいるとみられる。タイ政府はロシアに所在確認と契約終了への協力を求め、勧誘サイトを閉鎖し、労働省が疑いのある業者への法的措置を取るという。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "Business Recorder / Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "canada-us-tariff-delay-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada / Washington, United States",
+   "field": "Trade",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US could delay Jan. 1 deadline for 50% tariffs on Canadian vehicles if talks progress, ambassador says",
+    "ja": "米大使、カナダ車への50%関税の1月1日期限は交渉進展なら延期も　「非常に真剣に受け止めて」",
+    "fr": "Washington pourrait reporter l'échéance du 1er janvier pour des droits de 50 % sur les véhicules canadiens, dit l'ambassadeur américain"
+   },
+   "summary": {
+    "en": "US Ambassador to Canada Pete Hoekstra said on Dec. 17 the Trump administration could delay its Jan. 1 deadline for raising tariffs on Canadian cars, trucks and auto parts to 50% if trade talks make enough progress, while warning Canada to take the threat very seriously. No executive order implementing the rise has been issued. Prime Minister Mark Carney said talks with President Donald Trump at the Florida G20 made no progress, and nearly 286,000 people have signed a petition calling for Hoekstra's expulsion.",
+    "ja": "駐カナダ米国大使ピート・フークストラ氏は12月17日、カナダ製の自動車・トラック・部品への関税を50%へ引き上げる1月1日の期限について、貿易交渉が十分進展すれば延期もあり得ると述べた。ただし脅威を非常に真剣に受け止めるよう警告した。引き上げを実施する大統領令はまだ出ていない。カーニー首相はフロリダのG20でのトランプ大統領との協議で進展はなかったとし、フークストラ氏の追放を求める請願には約28万6000人が署名している。"
+   },
+   "sources": [
+    "AP via New Indian Express (Dec. 18)",
+    "AP via Economic Times (Dec. 18)"
+   ]
+  },
   {
    "id": "us-newsom-commute-166-death-sentences-dec18",
    "region": "North America",
@@ -8018,15 +8185,17 @@
     "ko": "홋카이도 동쪽 해역에서 규모 7.2 지진, 쓰나미 경보 없음"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
     "The Straits Times (Dec. 18)",
     "Lianhe Zaobao (Dec. 18)",
     "Asahi Shimbun (Dec. 18)",
-    "Nikkei (Dec. 18)"
+    "Nikkei (Dec. 18)",
+    "FNN (Dec. 18)",
+    "Sankei / Kyodo (Dec. 18)"
    ]
   },
   {
@@ -13062,12 +13231,14 @@
     "es": "Suben a 19 los muertos por deslizamiento en Huancavelica, Perú; 15 desaparecidos y 9 heridos"
    },
    "summary": {
-    "en": "The death toll from the Dec. 16 evening mud-and-rock slide at Quinta Boliviana, Ascensión, rose from 13 to 19 on Dec. 17, with 15 missing and 9 injured, regional health director Wendy Pompilio said; three children and two adolescents are among the dead and two bodies remain unidentified. About 60 homes were affected; Indeci's preliminary count lists 23 homes destroyed, 54 damaged and 500m of local road hit, while Pompilio put the displaced at 169 against Indeci's 68 displaced plus 127 affected — figures not yet reconciled. More than 300 police plus an armed-forces USAR team are searching. The injured count was revised down from an earlier 12 to 9.",
-    "ja": "16日夕方アセンシオンのキンタ・ボリビアーナで起きた土石流の死者は17日に13人から19人へ増え、行方不明15人、負傷9人となった（州保健局長ウェンディ・ポンピリオ氏）。死者には子ども3人と未成年2人が含まれ、2人の身元が未確認。約60戸が被災し、Indeci暫定集計では全壊23戸・損壊54戸・生活道路500m。被災者数は169人との発表と、Indeciの避難68人＋影響127人で食い違う。警察300人超と軍USAR部隊が捜索中。負傷者数は当初の12人から9人に修正された。"
+    "en": "The death toll from the Dec. 16 evening mud-and-rock slide at Quinta Boliviana, Ascensión, rose from 13 to 19 on Dec. 17, with 15 missing and 9 injured, regional health director Wendy Pompilio said; three children and two adolescents are among the dead and two bodies remain unidentified. About 60 homes were affected; Indeci's preliminary count lists 23 homes destroyed, 54 damaged and 500m of local road hit, while Pompilio put the displaced at 169 against Indeci's 68 displaced plus 127 affected — figures not yet reconciled. More than 300 police plus an armed-forces USAR team are searching. The injured count was revised down from an earlier 12 to 9. The government declared a 60-day state of emergency in Ascensión district by Supreme Decree 160-2026-PCM, classed as a level-4 emergency, RPP and Andina reported Dec. 18; missing counts still differ between officials (13 to 15).",
+    "ja": "16日夕方アセンシオンのキンタ・ボリビアーナで起きた土石流の死者は17日に13人から19人へ増え、行方不明15人、負傷9人となった（州保健局長ウェンディ・ポンピリオ氏）。死者には子ども3人と未成年2人が含まれ、2人の身元が未確認。約60戸が被災し、Indeci暫定集計では全壊23戸・損壊54戸・生活道路500m。被災者数は169人との発表と、Indeciの避難68人＋影響127人で食い違う。警察300人超と軍USAR部隊が捜索中。負傷者数は当初の12人から9人に修正された。政府は最高政令160-2026-PCMでアセンシオン地区に60日間の非常事態を宣言し、レベル4の緊急事態と位置付けた（RPP・アンディーナ、12月18日）。行方不明者数は当局間で13〜15人と食い違う。"
    },
    "sources": [
     "EFE via ABC Color",
-    "EFE via Infobae"
+    "EFE via Infobae",
+    "RPP (Dec. 18)",
+    "Andina (Dec. 18)"
    ]
   },
   {
