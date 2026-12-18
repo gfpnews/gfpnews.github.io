@@ -1,6 +1,23 @@
 {
  "briefs": [
   {
+   "id": "france-lecornu-constitutional-council-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lecornu says he will himself refer France's 2027 budget to the Constitutional Council; final censure tallies still unpublished",
+    "ja": "ルコルニュ首相、2027年予算を自ら憲法院に付託と表明　最終不信任票数は未公表",
+    "fr": "Lecornu annonce saisir lui-même le Conseil constitutionnel du budget 2027 ; les résultats des dernières censures restent non publiés"
+   },
+   "sources": [
+    "info.gouv.fr (Dec. 18)",
+    "Anadolu FR (Dec. 18)"
+   ]
+  },
+  {
    "id": "china-broad-fiscal-spending-nov-dec18",
    "region": "Asia",
    "place": "Beijing, China",
@@ -8356,9 +8373,54 @@
    ]
   }
  ],
- "edition": "2026-12-19 03:11 JST",
+ "edition": "2026-12-19 03:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "colombia-banrep-hike-1250-dec18",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia's central bank surprises with rate hike to 12.50% as inflation rises to 6.62%",
+    "ja": "コロンビア中銀、インフレ再加速で政策金利を12.50％へ引き上げ　投票は4対2対1",
+    "es": "El Banco de la República sorprende con una subida de tasas al 12,50 % ante el repunte de la inflación al 6,62 %"
+   },
+   "summary": {
+    "en": "Colombia's Banco de la Republica raised its policy rate by 25 basis points to 12.50% on Dec. 18, from 12.25%, in its final monetary-policy decision of 2026. The board split 4-2-1: four directors backed the hike, two wanted no change and one wanted a 50-basis-point cut. The bank cited annual inflation rising from 6.30% in October to 6.62% in November, plus 2027 risks from the minimum-wage increase and food and regulated-service prices. Most analysts surveyed by Anif, 11 of 16, had expected rates to stay at 12.25%, so Colombia starts 2027 with a tighter stance than markets had priced.",
+    "ja": "コロンビア中央銀行（バンコ・デ・ラ・レプブリカ）は12月18日、2026年最後の金融政策決定で政策金利を25ベーシスポイント引き上げ、12.25％から12.50％とした。理事会の投票は4対2対1で、4人が利上げ、2人が据え置き、1人が50ベーシスポイントの利下げを主張した。同行は年間インフレ率が10月の6.30％から11月に6.62％へ上昇したこと、2027年に最低賃金の引き上げや食料・規制対象サービス価格が押し上げ要因になるリスクを挙げた。アニフ調査では16機関中11機関が据え置きを予想していた。",
+    "es": "El Banco de la República subió el 18 de diciembre su tasa de política en 25 puntos básicos, del 12,25 % al 12,50 %, en su última decisión de 2026. La junta votó 4-2-1: cuatro directores apoyaron la subida, dos pidieron mantenerla y uno recortarla 50 puntos. El banco citó la inflación anual, que pasó del 6,30 % en octubre al 6,62 % en noviembre, y riesgos para 2027 por el salario mínimo y los precios de alimentos y servicios regulados."
+   },
+   "sources": [
+    "Bloomberg Linea (Dec. 18)",
+    "Minuto60 (Dec. 18)",
+    "Pulzo quoting Banco de la Republica (Dec. 18)"
+   ]
+  },
+  {
+   "id": "nigeria-election-incidents-241-23-dead-dec18",
+   "region": "Africa",
+   "place": "Abuja, Nigeria",
+   "field": "Politics / Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nigeria peace committee counts 23 deaths in 241 election-related incidents ahead of January polls",
+    "ja": "ナイジェリア、選挙関連事件241件で23人死亡＝平和委員会、1月総選挙を前に",
+    "fr": "Nigeria : 23 morts dans 241 incidents liés aux élections avant les scrutins de janvier, selon le comité de paix"
+   },
+   "summary": {
+    "en": "Nigeria's National Peace Committee said its Election Security Information Hub recorded 241 election-related incidents and 23 deaths between Aug. 19 and Dec. 16, chairman Abdulsalami Abubakar told a stakeholders' meeting in Abuja on Dec. 17, in reporting published Dec. 18. The electoral commission INEC separately documented 209 incidents to Dec. 7, a different window. Presidential and National Assembly elections are set for Jan. 16, 2027, with governorship polls on Feb. 6. The committee published no victim list or counting method, so the figures are attributed to it.",
+    "ja": "ナイジェリア国家平和委員会は、選挙治安情報ハブが8月19日から12月16日までに選挙関連事件241件と死者23人を記録したと発表した。アブドゥルサラミ・アブバカル委員長が12月17日にアブジャの関係者会合で述べたもので、報道は18日。選挙管理委員会INECは別に12月7日までに209件を記録している。大統領・国民議会選挙は2027年1月16日、州知事選挙は2月6日に予定されている。委員会は犠牲者名簿や集計方法を公表していないため、数値は同委員会の発表として伝える。",
+    "fr": "Le Comité national de paix du Nigeria a recensé 241 incidents liés aux élections et 23 morts entre le 19 août et le 16 décembre, a déclaré son président Abdulsalami Abubakar le 17 décembre à Abuja, selon des rapports publiés le 18 décembre. Les élections présidentielle et législatives sont prévues le 16 janvier 2027."
+   },
+   "sources": [
+    "TheCable (Dec. 18)",
+    "TVC News (Dec. 18)"
+   ]
+  },
   {
    "id": "us-cory-mills-ethics-doj-referral-dec18",
    "region": "North America",
@@ -8759,8 +8821,8 @@
     "ko": "일본 기상청, 홋카이도 앞바다 규모 7.4 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi).",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
@@ -14004,12 +14066,12 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Israel halts northern artillery fire after shell kills four UN peacekeepers in Syria",
-    "ja": "イスラエル、シリアで国連平和維持要員4人死亡を受け北部砲撃を停止"
+    "en": "Israel limits artillery fire to confirmed enemy targets on all fronts after UN peacekeepers killed in Syria",
+    "ja": "イスラエル、シリアで国連要員4人死亡を受け全戦線で砲撃を「確認済み敵」限定に"
    },
    "summary": {
-    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law. Nepal condemned the strike and demanded a full investigation on Dec. 17, Al Jazeera reported. UNDOF said on Dec. 17 that 11 injured peacekeepers were under treatment, 4 hospitalised in Israel and 7 at its Camp Faouar medical facility in Syria, Anadolu reported.",
-    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。ネパールは17日、砲撃を非難し完全な調査を要求したとアルジャジーラが報じた。 UNDOFは12月17日、負傷した隊員11人が治療中で、4人がイスラエルで入院、7人がシリアのファウアール駐屯地医療施設で治療を受けていると述べたとアナドル通信が報じた。"
+    "en": "An Israeli artillery shell fired from the Golan Heights fell about 1.3 km short of its target and struck UNDOF Post 12A near Mount Hermon in southern Syria, killing four Nepalese peacekeepers, UNDOF and the Israeli military confirmed. On Dec. 17 Northern Command chief Maj. Gen. Rafi Milo halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial probe, and a brigadier-general-led investigative committee was ordered. Syria condemned the strike as a flagrant violation of international law. Nepal condemned the strike and demanded a full investigation on Dec. 17, Al Jazeera reported. UNDOF said on Dec. 17 that 11 injured peacekeepers were under treatment, 4 hospitalised in Israel and 7 at its Camp Faouar medical facility in Syria, Anadolu reported. Update Dec. 18: IDF Chief of Staff Eyal Zamir ordered that artillery and mortar shelling not aimed at a confirmed enemy stop across all fronts until further notice, expanding a Dec. 17 halt limited to the Syrian and Lebanese fronts. The IDF updated probe says human error set muzzle velocity 25 metres per second too high, so the shell overshot the Mount Hermon ridge and hit the UNDOF post 1,440 metres from its intended target, beyond the 1,000-metre safety margin; four Nepalese peacekeepers were killed and the wounded count differs by source, 10 (Haaretz) or 11 (Times of Israel/Reuters).",
+    "ja": "ゴラン高原から発射されたイスラエル軍の砲弾が目標の約1.3キロ手前に落下し、シリア南部ヘルモン山近くのUNDOF第12Aポストを直撃してネパール人平和維持要員4人が死亡した。UNDOFとイスラエル軍が確認した。17日、北部軍司令官ラフィ・ミロ少将は初期調査の間、シリア・レバノン両戦線での砲撃と迫撃砲射撃を全面停止し、准将率いる調査委員会の設置を命じた。シリアは国際法の明白な違反だと非難した。ネパールは17日、砲撃を非難し完全な調査を要求したとアルジャジーラが報じた。 UNDOFは12月17日、負傷した隊員11人が治療中で、4人がイスラエルで入院、7人がシリアのファウアール駐屯地医療施設で治療を受けていると述べたとアナドル通信が報じた。 12月18日更新：イスラエル軍のザミール参謀総長は、確認済みの敵を狙わない砲撃・迫撃砲射撃を全戦線で当面停止するよう命じ、17日のシリア・レバノン戦線限定の停止を拡大した。軍の更新調査では、人的ミスで初速が毎秒25メートル高く設定され、砲弾がヘルモン山稜線を越えて目標から1,440メートル離れた国連UNDOF拠点に命中したという。ネパール人要員4人が死亡し、負傷者数は出典により10人（ハアレツ）または11人（タイムズ・オブ・イスラエル／ロイター）。"
    },
    "sources": [
     "CNN",
@@ -14017,7 +14079,9 @@
     "Haaretz",
     "UNDOF",
     "Al Jazeera",
-    "Anadolu"
+    "Anadolu",
+    "Haaretz (Dec. 18)",
+    "Times of Israel (Dec. 18)"
    ]
   },
   {
