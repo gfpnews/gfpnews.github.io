@@ -1,6 +1,103 @@
 {
  "briefs": [
   {
+   "id": "us-maniac-murder-cult-fto-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US designates neo-Nazi Maniac Murder Cult a foreign terrorist organization, Rubio says (single source)",
+    "ja": "米国、ネオナチ組織「マニアック・マーダー・カルト」を外国テロ組織に指定とルビオ国務長官（単一出典）"
+   },
+   "sources": [
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-arkansas-baker-challenges-suspension-dec18",
+   "region": "North America",
+   "place": "Little Rock, United States",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Arkansas chief justice Baker challenges suspension over bar-exam score tampering affecting 82 attorneys",
+    "ja": "米アーカンソー州最高裁長官ベイカー氏、弁護士82人に影響した司法試験改ざん事件での停職処分に異議"
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "Reuters (Dec. 17)"
+   ]
+  },
+  {
+   "id": "brazil-stf-sterilisation-5-4-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Health / Law",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Supreme Court stands 5-4 to allow voluntary sterilisation from age 18, awaiting final vote",
+    "ja": "ブラジル最高裁、18歳からの任意不妊手術容認に5対4　最終投票待ち",
+    "pt": "STF tem 5 a 4 para liberar esterilização voluntária aos 18 anos; falta um voto"
+   },
+   "sources": [
+    "Poder360 via IFatos (Dec. 18)",
+    "CG em Foco (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-hokkaido-blizzard-dec19",
+   "region": "Asia",
+   "place": "Hokkaido, Japan",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Hokkaido faces blizzard Dec. 19 with gusts to 35 m/s and up to 40 cm snow in 24 hours",
+    "ja": "北海道、19日に暴風雪　瞬間風速35メートル、24時間で最大40センチの降雪予想"
+   },
+   "sources": [
+    "STV via NTV (Dec. 18)",
+    "NNN via Yahoo! News Japan"
+   ]
+  },
+  {
+   "id": "nz-consumer-confidence-951-dec",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "New Zealand consumer confidence falls to 95.1 in December from 100.2 in November (single source)",
+    "ja": "ニュージーランド消費者信頼感、12月は95.1に低下　11月の100.2から（単一出典）"
+   },
+   "sources": [
+    "Reuters (Dec. 17)"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-migrants-tigres-dec18",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Culture / Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Sheinbaum marks Migrant Day with Los Tigres del Norte, pauses morning conferences Dec. 24-25",
+    "ja": "メキシコのシェインバウム大統領、移民の日をロス・ティグレス・デル・ノルテと祝い、24〜25日は朝会見休止",
+    "es": "Sheinbaum celebra el Día del Migrante con Los Tigres del Norte y pausa las mañaneras el 24 y 25 de diciembre"
+   },
+   "sources": [
+    "La Jornada (Dec. 18)",
+    "El Economista (Dec. 18)",
+    "Eje Central (Dec. 18)"
+   ]
+  },
+  {
    "id": "gaza-city-drone-two-teenagers-dec18",
    "region": "Middle East",
    "place": "Gaza City",
@@ -594,24 +691,6 @@
     "EJU (Dec. 18)",
     "Infobae (Dec. 18)",
     "La Palabra del Beni (Dec. 18)"
-   ]
-  },
-  {
-   "id": "chile-megafire-sentencing-dec18",
-   "region": "South America",
-   "place": "Valparaiso, Chile",
-   "field": "Courts",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Chile court to sentence seven convicted over 2024 megafire that killed 138 people",
-    "ja": "チリの裁判所、138人が死亡した2024年大火災で有罪の7人に量刑言い渡しへ",
-    "es": "Tribunal chileno dictara sentencias contra siete condenados por megaincendio de 2024 que mato a 138 personas"
-   },
-   "sources": [
-    "RVL Universidad de Valparaiso (Dec. 18)",
-    "BioBioChile",
-    "EFE agenda (Dec. 18)"
    ]
   },
   {
@@ -7795,22 +7874,6 @@
    ]
   },
   {
-   "id": "us-farm-bill",
-   "place": "United States",
-   "region": "Americas",
-   "date": "2026-12-14",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "US Senate advances five-year farm bill 92-7 in cloture vote; final passage vote timing not announced",
-    "ja": "米上院、5年間の農業法案を92対7で前進　最終採決の日程は未発表"
-   },
-   "sources": [
-    "Reuters",
-    "Agri-Pulse",
-    "Senate Daily Press"
-   ]
-  },
-  {
    "id": "poland-cpi",
    "place": "Poland",
    "region": "Europe",
@@ -8277,9 +8340,102 @@
    ]
   }
  ],
- "edition": "2026-12-19 02:11 JST",
+ "edition": "2026-12-19 02:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "canada-scc-random-stops-luamba-dec18",
+   "region": "North America",
+   "place": "Ottawa / Montreal, Canada",
+   "field": "Law / Rights",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Canada Supreme Court voids Quebec random traffic-stop law, ruling unstructured police discretion enables racial profiling",
+    "ja": "カナダ最高裁、ケベック州の無作為車両停止法を無効に　無制限の警察裁量が人種プロファイリングを招くと判断",
+    "fr": "La Cour suprême du Canada annule la loi québécoise sur les interceptions routières aléatoires, jugeant qu'elle favorise le profilage racial"
+   },
+   "summary": {
+    "en": "In Quebec (Attorney General) v. Luamba, 2026 SCC 45, decided Dec. 18, the Supreme Court of Canada declared section 636 of Quebec's Highway Safety Code of no force or effect, holding it violates Charter rights against arbitrary detention and to equality. Joseph-Christopher Luamba, a Black Montrealer, was stopped nearly a dozen times within 18 months from 2019 with no charges or fines. The ruling departs from the 1990 Ladouceur approach; similar laws in British Columbia, Ontario, Saskatchewan and Nova Scotia may now need amendment.",
+    "ja": "カナダ最高裁は12月18日、ルアンバ事件（2026 SCC 45）でケベック州道路安全法636条を無効と宣言し、恣意的拘束からの自由と平等の憲章上の権利を侵害すると判断した。モントリオールの黒人男性ルアンバ氏は2019年から18か月で十数回停止させられたが、起訴も罰金もなかった。1990年のラドゥスール判例から転換する判断で、ブリティッシュコロンビア州など他州の類似法も改正が必要になる可能性がある。",
+    "fr": "Dans l'affaire Québec (procureur général) c. Luamba, 2026 CSC 45, rendue le 18 décembre, la Cour suprême a déclaré l'article 636 du Code de la sécurité routière du Québec sans effet, car il viole les droits à l'égalité et contre la détention arbitraire. Joseph-Christopher Luamba, Montréalais noir, avait été intercepté près d'une douzaine de fois en 18 mois à partir de 2019, sans accusation ni amende."
+   },
+   "sources": [
+    "Supreme Court of Canada (Dec. 18)",
+    "Reuters (Dec. 18)",
+    "AP via Arab News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-delphi-allen-convictions-overturned-dec18",
+   "region": "North America",
+   "place": "Indianapolis, United States",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Indiana appeals court overturns Richard Allen's Delphi murders convictions and 130-year sentence, orders new trial 2-1",
+    "ja": "米インディアナ州控訴裁、デルファイ少女2人殺害事件のアレン被告の有罪と懲役130年を破棄　2対1で再審命令",
+    "es": "Tribunal de apelaciones de Indiana anula las condenas de Richard Allen por los asesinatos de Delphi y ordena un nuevo juicio"
+   },
+   "summary": {
+    "en": "The Indiana Court of Appeals on Dec. 18 overturned Richard Allen's 2024 convictions for the 2017 Delphi killings of Abigail Williams, 13, and Liberty German, 14, ruling 2-1 that confessions made while he was in psychosis after months of solitary confinement should not have been admitted and that excluded defence evidence also required reversal. Allen had been sentenced to 130 years. The court expressed no opinion on guilt or innocence; prosecutors may not use his confessions at any retrial, and no action can be taken until the decision is certified.",
+    "ja": "インディアナ州控訴裁判所は12月18日、2017年にデルファイで少女2人（13歳と14歳）が殺害された事件で2024年に有罪となったリチャード・アレン被告の判決を2対1で破棄した。数か月の独房拘禁で精神病状態にあった際の自白を証拠採用すべきでなかったとし、弁護側証拠の排除も破棄理由とした。量刑は懲役130年だった。裁判所は有罪・無罪には意見を示しておらず、再審では自白を使えない。",
+    "es": "El Tribunal de Apelaciones de Indiana anuló el 18 de diciembre, por 2-1, las condenas de 2024 contra Richard Allen por los asesinatos de Delphi de 2017 y su pena de 130 años, al considerar inadmisibles confesiones hechas en estado de psicosis tras meses de aislamiento. El tribunal no se pronunció sobre culpabilidad o inocencia."
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "USA Today (Dec. 18)",
+    "Journal & Courier (Dec. 18)"
+   ]
+  },
+  {
+   "id": "chile-megafire-sentences-20-38-dec18",
+   "region": "South America",
+   "place": "Valparaiso, Chile",
+   "field": "Justice / Disaster",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chile court sentences seven over 2024 Valparaiso megafire that killed 138 to 20-38 years; three get maximum 38",
+    "ja": "チリの裁判所、138人死亡の2024年バルパライソ大火災で7人に懲役20〜38年　3人に最長38年",
+    "es": "Tribunal chileno condena a siete por el megaincendio de Valparaíso de 2024, con 138 muertos, a entre 20 y 38 años"
+   },
+   "summary": {
+    "en": "The Valparaiso oral criminal court on Dec. 18 read sentences of 20 to 38 years' effective imprisonment for the seven convicted over the February 2024 megafire in Vina del Mar and Quilpue that killed 138 people, for repeated forest arson, criminal association and arson resulting in death. The heaviest 38-year terms went to Franco Pinto, Elias Salazar and Francisco Mondaca. Victims' relatives criticised the terms as too light, having expected life sentences; one victim cited 22,000 people affected and 5,500 homes burned.",
+    "ja": "バルパライソ刑事口頭裁判所は12月18日、138人が死亡した2024年2月のビニャ・デル・マールとキルプエの大火災で有罪となった7人に、反復森林放火・犯罪結社・死亡結果を伴う放火の罪で懲役20〜38年の実刑を言い渡した。最長の38年はフランコ・ピント、エリアス・サラサル、フランシスコ・モンダカの3人。遺族・被災者は終身刑を期待していたとして量刑を軽すぎると批判した。",
+    "es": "El Tribunal Oral en lo Penal de Valparaíso dictó el 18 de diciembre penas de 20 a 38 años de cárcel efectiva para los siete condenados por el megaincendio de febrero de 2024 en Viña del Mar y Quilpué, que dejó 138 muertos. Las penas más altas, de 38 años, fueron para Franco Pinto, Elías Salazar y Francisco Mondaca."
+   },
+   "sources": [
+    "BioBioChile (Dec. 18)",
+    "BioBioChile victims report (Dec. 18)",
+    "RVL Universidad de Valparaiso"
+   ]
+  },
+  {
+   "id": "us-farm-bill-passed-88-9-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics / Agriculture",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate passes five-year farm bill 88-9, first since 2018, sending it to Trump; SNAP cost-shift delayed to 2029",
+    "ja": "米上院、5年間の農業法案を88対9で可決し大統領へ　2018年以来初、SNAP州負担は2029年へ延期",
+    "es": "El Senado de EE. UU. aprueba la ley agrícola quinquenal por 88-9, la primera desde 2018, y la envía a Trump"
+   },
+   "summary": {
+    "en": "The US Senate on Dec. 18 passed the five-year farm bill 88-9, a week after House passage by 376-43, sending the first full farm bill since 2018 to President Donald Trump for signature. It delays until Oct. 1, 2029 the requirement for states to share SNAP benefit costs, permits permanent year-round sales of E15 ethanol-blended gasoline, and reauthorises most USDA programmes through fiscal 2031. All nine no votes were Republicans.",
+    "ja": "米上院は12月18日、5年間の農業法案を88対9で可決した。下院が376対43で可決した1週間後で、2018年以来初の本格農業法案がトランプ大統領の署名へ送られる。州がSNAP給付費を分担する要件は2029年10月1日まで延期され、E15エタノール混合ガソリンの通年販売が恒久化し、農務省の大半の事業は2031会計年度まで再認可される。反対9票は全て共和党だった。",
+    "es": "El Senado aprobó el 18 de diciembre la ley agrícola quinquenal por 88-9, una semana después de la Cámara (376-43), enviando a Trump la primera ley agrícola completa desde 2018. Retrasa hasta 2029 el reparto estatal de costos del SNAP y permite la venta permanente todo el año de gasolina E15."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "AP (Dec. 18)",
+    "USA Today (Dec. 18)",
+    "Senate Agriculture Committee (Dec. 18)"
+   ]
+  },
   {
    "id": "hormuz-200-ship-attacks-afp-tally-dec18",
    "region": "Middle East",
@@ -10630,20 +10786,21 @@
    "region": "South America",
    "place": "Brasília, Brazil",
    "field": "Justice / Politics",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "Brazil's Moraes begins recalculating Jan. 8 coup sentences; Bolsonaro and 454 others could see cuts",
-    "ja": "ブラジル最高裁モラエス判事、1月8日事件の量刑再計算を開始　ボルソナロら455人が対象",
-    "pt": "Moraes inicia recálculo das penas do 8 de janeiro; Bolsonaro e outros 454 podem ter redução"
+    "en": "Brazil's Moraes recalculates 30 more Jan. 8 coup sentences, total reaches 67 under Dosimetry Law",
+    "ja": "ブラジル最高裁モラエス判事、1月8日事件の量刑をさらに30件再計算　累計67件に",
+    "pt": "Moraes recalcula mais 30 penas do 8 de janeiro; total chega a 67 pela Lei da Dosimetria"
    },
    "summary": {
-    "en": "Supreme Court justice Alexandre de Moraes on Dec. 17 began recalculating sentences of those convicted over the Jan. 8, 2023 coup attempt after the court upheld the Dosimetria law 8-2 on Dec. 15, prioritising imprisoned defendants and shorter sentences. The law bars summing coup and violent-abolition penalties from the same context and could cut terms for Jair Bolsonaro (defence asks 27 years 3 months to 22 years 1 month 10 days), Anderson Torres (24 years to 13 years 1 month 10 days) and Braga Netto (to 14 years 1 month 10 days), among 454 others. On Dec. 17 Moraes reduced the sentences of 37 Jan. 8 convicts, prioritising those imprisoned, applying the minimum one-third crowd-context reduction; the largest group fell from 14 years to 9 years 6 months and the longest reviewed from 17 years to 12 years 6 months.",
-    "ja": "連邦最高裁のアレシャンドレ・デ・モラエス判事は17日、量刑調整法（Dosimetria）を15日に8対2で合憲としたことを受け、2023年1月8日クーデター未遂事件の有罪者の量刑再計算を開始した。収監中の被告と短い刑期を優先する。同法は同一文脈でのクーデター罪と民主的法治国家暴力廃止罪の合算を禁じ、ボルソナロ（弁護側は27年3か月から22年1か月10日への減刑を請求）、アンデルソン・トーレス（24年から13年1か月10日）、ブラガ・ネット（14年1か月10日へ）ら計455人の減刑につながり得る。 12月17日、モラエス判事は収監者を優先して1月8日事件の有罪者37人の刑を減軽し、最大の集団は14年から9年6か月へ、最長は17年から12年6か月へ短縮された。"
+    "en": "Supreme Court justice Alexandre de Moraes on Dec. 17 began recalculating sentences of those convicted over the Jan. 8, 2023 coup attempt after the court upheld the Dosimetria law 8-2 on Dec. 15, prioritising imprisoned defendants and shorter sentences. The law bars summing coup and violent-abolition penalties from the same context and could cut terms for Jair Bolsonaro (defence asks 27 years 3 months to 22 years 1 month 10 days), Anderson Torres (24 years to 13 years 1 month 10 days) and Braga Netto (to 14 years 1 month 10 days), among 454 others. On Dec. 17 Moraes reduced the sentences of 37 Jan. 8 convicts, prioritising those imprisoned, applying the minimum one-third crowd-context reduction; the largest group fell from 14 years to 9 years 6 months and the longest reviewed from 17 years to 12 years 6 months. On Dec. 18 Moraes issued recalculations for 30 more convicts after 37 the previous day, bringing the total to 67; the ruling could directly benefit 454 Jan. 8 convicts plus 28 in the coup-plot case including Bolsonaro, whose own sentence has not yet been redefined (UOL and syndicated reports).",
+    "ja": "連邦最高裁のアレシャンドレ・デ・モラエス判事は17日、量刑調整法（Dosimetria）を15日に8対2で合憲としたことを受け、2023年1月8日クーデター未遂事件の有罪者の量刑再計算を開始した。収監中の被告と短い刑期を優先する。同法は同一文脈でのクーデター罪と民主的法治国家暴力廃止罪の合算を禁じ、ボルソナロ（弁護側は27年3か月から22年1か月10日への減刑を請求）、アンデルソン・トーレス（24年から13年1か月10日）、ブラガ・ネット（14年1か月10日へ）ら計455人の減刑につながり得る。 12月17日、モラエス判事は収監者を優先して1月8日事件の有罪者37人の刑を減軽し、最大の集団は14年から9年6か月へ、最長は17年から12年6か月へ短縮された。 18日には前日の37件に続きさらに30件の再計算が命じられ、累計67件となった。対象は1月8日事件の有罪者454人とクーデター計画事件の28人（ボルソナロ氏を含む）に及び得るが、同氏自身の量刑はまだ再定義されていない。"
    },
    "sources": [
     "UOL / Estadão Conteúdo",
-    "g1"
+    "g1",
+    "UOL (Dec. 18)"
    ]
   },
   {
@@ -17444,21 +17601,24 @@
    "region": "Americas",
    "place": "Brasilia, Brazil",
    "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Congress opens joint session on 2027 budget with R$68.9 billion in earmarks and 36 presidential vetoes; vote pending",
-    "ja": "ブラジル議会、2027年予算と大統領拒否権36件の合同会議を開会　議員修正予算は689億レアル、採決はこれから",
-    "pt": "Congresso abre sessão conjunta do Orçamento de 2027 com R$ 68,9 bilhões em emendas e 36 vetos; votação pendente"
+    "en": "Brazil Congress approves 2027 budget of about R$7.5 trillion with record parliamentary amendments; text goes to Lula",
+    "ja": "ブラジル議会、約7.5兆レアルの2027年予算を承認　議員修正予算は過去最大、ルラ大統領の裁可へ",
+    "pt": "Congresso aprova Orçamento de 2027 de cerca de R$ 7,5 trilhões com emendas recordes; texto vai a Lula"
    },
    "summary": {
-    "en": "Rapporteur Eduardo Braga presented the final 2027 budget report on Dec. 17 with R$68.9 billion in parliamentary earmarks and a projected R$108.5 billion surplus, above the R$73.2 billion target (0.5% of GDP). The joint session opened at noon BRT to vote the budget guidelines, the R$7.449 trillion budget law and 36 presidential vetoes (30 partial, six total); overturning a veto needs 257 deputies and 41 senators. No result had been reported by early afternoon Brasilia time.",
-    "ja": "報告者のブラガ上院議員は12月17日、議員修正予算689億レアルを盛り込み、黒字見通しを目標732億レアル（GDP比0.5％）を上回る1085億レアルとする2027年予算の最終報告を提示した。合同会議は正午（ブラジリア時間）に開会し、予算編成方針、総額7.449兆レアルの予算法、大統領拒否権36件（部分30・全面6）を審議する。拒否権を覆すには下院257票・上院41票が必要。午後早い時点では採決結果の報道はなかった。"
+    "en": "Rapporteur Eduardo Braga presented the final 2027 budget report on Dec. 17 with R$68.9 billion in parliamentary earmarks and a projected R$108.5 billion surplus, above the R$73.2 billion target (0.5% of GDP). The joint session opened at noon BRT to vote the budget guidelines, the R$7.449 trillion budget law and 36 presidential vetoes (30 partial, six total); overturning a veto needs 257 deputies and 41 senators. No result had been reported by early afternoon Brasilia time. Congress in joint session on the night of Dec. 17 approved the 2027 budget guidelines and annual budget, with about R$7.5 trillion in spending, a primary-surplus target of R$73.2 billion (0.5% of GDP) and a record R$68.7 billion for parliamentary amendments, up from R$61 billion in 2026, according to UOL and Painel do Sul; teleSUR reported a different amendments figure of R$57.4 billion. The text now goes to President Lula for sanction.",
+    "ja": "報告者のブラガ上院議員は12月17日、議員修正予算689億レアルを盛り込み、黒字見通しを目標732億レアル（GDP比0.5％）を上回る1085億レアルとする2027年予算の最終報告を提示した。合同会議は正午（ブラジリア時間）に開会し、予算編成方針、総額7.449兆レアルの予算法、大統領拒否権36件（部分30・全面6）を審議する。拒否権を覆すには下院257票・上院41票が必要。午後早い時点では採決結果の報道はなかった。 議会は17日夜の合同会議で2027年の予算編成方針と予算法を承認した。歳出は約7.5兆レアル、基礎的財政黒字目標は732億レアル（GDP比0.5％）、議員修正予算は2026年の610億レアルから過去最大の687億レアルへ増えた（UOL、Painel do Sul。teleSURは574億レアルと異なる数字）。法案はルラ大統領の裁可へ送られる。"
    },
    "sources": [
     "Times Brasil/CNBC",
     "Agência Senado",
-    "UOL Economia"
+    "UOL Economia",
+    "UOL Economia (Dec. 18)",
+    "Painel do Sul (Dec. 18)",
+    "teleSUR (Dec. 18)"
    ]
   },
   {
