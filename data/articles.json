@@ -1,6 +1,42 @@
 {
  "briefs": [
   {
+   "id": "india-sambhal-survey-sc-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Law / Religion",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India Supreme Court declines to interfere with Sambhal mosque survey order, leaves suit maintainability to trial court",
+    "ja": "インド最高裁、サンバル・モスク調査命令への介入拒否　訴訟の可否は下級裁へ",
+    "hi": "सुप्रीम कोर्ट ने संभल मस्जिद सर्वे आदेश में हस्तक्षेप से इनकार किया, वाद की ग्राह्यता ट्रायल कोर्ट पर छोड़ी"
+   },
+   "sources": [
+    "Live Law",
+    "PTI via Economic Times",
+    "The Hindu"
+   ]
+  },
+  {
+   "id": "india-choksi-fugitive-offender-dec18",
+   "region": "Asia",
+   "place": "Mumbai, India",
+   "field": "Law / Finance",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Mumbai court declares Mehul Choksi fugitive economic offender in Rs 13,000-crore PNB fraud case; Belgium extradition pending",
+    "ja": "ムンバイ裁判所、PNB銀行1300億ルピー詐欺事件でメフル・チョクシ氏を経済逃亡犯に認定　ベルギーからの引き渡し未決",
+    "hi": "मुंबई कोर्ट ने 13,000 करोड़ रुपये के PNB घोटाले में मेहुल चोकसी को भगोड़ा आर्थिक अपराधी घोषित किया"
+   },
+   "sources": [
+    "The Hindu",
+    "Business Today",
+    "Times of India"
+   ]
+  },
+  {
    "id": "korea-seoul-land-permit-zones-dec18",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -6739,7 +6775,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 16:41 JST",
+ "edition": "2026-12-18 17:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6799,6 +6835,98 @@
     "Asahi Shimbun",
     "NTV News",
     "FNN Prime Online"
+   ]
+  },
+  {
+   "id": "japan-ozawa-liberal-party-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ozawa-group lawmaker Hata announces new 'Liberal Party' in Japan, expects at least five Diet members",
+    "ja": "小沢グループ羽田次郎氏、新党「自由党」結成を表明　国会議員5人以上の要件満たす見込み",
+    "es": "El diputado Hata, del grupo de Ozawa, anuncia un nuevo 'Partido Liberal' en Japón con al menos cinco parlamentarios"
+   },
+   "summary": {
+    "en": "Upper-house lawmaker Jiro Hata, who has submitted his resignation from the Constitutional Democratic Party and belongs to the group led by former lawmaker Ichiro Ozawa, told a Dec. 18 news conference in the Diet that he will form a new party, the Liberal Party, as a first step toward a new axis for Japanese politics. He said participation is expected to meet the party requirement of at least five Diet members, without naming them; the Ozawa group has six sitting members in total. The move aims at a casting-vote role in the upper house, where the ruling coalition lacks a majority, with formation targeted within the year.",
+    "ja": "立憲民主党に離党届を提出し、小沢一郎元衆院議員率いるグループに所属する羽田次郎参院議員は12月18日、国会内で記者会見し、新党「自由党」を結成すると表明した。「日本の政治に新たな結集軸を築く第一歩」と述べ、参加人数は政党要件の国会議員5人以上を満たす見込みだと語ったが、参加議員は明言しなかった。小沢グループの現職は計6人。与党が過半数に満たない参院でキャスチングボートを握る狙いで、年内の結成を目指すとみられる。",
+    "es": "El senador Jiro Hata, que presentó su renuncia al Partido Democrático Constitucional y pertenece al grupo liderado por Ichiro Ozawa, anunció el 18 de diciembre en el Parlamento que formará un nuevo partido, el Partido Liberal. Dijo que se espera cumplir el requisito de al menos cinco parlamentarios, sin nombrarlos; el grupo de Ozawa suma seis miembros en activo."
+   },
+   "sources": [
+    "Kyodo via Kobe Shimbun",
+    "TBS NEWS DIG",
+    "Yamagata Shimbun"
+   ]
+  },
+  {
+   "id": "eu-made-in-europe-deadlock-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Economy / Industry",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "EU ambassadors fail again on 'Made in Europe' and car rules; Irish compromise would include Japan and South Korea parts to 2030",
+    "ja": "EU大使級協議、「Made in Europe」と自動車規制で再び合意できず　日韓部品を2030年まで含める妥協案",
+    "fr": "Les ambassadeurs de l'UE échouent à nouveau sur le « Made in Europe » et l'automobile ; compromis incluant les pièces japonaises et sud-coréennes jusqu'en 2030"
+   },
+   "summary": {
+    "en": "EU ambassadors failed again on the night of Dec. 17-18 to break deadlock over the bloc's Made in Europe industrial law and looser car emission rules, and were to try again on Dec. 18, diplomats said. The Irish presidency's latest compromise would bring Japan and South Korea under the Made in Europe criteria for automotive components until 2030, with a review of geographic scope after three years — a concession to Berlin likely to upset Paris. The European Parliament voted 318-185 with 20 abstentions on Dec. 17 to authorise negotiations on the Industrial Accelerator Act; member states have not yet agreed their own position.",
+    "ja": "EU大使級協議は12月17日夜から18日にかけ、域内産業優遇策「Made in Europe」と自動車排出規制緩和をめぐり再び合意できず、18日に再協議する見通しとなった。議長国アイルランドの最新妥協案は、自動車部品について日本と韓国を2030年まで対象に含め、3年後に地理的範囲を見直す内容で、ベルリンへの譲歩とされる。欧州議会は17日、産業加速法の交渉開始を318対185（棄権20）で承認したが、加盟国側の共通立場は未定。",
+    "fr": "Les ambassadeurs de l'UE ont à nouveau échoué dans la nuit du 17 au 18 décembre à débloquer la loi industrielle « Made in Europe » et l'assouplissement des règles d'émissions automobiles, et devaient réessayer le 18 décembre. Le compromis irlandais inclurait le Japon et la Corée du Sud pour les composants automobiles jusqu'en 2030, avec révision après trois ans."
+   },
+   "sources": [
+    "Rapporteur",
+    "Hurriyet Daily News",
+    "CDS News"
+   ]
+  },
+  {
+   "id": "france-amazon-fresh-ile-de-france-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Economy / Retail",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Amazon launches own four-hour fresh-food delivery in Ile-de-France, ending Monoprix and Chronodrive partnerships",
+    "ja": "Amazon、イル・ド・フランスで生鮮食品の4時間配送を自社開始　モノプリ／クロノドライブ提携終了",
+    "fr": "Amazon lance sa propre livraison de produits frais en quatre heures en Île-de-France, fin des partenariats Monoprix et Chronodrive"
+   },
+   "summary": {
+    "en": "Amazon announced on Dec. 18 its own fresh-food delivery in Ile-de-France, excluding Seine-et-Marne for now, promising delivery in a four-hour window for fruit, vegetables, meat, fish, dairy, eggs and frozen goods, with expansion to other large French cities planned in 2027. The service replaces partnerships with Monoprix, dating to 2018, and Chronodrive, whose Amazon storefronts closed on Dec. 1. Minimum order, delivery fees and any Prime condition were not published at launch.",
+    "ja": "Amazonは12月18日、イル・ド・フランス（セーヌ＝エ＝マルヌ県を除く）で生鮮食品の自社配送を開始すると発表した。果物・野菜・肉・魚・乳製品・卵・冷凍食品を注文後4時間枠で届け、2027年に他の大都市へ拡大する計画。2018年からのモノプリ提携とクロノドライブ提携は終了し、両社のAmazon店舗は12月1日に閉鎖された。最低注文額や配送料、Prime条件は発表時点で公表されていない。",
+    "fr": "Amazon a annoncé le 18 décembre sa propre livraison de produits frais en Île-de-France, hors Seine-et-Marne pour l'instant, avec un créneau de quatre heures pour fruits, légumes, viande, poisson, produits laitiers, œufs et surgelés, et une extension à d'autres grandes villes prévue en 2027. Le service remplace les partenariats Monoprix, depuis 2018, et Chronodrive, fermés le 1er décembre."
+   },
+   "sources": [
+    "AFP via TradingView",
+    "franceinfo via Stephane Larue",
+    "Le Monde"
+   ]
+  },
+  {
+   "id": "kosovo-haradinaj-slap-detained-dec17",
+   "region": "Europe",
+   "place": "Pristina, Kosovo",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kosovo ex-PM Haradinaj detained then released after slapping ruling-party lawmaker in parliament; supporters clash with police",
+    "ja": "コソボ元首相ハラディナイ氏、議会で与党議員を平手打ちし拘束後に釈放　支持者と警察が衝突",
+    "es": "El ex primer ministro de Kosovo Haradinaj, detenido y luego liberado tras abofetear a un diputado oficialista; choques con la policía"
+   },
+   "summary": {
+    "en": "Former Kosovo prime minister Ramush Haradinaj slapped ruling Vetevendosje lawmaker Salih Zyba during the Dec. 17 parliamentary debate on the 2027 budget, shortly after another Alliance for the Future of Kosovo lawmaker threw water at Prime Minister Albin Kurti. A prosecutor ordered 48-hour detention on suspicion of assault; several hundred supporters protested outside the Pristina police station, police used tear gas, and a court released Haradinaj late on Dec. 17 with a stay-away order until Jan. 16, 2027. Injury counts from the clashes disagree by source.",
+    "ja": "コソボのラムシュ・ハラディナイ元首相は12月17日、2027年予算を審議する議会で与党ベテベンドスジェのサリフ・ジバ議員を平手打ちした。直前には同党議員がアルビン・クルティ首相に水をかけていた。検察は暴行容疑で48時間の拘束を命じ、プリシュティナの警察署前で数百人の支持者が抗議、警察は催涙ガスを使用した。裁判所は17日深夜に釈放し、2027年1月16日までの接近禁止を命じた。衝突の負傷者数は情報源により異なる。",
+    "es": "El ex primer ministro de Kosovo Ramush Haradinaj abofeteó el 17 de diciembre al diputado oficialista Salih Zyba durante el debate presupuestario de 2027, poco después de que otra diputada de su partido arrojara agua al primer ministro Albin Kurti. Fue detenido 48 horas por presunta agresión y liberado esa misma noche por un tribunal, tras choques de sus partidarios con la policía."
+   },
+   "sources": [
+    "AFP via Rapporteur",
+    "Reuters via GMA Network",
+    "Albeu / KosovaPress"
    ]
   },
   {
