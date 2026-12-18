@@ -1,6 +1,136 @@
 {
  "briefs": [
   {
+   "id": "france-censure-final-budget-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "France faces final budget censure votes from 16:00 Paris; rejection would definitively adopt 2027 budgets",
+    "ja": "フランス、18日16時から予算不信任投票の最終局面　否決なら2027年予算が確定",
+    "fr": "Budget : votes de censure finaux à partir de 16h, un rejet adopterait définitivement les budgets 2027"
+   },
+   "sources": [
+    "AFP via Orange",
+    "Assemblee nationale via Polradar"
+   ]
+  },
+  {
+   "id": "spain-transition-talks-pp-vox-dec17",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain caretaker government, PP and Vox agree technical transition talks ahead of Dec. 23 Cortes constitution",
+    "ja": "スペイン暫定政府とPP・Vox、政権移行の技術協議で合意　23日の国会構成を前に",
+    "es": "Gobierno en funciones, PP y Vox acuerdan reuniones tecnicas de traspaso antes de la constitucion de las Cortes el 23 de diciembre"
+   },
+   "sources": [
+    "El Pais",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "sudan-gedaref-225-displaced-dec17",
+   "region": "Africa",
+   "place": "Gedaref, Sudan",
+   "field": "Humanitarian",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "IOM: 225 people fled Sudan's Gedaref in one day amid RSF-linked insecurity near Ethiopia border",
+    "ja": "IOM、スーダン・ゲダレフから1日で225人が避難　エチオピア国境付近の不安定化で",
+    "ar": "الهجرة الدولية: 225 شخصا فروا من القضارف بالسودان في يوم واحد"
+   },
+   "sources": [
+    "IOM via Anadolu Agency (single wire chain)"
+   ]
+  },
+  {
+   "id": "nz-meth-781kg-seizure-dec18",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "New Zealand seizes record 781 kg methamphetamine shipment from Thailand, police say",
+    "ja": "ニュージーランド、タイ発の覚醒剤781kgを押収　過去最大と警察"
+   },
+   "sources": [
+    "Xinhua via NAMPA (single source)"
+   ]
+  },
+  {
+   "id": "nz-tauranga-council-guilty-landslide-dec18",
+   "region": "Oceania",
+   "place": "Tauranga, New Zealand",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tauranga City Council pleads guilty over Mount Maunganui landslide that killed six",
+    "ja": "タウランガ市議会、6人死亡のマウント・マウンガヌイ地滑りで有罪認める"
+   },
+   "sources": [
+    "NewsWire NZ",
+    "RNZ roundup via Downunder Voices"
+   ]
+  },
+  {
+   "id": "us-mangione-sentencing-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Mangione federal sentencing set for 11:00 EST Dec. 18 in Manhattan; prosecutors seek life, defence 25 years",
+    "ja": "マンジョーネ被告の連邦量刑言い渡し、18日11時（米東部）　検察は終身刑、弁護側は25年求める"
+   },
+   "sources": [
+    "Al Jazeera",
+    "AFP via Sinar Daily"
+   ]
+  },
+  {
+   "id": "cuba-havana-embassy-demonstration-alert-dec18",
+   "region": "North America",
+   "place": "Havana, Cuba",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US Embassy Havana warns of Dec. 18 morning demonstration outside embassy, postpones citizen services to 11:00",
+    "ja": "在ハバナ米大使館、18日朝の大使館前デモを警告　市民向け業務を11時まで延期",
+    "es": "La Embajada de EE.UU. en La Habana advierte de una manifestacion el 18 de diciembre frente a la sede y pospone servicios hasta las 11:00"
+   },
+   "sources": [
+    "US Embassy Havana",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "taiwan-pla-3-aircraft-6-vessels-dec18",
+   "region": "Asia-Pacific",
+   "place": "Taiwan Strait",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan tracks 3 PLA aircraft, 6 PLAN vessels and 1 official ship in 24 hours to Dec. 18 06:00",
+    "ja": "台湾、18日6時までの24時間に中国軍機3機・艦艇6隻・公船1隻を確認",
+    "zh": "國防部：至12月18日06時止24小時內偵獲共機3架次、共艦6艘及公務船1艘"
+   },
+   "sources": [
+    "Taiwan MND via Taiwan News"
+   ]
+  },
+  {
    "id": "us-sport-49ers-76ers-dec17",
    "region": "North America",
    "place": "Inglewood / Philadelphia, United States",
@@ -334,13 +464,16 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Thai committee to decide Thaksin amnesty petitions in 4 cases on Dec. 18; screening panel reportedly rejected all",
-    "ja": "タイ政府委員会、タクシン氏の恩赦請願4件を18日に判断へ　審査小委は全件却下と報道",
+    "en": "Thai committee meets Dec. 18 on Thaksin amnesty in 4 cases; official denies screening panel rejected all",
+    "ja": "タイ委員会、タクシン氏恩赦4件を18日に協議　審査小委の全件却下報道を当局が否定",
     "th": "คณะกรรมการพิจารณาคำร้องอภัยโทษทักษิณ 4 คดี วันที่ 18 ธ.ค."
    },
    "sources": [
     "Thai Enquirer",
-    "AEC10News"
+    "AEC10News",
+    "Thai Post",
+    "Nation TV",
+    "Thai PBS"
    ]
   },
   {
@@ -6436,7 +6569,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 14:41 JST",
+ "edition": "2026-12-18 15:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6464,6 +6597,126 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "berlin-e4-r4-foreign-ministers-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Berlin hosts E4+R4 eight foreign ministers on Black Sea shipping, Gaza and Ukraine",
+    "ja": "ベルリンでE4+R4の8外相会合　黒海航行・ガザ・ウクライナ協議",
+    "de": "Berlin: E4+R4-Außenminister beraten über Schwarzmeer-Schifffahrt, Gaza und Ukraine",
+    "tr": "Berlin'de E4+R4 sekiz dışişleri bakanı Karadeniz, Gazze ve Ukrayna'yı görüşüyor"
+   },
+   "summary": {
+    "en": "Germany, France, Britain and Italy (the E4) met Türkiye, Egypt, Pakistan and Saudi Arabia (the R4) in Berlin on Dec. 18, hosted by Foreign Minister Johann Wadephul, with Türkiye's Hakan Fidan also hosting the R4 session. German and Turkish statements put Black Sea ceasefire and shipping, navigation through Hormuz and Bab el-Mandeb, Gaza, the West Bank and Syria, and US-Iran diplomacy on the agenda. No outcome had been announced at the time of writing, and reports said tangible results were uncertain.",
+    "ja": "ドイツ・フランス・英国・イタリア（E4）は12月18日、ベルリンでトルコ・エジプト・パキスタン・サウジアラビア（R4）と外相会合を開いた。主催はヴァーデフール独外相で、トルコのフィダン外相もR4会合を主催した。独・トルコ両政府の発表では、黒海の停戦と航行、ホルムズ海峡とバブ・エル・マンデブ海峡の航行、ガザ・ヨルダン川西岸・シリア、米・イラン外交が議題とされた。執筆時点で成果の発表はなく、具体的な結果は不透明と報じられている。",
+    "de": "Deutschland, Frankreich, Großbritannien und Italien (E4) trafen am 18. Dezember in Berlin mit der Türkei, Ägypten, Pakistan und Saudi-Arabien (R4) zusammen, ausgerichtet von Außenminister Johann Wadephul. Auf der Agenda standen laut deutschen und türkischen Angaben ein Waffenstillstand und die Schifffahrt im Schwarzen Meer, die Navigation durch Hormus und Bab al-Mandab, Gaza, das Westjordanland und Syrien sowie die US-Iran-Diplomatie. Ein Ergebnis war bei Redaktionsschluss nicht bekannt.",
+    "tr": "Almanya, Fransa, İngiltere ve İtalya (E4), 18 Aralık'ta Berlin'de Türkiye, Mısır, Pakistan ve Suudi Arabistan (R4) ile bir araya geldi; ev sahipliğini Dışişleri Bakanı Johann Wadephul yaptı. Alman ve Türk açıklamalarına göre gündemde Karadeniz'de ateşkes ve deniz taşımacılığı, Hürmüz ve Babülmendep'te seyrüsefer, Gazze, Batı Şeria ve Suriye ile ABD-İran diplomasisi yer aldı. Yazım sırasında sonuç açıklanmamıştı."
+   },
+   "sources": [
+    "Auswaertiges Amt",
+    "Anadolu Agency",
+    "TRT Deutsch",
+    "Huerriyet Daily News"
+   ]
+  },
+  {
+   "id": "un-resolution-2334-unimplemented-dec17",
+   "region": "Middle East",
+   "place": "West Bank / East Jerusalem",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN says settlement resolution 2334 largely unimplemented after 10 years, expansion accelerating",
+    "ja": "国連、入植地決議2334は10年でほぼ未履行　拡大加速と報告",
+    "ar": "الأمم المتحدة: قرار الاستيطان 2334 لم يُنفذ إلى حد كبير بعد 10 سنوات"
+   },
+   "summary": {
+    "en": "UN Assistant Secretary-General Khaled Khiari told the Security Council on Dec. 17 that Resolution 2334, adopted on Dec. 23, 2016, remains largely unimplemented, with settlement expansion accelerating. He cited plans advanced for about 3,030 settlement units in West Bank Area C, 37 Palestinian structures demolished between Dec. 1 and 10, and three Palestinians killed by Israeli forces in separate incidents on Dec. 5, 9 and 11.",
+    "ja": "国連のハレド・キアリ事務次長補は12月17日、安全保障理事会で、2016年12月23日に採択された決議2334がほぼ履行されず、入植地拡大が加速していると報告した。ヨルダン川西岸C地区で約3,030戸の入植住宅計画が進められ、12月1〜10日にパレスチナ人の建造物37件が取り壊され、12月5・9・11日にはイスラエル軍によりパレスチナ人3人が別々の事件で殺害されたと述べた。",
+    "ar": "قال مساعد الأمين العام للأمم المتحدة خالد خياري لمجلس الأمن في 17 ديسمبر إن القرار 2334، المعتمد في 23 ديسمبر 2016، ما زال غير منفذ إلى حد كبير، مع تسارع التوسع الاستيطاني. وأشار إلى خطط لبناء نحو 3030 وحدة استيطانية في المنطقة ج بالضفة الغربية، وهدم 37 منشأة فلسطينية بين 1 و10 ديسمبر، ومقتل ثلاثة فلسطينيين برصاص القوات الإسرائيلية في 5 و9 و11 ديسمبر."
+   },
+   "sources": [
+    "UN News",
+    "Anadolu Agency",
+    "Al-Quds"
+   ]
+  },
+  {
+   "id": "taiwan-cash-10000-vote-dec18",
+   "region": "Asia-Pacific",
+   "place": "Taipei, Taiwan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Taiwan legislature fast-tracks NT$10,000 universal cash payment, vote due Dec. 18 afternoon",
+    "ja": "台湾立法院、全住民1万台湾ドル給付を前倒し審議　18日午後に採決へ",
+    "zh": "立法院加速處理普發現金1萬元，12月18日下午表決"
+   },
+   "summary": {
+    "en": "Taiwan's legislature reached cross-party consensus on the morning of Dec. 18 to put early release of NT$235.7 billion for a NT$10,000-per-person payment to a vote that afternoon, skipping normal procedure. The presidential office hopes the budget passes by Jan. 5 and is promulgated by Jan. 20 so payments can arrive before Lunar New Year; local reports put registration from Jan. 25 and first deposits on Jan. 26 if the schedule holds.",
+    "ja": "台湾の立法院は12月18日朝、1人あたり1万台湾ドルの給付に向けた2,357億台湾ドルの早期支出を、通常手続きを省略して同日午後に採決にかけることで超党派合意した。総統府は予算が1月5日までに可決され1月20日までに公布され、旧正月前に給付できることを望んでいる。現地報道では、予定通りなら登録は1月25日から、最初の振込は1月26日とされる。",
+    "zh": "立法院12月18日上午達成跨黨派共識，將普發現金每人1萬元所需的2,357億元提前動支案跳過正常程序，於當天下午表決。總統府希望預算在1月5日前通過、1月20日前公布，讓民眾在農曆新年前領到；本地報導稱若時程順利，1月25日起登記、1月26日首批入帳。"
+   },
+   "sources": [
+    "CNA",
+    "TVBS",
+    "UDN/Economic Daily",
+    "Liberty Times"
+   ]
+  },
+  {
+   "id": "indonesia-us-7-mous-34bn-dec18",
+   "region": "Asia-Pacific",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Indonesia and US firms sign seven business MoUs worth $3.4 billion around Miami forum",
+    "ja": "インドネシアと米企業、34億ドル規模の事業覚書7件に署名",
+    "id": "Indonesia dan perusahaan AS teken tujuh MoU bisnis senilai US$3,4 miliar"
+   },
+   "summary": {
+    "en": "President Prabowo Subianto witnessed the signing of seven Indonesia-US business memorandums worth $3.4 billion in total (about 62.95 trillion rupiah) at the Indonesia-US CEO Forum in Miami on Dec. 13, Indonesian reports said on Dec. 18. The deals include an $800 million Pertamina-Baker Hughes agreement and a $200 million Energi Mega Persada-HighPeak deal, spanning energy, human resources, cybersecurity, AI and defence; an amendment to the reciprocal-trade agreement was also signed.",
+    "ja": "プラボウォ大統領は12月13日、マイアミのインドネシア・米国CEOフォーラムで、総額34億ドル（約62兆9,500億ルピア）の事業覚書7件の署名に立ち会ったと、インドネシアの報道が12月18日に伝えた。プルタミナとベーカー・ヒューズの8億ドル、エネルギ・メガ・ペルサダとハイピークの2億ドルなどを含み、エネルギー・人材・サイバーセキュリティ・AI・防衛にわたる。相互貿易協定の修正も署名された。",
+    "id": "Presiden Prabowo Subianto menyaksikan penandatanganan tujuh nota kesepahaman bisnis Indonesia-AS senilai total US$3,4 miliar (sekitar Rp62,95 triliun) pada Forum CEO Indonesia-AS di Miami, 13 Desember, menurut laporan Indonesia pada 18 Desember. Kesepakatan itu mencakup perjanjian Pertamina-Baker Hughes US$800 juta dan Energi Mega Persada-HighPeak US$200 juta, meliputi energi, SDM, keamanan siber, AI, dan pertahanan."
+   },
+   "sources": [
+    "IDN Financials",
+    "bakom.go.id via IDN Financials",
+    "Cybernews Indonesia"
+   ]
+  },
+  {
+   "id": "argentina-dec22-agenda-extraordinaries-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina government weighs January-February extraordinary sessions as Dec. 22 agenda fills",
+    "ja": "アルゼンチン政府、1〜2月の臨時国会を検討　22日の議題が固まる",
+    "es": "El Gobierno evalúa extraordinarias en enero y febrero mientras se llena la agenda del 22 de diciembre"
+   },
+   "summary": {
+    "en": "After a Wednesday-Thursday session that enacted electoral reform suspending the 2027 PASO primaries and a biofuels law, and gave the 'Ley Malvinas' sovereignty bill half-sanction by 138-110 in Deputies, Argentina's government is targeting another Deputies session on Tuesday Dec. 22 for the 2027 budget, cabotage and merchant-marine reform, and capital-markets reform. Carbon-market and Relevant-Investments bills, the latter offering tax benefits for productive investments over $12 million in the first two years, already hold committee reports and could join Dec. 22; the December extraordinary period covers 12 bills plus appointments, and January-February 2027 extraordinaries are being evaluated for leftovers.",
+    "ja": "2027年のPASO予備選停止を含む選挙改革とバイオ燃料法を成立させ、「マルビナス法」主権法案を下院138対110で半可決した水〜木曜の会期を経て、アルゼンチン政府は12月22日火曜の下院会期で2027年予算、沿岸海運・商船改革、資本市場改革を目指している。炭素市場法案と、最初の2年間で1,200万ドル超の生産投資に税制優遇を与える重要投資法案はすでに委員会報告を得ており、22日に加わる可能性がある。12月の臨時会期は法案12件と人事を対象とし、残件処理のため2027年1〜2月の臨時国会も検討されている。",
+    "es": "Tras la sesión de miércoles y jueves que sancionó la reforma electoral que suspende las PASO de 2027 y la ley de biocombustibles, y dio media sanción a la Ley Malvinas por 138 a 110 en Diputados, el Gobierno apunta a otra sesión de Diputados el martes 22 de diciembre para el Presupuesto 2027, la reforma de cabotaje y marina mercante y la de mercado de capitales. Los proyectos de mercado de carbono e Inversiones Relevantes, este último con beneficios fiscales para inversiones productivas de más de US$12 millones en los primeros dos años, ya tienen dictamen y podrían sumarse; se evalúan extraordinarias en enero y febrero de 2027 para los temas pendientes."
+   },
+   "sources": [
+    "TN",
+    "Urgente24",
+    "El Estrategico",
+    "Corrientes Hoy/NA"
    ]
   },
   {
@@ -7190,13 +7443,15 @@
     "ko": "평택 창고 붕괴, 매몰 작업자 2명 모두 숨진 채 발견"
    },
    "summary": {
-    "en": "Both workers trapped by the Dec. 17 collapse of a roughly 20-metre, seven-tier rack at a hazardous-materials warehouse in Pyeongtaek were found dead on Dec. 18: a man in his 30s recovered at 10:13 KST and the forklift driver in his 40s found at 11:14 and recovered by 11:43, about 21 hours after the 14:12 collapse. The response level was lifted at 12:21; 243 personnel and 46 vehicles were deployed, 22 people had been evacuated and one worker lightly injured.",
-    "ja": "平沢の危険物倉庫で12月17日に高さ約20メートル・7段の棚が崩壊し閉じ込められた作業員2人は、18日にいずれも死亡状態で発見された。30代男性が10時13分に収容され、40代フォークリフト運転手が11時14分に発見、11時43分までに収容された。崩壊（17日14時12分）から約21時間後で、対応段階は12時21分に解除された。投入は243人・46台、避難22人、軽傷1人。"
+    "en": "Both workers trapped by the Dec. 17 collapse of a roughly 20-metre, seven-tier rack at a hazardous-materials warehouse in Pyeongtaek were found dead on Dec. 18: a man in his 30s recovered at 10:13 KST and the forklift driver in his 40s found at 11:14 and recovered by 11:43, about 21 hours after the 14:12 collapse. The response level was lifted at 12:21; 243 personnel and 46 vehicles were deployed, 22 people had been evacuated and one worker lightly injured. Police began a CCTV-based investigation on Dec. 18, with a forklift contact suspected of triggering the chain collapse; leaked hazardous material reached a nearby stream, and the city deployed 15 excavators and 45 tonnes of stone powder, planning water, air, soil and groundwater testing.",
+    "ja": "平沢の危険物倉庫で12月17日に高さ約20メートル・7段の棚が崩壊し閉じ込められた作業員2人は、18日にいずれも死亡状態で発見された。30代男性が10時13分に収容され、40代フォークリフト運転手が11時14分に発見、11時43分までに収容された。崩壊（17日14時12分）から約21時間後で、対応段階は12時21分に解除された。投入は243人・46台、避難22人、軽傷1人。 警察は12月18日に監視カメラに基づく捜査を始めた。フォークリフトの接触が連鎖崩壊の引き金になった疑いがある。漏れた有害物質は近くの川に達し、市は掘削機15台と石粉45トンを投入し、水・大気・土壌・地下水の検査を計画している。"
    },
    "sources": [
     "Yonhap",
     "News1",
-    "JoongAng Ilbo"
+    "JoongAng Ilbo",
+    "Newsis",
+    "Edaily"
    ]
   },
   {
@@ -7248,22 +7503,25 @@
    "place": "Mykolaiv, Ukraine",
    "field": "War",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Five injured as Ukraine says 11 drones downed over Dnipropetrovsk region overnight",
-    "ja": "ドニプロ周辺で5人負傷、無人機11機撃墜と州当局",
-    "uk": "Україна під нічною атакою «Шахедів» у напрямку Дніпра, Запоріжжя та Миколаєва; офіційного підсумку ще немає"
+    "en": "Ukraine says 153 of 192 Russian drones neutralised overnight, hits at 19 locations",
+    "ja": "ウクライナ、夜間のロシア無人機192機中153機を無力化　19カ所に着弾",
+    "uk": "Україна заявляє про нейтралізацію 153 зі 192 російських дронів за ніч"
    },
    "summary": {
-    "en": "Dnipropetrovsk regional authorities said more than 20 drones and FPV aircraft headed toward the region overnight on Dec. 17-18, with 11 shot down across five districts. Five people were injured region-wide, at least three of them in central Dnipro, and homes, a school, a church, administrative buildings and infrastructure were damaged. No nationwide official interception tally for the night had been published at the time of writing.",
-    "ja": "ドニプロペトロウシク州当局によると、12月17日夜から18日にかけて20機超の無人機・FPV機が州に向かい、5地区で11機が撃墜された。州全体で5人が負傷し、うち少なくとも3人はドニプロ市中心部で、住宅・学校・教会・行政建物・インフラが損傷した。この夜の全国規模の公式迎撃集計は執筆時点で公表されていない。"
+    "en": "Ukraine's Air Force said Russia launched 192 attack drones from 18:00 on Dec. 17, including 131 jet-powered Shahed aircraft plus Gerbera and Parodiya decoys, and that 153 were shot down or suppressed by 07:30 Kyiv time on Dec. 18, among them 99 jet Shahed. Hits were recorded at 19 locations and falling debris at nine, with up to 15 drones still airborne and the attack ongoing at the time of the statement. Dnipropetrovsk regional authorities separately reported five people injured region-wide, at least three in central Dnipro, with homes, a school, a church and infrastructure damaged.",
+    "ja": "ウクライナ空軍によると、ロシアは12月17日18時以降、ジェット推進型シャヘド131機を含む攻撃無人機192機とゲルベラ、パロディヤの囮機を発射し、12月18日キーウ時間7時30分までにジェット型シャヘド99機を含む153機を撃墜・抑制した。19カ所に着弾、9カ所に破片落下が記録され、発表時点でも最大15機が飛行中で攻撃は続いていた。ドニプロペトロウシク州当局は州全体で5人が負傷し、うち少なくとも3人はドニプロ市中心部で、住宅・学校・教会・インフラが損傷したと別途発表した。",
+    "uk": "Повітряні сили України повідомили, що Росія запустила 192 ударні дрони з 18:00 17 грудня, зокрема 131 реактивний Shahed, а також приманки Gerbera і Parodiya, і що до 07:30 за київським часом 18 грудня було збито або подавлено 153, серед них 99 реактивних Shahed. Влучання зафіксовано у 19 місцях, падіння уламків — у дев'яти; до 15 дронів ще перебували в повітрі."
    },
    "sources": [
     "NV",
     "Suspilne Mykolaiv",
     "TSN",
     "Ukrinform",
-    "Kyiv Post"
+    "Kyiv Post",
+    "Suspilne",
+    "Ukrainska Pravda"
    ]
   },
   {
@@ -7621,13 +7879,14 @@
     "ja": "豪州ボンダイ事件の王立委員会、情報機関の失敗を否定し70超の改革を提言　報告書1,025ページ"
    },
    "summary": {
-    "en": "Australia's royal commission into antisemitism and the Dec. 14, 2025 Bondi Hanukkah attack tabled its final report on Dec. 18: 1,025 pages in three volumes, more than 70 recommendations, after 348 witnesses, 20,203 submissions and 62 hearing days. It found no reasonable basis to conclude an intelligence failure, or more counter-terrorism resources, would have prevented the attack, but said NSW Police firearms licensing was deficient and the deceased shooter's licence should have been refused. Attack-specific findings were withheld to protect criminal proceedings against the surviving suspect, who faces 78 charges.",
-    "ja": "2025年12月14日のボンダイ・ハヌカ襲撃と反ユダヤ主義を調べた豪州の王立委員会は12月18日、最終報告書を提出した。3巻1,025ページ、勧告は70超、証人348人・意見20,203件・審理62日を経た。情報機関の失敗があった、あるいは対テロ資源が多ければ襲撃を防げたとする合理的な根拠はないとした一方、ニューサウスウェールズ州警察の銃免許審査は不十分で、死亡した犯人の免許は拒否すべきだったと指摘。襲撃自体に関する認定は、78件の罪に問われる生存容疑者の刑事手続きを守るため非公表とされた。"
+    "en": "Australia's royal commission into antisemitism and the Dec. 14, 2025 Bondi Hanukkah attack tabled its final report on Dec. 18: 1,025 pages in three volumes, more than 70 recommendations, after 348 witnesses, 20,203 submissions and 62 hearing days. It found no reasonable basis to conclude an intelligence failure, or more counter-terrorism resources, would have prevented the attack, but said NSW Police firearms licensing was deficient and the deceased shooter's licence should have been refused. Attack-specific findings were withheld to protect criminal proceedings against the surviving suspect, who faces 78 charges. Prime Minister Anthony Albanese said the government supports all 74 recommendations in principle and will begin implementing immediately, announcing A$310 million in counter-terrorism funding for the domestic intelligence agency ASIO.",
+    "ja": "2025年12月14日のボンダイ・ハヌカ襲撃と反ユダヤ主義を調べた豪州の王立委員会は12月18日、最終報告書を提出した。3巻1,025ページ、勧告は70超、証人348人・意見20,203件・審理62日を経た。情報機関の失敗があった、あるいは対テロ資源が多ければ襲撃を防げたとする合理的な根拠はないとした一方、ニューサウスウェールズ州警察の銃免許審査は不十分で、死亡した犯人の免許は拒否すべきだったと指摘。襲撃自体に関する認定は、78件の罪に問われる生存容疑者の刑事手続きを守るため非公表とされた。 アルバニージー首相は、74件の勧告すべてを原則支持し直ちに実施を始めると述べ、国内情報機関ASIOへの対テロ資金3億1,000万豪ドルを発表した。"
    },
    "sources": [
     "AP",
     "Australian Security Magazine",
-    "ABC News"
+    "ABC News",
+    "ANI via Tribune India"
    ]
   },
   {
