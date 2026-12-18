@@ -1,6 +1,158 @@
 {
  "briefs": [
   {
+   "id": "china-yaogan50-05-launch-dec19",
+   "region": "Asia",
+   "place": "Taiyuan, China",
+   "field": "Space",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China launches Yaogan-50 05 satellite on Long March 6A from Taiyuan",
+    "ja": "中国、太原から長征6号改で遥感50号05星を打ち上げ",
+    "zh": "中国在太原用长征六号改成功发射遥感五十号05星"
+   },
+   "summary": {
+    "en": "China launched the Yaogan-50 05 remote-sensing satellite on a Long March 6A rocket from Taiyuan Satellite Launch Center at 01:12 on Dec. 19, and the satellite entered its predetermined orbit, Xinhua reported (single state-media source so far).",
+    "ja": "中国は12月19日1時12分、太原衛星発射センターから長征6号改ロケットで遥感50号05星を打ち上げ、衛星は予定軌道に入ったと新華社が報じた（現時点で国営メディア単独ソース）。",
+    "zh": "12月19日1时12分，中国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，新华社报道（目前为单一官方来源）。"
+   },
+   "sources": [
+    "Xinhua via China News Service (Dec. 19)"
+   ]
+  },
+  {
+   "id": "india-bjp-national-executive-dec19",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India's BJP opens two-day national executive in Delhi under new president Nitin Nabin",
+    "ja": "インド与党BJP、デリーで2日間の全国執行部会議、新総裁ナビン氏主宰",
+    "hi": "भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी बैठक दिल्ली में शुरू, नए अध्यक्ष नितिन नबीन की अध्यक्षता"
+   },
+   "summary": {
+    "en": "India's ruling BJP holds its national executive and office-bearers' meeting in Delhi on Dec. 19-20, the first major organisational event under new president Nitin Nabin, with Prime Minister Narendra Modi expected to address the closing session, Hindi media reported. The meeting is expected to review strategy for the 2027 assembly elections in states including Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur, with security agencies on alert and a three-level cordon around the venue.",
+    "ja": "インド与党BJPは12月19〜20日、デリーで全国執行部・役員会議を開く。新総裁ニティン・ナビン氏の下で初の主要組織行事となり、モディ首相が閉会セッションで演説する見通しだとヒンディー語メディアが報じた。ウッタルプラデシュ、パンジャブ、ウッタラーカンド、ゴア、マニプルなど2027年の州議会選挙に向けた戦略が協議される見込みで、会場周辺には3重の警備線が敷かれている。",
+    "hi": "भारतीय जनता पार्टी 19 और 20 दिसंबर को नई दिल्ली में अपनी राष्ट्रीय कार्यकारिणी और राष्ट्रीय पदाधिकारियों की बैठक आयोजित कर रही है। नवनियुक्त अध्यक्ष नितिन नबीन की अध्यक्षता में यह पहला बड़ा संगठनात्मक कार्यक्रम होगा और प्रधानमंत्री नरेंद्र मोदी के समापन सत्र को संबोधित करने की संभावना है। बैठक में 2027 के विधानसभा चुनावों की रणनीति पर मंथन होगा।"
+   },
+   "sources": [
+    "Prabhasakshi (Dec. 18)",
+    "Navbharat Times (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-senate-judges-hamilton-falvey-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate confirms two Trump judicial nominees, 49-45 and 49-41",
+    "ja": "米上院、トランプ氏の判事候補2人を49対45と49対41で承認",
+    "es": "El Senado de EE. UU. confirma a dos jueces nominados por Trump, 49-45 y 49-41"
+   },
+   "summary": {
+    "en": "The Republican-led U.S. Senate confirmed two more of President Donald Trump's judicial nominees on Dec. 18: Justice Department lawyer Eric Hamilton, who played a key role defending administration policies in court, by 49-45 as a life-tenured federal judge in Nebraska, and Joseph Falvey by 49-41 for the Northern District of Indiana trial court, Reuters reported.",
+    "ja": "共和党多数の米上院は12月18日、トランプ大統領の判事候補2人を追加承認した。政権の政策を法廷で擁護する中心的役割を担った司法省弁護士エリック・ハミルトン氏を49対45でネブラスカ州の終身連邦判事に、ジョセフ・ファルベイ氏を49対41でインディアナ州北部地区裁判所判事に承認したとロイターが報じた。",
+    "es": "El Senado de EE. UU., de mayoría republicana, confirmó el 18 de diciembre a dos nominados judiciales más del presidente Donald Trump: el abogado del Departamento de Justicia Eric Hamilton, por 49-45, como juez federal vitalicio en Nebraska, y Joseph Falvey, por 49-41, para el tribunal del Distrito Norte de Indiana, informó Reuters."
+   },
+   "sources": [
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-uconn-fau-boca-bowl-dec18",
+   "region": "North America",
+   "place": "Boca Raton, United States",
+   "field": "American Football",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UConn beats Florida Atlantic 42-17 in Boca Raton Bowl",
+    "ja": "UConn、ボカラトンボウルでフロリダアトランティックに42-17勝利",
+    "es": "UConn vence 42-17 a Florida Atlantic en el Boca Raton Bowl"
+   },
+   "summary": {
+    "en": "UConn defeated Florida Atlantic 42-17 in the Boca Raton Bowl on Dec. 18 at Flagler Credit Union Stadium, finishing 8-5 with its first postseason win since 2024; quarterback Kalieb Osborne threw for 190 yards, local reports said.",
+    "ja": "UConnは12月18日、ボカラトンボウルでフロリダアトランティックに42-17で勝ち、8勝5敗で2024年以来のポストシーズン勝利を挙げた。QBカリーブ・オズボーンは190ヤードを投げたと地元紙が報じた。",
+    "es": "UConn derrotó 42-17 a Florida Atlantic en el Boca Raton Bowl el 18 de diciembre, cerrando la temporada 8-5 con su primera victoria de postemporada desde 2024."
+   },
+   "sources": [
+    "Norwich Bulletin (Dec. 18)",
+    "Sportradar (Dec. 18)"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-growth-tariffs-dec18",
+   "region": "Latin America",
+   "place": "Mexico City, Mexico",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Sheinbaum projects Mexico growth near 2% in 2026, seeks global tariff deal with Washington",
+    "ja": "シェインバウム大統領、メキシコ2026年成長率2%近くを予測、米国と包括的関税合意模索",
+    "es": "Sheinbaum prevé un crecimiento de México cercano al 2% en 2026 y busca un acuerdo arancelario global con Washington"
+   },
+   "summary": {
+    "en": "Mexican President Claudia Sheinbaum said Mexico would close 2026 growing near 2%, against early forecasts around 0.5%, and expected more than 2% in 2027, with Cepal projections of 1.9% and 2.3% cited. She said federal support for Pemex would fall from about 250 billion pesos in 2026 to about 80 billion in 2027, and that Mexico is pursuing a global agreement with Washington to reduce Section 232 tariffs and avoid new Section 301 tariffs during the USMCA review (remarks Dec. 17, reported Dec. 18).",
+    "ja": "メキシコのシェインバウム大統領は、2026年の成長率が当初の約0.5%予測に対し2%近くで着地し、2027年は2%超を見込むと述べた。ECLAC予測は2026年1.9%、2027年2.3%。国営石油ペメックスへの連邦支援は2026年の約2500億ペソから2027年に約800億ペソへ減るとし、USMCA見直しの中で米国と232条関税の引き下げと新たな301条関税回避に向けた包括的合意を模索しているとした（17日の発言、18日報道）。",
+    "es": "La presidenta Claudia Sheinbaum dijo que México cerrará 2026 con un crecimiento cercano al 2%, frente a previsiones iniciales de alrededor del 0,5%, y espera más del 2% en 2027; la Cepal proyecta 1,9% y 2,3%. El apoyo federal a Pemex bajaría de unos 250.000 millones de pesos en 2026 a unos 80.000 millones en 2027, y México busca un acuerdo global con Washington para reducir los aranceles de la Sección 232 y evitar nuevos de la Sección 301."
+   },
+   "sources": [
+    "La Razon (Dec. 18)",
+    "La Jornada Morelos (Dec. 18)",
+    "EFE via Se Habla Espanol News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "sudan-west-kordofan-vehicles-dec18",
+   "region": "Africa",
+   "place": "Ghibaish, Sudan",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Reports say Sudanese army drone strikes on civilian vehicles in West Kordofan killed at least 16",
+    "ja": "スーダン西部コルドファンで軍ドローンが民間車両攻撃、少なくとも16人死亡と報道",
+    "ar": "تقارير: غارات مسيّرة للجيش السوداني على مركبات مدنية في غرب كردفان قتلت 16 على الأقل"
+   },
+   "summary": {
+    "en": "Radio Dabanga reported that two Sudanese army drone strikes on civilian vehicles in West Kordofan killed at least 16 civilians, while a local account from Ghibaish put one vehicle toll at nine killed, including two women, and five injured; the figures could not be reconciled. The reports came a day after strikes in Adikong and Shukri, West Darfur, where a local official put the toll at nine killed and 16 injured, with wounded taken to Chad.",
+    "ja": "ラジオ・ダバンガによると、スーダン西部コルドファンで軍のドローン攻撃2件が民間車両を襲い、少なくとも16人の民間人が死亡した。一方ギバイシュの地元情報では車両1台で女性2人を含む9人死亡、5人負傷とされ、数字は一致していない。前日には西ダルフールのアディコングとシュクリでも攻撃があり、地元当局者は9人死亡、16人負傷で負傷者はチャドへ搬送されたとした。",
+    "ar": "أفادت إذاعة دبنقا بأن غارتين بمسيّرات للجيش السوداني على مركبات مدنية في غرب كردفان قتلتا 16 مدنيا على الأقل، بينما ذكرت رواية محلية من غبيش أن حصيلة مركبة واحدة بلغت تسعة قتلى بينهم امرأتان وخمسة جرحى، ولم يتسن التوفيق بين الأرقام. وجاء ذلك بعد يوم من غارات في أديكونغ وشكري بغرب دارفور قال مسؤول محلي إنها قتلت تسعة وأصابت 16."
+   },
+   "sources": [
+    "Radio Dabanga via Sudan Truth (Dec. 18)",
+    "Radio Tamazuj via Sudan Truth (Dec. 18)"
+   ]
+  },
+  {
+   "id": "israel-eisenkot-us-mou-extension-dec18",
+   "region": "Middle East",
+   "place": "Jerusalem, Israel",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Eisenkot to seek preliminary deal extending US military-aid memorandum 10 years, Walla reports",
+    "ja": "アイゼンコット首相、米軍事援助覚書の10年延長で暫定合意目指すと報道",
+    "ar": "تقارير: أيزنكوت سيسعى لاتفاق أولي لتمديد مذكرة المساعدات العسكرية الأمريكية 10 سنوات"
+   },
+   "summary": {
+    "en": "Israeli Prime Minister Gadi Eisenkot will seek a preliminary agreement to extend the memorandum of understanding on U.S. military assistance for 10 years, or at least five, amid financial constraints delaying major arms deals, the Walla news website reported on Dec. 18 citing informed Israeli sources (single source so far). Eisenkot is due to meet President Donald Trump at Mar-a-Lago on Dec. 22.",
+    "ja": "イスラエルのアイゼンコット首相は、財政制約で大型武器取引が遅れる中、米軍事援助に関する覚書を10年、少なくとも5年延長する暫定合意を目指すと、イスラエル情報筋を引用してワラが12月18日に報じた（現時点で単独ソース）。アイゼンコット氏は22日にマールアラーゴでトランプ大統領と会談予定。",
+    "ar": "سيسعى رئيس الوزراء الإسرائيلي غادي أيزنكوت إلى اتفاق أولي لتمديد مذكرة التفاهم بشأن المساعدات العسكرية الأمريكية لمدة 10 سنوات، أو خمس سنوات على الأقل، في ظل قيود مالية تؤخر صفقات أسلحة كبرى، حسب موقع والا في 18 ديسمبر نقلا عن مصادر إسرائيلية مطلعة (مصدر واحد حتى الآن). ومن المقرر أن يلتقي أيزنكوت الرئيس دونالد ترامب في مارالاغو في 22 ديسمبر."
+   },
+   "sources": [
+    "Walla via Daily Pioneer (Dec. 18)"
+   ]
+  },
+  {
    "id": "germany-bayern-werder-2-0-dec18",
    "region": "Europe",
    "place": "Munich, Germany",
@@ -8714,9 +8866,60 @@
    ]
   }
  ],
- "edition": "2026-12-19 06:41 JST",
+ "edition": "2026-12-19 07:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "korea-lee-trump-dec19",
+   "region": "Asia",
+   "place": "South Korea / USA",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Trump threatens to pull US troops from South Korea unless trade and military-cost deal is reached, at Lee summit",
+    "ja": "トランプ氏、李在明氏との会談で「合意なければ在韓米軍撤退も」と警告",
+    "ko": "트럼프, 이재명 회담서 \"합의 없으면 주한미군 철수할 수도\" 경고"
+   },
+   "summary": {
+    "en": "U.S. President Donald Trump told South Korean President Lee Jae-myung at Mar-a-Lago on Dec. 18 that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal on trade and military costs, AP reported. Trump said South Korea had received essentially free military protection while the United States ran large deficits, adding: 'Hopefully we can work something out. And if we can't, we'll have to leave.' Lee said South Korea was moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet North Korea's Kim Jong Un sometime next year, for the first time in more than seven years. No concrete agreement on nuclear-powered submarines, uranium enrichment and reprocessing, wartime operational-control transfer or the $350 billion investment package had been announced by the evening of Dec. 18 EST; no post-meeting readout had been published.",
+    "ja": "トランプ米大統領は12月18日、マールアラーゴで韓国の李在明大統領に対し、貿易と軍事費分担で合意できなければ在韓米軍を撤退させる可能性があると述べたとAPが報じた。韓国は事実上無償の軍事的保護を受けながら米国は大きな赤字を抱えているとし、「合意できればよいが、できなければ去らなければならない」と述べた。李氏は国防費をGDP比3.5%へ引き上げる方向だと説明した。トランプ氏は北朝鮮の金正恩氏と来年中に、7年以上ぶりに会談する計画も示した。原子力潜水艦、ウラン濃縮・再処理、戦時作戦統制権移管、3500億ドル投資に関する具体的合意は18日夜（米東部時間）時点で発表されておらず、会談後の公式発表も出ていない。",
+    "ko": "트럼프 미국 대통령은 12월 18일 마러라고에서 이재명 대통령에게 무역과 군사비 분담에 합의하지 못하면 주한미군을 철수할 수 있다고 말했다고 AP가 보도했다. 한국이 사실상 무상으로 군사적 보호를 받으면서 미국은 큰 적자를 안고 있다며 \"합의할 수 있으면 좋겠지만, 안 되면 떠나야 한다\"고 했다. 이 대통령은 국방비를 GDP 대비 3.5%로 늘리는 방향이라고 설명했다. 트럼프 대통령은 김정은 북한 국무위원장과 내년 중 7년여 만에 만날 계획도 밝혔다. 핵추진잠수함, 우라늄 농축·재처리, 전시작전통제권 전환, 3500억 달러 투자에 관한 구체적 합의는 18일 밤(미국 동부시간)까지 발표되지 않았고, 회담 후 공식 발표도 나오지 않았다."
+   },
+   "sources": [
+    "Yonhap",
+    "YTN",
+    "News1",
+    "FinancialJuice (Dec. 18)",
+    "ANSA (Dec. 18)",
+    "Times of Israel liveblog (Dec. 18)",
+    "AP (Dec. 18)",
+    "Korea Times (Dec. 19)"
+   ]
+  },
+  {
+   "id": "gaza-shujaiya-teens-killed-dec18",
+   "region": "Middle East",
+   "place": "Gaza City, Gaza",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Palestinian media say two teenagers killed in Gaza strike; IDF says suspects crossed ceasefire line",
+    "ja": "ガザ空爆で少年2人死亡とパレスチナ報道、イスラエル軍は停戦ライン越えと主張",
+    "ar": "إعلام فلسطيني: مقتل فتيين في غارة على غزة؛ والجيش الإسرائيلي يقول إن مشتبهين عبروا خط وقف إطلاق النار"
+   },
+   "summary": {
+    "en": "Palestinian media reported that an Israeli strike in the Shejaiya area east of Gaza City on Dec. 18 killed two boys aged 15 and 13, identified as Siraj Hamada Abu Bayed and Ziad Khaled Jundiya. The IDF said it struck several suspects who crossed the Yellow Line ceasefire boundary and acted in a suspicious manner posing a threat to troops. Separately, Anadolu reported a 19-year-old wounded by Israeli fire in Beit Lahia and a man moderately wounded east of Deir al-Balah the same day, with heavy fire in Khan Younis and no casualties reported there. Gaza's Health Ministry put Palestinian deaths since the October 2025 ceasefire at 1,788, with 6,480 wounded.",
+    "ja": "パレスチナメディアによると、12月18日にガザ市東部シェジャイヤ地区へのイスラエルの攻撃で15歳と13歳の少年2人が死亡した。イスラエル軍は、停戦境界のイエローラインを越え、部隊に脅威を与える不審な行動をした複数の容疑者を攻撃したと発表した。アナドル通信は同日、ベイトラヒヤで19歳が、デイルアルバラ東部で男性がイスラエル軍の銃撃で負傷し、ハンユニスでも激しい銃撃があったが死傷者は報告されていないと伝えた。ガザ保健省によると、2025年10月の停戦以降のパレスチナ人の死者は1,788人、負傷者は6,480人。",
+    "ar": "أفاد إعلام فلسطيني بأن غارة إسرائيلية في منطقة الشجاعية شرق مدينة غزة في 18 ديسمبر قتلت فتيين يبلغان 15 و13 عاما. وقال الجيش الإسرائيلي إنه استهدف عدة مشتبهين عبروا الخط الأصفر لوقف إطلاق النار وتصرفوا بطريقة مريبة شكلت تهديدا للقوات. وذكرت الأناضول إصابة شاب يبلغ 19 عاما في بيت لاهيا ورجل شرق دير البلح في اليوم نفسه. وقالت وزارة الصحة في غزة إن عدد القتلى الفلسطينيين منذ وقف إطلاق النار في أكتوبر 2025 بلغ 1,788، والجرحى 6,480."
+   },
+   "sources": [
+    "Times of Israel (Dec. 18)",
+    "Anadolu (Dec. 18)",
+    "WAFA via Khabeeri (Dec. 18)"
+   ]
+  },
   {
    "id": "us-mangione-sentenced-425months-dec18",
    "region": "North America",
@@ -10990,19 +11193,22 @@
    "date": "2026-12-18",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Lampedusa dinghy toll rises to 14 dead; 32 rescued after boat from Libya hits rocks",
-    "ja": "ランペドゥーザ沖ボート事故、死者14人に　リビア発の船が岩礁に衝突、32人救助",
+    "en": "Lampedusa dinghy wreck kills 15 women and children; 32 rescued, two missing",
+    "ja": "ランペドゥーザ沖でボート難破、女性と子ども15人死亡、32人救助・2人行方不明",
     "it": "Sale a 14 morti il bilancio del gommone a Lampedusa; 32 salvati dopo lo schianto sugli scogli"
    },
    "summary": {
-    "en": "The death toll from the rubber dinghy that struck rocks at Cala Maluk, Lampedusa, overnight Dec. 17-18 rose to 14, the Italian Red Cross said via AFP and EFE, after Reuters had earlier put it at ten including three children. Thirty-two people were rescued, three of them hospitalised; survivors said about 48 were aboard the boat, which left Zuwarah, Libya, on Wednesday with passengers from Ethiopia, Ghana, Nigeria, Sudan and Somalia, and searches continued. IOM figures via Reuters put deaths and disappearances on the central Mediterranean route at about 1,186 in 2026.",
-    "ja": "12月17〜18日夜にランペドゥーザ島カラ・マルクで岩礁に衝突したゴムボートの死者は14人に増えたと、イタリア赤十字がAFPとEFEを通じて発表した。ロイターは当初、子ども3人を含む10人と報じていた。32人が救助され3人が入院した。生存者によると乗船者は約48人で、船は水曜日にリビアのズワラを出発し、エチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身者が乗っていた。捜索は続いている。ロイター経由のIOM集計では、地中海中部ルートの2026年の死者・行方不明者は約1,186人。",
+    "en": "An 8-metre dinghy that left Zuwarah, Libya, with 49 people aboard from Ethiopia, Ghana, Nigeria, Sudan and Somalia hit rocks at Cala Maluk, Lampedusa, overnight Dec. 17-18. Fifteen people died - eight women and seven children (five boys and two girls) - 32 were rescued, four of them hospitalised, and two remained missing, Al Jazeera, AFP and AP reported on Dec. 18. IOM put deaths and disappearances on the central Mediterranean route at more than 1,200 in 2026; sea arrivals in Italy stood at 30,648 by Dec. 18, against 65,644 a year earlier.",
+    "ja": "リビアのズワラを出港し、エチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身の49人を乗せた全長8メートルのボートが12月17日夜から18日にかけてランペドゥーザ島カラ・マルークの岩礁に衝突した。女性8人と子ども7人（男児5人、女児2人）の計15人が死亡し、32人が救助され（うち4人入院）、2人が行方不明だとアルジャジーラ、AFP、APが18日に報じた。IOMによると2026年の地中海中央ルートの死者・行方不明者は1,200人超。イタリアへの海路到着者は18日時点で30,648人で、前年の65,644人を下回る。",
     "it": "Il bilancio del gommone schiantatosi sugli scogli a Cala Maluk, Lampedusa, nella notte tra il 17 e il 18 dicembre è salito a 14 morti, ha detto la Croce Rossa Italiana tramite AFP ed EFE, dopo che Reuters lo aveva stimato a dieci, tra cui tre bambini. Trentadue persone sono state salvate, tre ricoverate; secondo i superstiti a bordo erano circa 48, partiti mercoledì da Zuwarah, in Libia, con passeggeri di Etiopia, Ghana, Nigeria, Sudan e Somalia, e le ricerche proseguono. Secondo l'OIM via Reuters, morti e dispersi sulla rotta del Mediterraneo centrale nel 2026 sono circa 1.186."
    },
    "sources": [
     "Italian Red Cross via AFP/EFE",
     "Reuters",
-    "ANSA"
+    "ANSA",
+    "Al Jazeera (Dec. 18)",
+    "AFP via Boursorama (Dec. 18)",
+    "AP (Dec. 18)"
    ]
   },
   {
@@ -21500,32 +21706,6 @@
    ]
   },
   {
-   "id": "korea-lee-trump-dec19",
-   "region": "Asia",
-   "place": "South Korea / USA",
-   "field": "Diplomacy",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Trump says Kim meeting to be scheduled next year as Lee talks open at Mar-a-Lago; no agreement announced yet",
-    "ja": "李在明–トランプ会談開始、トランプ氏「金正恩との会談は来年設定」、合意発表はまだなし",
-    "ko": "이재명-트럼프 마러라고 회담 시작, 트럼프 \"김정은 만남 내년 설정\"…합의 발표는 아직"
-   },
-   "summary": {
-    "en": "South Korean President Lee Jae-myung met U.S. President Donald Trump at Mar-a-Lago from 16:00 EST on Dec. 18 (06:00 Dec. 19 KST/JST), their fourth summit. In opening remarks to reporters, Trump said a meeting with North Korea's Kim Jong Un would be scheduled sometime next year, that he is working on a deal keeping U.S. troops in South Korea, and complained the U.S. gives Seoul essentially free military protection while the trade deficit needs discussion. No concrete agreement on nuclear-powered submarines, wartime operational-control transfer, shipbuilding or the $350 billion investment package had been announced by about 16:24 EST; the closed session and any readout were still to come.",
-    "ja": "韓国の李在明大統領は12月18日16時（米東部時間、日本時間19日6時）からマールアラーゴでトランプ米大統領と4回目の首脳会談に臨んだ。冒頭、トランプ氏は北朝鮮の金正恩氏との会談を来年中に設定すると述べ、在韓米軍を維持する取引に取り組んでいるとした一方、米国が韓国に事実上無償で軍事的保護を与えていると不満を示し、貿易赤字の協議が必要だとした。原子力潜水艦、戦時作戦統制権移管、造船、3500億ドル投資に関する具体的合意は16時24分時点で発表されておらず、非公開協議と結果発表はこれから。",
-    "ko": "이재명 대통령은 12월 18일 오후 4시(미국 동부시간, 한국시간 19일 오전 6시) 마러라고에서 트럼프 미국 대통령과 네 번째 정상회담을 시작했다. 트럼프 대통령은 모두발언에서 김정은 북한 국무위원장과의 만남이 내년 중 설정될 것이라고 말하고, 주한미군을 유지하는 거래를 추진 중이라고 했으며, 미국이 한국에 사실상 무상으로 군사적 보호를 제공하고 있다고 불만을 표했다. 핵추진잠수함, 전시작전통제권 전환, 조선 협력, 3500억 달러 투자에 관한 구체적 합의는 오후 4시 24분까지 발표되지 않았다."
-   },
-   "sources": [
-    "Yonhap",
-    "YTN",
-    "News1",
-    "FinancialJuice (Dec. 18)",
-    "ANSA (Dec. 18)",
-    "Times of Israel liveblog (Dec. 18)"
-   ]
-  },
-  {
    "id": "japan-gsdf-officer-death-takaichi",
    "region": "Asia",
    "place": "Japan",
@@ -24411,19 +24591,23 @@
    "region": "Europe",
    "place": "France",
    "field": "Politics",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "France's 2027 budget clears censure votes; deficit target 5.0% of GDP",
-    "ja": "フランス2027年予算、不信任を退ける　赤字目標はGDP比5.0%"
+    "en": "France definitively adopts 2027 budgets via Article 49.3 after censure motions fail",
+    "ja": "フランス、信任投票否決を経て2027年予算を49条3項で最終採択",
+    "fr": "La France adopte définitivement les budgets 2027 via l'article 49.3 après l'échec des motions de censure"
    },
    "summary": {
-    "en": "France's 2027 budget survived censure votes of 125 and 166 against the 288 needed. The deficit target falls from 5.4% to 5.0% of GDP, with a state deficit of €160 billion and a tax burden of 44.4% of GDP. Definitive adoption is expected on Dec 18 via Article 49.3.",
-    "ja": "フランスの2027年予算は、必要な288票に対し125票と166票の不信任案を退けた。赤字目標はGDP比5.4%から5.0%へ下がり、国の赤字は1,600億ユーロ、税負担はGDP比44.4%である。最終採択は12月18日に憲法49条3項の手続きで見込まれる。"
+    "en": "France definitively adopted its 2027 state and social-security budgets on the evening of Dec. 18 through Article 49.3, after four left-wing censure motions fell more than 100 votes short of the 288 needed and the National Rally abstained, Le Temps/AFP and Reuters reported. The deficit target is 5.0% of GDP in 2027, against 5.4% expected in 2026; the social-security deficit is put at 13.7 billion euros, against 22.3 billion.",
+    "ja": "フランスは12月18日夜、左派の不信任案4件がいずれも必要票288に100票以上届かず国民連合が棄権したことを受け、憲法49条3項により2027年の国家予算と社会保障予算を最終採択したとル・タン/AFPとロイターが報じた。財政赤字目標は2027年にGDP比5.0%で、2026年見込みの5.4%から低下。社会保障赤字は137億ユーロで、223億ユーロから縮小する見通し。",
+    "fr": "La France a définitivement adopté le soir du 18 décembre ses budgets 2027 de l'État et de la Sécurité sociale via l'article 49.3, après l'échec de quatre motions de censure de gauche, à plus de 100 voix des 288 requises, le Rassemblement national s'étant abstenu, selon Le Temps/AFP et Reuters. L'objectif de déficit est de 5,0 % du PIB en 2027, contre 5,4 % attendus en 2026; le déficit de la Sécurité sociale est estimé à 13,7 milliards d'euros, contre 22,3 milliards."
    },
    "sources": [
     "Le Monde",
-    "Zimo"
+    "Zimo",
+    "Le Temps / AFP (Dec. 18)",
+    "Reuters (Dec. 18)"
    ]
   },
   {
