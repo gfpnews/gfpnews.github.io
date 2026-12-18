@@ -1,6 +1,91 @@
 {
  "briefs": [
   {
+   "id": "algeria-tebboune-afcon-fuel-dec17",
+   "region": "Africa",
+   "place": "Algiers, Algeria",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Algeria president rules out hosting AFCON 2027 or 2028, threatens up to 30 years for fuel smuggling",
+    "ja": "アルジェリア大統領、アフリカ杯2027・2028開催を否定　燃料密輸に最長30年と警告",
+    "fr": "Tebboune exclut une CAN 2027 ou 2028 en Algerie et menace de 30 ans pour la contrebande de carburant"
+   },
+   "sources": [
+    "L'Express Algerie",
+    "Akhbar-DZ"
+   ]
+  },
+  {
+   "id": "qatar-us-iran-mediation-dec18",
+   "region": "Middle East",
+   "place": "Doha, Qatar",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Qatar says mediation between US and Iran continues, diplomacy only way to end tension",
+    "ja": "カタール、米イラン仲介継続と表明　緊張緩和は外交のみ",
+    "ar": "قطر تؤكد استمرار الوساطة بين الولايات المتحدة وإيران"
+   },
+   "sources": [
+    "Al Jazeera (Dec. 18)",
+    "Albawabh News"
+   ]
+  },
+  {
+   "id": "canada-carney-cyber-warning-dec17",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Canada PM Carney warns cyberattacks could shut off urban centres, urges cash, paper records and 72-hour supplies",
+    "ja": "カナダのカーニー首相、サイバー攻撃で都市機能停止もと警告　現金・紙の記録・72時間分備蓄呼びかけ"
+   },
+   "sources": [
+    "Anadolu Agency (Dec. 17)",
+    "Sky News via Q Radio",
+    "Hindustan Times"
+   ]
+  },
+  {
+   "id": "mexico-ine-precandidate-protection-dec17",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico electoral institute weighs extending candidate protection to pre-campaigns after sixth aspirant killed",
+    "ja": "メキシコ選挙機関、候補者警護の予備選挙段階への拡大検討　立候補希望者6人殺害受け",
+    "es": "El INE evalua extender la proteccion a precandidatos tras el asesinato de un sexto aspirante"
+   },
+   "sources": [
+    "El Economista (Dec. 17)",
+    "Milenio",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "eu-ukraine-defence-pact-1bn-dec17",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU and Ukraine sign defence-industrial pact, 1 billion euros for joint counter-drone and counter-missile production",
+    "ja": "EUとウクライナ、防衛産業協定に署名　対ドローン・対ミサイル共同生産に10億ユーロ"
+   },
+   "sources": [
+    "European Commission statement via EU Insider",
+    "CCTV Plus"
+   ]
+  },
+  {
    "id": "us-futures-quadruple-witching-dec18",
    "region": "North America",
    "place": "New York, United States",
@@ -54,11 +139,14 @@
    "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "Chile's Kast to unveil fourth cabinet reshuffle in nine months at 08:00 Santiago time, single report says",
-    "ja": "チリのカスト大統領、9か月で4度目の内閣改造を現地8時に発表へと単独報道"
+    "en": "Chile's Kast fourth reshuffle in nine months: Schalper to Labour, Rincon to Economy, Ramirez to Energy, reports say",
+    "ja": "チリのカスト大統領、9か月で4度目の内閣改造へ　労働相シャルペル氏、経済相リンコン氏と報道",
+    "es": "Cuarto cambio de gabinete de Kast en nueve meses: Schalper a Trabajo, Rincon a Economia y Ramirez a Energia, segun reportes"
    },
    "sources": [
-    "Meganoticias (single source)"
+    "Meganoticias",
+    "El Libero",
+    "Nuevo Poder"
    ]
   },
   {
@@ -7106,9 +7194,99 @@
    ]
   }
  ],
- "edition": "2026-12-18 18:41 JST",
+ "edition": "2026-12-18 19:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-flat35-mortgage-relief-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan to expand Flat 35 mortgage relief and allow switching between fixed and variable rates as BOJ hikes",
+    "ja": "住宅ローン軽減策を強化　フラット35金利引き下げ拡充、固定・変動の変更容易に　日銀利上げ受け",
+    "ko": "일본, 플랫35 주택대출 부담 완화 확대…고정·변동금리 전환도 쉽게"
+   },
+   "summary": {
+    "en": "Land Minister Tatsunori Ibayashi said on Dec. 18 Japan will strengthen mortgage relief as rates rise, expanding interest-rate cuts on the long-term fixed Flat 35 loan and creating, with lenders, products that let borrowers switch between variable and fixed rates midway, with costs in the fiscal 2027 budget draft. Prime Minister Sanae Takaichi told him to compile a package urgently and implement it from spring to autumn 2027; the housing finance agency is to roll out new services from spring 2027, and refinancing relief for existing borrowers is also under study. The announcement came the day the Bank of Japan raised its policy rate to 1.5%.",
+    "ja": "井林辰憲国土交通相は12月18日、金利上昇を受けて住宅ローンの負担軽減策を強化すると表明した。長期固定金利型「フラット35」の金利引き下げを拡充し、変動型と固定型を途中で変更できるローン商品を金融機関と連携して設ける。2027年度予算案に関連費を計上する。高市早苗首相は対策パッケージを早急にまとめ、2027年春から秋にかけて実行するよう指示した。住宅金融支援機構が2027年春以降に新サービスを順次提供し、既存借り手の借り換えによる負担軽減も検討する。日銀が政策金利を1.5％へ引き上げた当日の発表となった。",
+    "ko": "일본 국토교통상 이바야시 다쓰노리는 12월 18일 금리 상승에 대응해 주택대출 부담 완화책을 강화하겠다고 밝혔다. 장기 고정금리 대출 플랫35의 금리 인하를 확대하고, 변동금리와 고정금리를 중간에 바꿀 수 있는 상품을 금융기관과 함께 만들며, 관련 비용을 2027회계연도 예산안에 반영한다. 다카이치 사나에 총리는 대책을 서둘러 마련해 2027년 봄부터 가을까지 시행하라고 지시했다. 일본은행이 정책금리를 1.5%로 올린 날 발표됐다."
+   },
+   "sources": [
+    "Sankei Shimbun (Dec. 18)",
+    "Jiji Press (Dec. 18)",
+    "Kyodo via 47NEWS"
+   ]
+  },
+  {
+   "id": "korea-green-book-consumption-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea drops consumption-improvement call after 16 months as card spending slows to +0.7%, despite $1 trillion exports",
+    "ja": "韓国政府、消費改善判断を1年4か月ぶりに撤回　カード利用+0.7％に減速、輸出1兆ドルでも",
+    "ko": "정부, 16개월 만에 소비 개선 판단 철회…카드 승인액 0.7% 증가에 그쳐"
+   },
+   "summary": {
+    "en": "South Korea's finance ministry, in its December Green Book released Dec. 17 and reported Dec. 18, said exports are rising sharply and investment is solid but consumption, which had been gradually improving, is now somewhat faltering — dropping its consumption-improvement assessment for the first time in 16 months. November domestic card approvals rose only 0.7% year on year, down from 5.9% in October, and October retail sales fell 4.2% month on month, the largest drop since July 2020. Cumulative exports passed $1 trillion on Nov. 19, fourth after Germany, the US and China, and the Bank of Korea raised its 2026 growth forecast to 3.9% from 3.3%, while the base rate is 3.25% and new mortgage rates reached 4.98% in October, the highest since March 2012.",
+    "ja": "韓国財政経済部は12月17日公表の12月号「最近の経済動向（グリーンブック）」で、輸出は大きく増え投資も堅調だが、緩やかに改善していた消費はやや足踏みしていると診断し、消費改善の判断を1年4か月ぶりに撤回した。11月のカード国内承認額は前年比+0.7％と10月の+5.9％から大きく減速し、10月の小売販売は前月比4.2％減と2020年7月以来最大の落ち込みだった。累計輸出は11月19日に初めて1兆ドルを超えドイツ・米国・中国に次ぐ4番目となり、韓国銀行は2026年成長率見通しを3.3％から3.9％へ引き上げた一方、基準金利は3.25％、10月の新規住宅ローン金利は4.98％と2012年3月以来の高水準にある。",
+    "ko": "재정경제부는 12월 17일 발표한 12월호 그린북에서 수출이 크게 늘고 투자도 견조하지만 완만하게 개선되던 소비는 다소 주춤하다고 진단해, 지난해 8월 이후 1년 4개월 만에 소비 개선 판단을 거뒀다. 11월 카드 국내승인액은 전년보다 0.7% 늘어 10월 5.9%에서 크게 줄었고, 10월 소매판매는 전월보다 4.2% 줄어 2020년 7월 이후 가장 큰 폭으로 감소했다. 누적 수출은 11월 19일 처음 1조 달러를 넘어섰고 한국은행은 올해 성장률 전망을 3.3%에서 3.9%로 올렸지만, 기준금리는 3.25%, 10월 신규 주택담보대출 금리는 4.98%로 2012년 3월 이후 가장 높았다."
+   },
+   "sources": [
+    "Segye Ilbo (Dec. 18, citing finance ministry Green Book)",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "lebanon-beirut-rubbish-protests-dec18",
+   "region": "Middle East",
+   "place": "Beirut, Lebanon",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Rubbish piles up in Beirut and fires burn near Grand Serail as Hezbollah-backed protests enter third week",
+    "ja": "ベイルートでごみ山積、政府宮殿近くで火災　ヒズボラ支持派の抗議3週目に",
+    "ar": "تراكم النفايات في بيروت وحرائق قرب السراي مع دخول احتجاجات أنصار حزب الله أسبوعها الثالث"
+   },
+   "summary": {
+    "en": "Hezbollah-backed protesters escalated overnight Dec. 17-18 near Beirut's Grand Serail, with fires after fireworks and projectiles, while rubbish piled up after access to the Costa Brava landfill was partly blocked; Prime Minister Nawaf Salam ordered emergency collection and storage for a few days. The protests, running since the Dec. 1 cabinet vote referring 13 explosives-case operatives to the Judicial Council, are set to culminate in a large Sunday gathering with a speech by Naim Qassem.",
+    "ja": "ヒズボラ支持派の抗議者は12月17〜18日夜、ベイルートの政府宮殿（グラン・セライ）近くで花火や投擲物の後に火災を起こすなど行動を強めた。コスタ・ブラバ埋立地へのアクセスが一部封鎖され、ごみが山積している。ナワフ・サラーム首相は数日間の緊急収集・保管を指示した。抗議は、爆発物事件の工作員13人を司法評議会へ送る12月1日の閣議決定以来続いており、日曜日の大規模集会とナイム・カセム書記長の演説で頂点に達する見通し。",
+    "ar": "صعّد محتجون من أنصار حزب الله تحركهم ليل 17-18 كانون الأول قرب السراي الكبير في بيروت، مع حرائق بعد ألعاب نارية ومقذوفات، بينما تراكمت النفايات بعد إغلاق جزئي للوصول إلى مطمر كوستا برافا؛ وأمر رئيس الحكومة نواف سلام بجمع وتخزين طارئ لبضعة أيام. الاحتجاجات المستمرة منذ قرار مجلس الوزراء في 1 كانون الأول إحالة 13 متورطا في قضية المتفجرات إلى المجلس العدلي يُنتظر أن تبلغ ذروتها في تجمع كبير الأحد مع كلمة لنعيم قاسم."
+   },
+   "sources": [
+    "The National (Dec. 18)",
+    "Al Jazeera live blog (Dec. 18)"
+   ]
+  },
+  {
+   "id": "afcon-cas-senegal-champions-dec17",
+   "region": "Africa",
+   "place": "Lausanne, Switzerland",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "CAS dismisses Morocco challenge, confirms Senegal as AFCON 2025 champions after 1-0 final win",
+    "ja": "スポーツ仲裁裁判所、モロッコの異議を棄却　セネガルのアフリカ杯2025優勝確定",
+    "fr": "Le TAS rejette le recours du Maroc et confirme le Senegal champion de la CAN 2025"
+   },
+   "summary": {
+    "en": "The Court of Arbitration for Sport's Challenge Commission dismissed Morocco's challenge to arbitrator Ulrich Haas on Dec. 17, noting the Moroccan federation filed no evidence despite requests, leaving Senegal's 1-0 extra-time win in the January final in Rabat intact as AFCON 2025 champions. CAS had on Nov. 24 overturned CAF's award of a 3-0 forfeit win to Morocco; Morocco's only remaining route is a procedural appeal to the Swiss Federal Supreme Court.",
+    "ja": "スポーツ仲裁裁判所（CAS）の異議審査委員会は12月17日、仲裁人ウルリッヒ・ハース氏へのモロッコの異議を棄却した。モロッコ連盟は求められても証拠を提出しなかったとし、1月にラバトで行われた決勝で延長1-0で勝ったセネガルのアフリカ・ネイションズカップ2025優勝が確定した。CASは11月24日に、モロッコの3-0不戦勝としたCAFの裁定を覆していた。モロッコに残る道はスイス連邦最高裁への手続き上の上訴のみ。",
+    "fr": "La commission de recusation du Tribunal arbitral du sport a rejete le 17 decembre le recours du Maroc contre l'arbitre Ulrich Haas, notant que la federation marocaine n'avait fourni aucune preuve malgre les demandes, laissant intacte la victoire 1-0 apres prolongation du Senegal en finale de janvier a Rabat, champion de la CAN 2025. Le TAS avait annule le 24 novembre la decision de la CAF accordant une victoire 3-0 par forfait au Maroc; il ne reste au Maroc qu'un recours procedural devant le Tribunal federal suisse."
+   },
+   "sources": [
+    "Reuters (Dec. 17)",
+    "The Times (Dec. 17)",
+    "Africanews"
+   ]
+  },
   {
    "id": "france-hcfp-deficit-warning-censure-dec18",
    "region": "Europe",
@@ -7152,6 +7330,30 @@
     "IOM via IFRC",
     "UN OHCHR / Reuters (Dec. 17)",
     "Anadolu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "iraq-jurf-al-sakhar",
+   "region": "Middle East",
+   "place": "Iraq",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Iraqi forces take full control of Jurf al-Sakhar as Kataib Hezbollah brigades dissolve",
+    "ja": "イラク治安部隊、フルフ・アルサハルを完全掌握　カターイブ・ヒズボラ旅団解散後",
+    "ar": "القوات العراقية تسيطر بالكامل على جرف الصخر بعد حل ألوية كتائب حزب الله"
+   },
+   "summary": {
+    "en": "PM Ali Faleh al-Zaidi ordered the army's 9th Armoured Division to move toward Jurf al-Nasr overnight Dec. 16-17, the Iraqi News Agency reported via a security source, after dissolving Kataib Hezbollah-linked Brigades 45, 46 and 47 and giving members 72 hours to report to Popular Mobilisation camps and hand over headquarters, weapons and vehicles. The government said about 4,000 members had joined other PMF formations and about 6,000 displaced families await return from Jan. 2; reports conflict on the withdrawal deadline date. Federal Police, Defence Ministry and PMF forces took full control of Jurf al-Sakhar (Jurf al-Nasr), about 60 km south of Baghdad and a Kataib Hezbollah stronghold since 2014, on Dec. 17 after the dissolution of Brigades 45, 46 and 47; Baghdad said about 4,000 members had already joined other PMF formations.",
+    "ja": "アリー・ファーレフ・ザイディ首相は12月16日夜〜17日未明、陸軍第9機甲師団にジャルフ・ナスルへの進出を命令したとイラク国営通信が報じた。カターイブ・ヒズボラ系第45・46・47旅団は解散され、隊員には72時間以内の出頭と司令部・武器・車両の引き渡しが指示された。政府は約4,000人が他部隊へ合流し、避難民約6,000世帯が1月2日からの帰還を待つと説明する。 連邦警察・国防省・人民動員隊の部隊は12月17日、第45・46・47旅団の解散を受け、2014年以来カターイブ・ヒズボラの拠点だったバグダッド南方約60キロのフルフ・アルサハル（フルフ・アルナスル）を完全掌握した。政府によると約4,000人がすでに人民動員隊の他の部隊に合流している。"
+   },
+   "sources": [
+    "Al Arabiya",
+    "Al-Mashhad",
+    "INA via Shorouk",
+    "The National (Dec. 17)",
+    "Al Jazeera (Dec. 17)"
    ]
   },
   {
@@ -20287,28 +20489,6 @@
    "sources": [
     "Reuters",
     "Electrek"
-   ]
-  },
-  {
-   "id": "iraq-jurf-al-sakhar",
-   "region": "Middle East",
-   "place": "Iraq",
-   "field": "Security",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Iraq orders 9th Armoured Division toward Jurf al-Sakhar as Kataib Hezbollah brigades face 72-hour integration deadline",
-    "ja": "イラク、第9機甲師団にジャルフ・サハル進出を命令　カターイブ・ヒズボラ3旅団に72時間の統合期限",
-    "ar": "الزيدي يوجه بتحرك الفرقة المدرعة التاسعة باتجاه جرف الصخر"
-   },
-   "summary": {
-    "en": "PM Ali Faleh al-Zaidi ordered the army's 9th Armoured Division to move toward Jurf al-Nasr overnight Dec. 16-17, the Iraqi News Agency reported via a security source, after dissolving Kataib Hezbollah-linked Brigades 45, 46 and 47 and giving members 72 hours to report to Popular Mobilisation camps and hand over headquarters, weapons and vehicles. The government said about 4,000 members had joined other PMF formations and about 6,000 displaced families await return from Jan. 2; reports conflict on the withdrawal deadline date.",
-    "ja": "アリー・ファーレフ・ザイディ首相は12月16日夜〜17日未明、陸軍第9機甲師団にジャルフ・ナスルへの進出を命令したとイラク国営通信が報じた。カターイブ・ヒズボラ系第45・46・47旅団は解散され、隊員には72時間以内の出頭と司令部・武器・車両の引き渡しが指示された。政府は約4,000人が他部隊へ合流し、避難民約6,000世帯が1月2日からの帰還を待つと説明する。"
-   },
-   "sources": [
-    "Al Arabiya",
-    "Al-Mashhad",
-    "INA via Shorouk"
    ]
   },
   {
