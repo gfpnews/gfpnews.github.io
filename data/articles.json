@@ -1,6 +1,160 @@
 {
  "briefs": [
   {
+   "id": "yemen-taiz-fighting-claims-dec18",
+   "region": "Middle East",
+   "place": "Taiz, Yemen",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Taiz fighting rages overnight; Sanaa claims 289 casualties from Saudi strikes and fire in six days",
+    "ja": "タイズで夜通し戦闘　サヌア当局は6日間でサウジ攻撃などにより289人の死傷者と主張",
+    "ar": "Qital 'anif fi Ta'izz laylan; Sanaa taz'am 289 isaba bi-gharat sa'udiyya wa niran khilal sittat ayyam"
+   },
+   "sources": [
+    "Al Jazeera (Dec. 18)",
+    "Al Mayadeen (Dec. 18)"
+   ]
+  },
+  {
+   "id": "france-censure-final-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "France deputies examine four final censure motions from 16:00; rejection would definitively adopt 2027 budgets",
+    "ja": "フランス下院、16時から最後の不信任案4件を審議　否決なら2027年予算が最終採択",
+    "fr": "Les deputes examinent quatre dernieres motions de censure des 16h; leur rejet adopterait definitivement les budgets 2027"
+   },
+   "sources": [
+    "AFP via Orange Actu (Dec. 18)",
+    "Le Monde (Dec. 18)"
+   ]
+  },
+  {
+   "id": "latam-economy-slowdown-dec18",
+   "region": "South America",
+   "place": "Latin America",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Latin America ends 2026 slowing: Cepal cuts regional growth to 1.9%, Argentina in technical recession",
+    "ja": "中南米、2026年は減速で終了　Cepalは域内成長率を1.9%に下方修正、アルゼンチンはテクニカルリセッション",
+    "es": "America Latina cierra 2026 desacelerando: Cepal recorta crecimiento regional a 1,9% y Argentina en recesion tecnica"
+   },
+   "sources": [
+    "EFE via Swissinfo (Dec. 18)",
+    "INDEC data (Dec. 16)"
+   ]
+  },
+  {
+   "id": "bolivia-investment-law-dec18",
+   "region": "South America",
+   "place": "La Paz, Bolivia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Bolivia to promulgate investment law with 30-year legal-stability contracts and tax credits",
+    "ja": "ボリビア、30年の法的安定契約と税額控除を含む投資法を公布へ",
+    "es": "Bolivia promulgara ley de inversiones con contratos de estabilidad juridica de 30 anos y creditos fiscales"
+   },
+   "sources": [
+    "El Deber (Dec. 18)",
+    "La Razon (Dec. 18)",
+    "EJU (Dec. 18)"
+   ]
+  },
+  {
+   "id": "chile-megafire-sentencing-dec18",
+   "region": "South America",
+   "place": "Valparaiso, Chile",
+   "field": "Courts",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Chile court to sentence seven convicted over 2024 megafire that killed 138 people",
+    "ja": "チリの裁判所、138人が死亡した2024年大火災で有罪の7人に量刑言い渡しへ",
+    "es": "Tribunal chileno dictara sentencias contra siete condenados por megaincendio de 2024 que mato a 138 personas"
+   },
+   "sources": [
+    "RVL Universidad de Valparaiso (Dec. 18)",
+    "BioBioChile",
+    "EFE agenda (Dec. 18)"
+   ]
+  },
+  {
+   "id": "gaza-displacement-camps-flooded-dec18",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "More than 200 Gaza displacement camps completely flooded after storms, emergency committee says",
+    "ja": "ガザの避難キャンプ200か所以上が暴風雨で完全冠水、緊急委員会が発表",
+    "ar": "Akthar min 200 mukhayyam nuzuh fi Ghazza ghamarat-ha al-miyah ba'd al-'awasif"
+   },
+   "sources": [
+    "Al Jazeera live (Dec. 18)",
+    "Al Bawabh News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "sudan-army-yarda-blue-nile-dec18",
+   "region": "Africa",
+   "place": "Blue Nile, Sudan",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Sudanese army says it retook Yarda in Blue Nile, repelling RSF and SPLM-N attack",
+    "ja": "スーダン軍、青ナイル州ヤルダを奪還しRSFとSPLM-Nの攻撃を退けたと主張",
+    "ar": "Al-jaysh as-sudani yaqul innahu ista'ada Yarda fi an-Nil al-azraq wa sadd hajaman li-d-da'm as-sari'"
+   },
+   "sources": [
+    "Ultra Sudan via El Hasel (Dec. 18)",
+    "Anadolu Agency (Dec. 18)"
+   ]
+  },
+  {
+   "id": "kremlin-holiday-ceasefire-black-sea-dec17",
+   "region": "Europe",
+   "place": "Moscow, Russia",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Kremlin says three 48-hour holiday ceasefires will extend to Black Sea if Ukraine launches no strikes there",
+    "ja": "クレムリン、48時間の祝日停戦3回はウクライナが攻撃しなければ黒海にも及ぶと主張",
+    "uk": "Kreml zayavlyaye, shcho try 48-hodynni svyatkovi peremyr'ya poshyryatsya na Chorne more, yakshcho Ukrayina ne zavdavatyme udariv"
+   },
+   "sources": [
+    "Reuters (Dec. 17)",
+    "Gordon.ua (Dec. 18)"
+   ]
+  },
+  {
+   "id": "poland-biznes-cyberattack-dec18",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "field": "Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland discloses Dec. 11 cyberattack on biznes.gov.pl, about 5,000 people's data possibly exposed",
+    "ja": "ポーランド、12月11日のbiznes.gov.plへのサイバー攻撃を公表　約5000人のデータ流出の可能性",
+    "pl": "Polska ujawnia cyberatak z 11 grudnia na biznes.gov.pl, dane ok. 5000 osob mogly zostac ujawnione"
+   },
+   "sources": [
+    "gov.pl / Ministry of Development and Technology (Dec. 18)"
+   ]
+  },
+  {
    "id": "indonesia-savu-quake-dec18",
    "region": "Asia",
    "place": "Savu Sea, Indonesia",
@@ -7596,9 +7750,74 @@
    ]
   }
  ],
- "edition": "2026-12-18 21:41 JST",
+ "edition": "2026-12-18 22:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "taiwan-f16v-batch-dec18",
+   "region": "Asia",
+   "place": "Taitung, Taiwan",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Taiwan due to receive three more F-16V jets, third batch of 66 ordered from the United States",
+    "ja": "台湾、F-16V戦闘機3機を追加受領へ　米国発注66機の第3陣",
+    "zh": "台灣將再接收3架F-16V，為向美國訂購66架的第三批"
+   },
+   "summary": {
+    "en": "Three more F-16V Block 70 fighter jets were due to arrive at Taiwan's Zhihang air base in Taitung on Dec. 18, the first wave of the third batch after five aircraft in the first two batches, of 66 ordered from the United States, Taiwanese media reported. Separately, a US State Department official said on Dec. 17 that China's claim President Trump does not support the Taiwan leader's ideas or actions was inaccurate and US Taiwan policy is unchanged; Taiwan's Mainland Affairs Council on Dec. 18 accused Beijing of cognitive warfare.",
+    "ja": "台湾メディアによると、F-16Vブロック70戦闘機3機が12月18日に台東の志航基地へ到着する予定で、米国に発注した66機のうち最初の2陣5機に続く第3陣の第一波となる。別途、米国務省当局者は12月17日、トランプ大統領が台湾指導者の考えや行動を支持しないとする中国の主張は不正確で、米国の台湾政策は変わらないと述べた。台湾の大陸委員会は12月18日、北京を認知戦だと非難した。"
+   },
+   "sources": [
+    "Rti (Dec. 18)",
+    "UDN (Dec. 18)",
+    "Newsis (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-raoni-successor-megaron-dec18",
+   "region": "South America",
+   "place": "Piaracu, Mato Grosso, Brazil",
+   "field": "Environment",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Raoni's successor Megaron vows to continue Amazon and Indigenous land fight a day after burial rites",
+    "ja": "ラオニ氏の後継者メガロン氏、埋葬儀礼の翌日にアマゾンと先住民土地の闘い継続を誓う",
+    "pt": "Sucessor de Raoni, Megaron promete continuar luta pela Amazonia e terras indigenas apos ritos de sepultamento"
+   },
+   "summary": {
+    "en": "Megaron Txucarramãe, 75, nephew and widely recognised successor of Kayapó chief Raoni Metuktire, told EFE and AFP on Dec. 18 in Piaraçú he will press for Indigenous land demarcation and denounced climate deniers. Raoni died on Dec. 14 at age 94 of digestive cancer and was buried on Dec. 16 after three days of rites, with a further Kayapó ritual exposure to the sun before final burial.",
+    "ja": "カヤポ族の首長ラオニ・メトゥクティレ氏の甥で後継者とみられるメガロン・チュカラマエ氏（75）は12月18日、ピアラスでEFEとAFPに対し、先住民土地の区画確定を求め続け、気候変動否定派を非難した。ラオニ氏は12月14日に94歳で消化器がんのため死去し、3日間の儀礼を経て12月16日に埋葬された。最終埋葬前に太陽にさらすカヤポの儀礼も行われる。"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 18)",
+    "AFP via Malay Mail (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-bundesrat-budget-2027-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "German Bundesrat approves 2027 federal budget of 555.94 billion euros, with about 123 billion in new core borrowing",
+    "ja": "ドイツ連邦参議院、2027年連邦予算5559.4億ユーロを承認　中核予算の新規借入は約1230億ユーロ",
+    "de": "Bundesrat billigt Bundeshaushalt 2027 über 555,94 Milliarden Euro, Neuverschuldung im Kernhaushalt rund 123 Milliarden"
+   },
+   "summary": {
+    "en": "Germany's Bundesrat on Dec. 18 approved the 2027 federal budget passed by the Bundestag, allowing 555.94 billion euros of spending in 2027, the second-highest volume in 25 years. New borrowing in the core budget is about 123 billion euros, with about 120 billion euros planned for investment and more than 2.5 billion euros of subsidy savings targeted in 2027. The accompanying budget law, also passed, cuts electricity tax to 0.1 cent per kWh from January 2027 and introduces a sugary-drinks tax from 2028. After presidential promulgation the budget can enter into force on Jan. 1, 2027.",
+    "ja": "ドイツ連邦参議院は12月18日、連邦議会が可決した2027年連邦予算を承認した。2027年の歳出は5559.4億ユーロで、過去25年で2番目の規模。中核予算の新規借入は約1230億ユーロ、投資に約1200億ユーロ、2027年に25億ユーロ超の補助金削減を見込む。併せて可決された予算付随法は、2027年1月から電力税を1kWh当たり0.1セントに引き下げ、2028年から加糖飲料税を導入する。大統領の公布を経て2027年1月1日に施行できる。"
+   },
+   "sources": [
+    "Bundesrat (Dec. 18)",
+    "NWS News (Dec. 18)",
+    "Dagens.de (Dec. 18)"
+   ]
+  },
   {
    "id": "russia-central-bank-hold-14-dec18",
    "region": "Europe",
