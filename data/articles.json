@@ -1,6 +1,124 @@
 {
  "briefs": [
   {
+   "id": "poland-cyber-contracts-fbio-dec18",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland signs first 7 cyber contracts worth PLN 66 million under defence fund; cyber financing could reach PLN 3 billion",
+    "ja": "ポーランド、防衛基金で初のサイバー契約7件・6600万ズロチに署名　サイバー資金は最大30億ズロチに",
+    "pl": "Polska podpisuje pierwsze 7 umow cyber o wartosci 66 mln zl z funduszu obronnosci; finansowanie moze siegnac 3 mld zl"
+   },
+   "sources": [
+    "gov.pl Ministry of Digital Affairs (Dec. 18)",
+    "Bydgoszcz city (Dec. 18)"
+   ]
+  },
+  {
+   "id": "italy-budget-amendments-dec18",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy budget amendments: defence pension fund 18.4 billion euros over 34 years, Strade Sicure up to 10,000 troops",
+    "ja": "イタリア予算修正案：防衛年金基金34年で184億ユーロ、「安全な道路」部隊は1万人に増員",
+    "it": "Manovra, emendamenti: fondo pensioni difesa 18,4 miliardi in 34 anni, Strade Sicure fino a 10.000 militari"
+   },
+   "sources": [
+    "Teleborsa via Borsa Italiana (Dec. 18)",
+    "Il Corriere di Bologna (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-bundesrat-eeg-grid-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Energy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bundesrat lets EEG 2027 and grid-connection package pass; key support rules still need EU state-aid approval (single trade source)",
+    "ja": "ドイツ連邦参議院、再生可能エネルギー法2027と系統接続法案を通過　主要支援規定はEU国家補助承認がなお必要（業界紙単独）",
+    "de": "Bundesrat lasst EEG 2027 und Netzanschlusspaket passieren; Kernregeln brauchen noch EU-Beihilfegenehmigung"
+   },
+   "sources": [
+    "pv-magazine.de (Dec. 18)"
+   ]
+  },
+  {
+   "id": "lebanon-south-airstrikes-dec18",
+   "region": "Middle East",
+   "place": "Southern Lebanon",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli airstrikes hit three areas in southern Lebanon with large explosion in al-Tiri, state agency says; no casualty figures",
+    "ja": "イスラエル軍、レバノン南部3か所を空爆、アルティリで大爆発と国営通信　死傷者数は不明",
+    "ar": "غارات اسرائيلية على ثلاث مناطق في جنوب لبنان وانفجار كبير في الطيري، بحسب الوكالة الوطنية"
+   },
+   "sources": [
+    "Anadolu citing NNA (Dec. 18)",
+    "Al Jazeera Arabic (Dec. 18)",
+    "Sky News Arabia (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-sri-lanka-maritime-dialogue-dec15",
+   "region": "Asia",
+   "place": "Colombo, Sri Lanka",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China and Sri Lanka hold first maritime cooperation dialogue in Colombo, agree second round in China in 2027",
+    "ja": "中国とスリランカ、コロンボで初の海上協力対話　2027年に中国で第2回開催で合意",
+    "zh": "中国与斯里兰卡在科伦坡举行首轮海上合作对话，同意2027年在中国举行第二轮"
+   },
+   "sources": [
+    "China MFA joint press release (Dec. 18)",
+    "Reuters (Dec. 18)",
+    "Lianhe Zaobao (Dec. 18)"
+   ]
+  },
+  {
+   "id": "south-africa-eskom-tariff-dec17",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Africa regulator approves Eskom tariff rises of 8.83% for direct customers and 8.84% for municipalities in 2027",
+    "ja": "南アフリカ規制当局、エスコムの2027年料金引き上げを承認　直接顧客8.83%、自治体8.84%"
+   },
+   "sources": [
+    "MyBroadband (Dec. 17)",
+    "The Star (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-deep-south-peace-talks-dec18",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand deep-south peace talks set for Dec. 21-23 in Malaysia; safety-zone pilot to expand to all 37 districts, adviser says",
+    "ja": "タイ南部和平協議、12月21〜23日にマレーシアで開催へ　安全地帯試行は全37地区に拡大と顧問",
+    "th": "การเจรจาสันติภาพชายแดนใต้ 21-23 ธ.ค. ที่มาเลเซีย ขยายพื้นที่ปลอดภัยครบ 37 อำเภอ ที่ปรึกษาเผย"
+   },
+   "sources": [
+    "Thai Enquirer summary (Dec. 18)"
+   ]
+  },
+  {
    "id": "iran-south-khorasan-worshippers-attack-dec18",
    "region": "Middle East",
    "place": "South Khorasan, Iran",
@@ -56,16 +174,15 @@
    "place": "Seoul, South Korea",
    "field": "Politics",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "South Korea summons Japanese embassy official to protest Dokdo claim in revised security documents; China and North Korea also criticise",
-    "ja": "韓国、安保3文書改定の竹島領有権主張に抗議し日本大使館関係者を召致　中国・北朝鮮も批判",
-    "ko": "한국, 일본 안보문서 독도 주장에 항의해 일본대사관 관계자 초치…중국·북한도 비판"
+    "en": "South Korea summons Japanese diplomats over Dokdo claim in security documents, urges Japan to uphold pacifist constitution",
+    "ja": "韓国、安保文書の竹島主張で日本の外交官らを召致　平和憲法の順守も要求",
+    "ko": "한국, 일본 안보문서 독도 주장에 일본 외교관 초치…평화헌법 준수 촉구"
    },
    "sources": [
     "Yonhap (Dec. 18)",
-    "SBS (Dec. 18)",
-    "CNA (Dec. 18)"
+    "SBS (Dec. 18)"
    ]
   },
   {
@@ -430,13 +547,14 @@
    "date": "2026-12-18",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "33-day-old baby dies from cold in Gaza; incubators cover only one in two newborns in need, health ministry says",
-    "ja": "ガザで生後33日の乳児が寒さで死亡、保育器は必要な新生児2人に1台分　保健省",
-    "ar": "وفاة رضيعة عمرها 33 يوما من البرد في غزة؛ الحاضنات تغطي نصف حديثي الولادة المحتاجين فقط، تقول وزارة الصحة"
+    "en": "Two infants die from cold in Gaza in one day, three children since winter began, health ministry says",
+    "ja": "ガザで1日に乳児2人が寒さで死亡、冬入り以降の子ども死者は3人に　保健省",
+    "ar": "وفاة رضيعين من البرد في غزة في يوم واحد وثلاثة اطفال منذ بدء الشتاء، تقول وزارة الصحة"
    },
    "sources": [
-    "Al Jazeera citing Gaza health ministry",
-    "UN"
+    "Gaza health ministry via Al Jazeera (Dec. 18)",
+    "Quds Press (Dec. 18)",
+    "Anadolu (Dec. 18)"
    ]
   },
   {
@@ -7314,9 +7432,78 @@
    ]
   }
  ],
- "edition": "2026-12-18 20:41 JST",
+ "edition": "2026-12-18 21:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "netflix-world-cup-us-rights-dec17",
+   "region": "North America",
+   "place": "United States",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Netflix wins US rights to 2030 and 2034 World Cups in deal reported at up to $4 billion, FIFA confirms",
+    "ja": "Netflix、2030年・2034年W杯の米国放映権を獲得　最大40億ドル規模と報道、FIFAが確認",
+    "es": "Netflix gana los derechos en EE. UU. de los Mundiales de 2030 y 2034 en un acuerdo de hasta 4.000 millones de dolares, confirma la FIFA",
+    "pt": "Netflix vence direitos nos EUA das Copas do Mundo de 2030 e 2034 em acordo de ate US$ 4 bilhoes, confirma a FIFA"
+   },
+   "summary": {
+    "en": "FIFA and Netflix confirmed on Dec. 17 that Netflix has won the English- and Spanish-language rights in the United States (including Puerto Rico) for the 2030 and 2034 men's World Cups, putting the tournament behind a paywall in the US. All 104 matches of each edition will be available across all Netflix subscription tiers; the bid was reported at $3.75-4 billion, nearly $700 million more than rival offers, and Fox said it had been told it would not retain the English-language rights. FIFA said free access would be provided for in-person watch parties through community and commercial partners. The 2030 tournament is co-hosted by Morocco, Portugal and Spain, with centenary matches in Argentina, Paraguay and Uruguay; Saudi Arabia hosts in 2034. Netflix already holds US rights to the 2027 and 2031 women's World Cups.",
+    "ja": "FIFAとNetflixは12月17日、Netflixが2030年と2034年の男子ワールドカップの米国（プエルトリコ含む）における英語・スペイン語放映権を獲得したと確認した。米国では大会が有料配信の対象となる。各大会104試合すべてがNetflixの全料金プランで視聴できる。入札額は37.5億〜40億ドルで、競合の提示を約7億ドル上回ったと報じられ、Foxは英語放映権を維持できないと通知されたと発表した。FIFAは、地域団体や商業施設との連携で対面のパブリックビューイングには無料アクセスを提供するとしている。2030年大会はモロッコ、ポルトガル、スペインの共催で、100周年記念試合がアルゼンチン、パラグアイ、ウルグアイで行われ、2034年大会はサウジアラビア開催。Netflixは2027年と2031年の女子W杯の米国放映権も既に保有している。",
+    "es": "La FIFA y Netflix confirmaron el 17 de diciembre que Netflix gano los derechos en ingles y espanol en Estados Unidos (incluido Puerto Rico) para los Mundiales masculinos de 2030 y 2034. Los 104 partidos de cada edicion estaran disponibles en todos los planes de suscripcion; la oferta se situo entre 3.750 y 4.000 millones de dolares, casi 700 millones mas que las rivales, y Fox dijo que se le informo que no conservaria los derechos en ingles. La FIFA anuncio acceso gratuito para visionados publicos presenciales mediante socios comunitarios y comerciales. El Mundial de 2030 lo coorganizan Marruecos, Portugal y Espana, con partidos del centenario en Argentina, Paraguay y Uruguay; Arabia Saudi acoge el de 2034."
+   },
+   "sources": [
+    "Reuters (Dec. 17)",
+    "Al Jazeera (Dec. 18)",
+    "ESPN (Dec. 18)",
+    "FIFA statement (Dec. 17)"
+   ]
+  },
+  {
+   "id": "us-caribbean-boat-strike-dec17",
+   "region": "North America",
+   "place": "Caribbean Sea",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US strike on alleged drug boat in Caribbean kills 3, military says; campaign toll at least 253 since September 2025",
+    "ja": "米軍、カリブ海で麻薬密輸船とされる船を攻撃し3人死亡と発表　2025年9月以降の作戦死者は少なくとも253人",
+    "es": "Ataque de EE. UU. contra una presunta lancha narco en el Caribe mata a 3, segun el ejercito; la campana suma al menos 253 muertos desde septiembre de 2025"
+   },
+   "summary": {
+    "en": "The US Southern Command said a strike on Dec. 17 on a vessel it described as a narco-trafficking boat in the Caribbean killed three people, the fourth such strike in three weeks. The wider campaign against alleged drug boats has killed at least 253 people in at least 76 strikes since September 2025, according to AP's count. The military provided no evidence for the trafficking allegation in its announcement, AP reported.",
+    "ja": "米南方軍は、12月17日にカリブ海で麻薬密輸船とされる船を攻撃し、3人が死亡したと発表した。3週間で4回目の攻撃となる。麻薬密輸船とされる船への作戦全体では、2025年9月以降少なくとも76回の攻撃で253人以上が死亡したとAPが集計している。軍は発表の中で密輸の証拠を示さなかったとAPは報じた。",
+    "es": "El Comando Sur de EE. UU. dijo que un ataque el 17 de diciembre contra una embarcacion descrita como lancha del narcotrafico en el Caribe mato a tres personas, el cuarto ataque en tres semanas. La campana contra presuntas lanchas narco ha dejado al menos 253 muertos en al menos 76 ataques desde septiembre de 2025, segun el recuento de AP, que senalo que el ejercito no aporto pruebas de la acusacion."
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "Al Jazeera (Dec. 18)",
+    "US Southern Command statement"
+   ]
+  },
+  {
+   "id": "netherlands-nitrogen-law-dec17",
+   "region": "Europe",
+   "place": "The Hague, Netherlands",
+   "field": "Climate",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Dutch parliament passes first nitrogen law: farm ammonia down 42-46% by 2035, industry and transport oxides halved",
+    "ja": "オランダ議会、初の窒素法を可決　農業アンモニアを2035年までに42〜46%削減、産業・輸送の窒素酸化物は半減",
+    "nl": "Tweede Kamer neemt eerste stikstofwet aan: ammoniak landbouw 42-46% omlaag in 2035, oxiden industrie en vervoer gehalveerd"
+   },
+   "summary": {
+    "en": "The Dutch Tweede Kamer approved the country's first nitrogen law late on Dec. 17 after a debate of more than 16 hours, reported on Dec. 18. Agricultural ammonia emissions must fall 42-46% by 2035 against 2019, and nitrogen oxides from industry and transport by 50% over the same period. The minority cabinet of D66, VVD and CDA was backed by PRO, ChristenUnie, SP, 50PLUS and Volt, with the right-wing opposition against. The Senate must still approve the law, intended to take effect on July 1, 2027; a package of more than 20 billion euros for farmers was cited in reporting.",
+    "ja": "オランダ下院は12月17日深夜、16時間を超える審議の末、同国初の窒素法を可決した（18日に報道）。農業のアンモニア排出量は2019年比で2035年までに42〜46%削減、産業と輸送の窒素酸化物は同期間に50%削減しなければならない。D66、VVD、CDAの少数与党内閣をPRO、キリスト教連合、社会党、50PLUS、Voltが支持し、右派野党は反対した。上院の承認がなお必要で、施行は2027年7月1日が予定されている。農家向けに200億ユーロ超の対策が報じられている。"
+   },
+   "sources": [
+    "Dutch Times (Dec. 18)",
+    "Bouw en Uitvoering (Dec. 18)"
+   ]
+  },
   {
    "id": "germany-afd-bundesrat-review-dec18",
    "region": "Europe",
@@ -7377,15 +7564,18 @@
     "es": "Kast concreta su cuarto cambio de gabinete en nueve meses: Schalper a Trabajo, Rincon a Economia y Ramirez a Energia"
    },
    "summary": {
-    "en": "President Jose Antonio Kast carried out his fourth cabinet reshuffle in nine months at La Moneda on the morning of Dec. 18, nine days after the previous one, amid 10% unemployment and a projected 2026 GDP contraction. Diego Schalper of Renovacion Nacional became labour minister, replacing Tomas Rau, who resigned citing differences over economic and budget priorities. Ximena Rincon moved from Energy to Economy, ending Daniel Mas's dual role so he keeps only Mining, and UDI president Guillermo Ramirez took over Energy. The appointments give the two Chile Vamos parties a larger presence in the economic team.",
-    "ja": "ホセ・アントニオ・カスト大統領は12月18日朝、ラ・モネダ宮殿で就任9か月で4度目、前回からわずか9日後の内閣改造を実施した。失業率は10%に達し、2026年のGDPはマイナス成長が見込まれている。国民革新党のディエゴ・シャルペル氏が、経済・予算の優先順位をめぐる相違を理由に辞任したトマス・ラウ氏の後任として労働相に就いた。シメナ・リンコン氏はエネルギー相から経済相へ移り、ダニエル・マス氏は兼任を解かれて鉱業相専任となった。UDI党首のギジェルモ・ラミレス氏がエネルギー相を引き継いだ。チリ・バモスの2党が経済チームでの存在感を増した。",
+    "en": "President Jose Antonio Kast carried out his fourth cabinet reshuffle in nine months at La Moneda on the morning of Dec. 18, nine days after the previous one, amid 10% unemployment and a projected 2026 GDP contraction. Diego Schalper of Renovacion Nacional became labour minister, replacing Tomas Rau, who resigned citing differences over economic and budget priorities. Ximena Rincon moved from Energy to Economy, ending Daniel Mas's dual role so he keeps only Mining, and UDI president Guillermo Ramirez took over Energy. The appointments give the two Chile Vamos parties a larger presence in the economic team. Kast acknowledged discomfort within his own Partido Republicano, saying this is 'the government of all Chileans', and set 2027 priorities of jobs, security and growth, with unemployment at 10% and more than one million jobless; employment resources were raised by up to 550 billion pesos, Cooperativa reported. Leaked Republicano chats reported by The Clinic suggested the Schalper appointment also ties Chile Vamos closer to the government.",
+    "ja": "ホセ・アントニオ・カスト大統領は12月18日朝、ラ・モネダ宮殿で就任9か月で4度目、前回からわずか9日後の内閣改造を実施した。失業率は10%に達し、2026年のGDPはマイナス成長が見込まれている。国民革新党のディエゴ・シャルペル氏が、経済・予算の優先順位をめぐる相違を理由に辞任したトマス・ラウ氏の後任として労働相に就いた。シメナ・リンコン氏はエネルギー相から経済相へ移り、ダニエル・マス氏は兼任を解かれて鉱業相専任となった。UDI党首のギジェルモ・ラミレス氏がエネルギー相を引き継いだ。チリ・バモスの2党が経済チームでの存在感を増した。カスト氏は自身の共和党内の不満を認めた上で「これは全チリ人の政府だ」と述べ、失業率10%・失業者100万人超の中、2027年の優先課題を雇用・治安・成長とした。雇用対策費は最大5500億ペソ増額されたとCooperativaが報じた。The Clinicが報じた共和党内の漏洩チャットでは、シャルペル氏の起用がチリ・バモスを政権に近づける狙いも示唆された。",
     "es": "El presidente Jose Antonio Kast concreto la manana del 18 de diciembre en La Moneda su cuarto cambio de gabinete en nueve meses, nueve dias despues del anterior, en medio de un desempleo del 10% y una proyeccion de caida del PIB en 2026. Diego Schalper (RN) asumio como ministro del Trabajo en reemplazo de Tomas Rau, que renuncio por diferencias sobre prioridades economicas y presupuestarias. Ximena Rincon paso de Energia a Economia, terminando con el biministerio de Daniel Mas, que queda solo en Mineria, y el presidente de la UDI, Guillermo Ramirez, asumio en Energia."
    },
    "sources": [
     "Emol (Dec. 18)",
     "24horas (Dec. 18)",
     "Cooperativa (Dec. 18)",
-    "Chilevision (Dec. 18)"
+    "Chilevision (Dec. 18)",
+    "El Pais Chile (Dec. 18)",
+    "Cooperativa (Dec. 18)",
+    "El Mostrador (Dec. 18)"
    ]
   },
   {
