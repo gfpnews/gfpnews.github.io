@@ -1,22 +1,164 @@
 {
  "briefs": [
   {
+   "id": "nigeria-grid-collapse-second-dec17",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Energy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nigeria grid collapses second time in two days, allocation falls to 20 MW",
+    "ja": "ナイジェリア送電網、2日で2度目の崩壊　配電量20MWに"
+   },
+   "summary": {
+    "en": "Nigeria's national grid collapsed again on Dec. 17, the second time in two days: allocation to distribution companies fell from 2,767 MW at 09:23 to 20 MW by 14:35, with generation at 254.8 MW at 14:00, ThisDay reported Dec. 18. Operator NISO blamed sudden generation loss and did not rule out sabotage, which remains unproven.",
+    "ja": "ナイジェリアの全国送電網が12月17日に再び崩壊し、2日で2度目となった。配電会社への配分は9時23分の2,767MWから14時35分に20MWまで落ち、14時の発電量は254.8MWだったとThisDayが18日に報じた。運営者NISOは急な発電喪失が原因とし、破壊工作の可能性も否定しなかったが、未証明。"
+   },
+   "sources": [
+    "ThisDay (Dec. 18)",
+    "3News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-stf-code-conduct-90days-dec18",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Law",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil STF chief gives justices 90 days to review draft code of conduct",
+    "ja": "ブラジル最高裁長官、行動規範案の検討に90日を与える",
+    "pt": "Fachin da 90 dias para ministros analisarem codigo de conduta do STF"
+   },
+   "summary": {
+    "en": "Supreme Federal Court president Edson Fachin said on Dec. 18 he received Justice Carmen Lucia's draft code of conduct for justices and gave colleagues 90 days, until March 17, to propose changes, UOL reported. The court logged 87,004 cases filed and 118,499 decisions by Dec. 17, 23,994 of them collegiate.",
+    "ja": "ブラジル連邦最高裁のファシン長官は12月18日、カルメン・ルシア判事が作成した判事行動規範案を受け取り、同僚に3月17日までの90日間で修正案を出すよう求めたとUOLが報じた。最高裁は12月17日までに87,004件を受け付け、118,499件の決定（うち合議体23,994件）を出した。"
+   },
+   "sources": [
+    "UOL (Dec. 18)"
+   ]
+  },
+  {
+   "id": "canada-carney-tariff-almost-there-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Trade",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Carney says Canada 'almost there' on US tariff deal; central bank warns on cyberattack cash",
+    "ja": "カーニー首相、米関税合意は「ほぼ到達」　中銀はサイバー攻撃時の現金備えを警告",
+    "fr": "Carney dit que le Canada est presque arrive a un accord tarifaire avec les Etats-Unis"
+   },
+   "summary": {
+    "en": "Prime Minister Mark Carney said Dec. 18 Canada is close to US tariff relief on steel, autos and lumber and will work over the holidays, though finalisation may slip to the new year; a threatened US rate of 50% on Canadian cars, trucks and parts takes effect Jan. 1. Separately, Bank of Canada Governor Tiff Macklem warned AI-enabled cyberattacks could knock payment systems out for a couple of days and advised holding a few days' cash.",
+    "ja": "カーニー首相は12月18日、鉄鋼・自動車・木材への米関税緩和に近づいており休暇中も作業するが、最終合意は新年にずれ込む可能性があると述べた。カナダ製自動車・トラック・部品への50%関税は1月1日に発効する見通し。一方、カナダ銀行のマックレム総裁は、AIを使ったサイバー攻撃で決済システムが数日止まる恐れがあるとし、数日分の現金保有を勧めた。"
+   },
+   "sources": [
+    "CBC / Radio-Canada via Bloomberg Government (Dec. 18)",
+    "Global News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-bjp-executive-delhi-dec19",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "BJP national executive opens in Delhi with about 361 delegates, four resolutions",
+    "ja": "インド与党BJP全国執行部、デリーで開幕へ　代表約361人、決議4件",
+    "hi": "BJP राष्ट्रीय कार्यकारिणी दिल्ली में शुरू, करीब 361 प्रतिनिधि"
+   },
+   "summary": {
+    "en": "India's ruling BJP holds its two-day national executive in New Delhi on Dec. 19-20, its first under president Nitin Nabin, with about 361 delegates and Prime Minister Narendra Modi attending. Four resolutions are slated on the political situation, trade deals with Canada, the US and EU, the 33% women's reservation law and economic reforms; the inaugural session starts 16:00 IST Dec. 19, so this is a preview, not an outcome.",
+    "ja": "インド与党BJPは12月19〜20日、ニティン・ナビン総裁の下で初の全国執行部をニューデリーで開く。代表は約361人でモディ首相も出席する。政治情勢、カナダ・米国・EUとの貿易合意、女性議席33%留保法、経済改革の4決議が予定される。開会は19日16時（インド時間）で、結果はまだ出ていない。"
+   },
+   "sources": [
+    "The Hindu (Dec. 18)",
+    "Tribune India (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-pm25-burning-crackdown-dec18",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Environment",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand orders open-burning crackdown as Bangkok PM2.5 averages 37.6 (single chain)",
+    "ja": "タイ、野焼き取締り強化を指示　バンコクPM2.5平均37.6（単一系統）"
+   },
+   "summary": {
+    "en": "Prime Minister Anutin Charnvirakul on Dec. 18 ordered provincial governors, especially in the north, to strictly enforce open-burning laws as haze builds. Bangkok's 24-hour PM2.5 averaged 37.6 micrograms per cubic metre at 07:00 Dec. 18, satellites showed 214 hotspots in Thailand and 498 in Cambodia, and all six Bangkok zones were on orange watch for Dec. 19, Bangkok Post reported via a summary site (single chain so far).",
+    "ja": "アヌティン首相は12月18日、煙霧の悪化を受け、特に北部の県知事に野焼き禁止法の厳格な執行を指示した。バンコクのPM2.5は18日7時時点で24時間平均37.6マイクログラム/立方メートル、衛星ではタイ国内214か所、カンボジア498か所の火点が確認され、バンコク6地区すべてが19日にオレンジ警戒となったと、要約サイト経由でBangkok Postが報じた（現時点で単一系統）。"
+   },
+   "sources": [
+    "Bangkok Post via thai.news (Dec. 19)"
+   ]
+  },
+  {
+   "id": "thailand-kok-sai-stations-827-dec18",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Environment / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand, Myanmar agree in principle on six Kok-Sai water stations; 827 Thais held (single source)",
+    "ja": "タイ・ミャンマー、コック川・サイ川の水質観測6か所で原則合意　タイ人827人拘束（単独）"
+   },
+   "summary": {
+    "en": "Foreign Minister Sihasak Phuangketkeow said Dec. 18 Thailand and Myanmar agreed in principle on six water-quality monitoring stations on the Myanmar side for the Kok and Sai rivers, with a joint working group likely in January 2027. He also said 827 Thais detained in four Myanmar prisons over scam operations are being screened, with embassy interviews set for Jan. 5-8, 2027, THE STANDARD reported (single source so far).",
+    "ja": "シハサック外相は12月18日、コック川とサイ川の水質観測所6か所をミャンマー側に置くことで原則合意し、合同作業部会は2027年1月ごろの見通しだと述べた。詐欺組織関連でミャンマーの刑務所4か所に拘束されたタイ人827人の選別も進めており、大使館面談は2027年1月5〜8日の予定だとTHE STANDARDが報じた（現時点で単独ソース）。"
+   },
+   "sources": [
+    "THE STANDARD (Dec. 18)"
+   ]
+  },
+  {
+   "id": "vietnam-resistance-80years-dec19",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Culture / Politics",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam marks 80 years since 1946 nationwide resistance call, 3,000 delegates in Hanoi",
+    "ja": "ベトナム、1946年の全国抗戦呼びかけから80年　ハノイに代表3,000人",
+    "vi": "Viet Nam ky niem 80 nam Ngay toan quoc khang chien"
+   },
+   "summary": {
+    "en": "Vietnam holds a national ceremony in Hanoi at 09:00 local time Dec. 19 marking 80 years since the Dec. 19, 1946 nationwide resistance call, with about 3,000 delegates expected at the National Convention Center and a televised candle-lighting programme at 20:00-22:00 across six sites including Hanoi, Ho Chi Minh City and Dien Bien, the government portal said.",
+    "ja": "ベトナムは12月19日9時（現地時間）、1946年12月19日の全国抗戦呼びかけから80年を記念する式典をハノイで開く。国家会議センターに代表約3,000人が集まり、20〜22時にはハノイ、ホーチミン市、ディエンビエンなど6か所でろうそく点灯のテレビ番組が行われると政府ポータルが伝えた。"
+   },
+   "sources": [
+    "Bao Chinh Phu (Dec. 18)",
+    "VietnamPlus (Dec. 18)"
+   ]
+  },
+  {
    "id": "ceuta-eu-migration-827-dec18",
    "region": "Europe",
    "place": "Ceuta, Spain",
    "field": "Migration",
-   "date": "2026-12-18",
-   "tag": "REPORTED",
+   "date": "2026-12-14",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "EU grants 82.7 million euros for migrant reception and returns in Ceuta (single source)",
-    "ja": "EU、セウタの移民受入れ・送還に8270万ユーロ（単一ソース）",
+    "en": "EU approved 82.7 million euros for migrant reception in Ceuta, Spain says (Dec. 14)",
+    "ja": "EU、セウタ移民受入れに8270万ユーロ承認　スペイン政府（12月14日）",
     "fr": "L'UE accorde 82,7 millions d'euros pour l'accueil et le retour des migrants a Ceuta"
    },
    "summary": {
-    "en": "EU emergency migration funding of 82.7 million euros through July 2027 will support 488 places at Ceuta's temporary migrant centre, 4,420 additional provisional places and up to 600 places for unaccompanied minors, plus return arrangements, APAnews reported citing Spain's migration ministry. Single source so far.",
-    "ja": "2027年7月までのEU緊急移民資金8270万ユーロが、セウタの一時収容センター488人分、追加の暫定4,420人分、付き添いのない未成年者最大600人分の受入れと送還手続きに充てられると、スペイン移民省を引いてAPAnewsが報じた。現時点で単一ソース。"
+    "en": "Spain's La Moncloa said on Dec. 14 the EU approved 82.7 million euros in emergency AMIF funding, covering up to 100% of eligible costs through July 2027, including 488 additional places at Ceuta's temporary migrant centre, 4,420 complementary places and 600 places for unaccompanied minors. This corrects an earlier Dec. 18 single-source dating.",
+    "ja": "スペイン首相府は12月14日、EUが緊急AMIF資金8270万ユーロを承認し、2027年7月まで対象費用の最大100%を賄い、セウタ一時収容センター488人分、補完4,420人分、付き添いのない未成年者600人分を含むと発表した。12月18日付単一ソースとした先行報道の日付を訂正する。"
    },
    "sources": [
+    "La Moncloa (Dec. 14)",
     "APAnews (Dec. 18)"
    ]
   },
@@ -28,16 +170,17 @@
    "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "EU withholds 1.555 billion euros from Spain's final recovery payment (single source)",
-    "ja": "EU、スペインの復興基金最終支払いから15億5500万ユーロを留保（単一ソース）",
+    "en": "EU withholds 1.555 billion euros from Spain's final recovery payment",
+    "ja": "EU、スペインの復興基金最終支払いから15億5500万ユーロを留保",
     "es": "La UE retiene 1.555 millones de euros del pago final de recuperacion de Espana"
    },
    "summary": {
-    "en": "The European Commission withheld 1.555 billion euros from Spain's final post-pandemic recovery instalment after finding seven commitments unmet, including a lobbying law, Brussels Signal reported citing Europa Press. Spain met 93 of 97 milestones and 48 of 51 targets in an instalment assessed at 17.192 billion euros in grants plus 4.130 billion in loans, and has two months to submit evidence. Single source so far.",
-    "ja": "欧州委員会は、ロビー活動法など7つの約束が未履行として、スペインのコロナ復興基金最終分割払いから15億5500万ユーロを留保したと、Europa Pressを引いてBrussels Signalが報じた。スペインは助成171億9200万ユーロと融資41億3000万ユーロの分割払いで97のマイルストーン中93、51の目標中48を達成し、証拠提出に2か月の猶予がある。現時点で単一ソース。"
+    "en": "The European Commission withheld 1.555 billion euros from Spain's final post-pandemic recovery instalment after finding seven commitments unmet, including a lobbying law, Brussels Signal reported citing Europa Press. Spain met 93 of 97 milestones and 48 of 51 targets in an instalment assessed at 17.192 billion euros in grants plus 4.130 billion in loans, and has two months to submit evidence. A second outlet, Diario Empresas, reported the same withholding; the Commission primary assessment was not located, so this stays REPORTED.",
+    "ja": "欧州委員会は、ロビー活動法など7つの約束が未履行として、スペインのコロナ復興基金最終分割払いから15億5500万ユーロを留保したと、Europa Pressを引いてBrussels Signalが報じた。スペインは助成171億9200万ユーロと融資41億3000万ユーロの分割払いで97のマイルストーン中93、51の目標中48を達成し、証拠提出に2か月の猶予がある。Diario Empresasも同じ留保を報じた。欧州委員会の一次評価は確認できていないためREPORTEDのまま。"
    },
    "sources": [
-    "Brussels Signal citing Europa Press (Dec. 18)"
+    "Brussels Signal citing Europa Press (Dec. 18)",
+    "Diario Empresas (Dec. 18)"
    ]
   },
   {
@@ -449,17 +592,18 @@
    "place": "Tokyo, Japan",
    "field": "Cybersecurity",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "FamilyMart Japan says about 360,000 copier-app print records may have leaked in unauthorized access",
-    "ja": "ファミリーマート、コピー機アプリの印刷情報約36万件が漏洩した恐れ"
+    "en": "FamilyMart print-app breach may have exposed 365,303 records, second source confirms",
+    "ja": "ファミリーマート印刷アプリ侵害、365,303件漏洩の恐れ　第2ソース確認"
    },
    "summary": {
-    "en": "FamilyMart announced on Dec. 18 that unauthorized third-party access to its in-store multi-copier printing app may have leaked part of users' print information, with about 360,000 records potentially affected, Nikkei reported (single source so far).",
-    "ja": "ファミリーマートは12月18日、店内マルチコピー機の印刷アプリへの第三者の不正アクセスにより、印刷情報の一部が漏洩した恐れがあり、対象は約36万件に上ると発表したと日経が報じた（現時点で単独ソース）。"
+    "en": "FamilyMart and Sharp Marketing Japan said Dec. 18 unauthorised access to the Famima Network Print app may have leaked print numbers and preview thumbnails for up to 365,303 uploads made Nov. 30 14:47-Dec. 16 11:40 JST. The app, suspended Dec. 17, stored no names, addresses, phone numbers or card data, but uploaded documents could contain personal information; no secondary damage was confirmed. Nikkei rounded the figure to about 360,000; Chunichi/Tokyo Shimbun gave the exact count.",
+    "ja": "ファミリーマートとシャープマーケティングジャパンは12月18日、Famima Network Printアプリへの不正アクセスにより、11月30日14時47分から12月16日11時40分までの印刷365,303件分の印刷番号とプレビュー画像が漏洩した恐れがあると発表した。アプリは17日に停止され、氏名・住所・電話番号・カード情報は保存されていなかったが、文書自体に個人情報が含まれる可能性がある。二次被害は確認されていない。日経は約36万件、中日・東京新聞は正確な件数を報じた。"
    },
    "sources": [
-    "Nikkei (Dec. 18)"
+    "Nikkei (Dec. 18)",
+    "Chunichi Shimbun / Tokyo Shimbun (Dec. 18-19)"
    ]
   },
   {
@@ -9106,9 +9250,71 @@
    ]
   }
  ],
- "edition": "2026-12-19 08:11 JST",
+ "edition": "2026-12-19 08:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-zelensky-continuous-ceasefire-dec24-jan8-dec18",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "War / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zelensky backs continuous Dec. 24-Jan. 8 ceasefire, proposes Abu Dhabi talks after holidays",
+    "ja": "ゼレンスキー大統領、12月24日〜1月8日の連続停戦を支持　休暇後のアブダビ協議を提案",
+    "uk": "Зеленський підтримав безперервне припинення вогню 24 грудня - 8 січня"
+   },
+   "summary": {
+    "en": "President Volodymyr Zelensky said on Dec. 18 Ukraine supports a continuous ceasefire from Dec. 24 to Jan. 8, merging three agreed holiday truces, and has discussed it with the US negotiating team; envoy Steve Witkoff may have conveyed it to Moscow, but Kyiv has heard no positive signal from Russia. Zelensky told President Donald Trump he wants the ceasefire extended beyond Jan. 8, said it should cover all Ukraine including the Black Sea, and proposed another US-mediated round with Russia in Abu Dhabi after the holidays. The three truces run Dec. 24-26, Dec. 31-Jan. 2 and Jan. 6-8.",
+    "ja": "ゼレンスキー大統領は12月18日、合意済みの3つの休暇停戦をつなぐ12月24日から1月8日までの連続停戦をウクライナが支持し、米交渉チームと協議したと語った。ウィトコフ特使がモスクワに伝えた可能性があるが、ロシアから前向きな反応は聞いていないという。トランプ大統領には1月8日以降への延長を提案し、停戦は黒海を含むウクライナ全土を対象とすべきだと述べた。休暇後にアブダビで米仲介のロシアとの協議再開も提案した。3つの停戦は12月24〜26日、12月31日〜1月2日、1月6〜8日。"
+   },
+   "sources": [
+    "Hromadske (Dec. 18)",
+    "Anadolu Agency (Dec. 18)",
+    "Ukrinform (Dec. 18)"
+   ]
+  },
+  {
+   "id": "nz-loafers-lodge-four-guilty-dec18",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Law",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Four found guilty of manslaughter over 2023 Loafers Lodge fire that killed five",
+    "ja": "2023年のローファーズ・ロッジ火災で4人に過失致死の有罪評決　5人死亡"
+   },
+   "summary": {
+    "en": "A Wellington High Court jury on Dec. 18 found four people guilty of manslaughter over the May 2023 Loafers Lodge boarding-house fire in Newtown, in which five residents died after an arsonist set the building alight. Director Gregory Mein, property manager Marie Murphy, fire warden Glenn McAllister and resident worker Barry Collins were each convicted on five counts relating to fire-safety systems and management, after a trial of about two months; all had pleaded not guilty. They were remanded on bail for sentencing on March 24, 2027. The arsonist was sentenced to life imprisonment for murder last year.",
+    "ja": "ウェリントン高等裁判所の陪審は12月18日、2023年5月にニュータウンの寄宿舎ローファーズ・ロッジで放火により入居者5人が死亡した火災をめぐり、4人に過失致死の有罪評決を出した。経営者グレゴリー・マイン氏、管理人マリー・マーフィー氏、防火管理者グレン・マカリスター氏、入居者で勤務していたバリー・コリンズ氏は、防火設備と管理に関する各5件で有罪となった。裁判は約2か月、全員が無罪を主張していた。保釈のまま2027年3月24日に量刑が言い渡される。放火犯は昨年、殺人で終身刑を受けた。"
+   },
+   "sources": [
+    "1News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-care-fees-record-5pct-fy27-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy / Health",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan plans record care-fee rise: over 3% plus subsidies for effective 5% range in FY2027",
+    "ja": "介護報酬、2027年度に過去最高の引き上げへ　3%超＋補助金で実質5%台"
+   },
+   "summary": {
+    "en": "Japan's health ministry has settled on raising long-term care fees by more than 3% in fiscal 2027, above the previous record 3.0% in FY2009, and adding provider subsidies for an effective rise in the 5% range, Kyodo reported via regional papers on Dec. 19, citing sources on Dec. 18; Nikkei reported the same direction on Dec. 18. The increase aims to cover inflation and wage rises, would apply for two years through FY2028 rather than the usual three, and final figures are to be set in talks next week between the health and finance ministers. Expanding the 20% copayment tier for care-insurance users is also in final adjustment.",
+    "ja": "厚生労働省は2027年度の介護報酬を、過去最高だった2009年度の3.0%を超える3%超引き上げ、事業所への補助金を上乗せして実質5%台とする方針を固めたと、18日の関係者取材として共同通信が19日に報じた。日経も18日に同じ方向を報じた。物価高騰と賃上げへの対応が目的で、通常3年ごとの改定を2028年度までの2年間適用とし、詳細は来週の厚労相と財務相の会談で決める。介護保険の自己負担2割の対象拡大も最終調整に入った。"
+   },
+   "sources": [
+    "Kyodo via Ryukyu Shimpo (Dec. 19)",
+    "Nikkei (Dec. 18)",
+    "Yomiuri Shimbun (Dec. 18)"
+   ]
+  },
   {
    "id": "un-caretaker-secretary-general-dec18",
    "region": "North America",
