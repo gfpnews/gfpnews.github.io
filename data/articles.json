@@ -1,6 +1,113 @@
 {
  "briefs": [
   {
+   "id": "vietnam-central-rain-200mm-dec19",
+   "region": "Asia",
+   "place": "Central Vietnam",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Central Vietnam braces for over 200 mm of rain Dec. 19-21 as cold surge hits north",
+    "ja": "ベトナム中部、12月19〜21日に200ミリ超の雨の恐れ　北部は強い寒気",
+    "vi": "Miền Trung mưa lớn trên 200mm từ đêm 19 đến 21/12, miền Bắc rét đậm"
+   },
+   "summary": {
+    "en": "Vietnam's national forecast centre expects heavy rain from the night of Dec. 19 to Dec. 21 from Ha Tinh to Gia Lai, commonly 50-110 mm and locally over 200 mm, with flash-flood and landslide warnings. Northern Vietnam turned severely cold from Dec. 19, with lows commonly 8-11C and below 6C in the mountains, Hanoi at 9-11C, and 3-5 metre waves in the Gulf of Tonkin.",
+    "ja": "ベトナム国家気象予報センターによると、12月19日夜から21日にかけてハティンからザライまで大雨となり、一般に50〜110ミリ、局地的に200ミリ超の雨量が見込まれ、鉄砲水や土砂崩れへの警戒が呼びかけられている。北部は19日から厳しい寒さとなり、最低気温は一般に8〜11度、山地では6度未満、ハノイは9〜11度で、トンキン湾では波高3〜5メートルが予想される。",
+    "vi": "Trung tâm Dự báo khí tượng thủy văn quốc gia dự báo từ đêm 19 đến 21/12, từ Hà Tĩnh đến Gia Lai có mưa lớn, phổ biến 50-110mm, có nơi trên 200mm, cảnh báo lũ quét và sạt lở đất. Bắc Bộ rét đậm từ ngày 19/12, nhiệt độ thấp nhất phổ biến 8-11 độ C, vùng núi dưới 6 độ C, Hà Nội 9-11 độ C, vịnh Bắc Bộ sóng cao 3-5m."
+   },
+   "sources": [
+    "Tien Phong (Dec. 18-19)",
+    "VOV (Dec. 18-19)"
+   ]
+  },
+  {
+   "id": "us-alabama-cincinnati-gasparilla-34-20-dec18",
+   "region": "North America",
+   "place": "Tampa, Florida, USA",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Alabama leads Cincinnati 34-20 late in Gasparilla Bowl as Russell throws bowl-record four touchdowns",
+    "ja": "アラバマ、ガスパリラボウル終盤でシンシナティに34-20とリード　ラッセルがボウル記録4TD",
+    "es": "Alabama lidera 34-20 a Cincinnati al final del Gasparilla Bowl con cuatro touchdowns récord de Russell"
+   },
+   "summary": {
+    "en": "No. 13 Alabama led Cincinnati 34-20 with 6:41 left in the fourth quarter of the Gasparilla Bowl in Tampa on Dec. 18, not yet a final score at the time of reporting. Keelon Russell had thrown four touchdown passes, a Gasparilla Bowl record, going 22-for-31 for 259 yards when his fourth score, a 17-yarder to Cederian Morgan, made it 34-17.",
+    "ja": "12月18日にタンパで行われたガスパリラボウルで、13位アラバマは第4クォーター残り6分41秒時点でシンシナティに34-20とリードしていた（報道時点では最終スコアではない）。キーロン・ラッセルはボウル記録となる4本のタッチダウンパスを決め、4本目となるセデリアン・モーガンへの17ヤードTD時点で22/31、259ヤードだった。",
+    "es": "Alabama, número 13, lideraba 34-20 a Cincinnati a falta de 6:41 en el último cuarto del Gasparilla Bowl en Tampa el 18 de diciembre, sin que fuera aún el marcador final. Keelon Russell había lanzado cuatro pases de touchdown, récord del Gasparilla Bowl, con 22 de 31 para 259 yardas cuando su cuarto touchdown, de 17 yardas a Cederian Morgan, puso el 34-17."
+   },
+   "sources": [
+    "Cincinnati.com live updates (Dec. 18)",
+    "Roll Tide Wire live updates (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-wang-yi-waico-shanghai-dec19",
+   "region": "Asia",
+   "place": "Shanghai, China",
+   "field": "Diplomacy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Wang Yi to attend World AI Cooperation Organization council session in Shanghai on Dec. 19",
+    "ja": "王毅外相、12月19日に上海で世界人工知能協力機構の理事会に出席へ",
+    "zh": "王毅将于12月19日在上海出席世界人工智能合作组织理事会会议"
+   },
+   "summary": {
+    "en": "China's Foreign Ministry announced on Dec. 18 that Foreign Minister Wang Yi would attend the plenary council session of the World Artificial Intelligence Cooperation Organization in Shanghai on Dec. 19 (single secondary source so far; outcome pending). At the same briefing Beijing opposed the EU's Dec. 17 22nd Russia sanctions package and said it would closely watch Japan's new security documents.",
+    "ja": "中国外務省は12月18日、王毅外相が12月19日に上海で開かれる世界人工知能協力機構の理事会全体会議に出席すると発表した（現時点で二次ソース単独、結果は未確認）。同じ会見で北京はEUが12月17日に採択した対ロシア第22次制裁に反対し、日本の新たな安保関連文書を注視すると述べた。",
+    "zh": "中国外交部12月18日宣布，外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议（目前为单一二手来源，结果待确认）。在同日记者会上，北京反对欧盟12月17日通过的第22轮对俄制裁，并表示将密切关注日本新的安保文件。"
+   },
+   "sources": [
+    "GSM News citing Chinese Foreign Ministry (Dec. 18)"
+   ]
+  },
+  {
+   "id": "france-william-sheller-dies-80-dec18",
+   "region": "Europe",
+   "place": "France",
+   "field": "Culture",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "French singer-composer William Sheller dies at 80",
+    "ja": "フランスの歌手・作曲家ウィリアム・シェレール氏が80歳で死去",
+    "fr": "Le chanteur-compositeur William Sheller est mort à 80 ans"
+   },
+   "summary": {
+    "en": "French singer-composer William Sheller, known for \"Un homme heureux\" and \"Le carnet a spirale\", died in his sleep aged 80, his daughter announced on Dec. 18 (single outlet family so far).",
+    "ja": "「Un homme heureux」や「Le carnet a spirale」で知られるフランスの歌手・作曲家ウィリアム・シェレール氏が80歳で眠るように死去したと、娘が12月18日に発表した（現時点で単一メディア系ソース）。",
+    "fr": "Le chanteur-compositeur français William Sheller, connu pour « Un homme heureux » et « Le carnet à spirale », est mort dans son sommeil à l'âge de 80 ans, a annoncé sa fille le 18 décembre (source unique pour le moment)."
+   },
+   "sources": [
+    "Europe 1 (Dec. 18)"
+   ]
+  },
+  {
+   "id": "australia-women-odi-srilanka-washedout-dec18",
+   "region": "Oceania",
+   "place": "Dambulla, Sri Lanka",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Australia women's second ODI against Sri Lanka washed out in Dambulla at 170 for 1",
+    "ja": "豪女子クリケット、スリランカとの第2戦ODIはダンブッラで雨天中止　170/1時点",
+    "es": "El segundo ODI femenino de Australia contra Sri Lanka se suspende por lluvia en Dambulla con 170-1"
+   },
+   "summary": {
+    "en": "The second women's ODI between Australia and Sri Lanka in Dambulla on Dec. 18 ended with no result after rain, with Australia 170 for 1 in 27.2 overs (Phoebe Litchfield 87, Georgia Voll 73 not out). Australia lead the series 1-0, with the final match on Sunday (single roundup citing ABC).",
+    "ja": "12月18日にダンブッラで行われた豪女子クリケットのスリランカ戦第2戦ODIは雨でノーリザルトとなった。オーストラリアは27.2オーバーで170/1（フィービー・リッチフィールド87、ジョージア・ヴォル73ノットアウト）だった。シリーズはオーストラリアが1-0でリードし、最終戦は日曜に行われる（ABCを引用した単一ラウンドアップ）。",
+    "es": "El segundo ODI femenino entre Australia y Sri Lanka en Dambulla el 18 de diciembre terminó sin resultado por la lluvia, con Australia en 170-1 en 27,2 overs (Phoebe Litchfield 87, Georgia Voll 73 no eliminada). Australia lidera la serie 1-0 y el último partido es el domingo (única recopilación que cita a ABC)."
+   },
+   "sources": [
+    "Down Under Voices roundup citing ABC (Dec. 19)"
+   ]
+  },
+  {
    "id": "china-yaogan50-05-launch-dec19",
    "region": "Asia",
    "place": "Taiyuan, China",
@@ -8866,7 +8973,7 @@
    ]
   }
  ],
- "edition": "2026-12-19 07:11 JST",
+ "edition": "2026-12-19 07:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
   {
@@ -8895,6 +9002,73 @@
     "Times of Israel liveblog (Dec. 18)",
     "AP (Dec. 18)",
     "Korea Times (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-kioxia-toshiba-philippines-ssd-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan / Philippines",
+   "field": "Business",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kioxia to buy Toshiba's Philippine SSD assembly plant for over 30 billion yen, taking on about 1,400 staff",
+    "ja": "キオクシア、東芝のフィリピンSSD組立工場を300億円超で買収へ　従業員約1,400人引き継ぎ",
+    "ko": "키옥시아, 도시바 필리핀 SSD 조립공장 300억엔 이상에 인수…직원 약 1,400명 승계"
+   },
+   "summary": {
+    "en": "Kioxia Holdings said on Dec. 18 it had signed an agreement to acquire all shares of a new company spun off from Toshiba Information Equipment (Philippines), which assembles solid-state drives, bringing outsourced production in-house as AI-driven demand grows. The deal is expected to close in November 2027 and Kioxia will take over about 1,400 employees; the price was not disclosed, with Nikkei estimating more than 30 billion yen (about $186 million). The plant handles about half of the SSD assembly Kioxia currently outsources and would become its first overseas production base since separating from Toshiba in 2018.",
+    "ja": "キオクシアホールディングスは12月18日、東芝情報機器フィリピン社から分離する新会社の全株式を取得する契約を結んだと発表した。ソリッド・ステート・ドライブ（SSD）の組み立てを内製化し、AI需要の拡大に対応する。買収完了は2027年11月の見通しで、従業員約1,400人を引き継ぐ。買収額は非公表で、日経は300億円超と推定している。同工場はキオクシアが現在外注するSSD組み立ての約半分を担い、2018年の東芝からの独立後初の海外生産拠点となる。",
+    "ko": "키옥시아홀딩스는 12월 18일 도시바정보기기필리핀에서 분리되는 신설회사의 전 주식을 인수하는 계약을 체결했다고 발표했다. 솔리드스테이트드라이브(SSD) 조립을 내재화해 AI 수요 확대에 대응한다. 인수 완료는 2027년 11월 예정이며 직원 약 1,400명을 승계한다. 인수 금액은 비공개로, 닛케이는 300억엔 이상으로 추정했다. 이 공장은 키옥시아가 현재 외주하는 SSD 조립의 약 절반을 맡고 있으며, 2018년 도시바에서 독립한 뒤 첫 해외 생산거점이 된다."
+   },
+   "sources": [
+    "Nikkei Asia (Dec. 18)",
+    "Yonhap (Dec. 18)",
+    "IT Home citing Kioxia announcement (Dec. 18)"
+   ]
+  },
+  {
+   "id": "canada-defence-investment-agency-crown-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada makes Defence Investment Agency a Crown corporation under new defence act",
+    "ja": "カナダ、防衛投資庁を新たな防衛法で国営企業化",
+    "fr": "Le Canada transforme l'Agence d'investissement pour la défense en société d'État"
+   },
+   "summary": {
+    "en": "Prime Minister Mark Carney announced on Dec. 18 that Bill C-40, the Strengthening Canada's Defence Sector Act, received Royal Assent on Dec. 16, enabling the Defence Investment Agency to become a Crown corporation, the Canadian Corporation for Defence Investment. Current chief executive Doug Guzman is to become executive chair, with a search for a new CEO in the new year.",
+    "ja": "カナダのマーク・カーニー首相は12月18日、防衛部門強化法（法案C-40）が12月16日に国王裁可を受け、防衛投資庁が国営企業「カナダ防衛投資公社」になることが可能になったと発表した。現最高経営責任者のダグ・グズマン氏は執行会長となり、新CEOの選考は年明けに行われる。",
+    "fr": "Le premier ministre Mark Carney a annoncé le 18 décembre que le projet de loi C-40, Loi sur le renforcement du secteur de la défense du Canada, avait reçu la sanction royale le 16 décembre, permettant à l'Agence d'investissement pour la défense de devenir une société d'État. L'actuel président-directeur général Doug Guzman deviendra président exécutif, et la recherche d'un nouveau PDG aura lieu dans la nouvelle année."
+   },
+   "sources": [
+    "Prime Minister of Canada (Dec. 18)",
+    "Rig Toolbox (Dec. 18)"
+   ]
+  },
+  {
+   "id": "europe-handball-france-norway-germany-final-dec18",
+   "region": "Europe",
+   "place": "Katowice, Poland",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France dethrone Norway 33-32 after extra time to set up women's handball final against Germany",
+    "ja": "フランス、延長でノルウェーを33-32で破り女子ハンドボール欧州選手権決勝へ　相手はドイツ",
+    "fr": "La France bat la Norvège 33-32 après prolongation et affrontera l'Allemagne en finale de l'Euro de handball"
+   },
+   "summary": {
+    "en": "France beat defending champions Norway 33-32 after extra time in Katowice on Dec. 18 (28-28 in regulation, 15-15 at half-time), ending Norway's 18-match EHF EURO winning streak; Sarah Bouktit scored seven for France and Henny Reistad 13 for Norway. Germany beat Hungary 29-25 in the other semi-final to reach their first final in 32 years. The final is on Sunday at 18:00, with Norway playing Hungary for bronze at 15:15; the winner also qualifies for Los Angeles 2028.",
+    "ja": "フランスは12月18日、カトヴィツェで前回王者ノルウェーを延長戦の末33-32（通常時間28-28、前半15-15）で破り、ノルウェーのEHFユーロ18連勝を止めた。フランスはサラ・ブクティが7得点、ノルウェーはヘニー・レイスタが13得点。もう一方の準決勝ではドイツがハンガリーを29-25で破り、32年ぶりの決勝進出を決めた。決勝は日曜18時、3位決定戦は同15時15分で、優勝チームはロサンゼルス2028出場権も得る。",
+    "fr": "La France a battu la Norvège, tenante du titre, 33-32 après prolongation le 18 décembre à Katowice (28-28 à la fin du temps réglementaire, 15-15 à la mi-temps), mettant fin à la série de 18 victoires norvégiennes à l'Euro EHF. Sarah Bouktit a marqué sept buts pour la France, Henny Reistad 13 pour la Norvège. L'Allemagne a battu la Hongrie 29-25 dans l'autre demi-finale et atteint sa première finale depuis 32 ans. La finale aura lieu dimanche à 18h00 ; la gagnante se qualifiera aussi pour Los Angeles 2028."
+   },
+   "sources": [
+    "EHF (Dec. 18)",
+    "IHF (Dec. 18)"
    ]
   },
   {
