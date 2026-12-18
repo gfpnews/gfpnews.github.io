@@ -1,6 +1,145 @@
 {
  "briefs": [
   {
+   "id": "ceuta-eu-migration-827-dec18",
+   "region": "Europe",
+   "place": "Ceuta, Spain",
+   "field": "Migration",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU grants 82.7 million euros for migrant reception and returns in Ceuta (single source)",
+    "ja": "EU、セウタの移民受入れ・送還に8270万ユーロ（単一ソース）",
+    "fr": "L'UE accorde 82,7 millions d'euros pour l'accueil et le retour des migrants a Ceuta"
+   },
+   "summary": {
+    "en": "EU emergency migration funding of 82.7 million euros through July 2027 will support 488 places at Ceuta's temporary migrant centre, 4,420 additional provisional places and up to 600 places for unaccompanied minors, plus return arrangements, APAnews reported citing Spain's migration ministry. Single source so far.",
+    "ja": "2027年7月までのEU緊急移民資金8270万ユーロが、セウタの一時収容センター488人分、追加の暫定4,420人分、付き添いのない未成年者最大600人分の受入れと送還手続きに充てられると、スペイン移民省を引いてAPAnewsが報じた。現時点で単一ソース。"
+   },
+   "sources": [
+    "APAnews (Dec. 18)"
+   ]
+  },
+  {
+   "id": "spain-eu-recovery-withhold-1555-dec18",
+   "region": "Europe",
+   "place": "Brussels / Madrid",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "EU withholds 1.555 billion euros from Spain's final recovery payment (single source)",
+    "ja": "EU、スペインの復興基金最終支払いから15億5500万ユーロを留保（単一ソース）",
+    "es": "La UE retiene 1.555 millones de euros del pago final de recuperacion de Espana"
+   },
+   "summary": {
+    "en": "The European Commission withheld 1.555 billion euros from Spain's final post-pandemic recovery instalment after finding seven commitments unmet, including a lobbying law, Brussels Signal reported citing Europa Press. Spain met 93 of 97 milestones and 48 of 51 targets in an instalment assessed at 17.192 billion euros in grants plus 4.130 billion in loans, and has two months to submit evidence. Single source so far.",
+    "ja": "欧州委員会は、ロビー活動法など7つの約束が未履行として、スペインのコロナ復興基金最終分割払いから15億5500万ユーロを留保したと、Europa Pressを引いてBrussels Signalが報じた。スペインは助成171億9200万ユーロと融資41億3000万ユーロの分割払いで97のマイルストーン中93、51の目標中48を達成し、証拠提出に2か月の猶予がある。現時点で単一ソース。"
+   },
+   "sources": [
+    "Brussels Signal citing Europa Press (Dec. 18)"
+   ]
+  },
+  {
+   "id": "nz-tauranga-boat-explosion-dec18",
+   "region": "Oceania",
+   "place": "Tauranga, New Zealand",
+   "field": "Incident",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vacuum explosion on boat at Tauranga marina leaves one critical, one serious",
+    "ja": "タウランガのマリーナで船内掃除機が爆発、1人重体・1人重傷"
+   },
+   "summary": {
+    "en": "A vacuum cleaner exploded inside a boat at Sulphur Point marina in Tauranga just after 13:00 on Dec. 18; one person was airlifted in critical condition to Waikato Hospital and another taken seriously injured to Tauranga Hospital, RNZ reported. The cause is still reported, not confirmed.",
+    "ja": "タウランガのサルファー・ポイント・マリーナで12月18日13時過ぎ、船内の掃除機が爆発し、1人が重体でワイカト病院へ空輸、もう1人が重傷でタウランガ病院へ搬送されたとRNZが報じた。原因は未確定。"
+   },
+   "sources": [
+    "RNZ (Dec. 18)",
+    "SunLive (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-poderdata-disapproval-dec18",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Majorities in Brazil disapprove of Congress and Supreme Court, PoderData poll finds",
+    "ja": "ブラジル、議会と最高裁への不信任が多数　PoderData調査",
+    "pt": "Maioria desaprova Congresso e STF, diz PoderData"
+   },
+   "summary": {
+    "en": "A PoderData poll released Dec. 18 found 65% disapprove of the Chamber of Deputies against 16% approve, 64% disapprove of the Senate against 19%, and 58% disapprove of the Supreme Court against 28%. The survey covered 2,400 people in 675 municipalities on Dec. 12-15.",
+    "ja": "12月18日に公表されたPoderData調査では、下院への不信任が65%（信任16%）、上院が64%（同19%）、連邦最高裁が58%（同28%）だった。調査は12月12〜15日に675自治体の2,400人を対象とした。"
+   },
+   "sources": [
+    "UOL / PoderData (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-sanctions-cuba-5-11-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Foreign policy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US sanctions five people and 11 entities linked to Cuba, including Havin Bank (single source)",
+    "ja": "米国、キューバ関連の5人・11団体に制裁　ハビン銀行含む（単一ソース）",
+    "es": "EEUU sanciona a cinco personas y 11 entidades vinculadas a Cuba, incluido Havin Bank"
+   },
+   "summary": {
+    "en": "The US State Department on Dec. 18 sanctioned five people and 11 entities linked to Cuba, including Albus SA and Sumai SA, Cuba-China solar-panel importers, and UK-based Havin Bank, majority-owned by Cuba's central bank, EFE reported. Single source so far.",
+    "ja": "米国務省は12月18日、キューバと中国の太陽光パネル輸入業者アルブスSAとスマイSA、キューバ中央銀行が過半を保有する英ハビン銀行を含む、キューバ関連の5人と11団体に制裁を科したとEFEが報じた。現時点で単一ソース。"
+   },
+   "sources": [
+    "EFE via ABC Color (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-luhansk-minibus-toll-4-dec18",
+   "region": "Europe",
+   "place": "Luhansk, Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Luhansk minibus strike toll rises to four, Russian-installed authorities say; five wounded in Dnipropetrovsk",
+    "ja": "ルハンスクのミニバス攻撃、死者4人に　ドニプロペトロウスクでは5人負傷"
+   },
+   "summary": {
+    "en": "Moscow-installed Luhansk head Leonid Pasechnik reported three killed and eight wounded in a Dec. 18 morning rush-hour minibus strike; later reporting said a 59-year-old woman died in intensive care, raising the toll to four, with wounded figures varying between seven and eight and no Ukrainian confirmation found. Dnipropetrovsk regional chief Oleksandr Hanzha said a Russian attack wounded five and damaged a school and a church.",
+    "ja": "ロシアが任命したルハンスク州トップのパセチニク氏は18日朝のラッシュ時のミニバス攻撃で3人死亡8人負傷と発表し、その後59歳女性が集中治療室で死亡して死者は4人になったと報じられた。負傷者は7〜8人と幅があり、ウクライナ側の確認は得られていない。ドニプロペトロウスク州知事はロシアの攻撃で5人が負傷し学校と教会が損傷したと発表した。"
+   },
+   "sources": [
+    "TRT World (Dec. 18)",
+    "Xinhua (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ioc-athletes-guide-female-category-dec18",
+   "region": "Europe",
+   "place": "Lausanne, Switzerland",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "IOC publishes athletes' guide to SRY screening for female category from LA28",
+    "ja": "IOC、LA28からの女子カテゴリSRY検査に関する選手ガイドを公表"
+   },
+   "summary": {
+    "en": "The IOC on Dec. 18 published an 11-section athletes' guide to its March 2026 policy limiting the female category at IOC events to biological females, determined by one-time SRY gene screening from LA28 onwards. Eligibility for LA28 must be confirmed by federations no later than June 26, 2028.",
+    "ja": "IOCは12月18日、2026年3月に採択した、IOC大会の女子カテゴリを生物学的女性に限り一回限りのSRY遺伝子検査で判定する方針（LA28から適用）について、11部構成の選手ガイドを公表した。LA28の資格確認は2028年6月26日までに各連盟が行う。"
+   },
+   "sources": [
+    "IOC / Olympics.com (Dec. 18)"
+   ]
+  },
+  {
    "id": "vietnam-central-rain-200mm-dec19",
    "region": "Asia",
    "place": "Central Vietnam",
@@ -28,20 +167,21 @@
    "place": "Tampa, Florida, USA",
    "field": "Sport",
    "date": "2026-12-18",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Alabama leads Cincinnati 34-20 late in Gasparilla Bowl as Russell throws bowl-record four touchdowns",
-    "ja": "アラバマ、ガスパリラボウル終盤でシンシナティに34-20とリード　ラッセルがボウル記録4TD",
+    "en": "Alabama beats Cincinnati 37-27 in Gasparilla Bowl as Russell throws bowl-record four touchdowns",
+    "ja": "アラバマ、ガスパリラボウルでシンシナティに37-27勝利　ラッセルがボウル記録4TD",
     "es": "Alabama lidera 34-20 a Cincinnati al final del Gasparilla Bowl con cuatro touchdowns récord de Russell"
    },
    "summary": {
-    "en": "No. 13 Alabama led Cincinnati 34-20 with 6:41 left in the fourth quarter of the Gasparilla Bowl in Tampa on Dec. 18, not yet a final score at the time of reporting. Keelon Russell had thrown four touchdown passes, a Gasparilla Bowl record, going 22-for-31 for 259 yards when his fourth score, a 17-yarder to Cederian Morgan, made it 34-17.",
-    "ja": "12月18日にタンパで行われたガスパリラボウルで、13位アラバマは第4クォーター残り6分41秒時点でシンシナティに34-20とリードしていた（報道時点では最終スコアではない）。キーロン・ラッセルはボウル記録となる4本のタッチダウンパスを決め、4本目となるセデリアン・モーガンへの17ヤードTD時点で22/31、259ヤードだった。",
-    "es": "Alabama, número 13, lideraba 34-20 a Cincinnati a falta de 6:41 en el último cuarto del Gasparilla Bowl en Tampa el 18 de diciembre, sin que fuera aún el marcador final. Keelon Russell había lanzado cuatro pases de touchdown, récord del Gasparilla Bowl, con 22 de 31 para 259 yardas cuando su cuarto touchdown, de 17 yardas a Cederian Morgan, puso el 34-17."
+    "en": "No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl in Tampa on Dec. 18 to finish 10-3. Keelon Russell threw four touchdown passes, a Gasparilla Bowl record; Zion Johnson's 64-yard touchdown run with 1:00 left cut the margin to ten before Alabama recovered the onside kick and knelt out the clock.",
+    "ja": "13位アラバマは12月18日、タンパのガスパリラボウルでシンシナティに37-27で勝ち、10勝3敗でシーズンを終えた。キーロン・ラッセルはボウル記録の4タッチダウンパス。残り1分にザイオン・ジョンソンの64ヤードTDランで10点差となったが、アラバマがオンサイドキックを回収して逃げ切った。"
    },
    "sources": [
     "Cincinnati.com live updates (Dec. 18)",
-    "Roll Tide Wire live updates (Dec. 18)"
+    "Roll Tide Wire live updates (Dec. 18)",
+    "USA Today (Dec. 18)",
+    "Cincinnati.com (Dec. 18)"
    ]
   },
   {
@@ -71,19 +211,20 @@
    "place": "France",
    "field": "Culture",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
     "en": "French singer-composer William Sheller dies at 80",
     "ja": "フランスの歌手・作曲家ウィリアム・シェレール氏が80歳で死去",
     "fr": "Le chanteur-compositeur William Sheller est mort à 80 ans"
    },
    "summary": {
-    "en": "French singer-composer William Sheller, known for \"Un homme heureux\" and \"Le carnet a spirale\", died in his sleep aged 80, his daughter announced on Dec. 18 (single outlet family so far).",
-    "ja": "「Un homme heureux」や「Le carnet a spirale」で知られるフランスの歌手・作曲家ウィリアム・シェレール氏が80歳で眠るように死去したと、娘が12月18日に発表した（現時点で単一メディア系ソース）。",
+    "en": "French singer-composer William Sheller, known for \"Un homme heureux\" and \"Le carnet a spirale\", died in his sleep aged 80, his daughter announced on Dec. 18 (single outlet family so far). His daughter Johanna Hand told AFP he died suddenly in his sleep on Thursday Dec. 17 aged 80, after a public appearance in Orleans on Tuesday; President Emmanuel Macron paid tribute on Dec. 18.",
+    "ja": "「Un homme heureux」や「Le carnet a spirale」で知られるフランスの歌手・作曲家ウィリアム・シェレール氏が80歳で眠るように死去したと、娘が12月18日に発表した（現時点で単一メディア系ソース）。娘のジョアンナ・ハンド氏がAFPに、17日木曜に80歳で眠るように急死したと語った。火曜にはオルレアンで公の場に姿を見せていた。マクロン大統領は18日に追悼した。",
     "fr": "Le chanteur-compositeur français William Sheller, connu pour « Un homme heureux » et « Le carnet à spirale », est mort dans son sommeil à l'âge de 80 ans, a annoncé sa fille le 18 décembre (source unique pour le moment)."
    },
    "sources": [
-    "Europe 1 (Dec. 18)"
+    "Europe 1 (Dec. 18)",
+    "AFP via Orange (Dec. 18)"
    ]
   },
   {
@@ -229,8 +370,8 @@
     "ar": "تقارير: غارات مسيّرة للجيش السوداني على مركبات مدنية في غرب كردفان قتلت 16 على الأقل"
    },
    "summary": {
-    "en": "Radio Dabanga reported that two Sudanese army drone strikes on civilian vehicles in West Kordofan killed at least 16 civilians, while a local account from Ghibaish put one vehicle toll at nine killed, including two women, and five injured; the figures could not be reconciled. The reports came a day after strikes in Adikong and Shukri, West Darfur, where a local official put the toll at nine killed and 16 injured, with wounded taken to Chad.",
-    "ja": "ラジオ・ダバンガによると、スーダン西部コルドファンで軍のドローン攻撃2件が民間車両を襲い、少なくとも16人の民間人が死亡した。一方ギバイシュの地元情報では車両1台で女性2人を含む9人死亡、5人負傷とされ、数字は一致していない。前日には西ダルフールのアディコングとシュクリでも攻撃があり、地元当局者は9人死亡、16人負傷で負傷者はチャドへ搬送されたとした。",
+    "en": "Radio Dabanga reported that two Sudanese army drone strikes on civilian vehicles in West Kordofan killed at least 16 civilians, while a local account from Ghibaish put one vehicle toll at nine killed, including two women, and five injured; the figures could not be reconciled. The reports came a day after strikes in Adikong and Shukri, West Darfur, where a local official put the toll at nine killed and 16 injured, with wounded taken to Chad. Later reconciliation suggests the at-least-16 total combines seven killed and eight wounded near Umm Khairin/Wad Banda with nine killed on a Ghubeish-Bilala vehicle, with sources disagreeing whether the strikes were on Dec. 15 or 16 and no Sudanese army comment found. Separately, Adikong/Shukri in West Darfur were reported at nine killed and 16 injured on Dec. 17.",
+    "ja": "ラジオ・ダバンガによると、スーダン西部コルドファンで軍のドローン攻撃2件が民間車両を襲い、少なくとも16人の民間人が死亡した。一方ギバイシュの地元情報では車両1台で女性2人を含む9人死亡、5人負傷とされ、数字は一致していない。前日には西ダルフールのアディコングとシュクリでも攻撃があり、地元当局者は9人死亡、16人負傷で負傷者はチャドへ搬送されたとした。その後の照合では、少なくとも16人という合計はウム・ハイリン／ワド・バンダ近郊の7人死亡8人負傷とグベイシュ〜ビララ間の車両の9人死亡を合わせたものとみられ、攻撃日は15日か16日かで情報が分かれ、スーダン軍のコメントは確認できていない。別に西ダルフールのアディコン／シュクリでは17日に9人死亡16人負傷と報じられた。",
     "ar": "أفادت إذاعة دبنقا بأن غارتين بمسيّرات للجيش السوداني على مركبات مدنية في غرب كردفان قتلتا 16 مدنيا على الأقل، بينما ذكرت رواية محلية من غبيش أن حصيلة مركبة واحدة بلغت تسعة قتلى بينهم امرأتان وخمسة جرحى، ولم يتسن التوفيق بين الأرقام. وجاء ذلك بعد يوم من غارات في أديكونغ وشكري بغرب دارفور قال مسؤول محلي إنها قتلت تسعة وأصابت 16."
    },
    "sources": [
@@ -513,14 +654,20 @@
    "date": "2026-12-18",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "NCAA appeals to block Texas Tech QB Castellanos from Saturday playoff game at Miami; ruling sought by 13:00 ET Saturday",
-    "ja": "NCAA、テキサステックQBカステラノスの土曜プレーオフ出場差止めを控訴　土曜13時（米東部）までの判断要求",
-    "es": "La NCAA apela para impedir que el QB de Texas Tech Castellanos juegue el sabado en Miami"
+    "en": "Appeals court denies NCAA emergency motion; Texas Tech QB Castellanos cleared to play Saturday",
+    "ja": "控訴裁、NCAAの緊急申立てを却下　テキサステックのカステリャノスは土曜出場可",
+    "es": "Tribunal de apelaciones rechaza mocion de emergencia de la NCAA; Castellanos podra jugar el sabado"
    },
    "sources": [
     "Reuters (Dec. 18)",
-    "AP via Sportsnet (Dec. 18)"
-   ]
+    "AP via Sportsnet (Dec. 18)",
+    "Lubbock Avalanche-Journal (Dec. 18)",
+    "Bleacher Report (Dec. 18)"
+   ],
+   "summary": {
+    "en": "The Amarillo Court of Appeals on Dec. 18 denied the NCAA's emergency stay request about four hours after it was filed, leaving the Dec. 17 temporary restraining order in force through a Dec. 31 hearing and clearing Texas Tech quarterback Thomas Castellanos to play Miami on Saturday at 19:30 ET. The NCAA could still seek Texas Supreme Court review.",
+    "ja": "アマリロ控訴裁判所は12月18日、NCAAの緊急差止め申立てを提出から約4時間で却下し、12月31日の審理まで有効な17日の仮差止め命令を維持した。テキサステックのQBトーマス・カステリャノスは土曜19時30分（米東部）のマイアミ戦に出場できる。NCAAはテキサス州最高裁への申立ても可能。"
+   }
   },
   {
    "id": "yemen-army-houthi-claim-616-dec18",
@@ -771,7 +918,11 @@
    "sources": [
     "Poder360 via IFatos (Dec. 18)",
     "CG em Foco (Dec. 18)"
-   ]
+   ],
+   "summary": {
+    "en": "The Supreme Court suspended the trial on Dec. 17 at 5-4 to await Justice Carmen Lucia, the court's only woman, who was absent and voiceless. If she joins the five, voluntary sterilisation from age 18 without a children requirement passes 6-4; if she joins the four, it ties 5-5. The court ended its judicial year on Dec. 18 and enters recess, so conclusion is expected in 2027.",
+    "ja": "連邦最高裁は12月17日、唯一の女性判事で声が出ず欠席したカルメン・ルシア判事の投票を待つため、5対4の時点で審理を中断した。彼女が5人側に付けば18歳からの自発的不妊手術（子どもの要件なし）が6対4で認められ、4人側に付けば5対5の同数となる。裁判所は18日に司法年度を終えて休廷に入るため、結論は2027年になる見通し。"
+   }
   },
   {
    "id": "japan-hokkaido-blizzard-dec19",
@@ -3072,24 +3223,6 @@
    },
    "sources": [
     "ANTARA"
-   ]
-  },
-  {
-   "id": "peru-vizcarra-appeal-postponed-dec17",
-   "region": "Americas",
-   "place": "Lima, Peru",
-   "field": "Politics / Justice",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Peru court reading Vizcarra appeal ruling dismisses defence nullity claims; dispositive decision on 14-year sentence not yet read",
-    "ja": "ペルー裁判所、ビスカラ控訴判決の読上げで弁護側の無効主張を退ける　懲役14年の主文は未読上げ",
-    "es": "Tribunal peruano desestima nulidades de la defensa de Vizcarra; aun no lee la parte dispositiva sobre los 14 anos"
-   },
-   "sources": [
-    "EFE via ABC Color",
-    "El Comercio en vivo (Dec. 18)",
-    "Diario Correo en vivo (Dec. 18)"
    ]
   },
   {
@@ -8973,9 +9106,32 @@
    ]
   }
  ],
- "edition": "2026-12-19 07:41 JST",
+ "edition": "2026-12-19 08:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "un-caretaker-secretary-general-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UN Security Council fails to agree on new secretary-general, to pick caretaker chief as Guterres term ends Dec. 31",
+    "ja": "国連安保理、次期事務総長で合意できず　グテレス氏任期満了へ代行選出へ",
+    "es": "El Consejo de Seguridad no logra acuerdo sobre el nuevo secretario general y elegirá un interino",
+    "fr": "Le Conseil de sécurité échoue à choisir un secrétaire général et optera pour un intérimaire"
+   },
+   "summary": {
+    "en": "Security Council members have failed to agree on a successor to Secretary-General Antonio Guterres, whose term ends Dec. 31, and resolved on Friday to pick a caretaker to oversee the organisation, a senior diplomat told Reuters. Panama's ambassador Eloy Alfaro de Alba said members would consult capitals and meet again Monday on a caretaker appointment, initially for two months and extendable. Three people familiar with the talks said senior UN official Catherine Pollard of Guyana had been put forward. The UN Charter is silent on a leadership vacancy, and no secretary-general has reached the end of a term without a replacement. In the 11th straw poll on Dec. 16, Costa Rica's Rebeca Grynspan led with 10 encourage votes but faced two permanent-member discourages; the UAE's Lana Nusseibeh and the IAEA's Rafael Grossi each had eight.",
+    "ja": "国連安全保障理事会は、12月31日に任期が終わるグテレス事務総長の後任で合意できず、代行を選ぶ方針を決めたと外交筋がロイターに語った。パナマのアルファロ・デ・アルバ大使は、各国首都と協議し月曜に再会合すると述べた。代行は当初2か月で延長可能。関係者3人によると、ガイアナ出身の国連高官キャサリン・ポラード氏が候補に挙がった。国連憲章に空席時の規定はなく、後任なしで任期を終える事務総長は前例がない。12月16日の第11回非公式投票ではコスタリカのグリンスパン氏が賛成10で首位だが常任理事国2か国が反対し、UAEのヌセイベ氏とIAEAのグロッシ氏が各8だった。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "NHK WORLD-JAPAN (Dec. 17)",
+    "Al Jazeera (Dec. 17)"
+   ]
+  },
   {
    "id": "korea-lee-trump-dec19",
    "region": "Asia",
@@ -8989,8 +9145,8 @@
     "ko": "트럼프, 이재명 회담서 \"합의 없으면 주한미군 철수할 수도\" 경고"
    },
    "summary": {
-    "en": "U.S. President Donald Trump told South Korean President Lee Jae-myung at Mar-a-Lago on Dec. 18 that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal on trade and military costs, AP reported. Trump said South Korea had received essentially free military protection while the United States ran large deficits, adding: 'Hopefully we can work something out. And if we can't, we'll have to leave.' Lee said South Korea was moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet North Korea's Kim Jong Un sometime next year, for the first time in more than seven years. No concrete agreement on nuclear-powered submarines, uranium enrichment and reprocessing, wartime operational-control transfer or the $350 billion investment package had been announced by the evening of Dec. 18 EST; no post-meeting readout had been published.",
-    "ja": "トランプ米大統領は12月18日、マールアラーゴで韓国の李在明大統領に対し、貿易と軍事費分担で合意できなければ在韓米軍を撤退させる可能性があると述べたとAPが報じた。韓国は事実上無償の軍事的保護を受けながら米国は大きな赤字を抱えているとし、「合意できればよいが、できなければ去らなければならない」と述べた。李氏は国防費をGDP比3.5%へ引き上げる方向だと説明した。トランプ氏は北朝鮮の金正恩氏と来年中に、7年以上ぶりに会談する計画も示した。原子力潜水艦、ウラン濃縮・再処理、戦時作戦統制権移管、3500億ドル投資に関する具体的合意は18日夜（米東部時間）時点で発表されておらず、会談後の公式発表も出ていない。",
+    "en": "U.S. President Donald Trump told South Korean President Lee Jae-myung at Mar-a-Lago on Dec. 18 that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal on trade and military costs, AP reported. Trump said South Korea had received essentially free military protection while the United States ran large deficits, adding: 'Hopefully we can work something out. And if we can't, we'll have to leave.' Lee said South Korea was moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet North Korea's Kim Jong Un sometime next year, for the first time in more than seven years. No concrete agreement on nuclear-powered submarines, uranium enrichment and reprocessing, wartime operational-control transfer or the $350 billion investment package had been announced by the evening of Dec. 18 EST; no post-meeting readout had been published. Trump cited a claimed $90 billion US trade deficit; about 28,500 US troops are stationed in Korea, though Trump said 45,000, and Korea agreed to pay 1.52 trillion won this year under a cost-sharing deal running through 2030. Lee also raised transfer of wartime operational control and said there had been no inter-Korean dialogue at all. No post-meeting readout or agreement had been announced by 18:11 EST on Dec. 18.",
+    "ja": "トランプ米大統領は12月18日、マールアラーゴで韓国の李在明大統領に対し、貿易と軍事費分担で合意できなければ在韓米軍を撤退させる可能性があると述べたとAPが報じた。韓国は事実上無償の軍事的保護を受けながら米国は大きな赤字を抱えているとし、「合意できればよいが、できなければ去らなければならない」と述べた。李氏は国防費をGDP比3.5%へ引き上げる方向だと説明した。トランプ氏は北朝鮮の金正恩氏と来年中に、7年以上ぶりに会談する計画も示した。原子力潜水艦、ウラン濃縮・再処理、戦時作戦統制権移管、3500億ドル投資に関する具体的合意は18日夜（米東部時間）時点で発表されておらず、会談後の公式発表も出ていない。トランプ氏は対韓貿易赤字900億ドルを挙げた。在韓米軍は約2万8,500人（トランプ氏は4万5,000人と発言）で、韓国は2030年までの分担金協定で今年1兆5,200億ウォンを支払う。李氏は戦時作戦統制権の移管にも触れ、南北対話は「全くない」と述べた。12月18日18時11分（米東部）時点で会談後の発表や合意はなかった。",
     "ko": "트럼프 미국 대통령은 12월 18일 마러라고에서 이재명 대통령에게 무역과 군사비 분담에 합의하지 못하면 주한미군을 철수할 수 있다고 말했다고 AP가 보도했다. 한국이 사실상 무상으로 군사적 보호를 받으면서 미국은 큰 적자를 안고 있다며 \"합의할 수 있으면 좋겠지만, 안 되면 떠나야 한다\"고 했다. 이 대통령은 국방비를 GDP 대비 3.5%로 늘리는 방향이라고 설명했다. 트럼프 대통령은 김정은 북한 국무위원장과 내년 중 7년여 만에 만날 계획도 밝혔다. 핵추진잠수함, 우라늄 농축·재처리, 전시작전통제권 전환, 3500억 달러 투자에 관한 구체적 합의는 18일 밤(미국 동부시간)까지 발표되지 않았고, 회담 후 공식 발표도 나오지 않았다."
    },
    "sources": [
@@ -9002,6 +9158,118 @@
     "Times of Israel liveblog (Dec. 18)",
     "AP (Dec. 18)",
     "Korea Times (Dec. 19)"
+   ]
+  },
+  {
+   "id": "peru-vizcarra-14-years-confirmed-dec18",
+   "region": "South America",
+   "place": "Lima, Peru",
+   "field": "Judiciary",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Peru court confirms ex-president Vizcarra's 14-year prison sentence on appeal",
+    "ja": "ペルー裁判所、ビスカラ元大統領の懲役14年を控訴審で確定",
+    "es": "Tribunal peruano confirma la condena de 14 años contra el expresidente Vizcarra"
+   },
+   "summary": {
+    "en": "Peru's Third National Appeals Chamber on Dec. 18 rejected former president Martin Vizcarra's appeal and nullity and prescription claims, confirming his 14-year prison sentence in the Lomas de Ilo and Hospital de Moquegua bribery cases, RPP and Infobae reported. The nine-year ban from public office stands, the fine was cut to 60,833.33 soles and civil reparation raised to 3.636 million soles. Vizcarra, convicted in November 2025 of passive bribery over about 2.3 million soles from Obrainsa and ICCGSA, remains in Barbadillo prison until 2039.",
+    "ja": "ペルーの第3国家控訴法廷は12月18日、マルティン・ビスカラ元大統領の控訴と無効・時効の主張を退け、ロマス・デ・イロとモケグア病院を巡る贈収賄事件での懲役14年を確定した。公職追放9年は維持され、罰金は6万833.33ソルに減額、民事賠償は363万6000ソルに増額された。2025年11月にオブラインサとICCGSAから約230万ソルを受け取った受託収賄で有罪となったビスカラ氏は、2039年までバルバディージョ刑務所に収監される。"
+   },
+   "sources": [
+    "RPP (Dec. 18)",
+    "Infobae (Dec. 18)",
+    "Gestion (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-congress-chinese-car-ban-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Trade",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Congress gives final approval to 15-year ban on Chinese-linked cars, sending bill to Trump",
+    "ja": "米議会、中国系自動車の15年禁止法案を最終可決　トランプ氏へ送付",
+    "zh": "美国国会最终通过涉华汽车15年禁令法案，送交特朗普签署",
+    "ko": "미 의회, 중국 연계 자동차 15년 금지법 최종 통과…트럼프에게 송부"
+   },
+   "summary": {
+    "en": "The US House voted 405-7 on Dec. 17 to give final approval to the Connected Vehicle Security Act, which would bar vehicles and connected-vehicle software and hardware linked to China, Russia, Iran and North Korea from the US market for at least 15 years, the Detroit Free Press and CNBC-TV18 reported. The Senate passed it unanimously on Dec. 16 after raising the ownership trigger to more than 25% Chinese ownership through 2029, tightening to 20% from 2030, a change sought to shield Mercedes-Benz. Whole-vehicle prohibitions would start Jan. 1, 2027, connectivity hardware in 2030. President Donald Trump has not said he will sign it and has previously welcomed Chinese carmakers building in the US.",
+    "ja": "米下院は12月17日、中国・ロシア・イラン・北朝鮮とつながる自動車とコネクテッドカー用ソフト・ハードを少なくとも15年間米市場から締め出す「コネクテッド車両安全法」を405対7で最終可決した。上院は16日に全会一致で可決し、中国資本の出資比率の基準を2029年まで25%超、2030年から20%超に引き上げた（メルセデス・ベンツへの配慮）。車両本体の禁止は2027年1月1日から、通信ハードは2030年から。トランプ大統領は署名の意向を示しておらず、中国メーカーの米国内生産には前向きな発言もしてきた。"
+   },
+   "sources": [
+    "Detroit Free Press (Dec. 17)",
+    "CNBC-TV18 (Dec. 18)",
+    "Business Standard (Dec. 17)"
+   ]
+  },
+  {
+   "id": "japan-security-docs-reactions-dec18",
+   "region": "Asia",
+   "place": "Beijing / Seoul / Pyongyang",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China, North Korea, South Korea and Russia criticise Japan's revised security documents; Philippines welcomes them",
+    "ja": "日本の安保3文書改定に中朝韓露が批判、フィリピンは歓迎",
+    "ko": "일본 안보문서 개정에 중·북·한·러 비판, 필리핀은 환영",
+    "zh": "中朝韩俄批评日本修订安保文件，菲律宾表示欢迎"
+   },
+   "summary": {
+    "en": "China's Foreign Ministry on Dec. 18 criticised Japan's adoption of revised security documents as a threat to regional peace, North Korea's KCNA called Japan a war state and warned more areas would be targeted, South Korea's Defence Ministry urged policy in line with the pacifist constitution and vowed a firm stance on Dokdo, and the Kremlin cited militarisation, Nikkei Asia and Yonhap reported. Philippine Defence Secretary Teodoro welcomed the documents, which set a decision by end-March 2028 on nuclear-powered submarines, a VLS submarine, a sharp five-year spending rise and room to revise the three non-nuclear principles.",
+    "ja": "中国外務省は12月18日、日本の安保関連3文書改定を地域の平和への脅威と批判し、北朝鮮の朝鮮中央通信は日本を「戦争国家」と呼び標的拡大を警告した。韓国国防省は平和憲法に沿った政策を求め独島への断固たる姿勢を表明、ロシア大統領府は軍事化に言及した。フィリピンのテオドロ国防相は歓迎した。文書は原子力潜水艦導入を2028年3月末までに判断すること、VLS搭載潜水艦、5年間の防衛費大幅増、非核三原則見直しの余地を盛り込む。"
+   },
+   "sources": [
+    "Nikkei Asia / Kyodo (Dec. 19)",
+    "Yonhap (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-absent-temm-yokohama-dec18",
+   "region": "Asia",
+   "place": "Yokohama, Japan",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China sends no minister to Japan-China-Korea environment meeting in Yokohama, first time since 2014",
+    "ja": "日中韓環境相会合、中国は閣僚級欠席　2014年以来、局長級が代理",
+    "ko": "한중일 환경장관회의, 중국 장관급 불참…2014년 이후 처음",
+    "zh": "中日韩环境部长会议中方无部长级出席，为2014年以来首次"
+   },
+   "summary": {
+    "en": "Japan's Environment Minister Hiroyoshi Sasagawa said on Dec. 18 that no Chinese minister-level official will attend the Dec. 19-20 Japan-China-Korea environment ministers' meeting in Yokohama, with Li Yonghong, director-general for international cooperation, attending instead, the Nikkei and Asahi reported. China gave no reason; it is the first ministerial absence since 2014 and the first time neither minister nor vice-minister attends in the meeting's 27 editions. South Korea's climate and energy minister Kim Sung-hwan will attend. A joint communique is due Dec. 20.",
+    "ja": "笹川博義環境相は12月18日、19〜20日に横浜で開く日中韓環境相会合に中国の閣僚級が出席せず、李永紅・生態環境部国際合作司長が代理出席すると明らかにした。中国側から理由の説明はない。閣僚欠席は2014年以来で、大臣・副大臣のいずれも参加しないのは27回目となる同会合で初めて。韓国からは金星煥・気候エネルギー環境相が出席し、20日に共同コミュニケへの署名が予定されている。"
+   },
+   "sources": [
+    "Nikkei (Dec. 18)",
+    "Asahi Shimbun (Dec. 18)",
+    "Kyodo News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "colombia-bogota-grenade-dec18",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Grenade attack in central Bogota kills one, wounds four; authorities blame gang dispute",
+    "ja": "ボゴタ中心部で手榴弾攻撃、1人死亡4人負傷　当局は犯罪組織の抗争とみる",
+    "es": "Ataque con granada en el centro de Bogota deja un muerto y cuatro heridos"
+   },
+   "summary": {
+    "en": "A grenade attack in Bogota's Las Cruces neighbourhood on the night of Dec. 17 killed one person and wounded four, authorities said Friday, blaming a dispute between criminal gangs, AP reported. Two people on a motorcycle threw an explosive device at a group outside a home a few blocks from the presidential palace, Mayor Carlos Galan said; one victim died early Friday. President Abelardo de la Espriella condemned the attack and attributed it to gangs seeking control through violence. No group has claimed responsibility.",
+    "ja": "コロンビアの首都ボゴタのラス・クルセス地区で17日夜、手榴弾攻撃があり1人が死亡、4人が負傷した。当局は犯罪組織同士の抗争とみている。大統領官邸から数ブロックの住宅前にいた集団に、バイクの2人組が爆発物を投げたとガラン市長が述べた。被害者1人は18日未明に死亡した。デ・ラ・エスプリエージャ大統領は攻撃を非難し、暴力で支配を図る組織の仕業とした。犯行声明は出ていない。"
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "Anadolu Agency (Dec. 18)",
+    "Xinhua (Dec. 18)"
    ]
   },
   {
@@ -9131,14 +9399,15 @@
     "fr": "Le Conseil de sécurité prolonge à l'unanimité la MONUSCO en RDC jusqu'au 20 décembre 2027"
    },
    "summary": {
-    "en": "The UN Security Council unanimously adopted French-drafted Resolution 2845 on Dec. 18, extending the MONUSCO peacekeeping mission in the Democratic Republic of Congo for another year to Dec. 20, 2027. Reports say the renewed mandate elevates ceasefire monitoring and verification and allows a conditional, gradual strengthening in South Kivu, with a Secretary-General implementation report due by July 1, 2027; final text details on conditions and force ceilings await the UN record.",
-    "ja": "国連安全保障理事会は12月18日、フランス起草の決議2845を全会一致で採択し、コンゴ民主共和国の国連平和維持部隊MONUSCOの任期を2027年12月20日まで1年延長した。更新された任務では停戦監視・検証が格上げされ、南キヴ州での条件付き段階的強化が可能になると報じられ、事務総長の実施報告は2027年7月1日までとされる。条件や部隊上限の最終文面は国連記録の確認待ち。",
+    "en": "The UN Security Council unanimously adopted French-drafted Resolution 2845 on Dec. 18, extending the MONUSCO peacekeeping mission in the Democratic Republic of Congo for another year to Dec. 20, 2027. Reports say the renewed mandate elevates ceasefire monitoring and verification and allows a conditional, gradual strengthening in South Kivu, with a Secretary-General implementation report due by July 1, 2027; final text details on conditions and force ceilings await the UN record. Resolution 2845 passed 15-0, keeping civilian protection central, elevating ceasefire monitoring and verification, and allowing only a gradual, conditions-based return to South Kivu. It requests Expanded Joint Verification Mechanism Plus updates after field missions and a UN implementation assessment by July 1, 2027.",
+    "ja": "国連安全保障理事会は12月18日、フランス起草の決議2845を全会一致で採択し、コンゴ民主共和国の国連平和維持部隊MONUSCOの任期を2027年12月20日まで1年延長した。更新された任務では停戦監視・検証が格上げされ、南キヴ州での条件付き段階的強化が可能になると報じられ、事務総長の実施報告は2027年7月1日までとされる。条件や部隊上限の最終文面は国連記録の確認待ち。決議2845は15対0で採択され、文民保護を中核に停戦監視・検証を格上げし、南キブへの復帰は条件付きで段階的にのみ認めた。拡大合同検証メカニズム・プラスの現地任務後の更新と、2027年7月1日までの国連実施評価を求めている。",
     "fr": "Le Conseil de sécurité de l'ONU a adopté à l'unanimité le 18 décembre la résolution 2845, rédigée par la France, prolongeant d'un an, jusqu'au 20 décembre 2027, la mission de maintien de la paix MONUSCO en République démocratique du Congo. Le mandat renouvelé renforcerait la surveillance et la vérification du cessez-le-feu et permettrait un renforcement conditionnel et graduel au Sud-Kivu."
    },
    "sources": [
     "Actualite.cd (Dec. 18)",
     "Anadolu (Dec. 18)",
-    "Congo24 (Dec. 18)"
+    "Congo24 (Dec. 18)",
+    "UN Transcripts (Dec. 18)"
    ]
   },
   {
@@ -9543,15 +9812,16 @@
     "ar": "آيزنكوت يقول إن القوات الإسرائيلية ستبقى في غزة لفترة طويلة جدا حتى تفكيك قوة حماس"
    },
    "summary": {
-    "en": "Israeli Prime Minister Gadi Eisenkot, touring the Gaza border on Dec. 18, said Israeli troops will remain deployed in Gaza for a very long time and that the deployment will not end in the foreseeable future until the military and governing power of Hamas and Islamic Jihad is dismantled. He reiterated destroying Hamas's capability within 18 months and dismissed reliance on a 500-strong foreign force. Israeli Channel 12 reported on the evening of Dec. 18, via Arabic outlets, that Eisenkot and Defence Minister Avigdor Lieberman aim to close the Gaza fighting front within four months through Hamas disarmament, voluntarily or by force, and that Lieberman asked the army to prepare plans including possible reoccupation of Gaza City and central camps; this four-month plan rests on a single Israeli TV report relayed in Arabic and is not yet independently confirmed.",
-    "ja": "イスラエルのガディ・アイゼンコット首相は12月18日、ガザ境界を視察し、イスラエル軍は非常に長期にわたりガザに駐留し、ハマスとイスラム聖戦の軍事力と統治力が解体されるまで、近い将来に駐留が終わることはないと述べた。18カ月以内にハマスの能力を破壊すると改めて表明し、500人規模の外国部隊への依存を退けた。 イスラエルのチャンネル12は12月18日夜、アラビア語媒体経由で、アイゼンコット氏とリーベルマン国防相がハマスの武装解除（自主的または武力）により4か月以内にガザ戦線の終結を目指し、リーベルマン氏がガザ市や中部キャンプの再占領を含む計画策定を軍に求めたと報じた。この4か月計画はアラビア語で中継された単独のイスラエルTV報道に基づき、独立した裏付けはまだない。",
+    "en": "Israeli Prime Minister Gadi Eisenkot, touring the Gaza border on Dec. 18, said Israeli troops will remain deployed in Gaza for a very long time and that the deployment will not end in the foreseeable future until the military and governing power of Hamas and Islamic Jihad is dismantled. He reiterated destroying Hamas's capability within 18 months and dismissed reliance on a 500-strong foreign force. Israeli Channel 12 reported on the evening of Dec. 18, via Arabic outlets, that Eisenkot and Defence Minister Avigdor Lieberman aim to close the Gaza fighting front within four months through Hamas disarmament, voluntarily or by force, and that Lieberman asked the army to prepare plans including possible reoccupation of Gaza City and central camps; this four-month plan rests on a single Israeli TV report relayed in Arabic and is not yet independently confirmed. Eisenkot said on Dec. 18 he had approved entry of an initial several-hundred-strong international contingent, including Ugandan personnel, and travel by several hundred of 400 planned Palestinian police officers for training in Egypt, while saying the army controls 63% of Gaza and will not withdraw from the Yellow Line.",
+    "ja": "イスラエルのガディ・アイゼンコット首相は12月18日、ガザ境界を視察し、イスラエル軍は非常に長期にわたりガザに駐留し、ハマスとイスラム聖戦の軍事力と統治力が解体されるまで、近い将来に駐留が終わることはないと述べた。18カ月以内にハマスの能力を破壊すると改めて表明し、500人規模の外国部隊への依存を退けた。 イスラエルのチャンネル12は12月18日夜、アラビア語媒体経由で、アイゼンコット氏とリーベルマン国防相がハマスの武装解除（自主的または武力）により4か月以内にガザ戦線の終結を目指し、リーベルマン氏がガザ市や中部キャンプの再占領を含む計画策定を軍に求めたと報じた。この4か月計画はアラビア語で中継された単独のイスラエルTV報道に基づき、独立した裏付けはまだない。アイゼンコット氏は18日、ウガンダ要員を含む数百人規模の国際部隊の初期投入と、計画400人のパレスチナ警察官のうち数百人のエジプトでの訓練への渡航を承認したと述べ、軍はガザの63%を支配しイエローラインから撤退しないとした。",
     "ar": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت، خلال جولة على حدود غزة في 18 ديسمبر، إن القوات الإسرائيلية ستبقى منتشرة في غزة لفترة طويلة جدا وإن الانتشار لن ينتهي في المستقبل المنظور حتى تفكيك القوة العسكرية والحكم لحماس والجهاد الإسلامي. وكرر تدمير قدرات حماس خلال 18 شهرا ورفض الاعتماد على قوة أجنبية قوامها 500 جندي."
    },
    "sources": [
     "Al Jazeera (Dec. 18)",
     "AFP via Arab News (Dec. 18)",
     "Haaretz (Dec. 18)",
-    "Channel 12 via Quds Net (Dec. 18, single chain)"
+    "Channel 12 via Quds Net (Dec. 18, single chain)",
+    "Anadolu Agency (Dec. 18)"
    ]
   },
   {
@@ -10091,8 +10361,8 @@
     "ko": "일본 기상청, 홋카이도 앞바다 규모 7.4 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi). JR Hokkaido said it would suspend Hanasaku Line trains between Kushiro and Nemuro and Senmo Line trains between Kushiro and Midori from the first train until 13:40 on Dec. 19, cancelling 10 trains (Hokkaido Shimbun, single source for the train count). If no further major quake occurs, the advisory call ends at 22:00 on Dec. 25 (Nikkei).",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。 JR北海道は19日始発から13時40分まで花咲線の釧路―根室間と釧網線の釧路―緑間で運転を見合わせ、10本を運休するとした（北海道新聞、運休本数は単独報道）。新たな大地震がなければ注意の呼びかけは25日22時に終了する（日本経済新聞）。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi). JR Hokkaido said it would suspend Hanasaku Line trains between Kushiro and Nemuro and Senmo Line trains between Kushiro and Midori from the first train until 13:40 on Dec. 19, cancelling 10 trains (Hokkaido Shimbun, single source for the train count). If no further major quake occurs, the advisory call ends at 22:00 on Dec. 25 (Nikkei). JR Hokkaido suspended Hanawa-line and Senmo-line services for safety checks, cancelling 10 trains on Dec. 19 with suspensions until 13:40. No injuries were reported; part of the ceiling fell at Nakashibetsu town hall, which recorded lower 5, and no abnormalities were found at the Higashidori or Tomari nuclear plants. The advisory is the third since its creation in December 2022.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。 JR北海道は19日始発から13時40分まで花咲線の釧路―根室間と釧網線の釧路―緑間で運転を見合わせ、10本を運休するとした（北海道新聞、運休本数は単独報道）。新たな大地震がなければ注意の呼びかけは25日22時に終了する（日本経済新聞）。JR北海道は安全点検のため花咲線と釧網線の運転を見合わせ、19日は10本を運休し13時40分まで見合わせる。けが人の報告はなく、震度5弱の中標津町役場では天井の一部が落下した。東通原発と泊原発に異常はなかった。注意情報の発表は2022年12月の新設以来3回目。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
