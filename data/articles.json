@@ -1,6 +1,72 @@
 {
  "briefs": [
   {
+   "id": "korea-kospi-close-5150-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "KOSPI closes at 5,150.48, down 0.06%, avoiding Friday plunge; KOSDAQ up 0.47%",
+    "ja": "KOSPI、0.06%安の5,150.48で引け　金曜急落は回避、KOSDAQは0.47%高",
+    "ko": "코스피 0.06% 내린 5,150.48 마감…코스닥 0.47% 상승"
+   },
+   "sources": [
+    "Newsis",
+    "E-Today"
+   ]
+  },
+  {
+   "id": "gaza-dawn-violations-dec18",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Palestinian sources report 4 ceasefire violations since dawn Dec. 18 in Khan Younis and Deir al-Balah, one wounded",
+    "ja": "パレスチナ筋、18日未明からハンユニスとデイル・アルバラで停戦違反4件、1人負傷と報道",
+    "ar": "مصادر فلسطينية: 4 خروقات لوقف إطلاق النار منذ فجر 18 ديسمبر في خان يونس ودير البلح"
+   },
+   "sources": [
+    "SND",
+    "Palinfo"
+   ]
+  },
+  {
+   "id": "spain-pp-isolates-vox-buxade-dec18",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain's PP isolates Vox government talks from Buxade EU-funds investigation, El Pais reports",
+    "ja": "スペインPP、Voxとの政権協議をブクサデ氏のEU資金捜査から切り離し　エル・パイス報道",
+    "es": "El PP aísla su negociación con Vox de la investigación del caso Buxadé, según El País"
+   },
+   "sources": [
+    "El Pais"
+   ]
+  },
+  {
+   "id": "italy-budget-defence-amendment-dec18",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy budget heads to pre-Christmas vote; defence amendment adds 3,808 personnel to 164,185",
+    "ja": "イタリア予算、クリスマス前の採決へ　防衛修正で人員3,808人増の164,185人に",
+    "it": "Manovra verso il voto prima di Natale; emendamento difesa: +3.808 effettivi a 164.185"
+   },
+   "sources": [
+    "Il Corriere di Bologna"
+   ]
+  },
+  {
    "id": "france-censure-final-budget-dec18",
    "region": "Europe",
    "place": "Paris, France",
@@ -25,13 +91,14 @@
    "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Spain caretaker government, PP and Vox agree technical transition talks ahead of Dec. 23 Cortes constitution",
-    "ja": "スペイン暫定政府とPP・Vox、政権移行の技術協議で合意　23日の国会構成を前に",
-    "es": "Gobierno en funciones, PP y Vox acuerdan reuniones tecnicas de traspaso antes de la constitucion de las Cortes el 23 de diciembre"
+    "en": "Spain transition teams meet 80 minutes at Moncloa, agree Tuesday technical talks; PP-Vox seek no pardon for ex-attorney general",
+    "ja": "スペイン政権移行チーム、モンクロアで80分協議　火曜の技術協議で合意、PP・Voxは元検事総長の恩赦反対",
+    "es": "Equipos de traspaso se reúnen 80 minutos en Moncloa y acuerdan reuniones técnicas el martes; PP y Vox piden no indultar al ex fiscal general"
    },
    "sources": [
     "El Pais",
-    "EFE via Infobae"
+    "EFE via Infobae",
+    "Infobae / EFE"
    ]
   },
   {
@@ -6569,7 +6636,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 15:11 JST",
+ "edition": "2026-12-18 15:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6597,6 +6664,75 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "japan-nikkei-close-60482-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nikkei closes at 60,482, up 716 points, reclaiming 60,000 as BOJ hike passes without turmoil",
+    "ja": "日経平均、716円高の60,482円で引け　6万円回復、日銀利上げは波乱なく通過",
+    "ko": "닛케이, 716포인트 오른 60,482로 마감…6만 선 회복"
+   },
+   "summary": {
+    "en": "Tokyo's Nikkei 225 closed Dec. 18 at 60,482.35, up 716.39 points or 1.20% for a second straight gain, reclaiming the 60,000 level at the close and reaching its highest since Dec. 3. AI and semiconductor shares led buying after US tech gains, and investors took the Bank of Japan's widely expected rate hike to 1.5% in stride. The TOPIX closed at 3,844.38, up about 0.7%.",
+    "ja": "東京株式市場の日経平均株価は12月18日、前日比716円39銭（1.20%）高の60,482円35銭で続伸して引け、終値で6万円台を回復し12月3日以来の高値となった。米ハイテク株高を受けてAI・半導体関連が買いを牽引し、市場予想通りの日銀の1.5%への利上げも波乱なく受け止められた。TOPIXは約0.7%高の3,844.38で引けた。",
+    "ko": "도쿄 닛케이225 지수는 12월 18일 전일 대비 716.39포인트(1.20%) 오른 60,482.35로 이틀 연속 상승 마감하며 종가 기준 6만 선을 회복, 12월 3일 이후 최고치를 기록했다. 미국 기술주 상승에 AI·반도체주가 매수를 이끌었고, 예상대로 단행된 일본은행의 1.5% 금리 인상도 무난히 소화됐다."
+   },
+   "sources": [
+    "Nikkei",
+    "Miyanichi Shimbun (Kyodo)"
+   ]
+  },
+  {
+   "id": "russia-claims-341-drones-dec18",
+   "region": "Europe",
+   "place": "Russia",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Russia claims 341 Ukrainian drones downed overnight; Belgorod reports 20 injured",
+    "ja": "ロシア、夜間にウクライナ無人機341機撃墜と主張　ベルゴロドで20人負傷と報道",
+    "ru": "Россия заявляет о 341 сбитом украинском дроне за ночь",
+    "uk": "Росія заявляє про 341 збитий український дрон за ніч"
+   },
+   "summary": {
+    "en": "Russia's Defence Ministry said air defences intercepted and destroyed 341 Ukrainian fixed-wing drones overnight Dec. 17-18 over the Belgorod, Bryansk, Kursk, Lipetsk, Rostov and Krasnodar regions, Crimea, and the Black and Azov seas. The claim, the counterpart to Ukraine's report of 153 of 192 Russian drones neutralised, was not independently verified. Belgorod's governor, via Kommersant, reported 106 drones downed over the region in a day and 20 people injured, including a teenager.",
+    "ja": "ロシア国防省は、12月17〜18日の夜間にベルゴロド、ブリャンスク、クルスク、リペツク、ロストフ、クラスノダールの各州とクリミア、黒海・アゾフ海上で、ウクライナの固定翼無人機341機を迎撃・破壊したと発表した。ウクライナ側の「ロシア無人機192機中153機を無力化」と対になる主張で、独立した裏付けはない。ベルゴロド州知事はコメルサント経由で、州内で1日に106機が撃墜され、10代を含む20人が負傷したと報告した。",
+    "ru": "Минобороны России заявило, что за ночь 17–18 декабря средства ПВО перехватили и уничтожили 341 украинский дрон самолётного типа над Белгородской, Брянской, Курской, Липецкой, Ростовской областями, Краснодарским краем, Крымом, Чёрным и Азовским морями. Независимого подтверждения заявления нет.",
+    "uk": "Міноборони Росії заявило, що за ніч 17–18 грудня ППО перехопила та знищила 341 український дрон літакового типу над Бєлгородською, Брянською, Курською, Липецькою, Ростовською областями, Краснодарським краєм, Кримом, Чорним і Азовським морями. Незалежного підтвердження немає."
+   },
+   "sources": [
+    "Interfax",
+    "Vedomosti",
+    "Kommersant"
+   ]
+  },
+  {
+   "id": "hormuz-irgc-two-more-tankers-claim-dec18",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "Security / Energy",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "IRGC claims two more tankers hit mines east of Hormuz; Qatar says mediation continues",
+    "ja": "イラン革命防衛隊、ホルムズ東でタンカー2隻が機雷に触れたと主張　カタールは仲介継続",
+    "ar": "الحرس الثوري يدعي إصابة ناقلتين أخريين بألغام شرق مضيق هرمز"
+   },
+   "summary": {
+    "en": "Iran's Revolutionary Guard said on Dec. 18 that two more oil tankers exploded and caught fire after striking naval mines east of the Strait of Hormuz, north of Oman's Khasab port, alleging they were on unauthorised routes under US escort; the IRGC had said four tankers exploded on Dec. 17. Maritime-security sources told Reuters via Al Jazeera that Iran targeted at least eight tankers across the Middle East in 24 hours, the largest one-day total since the war began. The claims were not independently verified. Qatar's prime minister said mediation efforts were continuing.",
+    "ja": "イランの革命防衛隊は12月18日、ホルムズ海峡東部、オマーンのハサブ港北方で石油タンカー2隻が機雷に触れて爆発・炎上したと発表し、米軍護衛下で未承認航路を航行していたと主張した。同隊は17日にもタンカー4隻が爆発したとしていた。海事セキュリティ筋はアルジャジーラ経由でReutersに、イランが24時間に中東各地で少なくともタンカー8隻を標的にし、戦争開始以来最大の1日当たり件数だと述べた。いずれも独立した裏付けはない。カタール首相は仲介努力が続いていると述べた。",
+    "ar": "قال الحرس الثوري الإيراني في 18 ديسمبر إن ناقلتي نفط أخريين انفجرتا واشتعلتا بعد اصطدامهما بألغام بحرية شرق مضيق هرمز، شمال ميناء خصب العماني، زاعما أنهما كانتا في مسارات غير مصرح بها تحت مرافقة أمريكية. ولم يتم التحقق من الادعاءات بشكل مستقل. وقال رئيس وزراء قطر إن جهود الوساطة مستمرة."
+   },
+   "sources": [
+    "Gulf News / AFP",
+    "Al Jazeera liveblog (Reuters maritime sources)"
    ]
   },
   {
