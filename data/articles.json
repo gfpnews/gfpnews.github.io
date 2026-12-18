@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "thailand-thaksin-amnesty-committee-dec18",
+   "region": "Asia-Pacific",
+   "place": "Bangkok, Thailand",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Thai committee to decide Thaksin amnesty petitions in 4 cases on Dec. 18; screening panel reportedly rejected all",
+    "ja": "タイ政府委員会、タクシン氏の恩赦請願4件を18日に判断へ　審査小委は全件却下と報道",
+    "th": "คณะกรรมการพิจารณาคำร้องอภัยโทษทักษิณ 4 คดี วันที่ 18 ธ.ค."
+   },
+   "sources": [
+    "Thai Enquirer",
+    "AEC10News"
+   ]
+  },
+  {
+   "id": "vietnam-kindergarten-lunch-support-dec18",
+   "region": "Asia-Pacific",
+   "place": "Hanoi, Vietnam",
+   "field": "Society / Education",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam raises kindergarten lunch support from 160,000 to 360,000 dong a month from Feb. 1, 2027",
+    "ja": "ベトナム、幼稚園給食支援を月16万ドンから36万ドンへ　2027年2月1日から",
+    "vi": "Viet Nam nang ho tro an trua mau giao len 360.000 dong/thang tu 1/2/2027"
+   },
+   "sources": [
+    "Hoa Nhap",
+    "Tien Phong"
+   ]
+  },
+  {
+   "id": "japan-chiba-taxi-bus-collision-dec18",
+   "region": "Asia",
+   "place": "Chiba, Japan",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Taxi rear-ends tour bus on Higashi-Kanto Expressway near Chiba; driver and passenger in cardiopulmonary arrest",
+    "ja": "東関東道でタクシーが観光バスに追突、運転手と乗客が心肺停止　千葉"
+   },
+   "sources": [
+    "Nippon TV via Infoseek News",
+    "KHB Higashi Nippon Broadcasting"
+   ]
+  },
+  {
    "id": "japan-shibuya-smoke-yamanote-dec17",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -6060,9 +6110,137 @@
    ]
   }
  ],
- "edition": "2026-12-18 10:11 JST",
+ "edition": "2026-12-18 10:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "indonesia-death-penalty-probation-dec17",
+   "region": "Asia-Pacific",
+   "place": "Jakarta, Indonesia",
+   "field": "Politics / Law",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Indonesia passes death-penalty law with 10-year probation, potentially sparing hundreds including nearly 100 foreigners",
+    "ja": "インドネシア、死刑に10年の執行猶予導入の法案可決　外国人約100人含む数百人に影響",
+    "id": "Indonesia sahkan UU hukuman mati dengan masa percobaan 10 tahun, berpotensi menyelamatkan ratusan terpidana"
+   },
+   "summary": {
+    "en": "Indonesia's parliament passed a bill on Dec. 17 introducing a 10-year probation period for death sentences, with new clemency provisions applying also to existing death-row prisoners. Execution may proceed only if the prisoner commits another offence punishable by at least five years' imprisonment during probation, lawmakers said, while good behaviour can bring commutation to life; execution is delayed for pregnancy, breastfeeding, chronic or terminal illness or mental disorder. Hundreds of prisoners, including nearly 100 foreigners, could be affected. Commission chair Habiburokhman framed it as a step toward de facto abolition.",
+    "ja": "インドネシア国会は12月17日、死刑判決に10年間の執行猶予期間を導入し、既存の死刑囚にも適用される恩赦規定を盛り込んだ法案を可決した。執行は猶予期間中に懲役5年以上に当たる別の犯罪を犯した場合に限られ、品行が良ければ終身刑への減刑もあり得る。妊娠中・授乳中、慢性・末期疾患、精神障害の場合は執行が延期される。外国人約100人を含む数百人の死刑囚に影響する可能性がある。委員会委員長のハビブロフマン氏は事実上の死刑廃止への一歩と位置づけた。"
+   },
+   "sources": [
+    "Channel NewsAsia (Reuters)",
+    "Malay Mail"
+   ]
+  },
+  {
+   "id": "brazil-ldo-approved-7322bn-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy / Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Congress approves 2027 budget-guidelines law with R$73.2bn surplus target; annual budget vote still pending",
+    "ja": "ブラジル議会、2027年予算指針法を可決　黒字目標732億レアル、本予算の採決は未了",
+    "pt": "Congresso aprova LDO de 2027 com meta de superavit de R$ 73,2 bilhoes; votacao do Orcamento ainda pendente"
+   },
+   "summary": {
+    "en": "Brazil's Congress approved the 2027 budget-guidelines law (LDO) on Dec. 17, setting a primary-surplus target of R$73.22 billion, 0.5% of GDP, with a tolerance band down to R$36.61 billion, and a primary-spending cap of R$2.56 trillion. The text goes to presidential sanction, clearing the way to vote the 2027 annual budget (LOA) in the same joint session. The LOA had cleared the Joint Budget Committee with R$7.5 trillion in spending and a record R$68.7 billion in parliamentary amendments, Bolsa Familia raised to R$172 billion, but had not yet passed the joint session.",
+    "ja": "ブラジル議会は12月17日、2027年予算指針法（LDO）を可決した。基礎的財政黒字の目標はGDP比0.5%の732億2千万レアルで、許容範囲の下限は366億1千万レアル、基礎的支出の上限は2兆5,600億レアル。法案は大統領の裁可に回り、同じ合同会議での2027年本予算（LOA）採決への道が開けた。LOAは予算合同委員会で歳出7兆5千億レアル、議会修正枠は過去最大の687億レアル、ボルサ・ファミリアは1,720億レアルに増額されて可決済みだが、合同会議での最終採決はまだ行われていない。"
+   },
+   "sources": [
+    "UOL Economia",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "korea-pyeongtaek-warehouse-collapse-dec17",
+   "region": "Asia",
+   "place": "Pyeongtaek, South Korea",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Two workers still trapped after 20-metre warehouse shelving collapse in Pyeongtaek; 177 responders searching",
+    "ja": "韓国・平沢の倉庫で高さ20mの棚崩落、作業員2人が閉じ込め　177人態勢で捜索続く",
+    "ko": "평택 창고 20m 선반 붕괴, 작업자 2명 매몰…177명 수색 중"
+   },
+   "summary": {
+    "en": "A roughly 20-metre, seven-tier steel rack collapsed at a hazardous-materials warehouse in Pyeongtaek at about 14:12 on Dec. 17, trapping two male workers in their 30s and 40s. After 16-17 hours, 177 responders and 41 vehicles were still searching overnight, slowed by flammable vapour, tangled debris and secondary-collapse risk; neither worker had answered phone calls. Another worker was lightly injured and 22 nearby employees were evacuated.",
+    "ja": "12月17日14時12分ごろ、韓国・京畿道平沢市の危険物倉庫で高さ約20メートル、7段の鉄製棚が崩落し、30代と40代の男性作業員2人が閉じ込められた。16〜17時間が経過した夜間も177人、車両41台態勢で捜索が続いたが、可燃性蒸気や絡み合った残骸、二次崩落の危険で進入が難航し、2人からの電話応答はない。別の作業員1人が軽傷、近くの従業員22人が避難した。"
+   },
+   "sources": [
+    "Yonhap",
+    "Segye Ilbo",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "china-kuaishou-ghost-restaurants-fine-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy / Regulation",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China fines Kuaishou 417 million yuan over 3,740 unverified 'ghost' food-delivery outlets",
+    "ja": "中国当局、快手に4億1,700万元の罰金　資格未確認の飲食店3,740店を掲載",
+    "zh": "中国处罚快手4.17亿元，涉及3740家资质未核验外卖商户"
+   },
+   "summary": {
+    "en": "China's State Administration for Market Regulation said on Dec. 17 that Kuaishou failed to verify credentials for 3,740 online restaurants, including outlets using forged or invalid food licences. The platform was fined and had gains confiscated totalling 417 million yuan, was barred from adding new food-delivery outlets for three months, and its legal representative and food-safety director were fined a combined 3.2729 million yuan. The non-compliant outlets have been removed.",
+    "ja": "中国国家市場監督管理総局は12月17日、快手（クアイショウ）が偽造・無効な食品営業許可を使う店を含むオンライン飲食店3,740店の資格確認を怠ったと発表した。同社には罰金と違法所得没収で計4億1,700万元が科され、3か月間フードデリバリー新規出店の追加が禁止された。法定代表者と食品安全責任者にも計327万2,900元の罰金が科された。違反店舗は削除済みとされる。"
+   },
+   "sources": [
+    "State Administration for Market Regulation via Xinhua",
+    "Lianhe Zaobao",
+    "HK01"
+   ]
+  },
+  {
+   "id": "bangladesh-ganga-treaty-lapsed-dec17",
+   "region": "Asia",
+   "place": "Dhaka, Bangladesh",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bangladesh presses India for new Ganga pact after 30-year water treaty lapses; Rahman visit undecided",
+    "ja": "バングラデシュ、30年間のガンジス水利条約失効でインドに新協定求める　首相訪印は未定",
+    "hi": "बांग्लादेश ने गंगा जल संधि समाप्त होने पर भारत से नया समझौता मांगा"
+   },
+   "summary": {
+    "en": "Bangladesh foreign minister Humayun Kobir said on Dec. 17 that Dhaka and Delhi are discussing a possible India visit by Prime Minister Tarique Rahman in the new year, with no date decided, alongside continued talks on Ganga water sharing. The 30-year Ganga Water Treaty, signed in December 1996, expired on Dec. 12 with no automatic renewal, ending binding dry-season distribution rules at Farakka. Telegraph India cited a planned US$2.8 billion Padma Barrage construction start in March 2027.",
+    "ja": "バングラデシュのフマユン・コビル外相は12月17日、タリク・ラーマン首相の年明けのインド訪問について協議中だが日程は未定だと述べ、ガンジス川の水配分協議も続いているとした。1996年12月に署名された30年間のガンジス水利条約は12月12日に自動更新なく失効し、ファラッカでの乾季配分を拘束する規則がなくなった。テレグラフ・インディアは総額28億ドルのパドマ堰建設が2027年3月に始まる計画にも触れた。"
+   },
+   "sources": [
+    "The Hindu",
+    "Telegraph India"
+   ]
+  },
+  {
+   "id": "brazil-senate-bigtech-cade-bill-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Technology / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Senate passes big-tech competition bill 39-34, letting Cade set rules before abuse is proven",
+    "ja": "ブラジル上院、大手テック競争法案を39対34で可決　濫用立証前の事前規制を可能に",
+    "pt": "Senado aprova projeto de concorrencia digital por 39 a 34 e envia a Lula"
+   },
+   "summary": {
+    "en": "Brazil's Senate passed the digital-competition bill PL 4.675/2025 by 39 votes to 34 on Dec. 17, without changes, sending it to President Lula for sanction. The bill lets antitrust agency Cade impose prior rules on large digital platforms before any abuse is proven. The close vote followed the same joint-session week in which Congress overrode presidential vetoes and approved the 2027 budget-guidelines law.",
+    "ja": "ブラジル上院は12月17日、デジタル競争法案（PL 4.675/2025）を修正なしで39対34で可決し、ルラ大統領の裁可に送った。法案は競争当局Cadeが、濫用が立証される前でも大規模デジタルプラットフォームに事前のルールを課すことを可能にする。接戦の採決は、議会が大統領拒否権を覆し2027年予算指針法を可決した同じ週に行われた。"
+   },
+   "sources": [
+    "Agencia Senado",
+    "Agencia Brasil"
+   ]
+  },
   {
    "id": "japan-fy2027-budget-140tn-dec17",
    "region": "Asia",
