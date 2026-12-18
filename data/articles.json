@@ -1,6 +1,158 @@
 {
  "briefs": [
   {
+   "id": "gaza-baby-cold-death-dec18",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "33-day-old baby dies from cold in Gaza; incubators cover only one in two newborns in need, health ministry says",
+    "ja": "ガザで生後33日の乳児が寒さで死亡、保育器は必要な新生児2人に1台分　保健省",
+    "ar": "وفاة رضيعة عمرها 33 يوما من البرد في غزة؛ الحاضنات تغطي نصف حديثي الولادة المحتاجين فقط، تقول وزارة الصحة"
+   },
+   "sources": [
+    "Al Jazeera citing Gaza health ministry",
+    "UN"
+   ]
+  },
+  {
+   "id": "lebanon-bekaa-strike-dec18",
+   "region": "Middle East",
+   "place": "Bekaa, Lebanon",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israel strikes Hezbollah underground site in Bekaa, first such strike under new Eisenkot government",
+    "ja": "イスラエル、ベカー高原のヒズボラ地下施設を空爆　アイゼンコット新政権下で初",
+    "ar": "إسرائيل تضرب موقعا تحت الأرض لحزب الله في البقاع، أول ضربة من نوعها في عهد حكومة آيزنكوت الجديدة"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Lebanon National News Agency (NNA)"
+   ]
+  },
+  {
+   "id": "yemen-taiz-58-strikes-claim-dec18",
+   "region": "Middle East",
+   "place": "Taiz, Yemen",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Yemeni government forces say they launched 58 air strikes on Houthis in Taiz",
+    "ja": "イエメン政府軍、タイズでフーシ派に58回の空爆と発表",
+    "ar": "القوات الحكومية اليمنية تقول إنها نفذت 58 غارة جوية على الحوثيين في تعز"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Taiz Axis via Yemen Monitor"
+   ]
+  },
+  {
+   "id": "mali-army-366-strikes-claim-dec17",
+   "region": "Africa",
+   "place": "Mali",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Mali army claims 366 air strikes, 1,500+ fighters neutralised, 42 hostages freed in six weeks",
+    "ja": "マリ軍、6週間で空爆366回・戦闘員1,500人超無力化・人質42人解放と発表",
+    "fr": "L'armée malienne revendique 366 frappes aériennes, plus de 1 500 combattants neutralisés et 42 otages libérés en six semaines"
+   },
+   "sources": [
+    "AMAP via Madar",
+    "Pravda FR"
+   ]
+  },
+  {
+   "id": "sudan-gedaref-stable-8countries-dec18",
+   "region": "Africa",
+   "place": "Gedaref, Sudan",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gedaref says situation stable after second day of drone strikes; eight countries warn over eastern-border build-up",
+    "ja": "スーダン・ゲダレフ、ドローン攻撃2日目も「情勢安定」　8か国が東部国境の増強に警告",
+    "ar": "القضارف تقول إن الوضع مستقر بعد يوم ثان من ضربات المسيرات؛ ثماني دول تحذر من الحشود على الحدود الشرقية"
+   },
+   "sources": [
+    "Darfur24",
+    "Sudanese army",
+    "Sudan Foreign Ministry / joint statement"
+   ]
+  },
+  {
+   "id": "uk-retail-car-output-nov-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK retail sales unexpectedly rise 0.3% in November; car output lowest November since 1952",
+    "ja": "英国小売売上高、11月は予想外の0.3％増　自動車生産は1952年以来最低の11月",
+    "fr": "Les ventes au détail britanniques progressent de 0,3 % en novembre ; production automobile au plus bas pour un mois de novembre depuis 1952"
+   },
+   "sources": [
+    "Reuters citing ONS",
+    "Reuters citing SMMT"
+   ]
+  },
+  {
+   "id": "korea-fsc-policy-finance-2605tn-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea sets 2027 policy-finance supply at 260.5 trillion won, AI allocation raised to 9.59 trillion",
+    "ja": "韓国、2027年政策金融供給を260兆5,000億ウォンに設定　AI配分は9兆5,900億ウォンへ増額",
+    "ko": "한국, 2027년 정책금융 공급 260조5천억원으로 설정…AI 배분 9조5,900억원으로 확대"
+   },
+   "sources": [
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "id": "vietnam-malaysia-trade-225bn-dec18",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vietnam-Malaysia trade hits $22.5bn in Jan-Nov, passing 2030 target four years early",
+    "ja": "ベトナム・マレーシア貿易、1〜11月で225億ドル　2030年目標を4年前倒しで達成",
+    "vi": "Thương mại Việt Nam-Malaysia đạt 22,5 tỷ USD trong 11 tháng, vượt mục tiêu 2030 sớm bốn năm"
+   },
+   "sources": [
+    "VietnamPlus via Bernama"
+   ]
+  },
+  {
+   "id": "iran-araghchi-no-back-down-dec18",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Araghchi: Iran will not back down, seeks dignified end to war",
+    "ja": "アラグチ外相「イランは退かない、尊厳ある戦争終結を求める」",
+    "ar": "عراقجي: إيران لن تتراجع وتسعى إلى نهاية مشرفة للحرب"
+   },
+   "sources": [
+    "Tasnim via Al Jazeera",
+    "Youm7"
+   ]
+  },
+  {
    "id": "india-sambhal-survey-sc-dec18",
    "region": "Asia",
    "place": "New Delhi, India",
@@ -6775,7 +6927,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 17:11 JST",
+ "edition": "2026-12-18 17:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6927,6 +7079,101 @@
     "AFP via Rapporteur",
     "Reuters via GMA Network",
     "Albeu / KosovaPress"
+   ]
+  },
+  {
+   "id": "france-public-debt-1196-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France's public debt rises to record 119.6% of GDP, INSEE says",
+    "ja": "フランス公的債務、GDP比119.6％と過去最高に　INSEE発表",
+    "fr": "La dette publique française atteint un record de 119,6 % du PIB, selon l'Insee"
+   },
+   "summary": {
+    "en": "France's Maastricht public debt reached 3,631.2 billion euros at the end of Q3 2026, up 37.4 billion in the quarter after +57.9 billion in Q2, rising from 118.9% to 119.6% of GDP, INSEE reported on Dec. 18. Net debt rose 44.7 billion to 3,409.8 billion euros, or 112.3% of GDP. The figures landed the morning of the final budget censure votes in Paris; the 2027 budget bill projects debt near 121.7-122% of GDP next year.",
+    "ja": "フランスのマーストリヒト基準公的債務は2026年第3四半期末に3兆6,312億ユーロとなり、前四半期から374億ユーロ増加（第2四半期は579億ユーロ増）、GDP比は118.9％から119.6％へ上昇したとINSEEが12月18日に発表した。純債務は447億ユーロ増の3兆4,098億ユーロ、GDP比112.3％。予算をめぐる最終不信任投票の当日に公表された数字で、2027年予算案では来年の債務比率は121.7〜122％程度と見込まれている。",
+    "fr": "La dette publique française au sens de Maastricht s'établissait à 3 631,2 milliards d'euros fin septembre 2026, en hausse de 37,4 milliards sur le trimestre après +57,9 milliards au deuxième trimestre, soit 119,6 % du PIB après 118,9 %, a annoncé l'Insee le 18 décembre. La dette nette atteint 3 409,8 milliards d'euros, soit 112,3 % du PIB. Ces chiffres paraissent le jour des derniers votes de censure sur le budget ; le projet de loi de finances 2027 prévoit une dette proche de 121,7 à 122 % du PIB l'an prochain."
+   },
+   "sources": [
+    "INSEE Informations rapides no. 312",
+    "Le Monde",
+    "Le Figaro",
+    "EFE"
+   ]
+  },
+  {
+   "id": "italy-lampedusa-dinghy-4-dead-dec18",
+   "region": "Europe",
+   "place": "Lampedusa, Italy",
+   "field": "Migration",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Four dead, 32 rescued after migrant dinghy hits rocks off Lampedusa",
+    "ja": "ランペドゥーザ沖で移民ボートが岩礁に衝突、4人死亡・32人救助",
+    "it": "Quattro morti e 32 salvati dopo che un gommone di migranti si è schiantato sugli scogli a Lampedusa"
+   },
+   "summary": {
+    "en": "Four bodies and 32 survivors were found among rocks and water at Cala Maluk, Lampedusa, after a rubber dinghy struck rocks approaching shore overnight Dec. 17-18, ANSA reported. Three survivors were taken to the local health centre and sea searches continued, the dinghy probably sunk. LaPresse additionally reported about 12 missing, a figure not in ANSA, Reuters or EFE versions and not yet confirmed.",
+    "ja": "イタリア・ランペドゥーザ島のカラ・マルークで12月17〜18日夜、ゴムボートが接岸の際に岩礁に衝突し、遺体4体と生存者32人が岩場や海中で発見されたとANSAが報じた。生存者3人が地元の医療施設に運ばれ、海上捜索が続いている。ボートは沈没したとみられる。LaPresseは約12人が行方不明とも報じたが、ANSAやロイター、EFEの報道にはなく未確認。",
+    "it": "Quattro corpi e 32 superstiti sono stati trovati tra gli scogli e in mare a Cala Maluk, a Lampedusa, dopo che un gommone si è schiantato sugli scogli avvicinandosi alla costa nella notte tra il 17 e il 18 dicembre, ha riferito l'ANSA. Tre superstiti sono stati portati al poliambulatorio locale e le ricerche in mare proseguono; il gommone sarebbe affondato. LaPresse ha inoltre riferito di circa 12 dispersi, cifra non presente nelle versioni ANSA, Reuters o EFE e non ancora confermata."
+   },
+   "sources": [
+    "ANSA via Reuters",
+    "EFE",
+    "LaPresse (missing figure only)"
+   ]
+  },
+  {
+   "id": "japan-tax-outline-480bn-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan ruling parties agree tax outline shifting 480 billion yen a year from Tokyo to prefectures",
+    "ja": "与党税制改正大綱、東京都から地方へ年4,800億円移転で合意",
+    "ko": "일본 여당 세제개편 대강, 도쿄에서 지방으로 연간 4,800억엔 이전 합의"
+   },
+   "summary": {
+    "en": "Japan's ruling LDP-Ishin 2027 tax-reform outline raises the nationally redistributed share of corporate enterprise tax from about 30% to about 52%, moving roughly 480 billion yen a year from Tokyo to the other 46 prefectures, after Prime Minister Takaichi and Tokyo Governor Koike agreed on Dec. 17. Party tax panels approved the outline, with formal ruling-coalition adoption scheduled Dec. 18 afternoon. It also introduces weight-based EV and hybrid car tax of 27,000 to 87,800 yen a year.",
+    "ja": "自民・維新両党の2027年度税制改正大綱は、法人事業税の国による再配分比率を約30％から約52％へ引き上げ、東京都から他の46道府県へ年間約4,800億円を移転する。高市首相と小池都知事が12月17日に合意した。両党の税制調査会が大綱を了承し、与党としての正式決定は18日午後に予定されていた。重量に応じたEV・ハイブリッド車税（年2万7,000〜8万7,800円）も導入される。",
+    "ko": "일본 집권 자민·유신 양당의 2027년도 세제개편 대강은 법인사업세의 국가 재배분 비율을 약 30%에서 약 52%로 높여 도쿄도에서 나머지 46개 도부현으로 연간 약 4,800억엔을 이전한다. 다카이치 총리와 고이케 도쿄도지사가 12월 17일 합의했다. 양당 세제조사회가 대강을 승인했고 여당으로서의 정식 결정은 18일 오후 예정이었다. 중량 기준 EV·하이브리드 자동차세(연 2만7,000~8만7,800엔)도 도입된다."
+   },
+   "sources": [
+    "Reuters Japan",
+    "FNN",
+    "NTV",
+    "Yomiuri"
+   ]
+  },
+  {
+   "id": "india-modi-three-trade-deals-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Modi returns hailing EU, US and Canada trade deals from four-nation tour",
+    "ja": "モディ首相、4か国歴訪から帰国　EU・米国・カナダとの貿易協定を強調",
+    "hi": "मोदी चार देशों के दौरे से लौटे, EU, अमेरिका और कनाडा के साथ व्यापार समझौतों की सराहना"
+   },
+   "summary": {
+    "en": "Prime Minister Narendra Modi returned to India on Dec. 18 from a Dec. 10-17 tour of the Czech Republic, Canada, the United States and Belgium, saying three trade deals finalised Dec. 12-16 would lift India's economy. The stages differ: the India-EU free-trade agreement was signed in Brussels (tariff cuts on 99% of Indian exports to the EU and over 96% of EU shipments to India); Canada CEPA negotiations concluded with a $50 billion bilateral-trade target by 2030; and the US interim deal reached \"substantial conclusion\" with a $500 billion target by 2030, final legal text pending.",
+    "ja": "ナレンドラ・モディ首相は12月10〜17日のチェコ、カナダ、米国、ベルギー歴訪を終えて18日に帰国し、12〜16日にまとまった3つの貿易協定がインド経済を押し上げると述べた。進展段階は異なる。インド・EU自由貿易協定はブリュッセルで署名され（EU向けインド輸出の99％、インド向けEU出荷の96％超に関税削減）、カナダとのCEPA交渉は2030年までに二国間貿易500億ドルを目標に妥結、米国との暫定協定は2030年までに5,000億ドルを目標とする「実質妥結」で最終法文は未確定。",
+    "hi": "प्रधानमंत्री नरेंद्र मोदी 10–17 दिसंबर को चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम के दौरे के बाद 18 दिसंबर को भारत लौटे और कहा कि 12–16 दिसंबर को अंतिम रूप दिए गए तीन व्यापार समझौते भारत की अर्थव्यवस्था को बढ़ावा देंगे। चरण अलग-अलग हैं: भारत-EU मुक्त व्यापार समझौते पर ब्रुसेल्स में हस्ताक्षर हुए (EU को भारतीय निर्यात के 99% और भारत को EU खेप के 96% से अधिक पर टैरिफ कटौती); कनाडा CEPA वार्ता 2030 तक 50 अरब डॉलर द्विपक्षीय व्यापार लक्ष्य के साथ संपन्न हुई; और अमेरिका अंतरिम समझौता 2030 तक 500 अरब डॉलर लक्ष्य के साथ \"पर्याप्त निष्कर्ष\" पर पहुंचा, अंतिम कानूनी पाठ लंबित है।"
+   },
+   "sources": [
+    "The Hindu",
+    "Telegraph India/PTI",
+    "Tribune/ANI",
+    "Moneycontrol"
    ]
   },
   {
@@ -7122,22 +7369,22 @@
    "place": "Taipei, Taiwan",
    "field": "Economy",
    "date": "2026-12-18",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Taiwan legislature fast-tracks NT$10,000 universal cash payment, vote due Dec. 18 afternoon",
-    "ja": "台湾立法院、全住民1万台湾ドル給付を前倒し審議　18日午後に採決へ",
-    "zh": "立法院加速處理普發現金1萬元，12月18日下午表決"
+    "en": "Taiwan legislature approves early release of NT$235.7bn for NT$10,000 universal cash payment, 45-8",
+    "ja": "台湾立法院、全住民1万台湾ドル給付の2,357億台湾ドル早期支出を45対8で可決",
+    "zh": "立法院表決通過普發現金1萬元2,357億元先行動支，贊成45票、反對8票"
    },
    "summary": {
-    "en": "Taiwan's legislature reached cross-party consensus on the morning of Dec. 18 to put early release of NT$235.7 billion for a NT$10,000-per-person payment to a vote that afternoon, skipping normal procedure. The presidential office hopes the budget passes by Jan. 5 and is promulgated by Jan. 20 so payments can arrive before Lunar New Year; local reports put registration from Jan. 25 and first deposits on Jan. 26 if the schedule holds.",
-    "ja": "台湾の立法院は12月18日朝、1人あたり1万台湾ドルの給付に向けた2,357億台湾ドルの早期支出を、通常手続きを省略して同日午後に採決にかけることで超党派合意した。総統府は予算が1月5日までに可決され1月20日までに公布され、旧正月前に給付できることを望んでいる。現地報道では、予定通りなら登録は1月25日から、最初の振込は1月26日とされる。",
-    "zh": "立法院12月18日上午達成跨黨派共識，將普發現金每人1萬元所需的2,357億元提前動支案跳過正常程序，於當天下午表決。總統府希望預算在1月5日前通過、1月20日前公布，讓民眾在農曆新年前領到；本地報導稱若時程順利，1月25日起登記、1月26日首批入帳。"
+    "en": "Taiwan's Legislative Yuan on Dec. 18 approved early disbursement of NT$235.7 billion for a NT$10,000-per-person payment ahead of the full 2027 budget, by 45 votes to 8 with 40 abstentions among 93 present (KMT for, TPP against, DPP abstaining); the vote was taken twice after neither side first reached half. The government estimates registration from about Jan. 25, 2027 and first payments around Jan. 26, before Lunar New Year, with ATM pickup from Feb. 15 and post-office pickup from Feb. 22.",
+    "ja": "台湾の立法院は12月18日、2027年度予算全体の成立に先立ち、1人あたり1万台湾ドルの給付に向けた2,357億台湾ドルの早期支出を、出席93人中賛成45・反対8・棄権40で可決した（国民党賛成、民衆党反対、民進党棄権）。当初どちらも過半数に達しなかったため表決は2回行われた。政府の見通しでは2027年1月25日ごろから登録、1月26日ごろに旧正月前の初回振込、2月15日からATM、2月22日から郵便局での受取となる。",
+    "zh": "立法院12月18日表決通過將普發現金每人1萬元所需的2,357億元預算先行動支，不必等待2027年度總預算三讀；出席93人，贊成45票（國民黨）、反對8票（民眾黨）、棄權40票（民進黨），因首次表決贊成與反對均未過半而重行表決。政府推估2027年1月25日起開放登記、1月26日首批入帳，趕在農曆新年前，2月15日起ATM領現、2月22日起郵局領現。"
    },
    "sources": [
-    "CNA",
     "TVBS",
     "UDN/Economic Daily",
-    "Liberty Times"
+    "Liberty Times",
+    "CNA"
    ]
   },
   {
@@ -7669,14 +7916,15 @@
     "ja": "英バーナム首相、700年の貴族院廃止を計画　選挙で選ぶ「国家・地域上院」へ、2029年総選挙後"
    },
    "summary": {
-    "en": "Prime Minister Andy Burnham said on Dec. 17 he plans to abolish the unelected House of Lords, which traces its roots to the Middle Ages and has about 800 appointed members, and replace it with an elected 'Senate of the Nations and Regions' derived from votes cast at the next general election, due by 2029, under a proportional list system. The proposal is part of his 202-page 10-year 'Hope for Britain' plan; the Commons would remain the main law-making body. Buckingham Palace said it is seeking assurances on practicalities and preserving the upper chamber's scrutiny strengths, and Lord Speaker Michael Forsyth warned of US-style gridlock.",
-    "ja": "アンディ・バーナム首相は17日、中世に起源を持ち約800人の任命議員からなる非公選の貴族院を廃止し、2029年までに実施される次期総選挙の得票に基づく比例代表制の「国家・地域上院」に置き換える計画を発表した。202ページの10年計画「Hope for Britain」の一環で、下院が主要な立法機関であり続ける。バッキンガム宮殿は実務面と上院の審査機能の維持について説明を求めていると述べ、フォーサイス貴族院議長は米国型のねじれを警告した。"
+    "en": "Prime Minister Andy Burnham said on Dec. 17 he plans to abolish the unelected House of Lords, which traces its roots to the Middle Ages and has about 800 appointed members, and replace it with an elected 'Senate of the Nations and Regions' derived from votes cast at the next general election, due by 2029, under a proportional list system. The proposal is part of his 202-page 10-year 'Hope for Britain' plan; the Commons would remain the main law-making body. Buckingham Palace said it is seeking assurances on practicalities and preserving the upper chamber's scrutiny strengths, and Lord Speaker Michael Forsyth warned of US-style gridlock. On Dec. 18 Burnham said his working assumption is a Senate of about 400 members, roughly half the ~800-member Lords, and that he will work with King Charles, Buckingham Palace and opposition parties, taking Palace concerns on board; Conservatives called the plan \"constitutional vandalism.\"",
+    "ja": "アンディ・バーナム首相は17日、中世に起源を持ち約800人の任命議員からなる非公選の貴族院を廃止し、2029年までに実施される次期総選挙の得票に基づく比例代表制の「国家・地域上院」に置き換える計画を発表した。202ページの10年計画「Hope for Britain」の一環で、下院が主要な立法機関であり続ける。バッキンガム宮殿は実務面と上院の審査機能の維持について説明を求めていると述べ、フォーサイス貴族院議長は米国型のねじれを警告した。 12月18日、バーナム首相は新上院の定数を約800人の現貴族院のほぼ半分、約400人と想定し、国王チャールズ3世、バッキンガム宮殿、野党と協議して宮殿側の懸念も取り入れると述べた。保守党はこの計画を「憲法への破壊行為」と批判した。"
    },
    "sources": [
     "Reuters / Straits Times",
     "Al Jazeera",
     "CNN",
-    "Wall Street Journal"
+    "Wall Street Journal",
+    "Reuters (Dec. 18)"
    ]
   },
   {
@@ -10266,14 +10514,15 @@
     "ja": "ポーランド石油大手オルレンにサイバー攻撃、ガス取引停止　製油所は切り離し運転"
    },
    "summary": {
-    "en": "Polish refiner Orlen confirmed a cyberattack on its IT systems on Dec. 17, forcing its Plock refinery to disconnect from IT systems and run in island mode while refining continued, Reuters reported. Orlen halted gas trading on the Polish power exchange and warned card payments at some petrol stations could be disrupted. A spokesperson said the attack was probably from the East; attribution is a claim, not established. All 30 Orlen stations in Lithuania and 102 in Slovakia closed, and Poland's digital minister said 50 Polish stations were affected; by Thursday evening fuel dispensing at depots was resuming, with full restoration gradual and no agency having formally attributed the attack.",
-    "ja": "ポーランドの石油会社オルレンは12月17日、ITシステムへのサイバー攻撃を確認し、プウォツク製油所をITから切り離して「アイランド」運転に移したとReutersが伝えた。精製は継続している。オルレンはポーランド電力取引所でのガス取引を停止し、一部給油所でカード決済が乱れる可能性を警告した。広報担当は「おそらく東から」と述べたが、帰属は主張であり確定していない。リトアニアのオルレン全30店とスロバキアの102店が閉鎖し、ポーランドのデジタル相は国内50店が影響を受けたと述べた。17日夜には貯油施設での燃料出荷が再開し始めたが、全面復旧は段階的で、攻撃の帰属を公式に断定した機関はない。"
+    "en": "Polish refiner Orlen confirmed a cyberattack on its IT systems on Dec. 17, forcing its Plock refinery to disconnect from IT systems and run in island mode while refining continued, Reuters reported. Orlen halted gas trading on the Polish power exchange and warned card payments at some petrol stations could be disrupted. A spokesperson said the attack was probably from the East; attribution is a claim, not established. All 30 Orlen stations in Lithuania and 102 in Slovakia closed, and Poland's digital minister said 50 Polish stations were affected; by Thursday evening fuel dispensing at depots was resuming, with full restoration gradual and no agency having formally attributed the attack. Orlen began reopening Lithuanian stations on Dec. 18 morning (7 of 30 reported reopened; Slovak stations still shut). Energy Minister Milosz Motyka said preliminary findings point most likely to Russia, but no agency has formally attributed the attack.",
+    "ja": "ポーランドの石油会社オルレンは12月17日、ITシステムへのサイバー攻撃を確認し、プウォツク製油所をITから切り離して「アイランド」運転に移したとReutersが伝えた。精製は継続している。オルレンはポーランド電力取引所でのガス取引を停止し、一部給油所でカード決済が乱れる可能性を警告した。広報担当は「おそらく東から」と述べたが、帰属は主張であり確定していない。リトアニアのオルレン全30店とスロバキアの102店が閉鎖し、ポーランドのデジタル相は国内50店が影響を受けたと述べた。17日夜には貯油施設での燃料出荷が再開し始めたが、全面復旧は段階的で、攻撃の帰属を公式に断定した機関はない。 オルレンは12月18日朝、リトアニアの給油所の再開を始めた（30か所中7か所が再開と報道、スロバキアは依然閉鎖）。モティカ・エネルギー相は予備調査がロシアを示唆していると述べたが、公式な帰属はまだ発表されていない。"
    },
    "sources": [
     "Reuters",
     "TVP World",
     "PAP via SecNews",
-    "Channel News Asia / Reuters"
+    "Channel News Asia / Reuters",
+    "PAP/Reuters (Dec. 18)"
    ]
   },
   {
