@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "germany-terror-victims-commissioner-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bundestag puts federal terror-victims commissioner on statutory footing, nine years after Breitscheidplatz attack",
+    "ja": "ドイツ連邦議会、テロ被害者担当連邦委員を法定化　ブライトシャイト広場事件から9年",
+    "de": "Bundestag verankert Bundesopferbeauftragten gesetzlich, neun Jahre nach Breitscheidplatz-Anschlag"
+   },
+   "sources": [
+    "Bundestag / Bundesregierung via Laenderblick (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-sri-lanka-u19-women-final-dec18",
+   "region": "Asia",
+   "place": "Dubai, UAE",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India beat Bangladesh by 55 runs and Sri Lanka beat Pakistan by six wickets to reach U19 Women's Asia Cup final",
+    "ja": "U19女子アジア杯、インドがバングラデシュに55ラン差、スリランカがパキスタンに6ウィケット差で決勝へ",
+    "hi": "भारत ने बांग्लादेश को 55 रन से और श्रीलंका ने पाकिस्तान को छह विकेट से हराकर अंडर-19 महिला एशिया कप फाइनल में जगह बनाई"
+   },
+   "sources": [
+    "Sportstar/The Hindu (Dec. 18)",
+    "Geo Super (Dec. 18)"
+   ]
+  },
+  {
+   "id": "nepal-cricket-qualifier-dec18",
+   "region": "Asia",
+   "place": "Mulpani, Nepal",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nepal beat Namibia by eight runs to qualify for 2027 Cricket World Cup Qualifier; UAE rout Uganda by nine wickets",
+    "ja": "ネパール、ナミビアに8ラン差で勝利し2027年W杯予選出場決定　UAEはウガンダに9ウィケット差",
+    "hi": "नेपाल ने नामीबिया को आठ रन से हराकर 2027 क्रिकेट विश्व कप क्वालीफायर में जगह बनाई; यूएई ने युगांडा को नौ विकेट से हराया"
+   },
+   "sources": [
+    "Webindia123 (Dec. 18)",
+    "ESPNcricinfo via Sports Wire Live (Dec. 18)"
+   ]
+  },
+  {
    "id": "france-lecornu-constitutional-council-dec18",
    "region": "Europe",
    "place": "Paris, France",
@@ -1944,12 +1994,15 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Mangione federal sentencing set for 11:00 EST Dec. 18 in Manhattan; prosecutors seek life, defence 25 years",
-    "ja": "マンジョーネ被告の連邦量刑言い渡し、18日11時（米東部）　検察は終身刑、弁護側は25年求める"
+    "en": "Mangione awaits federal sentence as Thompson widow urges life term; no term announced by early afternoon EST",
+    "ja": "マンジョーネ被告、連邦量刑の言い渡し待ち　被害者遺族は終身刑求める、米東部午後早い時点では未発表",
+    "es": "Mangione espera sentencia federal mientras la viuda de Thompson pide cadena perpetua; sin fallo a primera hora de la tarde"
    },
    "sources": [
     "Al Jazeera",
-    "AFP via Sinar Daily"
+    "AFP via Sinar Daily",
+    "USA TODAY (Dec. 18)",
+    "Reuters (Dec. 18)"
    ]
   },
   {
@@ -7459,15 +7512,18 @@
    "id": "us-lisa-cook-hearing",
    "region": "Americas",
    "place": "United States",
-   "date": "2026-12-14",
+   "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "White House panel holds closed hearing on removing Fed Governor Lisa Cook, who did not attend; no recommendation yet",
-    "ja": "米ホワイトハウス、クックFRB理事解任で非公開聴聞　本人欠席、勧告はまだ"
+    "en": "White House report on firing Fed Governor Lisa Cook ready soon for Trump decision, Hassett says",
+    "ja": "クックFRB理事解任の可否報告書、近くトランプ大統領へ　ハセット氏が表明",
+    "es": "El informe de la Casa Blanca sobre destituir a la gobernadora de la Fed Lisa Cook llegara pronto a Trump, dice Hassett"
    },
    "sources": [
     "Wall Street Journal",
-    "New York Post"
+    "New York Post",
+    "WSJ (Dec. 18)",
+    "Seeking Alpha / Investing.com (Dec. 18)"
    ]
   },
   {
@@ -8373,9 +8429,76 @@
    ]
   }
  ],
- "edition": "2026-12-19 03:41 JST",
+ "edition": "2026-12-19 04:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "argentina-trade-surplus-nov-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina posts $3.259 billion November trade surplus, up 28.6% year on year, INDEC says",
+    "ja": "アルゼンチン、11月の貿易黒字32億5900万ドル　前年比28.6％増＝INDEC",
+    "es": "Argentina registra superavit comercial de US$3.259 millones en noviembre, 28,6% mas interanual, segun el INDEC"
+   },
+   "summary": {
+    "en": "Argentina recorded a November trade surplus of $3,259 million, up 28.6% from a year earlier, the statistics agency INDEC reported on Dec. 18, as exports reached $9,202 million (+13.1% year on year) and imports $5,943 million (+6.2%), for total trade of $15,145 million (+10.3%). Seasonally adjusted exports nevertheless fell 4.3% from October and imports fell 0.6%. The January-October surplus had been $24,568 million, putting the full-year result on course for the roughly $30 billion record projected by the central bank market survey, driven by Vaca Muerta energy exports. Only one INDEC-based report was indexed by early Dec. 19 JST.",
+    "ja": "アルゼンチン国家統計センサス局（INDEC）が12月18日に発表した11月の貿易収支は32億5900万ドルの黒字で、前年同月比28.6％増だった。輸出は92億200万ドル（同13.1％増）、輸入は59億4300万ドル（同6.2％増）、貿易総額は151億4500万ドル（同10.3％増）。季節調整済みでは輸出が10月比4.3％減、輸入が0.6％減だった。1〜10月の黒字は245億6800万ドルで、バカ・ムエルタのエネルギー輸出を背景に、中銀の市場調査が予測する通年約300億ドルの過去最高水準に向かっている。日本時間19日早朝までに確認できたINDECに基づく報道は1件のみ。",
+    "es": "Argentina registro en noviembre un superavit comercial de US$3.259 millones, un 28,6% mas que un ano antes, informo el INDEC el 18 de diciembre, con exportaciones de US$9.202 millones (+13,1% interanual) e importaciones de US$5.943 millones (+6,2%), para un intercambio total de US$15.145 millones (+10,3%). En terminos desestacionalizados, las exportaciones cayeron 4,3% frente a octubre y las importaciones 0,6%. El superavit de enero a octubre habia sido de US$24.568 millones, en camino al record de unos US$30.000 millones proyectado por el relevamiento del banco central, impulsado por la energia de Vaca Muerta."
+   },
+   "sources": [
+    "El Cronista citing INDEC (Dec. 18)"
+   ]
+  },
+  {
+   "id": "bolivia-mi-bolivia-lechera-dec18",
+   "region": "South America",
+   "place": "La Paz, Bolivia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bolivia promulgates \"Mi Bolivia Lechera\" dairy law with Bs77.5 million initial fund over 10 years",
+    "ja": "ボリビア、「ミ・ボリビア・レチェラ」酪農法を公布　初期基金7750万ボリビアーノ、10年計画",
+    "es": "Bolivia promulga la ley \"Mi Bolivia Lechera\" con un fondo inicial de Bs77,5 millones a 10 anos"
+   },
+   "summary": {
+    "en": "President Rodrigo Paz promulgated the 13-article \"Mi Bolivia Lechera\" dairy-support law on Dec. 18 at the Palacio Quemado, creating a 10-year fund starting with Bs77.5 million from balances of the former Proleche fund, to be topped up by levies on alcohol sales and imports. The fund, run through PRO-BOLIVIA under the production ministry, finances the whole dairy chain from primary production to marketing, and up to 5% may be used for extraordinary aid after droughts, floods, frosts or hail. The law aims to raise milk consumption and nutrition and guarantee supply; it is separate from the Investment Law whose promulgation was scheduled later on Dec. 18.",
+    "ja": "ロドリゴ・パス大統領は12月18日、パレス・ケマードで全13条の酪農支援法「ミ・ボリビア・レチェラ」を公布した。旧プロレチェ基金の残高7750万ボリビアーノを初期資金とし、酒類の販売・輸入への課徴金で補充する10年間の基金を創設する。生産省傘下のPRO-BOLIVIAが運営し、一次生産から販売まで酪農チェーン全体を支援する。干ばつ・洪水・霜・ひょうの際の緊急支援には最大5％を使える。牛乳消費と栄養の向上、供給確保が目的で、同日後半に公布予定だった投資法とは別の法律。",
+    "es": "El presidente Rodrigo Paz promulgo el 18 de diciembre en el Palacio Quemado la ley de apoyo lacteo \"Mi Bolivia Lechera\", de 13 articulos, que crea un fondo a 10 anos con Bs77,5 millones iniciales de saldos del antiguo Fondo Proleche, a completarse con retenciones a la venta e importacion de bebidas alcoholicas. El fondo, administrado via PRO-BOLIVIA bajo el Ministerio de Produccion, financia toda la cadena lactea y hasta un 5% puede destinarse a auxilio extraordinario por sequias, inundaciones, heladas o granizadas. Busca elevar el consumo de leche y la nutricion y garantizar el abastecimiento; es distinta de la Ley de Inversiones cuya promulgacion estaba prevista mas tarde el 18 de diciembre."
+   },
+   "sources": [
+    "ABI (Dec. 18)",
+    "Ministerio de Produccion Sostenible (Dec. 18)",
+    "El Deber (Dec. 18)",
+    "La Razon (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-odesa-lorries-strike-dec18",
+   "region": "Europe",
+   "place": "Odesa Oblast, Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Russian strike sets eight lorries ablaze at Odesa-region car park, Ukraine emergency service says",
+    "ja": "ロシアの攻撃でオデーサ州の駐車場でトラック8台炎上　ウクライナ非常事態庁",
+    "uk": "Російський удар підпалив вісім вантажівок на стоянці в Одеській області, повідомила ДСНС"
+   },
+   "summary": {
+    "en": "A Russian strike on a car park in Odesa Oblast on the afternoon of Dec. 18 set eight lorries, two cars and a minibus ablaze and damaged four more lorries, Ukraine's State Emergency Service said. No casualties were reported and more than 30 firefighters tackled the fire. It was the strongest confirmed strike reported in Ukraine that evening, after a night in which Kyiv said Russia launched 192 drones, killing five people and injuring at least 46 across the country.",
+    "ja": "12月18日午後、オデーサ州の駐車場へのロシアの攻撃でトラック8台、乗用車2台、ミニバス1台が炎上し、トラック4台が損傷したとウクライナ非常事態庁が発表した。死傷者の報告はなく、消防士30人以上が消火に当たった。前夜にはロシアがドローン192機を発射し全国で5人が死亡、少なくとも46人が負傷したとキエフが発表しており、この日夕方に確認された中では最大の攻撃だった。",
+    "uk": "Російський удар по стоянці в Одеській області вдень 18 грудня підпалив вісім вантажівок, два легкові автомобілі та мікроавтобус і пошкодив ще чотири вантажівки, повідомила Державна служба з надзвичайних ситуацій. Про постраждалих не повідомлялося, пожежу гасили понад 30 рятувальників. Це був найсильніший підтверджений удар того вечора після ночі, коли, за даними Києва, Росія запустила 192 дрони, загинули п'ятеро людей і щонайменше 46 дістали поранення."
+   },
+   "sources": [
+    "Ukrinform (Dec. 18)",
+    "Ukrainska Pravda (Dec. 18)"
+   ]
+  },
   {
    "id": "colombia-banrep-hike-1250-dec18",
    "region": "South America",
@@ -8617,14 +8740,16 @@
     "fr": "Budgets 2027 : adoption definitive en vue apres les dernieres motions de censure, resultats des votes pas encore publies"
    },
    "summary": {
-    "en": "The National Assembly began examining four final left-wing censure motions from 16:00 Paris time on Dec. 18, after seven uses of Article 49.3 in under two weeks; rejection was expected because the National Rally said it would not censure, citing financial-crisis risk, and one update said both the state and social-security budgets for 2027 were adopted Friday and now go to the Constitutional Council, with promulgation targeted by Dec. 31. No Dec. 18 vote tallies had been published in indexed sources by early Dec. 19 JST; the 145/169/134/167 figures are from Dec. 16. The fiscal council HCFP said the 2027 deficit target of 5.0% of GDP, from 5.4% expected in 2026, rests on about 47 billion euros of budget effort.",
-    "ja": "フランス国民議会は12月18日16時（パリ時間）から、左派による最後の不信任案4件の審議に入った。2週間足らずで憲法49条3項が7回使われた後の投票で、国民連合が金融危機のリスクを理由に不信任に加わらないと表明していたため否決が見込まれ、2027年の国家予算と社会保障予算はいずれも金曜日に成立し、憲法院へ送られ、12月31日までの公布が目標と伝えられた。12月18日の票数は日本時間12月19日未明時点で公表が確認できておらず、145・169・134・167という数字は12月16日のものである。財政高等評議会（HCFP）は、2026年の見込み5.4%から2027年にGDP比5.0%とする赤字目標は約470億ユーロの予算努力に基づくと指摘した。",
+    "en": "The National Assembly began examining four final left-wing censure motions from 16:00 Paris time on Dec. 18, after seven uses of Article 49.3 in under two weeks; rejection was expected because the National Rally said it would not censure, citing financial-crisis risk, and one update said both the state and social-security budgets for 2027 were adopted Friday and now go to the Constitutional Council, with promulgation targeted by Dec. 31. No Dec. 18 vote tallies had been published in indexed sources by early Dec. 19 JST; the 145/169/134/167 figures are from Dec. 16. The fiscal council HCFP said the 2027 deficit target of 5.0% of GDP, from 5.4% expected in 2026, rests on about 47 billion euros of budget effort. The government targets a public deficit of 5.0% of GDP in 2027, against 5.4% expected in 2026, while the fiscal council HCFP warned the risks are mainly to the downside; Lecornu defended a \"sincere\" budget as the left accused him of preparing austerity (AFP, Dec. 18 evening).",
+    "ja": "フランス国民議会は12月18日16時（パリ時間）から、左派による最後の不信任案4件の審議に入った。2週間足らずで憲法49条3項が7回使われた後の投票で、国民連合が金融危機のリスクを理由に不信任に加わらないと表明していたため否決が見込まれ、2027年の国家予算と社会保障予算はいずれも金曜日に成立し、憲法院へ送られ、12月31日までの公布が目標と伝えられた。12月18日の票数は日本時間12月19日未明時点で公表が確認できておらず、145・169・134・167という数字は12月16日のものである。財政高等評議会（HCFP）は、2026年の見込み5.4%から2027年にGDP比5.0%とする赤字目標は約470億ユーロの予算努力に基づくと指摘した。 政府は2027年の財政赤字をGDP比5.0％（2026年見込み5.4％）に抑える目標で、財政高等評議会（HCFP）は下振れリスクが主だと警告した。ルコルニュ首相は「誠実な」予算だと擁護し、左派は緊縮の準備だと批判した（AFP、18日夜）。",
     "fr": "L'Assemblee nationale a commence le 18 decembre a 16h00 l'examen de quatre dernieres motions de censure de la gauche, apres sept recours a l'article 49.3 en moins de deux semaines ; leur rejet etait attendu, le Rassemblement national ayant annonce ne pas censurer, et les budgets 2027 de l'Etat et de la Securite sociale auraient ete adoptes vendredi avant transmission au Conseil constitutionnel, pour une promulgation visee d'ici le 31 decembre. Aucun resultat chiffre des votes du 18 decembre n'etait publie au petit matin du 19 decembre, heure de Tokyo ; les chiffres 145/169/134/167 datent du 16 decembre."
    },
    "sources": [
     "AFP via Orange (Dec. 18)",
     "Le Monde (Dec. 18)",
-    "France 24 (Dec. 18)"
+    "France 24 (Dec. 18)",
+    "AFP via Orange (Dec. 18)",
+    "Opale Magazine (Dec. 18)"
    ]
   },
   {
@@ -9521,21 +9646,23 @@
    "region": "South America",
    "place": "Brasilia, Brazil",
    "field": "Economy",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Supreme Court majority 6-0 keeps tax reform start on Jan. 1, 2027, rejecting business plea to delay CBS and IBS",
-    "ja": "ブラジル最高裁、6対0の多数で税制改革の2027年1月1日開始を維持　財界の延期要請を退ける",
-    "pt": "STF forma maioria de 6 a 0 para manter reforma tributaria em 1o de janeiro de 2027, rejeitando adiamento da CBS e do IBS"
+    "en": "Brazil Supreme Court confirms 6-1 to keep tax reform start on Jan. 1, 2027, rejecting business plea to delay",
+    "ja": "ブラジル最高裁、6対1で税制改革の2027年1月1日開始を確定　財界の延期要請を退ける",
+    "pt": "STF confirma por 6 a 1 a reforma tributaria em 1o de janeiro de 2027 e rejeita adiamento pedido por entidades"
    },
    "summary": {
-    "en": "Brazil's Supreme Court (STF) formed a 6-0 majority on Dec. 17 in a virtual plenary to uphold Justice Dias Toffoli's Dec. 16 injunction denying business confederations (CNA, CNC, CNT, CNS) a delay to the consumption tax reform, keeping the CBS and IBS start on Jan. 1, 2027. The virtual session was due to close at noon on Dec. 18, with four justices still to vote; the merits remain to be judged. The Senate set the 2027 CBS reference rate at 10.5%, below the TCU calculation of about 11.3%.",
-    "ja": "ブラジル最高裁（STF）は12月17日、バーチャル本会議で6対0の多数を形成し、消費税改革の延期を求めた財界団体（CNA、CNC、CNT、CNS）の要請を退けたディアス・トフォリ判事の16日の仮処分を支持して、CBSとIBSの2027年1月1日開始を維持した。バーチャル審議は18日正午に終了予定で、4判事が未投票。本案判断は残る。上院は2027年のCBS基準税率を10.5％とし、連邦会計検査院の約11.3％計算を下回った。",
-    "pt": "O STF formou maioria de 6 a 0 na quinta-feira (17), no plenario virtual, para referendar a decisao do ministro Dias Toffoli, de 16 de dezembro, que negou pedidos das confederacoes empresariais (CNA, CNC, CNT e CNS) para adiar a reforma tributaria do consumo, mantendo o inicio da CBS e do IBS em 1o de janeiro de 2027. A sessao virtual terminaria ao meio-dia de sexta (18), com quatro ministros ainda por votar; o merito ainda sera julgado. O Senado fixou a aliquota de referencia da CBS de 2027 em 10,5%, abaixo dos cerca de 11,3% calculados pelo TCU."
+    "en": "Brazil's Supreme Court (STF) formed a 6-0 majority on Dec. 17 in a virtual plenary to uphold Justice Dias Toffoli's Dec. 16 injunction denying business confederations (CNA, CNC, CNT, CNS) a delay to the consumption tax reform, keeping the CBS and IBS start on Jan. 1, 2027. The virtual session was due to close at noon on Dec. 18, with four justices still to vote; the merits remain to be judged. The Senate set the 2027 CBS reference rate at 10.5%, below the TCU calculation of about 11.3%. The virtual session closed at noon on Dec. 18 at 6-1: Luiz Fux dissented, while Andre Mendonca, Gilmar Mendes and Nunes Marques did not vote. CBS therefore replaces PIS/Cofins from Jan. 1, 2027 at the Senate-set 10.5% reference rate and IBS starts at 0.1% in total; the merits of ADIs 8,053 and 8,071 remain for later judgment.",
+    "ja": "ブラジル最高裁（STF）は12月17日、バーチャル本会議で6対0の多数を形成し、消費税改革の延期を求めた財界団体（CNA、CNC、CNT、CNS）の要請を退けたディアス・トフォリ判事の16日の仮処分を支持して、CBSとIBSの2027年1月1日開始を維持した。バーチャル審議は18日正午に終了予定で、4判事が未投票。本案判断は残る。上院は2027年のCBS基準税率を10.5％とし、連邦会計検査院の約11.3％計算を下回った。 バーチャル審議は12月18日正午に6対1で終了した。ルイス・フックス判事が反対し、アンドレ・メンドンサ、ジルマル・メンデス、ヌネス・マルケスの3判事は投票しなかった。これによりCBSは2027年1月1日からPIS/Cofinsに代わり上院設定の参照税率10.5％で始まり、IBSは合計0.1％で始まる。ADI 8,053と8,071の本案審理は後日に残る。",
+    "pt": "O STF formou maioria de 6 a 0 na quinta-feira (17), no plenario virtual, para referendar a decisao do ministro Dias Toffoli, de 16 de dezembro, que negou pedidos das confederacoes empresariais (CNA, CNC, CNT e CNS) para adiar a reforma tributaria do consumo, mantendo o inicio da CBS e do IBS em 1o de janeiro de 2027. A sessao virtual terminaria ao meio-dia de sexta (18), com quatro ministros ainda por votar; o merito ainda sera julgado. O Senado fixou a aliquota de referencia da CBS de 2027 em 10,5%, abaixo dos cerca de 11,3% calculados pelo TCU. A sessao virtual terminou ao meio-dia de 18 de dezembro por 6 a 1: Luiz Fux divergiu e Andre Mendonca, Gilmar Mendes e Nunes Marques nao votaram. A CBS substitui PIS/Cofins a partir de 1o de janeiro de 2027 com aliquota de referencia de 10,5% e o IBS comeca em 0,1% no total; o merito das ADIs 8.053 e 8.071 fica para julgamento posterior."
    },
    "sources": [
     "ConJur (Dec. 17)",
-    "Fronteira Economica (Dec. 17-18)"
+    "Fronteira Economica (Dec. 17-18)",
+    "Times Brasil/CNBC (Dec. 18)",
+    "Contabeis (Dec. 18)"
    ]
   },
   {
