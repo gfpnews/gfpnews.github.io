@@ -1,6 +1,151 @@
 {
  "briefs": [
   {
+   "id": "thailand-prachachat-3mps-stay-dec18",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Three Prachachat MPs to keep backing Thai government despite party leaving coalition; Deep South talks Dec. 21-23 in Malaysia",
+    "ja": "タイ、プラチャーチャート党議員3人は政権支持を継続へ　党は連立離脱、南部和平協議は21〜23日にマレーシアで"
+   },
+   "sources": [
+    "Thai Enquirer",
+    "AEC10 News"
+   ]
+  },
+  {
+   "id": "brazil-ai-framework-vote-dec21",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Technology / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil AI legal framework vote postponed to Dec. 21 in both houses, Senate president says (single source)",
+    "ja": "ブラジルAI法制枠組みの採決、上下両院とも12月21日に延期と上院議長（単独出典）",
+    "pt": "Votacao do marco legal da IA e adiada para 21 de dezembro nas duas Casas, diz presidente do Senado"
+   },
+   "sources": [
+    "Central do Direito"
+   ]
+  },
+  {
+   "id": "us-epstein-lawsuits-filed-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics / Law",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "First lawsuits filed within minutes of Epstein-files law taking effect; DOJ to challenge parts in court",
+    "ja": "エプスタイン文書法の成立直後に初の訴訟　米司法省は一部を法廷で争う方針"
+   },
+   "sources": [
+    "Straits Times",
+    "Business Today",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "germany-antislapp-trafficking-dec17",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Law",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German Bundestag adopts anti-SLAPP rules and tougher human-trafficking offences on Dec. 17 evening",
+    "ja": "ドイツ連邦議会、反SLAPP規制と人身取引の厳罰化を17日夕に可決"
+   },
+   "sources": [
+    "Poppress citing Bundestag"
+   ]
+  },
+  {
+   "id": "west-bank-arrests-600-gaza-toll-dec17",
+   "region": "Middle East",
+   "place": "West Bank",
+   "field": "War / Humanitarian",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Palestinian Prisoners Club says West Bank arrests pass 600 in current campaign, 80 from dawn Dec. 17; WAFA puts Gaza toll at 74,908 dead",
+    "ja": "ヨルダン川西岸の逮捕者、今回の作戦で600人超とパレスチナ囚人クラブ　17日未明から80人、ガザ死者は74,908人とWAFA",
+    "ar": "نادي الأسير: اعتقالات الضفة تتجاوز 600 في الحملة الحالية، ووفا: حصيلة غزة 74,908 قتلى"
+   },
+   "sources": [
+    "WAFA",
+    "Al-Bawaba News"
+   ]
+  },
+  {
+   "id": "australia-national-cabinet-cyber-dec17",
+   "region": "Oceania",
+   "place": "Canberra, Australia",
+   "field": "Security / Technology",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Australia's Albanese calls virtual national cabinet next week on cyber-attack wave; Woolworths online return only in stages in new year",
+    "ja": "豪首相、サイバー攻撃の波で来週にオンライン国家閣僚会議を招集　ウールワースのオンライン販売再開は新年に段階的"
+   },
+   "sources": [
+    "Al Jazeera via aggregators",
+    "BBC via aggregators"
+   ]
+  },
+  {
+   "id": "india-delhi-session-up-fog-dec18",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Politics / Weather",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Delhi Assembly winter session opens Dec. 18-23; fog cuts visibility to zero in seven UP cities (single outlet)",
+    "ja": "インド・デリー議会の冬季会期が18〜23日に開会　UP州7都市で視界ゼロの霧（単独出典）",
+    "hi": "दिल्ली विधानसभा का शीतकालीन सत्र 18-23 दिसंबर; यूपी के सात शहरों में दृश्यता शून्य"
+   },
+   "sources": [
+    "Amar Ujala"
+   ]
+  },
+  {
+   "id": "us-maine-snowstorm-death-dec17",
+   "region": "North America",
+   "place": "Bethel, United States",
+   "field": "Weather",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Maine snowstorm: one death from apparent hypothermia in Bethel, about 30,000 customers out at peak",
+    "ja": "米メイン州の雪嵐、ベセルで低体温症とみられる1人死亡　停電は最大約3万世帯"
+   },
+   "sources": [
+    "New England Signal",
+    "Maine State Page"
+   ]
+  },
+  {
+   "id": "nz-australia-adelaide-test-255-dec18",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport / Cricket",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Adelaide Test day 2: New Zealand 255/5 against Australia, Starc 3-57 after Latham 82 and Conway 61",
+    "ja": "アデレード・テスト2日目、NZは255/5　レーサム82、コンウェイ61、スターク3-57"
+   },
+   "sources": [
+    "Matchbolt",
+    "Dawn"
+   ]
+  },
+  {
    "id": "china-env-minister-absence-yokohama-dec18",
    "region": "Asia",
    "place": "Yokohama, Japan",
@@ -6145,9 +6290,96 @@
    ]
   }
  ],
- "edition": "2026-12-18 11:11 JST",
+ "edition": "2026-12-18 11:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "korea-pyeongtaek-warehouse-collapse-dec17",
+   "region": "Asia",
+   "place": "Pyeongtaek, South Korea",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Pyeongtaek warehouse collapse: one of two trapped workers found dead after 20 hours, second still missing",
+    "ja": "韓国・平沢の倉庫棚崩落、閉じ込められた2人のうち1人を20時間後に遺体で発見　残る1人は捜索中",
+    "ko": "평택 창고 붕괴 20시간 만에 매몰자 1명 숨진 채 발견, 1명 수색 중"
+   },
+   "summary": {
+    "en": "Rescuers recovered a man in his 30s dead at 10:13 KST on Dec. 18, about 20 hours after a roughly 20-metre, seven-tier steel rack collapsed at a hazardous-materials warehouse in Cheongbuk-eup, Pyeongtaek, at about 14:12 on Dec. 17. The second trapped worker, a forklift driver in his 40s, was still missing, with about 170 personnel and 40 vehicles deployed amid flammable-vapour and secondary-collapse risk. Earlier, 22 people were evacuated and one worker was lightly injured.",
+    "ja": "12月17日14時12分ごろ韓国・京畿道平沢市青北邑の危険物倉庫で高さ約20メートル、7段の鉄製棚が崩落した事故で、18日10時13分（韓国時間）、約20時間後に30代男性作業員1人が遺体で発見された。閉じ込められたもう1人、40代のフォークリフト運転手は依然行方不明で、可燃性蒸気や二次崩落の危険の中、約170人と車両約40台が捜索を続けている。これまでに22人が避難し、作業員1人が軽傷を負った。"
+   },
+   "sources": [
+    "Yonhap",
+    "News1",
+    "Incheon Ilbo"
+   ]
+  },
+  {
+   "id": "unsc-undof-renewal-2842-dec17",
+   "region": "Middle East",
+   "place": "New York, United States",
+   "field": "Diplomacy / War",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UN Security Council renews UNDOF 15-0 to June 30, 2027, after four peacekeepers killed in southern Syria",
+    "ja": "国連安保理、UNDOF任務を全会一致で2027年6月30日まで延長　シリア南部で平和維持要員4人死亡を受け",
+    "ar": "مجلس الأمن يجدد قوة الأندوف بالإجماع حتى 30 يونيو 2027 بعد مقتل أربعة من حفظة السلام في جنوب سوريا"
+   },
+   "summary": {
+    "en": "The UN Security Council voted 15-0 on Dec. 17 to renew the UNDOF observer force on the Golan for six months, until June 30, 2027, as Resolution 2842 (2026). The vote followed a Dec. 16 Israeli artillery strike near Mount Hermon that killed four Nepalese peacekeepers; Israel said the shell struck the UN facility inadvertently and halted artillery and mortar fire in the area pending investigation, while Russia and France called for Israel to withdraw from southern Syria and the buffer zone.",
+    "ja": "国連安全保障理事会は12月17日、ゴラン高原の国連兵力引き離し監視軍（UNDOF）の任務を6カ月延長し2027年6月30日までとする決議2842を15対0の全会一致で採択した。12月16日にヘルモン山付近でイスラエルの砲撃によりネパール人平和維持要員4人が死亡したことを受けたもので、イスラエルは国連施設への着弾は意図的でなかったとし、調査が終わるまで同地域での砲撃を止めた。ロシアとフランスはイスラエルにシリア南部と緩衝地帯からの撤退を求めた。"
+   },
+   "sources": [
+    "UNifeed",
+    "Reuters via The Times of Israel",
+    "Russian Mission to the UN"
+   ]
+  },
+  {
+   "id": "eu-made-in-europe-talks-vote-dec17",
+   "region": "Europe",
+   "place": "Strasbourg, France",
+   "field": "Industry / Trade",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "European Parliament votes 318-185 to open 'Made in Europe' talks; Turkey objects to exclusion",
+    "ja": "欧州議会、「メイド・イン・ヨーロッパ」交渉開始を318対185で承認　トルコは除外に反発",
+    "tr": "Avrupa Parlamentosu 'Avrupa'da Üretim' görüşmelerini 318-185 onayladı; Türkiye dışlanmaya itiraz etti"
+   },
+   "summary": {
+    "en": "The European Parliament voted 318-185, with 20 abstentions, on Dec. 17 to open negotiations with the EU Council on the Industrial Accelerator Act, widely called 'Made in Europe'. Turkish reporting says Turkey remains outside automotive preferences despite its customs union with the EU, and President Recep Tayyip Erdogan said no policy excluding Turkey could succeed in Europe.",
+    "ja": "欧州議会は12月17日、産業加速法（通称「メイド・イン・ヨーロッパ」）についてEU理事会との交渉開始を賛成318、反対185、棄権20で承認した。トルコの報道によると、同国はEUとの関税同盟にもかかわらず自動車の優遇対象から外れたままで、エルドアン大統領はトルコを排除する政策は欧州で成功しないと述べた。"
+   },
+   "sources": [
+    "Cumhuriyet",
+    "KTV Haber"
+   ]
+  },
+  {
+   "id": "ukraine-shahed-night-dec17-18",
+   "region": "Europe",
+   "place": "Mykolaiv, Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Ukraine under overnight Shahed attack toward Dnipro, Zaporizhzhia and Mykolaiv; no official tally yet",
+    "ja": "ウクライナに夜間シャヘド攻撃　ドニプロ、ザポリージャ、ムィコラーイウ方面、公式集計は未発表",
+    "uk": "Україна під нічною атакою «Шахедів» у напрямку Дніпра, Запоріжжя та Миколаєва; офіційного підсумку ще немає"
+   },
+   "summary": {
+    "en": "On the night of Dec. 17-18, Ukrainian air alerts covered jet-powered Shahed-type drones heading toward Dnipro, Zaporizhzhia, Zhytomyr, Kharkiv, Mykolaiv and Kryvyi Rih, with a ballistic-missile threat from the south reported at 00:22 Kyiv time on Dec. 18. Explosions were heard in Mykolaiv at 23:07, 23:09, 23:37, 00:07 and 00:19, and an evening drone attack on Dnipro on Dec. 17 reportedly injured one person. No official overnight launch or interception total had been published by early Dec. 18 Kyiv time; the previous night's tally was 105 of 152 drones neutralised.",
+    "ja": "12月17日夜から18日未明にかけて、ウクライナではジェット推進型シャヘド系ドローンがドニプロ、ザポリージャ、ジトーミル、ハルキウ、ムィコラーイウ、クルィヴィーイ・リーフ方面へ向かい空襲警報が出た。18日0時22分（キーウ時間）には南方からの弾道ミサイルの脅威も報告された。ムィコラーイウでは23時07分、23時09分、23時37分、0時07分、0時19分に爆発音が聞かれ、17日夕のドニプロへのドローン攻撃では1人が負傷したとされる。夜間の発射・迎撃の公式集計は18日未明時点で未発表。前夜は152機中105機が無力化された。"
+   },
+   "sources": [
+    "NV",
+    "Suspilne Mykolaiv",
+    "TSN"
+   ]
+  },
   {
    "id": "brazil-loa-2027-approved-dec17",
    "region": "South America",
@@ -6341,28 +6573,6 @@
    ]
   },
   {
-   "id": "korea-pyeongtaek-warehouse-collapse-dec17",
-   "region": "Asia",
-   "place": "Pyeongtaek, South Korea",
-   "field": "Disaster",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Two workers still missing more than 18 hours after Pyeongtaek warehouse rack collapse; 177 searching",
-    "ja": "韓国・平沢の倉庫棚崩落、18時間超も作業員2人見つからず　177人態勢で捜索",
-    "ko": "평택 창고 20m 선반 붕괴, 작업자 2명 매몰…177명 수색 중"
-   },
-   "summary": {
-    "en": "A roughly 20-metre, seven-tier steel rack collapsed at a hazardous-materials warehouse in Pyeongtaek at about 14:12 on Dec. 17, trapping two male workers in their 30s and 40s. After 16-17 hours, 177 responders and 41 vehicles were still searching overnight, slowed by flammable vapour, tangled debris and secondary-collapse risk; neither worker had answered phone calls. Another worker was lightly injured and 22 nearby employees were evacuated.",
-    "ja": "12月17日14時12分ごろ、韓国・京畿道平沢市の危険物倉庫で高さ約20メートル、7段の鉄製棚が崩落し、30代と40代の男性作業員2人が閉じ込められた。16〜17時間が経過した夜間も177人、車両41台態勢で捜索が続いたが、可燃性蒸気や絡み合った残骸、二次崩落の危険で進入が難航し、2人からの電話応答はない。別の作業員1人が軽傷、近くの従業員22人が避難した。"
-   },
-   "sources": [
-    "Yonhap",
-    "Segye Ilbo",
-    "Newsis"
-   ]
-  },
-  {
    "id": "china-kuaishou-ghost-restaurants-fine-dec17",
    "region": "Asia",
    "place": "Beijing, China",
@@ -6547,8 +6757,8 @@
     "es": "El Senado argentino aprueba el Presupuesto 2027 modificado con 44 votos a favor y lo devuelve a Diputados"
    },
    "summary": {
-    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported.",
-    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。",
+    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed.",
+    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。上院は17日22時42分（アルゼンチン時間）にSuper RIGI投資制度の審議を開始し、23時35分時点でも審議中で最終採決は報じられていない。修正案（最低投資10億ドル、最初の2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）は下院へ差し戻される。米国との戦略同盟・貿易協定の扱いは延期された。",
     "es": "El Senado argentino aprobo el Presupuesto 2027 modificado la noche del 17 de diciembre con 44 votos a favor y una abstencion; los informes difieren sobre los votos en contra (25 o 27). Las modificaciones devuelven el texto a Diputados, previsto para el 22 de diciembre. No se informo aun la votacion final del Super RIGI."
    },
    "sources": [
