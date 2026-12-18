@@ -1,6 +1,70 @@
 {
  "briefs": [
   {
+   "id": "gaza-city-drone-two-teenagers-dec18",
+   "region": "Middle East",
+   "place": "Gaza City",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli drone strike kills two teenagers in Gaza City Shujayea, medics say; baby dies of cold amid heavy rain",
+    "ja": "ガザ市シュジャイヤでイスラエル軍ドローン攻撃、10代2人死亡と医療関係者　大雨の中、乳児が寒さで死亡",
+    "ar": "غارة إسرائيلية بطائرة مسيّرة تقتل مراهقين في حي الشجاعية بمدينة غزة، بحسب مسعفين"
+   },
+   "sources": [
+    "Al Jazeera (Dec. 18)"
+   ]
+  },
+  {
+   "id": "philippines-rice-imports-61mt-dec18",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Philippines eyes record 6.1 million tonnes of rice imports against very strong El Nino through mid-2027",
+    "ja": "フィリピン、2027年半ばまで続く強いエルニーニョ対策に過去最大610万トンの米輸入を検討"
+   },
+   "sources": [
+    "PNA via Bernama (Dec. 18)"
+   ]
+  },
+  {
+   "id": "korea-cold-snow-forecast-dec19",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea braces for minus 7C Saturday morning, over 20 cm snow forecast for Gangwon mountains Sunday",
+    "ja": "韓国、土曜朝は氷点下7度まで冷え込み　日曜は江原道山地で20センチ超の雪の予報",
+    "ko": "토요일 아침 영하 7도까지 추위, 일요일 강원 산지 20cm 넘는 눈 예보"
+   },
+   "sources": [
+    "Yonhap / KMA (Dec. 18)",
+    "Chosun Ilbo (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-us-submarine-rescue-pact-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India and US navies sign pact to rescue each other submarines in distress, reports say (single roundup source)",
+    "ja": "インド・米海軍、潜水艦遭難時の相互救助協定に署名と報道（単一のまとめ記事）",
+    "hi": "भारत और अमेरिका की नौसेनाओं ने संकटग्रस्त पनडुब्बियों के आपसी बचाव समझौते पर हस्ताक्षर किए, रिपोर्ट"
+   },
+   "sources": [
+    "Mathrubhumi roundup (Dec. 18)"
+   ]
+  },
+  {
    "id": "korea-land-permit-zones-extended-dec18",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -8213,9 +8277,54 @@
    ]
   }
  ],
- "edition": "2026-12-19 01:41 JST",
+ "edition": "2026-12-19 02:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "hormuz-200-ship-attacks-afp-tally-dec18",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "At least 200 attacks on commercial ships in and around Hormuz since war began, AFP tally shows",
+    "ja": "ホルムズ海峡周辺の商船攻撃、開戦以来少なくとも200件＝AFP集計",
+    "ar": "200 هجوم على الأقل على سفن تجارية في مضيق هرمز ومحيطه منذ بدء الحرب، بحسب إحصاء لوكالة فرانس برس"
+   },
+   "summary": {
+    "en": "An AFP tally of incident reports published on Dec. 18 counts at least 200 confirmed attacks on commercial vessels in and around the Strait of Hormuz since the start of the Middle East war. Al Jazeera reported at least 15 vessels were struck between Dec. 13 and 17 alone, including eight oil tankers in a single 24-hour period.",
+    "ja": "AFPが12月18日に公表した事案報告の集計によると、中東戦争の開始以来、ホルムズ海峡とその周辺で商船への攻撃が少なくとも200件確認されている。アルジャジーラは、12月13日から17日だけでも少なくとも15隻が攻撃を受け、うち24時間で石油タンカー8隻が含まれていたと伝えた。",
+    "ar": "أظهر إحصاء لوكالة فرانس برس لتقارير الحوادث نُشر في 18 ديسمبر وقوع 200 هجوم مؤكد على الأقل على سفن تجارية في مضيق هرمز ومحيطه منذ بدء حرب الشرق الأوسط. وذكرت الجزيرة أن 15 سفينة على الأقل تعرضت لهجمات بين 13 و17 ديسمبر وحده، بينها ثماني ناقلات نفط خلال 24 ساعة."
+   },
+   "sources": [
+    "AFP via Gulf News (Dec. 18)",
+    "Al Jazeera (Dec. 18)"
+   ]
+  },
+  {
+   "id": "france-2027-budgets-adopted-censure-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France 2027 budgets head for definitive adoption after final censure motions; vote tallies not yet published",
+    "ja": "仏2027年予算、最後の不信任投票を経て最終成立へ　票数は未公表",
+    "fr": "Budgets 2027 : adoption definitive en vue apres les dernieres motions de censure, resultats des votes pas encore publies"
+   },
+   "summary": {
+    "en": "The National Assembly began examining four final left-wing censure motions from 16:00 Paris time on Dec. 18, after seven uses of Article 49.3 in under two weeks; rejection was expected because the National Rally said it would not censure, citing financial-crisis risk, and one update said both the state and social-security budgets for 2027 were adopted Friday and now go to the Constitutional Council, with promulgation targeted by Dec. 31. No Dec. 18 vote tallies had been published in indexed sources by early Dec. 19 JST; the 145/169/134/167 figures are from Dec. 16. The fiscal council HCFP said the 2027 deficit target of 5.0% of GDP, from 5.4% expected in 2026, rests on about 47 billion euros of budget effort.",
+    "ja": "フランス国民議会は12月18日16時（パリ時間）から、左派による最後の不信任案4件の審議に入った。2週間足らずで憲法49条3項が7回使われた後の投票で、国民連合が金融危機のリスクを理由に不信任に加わらないと表明していたため否決が見込まれ、2027年の国家予算と社会保障予算はいずれも金曜日に成立し、憲法院へ送られ、12月31日までの公布が目標と伝えられた。12月18日の票数は日本時間12月19日未明時点で公表が確認できておらず、145・169・134・167という数字は12月16日のものである。財政高等評議会（HCFP）は、2026年の見込み5.4%から2027年にGDP比5.0%とする赤字目標は約470億ユーロの予算努力に基づくと指摘した。",
+    "fr": "L'Assemblee nationale a commence le 18 decembre a 16h00 l'examen de quatre dernieres motions de censure de la gauche, apres sept recours a l'article 49.3 en moins de deux semaines ; leur rejet etait attendu, le Rassemblement national ayant annonce ne pas censurer, et les budgets 2027 de l'Etat et de la Securite sociale auraient ete adoptes vendredi avant transmission au Conseil constitutionnel, pour une promulgation visee d'ici le 31 decembre. Aucun resultat chiffre des votes du 18 decembre n'etait publie au petit matin du 19 decembre, heure de Tokyo ; les chiffres 145/169/134/167 datent du 16 decembre."
+   },
+   "sources": [
+    "AFP via Orange (Dec. 18)",
+    "Le Monde (Dec. 18)",
+    "France 24 (Dec. 18)"
+   ]
+  },
   {
    "id": "ukraine-russian-attacks-192-drones-dec18",
    "region": "Europe",
@@ -8410,8 +8519,8 @@
     "ko": "일본 기상청, 홋카이도 앞바다 규모 7.2 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
@@ -8423,7 +8532,8 @@
     "Sankei / Kyodo (Dec. 18)",
     "NHK (Dec. 19)",
     "Asahi Shimbun (Dec. 19)",
-    "Hokkaido Shimbun (Dec. 19)"
+    "Hokkaido Shimbun (Dec. 19)",
+    "Nikkei (Dec. 19)"
    ]
   },
   {
