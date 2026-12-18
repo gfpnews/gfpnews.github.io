@@ -7754,6 +7754,28 @@
  "edition_date": "2026-12-18",
  "stories": [
   {
+   "id": "germany-bundesrat-budget-2027-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "German Bundesrat approves 2027 federal budget of 555.94 billion euros, with about 123 billion in new core borrowing",
+    "ja": "ドイツ連邦参議院、2027年連邦予算5559.4億ユーロを承認　中核予算の新規借入は約1230億ユーロ",
+    "de": "Bundesrat billigt Bundeshaushalt 2027 über 555,94 Milliarden Euro, Neuverschuldung im Kernhaushalt rund 123 Milliarden"
+   },
+   "summary": {
+    "en": "Germany's Bundesrat on Dec. 18 approved the 2027 federal budget passed by the Bundestag, allowing 555.94 billion euros of spending in 2027, the second-highest volume in 25 years. New borrowing in the core budget is about 123 billion euros, with about 120 billion euros planned for investment and more than 2.5 billion euros of subsidy savings targeted in 2027. The accompanying budget law, also passed, cuts electricity tax to 0.1 cent per kWh from January 2027 and introduces a sugary-drinks tax from 2028. After presidential promulgation the budget can enter into force on Jan. 1, 2027.",
+    "ja": "ドイツ連邦参議院は12月18日、連邦議会が可決した2027年連邦予算を承認した。2027年の歳出は5559.4億ユーロで、過去25年で2番目の規模。中核予算の新規借入は約1230億ユーロ、投資に約1200億ユーロ、2027年に25億ユーロ超の補助金削減を見込む。併せて可決された予算付随法は、2027年1月から電力税を1kWh当たり0.1セントに引き下げ、2028年から加糖飲料税を導入する。大統領の公布を経て2027年1月1日に施行できる。"
+   },
+   "sources": [
+    "Bundesrat (Dec. 18)",
+    "NWS News (Dec. 18)",
+    "Dagens.de (Dec. 18)"
+   ]
+  },
+  {
    "id": "taiwan-f16v-batch-dec18",
    "region": "Asia",
    "place": "Taitung, Taiwan",
@@ -7794,28 +7816,6 @@
    "sources": [
     "EFE via Infobae (Dec. 18)",
     "AFP via Malay Mail (Dec. 18)"
-   ]
-  },
-  {
-   "id": "germany-bundesrat-budget-2027-dec18",
-   "region": "Europe",
-   "place": "Berlin, Germany",
-   "field": "Economy",
-   "date": "2026-12-18",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "German Bundesrat approves 2027 federal budget of 555.94 billion euros, with about 123 billion in new core borrowing",
-    "ja": "ドイツ連邦参議院、2027年連邦予算5559.4億ユーロを承認　中核予算の新規借入は約1230億ユーロ",
-    "de": "Bundesrat billigt Bundeshaushalt 2027 über 555,94 Milliarden Euro, Neuverschuldung im Kernhaushalt rund 123 Milliarden"
-   },
-   "summary": {
-    "en": "Germany's Bundesrat on Dec. 18 approved the 2027 federal budget passed by the Bundestag, allowing 555.94 billion euros of spending in 2027, the second-highest volume in 25 years. New borrowing in the core budget is about 123 billion euros, with about 120 billion euros planned for investment and more than 2.5 billion euros of subsidy savings targeted in 2027. The accompanying budget law, also passed, cuts electricity tax to 0.1 cent per kWh from January 2027 and introduces a sugary-drinks tax from 2028. After presidential promulgation the budget can enter into force on Jan. 1, 2027.",
-    "ja": "ドイツ連邦参議院は12月18日、連邦議会が可決した2027年連邦予算を承認した。2027年の歳出は5559.4億ユーロで、過去25年で2番目の規模。中核予算の新規借入は約1230億ユーロ、投資に約1200億ユーロ、2027年に25億ユーロ超の補助金削減を見込む。併せて可決された予算付随法は、2027年1月から電力税を1kWh当たり0.1セントに引き下げ、2028年から加糖飲料税を導入する。大統領の公布を経て2027年1月1日に施行できる。"
-   },
-   "sources": [
-    "Bundesrat (Dec. 18)",
-    "NWS News (Dec. 18)",
-    "Dagens.de (Dec. 18)"
    ]
   },
   {
