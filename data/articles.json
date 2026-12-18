@@ -1,6 +1,39 @@
 {
  "briefs": [
   {
+   "id": "uae-stocks-oil-tanker-attacks-dec18",
+   "region": "Middle East",
+   "place": "Abu Dhabi, UAE",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Abu Dhabi shares slip 0.7% and oil eases to about $89 after tanker attacks near Hormuz",
+    "ja": "アブダビ株0.7%安、原油は約89ドル　ホルムズ海峡周辺のタンカー攻撃受け",
+    "ar": "تراجع أسهم أبوظبي 0.7% والنفط قرب 89 دولارا بعد هجمات على ناقلات قرب هرمز"
+   },
+   "sources": [
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "spain-storm-diane-alert-dec18",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Spain’s AEMET warns storm Diane to bring over 20 cm of snow and 8-10 m waves this weekend",
+    "ja": "スペイン気象庁、嵐「ディアーネ」で積雪20cm超・波高8〜10mを警告",
+    "es": "La AEMET alerta de la borrasca Diane: más de 20 cm de nieve y olas de 8 a 10 metros"
+   },
+   "sources": [
+    "AEMET via Infobae (Dec. 18)",
+    "EFE via Infobae (Dec. 18)"
+   ]
+  },
+  {
    "id": "syria-quneitra-israeli-incursion-dec18",
    "region": "Middle East",
    "place": "Quneitra, Syria",
@@ -8049,9 +8082,106 @@
    ]
   }
  ],
- "edition": "2026-12-19 00:11 JST",
+ "edition": "2026-12-19 00:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-hokkaido-quake-m72-dec18",
+   "region": "Asia",
+   "place": "Off eastern Hokkaido, Japan",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Japan issues follow-up quake advisory for 182 municipalities after M7.2 off Hokkaido; one week of vigilance",
+    "ja": "気象庁、北海道・三陸沖後発地震注意情報を発表　7道県182市町村に1週間の警戒呼びかけ",
+    "ko": "일본 기상청, 홋카이도 앞바다 규모 7.2 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
+   },
+   "summary": {
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。"
+   },
+   "sources": [
+    "NHK WORLD-JAPAN (Dec. 18)",
+    "The Straits Times (Dec. 18)",
+    "Lianhe Zaobao (Dec. 18)",
+    "Asahi Shimbun (Dec. 18)",
+    "Nikkei (Dec. 18)",
+    "FNN (Dec. 18)",
+    "Sankei / Kyodo (Dec. 18)",
+    "NHK (Dec. 19)",
+    "Asahi Shimbun (Dec. 19)",
+    "Hokkaido Shimbun (Dec. 19)"
+   ]
+  },
+  {
+   "id": "turkey-aksaray-ev-fire-dec18",
+   "region": "Middle East",
+   "place": "Aksaray, Turkey",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Charging electric car fire in Aksaray car park burns 7 cars, damages 13 more",
+    "ja": "トルコ・アクサライで充電中のEVから出火　駐車場の車7台全焼、13台損傷",
+    "tr": "Aksaray’da şarjdaki elektrikli araç patladı: 7 araç kül oldu, 13 araç hasar gördü"
+   },
+   "summary": {
+    "en": "An electric car exploded while charging in a closed residential car park in the Fatih neighbourhood of Aksaray, Turkey, at about 03:30 on Dec. 18, starting a fire that took roughly three hours to extinguish, Turkish media reported. Seven parked cars were completely burned and 13 others damaged, 20 in all, with losses described as millions of lira; some residents affected by smoke were taken to Aksaray Training and Research Hospital. The cause has not been determined and a prosecutor-coordinated police investigation is under way.",
+    "ja": "トルコ中部アクサライの住宅地下駐車場で12月18日午前3時30分ごろ、充電中の電気自動車が爆発して火災となり、消火まで約3時間かかったとトルコメディアが報じた。駐車中の車7台が全焼し13台が損傷、計20台に被害が出て、損害は数百万リラ規模とされる。煙を吸った住民数人が病院に搬送された。出火原因は特定されておらず、検察指揮下で警察が捜査している。",
+    "tr": "Aksaray Fatih Mahallesi’nde kapalı otoparkta şarj olan elektrikli araç 18 Aralık saat 03.30 sıralarında patladı; yaklaşık üç saatte söndürülen yangında 7 araç tamamen yandı, 13 araç hasar gördü. Neden henüz belirlenemedi, soruşturma sürüyor."
+   },
+   "sources": [
+    "NTV (Dec. 18)",
+    "Hurriyet (Dec. 18)",
+    "Cumhuriyet (Dec. 18)"
+   ]
+  },
+  {
+   "id": "argentina-ypf-explosive-package-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Explosive package addressed to YPF chief deactivated at oil firm’s Buenos Aires headquarters",
+    "ja": "アルゼンチン国営石油YPF本社宛ての爆発物入り小包を無力化　けが人なし",
+    "es": "Desactivan un paquete explosivo dirigido al presidente de YPF en la sede central de Buenos Aires"
+   },
+   "summary": {
+    "en": "Police deactivated a homemade explosive package addressed to Horacio Marin, president and CEO of Argentina’s state oil company YPF, at its headquarters in Puerto Madero, Buenos Aires, authorities disclosed on Dec. 18. The device, which had detonation capacity, was detected during mail scanning at about 15:00 on Dec. 17 and neutralised by the city police bomb squad; no one was injured. Federal judge Ariel Lijo is investigating the case as public intimidation; the suspect allegedly posed as a Correo Argentino employee and arrived in a white van. The package arrived the same day as a year-end gathering of executives and journalists at the building.",
+    "ja": "アルゼンチンの国営石油会社YPFのブエノスアイレス・プエルトマデロ本社で、マリン社長宛ての手製爆発物入り小包が見つかり、警察が無力化したと当局が12月18日に明らかにした。小包は17日15時ごろ郵便物の検査で発見され、起爆能力のある装置が市警察の爆発物処理班によって処理された。けが人はなかった。連邦判事アリエル・リホ氏が公衆脅迫の疑いで捜査しており、容疑者は郵便公社職員を装い白いバンで訪れたとされる。小包が届いた日には同ビルで幹部や記者を集めた年末行事が開かれていた。",
+    "es": "La policía desactivó un paquete explosivo casero dirigido a Horacio Marín, presidente y CEO de YPF, en la sede central de Puerto Madero, Buenos Aires, según se informó el 18 de diciembre. El artefacto fue detectado el 17 de diciembre hacia las 15:00 durante el escaneo de correspondencia y neutralizado sin heridos. El juez federal Ariel Lijo investiga por intimidación pública."
+   },
+   "sources": [
+    "LA NACION (Dec. 18)",
+    "TN (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-bundestag-ip-retention-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "German Bundestag passes three-month IP-address retention, ending 20-year dispute",
+    "ja": "ドイツ連邦議会、IPアドレス3か月保存義務を可決　20年来の論争に区切り",
+    "de": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen"
+   },
+   "summary": {
+    "en": "Germany’s Bundestag voted on Dec. 18 to require internet providers to store which IP address was assigned to which customer connection for three months, without prior suspicion, to ease investigations into online fraud, hate crime, terrorism and child sexual abuse material. The CDU/CSU-SPD coalition voted in favour; the Greens, the Left and the AfD voted against, Bundestag president Julia Kloeckner said. Providers alone hold the data, and authorities may access it only where there is initial suspicion of a specific offence. The Bundesrat, which has no veto over the law, is expected to consider it in January 2027; providers must comply within six months of it taking effect, so retention is expected from summer 2027.",
+    "ja": "ドイツ連邦議会は12月18日、インターネット事業者に、顧客回線へ割り当てたIPアドレスを具体的な容疑がなくても3か月間保存するよう義務付ける法案を可決した。オンライン詐欺やヘイト犯罪、テロ、児童性的虐待素材の捜査を容易にする狙いで、与党CDU/CSUとSPDが賛成し、緑の党、左派党、AfDが反対した。データは事業者のみが保有し、当局は特定の犯罪の初期的容疑がある場合にのみ照会できる。拒否権のない連邦参議院が2027年1月に審議する見通しで、事業者は施行後6か月以内の対応が求められ、保存義務は2027年夏ごろから適用される見込み。",
+    "de": "Der Bundestag hat am 18. Dezember eine anlasslose Speicherpflicht für IP-Adressen von drei Monaten beschlossen. Union und SPD stimmten dafür, Grüne, Linke und AfD dagegen. Der Bundesrat berät das Gesetz voraussichtlich im Januar 2027; die Pflicht soll ab Sommer 2027 gelten."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "dpa-AFX via ARIVA (Dec. 18)",
+    "nau.ch / Keystone (Dec. 18)"
+   ]
+  },
   {
    "id": "germany-schroeder-hyperglobus-board-dec18",
    "region": "Europe",
@@ -8266,32 +8396,6 @@
    "sources": [
     "Anadolu Agency (Dec. 18)",
     "Kenyans.co.ke (Dec. 18)"
-   ]
-  },
-  {
-   "id": "japan-hokkaido-quake-m72-dec18",
-   "region": "Asia",
-   "place": "Off eastern Hokkaido, Japan",
-   "field": "Disaster",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Magnitude 7.2 earthquake strikes off eastern Hokkaido at 21:55, no tsunami warning",
-    "ja": "北海道東方沖でM7.2の地震、21時55分ごろ　津波警報・注意報なし",
-    "ko": "홋카이도 동쪽 해역에서 규모 7.2 지진, 쓰나미 경보 없음"
-   },
-   "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。"
-   },
-   "sources": [
-    "NHK WORLD-JAPAN (Dec. 18)",
-    "The Straits Times (Dec. 18)",
-    "Lianhe Zaobao (Dec. 18)",
-    "Asahi Shimbun (Dec. 18)",
-    "Nikkei (Dec. 18)",
-    "FNN (Dec. 18)",
-    "Sankei / Kyodo (Dec. 18)"
    ]
   },
   {
@@ -8952,7 +9056,7 @@
     "es": "Puigdemont vuelve al Parlament tras nueve años y anuncia que deja su escaño"
    },
    "summary": {
-    "en": "Former Catalan president and Junts leader Carles Puigdemont took his seat in the Parlament on Dec. 18 for the first time since 2017, six days after returning from Belgium under the amnesty, and announced in a roughly ten-minute speech that it was his last day as a deputy of this legislature. He said he needs more contact with citizens than a parliamentary seat allows and will tour Catalan districts before deciding on the spring 2028 election; Vox deputies walked out during the speech. All 135 elected deputies were present. His first institutional meeting in Catalonia with President Salvador Illa began at the Palau de la Generalitat at 14:11 CET; no post-meeting outcome had been reported by late afternoon.",
+    "en": "Former Catalan president and Junts leader Carles Puigdemont took his seat in the Parlament on Dec. 18 for the first time since 2017, six days after returning from Belgium under the amnesty, and announced in a roughly ten-minute speech that it was his last day as a deputy of this legislature. He said he needs more contact with citizens than a parliamentary seat allows and will tour Catalan districts before deciding on the spring 2028 election; Vox deputies walked out during the speech. All 135 elected deputies were present. His first institutional meeting in Catalonia with President Salvador Illa began at the Palau de la Generalitat at 14:11 CET; the meeting reportedly lasted about two hours, with identical communiques from the Catalan government and Puigdemont’s office describing a cordial tone and an aim of resuming institutional relations; no policy agreement was reported (single-source outcome report).",
     "ja": "カタルーニャ自治州のプッチデモン前首相（Junts党首）は12月18日、恩赦適用を受けてベルギーから帰国した6日後、2017年以来初めて州議会の議席に就き、約10分の演説で今期の議員としては最後の日になると表明した。議席より市民との対話が必要だと述べ、2028年春の州議会選への対応を決める前に各地を回る意向を示した。演説中、Voxの議員は退席した。選出議員135人全員が出席した。イリャ州首相とのカタルーニャでの初の公式会談は14時11分（CET）に州政府宮殿で始まったが、夕方時点で会談後の成果は報じられていない。",
     "es": "El expresidente de la Generalitat y líder de Junts, Carles Puigdemont, ocupó su escaño en el Parlament el 18 de diciembre por primera vez desde 2017, seis días después de regresar de Bélgica amparado por la amnistía, y anunció en un discurso de unos diez minutos que era su último día como diputado de esta legislatura. Dijo que necesita más contacto con la ciudadanía del que permite un escaño y que recorrerá las comarcas catalanas antes de decidir sobre las elecciones de primavera de 2028; los diputados de Vox abandonaron el hemiciclo durante el discurso. Su reunión de las 14:00 con el presidente Salvador Illa aún no se había celebrado."
    },
@@ -8960,7 +9064,8 @@
     "El País",
     "Cadena SER",
     "EFE via Infobae",
-    "EFE via Infobae (Dec. 18)"
+    "EFE via Infobae (Dec. 18)",
+    "Congreso Diario (Dec. 18)"
    ]
   },
   {
