@@ -1,6 +1,107 @@
 {
  "briefs": [
   {
+   "id": "meta-teen-safeguards-rollout-dec16",
+   "region": "North America",
+   "place": "United States",
+   "field": "Technology / Society",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Meta rolls out teen break reminders every 15 minutes after up to $18 billion settlement with US states",
+    "ja": "メタ、最大180億ドルの和解を受け十代向け15分ごとの休憩リマインダーを開始",
+    "es": "Meta activa recordatorios de pausa cada 15 minutos para adolescentes tras acuerdo de hasta 18.000 millones"
+   },
+   "sources": [
+    "TechCrunch (Dec. 16)",
+    "BBC via Punch (Dec. 16)"
+   ]
+  },
+  {
+   "id": "indonesia-death-penalty-law-dec17",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Law",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Indonesia passes death-penalty procedure law with 10-year probation; hundreds, including about 100 foreigners, could be spared",
+    "ja": "インドネシア、10年の猶予期間付き死刑手続法を可決　外国人約100人含む数百人が対象か",
+    "id": "Indonesia sahkan UU prosedur hukuman mati dengan masa percobaan 10 tahun"
+   },
+   "sources": [
+    "CNA (Dec. 17)",
+    "Anadolu Agency (Dec. 17)"
+   ]
+  },
+  {
+   "id": "us-cdc-deputy-steps-down-dec17",
+   "region": "North America",
+   "place": "Washington / Atlanta, United States",
+   "field": "Health / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Top CDC deputy Slovenski steps down to part-time role; agency rescinds over 250 layoff notices",
+    "ja": "CDC副長官スロベンスキが非常勤に退く　250件超の解雇通知を撤回",
+    "es": "El numero dos de los CDC pasa a tiempo parcial; la agencia retira mas de 250 despidos"
+   },
+   "sources": [
+    "Reuters (Dec. 17)"
+   ]
+  },
+  {
+   "id": "china-blizzard-orange-warning-dec18",
+   "region": "Asia",
+   "place": "Central and southern China",
+   "field": "Weather",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China issues winter's first orange blizzard warning south of Yellow River; snow depth 5-10 cm, locally over 15 cm",
+    "ja": "中国、黄河以南に今冬初の大雪オレンジ警報　積雪5〜10センチ、局地15センチ超",
+    "zh": "中国发布今冬首个暴雪橙色预警：黄河以南积雪5-10厘米，局地超15厘米"
+   },
+   "sources": [
+    "Xinhua (Dec. 18)",
+    "China Weather (Dec. 18)"
+   ]
+  },
+  {
+   "id": "iran-zirkuh-mosque-shooting-4-dec18",
+   "region": "Middle East",
+   "place": "Hajiabad, Iran",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Eastern Iran mosque shooting toll rises to four dead and eight injured; suspect arrested, officials cite psychological issues",
+    "ja": "イラン東部モスク銃撃、死者4人・負傷8人に　容疑者逮捕、当局は心理的問題を指摘",
+    "ar": "ارتفاع حصيلة إطلاق النار في مسجد بشرق إيران إلى 4 قتلى و8 جرحى"
+   },
+   "sources": [
+    "Xinhua / IRIB via Iran Herald (Dec. 18)",
+    "AFP via Business Recorder (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-texas-tech-castellanos-ncaa-appeal-dec18",
+   "region": "North America",
+   "place": "Lubbock / Amarillo, United States",
+   "field": "Sport / Law",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "NCAA appeals to block Texas Tech QB Castellanos from Saturday playoff game at Miami; ruling sought by 13:00 ET Saturday",
+    "ja": "NCAA、テキサステックQBカステラノスの土曜プレーオフ出場差止めを控訴　土曜13時（米東部）までの判断要求",
+    "es": "La NCAA apela para impedir que el QB de Texas Tech Castellanos juegue el sabado en Miami"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "AP via Sportsnet (Dec. 18)"
+   ]
+  },
+  {
    "id": "yemen-army-houthi-claim-616-dec18",
    "region": "Middle East",
    "place": "Yemen",
@@ -178,8 +279,8 @@
    "date": "2026-12-18",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Lecornu says he will himself refer France's 2027 budget to the Constitutional Council; final censure tallies still unpublished",
-    "ja": "ルコルニュ首相、2027年予算を自ら憲法院に付託と表明　最終不信任票数は未公表",
+    "en": "Lecornu says he will himself refer France's 2027 budget to the Constitutional Council after censure motions fail",
+    "ja": "ルコルニュ首相、不信任否決を受け2027年予算を自ら憲法評議会へ付託と表明",
     "fr": "Lecornu annonce saisir lui-même le Conseil constitutionnel du budget 2027 ; les résultats des dernières censures restent non publiés"
    },
    "sources": [
@@ -471,12 +572,13 @@
    "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "Raizen concludes out-of-court recovery and capital restructuring, described as Brazil's largest; Braskem gets 30 days for definitive plan",
-    "ja": "ブラジルのRaizen、国内最大とされる裁判外再生と資本再編を完了　Braskemは最終計画提出に30日の猶予",
-    "pt": "Raizen conclui recuperacao extrajudicial e reestruturacao de capital; Braskem tem 30 dias para plano definitivo"
+    "en": "Raizen ends Brazil's largest out-of-court restructuring (R$61.4 billion, 81.6% creditor support); new shares plunge up to 27%",
+    "ja": "ライゼン、ブラジル最大の裁判外再建を完了（614億レアル、債権者81.6％支持）　新株は最大27％下落",
+    "pt": "Raizen conclui maior recuperacao extrajudicial do Brasil (R$ 61,4 bilhoes, 81,6% dos credores); novas acoes caem ate 27%"
    },
    "sources": [
-    "UOL Economia (Dec. 18)"
+    "UOL Economia (Dec. 18)",
+    "SpaceMoney (Dec. 18)"
    ]
   },
   {
@@ -840,23 +942,6 @@
    "sources": [
     "Al Jazeera (Dec. 18)",
     "Al Mayadeen (Dec. 18)"
-   ]
-  },
-  {
-   "id": "france-censure-final-dec18",
-   "region": "Europe",
-   "place": "Paris, France",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "France deputies examine four final censure motions from 16:00; rejection would definitively adopt 2027 budgets",
-    "ja": "フランス下院、16時から最後の不信任案4件を審議　否決なら2027年予算が最終採択",
-    "fr": "Les deputes examinent quatre dernieres motions de censure des 16h; leur rejet adopterait definitivement les budgets 2027"
-   },
-   "sources": [
-    "AFP via Orange Actu (Dec. 18)",
-    "Le Monde (Dec. 18)"
    ]
   },
   {
@@ -2005,23 +2090,6 @@
    ]
   },
   {
-   "id": "france-censure-final-budget-dec18",
-   "region": "Europe",
-   "place": "Paris, France",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "France faces final budget censure votes from 16:00 Paris; rejection would definitively adopt 2027 budgets",
-    "ja": "フランス、18日16時から予算不信任投票の最終局面　否決なら2027年予算が確定",
-    "fr": "Budget : votes de censure finaux à partir de 16h, un rejet adopterait définitivement les budgets 2027"
-   },
-   "sources": [
-    "AFP via Orange",
-    "Assemblee nationale via Polradar"
-   ]
-  },
-  {
    "id": "spain-transition-talks-pp-vox-dec17",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -2094,15 +2162,16 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Mangione awaits federal sentence as Thompson widow urges life term; no term announced by early afternoon EST",
-    "ja": "マンジョーネ被告、連邦量刑の言い渡し待ち　被害者遺族は終身刑求める、米東部午後早い時点では未発表",
+    "en": "Mangione still awaits federal sentence after defence argues against life term; no term announced by mid-afternoon EST",
+    "ja": "マンジョーネ連邦量刑、弁護側が終身刑回避を主張も午後半ばまで刑未発表",
     "es": "Mangione espera sentencia federal mientras la viuda de Thompson pide cadena perpetua; sin fallo a primera hora de la tarde"
    },
    "sources": [
     "Al Jazeera",
     "AFP via Sinar Daily",
     "USA TODAY (Dec. 18)",
-    "Reuters (Dec. 18)"
+    "Reuters (Dec. 18)",
+    "New York Post (Dec. 18)"
    ]
   },
   {
@@ -2495,22 +2564,6 @@
    ]
   },
   {
-   "id": "france-censure-votes-budget-dec18",
-   "region": "Europe",
-   "place": "Paris, France",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "France votes on four final no-confidence motions from 16:00 on Dec. 18; rejection would definitively adopt 2027 budgets",
-    "ja": "フランス国民議会、18日16時から内閣不信任案4件を採決へ　否決なら2027年予算が確定"
-   },
-   "sources": [
-    "AFP via Orange",
-    "Assemblee nationale records"
-   ]
-  },
-  {
    "id": "taiwan-ex-dpp-spying-10y-dec18",
    "region": "Asia",
    "place": "Taipei, Taiwan",
@@ -2625,15 +2678,17 @@
    "region": "Americas",
    "place": "Lima, Peru",
    "field": "Politics / Justice",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Peru court postpones Vizcarra appeal ruling on 14-year bribery sentence to Friday Dec. 18",
-    "ja": "ペルー裁判所、ビスカラ元大統領の懲役14年控訴審判決を18日に延期",
-    "es": "Tribunal peruano aplaza al viernes 18 el fallo de la apelación de Vizcarra contra su condena de 14 años"
+    "en": "Peru court reading Vizcarra appeal ruling dismisses defence nullity claims; dispositive decision on 14-year sentence not yet read",
+    "ja": "ペルー裁判所、ビスカラ控訴判決の読上げで弁護側の無効主張を退ける　懲役14年の主文は未読上げ",
+    "es": "Tribunal peruano desestima nulidades de la defensa de Vizcarra; aun no lee la parte dispositiva sobre los 14 anos"
    },
    "sources": [
-    "EFE via ABC Color"
+    "EFE via ABC Color",
+    "El Comercio en vivo (Dec. 18)",
+    "Diario Correo en vivo (Dec. 18)"
    ]
   },
   {
@@ -8517,9 +8572,165 @@
    ]
   }
  ],
- "edition": "2026-12-19 05:11 JST",
+ "edition": "2026-12-19 05:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-guantanamo-detention-vacated-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Law / Migration",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US judge strikes down policy of holding immigration detainees at Guantanamo Bay",
+    "ja": "米連邦判事、グアンタナモでの移民収容政策を無効化",
+    "es": "Jueza de EE.UU. anula la politica de detener migrantes en Guantanamo"
+   },
+   "summary": {
+    "en": "US District Judge Sparkle Sooknanan on Dec. 18 vacated the Homeland Security policy of holding noncitizens with removal orders at Naval Station Guantanamo Bay, ruling in an 80-page opinion that immigration law does not authorise general-purpose detention outside US territory, Reuters reported. The ruling says 227 noncitizens were sent there between June 4, 2025 and Feb. 2, 2026, against a January 2025 directive envisaging up to 30,000 detainees. Removal orders themselves are not cancelled; detention must occur inside the United States unless a higher court intervenes. No appeal announcement was reported by Friday afternoon.",
+    "ja": "米連邦地裁のスパークル・スークナナン判事は12月18日、退去命令を受けた外国人をグアンタナモ米海軍基地に収容する国土安全保障省の政策を無効とした。80ページの判決で、移民法は米国領外での一般的な収容を認めていないとした（ロイター）。2025年6月4日から2026年2月2日までに227人が送られ、2025年1月の指令は最大3万人を想定していた。退去命令自体は取り消されず、上級審の判断がない限り収容は米国内で行わなければならない。金曜午後までに控訴の発表は報じられていない。",
+    "es": "La jueza federal Sparkle Sooknanan anulo el 18 de diciembre la politica de Seguridad Nacional de detener en la base de Guantanamo a no ciudadanos con ordenes de expulsion, al dictaminar en 80 paginas que la ley migratoria no autoriza detenciones generales fuera del territorio de EE.UU., segun Reuters. Fueron enviadas 227 personas entre el 4 de junio de 2025 y el 2 de febrero de 2026, frente a una directiva de enero de 2025 que preveia hasta 30.000 detenidos. Las ordenes de expulsion no se cancelan; la detencion debe ser dentro de EE.UU. salvo intervencion de un tribunal superior."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "CapitolBrief / CNN-CBS reporting (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-security-clearances-sold-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Law / Security",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Five charged with selling US security clearances to more than 1,000 people; 240 now in federal jobs",
+    "ja": "米国の機密取扱資格を1000人超に販売した疑いで5人起訴　240人が連邦職に",
+    "es": "Cinco acusados de vender habilitaciones de seguridad de EE.UU. a mas de 1.000 personas"
+   },
+   "summary": {
+    "en": "Federal prosecutors on Dec. 17 charged five people, including two Naval Facilities Engineering Systems Command security specialists, with selling Secret and Top Secret clearance sponsorships to more than 1,000 people with no legitimate need, for 1,000 to 3,000 dollars each (court filings detail payments up to 3,500 dollars), the Justice Department and AP reported. The alleged scheme ran from about May 2024 to September 2026; about 240 buyers were actively using the clearances in government or contracting jobs, including roughly 180 at the Defense Department. Lead defendant William Casselle allegedly took about 675,000 dollars. Buyers were told to self-report to the FBI by Jan. 17, 2027 to be considered for non-prosecution. The charges are allegations, not convictions.",
+    "ja": "米連邦検察は12月17日、海軍施設工学システム司令部の警備専門家2人を含む5人を、正当な必要性のない1000人超にシークレット／トップシークレット資格の推薦を1件1000〜3000ドル（裁判書類では最大3500ドル）で販売したとして起訴した（司法省、AP）。手口は2024年5月頃から2026年9月まで続いたとされ、購入者の約240人が政府・契約職で資格を使用中、うち約180人が国防総省。主犯とされるウィリアム・カセル被告は約67万5000ドルを受け取ったとされる。購入者は不起訴検討のため2027年1月17日までにFBIへ自首するよう求められた。起訴は嫌疑であり有罪判決ではない。",
+    "es": "Fiscales federales acusaron el 17 de diciembre a cinco personas, incluidos dos especialistas de seguridad del mando de ingenieria naval, de vender patrocinios de habilitaciones Secret y Top Secret a mas de 1.000 personas sin necesidad legitima, por 1.000 a 3.000 dolares cada uno, segun el Departamento de Justicia y AP. El esquema habria funcionado de mayo de 2024 a septiembre de 2026; unos 240 compradores usaban las habilitaciones en empleos federales o de contratistas, unos 180 en Defensa. Los compradores deben presentarse al FBI antes del 17 de enero de 2027."
+   },
+   "sources": [
+    "US Department of Justice (Dec. 17)",
+    "AP via Economic Times (Dec. 18)",
+    "The Register (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-dea-marijuana-schedule1-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Law / Health",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "DEA judge recommends keeping non-medical marijuana in Schedule I, rejecting broader rescheduling",
+    "ja": "DEA行政判事、非医療用大麻のスケジュールI維持を勧告",
+    "es": "Juez de la DEA recomienda mantener la marihuana no medicinal en la Lista I"
+   },
+   "summary": {
+    "en": "DEA Chief Administrative Law Judge Derek C. Julius on Dec. 18 recommended against moving marijuana not already covered by the April 2026 medical and FDA-approved rescheduling rule from Schedule I to Schedule III, finding the government had not met its burden of proof. The proceeding involved 14 witnesses, more than 2,000 pages of testimony and 514 exhibits. Parties have 20 days to file exceptions and at least 25 days must pass before the record goes to DEA Administrator Terrance Cole, who makes the final agency decision. State-licensed medical marijuana and FDA-approved products already moved to Schedule III in April are not invalidated by the recommendation.",
+    "ja": "米麻薬取締局（DEA）のデレク・C・ジュリアス首席行政判事は12月18日、2026年4月の医療用・FDA承認製品の再分類規則に含まれない大麻をスケジュールIからIIIへ移すことに反対する勧告を出した。政府が立証責任を果たしていないとした。手続きには証人14人、証言2000ページ超、証拠514点が含まれた。当事者は20日以内に異議を申し立てられ、記録が最終決定権者のテランス・コールDEA長官に送られるまで少なくとも25日かかる。4月にIIIへ移った州認可医療用大麻とFDA承認製品はこの勧告で無効にならない。",
+    "es": "El juez administrativo jefe de la DEA, Derek C. Julius, recomendo el 18 de diciembre no trasladar de la Lista I a la III la marihuana no cubierta por la norma de abril de 2026 sobre uso medicinal y productos aprobados por la FDA, al considerar que el Gobierno no cumplio su carga de prueba. El procedimiento tuvo 14 testigos, mas de 2.000 paginas de testimonio y 514 pruebas. Las partes tienen 20 dias para excepciones y la decision final corresponde al administrador de la DEA, Terrance Cole."
+   },
+   "sources": [
+    "ACCESS Newswire via Morningstar (Dec. 18)",
+    "The Marijuana Herald (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-benefits-freeze-2028-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Economy / Welfare",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Germany freezes basic benefits to mid-2028 and cuts asylum-seeker rates from April 2027",
+    "ja": "ドイツ、基本給付を2028年半ばまで据置き　庇護申請者給付は2027年4月から減額",
+    "de": "Deutschland friert Grundsicherung bis Mitte 2028 ein, senkt Asylbewerberleistungen ab April 2027"
+   },
+   "summary": {
+    "en": "Germany's cabinet on Dec. 18 approved a draft law keeping basic-income and social-assistance standard rates unchanged until June 30, 2028 despite a recalculation pointing lower -- a third straight zero round in 2027, with single adults staying at 563 euros a month plus rent and heating, the labour ministry and Reuters reported. Asylum-seeker benefits mostly fall from April 1, 2027, single adults down 9 euros to 446 euros a month, while rates for under-sixes rise 6 euros to 315. Future adjustments shift from Jan. 1 to July 1, first on July 1, 2028; the draft still needs Bundestag and Bundesrat passage.",
+    "ja": "ドイツ内閣は12月18日、再計算では引下げ方向だった基本所得・社会扶助の基準額を2028年6月30日まで据え置く法案を承認した。2027年も3年連続のゼロ改定で、単身成人は家賃・暖房費別で月563ユーロのまま（労働省、ロイター）。庇護申請者給付は2027年4月1日から大半が減額され、単身成人は9ユーロ減の月446ユーロ、6歳未満は6ユーロ増の315ユーロとなる。今後の改定は1月1日から7月1日に移り、初回は2028年7月1日。法案は連邦議会と連邦参議院の可決がなお必要。",
+    "de": "Das Bundeskabinett billigte am 18. Dezember einen Gesetzentwurf, der die Regelsaetze der Grundsicherung und Sozialhilfe bis 30. Juni 2028 unveraendert laesst, obwohl die Neuberechnung niedriger ausfiel -- 2027 die dritte Nullrunde in Folge, Alleinstehende bleiben bei 563 Euro monatlich plus Miete und Heizung. Die Asylbewerberleistungen sinken ab 1. April 2027 meist, Alleinstehende um 9 Euro auf 446 Euro, Kinder unter sechs steigen um 6 Euro auf 315 Euro. Kuenftige Anpassungen wechseln vom 1. Januar auf den 1. Juli, erstmals am 1. Juli 2028."
+   },
+   "sources": [
+    "BMAS (Dec. 18)",
+    "Reuters Deutsch (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-myanmar-mines-arsenic-dec18",
+   "region": "Asia",
+   "place": "Bangkok / Mae Sai, Thailand",
+   "field": "Environment / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand hands China file on 50 Myanmar mines as Sai River arsenic hits 28 times standard",
+    "ja": "タイ、ミャンマーの鉱山50か所の資料を中国へ　サイ川のヒ素は基準の28倍",
+    "th": "ไทยส่งข้อมูลเหมืองเมียนมา 50 แห่งให้จีน สารหนูแม่น้ำสายสูงกว่ามาตรฐาน 28 เท่า"
+   },
+   "summary": {
+    "en": "Thailand asked China on Dec. 18 to investigate the owners and buyers of 50 mines in Myanmar's Shan State -- 33 in the Sai basin and 17 in the Kok basin -- linked to cross-border pollution, Khaosod English and Nation Thailand reported. Arsenic in the Sai River measured 0.284 milligrams per litre, about 28 times the safety standard; 14 village water systems in Mae Sai have been suspended, affecting more than 20,000 households. Separately, Bangkok pressed Myanmar to speed screening of 827 Thais detained in four prisons after a scam crackdown, with phone contact from Dec. 21 and consular visits on Jan. 5-8, 2027.",
+    "ja": "タイは12月18日、国境を越えた汚染に関わるミャンマー・シャン州の鉱山50か所（サイ川流域33、コック川流域17）の所有者と買手の調査を中国に求めた（カオソッド・イングリッシュ、ネーション・タイランド）。サイ川のヒ素は1リットル当たり0.284ミリグラムで安全基準の約28倍。メーサイの村落水道14系統が停止し、2万世帯超に影響している。別途バンコクは、詐欺摘発後に刑務所4か所に拘束されたタイ人827人の審査加速をミャンマーに求め、12月21日から電話連絡、2027年1月5〜8日に領事面会が予定されている。",
+    "th": "ไทยขอให้จีนเมื่อ 18 ธันวาคมตรวจสอบเจ้าของและผู้ซื้อเหมือง 50 แห่งในรัฐฉานของเมียนมา 33 แห่งในลุ่มน้ำสายและ 17 แห่งในลุ่มน้ำกก ที่เชื่อมโยงกับมลพิษข้ามแดน สารหนูในแม่น้ำสายวัดได้ 0.284 มิลลิกรัมต่อลิตร ราว 28 เท่าของมาตรฐานความปลอดภัย ระบบน้ำหมู่บ้านในแม่สาย 14 แห่งถูกระงับ กระทบกว่า 20,000 ครัวเรือน"
+   },
+   "sources": [
+    "Khaosod English (Dec. 18)",
+    "Nation Thailand (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-fridge-part-recall-223m-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Health / Consumer",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan fridge ice-maker part recall covers up to 22.3 million units; violation known since 2019",
+    "ja": "冷蔵庫製氷機部品、最大2230万台対象　基準超過を2019年から把握",
+    "zh": "日本冰箱制冰机零件召回涉及多达2230万台，违规2019年已知"
+   },
+   "summary": {
+    "en": "Japan's health ministry and Nidec disclosed on Dec. 18 that a bisphenol-A-class chemical above the Food Sanitation Act limit was found in a Nidec Instruments ice-maker pump gear: a maximum of 830 micrograms per gram against a 500 limit, with no leaching detected in water tests and no health impact reported. The parts were made from 1994 to March 2025 and used in up to about 22.3 million refrigerators from six makers including Panasonic, Sharp and Hitachi. Nidec knew of the issue from a customer flag in June 2019 but did not properly report it while switching materials, a change completed in March 2025, Kyodo and Mainichi reported.",
+    "ja": "厚生労働省とニデックは12月18日、ニデックインスツルメンツ製の冷蔵庫製氷機ポンプギアから食品衛生法の基準を超えるビスフェノールA類化学物質が検出されたと公表した。最大で1グラム当たり830マイクログラム（基準500）で、水への溶出は検出されず健康影響の報告はない。部品は1994年から2025年3月に製造され、パナソニック、シャープ、日立など6社の最大約2230万台の冷蔵庫に使われた。ニデックは2019年6月に取引先の指摘で把握しながら適切に報告せず、材料切替えは2025年3月に完了した（共同、毎日）。",
+    "zh": "日本厚生劳动省与尼得科12月18日公布，尼得科仪器生产的冰箱制冰机泵齿轮中检出超标的双酚A类化学物质，最高每克830微克，标准为500微克，水中未检出溶出，未报告健康影响。该零件1994年至2025年3月生产，用于松下、夏普、日立等6家厂商多达约2230万台冰箱。尼得科2019年6月已从客户处获知却未妥善报告，材料更换2025年3月完成。"
+   },
+   "sources": [
+    "Mainichi via Yahoo! News Japan (Dec. 18)",
+    "Kyodo via Okinawa Times (Dec. 18)",
+    "FNN (Dec. 18)"
+   ]
+  },
+  {
+   "id": "spain-handover-documents-2200-dec18",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Spain caretaker government sends PP and Vox 28 handover documents totalling 2,200 pages",
+    "ja": "スペイン暫定政府、PPとVoxに引継ぎ文書28件・2200ページを送付",
+    "es": "El Gobierno en funciones envia a PP y Vox 28 documentos de traspaso, 2.200 paginas"
+   },
+   "summary": {
+    "en": "Pedro Sanchez's caretaker government on the evening of Dec. 18 sent PP and Vox negotiators 28 handover documents totalling 2,200 pages, covering the EU multiannual budget, Gibraltar agreements, Ceuta, public accounts, recovery funds and the next Council of Ministers, El Pais and EFE reported. CNI intelligence reports were the sole exclusion, on grounds the recipients are not accredited. Sanchez remains caretaker prime minister; the PP holds 132 of 350 seats and Vox 52 after the Nov. 29 election, a combined 184. Their first joint handover meeting with the outgoing team was on Dec. 17 and the next technical meeting is Dec. 22; there is no coalition deal or new government yet, and parliament constitutes on Dec. 23.",
+    "ja": "スペインのペドロ・サンチェス暫定政府は12月18日夕、国民党（PP）とVoxの交渉担当者に引継ぎ文書28件、計2200ページを送付した。EU多年次予算、ジブラルタル合意、セウタ、公会計、復興基金、次回閣議などが対象で、国家情報センター（CNI）の報告だけが、受領者に資格がないとして除外された（エル・パイス、EFE）。サンチェス氏は暫定首相のまま。11月29日の選挙でPPは350議席中132、Voxは52で合計184議席。引継ぎの初会合は12月17日、次回実務会合は22日で、連立合意も新政府もまだなく、国会は23日に構成される。",
+    "es": "El Gobierno en funciones de Pedro Sanchez envio la tarde del 18 de diciembre a los negociadores de PP y Vox 28 documentos de traspaso con 2.200 paginas sobre el presupuesto plurianual de la UE, Gibraltar, Ceuta, cuentas publicas y fondos de recuperacion, segun El Pais y EFE. Los informes del CNI fueron la unica exclusion por falta de acreditacion. El PP tiene 132 de 350 escanos y Vox 52 tras las elecciones del 29 de noviembre, 184 en total. La proxima reunion tecnica es el 22 de diciembre y el Parlamento se constituye el 23; aun no hay acuerdo de coalicion ni nuevo Gobierno."
+   },
+   "sources": [
+    "El Pais (Dec. 18)",
+    "EFE via Infobae Espana (Dec. 18)"
+   ]
+  },
   {
    "id": "bolivia-investment-law-promulgated-dec18",
    "region": "South America",
@@ -9031,22 +9242,23 @@
    "place": "Paris, France",
    "field": "Politics",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "France 2027 budgets head for definitive adoption after final censure motions; vote tallies not yet published",
-    "ja": "仏2027年予算、最後の不信任投票を経て最終成立へ　票数は未公表",
-    "fr": "Budgets 2027 : adoption definitive en vue apres les dernieres motions de censure, resultats des votes pas encore publies"
+    "en": "France 2027 budgets definitively adopted as final censure motions fail 119, 149, 120 and 142 of 288 needed",
+    "ja": "フランス2027年予算が確定　最終不信任4件は119・149・120・142票（必要288）に届かず",
+    "fr": "Budgets 2027 definitivement adoptes: les dernieres motions de censure echouent a 119, 149, 120 et 142 voix sur 288 requises"
    },
    "summary": {
-    "en": "The National Assembly began examining four final left-wing censure motions from 16:00 Paris time on Dec. 18, after seven uses of Article 49.3 in under two weeks; rejection was expected because the National Rally said it would not censure, citing financial-crisis risk, and one update said both the state and social-security budgets for 2027 were adopted Friday and now go to the Constitutional Council, with promulgation targeted by Dec. 31. No Dec. 18 vote tallies had been published in indexed sources by early Dec. 19 JST; the 145/169/134/167 figures are from Dec. 16. The fiscal council HCFP said the 2027 deficit target of 5.0% of GDP, from 5.4% expected in 2026, rests on about 47 billion euros of budget effort. The government targets a public deficit of 5.0% of GDP in 2027, against 5.4% expected in 2026, while the fiscal council HCFP warned the risks are mainly to the downside; Lecornu defended a \"sincere\" budget as the left accused him of preparing austerity (AFP, Dec. 18 evening).",
-    "ja": "フランス国民議会は12月18日16時（パリ時間）から、左派による最後の不信任案4件の審議に入った。2週間足らずで憲法49条3項が7回使われた後の投票で、国民連合が金融危機のリスクを理由に不信任に加わらないと表明していたため否決が見込まれ、2027年の国家予算と社会保障予算はいずれも金曜日に成立し、憲法院へ送られ、12月31日までの公布が目標と伝えられた。12月18日の票数は日本時間12月19日未明時点で公表が確認できておらず、145・169・134・167という数字は12月16日のものである。財政高等評議会（HCFP）は、2026年の見込み5.4%から2027年にGDP比5.0%とする赤字目標は約470億ユーロの予算努力に基づくと指摘した。 政府は2027年の財政赤字をGDP比5.0％（2026年見込み5.4％）に抑える目標で、財政高等評議会（HCFP）は下振れリスクが主だと警告した。ルコルニュ首相は「誠実な」予算だと擁護し、左派は緊縮の準備だと批判した（AFP、18日夜）。",
+    "en": "France's 2027 state and social-security budgets were definitively adopted on the evening of Dec. 18 after the four final left-wing censure motions fell far short of the 288 votes needed: on the social-security budget the LFI-Ecologists-Communists motion drew 119 votes and the Socialist motion 149; on the state budget the same blocs drew 120 and 142, Reuters and Le Figaro reported. That made 14 failed left-wing censure motions since Dec. 11, with the National Rally abstaining. The government targets a public deficit of 5.0% of GDP in 2027 on 0.5% growth; Prime Minister Sebastien Lecornu said he would himself refer the budget to the Constitutional Council, with promulgation due before Dec. 31. The National Assembly began examining four final left-wing censure motions from 16:00 Paris time on Dec. 18, after seven uses of Article 49.3 in under two weeks; rejection was expected because the National Rally said it would not censure, citing financial-crisis risk, and one update said both the state and social-security budgets for 2027 were adopted Friday and now go to the Constitutional Council, with promulgation targeted by Dec. 31. No Dec. 18 vote tallies had been published in indexed sources by early Dec. 19 JST; the 145/169/134/167 figures are from Dec. 16. The fiscal council HCFP said the 2027 deficit target of 5.0% of GDP, from 5.4% expected in 2026, rests on about 47 billion euros of budget effort. The government targets a public deficit of 5.0% of GDP in 2027, against 5.4% expected in 2026, while the fiscal council HCFP warned the risks are mainly to the downside; Lecornu defended a \"sincere\" budget as the left accused him of preparing austerity (AFP, Dec. 18 evening).",
+    "ja": "フランスの2027年国家予算と社会保障予算は12月18日夕、左派の最終不信任動議4件が必要な288票に遠く届かず確定した。社会保障予算ではLFI・緑・共産が119票、社会党が149票、国家予算では同じ陣営が120票と142票だった（ロイター、ル・フィガロ）。12月11日以来、左派の不信任は14件連続で否決され、国民連合は棄権した。政府は2027年の財政赤字をGDP比5.0％（成長率0.5％前提）とし、ルコルニュ首相は自ら憲法評議会に付託すると表明、公布は12月31日までに行われる見通し。フランス国民議会は12月18日16時（パリ時間）から、左派による最後の不信任案4件の審議に入った。2週間足らずで憲法49条3項が7回使われた後の投票で、国民連合が金融危機のリスクを理由に不信任に加わらないと表明していたため否決が見込まれ、2027年の国家予算と社会保障予算はいずれも金曜日に成立し、憲法院へ送られ、12月31日までの公布が目標と伝えられた。12月18日の票数は日本時間12月19日未明時点で公表が確認できておらず、145・169・134・167という数字は12月16日のものである。財政高等評議会（HCFP）は、2026年の見込み5.4%から2027年にGDP比5.0%とする赤字目標は約470億ユーロの予算努力に基づくと指摘した。 政府は2027年の財政赤字をGDP比5.0％（2026年見込み5.4％）に抑える目標で、財政高等評議会（HCFP）は下振れリスクが主だと警告した。ルコルニュ首相は「誠実な」予算だと擁護し、左派は緊縮の準備だと批判した（AFP、18日夜）。",
     "fr": "L'Assemblee nationale a commence le 18 decembre a 16h00 l'examen de quatre dernieres motions de censure de la gauche, apres sept recours a l'article 49.3 en moins de deux semaines ; leur rejet etait attendu, le Rassemblement national ayant annonce ne pas censurer, et les budgets 2027 de l'Etat et de la Securite sociale auraient ete adoptes vendredi avant transmission au Conseil constitutionnel, pour une promulgation visee d'ici le 31 decembre. Aucun resultat chiffre des votes du 18 decembre n'etait publie au petit matin du 19 decembre, heure de Tokyo ; les chiffres 145/169/134/167 datent du 16 decembre."
    },
    "sources": [
+    "Reuters francais (Dec. 18)",
+    "Le Figaro (Dec. 18)",
     "AFP via Orange (Dec. 18)",
     "Le Monde (Dec. 18)",
     "France 24 (Dec. 18)",
-    "AFP via Orange (Dec. 18)",
     "Opale Magazine (Dec. 18)"
    ]
   },
@@ -9882,8 +10094,8 @@
     "es": "Ucrania ataca de nuevo el puente de Crimea durante la noche; el gobernador impuesto por Moscu lo confirma y se suspende el trafico ferroviario"
    },
    "summary": {
-    "en": "Ukraine attacked the 19km Crimean (Kerch) Bridge again overnight on Dec. 18, Sergei Aksyonov, the Moscow-installed head of Crimea, confirmed on Telegram at about 09:30 Moscow time, saying traffic was suspended and emergency services were at the scene. Kerch-Taman suburban trains were halted in both directions and four long-distance trains to Crimea were delayed 3.5 to 4.5 hours at 09:00 Moscow time. Monitoring channels reported five or six hits on the railway arch, which reportedly remained standing; the extent of damage was not independently verified and Kyiv had not commented by midday. The road section has been closed since November strikes collapsed a span, leaving rail as the only crossing.",
-    "ja": "ウクライナは12月18日未明、長さ19キロのクリミア（ケルチ）橋を再び攻撃した。モスクワ任命のクリミア首長セルゲイ・アクショーノフ氏がモスクワ時間午前9時半ごろテレグラムで確認し、通行停止と緊急部隊の対応を発表した。ケルチ―タマン間の近郊列車は上下線とも運休し、クリミア行き長距離列車4本が同午前9時時点で3時間半〜4時間半遅れた。監視チャンネルは鉄道アーチに5〜6発命中しアーチは残ったと伝えたが、損害の程度は独立に確認されておらず、キーウは正午時点でコメントしていない。道路部分は11月の攻撃で橋桁が崩落して以来閉鎖され、鉄道だけが渡河手段となっていた。",
+    "en": "Update Dec. 18 evening: rail traffic over the Kerch Bridge resumed shortly after 13:30 local time after the overnight attack, with four long-distance trains delayed more than 3.5 hours, and Russian Deputy Prime Minister Marat Khusnullin said inspection found no critical damage, Reuters and AP reported. Ukraine made no immediate comment. Ukraine attacked the 19km Crimean (Kerch) Bridge again overnight on Dec. 18, Sergei Aksyonov, the Moscow-installed head of Crimea, confirmed on Telegram at about 09:30 Moscow time, saying traffic was suspended and emergency services were at the scene. Kerch-Taman suburban trains were halted in both directions and four long-distance trains to Crimea were delayed 3.5 to 4.5 hours at 09:00 Moscow time. Monitoring channels reported five or six hits on the railway arch, which reportedly remained standing; the extent of damage was not independently verified and Kyiv had not commented by midday. The road section has been closed since November strikes collapsed a span, leaving rail as the only crossing.",
+    "ja": "12月18日夕の続報：夜間の攻撃後、ケルチ橋の鉄道運行は現地13時30分過ぎに再開し、長距離列車4本が3時間半超遅れた。ロシアのフスヌリン副首相は点検で致命的な損傷はなかったと述べた（ロイター、AP）。ウクライナの即時コメントはない。ウクライナは12月18日未明、長さ19キロのクリミア（ケルチ）橋を再び攻撃した。モスクワ任命のクリミア首長セルゲイ・アクショーノフ氏がモスクワ時間午前9時半ごろテレグラムで確認し、通行停止と緊急部隊の対応を発表した。ケルチ―タマン間の近郊列車は上下線とも運休し、クリミア行き長距離列車4本が同午前9時時点で3時間半〜4時間半遅れた。監視チャンネルは鉄道アーチに5〜6発命中しアーチは残ったと伝えたが、損害の程度は独立に確認されておらず、キーウは正午時点でコメントしていない。道路部分は11月の攻撃で橋桁が崩落して以来閉鎖され、鉄道だけが渡河手段となっていた。",
     "uk": "Україна вночі 18 грудня знову атакувала 19-кілометровий Кримський (Керченський) міст, підтвердив у Telegram близько 09:30 за московським часом призначений Москвою глава Криму Сергій Аксьонов, повідомивши про зупинку руху та роботу аварійних служб. Приміські поїзди Керч-Тамань зупинили в обох напрямках, чотири далекі поїзди до Криму запізнювалися на 3,5-4,5 години станом на 09:00. Моніторингові канали повідомили про п'ять-шість влучань у залізничну арку, яка нібито встояла; масштаб пошкоджень незалежно не підтверджено.",
     "es": "Ucrania ataco de nuevo en la noche del 18 de diciembre el puente de Crimea (Kerch), de 19 km, confirmo en Telegram hacia las 09:30 hora de Moscu Serguei Aksionov, jefe de Crimea impuesto por Moscu, quien anuncio la suspension del trafico. Los trenes suburbanos Kerch-Taman se detuvieron en ambos sentidos y cuatro trenes de larga distancia a Crimea llevaban retrasos de 3,5 a 4,5 horas a las 09:00. La magnitud de los danos no fue verificada de forma independiente."
    },
@@ -9892,7 +10104,9 @@
     "Xinhua (Dec. 18)",
     "Interfax-Ukraine (Dec. 18)",
     "Hromadske (Dec. 18)",
-    "Izvestia/Interfax (Dec. 18)"
+    "Izvestia/Interfax (Dec. 18)",
+    "Reuters via KRRO (Dec. 18)",
+    "AP via Arab News (Dec. 18)"
    ]
   },
   {
@@ -12051,18 +12265,20 @@
    "date": "2026-12-18",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Ukraine formally opens final two EU accession clusters in Brussels, completing all six",
+    "en": "Ukraine and Moldova open final two EU accession clusters in Brussels, completing all six for both",
     "ja": "ウクライナ、EU加盟交渉の最後の2クラスターを正式開始　全6分野が交渉入り",
     "uk": "Україна офіційно відкрила останні два кластери переговорів про вступ до ЄС у Брюсселі, завершивши всі шість"
    },
    "summary": {
-    "en": "Ukraine formally opened clusters 4 (green agenda and sustainable connectivity) and 5 (resources, agriculture and cohesion) at an intergovernmental conference in Brussels on Dec. 18, so all six negotiating clusters are now open after Hungary and Slovakia lifted objections on Dec. 16-17. No accession date is set, and each of the 33 chapters still needs unanimous sign-off to close. Moldova's parallel conference (11:00 CET) and Albania's Chapter 21 provisional closure (12:30 CET) were still to come at the time of checking.",
+    "en": "Moldova opened the same final two clusters alongside Ukraine on Dec. 18, covering nine chapters including transport and agriculture, so all six clusters and 33 grouped chapters are now open for both countries, AFP and RFE/RL reported. Hungary's Peter Magyar gave the final green light at the Dec. 16 leaders' summit after a roughly two-year block under Viktor Orban, while warning this does not accelerate accession and promising a Hungarian referendum on Ukraine. Enlargement Commissioner Marta Kos hopes interim benchmarks for Ukraine can be set early in 2027, with chapter closures possible in 2027; Moldova is described as on track to conclude by end-2028. Ukraine formally opened clusters 4 (green agenda and sustainable connectivity) and 5 (resources, agriculture and cohesion) at an intergovernmental conference in Brussels on Dec. 18, so all six negotiating clusters are now open after Hungary and Slovakia lifted objections on Dec. 16-17. No accession date is set, and each of the 33 chapters still needs unanimous sign-off to close. Moldova's parallel conference (11:00 CET) and Albania's Chapter 21 provisional closure (12:30 CET) were still to come at the time of checking.",
     "ja": "ウクライナは12月18日、ブリュッセルでの政府間会議でクラスター4（グリーン・アジェンダと持続可能な連結性）と5（資源・農業・結束）を正式に開始し、全6クラスターが交渉入りした。ハンガリーとスロバキアが16〜17日に反対を取り下げたことを受けたもので、加盟時期は未定、全33章の終了には加盟国の全会一致が必要。モルドバの会議（11時CET）とアルバニアの第21章暫定終了（12時30分CET）は確認時点でこれからだった。",
     "uk": "Україна 18 грудня на міжурядовій конференції в Брюсселі офіційно відкрила кластери 4 (зелений порядок денний і стала сполученість) та 5 (ресурси, сільське господарство і згуртованість), тож усі шість переговорних кластерів тепер відкриті після того, як Угорщина та Словаччина зняли заперечення 16–17 грудня. Дати вступу не встановлено, а закриття кожного з 33 розділів потребує одностайності. Паралельна конференція Молдови (11:00 CET) і тимчасове закриття розділу 21 для Албанії (12:30 CET) на момент перевірки ще мали відбутися."
    },
    "sources": [
     "Kyiv Independent",
-    "Irish government (gov.ie)"
+    "Irish government (gov.ie)",
+    "AFP via The Hindu (Dec. 18)",
+    "RFE/RL (Dec. 18)"
    ]
   },
   {
