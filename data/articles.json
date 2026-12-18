@@ -1,6 +1,93 @@
 {
  "briefs": [
   {
+   "id": "mexico-migrant-rights-violations-2025-dec18",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Society / Rights",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Alleged rights violations against migrants in Mexico jump 50.9% in 2025 as detections fall 87.4%",
+    "ja": "メキシコ、移民への権利侵害疑いが2025年に50.9％増　摘発は87.4％減",
+    "es": "Presuntas violaciones a derechos de migrantes en Mexico suben 50,9% en 2025 mientras detecciones caen 87,4%"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 18)",
+    "ABC Color (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-daytime-attacks-2-dead-dec18",
+   "region": "Europe",
+   "place": "Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian daytime attacks kill 2 and injure 11 across Ukraine; Khortytsia church destroyed by fire",
+    "ja": "ロシアの昼間攻撃でウクライナ全土で2人死亡・11人負傷　ホルティツィアの教会全焼",
+    "uk": "Денні російські атаки вбили 2 і поранили 11 в Україні; церкву на Хортиці знищено пожежею"
+   },
+   "sources": [
+    "UATV (Dec. 18)",
+    "Kyiv Independent (Dec. 18)",
+    "Interfax-Ukraine (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-squash-team-bronze-dec18",
+   "region": "Asia",
+   "place": "Cheongju, South Korea",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India men take maiden World Squash Team bronze after 1-2 semi-final loss to France",
+    "ja": "インド男子スカッシュ、世界団体で初の銅メダル　準決勝でフランスに1対2",
+    "hi": "भारत के पुरुषों ने फ्रांस से 1-2 हार के बाद विश्व स्क्वैश टीम में पहला कांस्य जीता"
+   },
+   "sources": [
+    "Times of India (Dec. 18)",
+    "Sportstar / The Hindu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "saudi-jazan-houthi-attack-claim-dec18",
+   "region": "Middle East",
+   "place": "Jazan, Saudi Arabia",
+   "field": "War / Energy",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Coalition says Houthis attacked Jazan power station; Houthis claim five operations incl. Riyadh targets",
+    "ja": "サウジ主導連合、フーシ派がジャーザーン変電所を攻撃と発表　フーシ派はリヤド含む5作戦を主張",
+    "ar": "التحالف يقول إن الحوثيين هاجموا محطة كهرباء جازان؛ الحوثيون يعلنون خمس عمليات منها أهداف في الرياض"
+   },
+   "sources": [
+    "Anadolu (Dec. 18)",
+    "SPA via Al-Madina (Dec. 18)",
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-slams-japan-security-docs-dec18",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Diplomacy / Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China slams Japan revised security documents as threat to regional peace; North Korea warns of target list",
+    "ja": "中国、日本の安保3文書改定を「地域の平和への脅威」と非難　北朝鮮は標的リスト警告",
+    "zh": "中国谴责日本修订安保文件威胁地区和平；朝鲜警告目标清单"
+   },
+   "sources": [
+    "Kyodo via Nikkei Asia (Dec. 19)",
+    "Yonhap (Dec. 18)"
+   ]
+  },
+  {
    "id": "germany-terror-victims-commissioner-dec18",
    "region": "Europe",
    "place": "Berlin, Germany",
@@ -2115,22 +2202,6 @@
    "sources": [
     "EFE via SWI swissinfo",
     "El Deber"
-   ]
-  },
-  {
-   "id": "un-unifil-withdrawal-vote-dec18",
-   "region": "Middle East",
-   "place": "South Lebanon / United Nations",
-   "field": "Diplomacy / Peacekeeping",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "France pushes UNIFIL withdrawal deadline to December 2027; Security Council vote expected Friday",
-    "ja": "フランス、UNIFIL撤退期限を2027年12月へ延長提案　安保理採決は金曜見込み"
-   },
-   "sources": [
-    "Jerusalem Post",
-    "Times of Israel / AFP"
    ]
   },
   {
@@ -4408,15 +4479,19 @@
    "region": "Africa",
    "place": "Geneva, Switzerland / DR Congo",
    "field": "Health",
-   "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
    "headline": {
-    "en": "WHO chief to travel to DR Congo Dec. 17, renews call for six-month Ebola truces; no Security Council decision yet",
-    "ja": "WHO事務局長、17日にコンゴ民主共和国へ　エボラ対策で6カ月停戦を再要請、安保理の決定はまだなし"
+    "en": "WHO chief in Kinshasa urges Ebola truce as DR Congo deaths pass 6,600 and cases top 13,300",
+    "ja": "WHO事務局長がキンシャサ入り、エボラ死者6600人超・感染1万3300人超で停戦訴え",
+    "fr": "Le chef de l'OMS a Kinshasa appelle a une treve Ebola, plus de 6 600 morts en RDC"
    },
    "sources": [
     "WHO",
-    "Anadolu Agency"
+    "Anadolu Agency",
+    "Al Jazeera (Dec. 18)",
+    "AP via The Hindu (Dec. 18)",
+    "ECDC (Dec. 15 data)"
    ]
   },
   {
@@ -8429,9 +8504,150 @@
    ]
   }
  ],
- "edition": "2026-12-19 04:11 JST",
+ "edition": "2026-12-19 04:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "un-unifil-withdrawal-vote-dec18",
+   "region": "Middle East",
+   "place": "South Lebanon / United Nations",
+   "field": "Diplomacy / Peacekeeping",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "UN Security Council backs phased UNIFIL exit from Lebanon, 13-0, with drawdown through end of 2027",
+    "ja": "国連安保理、レバノンUNIFILの段階的撤退を13対0で承認　2027年末まで",
+    "ar": "مجلس الأمن يوافق 13-0 على انسحاب تدريجي لليونيفيل من لبنان حتى نهاية 2027",
+    "fr": "Le Conseil de securite approuve par 13 voix le retrait progressif de la FINUL du Liban jusqu'a fin 2027"
+   },
+   "summary": {
+    "en": "The UN Security Council on Dec. 18 adopted a French-drafted resolution setting out how the UNIFIL peacekeeping force will withdraw from Lebanon during 2027 after nearly five decades, voting 13-0 with China and Russia abstaining. The mandate of the 7,500-member force still expires on Dec. 31, 2026 and the drawdown concludes by Dec. 31, 2027, but during withdrawal UNIFIL may escort humanitarian convoys, help the Lebanese army with demining and ordnance disposal south of the Litani River, support the navy against smuggling and liaise between the Lebanese and Israeli armies on deconfliction. A decision on future multilateral support is due by Mar. 31, 2027. Prime Minister Nawaf Salam welcomed the resolution as preventing a security vacuum while saying it fell short of Lebanon's expectations, President Joseph Aoun welcomed it and demanded support for the Lebanese army, and Hezbollah criticised it.",
+    "ja": "国連安全保障理事会は12月18日、約半世紀にわたる国連レバノン暫定軍（UNIFIL）の2027年中の撤退手順を定めるフランス起草の決議を、賛成13・反対0（中国とロシアは棄権）で採択した。7500人規模の部隊の任務は2026年12月31日に終了し、撤退は2027年12月31日までに完了するが、撤退期間中も人道車列の護衛、リタニ川以南でのレバノン軍の地雷・不発弾処理支援、海軍の密輸対策支援、レバノン軍とイスラエル軍の間の衝突回避連絡は認められる。今後の多国間支援の決定は2027年3月31日まで。ナワフ・サラム首相は治安の空白を防ぐとして歓迎しつつレバノンの期待には届かないとし、ジョセフ・アウン大統領は歓迎してレバノン軍への支援を求め、ヒズボラは批判した。",
+    "ar": "اعتمد مجلس الأمن الدولي في 18 ديسمبر قرارا صاغته فرنسا يحدد كيفية انسحاب قوة اليونيفيل من لبنان خلال عام 2027 بعد نحو خمسة عقود، بأغلبية 13 صوتا دون معارضة وامتناع الصين وروسيا. تنتهي ولاية القوة المؤلفة من 7500 جندي في 31 ديسمبر 2026 ويكتمل الانسحاب بحلول 31 ديسمبر 2027، لكن يمكن لليونيفيل خلال الانسحاب مرافقة القوافل الإنسانية ومساعدة الجيش اللبناني في إزالة الألغام والذخائر جنوب نهر الليطاني ودعم البحرية ضد التهريب والتنسيق بين الجيشين اللبناني والإسرائيلي لتجنب الاشتباك. ويُتخذ قرار بشأن الدعم متعدد الأطراف المقبل بحلول 31 مارس 2027. رحب رئيس الوزراء نواف سلام بالقرار لمنعه فراغا أمنيا مع قوله إنه دون توقعات لبنان، ورحب به الرئيس جوزاف عون مطالبا بدعم الجيش اللبناني، بينما انتقده حزب الله.",
+    "fr": "Le Conseil de securite de l'ONU a adopte le 18 decembre une resolution redigee par la France definissant le retrait de la FINUL du Liban au cours de 2027 apres pres de cinq decennies, par 13 voix contre 0, la Chine et la Russie s'abstenant. Le mandat de la force de 7 500 soldats expire toujours le 31 decembre 2026 et le retrait s'acheve au 31 decembre 2027, mais pendant le retrait la FINUL pourra escorter des convois humanitaires, aider l'armee libanaise au deminage au sud du Litani, soutenir la marine contre la contrebande et assurer la liaison entre les armees libanaise et israelienne. Une decision sur le soutien multilateral futur est attendue d'ici le 31 mars 2027. Le Premier ministre Nawaf Salam a salue la resolution tout en la jugeant en deca des attentes du Liban, le president Joseph Aoun l'a saluee en exigeant un soutien a l'armee libanaise, et le Hezbollah l'a critiquee."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "AP via Military.com (Dec. 18)",
+    "The National (Dec. 18)",
+    "Haaretz (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-iran-sanctions-12-companies-dec18",
+   "region": "Middle East",
+   "place": "Washington, United States",
+   "field": "Sanctions / Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US sanctions 12 companies and four people over Iran petroleum trade, removes nine tankers from blacklist",
+    "ja": "米国、イラン石油取引で12社・4人に制裁　タンカー9隻はリストから除外",
+    "ar": "أمريكا تفرض عقوبات على 12 شركة وأربعة أشخاص بشأن تجارة النفط الإيرانية وتزيل تسع ناقلات من القائمة"
+   },
+   "summary": {
+    "en": "The United States on Dec. 18 imposed new Iran-related sanctions on 12 companies across seven countries (Iran, Turkey, India, China, Pakistan, Oman and the UAE), four individuals and the Barbados-flagged LPG tanker Gas Concept, targeting networks trading Iranian petroleum and petrochemical products under Operation Economic Outcast, the State and Treasury departments said. At the same time OFAC removed nine Liberia-flagged tankers and six shipping companies linked to Dubai-based Babylon Navigation from the sanctions list, and issued a wind-down licence for Mumbai-based U M Khona and Co. Separate Cuba sanctions covered 10 companies and five individuals.",
+    "ja": "米国は12月18日、イランの石油・石油化学製品取引ネットワークを対象に、7カ国（イラン、トルコ、インド、中国、パキスタン、オマーン、UAE）の12社、4個人、バルバドス船籍のLPGタンカー「ガス・コンセプト」に新たなイラン関連制裁を科したと国務省と財務省が発表した。「オペレーション・エコノミック・アウトキャスト」の一環。同時にOFACは、ドバイ拠点のバビロン・ナビゲーション関連のリベリア船籍タンカー9隻と海運6社を制裁リストから除外し、ムンバイのU Mコナ社には取引終了のための一般許可を出した。別途、キューバ制裁では10社・5個人が対象となった。",
+    "ar": "فرضت الولايات المتحدة في 18 ديسمبر عقوبات جديدة مرتبطة بإيران على 12 شركة في سبع دول (إيران وتركيا والهند والصين وباكستان وعمان والإمارات) وأربعة أشخاص وناقلة الغاز المسال «غاز كونسبت» التي ترفع علم بربادوس، مستهدفة شبكات تتاجر بالمنتجات النفطية والبتروكيماوية الإيرانية ضمن عملية «المنبوذ الاقتصادي»، بحسب وزارتي الخارجية والخزانة. وفي الوقت نفسه أزال مكتب مراقبة الأصول الأجنبية تسع ناقلات ترفع علم ليبيريا وست شركات شحن مرتبطة بشركة بابيلون نافيغيشن في دبي من قائمة العقوبات، وأصدر ترخيصا لإنهاء معاملات شركة يو إم خونا في مومباي. وشملت عقوبات منفصلة على كوبا 10 شركات وخمسة أشخاص."
+   },
+   "sources": [
+    "US State Department (Dec. 18)",
+    "US Treasury OFAC via Arab Times (Dec. 18)",
+    "Al Jazeera (Dec. 18)"
+   ]
+  },
+  {
+   "id": "argentina-unemployment-83-q3-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina unemployment rises to 8.3% in third quarter, highest since 2021, INDEC says",
+    "ja": "アルゼンチン失業率、第3四半期に8.3％へ上昇　2021年以来の高水準＝INDEC",
+    "es": "El desempleo en Argentina sube al 8,3% en el tercer trimestre, el mas alto desde 2021, segun el INDEC"
+   },
+   "summary": {
+    "en": "Argentina's unemployment rate rose to 8.3% in the third quarter of 2026, up from 7.9% in the second quarter and 6.6% a year earlier and the highest since the second quarter of 2021, the statistics agency INDEC reported on Dec. 18. Some 1,224,000 people were unemployed across 31 urban agglomerations, with an activity rate of 48.6% and an employment rate of 44.6%. The figures landed the same day INDEC reported a $3.259 billion November trade surplus.",
+    "ja": "アルゼンチンの失業率は2026年第3四半期に8.3％へ上昇し、第2四半期の7.9％、前年同期の6.6％を上回って2021年第2四半期以来の高水準となったと、国家統計センサス局（INDEC）が12月18日に発表した。31の都市圏で失業者は122万4000人、労働参加率は48.6％、就業率は44.6％だった。同じ日にINDECは11月の貿易黒字32億5900万ドルも発表している。",
+    "es": "La tasa de desempleo en Argentina subio al 8,3% en el tercer trimestre de 2026, desde el 7,9% del segundo trimestre y el 6,6% de un ano antes, el nivel mas alto desde el segundo trimestre de 2021, informo el INDEC el 18 de diciembre. Hubo 1.224.000 desocupados en 31 aglomerados urbanos, con una tasa de actividad del 48,6% y una tasa de empleo del 44,6%. Las cifras llegaron el mismo dia en que el INDEC reporto un superavit comercial de US$3.259 millones en noviembre."
+   },
+   "sources": [
+    "Reuters via La Nacion (Dec. 18)",
+    "EFE via Infobae (Dec. 18)",
+    "TN (Dec. 18)"
+   ]
+  },
+  {
+   "id": "chile-humboldt-cable-landing-dec18",
+   "region": "South America",
+   "place": "Santo Domingo, Chile",
+   "field": "Technology / Infrastructure",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Humboldt submarine cable lands in Chile, completing South America-Sydney undersea section",
+    "ja": "フンボルト海底ケーブルがチリに陸揚げ　南米―シドニー海底区間が完成",
+    "es": "El cable submarino Humboldt llega a Chile y completa el tramo Sudamerica-Sidney"
+   },
+   "summary": {
+    "en": "The Humboldt submarine cable, a Google and Chilean state (Desarrollo Pais) project, landed at Las Brisas beach in Santo Domingo on Dec. 18, completing the Chile-Sydney submarine section of what will be the first direct fibre link between South America and Asia-Pacific/Oceania, Chile's telecoms regulator Subtel and local media reported. Land works must start by February 2027 and service is due by December 2027 at the latest, with about 200 formal jobs cited. Published length figures conflict between outlets, so no length is stated here.",
+    "ja": "グーグルとチリ国営のデサロージョ・パイスによるフンボルト海底ケーブルが12月18日、サントドミンゴのラスブリサス海岸に陸揚げされ、南米とアジア太平洋・オセアニアを結ぶ初の直接光ファイバー回線となるチリ―シドニー海底区間が完成したと、チリ電気通信庁（Subtel）と地元メディアが報じた。陸上工事は2027年2月までに開始し、遅くとも2027年12月までにサービス開始予定で、正規雇用約200人が見込まれる。ケーブル長は媒体間で数値が食い違うため、ここでは示さない。",
+    "es": "El cable submarino Humboldt, proyecto de Google y la estatal chilena Desarrollo Pais, llego el 18 de diciembre a la playa Las Brisas de Santo Domingo, completando el tramo submarino Chile-Sidney de lo que sera el primer enlace directo de fibra entre Sudamerica y Asia-Pacifico/Oceania, informaron la Subtel y medios locales. Las obras terrestres deben comenzar en febrero de 2027 y el servicio esta previsto a mas tardar en diciembre de 2027, con unos 200 empleos formales citados. Las cifras de longitud publicadas difieren entre medios, por lo que no se indica ninguna aqui."
+   },
+   "sources": [
+    "Subtel (Dec. 18)",
+    "CNN Chile (Dec. 18)",
+    "Emol (Dec. 18)",
+    "BioBioChile (Dec. 18)"
+   ]
+  },
+  {
+   "id": "israel-eisenkot-gaza-stay-dec18",
+   "region": "Middle East",
+   "place": "Gaza border, Israel",
+   "field": "War / Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Eisenkot says Israeli troops will stay in Gaza for a very long time until Hamas power dismantled",
+    "ja": "イスラエルのアイゼンコット首相、ハマスの力解体までガザ駐留は「非常に長期」と明言",
+    "ar": "آيزنكوت يقول إن القوات الإسرائيلية ستبقى في غزة لفترة طويلة جدا حتى تفكيك قوة حماس"
+   },
+   "summary": {
+    "en": "Israeli Prime Minister Gadi Eisenkot, touring the Gaza border on Dec. 18, said Israeli troops will remain deployed in Gaza for a very long time and that the deployment will not end in the foreseeable future until the military and governing power of Hamas and Islamic Jihad is dismantled. He reiterated destroying Hamas's capability within 18 months and dismissed reliance on a 500-strong foreign force.",
+    "ja": "イスラエルのガディ・アイゼンコット首相は12月18日、ガザ境界を視察し、イスラエル軍は非常に長期にわたりガザに駐留し、ハマスとイスラム聖戦の軍事力と統治力が解体されるまで、近い将来に駐留が終わることはないと述べた。18カ月以内にハマスの能力を破壊すると改めて表明し、500人規模の外国部隊への依存を退けた。",
+    "ar": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت، خلال جولة على حدود غزة في 18 ديسمبر، إن القوات الإسرائيلية ستبقى منتشرة في غزة لفترة طويلة جدا وإن الانتشار لن ينتهي في المستقبل المنظور حتى تفكيك القوة العسكرية والحكم لحماس والجهاد الإسلامي. وكرر تدمير قدرات حماس خلال 18 شهرا ورفض الاعتماد على قوة أجنبية قوامها 500 جندي."
+   },
+   "sources": [
+    "Al Jazeera (Dec. 18)",
+    "AFP via Arab News (Dec. 18)",
+    "Haaretz (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-game-market-record-2026-dec18",
+   "region": "Asia",
+   "place": "Shanghai, China",
+   "field": "Games / Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China game market hits record 371.4 billion yuan with 687 million players in 2026",
+    "ja": "中国ゲーム市場、2026年に3714億元・利用者6億8700万人で過去最高",
+    "zh": "中国游戏市场2026年达3714亿元、用户6.87亿，创历史新高"
+   },
+   "summary": {
+    "en": "China's domestic game market reached a record 371.419 billion yuan in 2026, up 5.88% year on year, with 687 million players, up 0.55%, according to an industry report released at a Shanghai conference on Dec. 18. Self-developed games earned $23.72 billion overseas, up 15.96%, of which mobile games were $22.01 billion, up 19.12%; mobile accounted for 72.27% of the domestic market.",
+    "ja": "中国の国内ゲーム市場は2026年に過去最高の3714億1900万元（前年比5.88％増）に達し、利用者は6億8700万人（同0.55％増）だった。12月18日に上海の会議で発表された業界報告による。自社開発ゲームの海外売上は237億2000万ドル（同15.96％増）で、うちモバイルが220億1000万ドル（同19.12％増）。国内市場に占めるモバイルの割合は72.27％だった。",
+    "zh": "中国国内游戏市场2026年达到创纪录的3714.19亿元，同比增长5.88%，用户6.87亿，同比增长0.55%，据12月18日在上海会议上发布的行业报告。自研游戏海外收入237.2亿美元，同比增长15.96%，其中移动游戏220.1亿美元，同比增长19.12%；移动游戏占国内市场的72.27%。"
+   },
+   "sources": [
+    "Yicai Global (Dec. 18)",
+    "Gelonghui / IT之家 (Dec. 18)"
+   ]
+  },
   {
    "id": "argentina-trade-surplus-nov-dec18",
    "region": "South America",
@@ -8946,8 +9162,8 @@
     "ko": "일본 기상청, 홋카이도 앞바다 규모 7.4 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi).",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi). JR Hokkaido said it would suspend Hanasaku Line trains between Kushiro and Nemuro and Senmo Line trains between Kushiro and Midori from the first train until 13:40 on Dec. 19, cancelling 10 trains (Hokkaido Shimbun, single source for the train count). If no further major quake occurs, the advisory call ends at 22:00 on Dec. 25 (Nikkei).",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。 JR北海道は19日始発から13時40分まで花咲線の釧路―根室間と釧網線の釧路―緑間で運転を見合わせ、10本を運休するとした（北海道新聞、運休本数は単独報道）。新たな大地震がなければ注意の呼びかけは25日22時に終了する（日本経済新聞）。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
@@ -8961,7 +9177,9 @@
     "Asahi Shimbun (Dec. 19)",
     "Hokkaido Shimbun (Dec. 19)",
     "Nikkei (Dec. 19)",
-    "Kyodo News (Dec. 19)"
+    "Kyodo News (Dec. 19)",
+    "Hokkaido Shimbun (Dec. 19)",
+    "Nikkei (Dec. 19)"
    ]
   },
   {
