@@ -1,6 +1,74 @@
 {
  "briefs": [
   {
+   "id": "iran-south-khorasan-worshippers-attack-dec18",
+   "region": "Middle East",
+   "place": "South Khorasan, Iran",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Armed attack on worshippers in Iran's South Khorasan kills 2, wounds 10, authorities say (single chain)",
+    "ja": "イラン南ホラーサーン州で礼拝者を狙った武装襲撃、2人死亡10人負傷と当局（単一系統）",
+    "ar": "هجوم مسلح على مصلين في خراسان الجنوبية بايران يقتل شخصين ويصيب 10، بحسب السلطات"
+   },
+   "sources": [
+    "Al Jazeera live blog citing Iranian authorities (Dec. 18)"
+   ]
+  },
+  {
+   "id": "senegal-fidak-fire-41-booths-dec17",
+   "region": "Africa",
+   "place": "Dakar, Senegal",
+   "field": "Society",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Fire at Dakar FIDAK trade fair burns 41 booths over about 150 sq m, 165 firefighters deployed, no deaths",
+    "ja": "ダカールの国際見本市FIDAKで火災、41ブース約150平方メートル焼失　消防士165人出動、死者なし",
+    "fr": "Incendie a la FIDAK de Dakar: 41 stands brules sur environ 150 m2, 165 pompiers mobilises, aucun mort"
+   },
+   "sources": [
+    "APS (Dec. 17-18)",
+    "Pulse Senegal"
+   ]
+  },
+  {
+   "id": "tanzania-dar-es-salaam-floods-8-dec18",
+   "region": "Africa",
+   "place": "Dar es Salaam, Tanzania",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Dar es Salaam flood death toll rises to 8 as police confirm 3 more deaths; storms forecast to Dec. 20",
+    "ja": "タンザニア・ダルエスサラーム洪水の死者8人に　警察が新たに3人の死亡確認、20日まで雷雨予報"
+   },
+   "sources": [
+    "Garowe Online citing police (Dec. 18)",
+    "The Citizen",
+    "Africanews"
+   ]
+  },
+  {
+   "id": "korea-protests-japan-security-docs-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea summons Japanese embassy official to protest Dokdo claim in revised security documents; China and North Korea also criticise",
+    "ja": "韓国、安保3文書改定の竹島領有権主張に抗議し日本大使館関係者を召致　中国・北朝鮮も批判",
+    "ko": "한국, 일본 안보문서 독도 주장에 항의해 일본대사관 관계자 초치…중국·북한도 비판"
+   },
+   "sources": [
+    "Yonhap (Dec. 18)",
+    "SBS (Dec. 18)",
+    "CNA (Dec. 18)"
+   ]
+  },
+  {
    "id": "sudan-abyei-un-talks-dec18",
    "region": "Africa",
    "place": "Khartoum, Sudan",
@@ -236,25 +304,6 @@
    },
    "sources": [
     "Radio Tamazuj via Elhasel (single-source chain)"
-   ]
-  },
-  {
-   "id": "chile-kast-cabinet-reshuffle-dec18",
-   "region": "South America",
-   "place": "Santiago, Chile",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Chile's Kast holds fourth cabinet reshuffle in nine months at La Moneda: Schalper to Labour, Rincon to Economy, Ramirez to Energy, reports say",
-    "ja": "チリのカスト大統領、9か月で4度目の内閣改造式典をラ・モネダで実施　労働相シャルペル氏、経済相リンコン氏と報道",
-    "es": "Kast encabeza en La Moneda su cuarto cambio de gabinete en nueve meses: Schalper a Trabajo, Rincon a Economia y Ramirez a Energia, segun reportes"
-   },
-   "sources": [
-    "Emol (Dec. 18)",
-    "Meganoticias (Dec. 18)",
-    "Radio Agricultura (Dec. 18)",
-    "El Libero (Dec. 18)"
    ]
   },
   {
@@ -7265,9 +7314,80 @@
    ]
   }
  ],
- "edition": "2026-12-18 20:11 JST",
+ "edition": "2026-12-18 20:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "germany-afd-bundesrat-review-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "German Bundesrat backs federal-state working group to examine legal measures against AfD, including possible ban; report by Nov. 1, 2027",
+    "ja": "ドイツ連邦参議院、AfDへの法的対応を検討する連邦・州作業部会の設置を可決　政党禁止の可能性も、2027年11月1日までに報告",
+    "de": "Bundesrat stimmt für Bund-Länder-Arbeitsgruppe zur Prüfung rechtlicher Maßnahmen gegen die AfD, Bericht bis 1. November 2027"
+   },
+   "summary": {
+    "en": "Germany's Bundesrat voted on Dec. 18 for a ten-state resolution calling on the federal government to set up a federal-state working group to examine, with an open outcome, legal measures against the AfD: a possible party-ban case against the whole party or state branches, exclusion from state party funding and tax benefits, and questions on public service, security clearances and firearms reliability. The ten sponsoring states hold 42 of the chamber's 69 votes; 35 were needed. The group, to include constitutional lawyers and domestic-intelligence representatives, must report by Nov. 1, 2027. No ban procedure has been initiated; only the Federal Constitutional Court can ban a party. The vote came at the first Bundesrat session attended by an AfD minister-president, Ulrich Siegmund of Saxony-Anhalt.",
+    "ja": "ドイツ連邦参議院は12月18日、AfDへの法的対応を結果を予断せず検討する連邦・州共同作業部会の設置を連邦政府に求める10州の決議を可決した。検討対象には党全体または州支部の政党禁止手続き、政党助成金と税制優遇からの排除、公務員・秘密保持資格・銃器所持の信頼性に関する問題が含まれる。提案10州は69票中42票を持ち、必要票は35票だった。憲法学者や国内情報機関の代表を含む作業部会は2027年11月1日までに報告する。禁止手続きはまだ始まっておらず、政党を禁止できるのは連邦憲法裁判所だけである。採決は、ザクセン＝アンハルト州のウルリヒ・ジークムント首相というAfD初の州首相が出席した初の連邦参議院会合で行われた。",
+    "de": "Der Bundesrat hat am 18. Dezember eine Entschließung von zehn Ländern angenommen, die die Bundesregierung auffordert, eine Bund-Länder-Arbeitsgruppe zur ergebnisoffenen Prüfung rechtlicher Maßnahmen gegen die AfD einzurichten: ein mögliches Verbotsverfahren gegen die Gesamtpartei oder Landesverbände, der Ausschluss von staatlicher Parteienfinanzierung und steuerlichen Vorteilen sowie Fragen zu öffentlichem Dienst, Sicherheitsüberprüfungen und Waffenrecht. Die zehn Antragsländer halten 42 der 69 Stimmen; 35 waren nötig. Die Gruppe mit Verfassungsrechtlern und Vertretern des Verfassungsschutzes soll bis zum 1. November 2027 berichten. Ein Verbotsverfahren ist damit nicht eingeleitet; über ein Verbot entscheidet allein das Bundesverfassungsgericht. Es war die erste Bundesratssitzung mit einem AfD-Ministerpräsidenten, Ulrich Siegmund aus Sachsen-Anhalt."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "dpa via NZZ (Dec. 18)",
+    "dts via regionalHeute (Dec. 18)"
+   ]
+  },
+  {
+   "id": "switzerland-vat-army-fund-dec18",
+   "region": "Europe",
+   "place": "Bern, Switzerland",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Swiss parliament rejects VAT rise to fund army 151-44 and 152-43, approves defence fund with borrowing cut to CHF 9 billion",
+    "ja": "スイス議会、軍財源の付加価値税引き上げを151対44・152対43で否決　防衛基金は借入上限90億フランに縮小して承認",
+    "de": "Schweizer Parlament lehnt Mehrwertsteuererhöhung für die Armee ab, genehmigt Rüstungsfonds mit 9 Milliarden Franken Kreditrahmen",
+    "fr": "Le Parlement suisse rejette la hausse de TVA pour l'armee et approuve le fonds de defense limite a 9 milliards de francs"
+   },
+   "summary": {
+    "en": "Switzerland's National Council in final votes on Dec. 18 rejected raising value-added tax by 0.2 points to finance the army, by 151-44 and 152-43, with only the Centre and Green Liberals in favour after the Social Democrats and Greens also dropped support. Parliament approved the security and defence fund itself 127-59 with 9 abstentions (Council of States 38-4), but cut its borrowing capacity from CHF 24 billion planned to CHF 9 billion, to be repaid at CHF 800 million a year. The VAT rise would have yielded about CHF 800 million a year; the Federal Council now has one year to propose new financing.",
+    "ja": "スイス国民議会は12月18日の最終投票で、軍の財源として付加価値税を0.2ポイント引き上げる案を151対44と152対43で否決した。社会民主党と緑の党も支持を取り下げ、賛成は中央党と緑のリベラル党だけだった。安全保障・防衛基金自体は賛成127、反対59、棄権9（全州議会は38対4）で承認されたが、借入上限は計画の240億フランから90億フランに縮小され、年8億フランずつ返済する。付加価値税引き上げは年約8億フランの税収が見込まれていた。連邦参事会は1年以内に新たな財源案を示す必要がある。",
+    "de": "Der Nationalrat hat am 18. Dezember in den Schlussabstimmungen eine Erhöhung der Mehrwertsteuer um 0,2 Punkte zur Finanzierung der Armee mit 151 zu 44 und 152 zu 43 Stimmen abgelehnt; dafür waren nur die Mitte und die Grünliberalen, nachdem auch SP und Grüne ihre Unterstützung zurückgezogen hatten. Den Sicherheits- und Rüstungsfonds selbst genehmigte das Parlament mit 127 zu 59 Stimmen bei 9 Enthaltungen (Ständerat 38 zu 4), senkte den Kreditrahmen aber von geplanten 24 auf 9 Milliarden Franken, zurückzuzahlen mit 800 Millionen Franken pro Jahr. Die Mehrwertsteuererhöhung hätte rund 800 Millionen Franken jährlich gebracht; der Bundesrat hat nun ein Jahr Zeit für einen neuen Finanzierungsvorschlag."
+   },
+   "sources": [
+    "Keystone-SDA via cash.ch (Dec. 18)",
+    "RTS (Dec. 18)",
+    "laRegione (Dec. 18)"
+   ]
+  },
+  {
+   "id": "chile-kast-cabinet-reshuffle-dec18",
+   "region": "South America",
+   "place": "Santiago, Chile",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Chile's Kast completes fourth cabinet reshuffle in nine months: Schalper to Labour, Rincon to Economy, Ramirez to Energy",
+    "ja": "チリのカスト大統領、9か月で4度目の内閣改造を公式化　労働相シャルペル氏、経済相リンコン氏、エネルギー相ラミレス氏",
+    "es": "Kast concreta su cuarto cambio de gabinete en nueve meses: Schalper a Trabajo, Rincon a Economia y Ramirez a Energia"
+   },
+   "summary": {
+    "en": "President Jose Antonio Kast carried out his fourth cabinet reshuffle in nine months at La Moneda on the morning of Dec. 18, nine days after the previous one, amid 10% unemployment and a projected 2026 GDP contraction. Diego Schalper of Renovacion Nacional became labour minister, replacing Tomas Rau, who resigned citing differences over economic and budget priorities. Ximena Rincon moved from Energy to Economy, ending Daniel Mas's dual role so he keeps only Mining, and UDI president Guillermo Ramirez took over Energy. The appointments give the two Chile Vamos parties a larger presence in the economic team.",
+    "ja": "ホセ・アントニオ・カスト大統領は12月18日朝、ラ・モネダ宮殿で就任9か月で4度目、前回からわずか9日後の内閣改造を実施した。失業率は10%に達し、2026年のGDPはマイナス成長が見込まれている。国民革新党のディエゴ・シャルペル氏が、経済・予算の優先順位をめぐる相違を理由に辞任したトマス・ラウ氏の後任として労働相に就いた。シメナ・リンコン氏はエネルギー相から経済相へ移り、ダニエル・マス氏は兼任を解かれて鉱業相専任となった。UDI党首のギジェルモ・ラミレス氏がエネルギー相を引き継いだ。チリ・バモスの2党が経済チームでの存在感を増した。",
+    "es": "El presidente Jose Antonio Kast concreto la manana del 18 de diciembre en La Moneda su cuarto cambio de gabinete en nueve meses, nueve dias despues del anterior, en medio de un desempleo del 10% y una proyeccion de caida del PIB en 2026. Diego Schalper (RN) asumio como ministro del Trabajo en reemplazo de Tomas Rau, que renuncio por diferencias sobre prioridades economicas y presupuestarias. Ximena Rincon paso de Energia a Economia, terminando con el biministerio de Daniel Mas, que queda solo en Mineria, y el presidente de la UDI, Guillermo Ramirez, asumio en Energia."
+   },
+   "sources": [
+    "Emol (Dec. 18)",
+    "24horas (Dec. 18)",
+    "Cooperativa (Dec. 18)",
+    "Chilevision (Dec. 18)"
+   ]
+  },
   {
    "id": "ukraine-crimean-bridge-strikes-claim-dec18",
    "region": "Europe",
@@ -8344,28 +8464,6 @@
    "sources": [
     "Al Jazeera",
     "Times of Israel"
-   ]
-  },
-  {
-   "id": "germany-afd-bundesrat-review-dec18",
-   "region": "Europe",
-   "place": "Berlin, Germany",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Ten German states seek joint legal review of AfD as party takes first Bundesrat seats",
-    "ja": "ドイツ10州がAfDへの法的対応の共同検討を提案、AfDは初めて連邦参議院に参加",
-    "de": "Zehn Länder fordern gemeinsame rechtliche Prüfung der AfD; Partei erstmals im Bundesrat"
-   },
-   "summary": {
-    "en": "Germany's Bundesrat debates on Dec. 18 a ten-state proposal for a federal-state working group to examine measures against the AfD, including a possible party-ban case, reporting by Nov. 1, 2027. Interior Minister Alexander Dobrindt instead proposes a six-judge expert panel. Saxony-Anhalt gives the AfD four of the chamber's 69 votes, its first seats in the body; no decision had been reported at the time of writing.",
-    "ja": "ドイツ連邦参議院は12月18日、政党禁止手続きの可能性を含めAfDへの対応を検討する連邦・州共同作業部会の設置を求める10州の提案を審議する。報告期限は2027年11月1日で、ドブリント内相は代わりに判事6人の専門家委員会を提案している。ザクセン＝アンハルト州によりAfDは69票中4票を持ち、初めて同院に参加した。執筆時点で決定は報じられていない。",
-    "de": "Der Bundesrat berät am 18. Dezember über einen Vorschlag von zehn Ländern für eine Bund-Länder-Arbeitsgruppe, die Maßnahmen gegen die AfD einschließlich eines möglichen Verbotsverfahrens prüfen und bis zum 1. November 2027 berichten soll. Innenminister Alexander Dobrindt schlägt stattdessen ein Expertengremium aus sechs Richtern vor. Sachsen-Anhalt gibt der AfD vier der 69 Stimmen."
-   },
-   "sources": [
-    "Bundesrat via PopPress",
-    "Baden24"
    ]
   },
   {
