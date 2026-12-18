@@ -1,6 +1,75 @@
 {
  "briefs": [
   {
+   "id": "spain-oscar-freire-prison-dec18",
+   "region": "Europe",
+   "place": "Torrelavega, Spain",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ex-cyclist Oscar Freire sent to provisional prison without bail over alleged assault on ex-wife and another man",
+    "ja": "元自転車選手オスカル・フレイレ氏、元妻らへの暴行容疑で保釈なし未決勾留へ",
+    "es": "Oscar Freire, a prision provisional sin fianza por la presunta agresion a su exmujer y a otro hombre"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 18)",
+    "Cadena SER (Dec. 18)",
+    "AS (Dec. 18)"
+   ]
+  },
+  {
+   "id": "spain-mortgages-october-minus196-dec18",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Spain home mortgages fall 19.6% in October to 41,626, biggest drop since May 2024, INE says",
+    "ja": "スペインの住宅ローン件数、10月に19.6%減の4万1626件　2024年5月以来の大幅減（INE）",
+    "es": "Las hipotecas sobre viviendas se hunden un 19,6% en octubre, hasta 41.626, segun el INE"
+   },
+   "sources": [
+    "INE via MadridPress (Dec. 18)",
+    "EFE (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-fachin-deltan-tse-dec18",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "STF president Fachin urges electoral court to quickly conclude Deltan Dallagnol diploma case, asks justices to stop solo rulings",
+    "ja": "ブラジル最高裁ファシン長官、デルタン・ダラニョル氏の当選認定審理の早期終結を選挙裁判所に要請　単独決定の自制も求める",
+    "pt": "Fachin pede rapidez no caso Deltan e fim da guerra de liminares no STF"
+   },
+   "sources": [
+    "ConJur (Dec. 18)",
+    "CNN Brasil (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ecb-kocher-2027-hike-signal-dec18",
+   "region": "Europe",
+   "place": "Vienna, Austria / Frankfurt, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "ECB council member Kocher says model signals another rate hike in 2027 after Dec. 17 rise to 2.75%",
+    "ja": "ECB理事会メンバー・コッハー氏、12月17日の2.75%への利上げ後もモデルは2027年の追加利上げを示唆と発言",
+    "de": "EZB-Rat Kocher: Modell signalisiert weitere Zinserhoehung im kommenden Jahr"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "NHK WORLD-JAPAN (Dec. 18)"
+   ]
+  },
+  {
    "id": "philippines-duterte-judgment-served-dec18",
    "region": "Asia",
    "place": "Manila, Philippines",
@@ -154,14 +223,16 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Bolivia to promulgate investment law with 30-year legal-stability contracts and tax credits",
-    "ja": "ボリビア、30年の法的安定契約と税額控除を含む投資法を公布へ",
+    "en": "Bolivia Senate sanctions 33-article investment law with 30-year legal-stability contracts; promulgation pending",
+    "ja": "ボリビア上院、30年の法的安定契約を含む全33条の投資法を可決　大統領公布待ち",
     "es": "Bolivia promulgara ley de inversiones con contratos de estabilidad juridica de 30 anos y creditos fiscales"
    },
    "sources": [
     "El Deber (Dec. 18)",
     "La Razon (Dec. 18)",
-    "EJU (Dec. 18)"
+    "EJU (Dec. 18)",
+    "Infobae (Dec. 18)",
+    "La Palabra del Beni (Dec. 18)"
    ]
   },
   {
@@ -7845,9 +7916,95 @@
    ]
   }
  ],
- "edition": "2026-12-18 22:41 JST",
+ "edition": "2026-12-18 23:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "us-newsom-commute-166-death-sentences-dec18",
+   "region": "North America",
+   "place": "Sacramento, United States",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Newsom to commute 166 California death sentences in January; 382 more await court, justices split 3-2",
+    "ja": "ニューサム知事、1月にカリフォルニアの死刑166件を減刑へ　残り382件は判事3対2で司法判断待ち",
+    "es": "Newsom conmutara 166 penas de muerte en California en enero; otras 382 esperan al tribunal, dividido 3-2"
+   },
+   "summary": {
+    "en": "California Governor Gavin Newsom will commute 166 death sentences to life in prison without parole at the beginning of January, before leaving office, his office said in a court briefing filed Dec. 17 and reported Dec. 18. The 166 are single-felony cases that do not need state Supreme Court approval; the other 382 of the 548 people on death row do, and Chief Justice Patricia Guerrero told Newsom on Dec. 14 that three justices support universal commutation and two oppose it, one short of the four required. One seat is vacant, with a confirmation hearing for nominee Darrell Steinberg set for Dec. 28.",
+    "ja": "カリフォルニア州のニューサム知事は、退任前の1月初めに死刑166件を仮釈放なし終身刑に減刑する。知事室が12月17日に提出し18日に報じられた裁判書面で明らかにした。166件は州最高裁の承認が不要な単一重罪の事案で、死刑囚548人のうち残り382件は承認が必要だが、ゲレロ最高裁長官は14日に判事3人が全面減刑を支持し2人が反対、必要な4人に1人足りないと伝えた。判事1席は空席で、候補スタインバーグ氏の承認公聴会は28日予定。"
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "Anadolu Agency (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-ford-mustang-recall-343122-dec18",
+   "region": "North America",
+   "place": "United States",
+   "field": "Consumer safety",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ford recalls 343,122 Mustangs in US over passenger airbag door defect; one injury reported, no fix yet",
+    "ja": "フォード、助手席エアバッグ扉の欠陥でマスタング34万3122台を米でリコール　負傷1件、修理法は未定",
+    "es": "Ford retira 343.122 Mustang en EE. UU. por defecto en la puerta del airbag del pasajero; un herido y sin arreglo aun"
+   },
+   "summary": {
+    "en": "Ford is recalling 343,122 Mustang vehicles from model years 2018-2023 in the United States because the instrument-panel door covering the front passenger airbag may not tear open along its seam in a crash, so the airbag may inflate incorrectly and fracture the panel, the National Highway Traffic Safety Administration said Dec. 18. Ford is aware of one injury report linked to the defect. A remedy is still under development; interim owner letters are expected from Jan. 4, 2027 and a final repair around May 2027. A separate recall covers 1,262 Mustangs from 2018 over a missing audible warning when not in park.",
+    "ja": "フォードは、衝突時に助手席エアバッグを覆う計器盤の扉が継ぎ目どおりに開かず、エアバッグが正しく膨らまなかったり計器盤が割れたりする恐れがあるとして、2018〜2023年式マスタング34万3122台を米国でリコールする。米道路交通安全局（NHTSA）が12月18日に発表した。この欠陥に関連する負傷報告が1件ある。修理法は開発中で、所有者への暫定通知は2027年1月4日から、最終修理は同年5月ごろの見通し。別に2018年式1262台も、パーキング未投入時の警告音欠如でリコールされる。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "NHTSA recall report (filed Dec. 14)",
+    "Autoblog (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-amazon-microsoft-ai-accord-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Technology",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Amazon and Microsoft join voluntary White House AI safety accord, bringing signatories to eight",
+    "ja": "アマゾンとマイクロソフト、ホワイトハウスの任意AI安全協定に参加　署名は8社に",
+    "zh": "亞馬遜與微軟加入白宮自願性AI安全協定，簽署方增至八家"
+   },
+   "summary": {
+    "en": "Amazon and Microsoft have joined the voluntary White House Accord on Super Intelligence after President Donald Trump said on Dec. 16 he had cleared both to sign, CNBC, the BBC and Reuters reported Dec. 17-18. They join six September signatories: Google, Anthropic, Meta, OpenAI, Nvidia and SpaceX. The non-binding accord asks frontier AI developers to monitor systems in training and deployment, keep internal safety teams, work with independent auditors and give board committees oversight; the original six pledged implementation plans by Dec. 31, 2026 and minimum internal-control standards by Jan. 31, 2027, with no penalties for breaches.",
+    "ja": "アマゾンとマイクロソフトが、法的拘束力のないホワイトハウスのAI安全協定「超知能に関する協定」に参加した。トランプ大統領が12月16日に両社の署名を認めたと述べ、CNBC、BBC、ロイターが17〜18日に報じた。9月の署名6社（グーグル、アンソロピック、メタ、オープンAI、エヌビディア、スペースX）に加わり計8社となった。協定は先端AI開発者に、訓練・展開時の監視、社内安全チーム、独立監査人との連携、取締役会委員会の監督を求める。当初の6社は2026年12月31日までの実施計画公表と2027年1月31日までの最低限の内部統制基準を約束したが、違反への罰則はない。"
+   },
+   "sources": [
+    "CNBC (Dec. 17)",
+    "Reuters (Dec. 17)",
+    "BBC News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "somalia-kenya-alshabaab-accusation-dec18",
+   "region": "Africa",
+   "place": "Mogadishu, Somalia / Nairobi, Kenya",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Somalia parliament speaker accuses Kenya intelligence of harbouring al-Shabaab; no Kenyan comment, claim unverified",
+    "ja": "ソマリア議会議長、ケニア情報機関がアルシャバーブを匿っていると非難　ケニア側は無回答、真偽未確認",
+    "ar": "رئيس البرلمان الصومالي يتهم استخبارات كينيا بإيواء الشباب؛ لا تعليق كينيا والادعاء غير مؤكد"
+   },
+   "summary": {
+    "en": "Somalia parliament speaker Abdulkadir Mohamed Nur accused Kenya intelligence agency of harbouring al-Shabaab militants in Nairobi and its chief Noordin Mohamed Haji of drone and helicopter operations via the Mandera-Doolow border area, Anadolu reported Dec. 18. Kenyan authorities had not publicly commented and independent verification was absent; former Somali intelligence chief Fahad Yasin denied the claims. Nur also raised considering a ban on miraa (khat) imports from Kenya. The accusation follows reported fighting in Baidoa on Dec. 6 in which nearly 80 soldiers were reported killed.",
+    "ja": "ソマリア議会のヌル議長は、ケニア情報機関がナイロビでアルシャバーブ戦闘員を匿い、ハジ長官がマンデラ―ドーロウ国境地帯でドローンやヘリコプター作戦を行っていると非難した。アナドル通信が12月18日に報じた。ケニア当局は公に回答しておらず、独立した裏付けはない。ソマリアのヤシン元情報長官は主張を否定した。ヌル氏はケニア産ミラー（カート）輸入禁止の検討にも言及した。背景には、兵士約80人が死亡したと報じられた12月6日のバイドアでの戦闘がある。"
+   },
+   "sources": [
+    "Anadolu Agency (Dec. 18)",
+    "Kenyans.co.ke (Dec. 18)"
+   ]
+  },
   {
    "id": "japan-hokkaido-quake-m72-dec18",
    "region": "Asia",
@@ -7861,13 +8018,15 @@
     "ko": "홋카이도 동쪽 해역에서 규모 7.2 지진, 쓰나미 경보 없음"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
     "The Straits Times (Dec. 18)",
-    "Lianhe Zaobao (Dec. 18)"
+    "Lianhe Zaobao (Dec. 18)",
+    "Asahi Shimbun (Dec. 18)",
+    "Nikkei (Dec. 18)"
    ]
   },
   {
@@ -8528,14 +8687,15 @@
     "es": "Puigdemont vuelve al Parlament tras nueve años y anuncia que deja su escaño"
    },
    "summary": {
-    "en": "Former Catalan president and Junts leader Carles Puigdemont took his seat in the Parlament on Dec. 18 for the first time since 2017, six days after returning from Belgium under the amnesty, and announced in a roughly ten-minute speech that it was his last day as a deputy of this legislature. He said he needs more contact with citizens than a parliamentary seat allows and will tour Catalan districts before deciding on the spring 2028 election; Vox deputies walked out during the speech. His 14:00 CET meeting with President Salvador Illa had not yet taken place.",
-    "ja": "カタルーニャ自治州のプッチデモン前首相（Junts党首）は12月18日、恩赦適用を受けてベルギーから帰国した6日後、2017年以来初めて州議会の議席に就き、約10分の演説で今期の議員としては最後の日になると表明した。議席より市民との対話が必要だと述べ、2028年春の州議会選への対応を決める前に各地を回る意向を示した。演説中、Voxの議員は退席した。イリャ州首相との14時（CET）の会談は未実施だった。",
+    "en": "Former Catalan president and Junts leader Carles Puigdemont took his seat in the Parlament on Dec. 18 for the first time since 2017, six days after returning from Belgium under the amnesty, and announced in a roughly ten-minute speech that it was his last day as a deputy of this legislature. He said he needs more contact with citizens than a parliamentary seat allows and will tour Catalan districts before deciding on the spring 2028 election; Vox deputies walked out during the speech. All 135 elected deputies were present. His first institutional meeting in Catalonia with President Salvador Illa began at the Palau de la Generalitat at 14:11 CET; no post-meeting outcome had been reported by late afternoon.",
+    "ja": "カタルーニャ自治州のプッチデモン前首相（Junts党首）は12月18日、恩赦適用を受けてベルギーから帰国した6日後、2017年以来初めて州議会の議席に就き、約10分の演説で今期の議員としては最後の日になると表明した。議席より市民との対話が必要だと述べ、2028年春の州議会選への対応を決める前に各地を回る意向を示した。演説中、Voxの議員は退席した。選出議員135人全員が出席した。イリャ州首相とのカタルーニャでの初の公式会談は14時11分（CET）に州政府宮殿で始まったが、夕方時点で会談後の成果は報じられていない。",
     "es": "El expresidente de la Generalitat y líder de Junts, Carles Puigdemont, ocupó su escaño en el Parlament el 18 de diciembre por primera vez desde 2017, seis días después de regresar de Bélgica amparado por la amnistía, y anunció en un discurso de unos diez minutos que era su último día como diputado de esta legislatura. Dijo que necesita más contacto con la ciudadanía del que permite un escaño y que recorrerá las comarcas catalanas antes de decidir sobre las elecciones de primavera de 2028; los diputados de Vox abandonaron el hemiciclo durante el discurso. Su reunión de las 14:00 con el presidente Salvador Illa aún no se había celebrado."
    },
    "sources": [
     "El País",
     "Cadena SER",
-    "EFE via Infobae"
+    "EFE via Infobae",
+    "EFE via Infobae (Dec. 18)"
    ]
   },
   {
