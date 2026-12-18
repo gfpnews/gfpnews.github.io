@@ -1,6 +1,79 @@
 {
  "briefs": [
   {
+   "id": "japan-takaichi-energy-support-march-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Takaichi: electricity and gas support also in March, gasoline subsidy base held at 175 yen into spring",
+    "ja": "高市首相、電気・ガス料金支援「来年3月も実施」　ガソリン補助基準は春先まで175円に据え置き",
+    "ko": "다카이치 총리, 전기·가스 요금 지원 내년 3월에도 실시…휘발유 보조 기준 봄까지 175엔 유지"
+   },
+   "sources": [
+    "FNN Prime Online (Dec. 18)",
+    "Jiji Press (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-winter-session-six-bills-dec21",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India winter session Dec. 21-30: government lists 6 bills including 3 GST amendments; Congress strategy panel meets Dec. 18",
+    "ja": "インド冬季国会は21〜30日　GST改正3本含む6法案を政府が提示、国民会議派は18日に戦略会議",
+    "hi": "संसद का शीतकालीन सत्र 21 से 30 दिसंबर: सरकार के 6 विधेयक, 3 GST संशोधन शामिल; कांग्रेस रणनीति समिति की बैठक 18 दिसंबर को"
+   },
+   "sources": [
+    "ABP Live (Dec. 18)",
+    "Zee News Hindi (Dec. 18)",
+    "Navbharat Times live (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-thaksin-amnesty-committee-dec18",
+   "region": "Asia-Pacific",
+   "place": "Bangkok, Thailand",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Thai committee defers Thaksin amnesty decision Dec. 18 after lawyer asks to submit more facts; 3 other amnesties approved",
+    "ja": "タイ委員会、タクシン氏恩赦4件の判断を延期　弁護側が追加説明を申請、他の恩赦3件は承認",
+    "th": "คณะกรรมการเลื่อนพิจารณาคำร้องอภัยโทษทักษิณ 4 คดี หลังทนายขอชี้แจงเพิ่มเติม อนุมัติอภัยโทษ 3 คดีอื่น"
+   },
+   "sources": [
+    "Thai PBS (Dec. 18)",
+    "Thai Post (Dec. 18)",
+    "Nation TV",
+    "InfoQuest"
+   ]
+  },
+  {
+   "id": "cuba-havana-embassy-demonstration-alert-dec18",
+   "region": "North America",
+   "place": "Havana, Cuba",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Government-organised demonstration held outside US Embassy in Havana Dec. 18 morning, exile media report; embassy had postponed services to 11:00",
+    "ja": "ハバナの米大使館前で18日朝に政府主催の集会と亡命系メディア報道　大使館は業務を11時まで延期",
+    "es": "Manifestacion organizada por el Gobierno frente a la Embajada de EE. UU. en La Habana la manana del 18, segun medios del exilio"
+   },
+   "sources": [
+    "Periodico de Cuba citing CubitaNOW (Dec. 18)",
+    "Dominio Cubano (Dec. 18)",
+    "US Embassy Havana alert (Dec. 17)",
+    "Infobae"
+   ]
+  },
+  {
    "id": "algeria-tebboune-afcon-fuel-dec17",
    "region": "Africa",
    "place": "Algiers, Algeria",
@@ -721,23 +794,6 @@
    ]
   },
   {
-   "id": "cuba-havana-embassy-demonstration-alert-dec18",
-   "region": "North America",
-   "place": "Havana, Cuba",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "US Embassy Havana warns of Dec. 18 morning demonstration outside embassy, postpones citizen services to 11:00",
-    "ja": "在ハバナ米大使館、18日朝の大使館前デモを警告　市民向け業務を11時まで延期",
-    "es": "La Embajada de EE.UU. en La Habana advierte de una manifestacion el 18 de diciembre frente a la sede y pospone servicios hasta las 11:00"
-   },
-   "sources": [
-    "US Embassy Havana",
-    "Infobae"
-   ]
-  },
-  {
    "id": "taiwan-pla-3-aircraft-6-vessels-dec18",
    "region": "Asia-Pacific",
    "place": "Taiwan Strait",
@@ -1077,26 +1133,6 @@
     "South China Morning Post",
     "Lao News Agency",
     "The Nation"
-   ]
-  },
-  {
-   "id": "thailand-thaksin-amnesty-committee-dec18",
-   "region": "Asia-Pacific",
-   "place": "Bangkok, Thailand",
-   "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Thai committee meets Dec. 18 on Thaksin amnesty in 4 cases; official denies screening panel rejected all",
-    "ja": "タイ委員会、タクシン氏恩赦4件を18日に協議　審査小委の全件却下報道を当局が否定",
-    "th": "คณะกรรมการพิจารณาคำร้องอภัยโทษทักษิณ 4 คดี วันที่ 18 ธ.ค."
-   },
-   "sources": [
-    "Thai Enquirer",
-    "AEC10News",
-    "Thai Post",
-    "Nation TV",
-    "Thai PBS"
    ]
   },
   {
@@ -7194,9 +7230,76 @@
    ]
   }
  ],
- "edition": "2026-12-18 19:11 JST",
+ "edition": "2026-12-18 19:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "cote-divoire-thiam-pdci-annulled-dec17",
+   "region": "Africa",
+   "place": "Abidjan, Cote dIvoire",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Abidjan court annuls Tidjane Thiam's election as PDCI president; lawyers dispute whether he must step down now",
+    "ja": "アビジャン地裁、ティジャン・ティアム氏のPDCI党首選出を無効に　即時退任かで弁護側の見解割れる",
+    "fr": "Un tribunal d'Abidjan annule l'election de Tidjane Thiam a la tete du PDCI; les avocats divergent sur son depart immediat"
+   },
+   "summary": {
+    "en": "An Abidjan first-instance court on Dec. 17 annulled the May 14, 2025 extraordinary congress that re-elected Tidjane Thiam, 64, former Credit Suisse chief executive, as president of the opposition PDCI, and ordered an interim president. The court cited his 2024 Ivorian nationality certificate obtained while he was still French and less than 10 years on the party political bureau. Thiam's lawyer said the ruling has no provisional execution, so he remains in post pending appeal, while the plaintiffs' lawyer said he has already lost the post; an appeal has been announced.",
+    "ja": "アビジャンの第一審裁判所は12月17日、クレディ・スイス元CEOのティジャン・ティアム氏（64）を野党PDCI党首に再選した2025年5月14日の臨時党大会を無効とし、暫定党首の選出を命じた。理由は、フランス国籍を保持したまま2024年にコートジボワールの国籍証明を取得したことと、党政治局在籍が10年未満であること。ティアム氏の弁護士は判決に仮執行がなく控訴中も在職すると主張し、原告側弁護士はすでに失職したと主張している。控訴が表明された。",
+    "fr": "Un tribunal de premiere instance d'Abidjan a annule le 17 decembre le congres extraordinaire du 14 mai 2025 qui avait reelu Tidjane Thiam, 64 ans, ancien patron de Credit Suisse, a la tete du PDCI d'opposition, et ordonne un president par interim. Le tribunal a cite son certificat de nationalite ivoirienne de 2024 obtenu alors qu'il etait encore francais et moins de 10 ans au bureau politique. L'avocat de Thiam dit que le jugement n'a pas d'execution provisoire et qu'il reste en poste en appel, tandis que l'avocat des plaignants dit qu'il a deja perdu son poste; un appel a ete annonce."
+   },
+   "sources": [
+    "Le Monde (Dec. 17)",
+    "RTS/AFP (Dec. 17)",
+    "AIP state agency"
+   ]
+  },
+  {
+   "id": "germany-bundesrat-fuel-price-cap-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "German Bundesrat approves fuel price cap law: government may set maximum pump prices, fines up to 100,000 euros",
+    "ja": "ドイツ連邦参議院、燃料価格上限法を承認　政府が給油価格の上限設定可能、罰金最大10万ユーロ",
+    "de": "Bundesrat stimmt Spritpreisbremse zu: Regierung darf Hoechstpreise setzen, Bussgelder bis 100.000 Euro"
+   },
+   "summary": {
+    "en": "Germany's Bundesrat on Dec. 18 approved the fuel price cap (\"Spritpreisbremse\"), rejecting calls for a mediation committee, dts reported at 10:35 CET. The federal government may set maximum pump prices by ordinance, with fines up to 100,000 euros; ordinances run initially four months and can be extended by three months at a time, with the scheme lasting until end-2027. The one-price-rise-per-day rule in force since April 1, 2026 is abolished, and the paper-receipt duty ends in 2028. An accompanying Bundesrat resolution criticised an opt-out clause for the states.",
+    "ja": "ドイツ連邦参議院は12月18日、燃料価格上限（「シュプリットプライスブレムゼ」）を承認し、両院協議会の招集要求を退けたとdtsが10時35分（中央ヨーロッパ時間）に報じた。連邦政府は政令で給油価格の上限を設定でき、罰金は最大10万ユーロ。政令は当初4か月で3か月ずつ延長でき、制度は2027年末まで続く。2026年4月1日からの一日一回値上げルールは廃止され、紙レシート義務は2028年に終わる。連邦参議院は付随決議で州の離脱条項を批判した。",
+    "de": "Der Bundesrat hat am 18. Dezember die Spritpreisbremse gebilligt und Antraege auf Anrufung des Vermittlungsausschusses abgelehnt, meldete dts um 10:35 Uhr. Die Bundesregierung darf per Verordnung Hoechstpreise an Tankstellen festsetzen, Bussgelder bis 100.000 Euro; Verordnungen laufen zunaechst vier Monate und koennen um je drei Monate verlaengert werden, die Regelung gilt bis Ende 2027. Die 12-Uhr-Regelung seit 1. April 2026 faellt, die Papierbonpflicht endet 2028."
+   },
+   "sources": [
+    "dts via business-panorama (Dec. 18)",
+    "DATEV citing Bundesrat"
+   ]
+  },
+  {
+   "id": "brazil-stf-tax-reform-6-0-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Supreme Court majority 6-0 keeps tax reform start on Jan. 1, 2027, rejecting business plea to delay CBS and IBS",
+    "ja": "ブラジル最高裁、6対0の多数で税制改革の2027年1月1日開始を維持　財界の延期要請を退ける",
+    "pt": "STF forma maioria de 6 a 0 para manter reforma tributaria em 1o de janeiro de 2027, rejeitando adiamento da CBS e do IBS"
+   },
+   "summary": {
+    "en": "Brazil's Supreme Court (STF) formed a 6-0 majority on Dec. 17 in a virtual plenary to uphold Justice Dias Toffoli's Dec. 16 injunction denying business confederations (CNA, CNC, CNT, CNS) a delay to the consumption tax reform, keeping the CBS and IBS start on Jan. 1, 2027. The virtual session was due to close at noon on Dec. 18, with four justices still to vote; the merits remain to be judged. The Senate set the 2027 CBS reference rate at 10.5%, below the TCU calculation of about 11.3%.",
+    "ja": "ブラジル最高裁（STF）は12月17日、バーチャル本会議で6対0の多数を形成し、消費税改革の延期を求めた財界団体（CNA、CNC、CNT、CNS）の要請を退けたディアス・トフォリ判事の16日の仮処分を支持して、CBSとIBSの2027年1月1日開始を維持した。バーチャル審議は18日正午に終了予定で、4判事が未投票。本案判断は残る。上院は2027年のCBS基準税率を10.5％とし、連邦会計検査院の約11.3％計算を下回った。",
+    "pt": "O STF formou maioria de 6 a 0 na quinta-feira (17), no plenario virtual, para referendar a decisao do ministro Dias Toffoli, de 16 de dezembro, que negou pedidos das confederacoes empresariais (CNA, CNC, CNT e CNS) para adiar a reforma tributaria do consumo, mantendo o inicio da CBS e do IBS em 1o de janeiro de 2027. A sessao virtual terminaria ao meio-dia de sexta (18), com quatro ministros ainda por votar; o merito ainda sera julgado. O Senado fixou a aliquota de referencia da CBS de 2027 em 10,5%, abaixo dos cerca de 11,3% calculados pelo TCU."
+   },
+   "sources": [
+    "ConJur (Dec. 17)",
+    "Fronteira Economica (Dec. 17-18)"
+   ]
+  },
   {
    "id": "japan-flat35-mortgage-relief-dec18",
    "region": "Asia",
@@ -7262,6 +7365,55 @@
    "sources": [
     "The National (Dec. 18)",
     "Al Jazeera live blog (Dec. 18)"
+   ]
+  },
+  {
+   "id": "cuba-pardon-709-dec15",
+   "region": "North America",
+   "place": "Cuba",
+   "field": "Politics",
+   "date": "2026-12-15",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Only 29 of 709 announced Christmas-pardon prisoners released in Cuba by Dec. 17, rights groups say",
+    "ja": "キューバのクリスマス恩赦709人、17日までに釈放は29人だけと人権団体",
+    "es": "Solo 29 de los 709 presos del indulto navideno han sido liberados en Cuba hasta el 17, segun ONG"
+   },
+   "summary": {
+    "en": "Havana said the 709 sentenced prisoners will be released before completing their terms, citing good conduct, time served and health, and that the decision was communicated to the Holy See amid contacts with Pope Leo XIV. Authorities gave no names, offences or release date and did not say whether prisoners of conscience are included; a Spain-based Cuban rights observatory reported first political-prisoner releases on Tuesday night, still largely unverified. Cuba says more than 11,000 prisoners have benefited from early-release processes since 2011. By Dec. 17, the Cuban Observatory for Human Rights and Justicia 11J had confirmed only 29 releases of the 709 announced on Dec. 15, while Prisoners Defenders counted 33 (4.65%); no official list of names had been published.",
+    "ja": "キューバ政府は刑期満了前の709人を恩赦すると発表し、教皇レオ14世との連絡の中でバチカン側へ伝えたと説明した。対象者の氏名・罪名・釈放日、良心の囚人が含まれるかは公表されていない。スペイン拠点の人権団体は15日夜に政治犯の初期釈放情報を受け取ったとしたが、大半は未確認。 12月17日までにキューバ人権監視団とJusticia 11Jが確認した釈放は、15日に発表された709人のうち29人だけだった。Prisoners Defendersの集計は33人（4.65％）で、公式の名簿は公表されていない。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Radio Habana (state media)",
+    "Milenio",
+    "Infobae",
+    "El Pais (Dec. 17)",
+    "Infobae/EFE (Dec. 17)",
+    "Justicia 11J"
+   ]
+  },
+  {
+   "id": "brazil-stf-dallagnol-diplomacao-fux-dino-dec16",
+   "region": "South America",
+   "place": "Brasilia-Curitiba, Brazil",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Fux restores Dallagnol's Senate certification Dec. 17 night after TSE justice suspends it; electoral court majority 4-0 against, ruling halted",
+    "ja": "フックス判事、ダラニョル氏の上院認定を17日夜に復活　選挙裁は4対0で資格否定多数も審理中断",
+    "pt": "Fux restabelece diplomacao de Dallagnol na noite de 17 apos suspensao por ministro do TSE; maioria de 4 a 0 contra, julgamento interrompido"
+   },
+   "summary": {
+    "en": "TRE-PR said Dec. 16 it had been notified of Justice Luiz Fux's order suspending Justice Flavio Dino's block and will certify senator-elect Deltan Dallagnol at 15:00 on Dec. 17 in Curitiba, on equal terms with other winners. Dallagnol won 2,904,594 votes, 25.14% in Parana, after TRE-PR authorised his candidacy 4-3, but the TSE has not finally ruled on eligibility and is not expected to take the case at its last 2026 session on Dec. 17. Justice Andre Mendonca requested more time, halting the Second Panel's review; if the TSE later cancels the registration, a new Senate election would be required. On Dec. 17 the TSE formed a 4-0 majority to reject Dallagnol's registration and annul his slate's votes, but Justice Andre Mendonca requested more time and halted the ruling; TRE-PR certified him that afternoon, TSE Justice Floriano de Azevedo Marques then suspended the certification, and STF Justice Luiz Fux restored it the same night, saying only a collegiate TSE decision can undo the diploma. He is due to take office in February 2027 if the certification stands.",
+    "ja": "パラナ州地域選挙裁判所は12月16日、ジーノ判事の停止命令をフックス判事が覆した決定の通知を受け、17日15時にクリチバでダラニョル上院議員当選者を他の当選者と同条件で認定すると発表した。同氏はパラナ州で290万4594票、25.14%を得て、州裁判所は4対3で立候補を認めたが、最高選挙裁判所の資格最終判断は未了で、17日の年内最終審議にも入らない見通し。メンドンサ判事が検討時間を求めて最高裁第2小法廷の審査は止まっており、後に登録が取り消されれば上院再選挙が必要になる。 12月17日、最高選挙裁判所はダラニョル氏の登録却下と票の無効化に4対0の多数を形成したが、メンドンサ判事が検討時間を求めて審理は中断した。州選挙裁判所は同日午後に認定し、最高選挙裁判所のフロリアーノ判事が認定を停止した後、最高裁のフックス判事が同日夜に認定を復活させ、認定を取り消せるのは選挙裁の合議決定だけだと述べた。認定が維持されれば2027年2月に就任する。"
+   },
+   "sources": [
+    "UOL",
+    "Agencia Brasil",
+    "ConJur (Dec. 17)",
+    "UOL (Dec. 17)"
    ]
   },
   {
@@ -11735,20 +11887,22 @@
    "place": "Gulf of Aden off Djibouti",
    "field": "Conflict",
    "date": "2026-12-17",
-   "tag": "CONFIRMED",
+   "tag": "ONGOING",
    "headline": {
-    "en": "19 rescued after tanker Lilac sinks off Djibouti; missing count disputed, 4 or 7",
-    "ja": "ジブチ沖でタンカー「ライラック」沈没、19人救助　行方不明は4人か7人か情報錯綜"
+    "en": "19 rescued after tanker Lilac struck off Djibouti; missing 4 or 7, and reports conflict on whether it sank",
+    "ja": "ジブチ沖でタンカー「ライラック」被弾、19人救助　行方不明4人か7人か、沈没かどうかも報道食い違い"
    },
    "summary": {
-    "en": "Nineteen people were rescued after the tanker MT Lilac sank off Djibouti near Bab el-Mandeb after being struck by an unknown projectile on Dec. 16, but reports conflict on how many remain missing. Djibouti said 19 of 26 aboard (23 sailors and 3 security personnel) were rescued with seven still sought, Reuters and AP reported; India's shipping minister and foreign ministry said on Dec. 17 that 23 were aboard, 19 rescued and 4 missing, including 2 of 12 Indian nationals, with a Djibouti Coast Guard search continuing. Flag and operator descriptions also conflict between reports and are not asserted here.",
-    "ja": "12月16日に未知の飛翔体を受けてバブ・エル・マンデブ海峡近くのジブチ沖で沈没したタンカー「ライラック」から19人が救助されたが、行方不明者数は情報が錯綜している。ジブチ側は乗船26人（船員23人・警備員3人）中19人を救助し7人を捜索中と述べたとロイターとAPが報じた一方、インドの海運相と外務省は17日、乗船23人・救助19人・行方不明4人（インド人12人中2人を含む）とし、ジブチ沿岸警備隊の捜索が続いていると述べた。船籍や運航者に関する説明も報道間で食い違うため、ここでは断定しない。"
+    "en": "Nineteen people were rescued after the tanker MT Lilac sank off Djibouti near Bab el-Mandeb after being struck by an unknown projectile on Dec. 16, but reports conflict on how many remain missing. Djibouti said 19 of 26 aboard (23 sailors and 3 security personnel) were rescued with seven still sought, Reuters and AP reported; India's shipping minister and foreign ministry said on Dec. 17 that 23 were aboard, 19 rescued and 4 missing, including 2 of 12 Indian nationals, with a Djibouti Coast Guard search continuing. Flag and operator descriptions also conflict between reports and are not asserted here. The Wall Street Journal reported Dec. 18 that UKMTO later corrected its account: the vessel was still afloat but on fire, contrary to Djibouti statements that it sank; no group had claimed responsibility.",
+    "ja": "12月16日に未知の飛翔体を受けてバブ・エル・マンデブ海峡近くのジブチ沖で沈没したタンカー「ライラック」から19人が救助されたが、行方不明者数は情報が錯綜している。ジブチ側は乗船26人（船員23人・警備員3人）中19人を救助し7人を捜索中と述べたとロイターとAPが報じた一方、インドの海運相と外務省は17日、乗船23人・救助19人・行方不明4人（インド人12人中2人を含む）とし、ジブチ沿岸警備隊の捜索が続いていると述べた。船籍や運航者に関する説明も報道間で食い違うため、ここでは断定しない。 ウォール・ストリート・ジャーナルは12月18日、英国海運貿易オペレーションズ（UKMTO）が後に説明を訂正し、船は沈没したとするジブチ側の発表と異なり、炎上しながら浮いていると報じた。犯行声明は出ていない。"
    },
    "sources": [
     "Reuters",
     "AP",
     "Deccan Herald",
-    "Telegraph India"
+    "Telegraph India",
+    "Wall Street Journal (Dec. 18)",
+    "UKMTO"
    ]
   },
   {
@@ -12457,26 +12611,6 @@
     "El Diario",
     "EFE via SWI swissinfo",
     "Foro Penal"
-   ]
-  },
-  {
-   "id": "brazil-stf-dallagnol-diplomacao-fux-dino-dec16",
-   "region": "South America",
-   "place": "Brasilia-Curitiba, Brazil",
-   "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Parana electoral court says it will certify Dallagnol on Dec. 17 after Fux order, as eligibility ruling slips toward 2027",
-    "ja": "パラナ州選挙裁判所、フックス判事命令を受け17日にダラニョル氏を認定へ　資格判断は2027年へずれ込み"
-   },
-   "summary": {
-    "en": "TRE-PR said Dec. 16 it had been notified of Justice Luiz Fux's order suspending Justice Flavio Dino's block and will certify senator-elect Deltan Dallagnol at 15:00 on Dec. 17 in Curitiba, on equal terms with other winners. Dallagnol won 2,904,594 votes, 25.14% in Parana, after TRE-PR authorised his candidacy 4-3, but the TSE has not finally ruled on eligibility and is not expected to take the case at its last 2026 session on Dec. 17. Justice Andre Mendonca requested more time, halting the Second Panel's review; if the TSE later cancels the registration, a new Senate election would be required.",
-    "ja": "パラナ州地域選挙裁判所は12月16日、ジーノ判事の停止命令をフックス判事が覆した決定の通知を受け、17日15時にクリチバでダラニョル上院議員当選者を他の当選者と同条件で認定すると発表した。同氏はパラナ州で290万4594票、25.14%を得て、州裁判所は4対3で立候補を認めたが、最高選挙裁判所の資格最終判断は未了で、17日の年内最終審議にも入らない見通し。メンドンサ判事が検討時間を求めて最高裁第2小法廷の審査は止まっており、後に登録が取り消されれば上院再選挙が必要になる。"
-   },
-   "sources": [
-    "UOL",
-    "Agencia Brasil"
    ]
   },
   {
@@ -17769,29 +17903,6 @@
    "sources": [
     "Alibaba via QbitAI",
     "Yangtzeer"
-   ]
-  },
-  {
-   "id": "cuba-pardon-709-dec15",
-   "region": "North America",
-   "place": "Cuba",
-   "field": "Politics",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "Cuba announces Christmas presidential pardon for 709 prisoners, third release process of 2026",
-    "ja": "キューバ、クリスマスに709人の大統領恩赦を発表　2026年3回目の釈放措置",
-    "es": "Cuba anuncia un indulto presidencial navideño para 709 presos, tercer proceso de liberación de 2026"
-   },
-   "summary": {
-    "en": "Havana said the 709 sentenced prisoners will be released before completing their terms, citing good conduct, time served and health, and that the decision was communicated to the Holy See amid contacts with Pope Leo XIV. Authorities gave no names, offences or release date and did not say whether prisoners of conscience are included; a Spain-based Cuban rights observatory reported first political-prisoner releases on Tuesday night, still largely unverified. Cuba says more than 11,000 prisoners have benefited from early-release processes since 2011.",
-    "ja": "キューバ政府は刑期満了前の709人を恩赦すると発表し、教皇レオ14世との連絡の中でバチカン側へ伝えたと説明した。対象者の氏名・罪名・釈放日、良心の囚人が含まれるかは公表されていない。スペイン拠点の人権団体は15日夜に政治犯の初期釈放情報を受け取ったとしたが、大半は未確認。"
-   },
-   "sources": [
-    "EFE via Swissinfo",
-    "Radio Habana (state media)",
-    "Milenio",
-    "Infobae"
    ]
   },
   {
