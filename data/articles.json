@@ -1,6 +1,41 @@
 {
  "briefs": [
   {
+   "id": "china-env-minister-absence-yokohama-dec18",
+   "region": "Asia",
+   "place": "Yokohama, Japan",
+   "field": "Diplomacy / Environment",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China to send no minister to Dec. 19-20 Japan-China-Korea environment meeting in Yokohama, first since 2014",
+    "ja": "中国閣僚、日中韓環境相会合を欠席へ　横浜で19〜20日、2014年以来",
+    "zh": "中国部长将缺席横滨中日韩环境部长会议，为2014年以来首次"
+   },
+   "sources": [
+    "Kyodo",
+    "Yamagata Shimbun"
+   ]
+  },
+  {
+   "id": "mekong-rail-bridge-2030-dec17",
+   "region": "Asia-Pacific",
+   "place": "Vientiane, Laos",
+   "field": "Infrastructure",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China, Laos and Thailand agree Mekong rail bridge by 2030 in Dec. 11 deal, completing Kunming-Singapore link",
+    "ja": "中老泰、メコン川鉄道橋を2030年完成で合意（12月11日）　昆明〜シンガポール線の要衝",
+    "th": "จีน ลาว ไทย ตกลงสร้างสะพานรถไฟข้ามแม่น้ำโขงภายในปี 2030"
+   },
+   "sources": [
+    "South China Morning Post",
+    "Lao News Agency",
+    "The Nation"
+   ]
+  },
+  {
    "id": "thailand-thaksin-amnesty-committee-dec18",
    "region": "Asia-Pacific",
    "place": "Bangkok, Thailand",
@@ -6110,9 +6145,159 @@
    ]
   }
  ],
- "edition": "2026-12-18 10:41 JST",
+ "edition": "2026-12-18 11:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "brazil-loa-2027-approved-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy / Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Congress approves 2027 budget with record R$68.7bn in lawmaker amendments",
+    "ja": "ブラジル議会、2027年本予算を可決　議員修正枠は過去最大687億レアル",
+    "pt": "Congresso aprova Orcamento de 2027 com recorde de R$ 68,7 bilhoes em emendas"
+   },
+   "summary": {
+    "en": "Brazil's Congress approved the 2027 annual budget (LOA) in a joint session on the night of Dec. 17, with total spending of R$7.5 trillion and a record R$68.7 billion in parliamentary amendments, up from R$61 billion for 2026. The minimum wage is set at R$1,743 and Bolsa Familia funding at about R$172-173 billion (figures differ slightly by source), with a projected primary surplus of about R$43-44 billion. The text goes to President Lula for sanction, to take effect Jan. 1.",
+    "ja": "ブラジル議会は12月17日夜の合同会議で2027年本予算（LOA）を可決した。歳出総額は7兆5千億レアル、議員修正枠は2026年の610億レアルから増えて過去最大の687億レアル。最低賃金は1,743レアル、ボルサ・ファミリアは約1,720億〜1,733億レアル（出典により若干異なる）、基礎的黒字見通しは約430億〜440億レアル。法案はルラ大統領の裁可に回り、1月1日施行予定。"
+   },
+   "sources": [
+    "UOL Economia",
+    "Agencia Senado",
+    "Agencia Camara"
+   ]
+  },
+  {
+   "id": "us-wall-street-ai-surge-dec17",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Economy / Markets",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nasdaq jumps 4.14% as Nvidia surges 11.8% in AI-led Wall Street rally",
+    "ja": "米ナスダック4.14%急伸、エヌビディア11.8%高　AI主導の株高",
+    "es": "El Nasdaq salta 4,14% con Nvidia subiendo 11,8% en un repunte liderado por la IA"
+   },
+   "summary": {
+    "en": "US stocks rallied sharply on Dec. 17 as technology shares extended gains for a second session: the Nasdaq Composite rose 971.68 points, or 4.14%, to 24,420.18, the S&P 500 gained 3.19% to 7,196.60 and the Dow added 1,057.37 points, or 2.21%, to 48,973.79. Nvidia surged 11.75% to $137.77, its biggest daily gain since Nov. 23, and the Philadelphia semiconductor index jumped 8.7%, up 15.2% over two sessions, its biggest two-day gain since November 2002, Reuters reported. Analysts said Nvidia's rise was not driven by Commerce Secretary Howard Lutnick's Senate testimony on chip export controls the same day.",
+    "ja": "12月17日の米株式市場は、ハイテク株が2日続伸して大幅高となった。ナスダック総合は971.68ポイント（4.14%）高の24,420.18、S&P500は3.19%高の7,196.60、ダウ平均は1,057.37ポイント（2.21%）高の48,973.79。エヌビディアは11.75%高の137.77ドルと11月23日以来の大幅上昇で、フィラデルフィア半導体指数は8.7%高、2日間で15.2%上昇し2002年11月以来の2日間上昇率となったとロイターが報じた。同日のラトニック商務長官の上院証言がエヌビディア高の要因ではないとアナリストはみている。"
+   },
+   "sources": [
+    "Reuters",
+    "Business Times",
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "id": "indonesia-west-sumatra-floods-dec18",
+   "region": "Asia-Pacific",
+   "place": "Padang, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "West Sumatra floods: 579 evacuated, 1 dead as heavy rain inundates six districts",
+    "ja": "西スマトラ洪水、579人避難・1人死亡　6県市が浸水",
+    "id": "Banjir Sumatera Barat: 579 warga dievakuasi, 1 meninggal, enam daerah terendam"
+   },
+   "summary": {
+    "en": "Heavy rain since Dec. 17 flooded six districts of West Sumatra, and rescuers had evacuated 580 people by early Dec. 18, of whom 579 survived and one person in Pesisir Selatan regency died, the Padang search-and-rescue chief said. Affected areas include Padang city, Agam, Padang Pariaman, Lima Puluh Kota, Tanah Datar and Pesisir Selatan, with 18 rescue boats, eight special rescue vehicles and six trucks deployed.",
+    "ja": "12月17日からの豪雨でインドネシア西スマトラ州の6県市が浸水し、18日早朝までに580人が避難、うち579人が生存し、ペシシル・スラタン県で1人が死亡したとパダン捜索救助当局の責任者が発表した。被災地はパダン市、アガム、パダン・パリアマン、リマ・プル・コタ、タナ・ダタル、ペシシル・スラタンで、救助ボート18隻、特殊救助車8台、トラック6台が投入されている。"
+   },
+   "sources": [
+    "KotaKita",
+    "tvbangsa.id"
+   ]
+  },
+  {
+   "id": "korea-lee-gallup-31-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea's Lee approval falls to record-low 31% in Gallup poll; ruling party trails opposition",
+    "ja": "韓国・李在明大統領の支持率31%で最低更新　与党32%・野党33%　ギャラップ",
+    "ko": "이재명 대통령 지지율 31% 최저치…민주당 32%, 국민의힘 33% 갤럽"
+   },
+   "summary": {
+    "en": "President Lee Jae-myung's approval rating fell 4 points to a record-low 31% in a Gallup Korea poll conducted Dec. 15-17 among 1,004 adults (margin of error plus or minus 3.1 points), while disapproval rose 7 points to 61%, above 60% for the first time. The ruling Democratic Party stood at 32% against 33% for the opposition People Power Party, a first numerical reversal within the margin of error. Personnel issues were the top reason for negative views at 25%.",
+    "ja": "韓国の李在明大統領の支持率は、12月15〜17日に成人1,004人を対象に行われた韓国ギャラップ調査（誤差±3.1ポイント）で4ポイント下落し、過去最低の31%となった。不支持は7ポイント上昇して初めて60%を超える61%。政党支持率は与党・共に民主党32%に対し野党・国民の力33%と、誤差範囲内ながら初めて逆転した。否定的評価の理由は人事問題が25%で最多だった。"
+   },
+   "sources": [
+    "Maeil Business",
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "id": "us-dunesday-box-office-dec18",
+   "region": "North America",
+   "place": "Los Angeles, United States",
+   "field": "Culture / Film",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "'Dunesday': Avengers: Doomsday and Dune: Part Three open same day, tracking above $500m combined weekend",
+    "ja": "「デューンズデイ」開幕　アベンジャーズとデューン第3部が同日公開、週末興収5億ドル超の見通し"
+   },
+   "summary": {
+    "en": "Avengers: Doomsday and Dune: Part Three opened in US theatres on the same day, Dec. 18, a collision fans call 'Dunesday'. Tracking cited by Variety and Box Office Watch puts Doomsday at $395-425 million domestically for the opening weekend (Disney itself guides nearer $310 million) and Dune: Part Three at $85-97 million, for a combined total above $500 million that could break the $437.1 million record weekend set this summer. These are projections, not results; studio estimates are due Sunday.",
+    "ja": "『アベンジャーズ／ドゥームズデイ』と『デューン 砂の惑星PART3』が12月18日に米国で同日公開され、ファンはこの衝突を「デューンズデイ」と呼んでいる。バラエティやボックスオフィス・ウォッチの引く興行予測では、ドゥームズデイの国内初週末は3億9,500万〜4億2,500万ドル（ディズニー自社の見立ては約3億1,000万ドル）、デューン第3部は8,500万〜9,700万ドルで、合計は5億ドルを超え、今夏の記録週末4億3,710万ドルを破る可能性がある。いずれも予測であり実績ではなく、スタジオ推計は日曜に出る。"
+   },
+   "sources": [
+    "Variety",
+    "Deadline",
+    "Box Office Watch"
+   ]
+  },
+  {
+   "id": "north-korea-kcna-japan-nuclear-sub-dec18",
+   "region": "Asia",
+   "place": "Pyongyang, North Korea",
+   "field": "Defence / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "North Korea calls Japan's nuclear-submarine plan a 'reckless war gamble', KCNA says",
+    "ja": "北朝鮮、日本の原潜検討を「無謀な戦争の賭け」と非難　朝鮮中央通信",
+    "ko": "북한, 일본 핵잠수함 추진을 '무모한 전쟁 도박'이라 비난"
+   },
+   "summary": {
+    "en": "North Korea's KCNA, in a Dec. 18 commentary also carried by Rodong Sinmun, condemned Japan's move to examine nuclear-powered submarines in its revised security documents as a 'reckless war gamble' and warned that target areas would multiply. The statement is Pyongyang's claim, reported by South Korean outlets; Japan's cabinet was set to adopt the documents later on Dec. 18, with a conclusion on nuclear propulsion aimed for fiscal 2027.",
+    "ja": "北朝鮮の朝鮮中央通信は12月18日の論評（労働新聞にも掲載）で、日本が改定安保文書で原子力潜水艦の導入検討を進めることを「無謀な戦争の賭け」と非難し、標的地域が増えると警告した。これは平壌側の主張で、韓国メディアが報じた。日本政府は同日午後の閣議で文書を決定する予定で、原子力動力の結論は2027年度中を目指すとされる。"
+   },
+   "sources": [
+    "KCNA via Seoul Economic Daily",
+    "Financial News"
+   ]
+  },
+  {
+   "id": "china-harbin-pork-supervision-dec17",
+   "region": "Asia",
+   "place": "Harbin, China",
+   "field": "Society / Food Safety",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China puts Harbin dying-pig pork case under special supervision after 917 tonnes shipped to Shandong",
+    "ja": "ハルビン瀕死豚肉事件、中国国務院が特別監督へ　山東向け917トン出荷の記録",
+    "zh": "哈尔滨病死猪肉案被国务院食安办挂牌督办，917吨流向山东"
+   },
+   "summary": {
+    "en": "China's State Council food-safety office placed the Harbin dying-pig pork case under special supervision on Dec. 17, and the agriculture ministry and market regulator dispatched a joint work team. Investigators found one Harbin company shipped 917.4 tonnes of pork carcasses to three Shandong firms between Aug. 18 and Dec. 1, with two slaughtering companies involved and distribution reaching several provinces including Jilin and Shandong, according to official statements and press reporting.",
+    "ja": "中国国務院食品安全委員会弁公室は12月17日、ハルビンの瀕死豚肉事件を特別監督（掛牌督辦）の対象とし、農業農村部と市場監督管理総局が合同作業組を派遣した。調査では、ハルビンの1社が8月18日から12月1日に山東省の3社へ豚胴体917.4トンを出荷し、屠宰企業2社が関与、流通先は吉林・山東など複数省に及んだと公式発表と報道が伝えている。"
+   },
+   "sources": [
+    "State Administration for Market Regulation",
+    "Central News Agency",
+    "Lianhe Zaobao"
+   ]
+  },
   {
    "id": "indonesia-death-penalty-probation-dec17",
    "region": "Asia-Pacific",
@@ -6142,8 +6327,8 @@
    "date": "2026-12-17",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Congress approves 2027 budget-guidelines law with R$73.2bn surplus target; annual budget vote still pending",
-    "ja": "ブラジル議会、2027年予算指針法を可決　黒字目標732億レアル、本予算の採決は未了",
+    "en": "Brazil Congress approves 2027 budget-guidelines law with R$73.2bn surplus target",
+    "ja": "ブラジル議会、2027年予算指針法を可決　黒字目標732億レアル",
     "pt": "Congresso aprova LDO de 2027 com meta de superavit de R$ 73,2 bilhoes; votacao do Orcamento ainda pendente"
    },
    "summary": {
@@ -6160,11 +6345,11 @@
    "region": "Asia",
    "place": "Pyeongtaek, South Korea",
    "field": "Disaster",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Two workers still trapped after 20-metre warehouse shelving collapse in Pyeongtaek; 177 responders searching",
-    "ja": "韓国・平沢の倉庫で高さ20mの棚崩落、作業員2人が閉じ込め　177人態勢で捜索続く",
+    "en": "Two workers still missing more than 18 hours after Pyeongtaek warehouse rack collapse; 177 searching",
+    "ja": "韓国・平沢の倉庫棚崩落、18時間超も作業員2人見つからず　177人態勢で捜索",
     "ko": "평택 창고 20m 선반 붕괴, 작업자 2명 매몰…177명 수색 중"
    },
    "summary": {
@@ -6357,8 +6542,8 @@
    "date": "2026-12-17",
    "tag": "REPORTED",
    "headline": {
-    "en": "Argentina Senate approves amended 2027 budget with 44 votes in favour, sending it back to Deputies",
-    "ja": "アルゼンチン上院、修正2027年予算を賛成44票で可決し下院へ差し戻し",
+    "en": "Argentina Senate approves amended 2027 budget 44-27 with 1 abstention, sending it back to Deputies; Super RIGI vote pending",
+    "ja": "アルゼンチン上院、2027年予算修正案を44対27（棄権1）で可決し下院へ差し戻し　Super RIGI採決は未了",
     "es": "El Senado argentino aprueba el Presupuesto 2027 modificado con 44 votos a favor y lo devuelve a Diputados"
    },
    "summary": {
