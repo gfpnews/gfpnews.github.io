@@ -1,6 +1,101 @@
 {
  "briefs": [
   {
+   "id": "philippines-duterte-judgment-served-dec18",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Senate impeachment court formally serves judgment removing Sara Duterte, a day after 15-4 conviction",
+    "ja": "フィリピン上院弾劾裁判所、サラ・ドゥテルテ氏罷免の判決文を正式送達　15対4有罪の翌日"
+   },
+   "sources": [
+    "Philippine Daily Inquirer (Dec. 18)",
+    "Channel NewsAsia (Dec. 18)"
+   ]
+  },
+  {
+   "id": "bolivia-imf-214m-dec18",
+   "region": "South America",
+   "place": "La Paz, Bolivia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bolivia's Paz highlights $214 million IMF disbursement after first programme review (state agency, single source)",
+    "ja": "ボリビアのパス大統領、IMF第1回審査承認で2億1400万ドル融資を強調（国営通信、単一出典）",
+    "es": "Paz destaca desembolso del FMI de 214 millones de dolares tras primera revision del programa"
+   },
+   "sources": [
+    "ABI (Dec. 18)"
+   ]
+  },
+  {
+   "id": "woolworths-nz-data-warning-dec18",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Cybersecurity",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Woolworths warns New Zealand customer data may have been accessed in cyberattack; online shopping down into new year",
+    "ja": "ウールワース、NZ顧客の個人情報がサイバー攻撃で閲覧された可能性を警告　オンライン買い物は新年まで停止"
+   },
+   "sources": [
+    "1News (Dec. 18)",
+    "Otago Daily Times (Dec. 18)"
+   ]
+  },
+  {
+   "id": "uk-burnham-lords-press-ahead-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Burnham says he will press ahead abolishing House of Lords despite rare Buckingham Palace warning",
+    "ja": "バーナム首相、バッキンガム宮殿の異例の警告にもかかわらず上院廃止を推進と表明"
+   },
+   "sources": [
+    "The Times (Dec. 18)",
+    "Al Jazeera (Dec. 18)"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-test-day2-dec18",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Australia 108-2 replying to New Zealand's 384 on day two of second Test in Adelaide",
+    "ja": "豪NZ第2テスト2日目、NZ384点に豪州108-2で終了"
+   },
+   "sources": [
+    "Sportstar/The Hindu (Dec. 18)",
+    "Channel NewsAsia (Dec. 18)"
+   ]
+  },
+  {
+   "id": "eu-albania-chapter21-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Albania provisionally closes EU accession chapter 21 on trans-European networks, its seventh closed chapter",
+    "ja": "アルバニア、EU加盟交渉の欧州横断ネットワーク第21章を暫定終了　暫定終了は7章目"
+   },
+   "sources": [
+    "European Western Balkans (Dec. 18)"
+   ]
+  },
+  {
    "id": "yemen-taiz-fighting-claims-dec18",
    "region": "Middle East",
    "place": "Taiz, Yemen",
@@ -7750,9 +7845,53 @@
    ]
   }
  ],
- "edition": "2026-12-18 22:11 JST",
+ "edition": "2026-12-18 22:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-hokkaido-quake-m72-dec18",
+   "region": "Asia",
+   "place": "Off eastern Hokkaido, Japan",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Magnitude 7.2 earthquake strikes off eastern Hokkaido at 21:55, no tsunami warning",
+    "ja": "北海道東方沖でM7.2の地震、21時55分ごろ　津波警報・注意報なし",
+    "ko": "홋카이도 동쪽 해역에서 규모 7.2 지진, 쓰나미 경보 없음"
+   },
+   "summary": {
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。"
+   },
+   "sources": [
+    "NHK WORLD-JAPAN (Dec. 18)",
+    "The Straits Times (Dec. 18)",
+    "Lianhe Zaobao (Dec. 18)"
+   ]
+  },
+  {
+   "id": "taiwan-frigate-yiyang-fire-dec18",
+   "region": "Asia",
+   "place": "Suao, Yilan, Taiwan",
+   "field": "Military",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Taiwan frigate Yi Yang catches fire during repairs, 39-year-old petty officer dies, two injured",
+    "ja": "台湾フリゲート「宜陽」修理中に火災、39歳の上士死亡・2人負傷",
+    "zh": "台灣宜陽艦維修起火，39歲上士殉職、2人受傷"
+   },
+   "summary": {
+    "en": "Fire and thick smoke broke out aboard the Knox-class frigate Yi Yang (hull 939) during welding repairs in dry dock at Suao on Dec. 18, reported at 16:55 local time. A 39-year-old petty officer surnamed Chang, trapped while fighting the fire, was rescued at 18:15 without vital signs and pronounced dead at about 19:00; two other service members suffered minor smoke inhalation. President Lai Ching-te ordered the defence ministry and navy to establish the cause and review workplace safety.",
+    "ja": "12月18日、宜蘭県蘇澳の乾ドックで修理中だったノックス級フリゲート「宜陽」（舷号939）で溶接作業中に火災・発煙が起き、現地時間16時55分に通報された。消火中に取り残された39歳の張姓上士は18時15分に救出されたが心肺停止で、19時ごろ死亡が確認され、ほかに2人が軽い煙の吸入で治療を受けた。頼清徳総統は国防部と海軍に原因究明と安全管理の見直しを指示した。"
+   },
+   "sources": [
+    "China Times (Dec. 18)",
+    "United Daily News (Dec. 18)",
+    "Mirror Media (Dec. 18)"
+   ]
+  },
   {
    "id": "germany-bundesrat-budget-2027-dec18",
    "region": "Europe",
@@ -7898,13 +8037,14 @@
     "es": "Funcionarios de EE. UU. elaboran planes de alto nivel para una posible operacion en Cuba, segun CNN; no hay orden de ejecutarla"
    },
    "summary": {
-    "en": "US officials have drawn up high-level plans for a possible operation in Cuba, CNN reported on Dec. 17-18, citing three current and one former US official. A meeting this week was chaired by Defense Secretary Pete Hegseth's chief of staff Ricky Buria with Southern Command head Gen. Frank Donovan and JSOC head Lt. Gen. Jonathan Braga, and planning leaned heavily on special operations forces; goals and timing were unclear and no operation has been ordered, CNN said. US cargo flights to Guantanamo nearly tripled in recent weeks by CNN's flight-data analysis. The Pentagon said it does not speculate on hypothetical situations. This is a single-origin report; other outlets cited CNN.",
-    "ja": "米当局者がキューバでの作戦の可能性について高官級の計画を策定したと、CNNが12月17〜18日に現職3人と元当局者1人を引用して報じた。今週の会合はヘグセス国防長官の首席補佐官リッキー・ブリア氏が議長を務め、南方軍司令官フランク・ドノバン大将と統合特殊作戦コマンド司令官ジョナサン・ブラガ中将が参加し、計画は特殊作戦部隊に大きく依存していたという。目的や時期は不明で、作戦の実行命令は出ていないとCNNは伝えた。グアンタナモへの米軍貨物便はここ数週間でほぼ3倍になったとCNNの飛行データ分析は示した。国防総省は仮定の話にはコメントしないとした。単一発信元の報道で、他媒体はCNNを引用している。"
+    "en": "US officials have drawn up high-level plans for a possible operation in Cuba, CNN reported on Dec. 17-18, citing three current and one former US official. A meeting this week was chaired by Defense Secretary Pete Hegseth's chief of staff Ricky Buria with Southern Command head Gen. Frank Donovan and JSOC head Lt. Gen. Jonathan Braga, and planning leaned heavily on special operations forces; goals and timing were unclear and no operation has been ordered, CNN said. US cargo flights to Guantanamo nearly tripled in recent weeks by CNN's flight-data analysis. The Pentagon said it does not speculate on hypothetical situations. This is a single-origin report; other outlets cited CNN. Cuba said on Dec. 18 it had updated emergency plans for possible US air strikes: Gen. Roberto Legra told the National Assembly on Dec. 17 that territorial defences and reservist and militia training had been reinforced, with more than 1,700 local defence exercises this year, citing increased US reconnaissance flights from February to mid-December. Parliament warned intervention would cause heavy losses on both sides while calling for dialogue.",
+    "ja": "米当局者がキューバでの作戦の可能性について高官級の計画を策定したと、CNNが12月17〜18日に現職3人と元当局者1人を引用して報じた。今週の会合はヘグセス国防長官の首席補佐官リッキー・ブリア氏が議長を務め、南方軍司令官フランク・ドノバン大将と統合特殊作戦コマンド司令官ジョナサン・ブラガ中将が参加し、計画は特殊作戦部隊に大きく依存していたという。目的や時期は不明で、作戦の実行命令は出ていないとCNNは伝えた。グアンタナモへの米軍貨物便はここ数週間でほぼ3倍になったとCNNの飛行データ分析は示した。国防総省は仮定の話にはコメントしないとした。単一発信元の報道で、他媒体はCNNを引用している。キューバは12月18日、米空爆の可能性に備えた緊急計画を更新したと表明した。レグラ将軍は17日に国民議会で、地域防衛と予備役・民兵訓練を強化し、今年の地域防衛演習は1700回を超えたと述べ、2月から12月中旬にかけて米偵察飛行が増えたと主張した。議会は介入すれば双方に大きな犠牲が出ると警告しつつ対話を求めた。"
    },
    "sources": [
     "CNN (Dec. 17-18), single origin",
     "Times of India citing CNN",
-    "Economic Times citing CNN"
+    "Economic Times citing CNN",
+    "Al Jazeera (Dec. 18)"
    ]
   },
   {
