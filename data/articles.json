@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "un-unifil-withdrawal-vote-dec18",
+   "region": "Middle East",
+   "place": "South Lebanon / United Nations",
+   "field": "Diplomacy / Peacekeeping",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "France pushes UNIFIL withdrawal deadline to December 2027; Security Council vote expected Friday",
+    "ja": "フランス、UNIFIL撤退期限を2027年12月へ延長提案　安保理採決は金曜見込み"
+   },
+   "sources": [
+    "Jerusalem Post",
+    "Times of Israel / AFP"
+   ]
+  },
+  {
+   "id": "turkey-f35-s400-simultaneous-dec17",
+   "region": "Middle East",
+   "place": "Ankara, Turkey",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Turkey says F-35 procurement and S-400 transfer processes can run simultaneously, defence ministry says",
+    "ja": "トルコ国防省「F-35調達とS-400移転は並行可能」",
+    "tr": "MSB: F-35 ve S-400 süreci eş zamanlı yürütülebilir"
+   },
+   "sources": [
+    "Türkiye Gazetesi",
+    "Yeni Ankara"
+   ]
+  },
+  {
+   "id": "china-imports-outgrow-exports-nov-dec18",
+   "region": "Asia",
+   "place": "China",
+   "field": "Economy / Trade",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China import growth overtakes exports in first 11 months as AI hardware demand surges, customs data compiled by Yicai show",
+    "ja": "中国、1〜11月の輸入伸び率が5年ぶりに輸出を上回る　AI関連需要が牽引と報道",
+    "zh": "海关前11月数据：中国进口增速时隔5年反超出口，AI产业链拉动机电与集成电路进口"
+   },
+   "sources": [
+    "Yicai via daily brief",
+    "General Administration of Customs (cited)"
+   ]
+  },
+  {
    "id": "thailand-prachachat-3mps-stay-dec18",
    "region": "Asia",
    "place": "Bangkok, Thailand",
@@ -137,12 +187,12 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 2: New Zealand 255/5 against Australia, Starc 3-57 after Latham 82 and Conway 61",
-    "ja": "アデレード・テスト2日目、NZは255/5　レーサム82、コンウェイ61、スターク3-57"
+    "en": "Adelaide Test day 2: New Zealand 310-7 at lunch against Australia after Smith's one-handed catch dismisses Mitchell",
+    "ja": "アデレード・テスト2日目昼、NZは310-7　スミスの片手キャッチでミッチェル退場"
    },
    "sources": [
-    "Matchbolt",
-    "Dawn"
+    "Reuters",
+    "Express Tribune"
    ]
   },
   {
@@ -6290,9 +6340,105 @@
    ]
   }
  ],
- "edition": "2026-12-18 11:41 JST",
+ "edition": "2026-12-18 12:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "japan-boj-hike-expected",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bank of Japan raises policy rate to 1.5%, a 31-year high, in 7-2 vote; third hike of 2026",
+    "ja": "日銀、政策金利を1.5%程度に引き上げ　7対2で決定、1995年以来31年ぶり高水準、年3回利上げは37年ぶり",
+    "es": "El Banco de Japón sube su tasa al 1,5%, máximo en 31 años, por 7 votos a 2",
+    "pt": "Banco do Japão eleva juros a 1,5%, maior nível em 31 anos, por 7 votos a 2",
+    "ko": "일본은행, 정책금리 1.5%로 인상…7대 2 결정, 31년 만 최고 수준"
+   },
+   "summary": {
+    "en": "The Bank of Japan raised its policy rate by 25 basis points to about 1.50% from 1.25% on Dec. 18, the highest level since 1995, in a 7-2 vote, as it moved to head off inflation overshooting its 2% target. Board members Toichiro Asada and Ayano Sato dissented, preferring to assess the effects of past hikes. It was the third hike of 2026, after June and September — three hikes in one year for the first time since 1989. The decision came hours after November core inflation accelerated to 2.6%. The dollar traded around 161.30 yen after the announcement, down about 0.16% on the day. Governor Kazuo Ueda was to hold a news conference at 15:30 JST.",
+    "ja": "日本銀行は12月18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度へ0.25ポイント引き上げることを7対2の賛成多数で決めた。1995年以来約31年ぶりの高水準で、物価上昇が2%目標を上回るリスクに対応する。浅田統一郎委員と佐藤綾野委員は、これまでの利上げの影響を見極めたいとして反対した。利上げは6月、9月に続き今年3回目で、1年で3回は1989年以来37年ぶり。同日朝には11月のコアCPIが2.6%上昇と発表されていた。発表後のドル円は161円30銭前後で推移した。植田和男総裁は同日15時30分から記者会見する予定。",
+    "es": "El Banco de Japón subió el 18 de diciembre su tasa de política monetaria en 25 puntos básicos, del 1,25% al 1,50%, el nivel más alto desde 1995, por 7 votos a 2, para evitar que la inflación supere su objetivo del 2%. Es la tercera subida de 2026, algo no visto desde 1989. El gobernador Kazuo Ueda ofrecerá una rueda de prensa a las 15:30 hora de Tokio."
+   },
+   "sources": [
+    "Reuters",
+    "Nikkei Asia",
+    "Sankei",
+    "TBS News Dig",
+    "NTV"
+   ]
+  },
+  {
+   "id": "us-connected-vehicle-ban-405-7-dec17",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics / Trade",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Congress sends 15-year ban on China-linked connected cars to Trump; House votes 405-7",
+    "ja": "米議会、中国系コネクテッドカーの15年禁止法案を可決　下院405対7、大統領へ送付",
+    "zh": "美国国会通过与中国关联联网汽车15年禁令，众议院405票对7票",
+    "es": "El Congreso de EE.UU. aprueba prohibir 15 años los coches conectados vinculados a China, 405 a 7"
+   },
+   "summary": {
+    "en": "The US House voted 405-7 on Dec. 17 to accept Senate changes to the Connected Vehicle Security Act (H.R. 8730), a day after the Senate passed it by unanimous consent, sending the bill to President Trump. It would bar the import, manufacture and sale of vehicles and connected-vehicle software and hardware tied to China, Russia, Iran and North Korea from January 2027 until at least 2042, with minimum fines of $1.5 million per vehicle. The Senate raised the foreign-ownership trigger to 25% through 2029, falling to 20% from 2030, easing the impact on Mercedes-Benz, whose Chinese investors hold nearly 20%.",
+    "ja": "米下院は12月17日、中国などとつながりのあるコネクテッドカーを禁じる法案（H.R.8730）の上院修正案を405対7で受け入れ、法案はトランプ大統領へ送付された。上院は前日、全会一致の同意手続きで可決していた。法案は2027年1月から少なくとも2042年まで、中国・ロシア・イラン・北朝鮮と関連する車両およびコネクテッドカー用ソフト・ハードの輸入・製造・販売を禁じ、違反には1台あたり最低150万ドルの罰金を科す。外国資本の出資比率の基準は2029年まで25%、2030年以降20%とされ、中国投資家が約20%を保有するメルセデス・ベンツへの影響は緩和された。"
+   },
+   "sources": [
+    "USA TODAY",
+    "SCMP / Reuters-AFP",
+    "House Clerk roll call 380"
+   ]
+  },
+  {
+   "id": "chile-puerto-montt-tornado-dec17",
+   "region": "South America",
+   "place": "Puerto Montt, Chile",
+   "field": "Disaster / Weather",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EF-0 tornado hits Puerto Montt, Chile: Red Alert, 81 homes affected, 3 injured",
+    "ja": "チリ南部プエルトモントで竜巻、81戸被害・3人負傷　赤色警報発令",
+    "es": "Tornado EF-0 en Puerto Montt: Alerta Roja, 81 viviendas afectadas y tres lesionados",
+    "pt": "Tornado EF-0 atinge Puerto Montt, no Chile: alerta vermelho, 81 casas afetadas e 3 feridos"
+   },
+   "summary": {
+    "en": "An EF-0 tornado with estimated winds of 105-137 km/h struck the Puerta Sur and Mirasol districts of Puerto Montt, in Chile's Los Lagos region, at about 14:00 on Dec. 17. The disaster agency Senapred declared a Red Alert that evening, reporting 81 homes affected — 2 destroyed, 7 with major damage and 72 with minor damage — and 3 people injured. About 250 customers remained without electricity, including 8 electro-dependent patients with backup equipment operating. No fatalities were reported. The mayor criticised the roughly five-hour delay before the Red Alert was declared.",
+    "ja": "チリ南部ロスラゴス州プエルトモントのプエルタスール地区とミラソル地区で12月17日14時ごろ、推定風速105〜137キロのEF0級竜巻が発生した。防災機関セナプレドは同日夜に赤色警報を発令し、住宅81戸が被害（全壊2戸、大破7戸、小破72戸）、3人が負傷したと発表した。約250世帯が停電したままで、うち8人は在宅医療機器を使う患者だった。死者は報告されていない。市長は赤色警報発令まで約5時間かかったことを批判した。",
+    "es": "Un tornado EF-0, con vientos estimados de 105 a 137 km/h, golpeó el 17 de diciembre hacia las 14:00 los sectores Puerta Sur y Mirasol de Puerto Montt, en la región de Los Lagos. Senapred decretó Alerta Roja esa noche: 81 viviendas afectadas (2 destruidas, 7 con daño mayor y 72 con daño menor) y tres personas lesionadas. Unos 250 clientes seguían sin electricidad. No se reportaron fallecidos."
+   },
+   "sources": [
+    "CNN Chile",
+    "Senapred Los Lagos",
+    "BioBioChile",
+    "Diario Los Lagos"
+   ]
+  },
+  {
+   "id": "iran-araghchi-no-negotiation-berlin-dec17",
+   "region": "Middle East",
+   "place": "Tehran, Iran / Berlin, Germany",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Iran says no serious negotiation with US as European and Middle Eastern ministers meet in Berlin",
+    "ja": "イラン外相「米国と真剣な交渉はない」　欧州・中東外相はベルリンで会談へ",
+    "ar": "إيران: لا مفاوضات جدية مع الولايات المتحدة ووزراء أوروبيون وشرق أوسطيون يجتمعون في برلين"
+   },
+   "summary": {
+    "en": "Iranian Foreign Minister Abbas Araghchi said on state television on Dec. 17 that messages are being exchanged with the United States but there is no serious negotiation process, repeating that reopening the Strait of Hormuz requires fulfilling the seven conditions of the June interim agreement. Britain's foreign minister was to meet counterparts from France, Germany, Italy, Saudi Arabia, Pakistan, Egypt and Turkey in Berlin on Dec. 18. Brent crude traded at $89.54 early on Dec. 18, heading for a weekly gain of about 5%, after Iran hit at least eight oil tankers in a day, the biggest single-day total since the war began in February.",
+    "ja": "イランのアラグチ外相は12月17日、国営テレビで米国とのメッセージ交換はあるが「真剣な交渉プロセスはない」と述べ、ホルムズ海峡の再開には6月の暫定合意の7条件履行が必要だと繰り返した。英国の外相は18日、ベルリンでフランス、ドイツ、イタリア、サウジアラビア、パキスタン、エジプト、トルコの外相と会談する予定。イランが1日で少なくとも石油タンカー8隻を攻撃し、2月の開戦以来最多となったことを受け、北海ブレント原油は18日早朝に1バレル89.54ドルで推移し、週間で約5%上昇する見込み。"
+   },
+   "sources": [
+    "Reuters",
+    "Al Jazeera Arabic"
+   ]
+  },
   {
    "id": "korea-pyeongtaek-warehouse-collapse-dec17",
    "region": "Asia",
@@ -6775,13 +6921,13 @@
    "date": "2026-12-18",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Japan core inflation accelerates to 2.6% in November, above BOJ target for third month, hours before rate decision",
+    "en": "Japan core inflation accelerates to 2.6% in November, above BOJ target for third month, before rate hike",
     "ja": "11月のコアCPI、前年比2.6%上昇　10月の2.2%から拡大、日銀会合の結果公表を控え",
     "es": "La inflación subyacente de Japón se acelera al 2,6% en noviembre, antes de la decisión del Banco de Japón"
    },
    "summary": {
-    "en": "Japan's core consumer prices, excluding fresh food, rose 2.6% in November from a year earlier, the Statistics Bureau said on Dec. 18, accelerating from 2.2% in October and matching the median market forecast. Headline inflation was 2.5% and core-core inflation, excluding fresh food and energy, held at 2.2%. Energy prices jumped 7.7% after electricity and gas subsidies ended. Core inflation has exceeded the Bank of Japan's 2% target for three straight months; the BOJ decision was due around midday Dec. 18, with markets expecting a hike to 1.50% from 1.25%.",
-    "ja": "総務省が12月18日発表した11月の全国消費者物価指数は、生鮮食品を除く総合（コアCPI）が前年同月比2.6%上昇し、10月の2.2%から伸びが拡大、市場予想と一致した。総合は2.5%、生鮮食品とエネルギーを除く総合は2.2%だった。電気・ガス料金の補助終了でエネルギーは7.7%上昇した。日銀の物価目標2%を上回るのは3カ月連続。日銀の金融政策決定は18日昼ごろ公表予定で、市場では1.25%から1.50%への利上げが予想されている。"
+    "en": "Japan's core consumer prices, excluding fresh food, rose 2.6% in November from a year earlier, the Statistics Bureau said on Dec. 18, accelerating from 2.2% in October and matching the median market forecast. Headline inflation was 2.5% and core-core inflation, excluding fresh food and energy, held at 2.2%. Energy prices jumped 7.7% after electricity and gas subsidies ended. Core inflation has exceeded the Bank of Japan's 2% target for three straight months; Hours later the BOJ raised its policy rate to 1.50% from 1.25% in a 7-2 vote.",
+    "ja": "総務省が12月18日発表した11月の全国消費者物価指数は、生鮮食品を除く総合（コアCPI）が前年同月比2.6%上昇し、10月の2.2%から伸びが拡大、市場予想と一致した。総合は2.5%、生鮮食品とエネルギーを除く総合は2.2%だった。電気・ガス料金の補助終了でエネルギーは7.7%上昇した。日銀の物価目標2%を上回るのは3カ月連続。その数時間後、日銀は政策金利を1.25%から1.50%へ引き上げることを7対2で決めた。"
    },
    "sources": [
     "Statistics Bureau of Japan",
@@ -9852,27 +9998,6 @@
    "sources": [
     "Asahi Shimbun",
     "Jiji Press"
-   ]
-  },
-  {
-   "id": "japan-boj-hike-expected",
-   "region": "Asia",
-   "place": "Japan",
-   "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Bank of Japan opens Dec. 17-18 meeting, expected to raise policy rate to about 1.5% on Friday",
-    "ja": "日銀、17日から金融政策決定会合　18日に政策金利1.5％程度へ利上げの見通し"
-   },
-   "summary": {
-    "en": "The Bank of Japan opened its Dec. 17-18 policy meeting on Thursday, with a rate hike expected for the first time in three months, lifting the policy rate to about 1.5% - a level unseen since 1995 - to head off further price rises, Japanese broadcasters reported. Governor Ueda's Dec. 18 press conference on the pace of further hikes is the focus. This remains an expectation, not a decision.",
-    "ja": "日本銀行は17日から金融政策決定会合を開いた。3カ月ぶりの利上げで政策金利を1.5％程度（1995年以来の水準）に引き上げ、物価上昇の加速を抑える見通しと報じられている。焦点は18日の植田総裁会見で示される追加利上げのペース観で、現時点では決定ではなく見通しである。"
-   },
-   "sources": [
-    "KBC Kyushu Asahi",
-    "khb Higashi Nippon Broadcasting",
-    "Reuters (earlier preview)"
    ]
   },
   {
