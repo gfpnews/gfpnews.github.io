@@ -1,6 +1,84 @@
 {
  "briefs": [
   {
+   "id": "us-futures-quadruple-witching-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US futures slip after Thursday surge (S&P 500 +3.19%, Nasdaq 100 +4.39%) as record options expiry looms",
+    "ja": "米株価先物、前日の急騰（S&P500 +3.19％、ナスダック100 +4.39％）後に下落　記録的オプション満期を前に"
+   },
+   "sources": [
+    "Squawk News livecast",
+    "Markets daily brief (Dec. 18)"
+   ]
+  },
+  {
+   "id": "houthi-claim-jeddah-riyadh-strikes-dec18",
+   "region": "Middle East",
+   "place": "Jeddah, Saudi Arabia",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Houthis claim strikes on Jeddah port and Riyadh energy sites; no Saudi confirmation found",
+    "ja": "フーシ派、ジッダ港とリヤドのエネルギー施設への攻撃を主張　サウジ側の確認なし"
+   },
+   "sources": [
+    "Houthi spokesman via engine.online (single-source claim)"
+   ]
+  },
+  {
+   "id": "sudan-ghubaish-drone-9-killed-dec17",
+   "region": "Africa",
+   "place": "Ghubaish, Sudan",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nine civilians killed in drone strike on traders' vehicle in Sudan's West Kordofan, local official says",
+    "ja": "スーダン西コルドファンで商人の車両にドローン攻撃、民間人9人死亡と地元当局"
+   },
+   "sources": [
+    "Radio Tamazuj via Elhasel (single-source chain)"
+   ]
+  },
+  {
+   "id": "chile-kast-cabinet-reshuffle-dec18",
+   "region": "South America",
+   "place": "Santiago, Chile",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chile's Kast to unveil fourth cabinet reshuffle in nine months at 08:00 Santiago time, single report says",
+    "ja": "チリのカスト大統領、9か月で4度目の内閣改造を現地8時に発表へと単独報道"
+   },
+   "sources": [
+    "Meganoticias (single source)"
+   ]
+  },
+  {
+   "id": "albania-eu-chapter21-closure-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Albania to provisionally close seventh EU chapter, on transport and energy networks, at 12:30 CET conference",
+    "ja": "アルバニア、EU加盟交渉第21章を暫定終了へ　12時30分（CET）の会議で正式化予定"
+   },
+   "sources": [
+    "Irish EU presidency (Thomas Byrne, Dec. 17)",
+    "RTSH",
+    "Exit.al"
+   ]
+  },
+  {
    "id": "japan-fukushima-return-budget-841bn-dec18",
    "region": "Asia",
    "place": "Fukushima, Japan",
@@ -3132,16 +3210,18 @@
    "id": "italy-salvini-ukraine-arms-dec16",
    "region": "Europe",
    "place": "Rome, Italy",
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "Salvini says League will ask Italy to stop sending weapons to Ukraine under current government",
-    "ja": "サルヴィーニ氏、同盟は現政権下でのウクライナ武器供与停止を求めると表明"
+    "en": "Salvini accepts Ukraine decree renewal but demands no new arms shipments until elections; Crosetto says support continues",
+    "ja": "サルヴィーニ氏、ウクライナ支援法令の更新容認も選挙まで新規武器供与停止を要求　国防相は支援継続"
    },
    "sources": [
     "Teleborsa",
     "Adnkronos",
-    "EFE via La Nacion"
+    "EFE via La Nacion",
+    "Nomos CSP parliamentary diary (Dec. 18)",
+    "Prima Notizia 24 (Dec. 17)"
    ]
   },
   {
@@ -7026,9 +7106,76 @@
    ]
   }
  ],
- "edition": "2026-12-18 18:11 JST",
+ "edition": "2026-12-18 18:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "france-hcfp-deficit-warning-censure-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "French fiscal watchdog warns 2027 deficit target rests on one-off revenues ahead of final censure votes",
+    "ja": "フランス財政監視機関、2027年赤字目標は一時的歳入頼みと警告　最終不信任投票を前に",
+    "fr": "Le Haut Conseil des finances publiques alerte sur des recettes ponctuelles avant les dernières motions de censure"
+   },
+   "summary": {
+    "en": "France's Haut Conseil des finances publiques said in an opinion published Dec. 18 that the 2027 deficit target of 5.0% of GDP, down from 5.4%, could be reached, but the effort rests mainly on higher compulsory levies and some 2027 revenue measures are one-off and cannot be repeated identically. Four final censure motions were due from 16:00 Paris time; rejection was expected as the RN was not censuring, which would definitively adopt the state and social-security budgets after seven uses of Article 49.3 in under two weeks, with the savings effort raised from 43 to 47 billion euros and growth forecast halved to 0.5%.",
+    "ja": "フランスの財政高等評議会（HCFP）は12月18日公表の意見で、GDP比5.4％から5.0％への2027年赤字目標は達成可能だが、努力は主に強制徴収の増加に依存し、2027年の歳入措置の一部は一時的で同じ形では繰り返せないと警告した。最終の不信任案4件はパリ時間16時から審議予定で、RNが不信任に回らないため否決が見込まれ、2週間足らずで7回の49条3項行使を経て国家予算と社会保障予算が確定する見通し。歳出削減努力は430億ユーロから470億ユーロへ引き上げられ、成長率見通しは0.5％へ半減した。",
+    "fr": "Le Haut Conseil des finances publiques a estimé, dans un avis publié le 18 décembre, que l'objectif de déficit 2027 de 5,0 % du PIB, contre 5,4 %, pourrait être atteint, mais que l'effort repose surtout sur une hausse des prélèvements obligatoires et que certaines recettes 2027 sont ponctuelles et non renouvelables à l'identique. Quatre dernières motions de censure étaient attendues à partir de 16 heures à Paris; leur rejet était anticipé, le RN ne censurant pas, ce qui adopterait définitivement les budgets de l'État et de la Sécurité sociale après sept recours à l'article 49.3 en moins de deux semaines, l'effort d'économies passant de 43 à 47 milliards d'euros et la prévision de croissance étant réduite de moitié à 0,5 %."
+   },
+   "sources": [
+    "Le Monde (HCFP opinion, Dec. 18)",
+    "AFP via Boursorama"
+   ]
+  },
+  {
+   "id": "yemen-displaced-400000-taiz-dec18",
+   "region": "Middle East",
+   "place": "Taiz, Yemen",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Over 400,000 displaced in western Yemen as UN warns one million trapped in Taiz",
+    "ja": "イエメン西部で40万人超が避難　国連「タイズで100万人が閉じ込められている」",
+    "ar": "أكثر من 400 ألف نازح في غرب اليمن والأمم المتحدة تحذر من مليون محاصر في تعز"
+   },
+   "summary": {
+    "en": "More than 400,000 people have been displaced by escalating hostilities in western Yemen, over 77,000 in November alone, IOM figures published by the IFRC show, with 22.3 million people needing aid and 18.3 million in acute food insecurity. UN rights chief Volker Türk said on Dec. 17 that about one million people are effectively trapped in Taiz, women and children make up two-thirds of recorded civilian casualties, and a roughly 300-tonne aid convoy from Aden was still awaiting clearance; the Red Cross warns of a credible famine risk in Taiz from February to May 2027 if access restrictions persist.",
+    "ja": "イエメン西部で戦闘激化により40万人超が避難し、11月だけで7万7,000人超に上ると、国際赤十字・赤新月社連盟が公表したIOM集計が示した。支援を必要とする人は2,230万人、深刻な食料不安にある人は1,830万人。国連人権高等弁務官テュルク氏は12月17日、タイズでは約100万人が事実上閉じ込められ、記録された民間人死傷者の3分の2が女性と子どもで、アデンからの約300トンの支援物資車列がなお許可待ちだと述べた。赤十字は、アクセス制限が続けば2027年2〜5月にタイズで飢饉の現実的リスクがあると警告している。",
+    "ar": "نزح أكثر من 400 ألف شخص بسبب تصاعد الأعمال العدائية في غرب اليمن، بينهم أكثر من 77 ألفا في نوفمبر وحده، وفق أرقام المنظمة الدولية للهجرة التي نشرها الاتحاد الدولي لجمعيات الصليب الأحمر والهلال الأحمر، فيما يحتاج 22.3 مليون شخص إلى المساعدة ويعاني 18.3 مليون من انعدام حاد في الأمن الغذائي. وقال مفوض الأمم المتحدة لحقوق الإنسان فولكر تورك في 17 ديسمبر إن نحو مليون شخص محاصرون فعليا في تعز، وإن النساء والأطفال يشكلون ثلثي الضحايا المدنيين المسجلين، وإن قافلة مساعدات بنحو 300 طن من عدن ما زالت بانتظار التصريح؛ ويحذر الصليب الأحمر من خطر مجاعة حقيقي في تعز من فبراير إلى مايو 2027 إذا استمرت قيود الوصول."
+   },
+   "sources": [
+    "IOM via IFRC",
+    "UN OHCHR / Reuters (Dec. 17)",
+    "Anadolu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "colombia-extraordinary-powers-105-52-dec16",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Colombia Senate backs tax reform 56-24, gives president six months of extraordinary powers",
+    "ja": "コロンビア上院、税制改革を56対24で可決　大統領に6か月の特別権限",
+    "es": "El Senado de Colombia aprueba la reforma tributaria 56-24 y da seis meses de facultades extraordinarias al presidente"
+   },
+   "summary": {
+    "en": "Colombia's Senate approved President Abelardo de la Espriella's tax reform 56-24 early on Dec. 18, including six months of extraordinary powers to shrink and reorganise the state without Congress; the extraordinary-powers article passed 60-27 in the Senate after 105-52 in the Chamber, with 147 of 161 articles approved. The reform aims to raise 72 trillion pesos over four years, cut state payroll 20% and service contracts 50%, and still needs Chamber approval and conciliation by Dec. 21, when extraordinary sessions end.",
+    "ja": "コロンビア上院は12月18日未明、アベラルド・デ・ラ・エスプリエージャ大統領の税制改革を56対24で可決し、議会を通さずに国家機構を縮小・再編できる6か月の特別権限も認めた。特別権限条項は下院105対52に続き上院60対27で可決され、全161条中147条が承認された。改革は4年間で72兆ペソの増収を目指し、公務員人件費20％・業務委託50％の削減を掲げる。下院の承認と、臨時会期が終わる12月21日までの両院協議がなお必要。",
+    "es": "El Senado de Colombia aprobó en la madrugada del 18 de diciembre la reforma tributaria del presidente Abelardo de la Espriella por 56-24, incluidas seis meses de facultades extraordinarias para reducir y reorganizar el Estado sin el Congreso; el artículo de facultades pasó 60-27 en el Senado tras 105-52 en la Cámara, con 147 de 161 artículos aprobados. La reforma busca recaudar 72 billones de pesos en cuatro años, recortar 20% la nómina estatal y 50% los contratos de servicios, y aún necesita el aval de la Cámara y la conciliación antes del 21 de diciembre."
+   },
+   "sources": [
+    "El País (Colombia)",
+    "El Heraldo"
+   ]
+  },
   {
    "id": "spain-puigdemont-parliament-resign-dec18",
    "region": "Europe",
@@ -7348,21 +7495,21 @@
    "place": "Lampedusa, Italy",
    "field": "Migration",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Lampedusa dinghy toll rises to ten dead, including three children; 32 rescued, six unaccounted for",
-    "ja": "ランペドゥーザ沖ボート事故、死者は子ども3人を含む10人に　32人救助、6人不明",
-    "it": "Sale a dieci morti, tra cui tre bambini, il bilancio del gommone a Lampedusa; 32 salvati, sei dispersi"
+    "en": "Lampedusa dinghy toll rises to 14 dead; 32 rescued after boat from Libya hits rocks",
+    "ja": "ランペドゥーザ沖ボート事故、死者14人に　リビア発の船が岩礁に衝突、32人救助",
+    "it": "Sale a 14 morti il bilancio del gommone a Lampedusa; 32 salvati dopo lo schianto sugli scogli"
    },
    "summary": {
-    "en": "The death toll from the rubber dinghy that struck rocks at Cala Maluk, Lampedusa, overnight Dec. 17-18 rose from the four bodies first reported by ANSA to ten dead, including three children, a person with knowledge of the matter told Reuters. Thirty-two people were rescued, three taken to the island clinic; survivors said 48 were aboard, leaving six unaccounted for as searches continued. The boat had left Zuwarah, Libya, on Wednesday with passengers from Ethiopia, Ghana, Nigeria, Sudan and Somalia. A secondary report putting the toll at 14 is unconfirmed.",
-    "ja": "12月17〜18日夜にランペドゥーザ島カラ・マルクで岩礁に衝突したゴムボートの死者は、ANSAが当初報じた4人から、子ども3人を含む10人に増えたと関係者がロイターに語った。32人が救助され3人が島の診療所へ搬送された。生存者によると乗船者は48人で6人の行方が分かっておらず、捜索が続いている。船は水曜日にリビアのズワラを出発し、エチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身者が乗っていた。死者14人とする二次報道は未確認。",
-    "it": "Il bilancio del gommone schiantatosi sugli scogli a Cala Maluk, Lampedusa, nella notte tra il 17 e il 18 dicembre è salito dai quattro corpi inizialmente riferiti dall'ANSA a dieci morti, tra cui tre bambini, ha detto a Reuters una persona a conoscenza dei fatti. Trentadue persone sono state salvate, tre portate al poliambulatorio; secondo i superstiti a bordo erano 48, quindi sei risultano dispersi mentre le ricerche proseguono. La barca era partita mercoledì da Zuwarah, in Libia, con passeggeri di Etiopia, Ghana, Nigeria, Sudan e Somalia. Un bilancio di 14 morti riferito da una fonte secondaria non è confermato."
+    "en": "The death toll from the rubber dinghy that struck rocks at Cala Maluk, Lampedusa, overnight Dec. 17-18 rose to 14, the Italian Red Cross said via AFP and EFE, after Reuters had earlier put it at ten including three children. Thirty-two people were rescued, three of them hospitalised; survivors said about 48 were aboard the boat, which left Zuwarah, Libya, on Wednesday with passengers from Ethiopia, Ghana, Nigeria, Sudan and Somalia, and searches continued. IOM figures via Reuters put deaths and disappearances on the central Mediterranean route at about 1,186 in 2026.",
+    "ja": "12月17〜18日夜にランペドゥーザ島カラ・マルクで岩礁に衝突したゴムボートの死者は14人に増えたと、イタリア赤十字がAFPとEFEを通じて発表した。ロイターは当初、子ども3人を含む10人と報じていた。32人が救助され3人が入院した。生存者によると乗船者は約48人で、船は水曜日にリビアのズワラを出発し、エチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身者が乗っていた。捜索は続いている。ロイター経由のIOM集計では、地中海中部ルートの2026年の死者・行方不明者は約1,186人。",
+    "it": "Il bilancio del gommone schiantatosi sugli scogli a Cala Maluk, Lampedusa, nella notte tra il 17 e il 18 dicembre è salito a 14 morti, ha detto la Croce Rossa Italiana tramite AFP ed EFE, dopo che Reuters lo aveva stimato a dieci, tra cui tre bambini. Trentadue persone sono state salvate, tre ricoverate; secondo i superstiti a bordo erano circa 48, partiti mercoledì da Zuwarah, in Libia, con passeggeri di Etiopia, Ghana, Nigeria, Sudan e Somalia, e le ricerche proseguono. Secondo l'OIM via Reuters, morti e dispersi sulla rotta del Mediterraneo centrale nel 2026 sono circa 1.186."
    },
    "sources": [
-    "Reuters (updated toll)",
-    "ANSA",
-    "EFE"
+    "Italian Red Cross via AFP/EFE",
+    "Reuters",
+    "ANSA"
    ]
   },
   {
@@ -7371,22 +7518,22 @@
    "place": "Tokyo, Japan",
    "field": "Economy",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Japan ruling parties agree tax outline shifting 480 billion yen a year from Tokyo to prefectures",
-    "ja": "与党税制改正大綱、東京都から地方へ年4,800億円移転で合意",
-    "ko": "일본 여당 세제개편 대강, 도쿄에서 지방으로 연간 4,800억엔 이전 합의"
+    "en": "Japan ruling parties formally adopt tax outline shifting 480 billion yen a year from Tokyo to prefectures",
+    "ja": "与党税制改正大綱を正式決定　東京から地方へ年4,800億円再配分",
+    "ko": "일본 여당 세제개정 대강 정식 결정…도쿄에서 지방으로 연 4,800억 엔 재배분"
    },
    "summary": {
-    "en": "Japan's ruling LDP-Ishin 2027 tax-reform outline raises the nationally redistributed share of corporate enterprise tax from about 30% to about 52%, moving roughly 480 billion yen a year from Tokyo to the other 46 prefectures, after Prime Minister Takaichi and Tokyo Governor Koike agreed on Dec. 17. Party tax panels approved the outline, with formal ruling-coalition adoption scheduled Dec. 18 afternoon. It also introduces weight-based EV and hybrid car tax of 27,000 to 87,800 yen a year.",
-    "ja": "自民・維新両党の2027年度税制改正大綱は、法人事業税の国による再配分比率を約30％から約52％へ引き上げ、東京都から他の46道府県へ年間約4,800億円を移転する。高市首相と小池都知事が12月17日に合意した。両党の税制調査会が大綱を了承し、与党としての正式決定は18日午後に予定されていた。重量に応じたEV・ハイブリッド車税（年2万7,000〜8万7,800円）も導入される。",
+    "en": "The LDP and Ishin formally adopted the fiscal 2027 ruling-party tax-reform outline on Dec. 18, raising the nationally redistributed share of corporate enterprise tax from about 30% to about 52% and moving roughly 480 billion yen a year from Tokyo to the other 46 prefectures, after Prime Minister Takaichi and Tokyo Governor Koike agreed on Dec. 17. The outline also sets weight-based car taxes for EVs and plug-in hybrids (27,000-87,800 yen a year for new cars bought from October 2028), a 52% tax on gains from reselling vacant new condominiums within a year, and a cap on furusato-nozei intermediary fees; defence-funding measures including a possible corporate tax rise are to be studied by the end of 2027.",
+    "ja": "自民党と日本維新の会は12月18日、2027年度与党税制改正大綱を正式決定した。法人事業税を国税化して再配分する比率を約30％から約52％に引き上げ、東京都の税収約4,800億円を46道府県へ回す。高市首相と小池都知事が17日に合意していた。大綱にはEV・PHVへの重量別自動車税（2028年10月以降購入の新車で年2万7,000〜8万7,800円）、空室の新築マンションを1年以内に転売した際の譲渡益への52％課税、ふるさと納税の仲介手数料上限も盛り込まれた。法人増税を含む防衛財源は2027年末までに検討する。",
     "ko": "일본 집권 자민·유신 양당의 2027년도 세제개편 대강은 법인사업세의 국가 재배분 비율을 약 30%에서 약 52%로 높여 도쿄도에서 나머지 46개 도부현으로 연간 약 4,800억엔을 이전한다. 다카이치 총리와 고이케 도쿄도지사가 12월 17일 합의했다. 양당 세제조사회가 대강을 승인했고 여당으로서의 정식 결정은 18일 오후 예정이었다. 중량 기준 EV·하이브리드 자동차세(연 2만7,000~8만7,800엔)도 도입된다."
    },
    "sources": [
-    "Reuters Japan",
-    "FNN",
-    "NTV",
-    "Yomiuri"
+    "Jiji Press",
+    "Sankei Shimbun",
+    "NTV News",
+    "Reuters Japan"
    ]
   },
   {
@@ -10671,29 +10818,6 @@
    ]
   },
   {
-   "id": "colombia-extraordinary-powers-105-52-dec16",
-   "region": "South America",
-   "place": "Bogota, Colombia",
-   "field": "Politics",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Colombia Senate backs six-month decree powers for president 60-27, after lower house 105-52",
-    "ja": "コロンビア上院、大統領への6か月の特別権限を60対27で承認　下院105対52に続き",
-    "es": "El Senado de Colombia respalda por 60 a 27 las facultades extraordinarias de seis meses para el presidente"
-   },
-   "summary": {
-    "en": "Colombia's Senate voted 60-27 on the night of Dec. 17 for Article 7 of the Economic Rescue Law, granting President Abelardo de la Espriella six months of extraordinary powers to suppress, merge or reorganise executive-branch entities, after the Chamber approved the same article 105-52 on Dec. 16. The measure targets accumulated savings of at least 2% of GDP by 2030 but bars creating taxes or issuing statutory laws; the full 161-article bill still had to complete passage by Dec. 21.",
-    "ja": "コロンビア上院は12月17日夜、「経済救済法」第7条を60対27で可決し、アベラルド・デ・ラ・エスプリエージャ大統領に行政機関の廃止・統合・再編を行う6か月の特別権限を認めた。下院でも16日に105対52で可決済み。2030年までにGDP比2%以上の累積節減を目標とし、課税創設や法定法の制定は禁じられる。全161条の法案全体は21日までに審議を終える必要がある。"
-   },
-   "sources": [
-    "El Heraldo",
-    "Infobae Colombia",
-    "Canal 1",
-    "La Republica"
-   ]
-  },
-  {
    "id": "drcongo-c64-referendum-reject-dec17",
    "region": "Africa",
    "place": "Kinshasa, DR Congo",
@@ -12315,12 +12439,14 @@
     "es": "La Cámara de EE. UU. aprueba por 405-7 prohibir los coches vinculados a China hasta al menos 2042"
    },
    "summary": {
-    "en": "The US House of Representatives voted 405-7 on Dec. 17 to clear the Connected Vehicle Security Act, banning Chinese-linked cars until at least 2042, after the Senate passed it unanimously on Dec. 16; the bill now goes to President Donald Trump and is not yet law. The ban, which also covers Russia, Iran and North Korea, extends to Chinese heavy-duty trucks and buses by 2032, and the Commerce Department may extend it indefinitely on national-security grounds. Chinese-ownership thresholds are above 25% through 2029 and above 20% from 2030.",
-    "ja": "米下院は12月17日、中国系自動車を少なくとも2042年まで禁止する「コネクテッド車両安全法」を405対7で可決した。上院は16日に全会一致で可決しており、法案はトランプ大統領に送付されるが、まだ成立していない。ロシア、イラン、北朝鮮も対象で、中国製大型トラック・バスにも2032年までに拡大される。商務省は安全保障上の理由で無期限に延長できる。中国資本の出資比率の基準は2029年まで25%超、2030年から20%超。"
+    "en": "The US House of Representatives voted 405-7 on Dec. 17 to clear the Connected Vehicle Security Act, banning Chinese-linked cars until at least 2042, after the Senate passed it unanimously on Dec. 16; the bill now goes to President Donald Trump and is not yet law. The ban, which also covers Russia, Iran and North Korea, extends to Chinese heavy-duty trucks and buses by 2032, and the Commerce Department may extend it indefinitely on national-security grounds. Chinese-ownership thresholds are above 25% through 2029 and above 20% from 2030. The House gave final approval 405-7 on Dec. 17; as of Dec. 18 the White House had not said whether President Trump will sign, and Senator Moreno said he hopes for a signing ceremony on Monday Dec. 21.",
+    "ja": "米下院は12月17日、中国系自動車を少なくとも2042年まで禁止する「コネクテッド車両安全法」を405対7で可決した。上院は16日に全会一致で可決しており、法案はトランプ大統領に送付されるが、まだ成立していない。ロシア、イラン、北朝鮮も対象で、中国製大型トラック・バスにも2032年までに拡大される。商務省は安全保障上の理由で無期限に延長できる。中国資本の出資比率の基準は2029年まで25%超、2030年から20%超。 下院は12月17日に405対7で最終可決した。12月18日時点でホワイトハウスはトランプ大統領が署名するか明らかにしておらず、モレノ上院議員は21日月曜日の署名式を希望すると述べた。"
    },
    "sources": [
     "Reuters",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Detroit Free Press (Dec. 17)",
+    "The Hindu (Dec. 17)"
    ]
   },
   {
