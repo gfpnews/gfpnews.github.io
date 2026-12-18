@@ -1,6 +1,39 @@
 {
  "briefs": [
   {
+   "id": "yemen-army-houthi-claim-616-dec18",
+   "region": "Middle East",
+   "place": "Yemen",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Yemeni army claims 616 Houthi fighters 'neutralized' in 1,016 operations; figures unverified",
+    "ja": "イエメン軍、1,016回の作戦でフーシ派616人を「無力化」と主張　未検証",
+    "ar": "الجيش اليمني يزعم تحييد 616 مقاتلا حوثيا في 1016 عملية، دون تحقق مستقل"
+   },
+   "sources": [
+    "Anadolu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "lebanon-south-raids-khiam-dec18",
+   "region": "Middle East",
+   "place": "Khiam, Lebanon",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli raids and search operation across southern Lebanon, including near Khiam school, NNA reports",
+    "ja": "イスラエル、レバノン南部で空爆と捜索作戦　ヒアムの学校付近も＝NNA",
+    "ar": "غارات اسرائيلية وعملية تمشيط في جنوب لبنان بينها قرب مدرسة في الخيام، بحسب الوكالة الوطنية"
+   },
+   "sources": [
+    "Lebanon NNA via Al Jazeera (Dec. 18)",
+    "Tasnim via Al Jazeera (Dec. 18)"
+   ]
+  },
+  {
    "id": "mexico-migrant-rights-violations-2025-dec18",
    "region": "North America",
    "place": "Mexico City, Mexico",
@@ -841,26 +874,6 @@
    "sources": [
     "EFE via Swissinfo (Dec. 18)",
     "INDEC data (Dec. 16)"
-   ]
-  },
-  {
-   "id": "bolivia-investment-law-dec18",
-   "region": "South America",
-   "place": "La Paz, Bolivia",
-   "field": "Economy",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Bolivia Senate sanctions 33-article investment law with 30-year legal-stability contracts; promulgation pending",
-    "ja": "ボリビア上院、30年の法的安定契約を含む全33条の投資法を可決　大統領公布待ち",
-    "es": "Bolivia promulgara ley de inversiones con contratos de estabilidad juridica de 30 anos y creditos fiscales"
-   },
-   "sources": [
-    "El Deber (Dec. 18)",
-    "La Razon (Dec. 18)",
-    "EJU (Dec. 18)",
-    "Infobae (Dec. 18)",
-    "La Palabra del Beni (Dec. 18)"
    ]
   },
   {
@@ -8504,9 +8517,78 @@
    ]
   }
  ],
- "edition": "2026-12-19 04:41 JST",
+ "edition": "2026-12-19 05:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "bolivia-investment-law-promulgated-dec18",
+   "region": "South America",
+   "place": "La Paz, Bolivia",
+   "field": "Economy / Law",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bolivia promulgates investment law with 30-year legal-stability contracts and new Proinversion agency",
+    "ja": "ボリビア、30年の法的安定契約を含む投資法を公布　新機関Proinversion創設",
+    "es": "Bolivia promulga la Ley de Inversiones con estabilidad juridica de 30 anos y la agencia Proinversion"
+   },
+   "summary": {
+    "en": "President Rodrigo Paz on Dec. 18 promulgated Bolivia's Investment Law at the Palacio Quemado in La Paz, after the lower house approved it on Dec. 10 and the Senate sanctioned it on Dec. 16. The final text has 33 articles, down from 103 in the original bill, and passed by more than two-thirds; it creates the Proinversion Bolivia agency and a single investment window, guarantees profit transfers abroad, offers tax incentives including a 25-50% credit against the business-profits tax, and allows contracts fixing conditions for up to 30 years. Abolition of the large-fortunes tax was dropped and must be handled separately. Vice-Minister Oscar Navarro estimated first investment signals in six to eight months and concrete results in two to three years; the Economy Ministry has 180 days to approve the national investment plan.",
+    "ja": "ボリビアのロドリゴ・パス大統領は12月18日、ラパスの大統領府で投資法を公布した。下院が12月10日、上院が12月16日に可決した。最終法文は当初の103条から33条に縮小され、3分の2超の賛成で成立。投資促進機関Proinversion Boliviaと一元窓口を創設し、利益の国外送金を保証、法人利益税への25〜50％税額控除などの優遇と、最長30年の条件固定契約を認める。大富裕層税の廃止は外され別途審議となる。ナバロ次官は投資の兆しは6〜8か月、具体的成果は2〜3年と見積もり、経済省は180日以内に国家投資計画を承認する。",
+    "es": "El presidente Rodrigo Paz promulgo el 18 de diciembre la Ley de Inversiones en el Palacio Quemado de La Paz, tras su aprobacion en Diputados el 10 de diciembre y su sancion en el Senado el 16. El texto final tiene 33 articulos, frente a los 103 del proyecto original, y fue aprobado por mas de dos tercios; crea Proinversion Bolivia y una Ventanilla Unica de Inversiones, garantiza la transferencia de utilidades al exterior, ofrece incentivos tributarios y permite contratos de estabilidad de hasta 30 anos. La eliminacion del Impuesto a las Grandes Fortunas quedo fuera. El viceministro Oscar Navarro estimo primeras senales en seis a ocho meses y resultados concretos en dos a tres anos."
+   },
+   "sources": [
+    "ABI (Dec. 18)",
+    "El Deber (Dec. 18)",
+    "Vision 360 (Dec. 18)",
+    "Red Uno (Dec. 18)"
+   ]
+  },
+  {
+   "id": "russia-southeast-asia-recruits-500-dec18",
+   "region": "Asia",
+   "place": "Thailand / Philippines / Indonesia",
+   "field": "War / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "About 500 Southeast Asians recruited for Russia's war in Ukraine, Reuters investigation finds",
+    "ja": "東南アジアから約500人がロシア側で参戦へ勧誘＝ロイター調査",
+    "th": "ชาวเอเชียตะวันออกเฉียงใต้ราว 500 คนถูกชักชวนไปรบให้รัสเซีย รอยเตอร์สเผย"
+   },
+   "summary": {
+    "en": "Moscow has recruited about 500 Southeast Asian nationals to fight in Ukraine, most of them during 2026 and often after promises of civilian construction or other noncombat work, Reuters reported on Dec. 18, citing Ukraine's government and four regional governments; the 500 figure is attributed to Kyiv. Thailand separately confirmed 35 Thai citizens recruited or deceived, with one confirmed dead and one missing, and Thai and Filipino officials have pursued repatriation efforts.",
+    "ja": "モスクワはウクライナで戦うため東南アジア出身者約500人を勧誘し、大半は2026年中で、建設など非戦闘の仕事を約束されたケースが多いとロイターが12月18日に報じた。ウクライナ政府と地域4政府が情報源で、500人という数字はキーウ側の主張。タイは自国民35人が勧誘・欺瞞を受けたと確認し、1人の死亡と1人の行方不明が判明、タイとフィリピンは帰国支援を進めている。",
+    "th": "รอยเตอร์สรายงานเมื่อ 18 ธันวาคมว่า มอสโกชักชวนชาวเอเชียตะวันออกเฉียงใต้ราว 500 คนไปรบในยูเครน ส่วนใหญ่ในปี 2026 มักด้วยคำสัญญางานก่อสร้างพลเรือน ตัวเลข 500 มาจากรัฐบาลยูเครน ไทยยืนยันพลเมือง 35 คนถูกชักชวนหรือหลอกลวง เสียชีวิต 1 คน สูญหาย 1 คน"
+   },
+   "sources": [
+    "Reuters via Cyprus Mail (Dec. 18)",
+    "Thai foreign minister via Jawawa (Dec. 18)",
+    "Lianhe Zaobao (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-warns-japan-taiwan-economic-deal-dec18",
+   "region": "Asia",
+   "place": "Beijing / Tokyo / Taipei",
+   "field": "Diplomacy / Trade",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China warns Japan not to 'cross the line' after Tokyo signs economic framework with Taiwan",
+    "ja": "中国、台湾と経済枠組みに署名した日本に「一線を越えるな」と警告",
+    "zh": "中国警告日本勿「越线」：东京与台湾签署经济框架协议"
+   },
+   "summary": {
+    "en": "China reacted angrily on Dec. 18 to Japan signing an economic framework agreement with Taiwan covering semiconductors, artificial intelligence, disaster-risk management, digital trade and supply-chain resilience, warning Tokyo not to cross the line, Deutsche Welle reported. The deal was also listed in a Dec. 18 Asian technology roundup. It is distinct from Beijing's separate criticism the same day of Japan's new security documents.",
+    "ja": "中国は12月18日、日本が台湾と半導体、AI、防災、デジタル貿易、サプライチェーン強靱化などを対象とする経済枠組み協定に署名したことに反発し、東京に「一線を越えるな」と警告した（ドイチェ・ヴェレ）。同日のアジア技術動向まとめにも協定が掲載された。日本の新たな安全保障文書への中国の批判とは別の件である。",
+    "zh": "据德国之声报道，中国12月18日对日本与台湾签署涵盖半导体、人工智能、防灾、数字贸易和供应链韧性的经济框架协议表示愤怒，警告东京不要「越线」。"
+   },
+   "sources": [
+    "Deutsche Welle via ABP Live (Dec. 18)",
+    "Computing Asian Tech Roundup (Dec. 18)"
+   ]
+  },
   {
    "id": "un-unifil-withdrawal-vote-dec18",
    "region": "Middle East",
@@ -22877,17 +22959,21 @@
    "date": "2026-12-15",
    "tag": "REPORTED",
    "headline": {
-    "en": "Mexico freezes accounts of 16 people and firms; press names Nuevo León governor, who denies his accounts are blocked",
-    "ja": "メキシコ、16人・法人の口座を凍結　地元紙はヌエボ・レオン州知事を名指し、知事は否定"
+    "en": "Mexico freezes over 1.8 billion pesos linked to Nuevo Leon public-funds probe; governor claims court unblocked accounts",
+    "ja": "メキシコ、ヌエボレオン州公金疑惑で18億ペソ超を凍結　知事は裁判所の解除主張",
+    "es": "Mexico congela mas de 1.800 millones de pesos por presuntas irregularidades en Nuevo Leon; gobernador afirma desbloqueo judicial"
    },
    "summary": {
-    "en": "The finance ministry's UIF confirmed on Dec 15 it added 16 persons (8 individuals, 8 companies, across 5 states) to the blocked-persons list at the federal auditor's request, suspending all financial operations as a preventive measure that does not imply a definitive determination of responsibility. Mexican press names Nuevo León governor Samuel García among them; García said his accounts remain active.",
-    "ja": "財務省の金融情報部（UIF）は12月15日、連邦監査院の要請で5州にわたる16者（個人8人・法人8社）を凍結対象リストに追加し、全金融取引を停止したと確認した。予防措置で責任の最終判断ではないとしている。メキシコ紙はヌエボ・レオン州のサムエル・ガルシア知事をその一人と報じたが、知事は口座は使えると否定した。"
+    "en": "Mexico's Financial Intelligence Unit (UIF) said on Dec. 18 it had immobilized more than 1.8 billion pesos belonging to four persons -- two individuals and two companies -- in Nuevo Leon, placed on the blocked-persons list at the federal auditor ASF's request over alleged irregularities in public funds, suspending all their financial operations. The Finance Ministry stressed the freeze is a preventive administrative measure, not a determination of responsibility. Governor Samuel Garcia, whose father and linked firms are named in reporting, said a judge granted a provisional suspension to unblock the accounts; that claim had not been confirmed by the UIF in the reports. The finance ministry's UIF confirmed on Dec 15 it added 16 persons (8 individuals, 8 companies, across 5 states) to the blocked-persons list at the federal auditor's request, suspending all financial operations as a preventive measure that does not imply a definitive determination of responsibility. Mexican press names Nuevo León governor Samuel García among them; García said his accounts remain active.",
+    "ja": "メキシコ金融情報機関UIFは12月18日、ヌエボレオン州の個人2人と企業2社の計18億ペソ超を、連邦会計検査院ASFの要請で公金不正疑惑のため凍結し、全金融取引を停止したと発表した。財務省は予防的行政措置であり責任の認定ではないと強調。父親と関連企業が報じられたサムエル・ガルシア知事は、裁判官が口座凍結解除の暫定措置を認めたと主張したが、UIFの確認は報じられていない。財務省の金融情報部（UIF）は12月15日、連邦監査院の要請で5州にわたる16者（個人8人・法人8社）を凍結対象リストに追加し、全金融取引を停止したと確認した。予防措置で責任の最終判断ではないとしている。メキシコ紙はヌエボ・レオン州のサムエル・ガルシア知事をその一人と報じたが、知事は口座は使えると否定した。"
    },
    "sources": [
     "El Financiero",
     "Milenio",
-    "EFE via Infobae"
+    "EFE via Infobae",
+    "El Economista (Dec. 18)",
+    "Infobae Mexico (Dec. 18)",
+    "SHCP/UIF communique (Dec. 18)"
    ]
   },
   {
