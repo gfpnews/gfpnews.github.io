@@ -1,6 +1,71 @@
 {
  "briefs": [
   {
+   "id": "mexico-inegi-human-rights-census-dec16",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Society",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico human-rights bodies handled 461,711 services in 2025, up 21.6%, but sanctions on officials fell 31.8%, INEGI census says",
+    "ja": "メキシコの人権機関、2025年の対応件数は46万1,711件で21.6%増　公務員への制裁は31.8%減とINEGI調査",
+    "es": "Organismos de derechos humanos atendieron 461.711 servicios en 2025, 21,6% mas, pero las sanciones a funcionarios cayeron 31,8%, segun el INEGI"
+   },
+   "sources": [
+    "INEGI census via RRC Noticias (Dec. 17)",
+    "EFE via Infobae (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-streaming-film-investment-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Culture",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German Bundestag decides large streaming providers must invest at least 8% of revenue in German film industry (single chain)",
+    "ja": "ドイツ連邦議会、大手配信事業者に売上の8%以上のドイツ映画産業への投資を義務付け（単一系統）",
+    "de": "Bundestag beschliesst: Grosse Streaming-Anbieter muessen mindestens 8 Prozent ihrer Einnahmen in die deutsche Filmindustrie investieren"
+   },
+   "sources": [
+    "Dagens.de citing ZDF heute (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-raizen-restructuring-dec18",
+   "region": "South America",
+   "place": "Sao Paulo, Brazil",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Raizen concludes out-of-court recovery and capital restructuring, described as Brazil's largest; Braskem gets 30 days for definitive plan",
+    "ja": "ブラジルのRaizen、国内最大とされる裁判外再生と資本再編を完了　Braskemは最終計画提出に30日の猶予",
+    "pt": "Raizen conclui recuperacao extrajudicial e reestruturacao de capital; Braskem tem 30 dias para plano definitivo"
+   },
+   "sources": [
+    "UOL Economia (Dec. 18)"
+   ]
+  },
+  {
+   "id": "south-africa-g20-nigeria-kenya-dec17",
+   "region": "Africa",
+   "place": "Pretoria, South Africa",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa criticises Nigeria and Kenya for silence over its exclusion from US-hosted G20 summit, foreign minister Lamola says",
+    "ja": "南アフリカ、米国主催G20からの排除への沈黙でナイジェリアとケニアを批判　ラモラ外相",
+    "fr": "L'Afrique du Sud reproche au Nigeria et au Kenya leur silence sur son exclusion du G20 organise par les Etats-Unis"
+   },
+   "sources": [
+    "RadioTamTam Africa (Dec. 18)"
+   ]
+  },
+  {
    "id": "uae-stocks-oil-tanker-attacks-dec18",
    "region": "Middle East",
    "place": "Abu Dhabi, UAE",
@@ -8082,9 +8147,124 @@
    ]
   }
  ],
- "edition": "2026-12-19 00:41 JST",
+ "edition": "2026-12-19 01:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "anthropic-claude-conjectures-biology-dec17",
+   "region": "North America",
+   "place": "San Francisco, United States",
+   "field": "Science",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Anthropic publishes hundreds of AI-generated biology 'conjectures', offers up to $100 million to test them",
+    "ja": "Anthropic、AIが生成した生物学の「予想」数百件を公開　検証に最大1億ドルの助成金",
+    "es": "Anthropic publica cientos de 'conjeturas' de biologia generadas por IA y ofrece hasta 100 millones de dolares para probarlas"
+   },
+   "summary": {
+    "en": "Anthropic on Dec. 17 launched Claude Conjectures, an open catalog of several hundred biological research candidates identified by thousands of Claude agents scanning public genomic and protein-structure data, and offered up to $100 million in grants for outside scientists to test them. The company stresses the conjectures are supported by computational analysis but not yet experimentally confirmed; its own lab reports preliminary evidence for four, including FRIDGE, a family of RNA-guided DNA-cutting enzymes. Accepted academic or nonprofit projects receive $120,000 in cash and $100,000 in Claude credits, with reviews starting in January.",
+    "ja": "Anthropicは12月17日、数千のClaudeエージェントが公開ゲノム・タンパク質構造データを走査して見つけた生物学研究候補数百件の公開カタログ「Claude Conjectures」を発表し、外部科学者による検証に最大1億ドルの助成金を提示した。同社は、これらは計算解析で裏付けられてはいるが実験では未確認だと強調する。自社ラボでは、RNA誘導型DNA切断酵素群FRIDGEを含む4件で予備的証拠が得られたという。採択された大学・非営利プロジェクトには現金12万ドルとClaudeクレジット10万ドルが支給され、審査は1月に始まる。",
+    "es": "Anthropic lanzo el 17 de diciembre Claude Conjectures, un catalogo abierto de varios cientos de candidatos de investigacion biologica identificados por miles de agentes Claude que escanearon datos publicos genomicos y de estructuras proteicas, y ofrecio hasta 100 millones de dolares en becas para que cientificos externos los prueben. La empresa subraya que las conjeturas estan respaldadas por analisis computacional pero aun no confirmadas experimentalmente; su propio laboratorio reporta evidencia preliminar para cuatro, incluida FRIDGE, una familia de enzimas cortadoras de ADN guiadas por ARN."
+   },
+   "sources": [
+    "Nature (Dec. 17)",
+    "Reuters (Dec. 17)",
+    "Wired (Dec. 17)"
+   ]
+  },
+  {
+   "id": "france-bank-growth-forecast-cut-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bank of France cuts 2026 growth forecast to 0.2% and 2027 to 0.5%, lifts 2027 inflation to 2.9%",
+    "ja": "フランス銀行、2026年成長率見通しを0.2%、2027年を0.5%に下方修正　2027年インフレ率は2.9%へ",
+    "fr": "La Banque de France abaisse sa prevision de croissance a 0,2% en 2026 et 0,5% en 2027, inflation 2027 a 2,9%"
+   },
+   "summary": {
+    "en": "The Bank of France on Dec. 18 cut its growth forecast for 2026 to 0.2% from 0.4% in September and for 2027 to 0.5% from 0.9%, in line with the government, before accelerating to 1.0% in 2028 and 1.2% in 2029. It raised its 2027 inflation forecast to 2.9% from 1.9%, sees the public deficit at 5.5% of GDP in 2026 and 5.4% in 2027 (government target 5%), and unemployment peaking at 8.4% in 2027. The bank cited a renewed energy-price surge linked to the Middle East conflict, higher borrowing costs and political uncertainty less than five months before the 2027 presidential election.",
+    "ja": "フランス銀行は12月18日、2026年の成長率見通しを9月時点の0.4%から0.2%へ、2027年を0.9%から政府見通しと同じ0.5%へ下方修正した。その後は2028年1.0%、2029年1.2%へ加速するとみる。2027年のインフレ率見通しは1.9%から2.9%へ引き上げ、財政赤字は2026年GDP比5.5%、2027年5.4%（政府目標は5%）、失業率は2027年に8.4%でピークと予測した。中東紛争に伴うエネルギー価格の再上昇、借入コストの上昇、2027年大統領選まで5か月を切った政治的不確実性を理由に挙げた。",
+    "fr": "La Banque de France a abaisse le 18 decembre sa prevision de croissance pour 2026 a 0,2% contre 0,4% en septembre, et pour 2027 a 0,5% contre 0,9%, en ligne avec le gouvernement, avant une acceleration a 1,0% en 2028 et 1,2% en 2029. Elle a releve sa prevision d'inflation 2027 a 2,9% contre 1,9%, voit le deficit public a 5,5% du PIB en 2026 et 5,4% en 2027, et le chomage culminant a 8,4% en 2027."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "AFP via Fortuneo (Dec. 18)",
+    "Le Figaro (Dec. 18)"
+   ]
+  },
+  {
+   "id": "hormuz-navig8-prestige-tanker-dec17",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Singapore-flagged tanker MT NAVIG8 PRESTIGE JKB targeted by unknown projectile in Hormuz on Dec. 17; all 15 Indian crew safe, India says",
+    "ja": "シンガポール船籍タンカー「NAVIG8 PRESTIGE JKB」、12月17日にホルムズ海峡で正体不明の飛翔体に狙われる　インド人船員15人全員無事とインド政府",
+    "hi": "होर्मुज जलडमरूमध्य में सिंगापुर ध्वज वाले टैंकर पर अज्ञात प्रक्षेप्य से हमला, 15 भारतीय नाविक सुरक्षित"
+   },
+   "summary": {
+    "en": "India's shipping minister Sarbananda Sonowal said on Dec. 18 that the Singapore-flagged crude tanker MT NAVIG8 PRESTIGE JKB, carrying 15 Indian seafarers, was targeted in an unknown projectile attack while transiting the Strait of Hormuz on Dec. 17, and that all 15 Indian nationals and the entire crew were safe and accounted for. The statement did not specify the source of the attack, the projectile type or whether the tanker was damaged. It is the latest in a string of attacks on commercial vessels in and around Hormuz and the Gulf of Oman in recent weeks.",
+    "ja": "インドのソノワル海運相は12月18日、インド人船員15人を乗せたシンガポール船籍の原油タンカー「MT NAVIG8 PRESTIGE JKB」が12月17日にホルムズ海峡を通過中、正体不明の飛翔体による攻撃の標的になったと発表した。インド人15人を含む乗組員全員が無事で安否が確認されたという。攻撃の主体、飛翔体の種類、船体の損傷の有無は明らかにされていない。ここ数週間、ホルムズ海峡とオマーン湾周辺で商船への攻撃が相次いでいる。",
+    "hi": "भारत के जहाजरानी मंत्री सर्बानंद सोनोवाल ने 18 दिसंबर को कहा कि 15 भारतीय नाविकों को ले जा रहे सिंगापुर ध्वज वाले कच्चे तेल के टैंकर MT NAVIG8 PRESTIGE JKB को 17 दिसंबर को होर्मुज जलडमरूमध्य से गुजरते समय अज्ञात प्रक्षेप्य हमले का निशाना बनाया गया, और सभी 15 भारतीय नागरिक व पूरा चालक दल सुरक्षित है।"
+   },
+   "sources": [
+    "The Hindu / PTI (Dec. 18)",
+    "Gulf News (Dec. 18)",
+    "Outlook India (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-current-account-nov-dec18",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil posts $4.375 billion current-account deficit in November; federal tax take to November already beats all of 2025",
+    "ja": "ブラジル、11月の経常赤字は43億7,500万ドル　1〜11月の連邦税収はすでに2025年通年を上回る",
+    "pt": "Brasil registra deficit de US$ 4,375 bilhoes em transacoes correntes em novembro; arrecadacao ate novembro ja supera todo 2025"
+   },
+   "summary": {
+    "en": "Brazil's central bank reported on Dec. 18 a current-account deficit of $4.375 billion in November, after $3.966 billion in October. Federal tax and contribution revenue was R$253.923 billion in November, up 11.98% year on year, and the January-November total already exceeds the whole of 2025. The figures came a day after Congress approved the 2027 budget (R$7.5 trillion, with a record R$68.7 billion in parliamentary amendments) and the 2027 budget-guidelines law setting a primary-surplus target of R$73.22 billion, 0.5% of GDP, both now awaiting presidential sanction.",
+    "ja": "ブラジル中央銀行は12月18日、11月の経常収支が43億7,500万ドルの赤字だったと発表した。10月は39億6,600万ドルの赤字だった。11月の連邦税・社会保険料収入は2,539億2,300万レアルで前年同月比11.98%増、1〜11月累計はすでに2025年通年を上回った。前日には議会が2027年予算（7.5兆レアル、議員修正枠は過去最高の687億レアル）と、基礎的財政黒字目標をGDP比0.5%の732億2,000万レアルとする2027年予算指針法を可決しており、いずれも大統領の裁可待ちである。",
+    "pt": "O Banco Central informou em 18 de dezembro deficit de US$ 4,375 bilhoes nas transacoes correntes em novembro, apos US$ 3,966 bilhoes em outubro. A arrecadacao federal com impostos e contribuicoes somou R$ 253,923 bilhoes no mes, alta de 11,98% ante o mesmo periodo do ano anterior, e o acumulado ate novembro ja supera todo o montante de 2025."
+   },
+   "sources": [
+    "UOL Economia (Dec. 18)",
+    "Banco Central via Investalk/BB (Dec. 18)",
+    "Agencia Brasil via HS Diario (Dec. 18)"
+   ]
+  },
+  {
+   "id": "somalia-electoral-laws-boycott-dec16",
+   "region": "Africa",
+   "place": "Mogadishu, Somalia",
+   "field": "Politics",
+   "date": "2026-12-16",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Somalia parliament passes closed-list electoral laws 167-3 and 169-2 despite boycott by 102 lawmakers",
+    "ja": "ソマリア議会、議員102人のボイコットの中で拘束名簿式の選挙法改正を167対3・169対2で可決",
+    "ar": "برلمان الصومال يقر قوانين انتخابية بنظام القائمة المغلقة رغم مقاطعة 102 نائب"
+   },
+   "summary": {
+    "en": "Both houses of Somalia's federal parliament, sitting jointly in Mogadishu on Dec. 16, approved amendments to the National Electoral Law by 167 votes to 3 with one abstention and to the political associations and parties law by 169 to 2, with 171 members present. The changes make the whole country a single constituency with closed party lists and require 10% of the federal vote to qualify as a national party; citizens would directly elect local councils, state assemblies and both federal houses, which would choose the president. A group of 102 lawmakers boycotted the sitting and called it illegal. The bills await presidential assent; the electoral commission has scheduled parliamentary polls for April 15, 2027 and a presidential vote for May 15.",
+    "ja": "ソマリア連邦議会の両院は12月16日、モガディシュで合同会議を開き、国家選挙法改正を賛成167・反対3・棄権1、政治結社・政党法改正を169対2で可決した。出席は171人だった。改正により全国が単一選挙区となり拘束名簿式比例代表制を導入、全国政党の認定には連邦選挙で10%の得票が必要になる。国民は地方議会、州議会、連邦議会両院を直接選挙し、大統領はそれらが選ぶ。議員102人は会議をボイコットし違法だと主張した。法案は大統領の裁可待ちで、選挙委員会は議会選挙を2027年4月15日、大統領選挙を5月15日に予定している。",
+    "ar": "اقر مجلسا البرلمان الفيدرالي الصومالي في جلسة مشتركة بمقديشو في 16 ديسمبر تعديلات قانون الانتخابات الوطني باغلبية 167 صوتا مقابل 3 وامتناع واحد، وقانون الجمعيات والاحزاب السياسية باغلبية 169 مقابل 2، بحضور 171 عضوا. وتجعل التعديلات البلاد كلها دائرة انتخابية واحدة بنظام القوائم المغلقة، وتشترط 10% من الاصوات للاعتراف بالحزب وطنيا، بينما قاطع 102 نائب الجلسة ووصفوها بغير القانونية."
+   },
+   "sources": [
+    "Somalia Today (Dec. 16)",
+    "Somali Guardian (Dec. 16)",
+    "Vozia Africa (Dec. 18)"
+   ]
+  },
   {
    "id": "japan-hokkaido-quake-m72-dec18",
    "region": "Asia",
