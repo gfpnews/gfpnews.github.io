@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "india-delhi-cwg-acquittal-dec17",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Courts",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Delhi court acquits all five in 2010 Commonwealth Games lanyard case, finding no gain or loss",
+    "ja": "デリー裁判所、2010年コモンウェルス大会ストラップ事件で5人全員に無罪"
+   },
+   "sources": [
+    "Tribune India (PTI)",
+    "Republic World (ANI)"
+   ]
+  },
+  {
    "id": "japan-nikkei-morning-dec18",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -14,21 +30,6 @@
    "sources": [
     "Nikkei",
     "Reuters Japan"
-   ]
-  },
-  {
-   "id": "canada-india-cepa-dec17",
-   "region": "North America",
-   "place": "Ottawa, Canada",
-   "field": "Trade",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Carney hails Canada-India pact: duties scrapped on 97.77% of Canadian tariff lines, signing eyed in 2027 (single source)",
-    "ja": "カーニー首相、カナダ・インド協定を評価　関税品目の97.77%で撤廃、2027年署名目指す（単一出典）"
-   },
-   "sources": [
-    "Outlook India"
    ]
   },
   {
@@ -6388,7 +6389,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 12:41 JST",
+ "edition": "2026-12-18 13:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6406,8 +6407,8 @@
     "ko": "일본은행, 정책금리 1.5%로 인상…7대 2 결정, 31년 만 최고 수준"
    },
    "summary": {
-    "en": "The Bank of Japan raised its policy rate by 25 basis points to about 1.50% from 1.25% on Dec. 18, the highest level since 1995, in a 7-2 vote, as it moved to head off inflation overshooting its 2% target. Board members Toichiro Asada and Ayano Sato dissented, preferring to assess the effects of past hikes. It was the third hike of 2026, after June and September — three hikes in one year for the first time since 1989. The decision came hours after November core inflation accelerated to 2.6%. The dollar traded around 161.30 yen after the announcement, down about 0.16% on the day. Governor Kazuo Ueda was to hold a news conference at 15:30 JST.",
-    "ja": "日本銀行は12月18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度へ0.25ポイント引き上げることを7対2の賛成多数で決めた。1995年以来約31年ぶりの高水準で、物価上昇が2%目標を上回るリスクに対応する。浅田統一郎委員と佐藤綾野委員は、これまでの利上げの影響を見極めたいとして反対した。利上げは6月、9月に続き今年3回目で、1年で3回は1989年以来37年ぶり。同日朝には11月のコアCPIが2.6%上昇と発表されていた。発表後のドル円は161円30銭前後で推移した。植田和男総裁は同日15時30分から記者会見する予定。",
+    "en": "The Bank of Japan raised its policy rate by 25 basis points to about 1.50% from 1.25% on Dec. 18, the highest level since 1995, in a 7-2 vote, as it moved to head off inflation overshooting its 2% target. Board members Toichiro Asada and Ayano Sato dissented, preferring to assess the effects of past hikes. It was the third hike of 2026, after June and September — three hikes in one year for the first time since 1989. The decision came hours after November core inflation accelerated to 2.6%. The dollar traded around 161.30 yen after the announcement, down about 0.16% on the day. Governor Kazuo Ueda was to hold a news conference at 15:30 JST. The benchmark 10-year government bond yield rose 6 basis points to 2.715% in early trading.",
+    "ja": "日本銀行は12月18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度へ0.25ポイント引き上げることを7対2の賛成多数で決めた。1995年以来約31年ぶりの高水準で、物価上昇が2%目標を上回るリスクに対応する。浅田統一郎委員と佐藤綾野委員は、これまでの利上げの影響を見極めたいとして反対した。利上げは6月、9月に続き今年3回目で、1年で3回は1989年以来37年ぶり。同日朝には11月のコアCPIが2.6%上昇と発表されていた。発表後のドル円は161円30銭前後で推移した。植田和男総裁は同日15時30分から記者会見する予定。長期金利の指標である10年物国債利回りは早朝取引で6ベーシスポイント上昇し2.715%となった。",
     "es": "El Banco de Japón subió el 18 de diciembre su tasa de política monetaria en 25 puntos básicos, del 1,25% al 1,50%, el nivel más alto desde 1995, por 7 votos a 2, para evitar que la inflación supere su objetivo del 2%. Es la tercera subida de 2026, algo no visto desde 1989. El gobernador Kazuo Ueda ofrecerá una rueda de prensa a las 15:30 hora de Tokio."
    },
    "sources": [
@@ -6416,6 +6417,95 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "germany-defence-package-207bn-dec16",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Defence",
+   "date": "2026-12-16",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Germany clears €20.7 billion defence package: Taurus NEO missiles and 75 Leopard 2A8 tanks",
+    "ja": "ドイツ、207億ユーロの防衛装備パッケージ承認　タウルスNEOとレオパルト2A8戦車75両",
+    "de": "Deutschland gibt Verteidigungspaket über 20,7 Milliarden Euro frei: Taurus NEO und 75 Leopard 2A8"
+   },
+   "summary": {
+    "en": "The Bundestag Budget Committee approved 15 Bundeswehr projects worth about €20.7 billion on Dec. 16, its last regular session of 2026, taking the year's approvals to 93 projects and roughly €60.5 billion. Reported items include over €2.2 billion for a first Taurus NEO cruise-missile lot via OCCAR with Spain and Sweden, about €2 billion for 75 Leopard 2A8 tanks — signing conditional on the state taking a stake in maker KNDS — plus Patriot modernisation and two early-warning satellites. Approval is not delivery; several timelines run into the 2030s.",
+    "ja": "ドイツ連邦議会の予算委員会は12月16日、2026年最後の定例会合で連邦軍の15事業、総額約207億ユーロを承認した。今年の承認は累計93事業、約605億ユーロとなった。内訳には、スペイン・スウェーデンと共同でOCCAR経由で調達するタウルスNEO巡航ミサイル初回分22億ユーロ超、レオパルト2A8戦車75両の約20億ユーロ（契約は国がメーカーKNDSに出資することが条件）、パトリオット近代化、早期警戒衛星2基などが含まれる。承認は納入を意味せず、複数の事業は2030年代まで続く。",
+    "de": "Der Haushaltsausschuss des Bundestags hat am 16. Dezember 15 Bundeswehr-Projekte im Wert von rund 20,7 Milliarden Euro gebilligt; damit steigen die Bewilligungen 2026 auf 93 Projekte und etwa 60,5 Milliarden Euro. Berichtet werden über 2,2 Milliarden Euro für ein erstes Taurus-NEO-Los über die OCCAR mit Spanien und Schweden sowie rund 2 Milliarden Euro für 75 Leopard 2A8, deren Vertrag an eine Staatsbeteiligung an KNDS geknüpft ist."
+   },
+   "sources": [
+    "German Defence Ministry via LB.ua",
+    "Militarnyi"
+   ]
+  },
+  {
+   "id": "kenya-moyale-displaced-63925-dec17",
+   "region": "Africa",
+   "place": "Moyale, Kenya",
+   "field": "Humanitarian",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nearly 64,000 displaced at Kenya-Ethiopia border town Moyale, measles spreading in shelters",
+    "ja": "ケニア・エチオピア国境モヤレで約6万4,000人が避難　避難所では麻疹が拡大",
+    "es": "Casi 64.000 desplazados en Moyale, en la frontera entre Kenia y Etiopía; el sarampión se propaga en los refugios"
+   },
+   "summary": {
+    "en": "Intercommunal fighting that began on Oct. 18 on the Ethiopian side of the border has displaced 63,925 people in and around Moyale, in Kenya's Marsabit County, with 9 dead, 27 injured and 11 missing from stray fire, OCHA said in a flash update on Dec. 17 (figures as of Dec. 7). A Nov. 26 ceasefire is holding, but overcrowded shelters have produced at least 173 measles cases including 3 deaths, prompting vaccination in four wards. Aid partners need US$28.9 million, about 75% of it still unfunded.",
+    "ja": "10月18日にエチオピア側で始まった民族間衝突により、ケニア北部マルサビット郡モヤレ周辺では6万3,925人が避難し、流れ弾などで9人が死亡、27人が負傷、11人が行方不明となっている。国連OCHAが12月17日の速報（数値は12月7日時点）で発表した。11月26日の停戦は維持されているが、過密な避難所では麻疹が少なくとも173例（死者3人）発生し、4地区でワクチン接種が始まった。支援には2,890万ドルが必要で、約75%が未調達だ。",
+    "es": "Los combates intercomunitarios iniciados el 18 de octubre en el lado etíope de la frontera han desplazado a 63.925 personas en Moyale y sus alrededores, en el condado keniano de Marsabit, con 9 muertos, 27 heridos y 11 desaparecidos, según una actualización de OCHA del 17 de diciembre. El alto el fuego del 26 de noviembre se mantiene, pero el hacinamiento ha provocado al menos 173 casos de sarampión, con 3 muertes. Se necesitan 28,9 millones de dólares, con cerca del 75% sin financiar."
+   },
+   "sources": [
+    "OCHA flash update via EFE/Swissinfo",
+    "AICS Nairobi"
+   ]
+  },
+  {
+   "id": "brazil-banco-master-moraes-2027-dec17",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Courts / Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Supreme Court pushes Banco Master/Moraes procedure decision into 2027",
+    "ja": "ブラジル最高裁、バンコ・マスター事件のモラエス判事関連手続き判断を2027年へ先送り",
+    "pt": "STF empurra para 2027 decisão sobre procedimento do caso Banco Master envolvendo Moraes"
+   },
+   "summary": {
+    "en": "Supreme Court president Edson Fachin ordered the Prosecutor-General's Office on Dec. 17 to comment on the procedural question in Petition 16.662, which holds Federal Police material from ex-Banco Master owner Daniel Vorcaro's phone allegedly involving Justice Alexandre de Moraes. The office has a 15-day deadline, but the court recess from Dec. 20 suspends the count, so the plenary decision slips to 2027 with no date set. A partial vote from September stands at 4-3 against joining the Moraes-related and Mendonca-related procedures; no merits ruling has been made.",
+    "ja": "ブラジル連邦最高裁のファシン長官は12月17日、バンコ・マスター元オーナー、ダニエル・ヴォルカロ氏の携帯電話から連邦警察が得た資料にモラエス判事が関係するとされる請願16.662の手続き問題について、検察庁に見解を求めた。期限は15日だが、12月20日からの司法休暇で日数計算が止まるため、本会議の判断は2027年にずれ込む。9月時点の途中投票は、モラエス関連とメンドンサ関連の手続きを併合しない案が4対3で優勢で、本案の判断はまだない。",
+    "pt": "O presidente do STF, Edson Fachin, determinou em 17 de dezembro que a Procuradoria-Geral da República se manifeste sobre a questão processual da Petição 16.662, que reúne material da Polícia Federal do celular do ex-dono do Banco Master, Daniel Vorcaro, supostamente envolvendo o ministro Alexandre de Moraes. O prazo é de 15 dias, mas o recesso a partir de 20 de dezembro suspende a contagem, empurrando a decisão do plenário para 2027. O placar parcial de setembro é de 4 a 3 contra a junção dos procedimentos."
+   },
+   "sources": [
+    "Times Brasil / CNBC",
+    "UOL"
+   ]
+  },
+  {
+   "id": "canada-india-cepa-confirmed-dec17",
+   "region": "Asia",
+   "place": "Ottawa, Canada / New Delhi, India",
+   "field": "Trade",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Canada-India trade pact confirmed: duties scrapped on 97.77% of Canadian tariff lines, signing eyed in 2027",
+    "ja": "カナダ・インド貿易協定を確認　カナダ関税品目の97.77%で撤廃、2027年署名目指す",
+    "hi": "कनाडा-भारत व्यापार समझौता पुष्ट: कनाडा की 97.77% टैरिफ लाइनों पर शुल्क समाप्त, 2027 में हस्ताक्षर का लक्ष्य"
+   },
+   "summary": {
+    "en": "Canada and India concluded negotiations on a Comprehensive Economic Partnership Agreement on Dec. 12, Prime Minister Carney reaffirmed on Dec. 17 and Prime Minister Modi cited on Dec. 18. Canada will eliminate duties on 97.77% of tariff lines, covering 99.64% of trade value, with 97.16% of lines duty-free on entry into force; India offers preferential access on 84% of its lines, covering 96.6% of trade value, with dairy, poultry and meat excluded. Both sides aim to sign in 2027 and target about CAD 70 billion in bilateral trade by 2030; the full text is not yet published.",
+    "ja": "カナダとインドは12月12日に包括的経済連携協定（CEPA）の交渉を妥結し、カーニー首相が12月17日に、モディ首相が18日にそれぞれ言及した。カナダは関税品目の97.77%（貿易額の99.64%）で関税を撤廃し、発効時に97.16%が無税となる。インドは品目の84%（貿易額の96.6%）で優遇アクセスを認め、乳製品・家禽・食肉は除外される。両国は2027年の署名を目指し、2030年までに二国間貿易を約700億カナダドルとする目標を掲げる。協定文は未公表。",
+    "hi": "कनाडा और भारत ने 12 दिसंबर को व्यापक आर्थिक साझेदारी समझौते (CEPA) पर वार्ता पूरी की; प्रधानमंत्री कार्नी ने 17 दिसंबर और प्रधानमंत्री मोदी ने 18 दिसंबर को इसकी पुष्टि की। कनाडा 97.77% टैरिफ लाइनों (व्यापार मूल्य का 99.64%) पर शुल्क समाप्त करेगा, जबकि भारत अपनी 84% लाइनों पर तरजीही पहुंच देगा। दोनों पक्ष 2027 में हस्ताक्षर और 2030 तक लगभग 70 अरब कनाडाई डॉलर के द्विपक्षीय व्यापार का लक्ष्य रखते हैं।"
+   },
+   "sources": [
+    "Outlook India",
+    "Moneycontrol",
+    "PIB via Avinews"
    ]
   },
   {
@@ -7182,21 +7272,23 @@
    "place": "Buenos Aires, Argentina",
    "field": "Politics / Economy",
    "date": "2026-12-17",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Argentina Senate approves amended 2027 budget 44-27 with 1 abstention, sending it back to Deputies; Super RIGI vote pending",
-    "ja": "アルゼンチン上院、2027年予算修正案を44対27（棄権1）で可決し下院へ差し戻し　Super RIGI採決は未了",
-    "es": "El Senado argentino aprueba el Presupuesto 2027 modificado con 44 votos a favor y lo devuelve a Diputados"
+    "en": "Argentina Senate approves 2027 budget 44-27 and Super RIGI 42-28, sending both back to Deputies",
+    "ja": "アルゼンチン上院、2027年予算案を44対27、投資優遇スーパーRIGIを42対28で可決　下院へ差し戻し",
+    "es": "El Senado argentino aprueba el presupuesto 2027 por 44 a 27 y el Súper RIGI por 42 a 28; ambos vuelven a Diputados"
    },
    "summary": {
-    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed. As of 00:37 ART on Dec. 18 the Senate was still debating Super RIGI with no final tally reported; the amended regime targets new-industry projects of at least US$1 billion (20% disbursed in two years, at least 20% local suppliers, 15% corporate tax, five-year adhesion, 30-year stability) and must return to Deputies if passed with changes.",
+    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed. After midnight the Senate also approved the Super RIGI investment-incentive regime in general by 42 votes to 28 with no abstentions, with amendments, so it too returns to the Chamber of Deputies for final sanction. The regime targets new-industry projects of at least US$1 billion, with at least 20% disbursed in the first two years; amendments include a 20% national-purchases quota, with local goods allowed to cost up to 15% above a comparable foreign offer.",
     "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。上院は17日22時42分（アルゼンチン時間）にSuper RIGI投資制度の審議を開始し、23時35分時点でも審議中で最終採決は報じられていない。修正案（最低投資10億ドル、最初の2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）は下院へ差し戻される。米国との戦略同盟・貿易協定の扱いは延期された。 12月18日0時37分（アルゼンチン時間）時点でも上院のSuper RIGI審議は続き、最終採決は報じられていない。修正案は最低10億ドルの新規産業投資（2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）が対象で、修正可決なら下院へ戻る。",
     "es": "El Senado argentino aprobo el Presupuesto 2027 modificado la noche del 17 de diciembre con 44 votos a favor y una abstencion; los informes difieren sobre los votos en contra (25 o 27). Las modificaciones devuelven el texto a Diputados, previsto para el 22 de diciembre. No se informo aun la votacion final del Super RIGI."
    },
    "sources": [
     "Infobae",
     "Forbes Argentina",
-    "La Nacion"
+    "La Nacion",
+    "C5N",
+    "TN"
    ]
   },
   {
@@ -7694,14 +7786,16 @@
     "zh": "美光季度营收创纪录达636.1亿美元，下一季指引680亿美元，并计划在纽约投资250亿美元建HBM封装厂"
    },
    "summary": {
-    "en": "Micron said on Dec. 17 that fiscal first-quarter revenue hit a record $63.61 billion, up from $54.23 billion the prior quarter and $13.64 billion a year earlier, with non-GAAP earnings of $39.93 a share, both above the high end of guidance and consensus. It guided fiscal second-quarter revenue to $68.0 billion plus or minus $1.5 billion. The same day it announced a $25 billion first US advanced-packaging site for high-bandwidth memory in Marcy, New York, targeting production from 2031 and about 18,000 total jobs including 3,000 direct ones.",
-    "ja": "Micronは12月17日、2027年度第1四半期の売上が過去最高の636.1億ドル（前四半期542.3億ドル、前年同期136.4億ドル）、調整後EPSが39.93ドルとなり、いずれも会社見通しの上限と市場予想を上回ったと発表した。第2四半期の売上見通しは680億ドル±15億ドル。同日、ニューヨーク州マーシーに250億ドルを投じて米国初のHBM向け先端後工程拠点を建設し、2031年の生産開始、直接雇用3,000人を含む計約18,000人の雇用を見込む計画も発表した。"
+    "en": "Micron said on Dec. 17 that fiscal first-quarter revenue hit a record $63.61 billion, up from $54.23 billion the prior quarter and $13.64 billion a year earlier, with non-GAAP earnings of $39.93 a share, both above the high end of guidance and consensus. It guided fiscal second-quarter revenue to $68.0 billion plus or minus $1.5 billion. The same day it announced a $25 billion first US advanced-packaging site for high-bandwidth memory in Marcy, New York, targeting production from 2031 and about 18,000 total jobs including 3,000 direct ones. The shares nevertheless fell about 8% in extended trading after the $68 billion guide fell short of some analyst estimates above $70 billion, and Nasdaq futures dropped about 1% in Asia.",
+    "ja": "Micronは12月17日、2027年度第1四半期の売上が過去最高の636.1億ドル（前四半期542.3億ドル、前年同期136.4億ドル）、調整後EPSが39.93ドルとなり、いずれも会社見通しの上限と市場予想を上回ったと発表した。第2四半期の売上見通しは680億ドル±15億ドル。同日、ニューヨーク州マーシーに250億ドルを投じて米国初のHBM向け先端後工程拠点を建設し、2031年の生産開始、直接雇用3,000人を含む計約18,000人の雇用を見込む計画も発表した。ただし680億ドルの見通しが700億ドル超の一部アナリスト予想に届かず、株価は時間外取引で約8%下落し、アジア時間のナスダック先物も約1%下げた。"
    },
    "sources": [
     "Micron (Globe Newswire)",
     "MarketWatch",
     "WSJ",
-    "Channel News Asia"
+    "Channel News Asia",
+    "CNBC-TV18",
+    "Straits Times"
    ]
   },
   {
@@ -9102,12 +9196,14 @@
     "ja": "ポーランド石油大手オルレンにサイバー攻撃、ガス取引停止　製油所は切り離し運転"
    },
    "summary": {
-    "en": "Polish refiner Orlen confirmed a cyberattack on its IT systems on Dec. 17, forcing its Plock refinery to disconnect from IT systems and run in island mode while refining continued, Reuters reported. Orlen halted gas trading on the Polish power exchange and warned card payments at some petrol stations could be disrupted. A spokesperson said the attack was probably from the East; attribution is a claim, not established.",
-    "ja": "ポーランドの石油会社オルレンは12月17日、ITシステムへのサイバー攻撃を確認し、プウォツク製油所をITから切り離して「アイランド」運転に移したとReutersが伝えた。精製は継続している。オルレンはポーランド電力取引所でのガス取引を停止し、一部給油所でカード決済が乱れる可能性を警告した。広報担当は「おそらく東から」と述べたが、帰属は主張であり確定していない。"
+    "en": "Polish refiner Orlen confirmed a cyberattack on its IT systems on Dec. 17, forcing its Plock refinery to disconnect from IT systems and run in island mode while refining continued, Reuters reported. Orlen halted gas trading on the Polish power exchange and warned card payments at some petrol stations could be disrupted. A spokesperson said the attack was probably from the East; attribution is a claim, not established. All 30 Orlen stations in Lithuania and 102 in Slovakia closed, and Poland's digital minister said 50 Polish stations were affected; by Thursday evening fuel dispensing at depots was resuming, with full restoration gradual and no agency having formally attributed the attack.",
+    "ja": "ポーランドの石油会社オルレンは12月17日、ITシステムへのサイバー攻撃を確認し、プウォツク製油所をITから切り離して「アイランド」運転に移したとReutersが伝えた。精製は継続している。オルレンはポーランド電力取引所でのガス取引を停止し、一部給油所でカード決済が乱れる可能性を警告した。広報担当は「おそらく東から」と述べたが、帰属は主張であり確定していない。リトアニアのオルレン全30店とスロバキアの102店が閉鎖し、ポーランドのデジタル相は国内50店が影響を受けたと述べた。17日夜には貯油施設での燃料出荷が再開し始めたが、全面復旧は段階的で、攻撃の帰属を公式に断定した機関はない。"
    },
    "sources": [
     "Reuters",
-    "TVP World"
+    "TVP World",
+    "PAP via SecNews",
+    "Channel News Asia / Reuters"
    ]
   },
   {
@@ -10250,14 +10346,15 @@
     "ja": "東京・小岩の29階建てマンションでゴンドラ落下、作業員3人死亡"
    },
    "summary": {
-    "en": "Three male workers in their 20s to 50s died after a work gondola fell to around the sixth floor of a 29-storey apartment building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, with the emergency call made at about 10:50 a.m. on Dec. 17, Asahi, FNN and Nikkei (Kyodo) reported. The men were doing exterior-wall work; the third worker, earlier reported critical, was also confirmed dead, bringing the toll to three, and police are investigating the cause, including possible professional negligence.",
-    "ja": "17日午前10時50分ごろ、JR小岩駅から南約200メートルの江戸川区南小岩の29階建てマンションで作業用ゴンドラが6階部分へ落下し、外壁工事中だった20〜50代の男性作業員3人が死亡した（朝日新聞、FNN、日経＝共同）。重体と報じられていた3人目も死亡が確認され、死者は計3人となった。警視庁は業務上過失致死の疑いも視野に原因を調べている。"
+    "en": "Three male workers in their 20s to 50s died after a work gondola fell to around the sixth floor of a 29-storey apartment building in Minami-Koiwa, Edogawa Ward, about 200 metres south of JR Koiwa Station, with the emergency call made at about 10:50 a.m. on Dec. 17, Asahi, FNN and Nikkei (Kyodo) reported. The men were doing exterior-wall work; the third worker, earlier reported critical, was also confirmed dead, bringing the toll to three, and police are investigating the cause, including possible professional negligence. On Dec. 18 investigators found the gondola's suspension wire had snapped, and Tokyo police conducted an on-site inspection on suspicion of professional negligence causing death; the crew had been installing guide rails for the gondola.",
+    "ja": "17日午前10時50分ごろ、JR小岩駅から南約200メートルの江戸川区南小岩の29階建てマンションで作業用ゴンドラが6階部分へ落下し、外壁工事中だった20〜50代の男性作業員3人が死亡した（朝日新聞、FNN、日経＝共同）。重体と報じられていた3人目も死亡が確認され、死者は計3人となった。警視庁は業務上過失致死の疑いも視野に原因を調べている。12月18日にはゴンドラの吊りワイヤが切断していたことが判明し、警視庁は業務上過失致死の疑いで現場検証を行った。作業員らはゴンドラのガイドレールを設置していた。"
    },
    "sources": [
     "Asahi Shimbun",
     "FNN",
     "Sankei Shimbun",
-    "Nikkei / Kyodo"
+    "Nikkei / Kyodo",
+    "Mainichi Shimbun"
    ]
   },
   {
