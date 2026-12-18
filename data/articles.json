@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "canada-asylum-charter-challenges-dec17",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Immigration / Law",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "About 4,000 constitutional challenges target Canada's tougher asylum rules; 10 test cases before Federal Court",
+    "ja": "カナダの厳格化した亡命規則に約4,000件の憲法訴訟　10件のテストケースが連邦裁判所へ"
+   },
+   "sources": [
+    "Times Now",
+    "National Magazine"
+   ]
+  },
+  {
+   "id": "south-africa-g20-exclusion-lamola-dec18",
+   "region": "Africa",
+   "place": "Pretoria, South Africa",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa criticises Nigeria and Kenya for silence on its G20 exclusion at Miami summit",
+    "ja": "南アフリカ、マイアミG20で自国の排除に沈黙したナイジェリアとケニアを批判"
+   },
+   "sources": [
+    "Punch (Nigeria), quoting BBC"
+   ]
+  },
+  {
    "id": "india-delhi-cwg-acquittal-dec17",
    "region": "Asia",
    "place": "New Delhi, India",
@@ -6389,7 +6420,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 13:11 JST",
+ "edition": "2026-12-18 13:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6417,6 +6448,163 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "indonesia-free-meals-cut-11bn-dec18",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia cuts free-meals budget by another $1.1 billion, 37.5% below initial 2026 allocation",
+    "ja": "インドネシア、無料給食予算をさらに11億ドル削減　2026年当初配分の37.5%減",
+    "id": "Indonesia memangkas anggaran makan gratis lagi sebesar US$1,1 miliar, 37,5% di bawah alokasi awal 2026"
+   },
+   "summary": {
+    "en": "Indonesia has cut President Prabowo Subianto's flagship free-meals programme by a further 20.35 trillion rupiah (about $1.10 billion) to keep the deficit under the legal ceiling, the National Nutrition Agency said in a statement late on Dec. 17. Spending for 2026 now stands at 209.4 trillion rupiah, 37.5% below the initial 335 trillion allocation; 198.5 trillion had been spent as of Dec. 16, with recipient numbers and kitchen and training costs reduced. So far the cut is carried by a single wire report of the agency statement.",
+    "ja": "インドネシアは、財政赤字を法定上限内に抑えるため、プラボウォ大統領の看板政策である無料給食プログラムの予算をさらに20兆3,500億ルピア（約11億ドル）削減した。国家栄養庁が12月17日夜の声明で発表した。2026年の支出は209兆4,000億ルピアとなり、当初配分335兆ルピアから37.5%減。12月16日時点で198兆5,000億ルピアが支出済みで、対象者数や厨房・研修費用が見直された。現時点では同庁声明を伝える通信社の単独報道。",
+    "id": "Indonesia memangkas lagi program makan gratis unggulan Presiden Prabowo Subianto sebesar 20,35 triliun rupiah (sekitar US$1,10 miliar) untuk menjaga defisit di bawah batas hukum, kata Badan Gizi Nasional dalam pernyataan pada 17 Desember malam. Belanja 2026 kini 209,4 triliun rupiah, 37,5% di bawah alokasi awal 335 triliun; 198,5 triliun telah dibelanjakan per 16 Desember."
+   },
+   "sources": [
+    "Reuters, citing National Nutrition Agency statement"
+   ]
+  },
+  {
+   "id": "us-china-taiwan-quote-dec17",
+   "region": "Asia",
+   "place": "Washington, United States / Beijing, China",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US says China inaccurately quoted Trump on Taiwan after Xi summit; policy unchanged",
+    "ja": "米、中国が台湾巡りトランプ氏発言を不正確に引用と指摘　政策に変更なし",
+    "zh": "美国称中国在习近平峰会后不准确引用特朗普涉台言论；政策不变"
+   },
+   "summary": {
+    "en": "The US State Department said on Dec. 17 that China's foreign ministry inaccurately quoted President Trump as saying the United States does not support the thinking or actions of Taiwan's leader, following the Dec. 15 US-China summit in Florida. Washington said US policy on Taiwan is unchanged; Trump told Reuters on Dec. 16 that Taiwan was barely discussed with President Xi. Separately, China protested to Japan on Dec. 18 over a Japan-Taiwan agreement it said had sovereign and official implications, Xinhua reported; the agreement's specifics were not verified here.",
+    "ja": "米国務省は12月17日、12月15日のフロリダでの米中首脳会談後、中国外務省が「米国は台湾指導者の考えや行動を支持しない」とトランプ大統領の発言を不正確に引用したと指摘した。ワシントンは台湾政策に変更はないとし、トランプ氏は16日にロイターへ、習主席とは台湾についてほとんど話さなかったと述べた。別途、中国は18日、主権的・公式的な含意があるとして日台間の合意に日本へ抗議したと新華社が報じたが、合意の詳細はここでは確認できていない。",
+    "zh": "美国国务院12月17日表示，在12月15日佛罗里达美中峰会后，中国外交部不准确地引用了特朗普总统的话，称美国不支持台湾领导人的想法或行动。华盛顿表示美国对台政策不变；特朗普12月16日对路透社说，他与习近平几乎没有讨论台湾。"
+   },
+   "sources": [
+    "Reuters",
+    "Yomiuri via Yahoo News Japan",
+    "Xinhua (Japan protest)"
+   ]
+  },
+  {
+   "id": "argentina-hojarasca-40-27-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Argentina Senate sanctions Ley Hojarasca deregulation law 40-27, repealing some 59 obsolete laws",
+    "ja": "アルゼンチン上院、規制緩和法「オハラスカ法」を40対27で可決　約59の旧法を廃止",
+    "es": "El Senado argentino sanciona la Ley Hojarasca por 40 a 27 y deroga unas 59 leyes obsoletas"
+   },
+   "summary": {
+    "en": "Argentina's Senate approved the Ley Hojarasca deregulation bill in the early hours of Dec. 18 by 40 votes in favour, 27 against and 1 abstention, completing its passage without returning it to the Chamber of Deputies. TN puts the repeal at about 59 laws, while C5N says more than 60 laws plus amendments to obsolete provisions, so the exact count differs by outlet. The vote followed the Senate's Dec. 17 approval of the 2027 budget and the Super RIGI investment regime, both of which do return to Deputies.",
+    "ja": "アルゼンチン上院は12月18日未明、規制緩和法案「オハラスカ法」を賛成40、反対27、棄権1で可決し、下院に戻すことなく成立させた。廃止される法律の数はTNが約59本、C5Nが60本超と旧条項の改正としており、媒体で異なる。投票は、上院が17日に2027年予算と投資制度「スーパーRIGI」を可決した後に行われた。そちらはいずれも下院に戻る。",
+    "es": "El Senado argentino aprobó en la madrugada del 18 de diciembre la Ley Hojarasca de desregulación por 40 votos a favor, 27 en contra y 1 abstención, completando su sanción sin volver a Diputados. TN habla de unas 59 leyes derogadas; C5N, de más de 60, por lo que la cifra exacta difiere según el medio."
+   },
+   "sources": [
+    "TN",
+    "Parlamentario",
+    "C5N"
+   ]
+  },
+  {
+   "id": "israel-germany-extra-missiles-5bn-dec17",
+   "region": "Europe",
+   "place": "Koblenz, Germany",
+   "field": "Defence",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Israel signs about $5 billion EXTRA precision-missile deal with Germany, joint production line planned",
+    "ja": "イスラエル、ドイツと約50億ドルの精密ミサイル「EXTRA」契約　共同生産ラインも",
+    "de": "Israel unterzeichnet rund 5 Milliarden Dollar schweren EXTRA-Raketenvertrag mit Deutschland"
+   },
+   "summary": {
+    "en": "Israel's Defense Ministry and Elbit Systems signed agreements worth about $5 billion ($4.915 billion per Elbit) in Koblenz on Dec. 17 to supply Germany with EXTRA precision surface-to-surface missiles of up to 150 km range for EuroPULS launchers, plus training missiles, and to build a missile production line in Germany. About $955 million is government-to-government and about $4 billion a commercial contract involving Elbit and Diehl Defence; first deliveries come from Israel until German production starts. This is the signing step of one item inside the already-reported €20.7 billion Bundestag package, not a second package; Haaretz puts multi-year Elbit purchases above €5 billion.",
+    "ja": "イスラエル国防省とエルビット・システムズは12月17日、ドイツ・コブレンツで、射程最大150キロの精密地対地ミサイル「EXTRA」をユーロPULS発射機向けに供給し、訓練用ミサイルとドイツ国内の生産ライン建設を含む約50億ドル（エルビット発表では49億1,500万ドル）の契約に署名した。うち約9億5,500万ドルが政府間契約、約40億ドルがエルビットとディール・ディフェンスの商業契約で、ドイツ生産開始まではイスラエルから納入される。これは既報のドイツ連邦議会207億ユーロ防衛パッケージ内の一項目の署名段階で、別パッケージではない。",
+    "de": "Das israelische Verteidigungsministerium und Elbit Systems haben am 17. Dezember in Koblenz Verträge im Wert von rund 5 Milliarden Dollar unterzeichnet: EXTRA-Präzisionsraketen mit bis zu 150 km Reichweite für EuroPULS, Übungsraketen und eine Produktionslinie in Deutschland. Rund 955 Millionen Dollar entfallen auf den Regierungsvertrag, etwa 4 Milliarden auf den kommerziellen Teil mit Elbit und Diehl Defence."
+   },
+   "sources": [
+    "Israeli Defense Ministry via Jerusalem Post",
+    "Times of Israel",
+    "Globes"
+   ]
+  },
+  {
+   "id": "israel-protests-eisenkot-25-arrested-dec17",
+   "region": "Middle East",
+   "place": "Jerusalem / Tel Aviv, Israel",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "At least 25 arrested as right-wing protesters block roads across Israel against week-old Eisenkot government",
+    "ja": "イスラエル全土で右派が道路封鎖、25人以上逮捕　発足1週間のアイゼンコット政権に抗議",
+    "ar": "اعتقال 25 على الأقل مع إغلاق متظاهرين يمينيين طرقا في إسرائيل ضد حكومة آيزنكوت"
+   },
+   "summary": {
+    "en": "Hundreds of opponents of Prime Minister Gadi Eisenkot's week-old government blocked roads across Israel on the night of Dec. 17; police arrested at least 25 people, including 11 near Jerusalem's Chords Bridge, 5 at Karkur Junction on Road 65 and 5 on Tel Aviv's Ayalon Highway. Some rallies featured anti-Arab chants, stone-throwing at police and attacks on journalists, and Jerusalem roads took about five hours to reopen. Channel 12 counts at least 11 racist attacks on Arab citizens in the past week; the minority government was approved on Dec. 10 by 58-50, relying on Arab-party abstention and support.",
+    "ja": "ガディ・アイゼンコット首相の発足1週間の政権に反対する数百人が12月17日夜、イスラエル全土で道路を封鎖し、警察は少なくとも25人を逮捕した。エルサレムのコード橋付近で11人、国道65号カルクル交差点で5人、テルアビブのアヤロン高速で5人など。一部の集会では反アラブの唱和、警察への投石、記者への攻撃があり、エルサレムの道路再開には約5時間かかった。チャンネル12は過去1週間でアラブ市民への人種的攻撃が少なくとも11件あったと数える。少数与党政権は12月10日に58対50で承認され、アラブ系政党の棄権と支持に依存している。",
+    "ar": "أغلق مئات من معارضي حكومة رئيس الوزراء غادي آيزنكوت، التي مضى على تشكيلها أسبوع، طرقا في أنحاء إسرائيل ليلة 17 ديسمبر؛ واعتقلت الشرطة 25 شخصا على الأقل. وشهدت بعض التجمعات هتافات ضد العرب ورشق الشرطة بالحجارة واعتداءات على صحفيين، واستغرق إعادة فتح طرق القدس نحو خمس ساعات."
+   },
+   "sources": [
+    "Times of Israel",
+    "Jerusalem Post",
+    "Al Jazeera live blog"
+   ]
+  },
+  {
+   "id": "elsalvador-bukele-haiti-soldiers-dec17",
+   "region": "Americas",
+   "place": "San Salvador, El Salvador / Carrefour, Haiti",
+   "field": "Security",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bukele names three Salvadoran soldiers killed in Haiti, pledges $1 million family fund",
+    "ja": "ブケレ大統領、ハイチで死亡したエルサルバドル兵3人の氏名公表　100万ドルの遺族基金",
+    "es": "Bukele identifica a los tres soldados salvadoreños muertos en Haití y anuncia un fondo de un millón de dólares"
+   },
+   "summary": {
+    "en": "President Nayib Bukele on Dec. 17 identified the three Salvadoran soldiers killed in a Dec. 15 clash with gangs in Haiti and announced a $1 million fund for their families, with $200,000 paid immediately per family and the rest as monthly income, plus voluntary return for deployed troops. Two wounded soldiers were repatriated; the deaths bring Salvadoran fatalities in Haiti to six in under a month. Contingent size is reported inconsistently, at more than 2,000 by EFE and 2,500 by La Prensa Grafica.",
+    "ja": "ナジブ・ブケレ大統領は12月17日、12月15日にハイチでギャングと衝突して死亡したエルサルバドル兵3人の氏名を公表し、遺族向けに100万ドルの基金を発表した。1家族あたり20万ドルを即時支給し、残りは月々の収入として支払う。派遣部隊には任意帰還も認める。負傷兵2人は帰国した。ハイチでのエルサルバドル兵の死者は1か月足らずで6人となった。部隊規模はEFEが2,000人超、ラ・プレンサ・グラフィカが2,500人と食い違う。",
+    "es": "El presidente Nayib Bukele identificó el 17 de diciembre a los tres soldados salvadoreños muertos en un enfrentamiento con pandillas en Haití el 15 de diciembre y anunció un fondo de un millón de dólares para sus familias, con 200.000 dólares inmediatos por familia. Dos soldados heridos fueron repatriados; las muertes elevan a seis las bajas salvadoreñas en Haití en menos de un mes."
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "El Diario de Hoy",
+    "Infobae"
+   ]
+  },
+  {
+   "id": "sudan-easf-chair-ethiopia-kenya-absent-dec16",
+   "region": "Africa",
+   "place": "Entebbe, Uganda (virtual summit)",
+   "field": "Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sudan takes Eastern Africa Standby Force chair as Ethiopia and Kenya skip first summit in nearly 11 years",
+    "ja": "スーダンが東アフリカ待機軍議長国に　エチオピアとケニアは約11年ぶり首脳会議を欠席",
+    "ar": "السودان يتولى رئاسة القوة الاحتياطية لشرق أفريقيا مع غياب إثيوبيا وكينيا عن أول قمة منذ نحو 11 عاما"
+   },
+   "summary": {
+    "en": "The Eastern Africa Standby Force Assembly of Heads of State held its fifth extraordinary summit virtually on Dec. 16, its first Assembly-level meeting since January 2016, chaired by Uganda's Yoweri Museveni; Sudan's Gen. Abdel Fattah al-Burhan assumed the rotating presidency from Uganda. Ethiopia, a founding member and host of the force headquarters in Addis Ababa, was absent amid Khartoum's publicly unanswered accusations that it backs the RSF, while Kenya's William Ruto was at the Miami G20. The summit approved the 2027 budget, revised the 2014 establishment agreement and exceptionally waived Sudan's membership arrears; the force has nine active members. Reporting rests mainly on one strong source.",
+    "ja": "東アフリカ待機軍（EASF）の首脳会議は12月16日、第5回臨時首脳会議をオンラインで開いた。首脳級会合は2016年1月以来で、ウガンダのムセベニ大統領が議長を務め、スーダンのブルハン将軍がウガンダから輪番議長を引き継いだ。創設メンバーでアディスアベバに司令部を置くエチオピアは、RSFを支援しているとのハルツームの非難（公の回答なし）の中、欠席し、ケニアのルト大統領はマイアミのG20に出席していた。会議は2027年予算と2014年設立協定の改定を承認し、スーダンの分担金滞納を例外的に免除した。加盟は9か国。報道は主に一つの有力媒体による。",
+    "ar": "عقدت جمعية رؤساء دول القوة الاحتياطية لشرق أفريقيا قمتها الاستثنائية الخامسة افتراضيا في 16 ديسمبر، وهي أول اجتماع على مستوى الجمعية منذ يناير 2016، وتولى الفريق عبد الفتاح البرهان الرئاسة الدورية من أوغندا. وغابت إثيوبيا، العضو المؤسس ومقر قيادة القوة، بينما كان رئيس كينيا في قمة العشرين في ميامي."
+   },
+   "sources": [
+    "Addis Standard"
    ]
   },
   {
@@ -9593,15 +9781,16 @@
     "pt": "Sara Duterte é condenada por 15 a 4 e afastada da vice-presidência das Filipinas; Marcos deve indicar sucessor"
    },
    "summary": {
-    "en": "The Philippine Senate impeachment court convicted Vice President Sara Duterte on Dec. 17 by a final tally of 15 guilty, 4 not guilty and 1 abstention, one vote above the 14 required, under Article II over at least 817 million pesos in allegedly undeclared wealth, ABS-CBN, Channel NewsAsia and the Straits Times reported. Removal and perpetual disqualification from public office were imposed, ending her term due to run to June 2028 and her expected 2028 presidential bid; her lawyer Michael Poa said she respects the decision. President Ferdinand Marcos Jr. must now nominate a replacement from Congress for majority confirmation by both chambers, with no constitutional deadline.",
-    "ja": "フィリピン上院の弾劾裁判は12月17日、サラ・ドゥテルテ副大統領に有罪15票、無罪4票、棄権1票で有罪判決を言い渡した。必要な14票を1票上回り、少なくとも8億1700万ペソの申告漏れ資産を問う第2条によるものだとABS-CBN、チャンネル・ニュースアジア、ストレーツ・タイムズが報じた。罷免と公職への永久追放が言い渡され、2028年6月までの任期と2028年大統領選への出馬見通しは断たれた。弁護士マイケル・ポア氏は判決を尊重すると述べた。マルコス大統領は議会から後任を指名し両院の過半数承認を得る必要があるが、憲法上の期限はない。"
+    "en": "The Philippine Senate impeachment court convicted Vice President Sara Duterte on Dec. 17 by a final tally of 15 guilty, 4 not guilty and 1 abstention, one vote above the 14 required, under Article II over at least 817 million pesos in allegedly undeclared wealth, ABS-CBN, Channel NewsAsia and the Straits Times reported. Removal and perpetual disqualification from public office were imposed, ending her term due to run to June 2028 and her expected 2028 presidential bid; her lawyer Michael Poa said she respects the decision. President Ferdinand Marcos Jr. must now nominate a replacement from Congress for majority confirmation by both chambers, with no constitutional deadline. President Marcos said on Dec. 17 he will nominate a successor from Congress in the coming days; Malacanang said on Dec. 18 there is no shortlist yet. The successor would serve until June 30, 2028.",
+    "ja": "フィリピン上院の弾劾裁判は12月17日、サラ・ドゥテルテ副大統領に有罪15票、無罪4票、棄権1票で有罪判決を言い渡した。必要な14票を1票上回り、少なくとも8億1700万ペソの申告漏れ資産を問う第2条によるものだとABS-CBN、チャンネル・ニュースアジア、ストレーツ・タイムズが報じた。罷免と公職への永久追放が言い渡され、2028年6月までの任期と2028年大統領選への出馬見通しは断たれた。弁護士マイケル・ポア氏は判決を尊重すると述べた。マルコス大統領は議会から後任を指名し両院の過半数承認を得る必要があるが、憲法上の期限はない。 マルコス大統領は12月17日、今後数日以内に議会から後任を指名すると述べたが、大統領府は18日、候補者リストはまだないとした。後任の任期は2028年6月30日まで。"
    },
    "sources": [
     "ABS-CBN",
     "Channel NewsAsia",
     "Straits Times",
     "Philstar",
-    "BusinessWorld"
+    "BusinessWorld",
+    "GMA News"
    ]
   },
   {
@@ -10056,8 +10245,8 @@
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33. Late on Dec. 17 the toll remained disputed - The Hindu reported 36 killed with about 26-29 still missing or feared trapped, while PTI via ThePrint and Mathrubhumi put deaths at 33 with 29 feared trapped - and ministers' planned Dec. 18 morning welcome for Prime Minister Narendra Modi at Delhi airport was cancelled because of the disaster. Late on Dec. 17 rescuers located 18 more bodies, taking the confirmed toll to 36, while estimates of workers still trapped differed between 22 and 26; police arrested a third person, the private operator's mine manager, with seven named in the case and lookout notices for two directors, and the federal coal minister announced a comprehensive safety audit of all public and private mines in India.",
-    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。17日夜時点で死者数は食い違っており、The Hinduは36人死亡・約26〜29人行方不明／閉じ込め、PTI（ThePrint経由）とMathrubhumiは33人死亡・29人閉じ込めと伝えた。18日朝にデリー空港で予定されていた閣僚によるモディ首相の出迎えは、この事故を受けて中止された。17日遅くに新たに18人の遺体が確認され死者は36人となった一方、閉じ込められたままの人数は22〜26人と食い違う。民間運営会社の鉱山管理者ら逮捕者は3人、立件7人、取締役2人に手配が出され、連邦石炭相はインド全土の公営・民間鉱山の包括的安全監査を発表した。"
+    "en": "Rescuers located 15 more bodies inside the Chinakuri No. 3 underground coal mine near Asansol on Dec. 17, taking the death toll from Sunday evening's explosion to 33, Eastern Coalfields Ltd officials told PTI; the bodies had not yet been retrieved. About 29 workers were still feared trapped nearly 84 hours after the blast, with eight rescue teams underground and teams advancing up to 1,500 metres amid toxic gas. Compensation of Rs 97 lakh per deceased worker's family was announced (Rs 77 lakh from Coal India, Rs 20 lakh from the state), plus Rs 2 lakh from the Prime Minister's relief fund. Mine manager Rakesh Garai was arrested on Dec. 17 as the third accused held, with four of seven people named in the first information report still sought, The Hindu, Outlook India and News18 reported; family DNA sampling for identification is under way. Trapped estimates still conflict, from about 29 to 40-44. By late evening on Dec. 17 the reported toll had risen to 36, with about 26 workers still missing; rescuers faced roughly 720 metres of gas-filled underground path and carbon monoxide in parts of the mine was reported at more than 40 times the permissible limit, The Hindu reported. Earlier Dec. 17 reports put the toll at 33. Late on Dec. 17 the toll remained disputed - The Hindu reported 36 killed with about 26-29 still missing or feared trapped, while PTI via ThePrint and Mathrubhumi put deaths at 33 with 29 feared trapped - and ministers' planned Dec. 18 morning welcome for Prime Minister Narendra Modi at Delhi airport was cancelled because of the disaster. Late on Dec. 17 rescuers located 18 more bodies, taking the confirmed toll to 36, while estimates of workers still trapped differed between 22 and 26; police arrested a third person, the private operator's mine manager, with seven named in the case and lookout notices for two directors, and the federal coal minister announced a comprehensive safety audit of all public and private mines in India. Rescue teams had reached about 2,990 metres underground by Dec. 18, with about 720 metres of gas-filled tunnel remaining, and Prime Minister Modi chaired a high-level rescue review after landing in Delhi on Dec. 18.",
+    "ja": "アサンソル近郊チナクリ第3炭鉱で17日、さらに15人の遺体の位置が確認され、日曜夕の爆発による死者は33人になったとイースタン・コールフィールズ関係者がPTIに述べた。遺体の搬出はまだで、爆発から約84時間、約29人が依然閉じ込められた恐れがある。救助隊8チームが坑内で有毒ガスの中を最大1,500メートルまで進んだ。遺族への補償は1人当たり97万ルピー（コール・インディア77万、州政府20万）に首相救済基金の20万ルピーが加わる。 鉱山責任者のラケシュ・ガライ氏が17日に3人目の容疑者として逮捕され、被害届に名指しされた7人のうち4人がなお行方を追われていると、ザ・ヒンドゥー紙などが報じた。身元確認のための家族のDNA採取も進んでいる。閉じ込められた人数の推計は約29人から40〜44人まで食い違っている。 17日夜には死者は36人、行方不明は約26人と報じられた。有毒ガスが残る坑道は約720メートルに及び、一部では一酸化炭素濃度が許容限度の40倍超とされたとヒンドゥーが報じた。17日午後の時点では死者33人だった。17日夜時点で死者数は食い違っており、The Hinduは36人死亡・約26〜29人行方不明／閉じ込め、PTI（ThePrint経由）とMathrubhumiは33人死亡・29人閉じ込めと伝えた。18日朝にデリー空港で予定されていた閣僚によるモディ首相の出迎えは、この事故を受けて中止された。17日遅くに新たに18人の遺体が確認され死者は36人となった一方、閉じ込められたままの人数は22〜26人と食い違う。民間運営会社の鉱山管理者ら逮捕者は3人、立件7人、取締役2人に手配が出され、連邦石炭相はインド全土の公営・民間鉱山の包括的安全監査を発表した。 救助隊は12月18日までに地下約2,990メートルに到達し、ガスが充満した坑道が約720メートル残っている。モディ首相は18日、デリー到着後に救助に関する高レベル会議を主宰した。"
    },
    "sources": [
     "PTI via The Week",
@@ -10070,7 +10259,8 @@
     "PTI via ThePrint",
     "Mathrubhumi",
     "Jagran",
-    "Daily Pioneer"
+    "Daily Pioneer",
+    "Aaj Tak"
    ]
   },
   {
@@ -19938,22 +20128,24 @@
    "region": "Americas",
    "place": "Guatemala",
    "field": "Security",
-   "date": "2026-12-14",
-   "tag": "OFFICIAL",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Guatemala extends state of siege 30 days and expands it to new regions",
-    "ja": "グアテマラ、戒厳状態を30日延長し対象地域を拡大",
+    "en": "Guatemala Congress ratifies 30-day state of siege in five territories, 107 votes in favour",
+    "ja": "グアテマラ議会、5地域での30日間戒厳令を賛成107で批准",
     "es": "Guatemala prorroga 30 días el estado de sitio y lo amplía a nuevas regiones"
    },
    "summary": {
-    "en": "The government extended the state of siege in Zacapa and Izabal for 30 more days from Dec 14 and expanded it to Escuintla department and the Ixchiguan and Tajumulco municipalities in San Marcos. Authorities reported 168 captures in Izabal and Zacapa between Nov 15 and Dec 9; Congress must still ratify the decree, with a plenary session reported for Dec 17.",
-    "ja": "政府はサカパ県とイサバル県の戒厳状態を12月14日からさらに30日延長し、エスクイントラ県とサン・マルコス県のイシュチグアン、タフムルコ両自治体へ拡大した。当局は11月15日〜12月9日にイサバル・サカパで168人を拘束したと発表。議会の承認がなお必要で、12月17日に本会議が予定されると報じられている。"
+    "en": "The government extended the state of siege in Zacapa and Izabal for 30 more days from Dec 14 and expanded it to Escuintla department and the Ixchiguan and Tajumulco municipalities in San Marcos. Authorities reported 168 captures in Izabal and Zacapa between Nov 15 and Dec 9; Congress must still ratify the decree, with a plenary session reported for Dec 17. Congress ratified Decree 33-2026 on Dec. 17 by 107 votes in favour (La Hora reports 3 against and 50 absent), extending the siege in Zacapa and Izabal and expanding it to Escuintla and Ixchiguan/Tajumulco in San Marcos for 30 days. Officials cited 740 raids and 2,751 arrests during the first 30 days in Zacapa and Izabal; licensed firearm carriers were exempted from the carry restriction.",
+    "ja": "政府はサカパ県とイサバル県の戒厳状態を12月14日からさらに30日延長し、エスクイントラ県とサン・マルコス県のイシュチグアン、タフムルコ両自治体へ拡大した。当局は11月15日〜12月9日にイサバル・サカパで168人を拘束したと発表。議会の承認がなお必要で、12月17日に本会議が予定されると報じられている。 議会は12月17日、政令33-2026を賛成107（ラ・オラ紙は反対3、欠席50）で批准し、サカパとイサバルの戒厳を延長してエスクイントラとサン・マルコス県イシチグアン／タフムルコへ30日間拡大した。当局はサカパとイサバルでの最初の30日間に家宅捜索740件、逮捕2,751人を挙げた。銃器免許保持者は携行制限から除外された。"
    },
    "sources": [
     "Ministry of the Interior (Guatemala)",
     "Diario de Centro America",
     "EFE via Swissinfo",
-    "Prensa Libre"
+    "Prensa Libre",
+    "Emisoras Unidas",
+    "La Hora"
    ]
   },
   {
