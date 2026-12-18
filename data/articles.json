@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "syria-quneitra-israeli-incursion-dec18",
+   "region": "Middle East",
+   "place": "Quneitra, Syria",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli forces reported entering Ruwayhina village in Syria's Quneitra countryside with over 6 vehicles",
+    "ja": "イスラエル軍、シリア・クネイトラ県ルワイヒナ村に車両6台超で進入と報道",
+    "ar": "تقارير عن توغل إسرائيلي في قرية الرويحينة بريف القنيطرة بأكثر من 6 آليات"
+   },
+   "sources": [
+    "Albawabh News (Dec. 18)",
+    "Syrian Observatory via Lebanon Debate (Dec. 18)"
+   ]
+  },
+  {
+   "id": "canada-carney-cyberattack-warning-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Canada's Carney warns cyberattacks could shut off urban centres, urges cash and paper maps",
+    "ja": "カナダのカーニー首相、サイバー攻撃で都市機能停止の恐れと警告　現金・紙地図の備え呼びかけ",
+    "fr": "Carney avertit que des cyberattaques pourraient paralyser les centres urbains au Canada"
+   },
+   "sources": [
+    "AP (Dec. 17-18)",
+    "Anadolu Agency (Dec. 18)"
+   ]
+  },
+  {
+   "id": "israel-eisenkot-hamas-18-months-dec18",
+   "region": "Middle East",
+   "place": "Israel",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israel PM Eisenkot pledges to dismantle Hamas within 18 months, keep military presence in Gaza",
+    "ja": "イスラエルのアイゼンコット首相、18か月以内のハマス解体とガザ駐留継続を表明",
+    "ar": "آيزنكوت يتعهد بتفكيك حماس خلال 18 شهرا وإبقاء وجود عسكري في غزة"
+   },
+   "sources": [
+    "Al Jazeera liveblog (Dec. 18)"
+   ]
+  },
+  {
    "id": "belgium-mons-jailbreak-dec18",
    "region": "Europe",
    "place": "Mons, Belgium",
@@ -7999,9 +8049,55 @@
    ]
   }
  ],
- "edition": "2026-12-18 23:41 JST",
+ "edition": "2026-12-19 00:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "germany-schroeder-hyperglobus-board-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics / Sanctions",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ex-chancellor Schroeder leaves Russian retailer Hyperglobus board after EU sanctions ban",
+    "ja": "シュレーダー元独首相、EU制裁を受けロシア小売ハイパーグロブスの取締役を退任",
+    "de": "Ex-Kanzler Schröder verlässt Aufsichtsrat von Hyperglobus nach EU-Sanktionsverbot"
+   },
+   "summary": {
+    "en": "Former German chancellor Gerhard Schroeder stepped down on Dec. 18 from the supervisory board of Russian retailer Hyperglobus, the company said, about two months after joining on Sept. 30. The move followed the EU's 22nd sanctions package against Russia, adopted Dec. 17, which bans EU citizens, with some exceptions, from serving on governing bodies of Russian companies. Forbes.ru reported he was leaving for an indefinite period.",
+    "ja": "ドイツのゲアハルト・シュレーダー元首相は12月18日、ロシアの小売企業ハイパーグロブスの監査役会を退任した。同社が発表した。9月30日の就任から約2か月だった。EUが12月17日に採択した対ロシア第22次制裁パッケージが、例外を除きEU市民のロシア企業の経営機関への就任を禁じたことを受けた。Forbes.ruは無期限の離任と報じた。",
+    "de": "Altbundeskanzler Gerhard Schröder ist am 18. Dezember aus dem Aufsichtsrat des russischen Händlers Hyperglobus ausgeschieden, teilte das Unternehmen mit, rund zwei Monate nach seinem Eintritt am 30. September. Vorausgegangen war das am 17. Dezember beschlossene 22. EU-Sanktionspaket gegen Russland, das EU-Bürgern mit Ausnahmen die Mitgliedschaft in Leitungsgremien russischer Unternehmen verbietet. Forbes.ru berichtete von einem Ausscheiden auf unbestimmte Zeit."
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "Sueddeutsche Zeitung (Dec. 18)",
+    "Forbes.ru (Dec. 18)"
+   ]
+  },
+  {
+   "id": "lebanon-aoun-multinational-force-dec18",
+   "region": "Middle East",
+   "place": "Beirut, Lebanon",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lebanon's Aoun calls for temporary multinational force in south as UNIFIL mission nears end",
+    "ja": "レバノンのアウン大統領、UNIFIL任務終了を前に南部への暫定多国籍部隊を要請",
+    "ar": "عون يدعو إلى قوة متعددة الجنسيات مؤقتة في جنوب لبنان مع اقتراب انتهاء مهمة اليونيفيل"
+   },
+   "summary": {
+    "en": "Lebanese President Joseph Aoun said on Dec. 18 he hoped a temporary multinational force would be created for southern Lebanon before the UNIFIL peacekeeping mission ends, telling Austria's foreign minister that Israeli withdrawal and Lebanese army control on the ground are the basis for saving the country, Lebanese and regional media reported. Lebanon's defence and interior ministers said the same day that security is the exclusive responsibility of the state and its legitimate institutions.",
+    "ja": "レバノンのジョセフ・アウン大統領は12月18日、国連レバノン暫定軍（UNIFIL）の任務終了前に、レバノン南部向けの暫定多国籍部隊の創設を望むと述べた。オーストリア外相に対し、イスラエルの撤退とレバノン軍の現地支配が国を救う基礎だと語ったと、レバノンおよび地域メディアが報じた。レバノンの国防相と内相は同日、安全保障は国家とその正統な機関の専属責任だと述べた。",
+    "ar": "قال الرئيس اللبناني جوزاف عون في 18 ديسمبر إنه يأمل إنشاء قوة متعددة الجنسيات مؤقتة في جنوب لبنان قبل انتهاء مهمة اليونيفيل، وأبلغ وزيرة خارجية النمسا أن انسحاب إسرائيل وسيطرة الجيش اللبناني على الأرض أساس إنقاذ الوطن، بحسب وسائل إعلام لبنانية وإقليمية. وقال وزيرا الدفاع والداخلية في لبنان في اليوم نفسه إن حفظ الأمن مسؤولية حصرية للدولة ومؤسساتها الشرعية."
+   },
+   "sources": [
+    "Al Jazeera liveblog (Dec. 18)",
+    "Lebanon Debate (Dec. 18)",
+    "Albawabh News (Dec. 18)"
+   ]
+  },
   {
    "id": "brazil-gripen-16-more-dec18",
    "region": "South America",
@@ -9380,8 +9476,8 @@
     "tr": "Berlin'de E4+R4 sekiz dışişleri bakanı Karadeniz, Gazze ve Ukrayna'yı görüşüyor"
    },
    "summary": {
-    "en": "Germany, France, Britain and Italy (the E4) met Türkiye, Egypt, Pakistan and Saudi Arabia (the R4) in Berlin on Dec. 18, hosted by Foreign Minister Johann Wadephul, with Türkiye's Hakan Fidan also hosting the R4 session. German and Turkish statements put Black Sea ceasefire and shipping, navigation through Hormuz and Bab el-Mandeb, Gaza, the West Bank and Syria, and US-Iran diplomacy on the agenda. No outcome had been announced at the time of writing, and reports said tangible results were uncertain.",
-    "ja": "ドイツ・フランス・英国・イタリア（E4）は12月18日、ベルリンでトルコ・エジプト・パキスタン・サウジアラビア（R4）と外相会合を開いた。主催はヴァーデフール独外相で、トルコのフィダン外相もR4会合を主催した。独・トルコ両政府の発表では、黒海の停戦と航行、ホルムズ海峡とバブ・エル・マンデブ海峡の航行、ガザ・ヨルダン川西岸・シリア、米・イラン外交が議題とされた。執筆時点で成果の発表はなく、具体的な結果は不透明と報じられている。",
+    "en": "Germany, France, Britain and Italy (the E4) met Türkiye, Egypt, Pakistan and Saudi Arabia (the R4) in Berlin on Dec. 18, hosted by Foreign Minister Johann Wadephul, with Türkiye's Hakan Fidan also hosting the R4 session. German and Turkish statements put Black Sea ceasefire and shipping, navigation through Hormuz and Bab el-Mandeb, Gaza, the West Bank and Syria, and US-Iran diplomacy on the agenda. No outcome had been announced at the time of writing, and reports said tangible results were uncertain. The R4 ministers, hosted by Fidan, issued a joint statement after consultations on Palestine, Iran, the Gulf, Yemen, Lebanon, Hormuz and Bab el-Mandeb, reaffirming dialogue, sovereignty and regional ownership; no Black Sea ceasefire commitment or timeline was disclosed, and no E4+R4 joint outcome had been announced by late afternoon.",
+    "ja": "ドイツ・フランス・英国・イタリア（E4）は12月18日、ベルリンでトルコ・エジプト・パキスタン・サウジアラビア（R4）と外相会合を開いた。主催はヴァーデフール独外相で、トルコのフィダン外相もR4会合を主催した。独・トルコ両政府の発表では、黒海の停戦と航行、ホルムズ海峡とバブ・エル・マンデブ海峡の航行、ガザ・ヨルダン川西岸・シリア、米・イラン外交が議題とされた。執筆時点で成果の発表はなく、具体的な結果は不透明と報じられている。 フィダン外相主催のR4外相は、パレスチナ、イラン、湾岸、イエメン、レバノン、ホルムズ海峡、バブ・エル・マンデブ海峡を協議した後、対話、主権、地域主導を再確認する共同声明を出した。黒海停戦への約束や日程は示されず、夕方時点でE4+R4共同の成果発表はなかった。",
     "de": "Deutschland, Frankreich, Großbritannien und Italien (E4) trafen am 18. Dezember in Berlin mit der Türkei, Ägypten, Pakistan und Saudi-Arabien (R4) zusammen, ausgerichtet von Außenminister Johann Wadephul. Auf der Agenda standen laut deutschen und türkischen Angaben ein Waffenstillstand und die Schifffahrt im Schwarzen Meer, die Navigation durch Hormus und Bab al-Mandab, Gaza, das Westjordanland und Syrien sowie die US-Iran-Diplomatie. Ein Ergebnis war bei Redaktionsschluss nicht bekannt.",
     "tr": "Almanya, Fransa, İngiltere ve İtalya (E4), 18 Aralık'ta Berlin'de Türkiye, Mısır, Pakistan ve Suudi Arabistan (R4) ile bir araya geldi; ev sahipliğini Dışişleri Bakanı Johann Wadephul yaptı. Alman ve Türk açıklamalarına göre gündemde Karadeniz'de ateşkes ve deniz taşımacılığı, Hürmüz ve Babülmendep'te seyrüsefer, Gazze, Batı Şeria ve Suriye ile ABD-İran diplomasisi yer aldı. Yazım sırasında sonuç açıklanmamıştı."
    },
@@ -9389,7 +9485,8 @@
     "Auswaertiges Amt",
     "Anadolu Agency",
     "TRT Deutsch",
-    "Huerriyet Daily News"
+    "Huerriyet Daily News",
+    "Haber7 / Aksam (Dec. 18)"
    ]
   },
   {
