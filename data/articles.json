@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "trump-warsh-disappointed-dec17",
+   "region": "North America",
+   "place": "Florida, United States",
+   "field": "Economy / Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump says he is 'disappointed so far' with Fed Chair Warsh after two rate rises, the latest 25bp by 12-0 (single Reuters chain)",
+    "ja": "トランプ氏、FRBウォーシュ議長に「今のところ失望」　2回の利上げ後、直近は12対0で25bp（Reuters単一系統）"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
    "id": "france-censure-votes-budget-dec18",
    "region": "Europe",
    "place": "Paris, France",
@@ -14,23 +29,6 @@
    "sources": [
     "AFP via Orange",
     "Assemblee nationale records"
-   ]
-  },
-  {
-   "id": "australia-antisemitism-royal-commission-due-dec18",
-   "region": "Oceania",
-   "place": "Sydney, Australia",
-   "field": "Society / Politics",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Australia's antisemitism royal commission delivers final report Dec. 18 after 348 witnesses and 20,203 submissions; findings not yet public",
-    "ja": "豪州の反ユダヤ主義に関する王立委員会、証人348人・意見20,203件を経て12月18日に最終報告を提出　内容は未公表"
-   },
-   "sources": [
-    "ABC News (live coverage)",
-    "SBS News",
-    "Straits Times"
    ]
   },
   {
@@ -6047,9 +6045,53 @@
    ]
   }
  ],
- "edition": "2026-12-18 09:11 JST",
+ "edition": "2026-12-18 09:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
+  {
+   "id": "australia-royal-commission-findings-dec18",
+   "region": "Oceania",
+   "place": "Canberra, Australia",
+   "field": "Society / Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Australia's Bondi royal commission finds no intelligence failure, urges 70+ reforms in 1,025-page report",
+    "ja": "豪州ボンダイ事件の王立委員会、情報機関の失敗を否定し70超の改革を提言　報告書1,025ページ"
+   },
+   "summary": {
+    "en": "Australia's royal commission into antisemitism and the Dec. 14, 2025 Bondi Hanukkah attack tabled its final report on Dec. 18: 1,025 pages in three volumes, more than 70 recommendations, after 348 witnesses, 20,203 submissions and 62 hearing days. It found no reasonable basis to conclude an intelligence failure, or more counter-terrorism resources, would have prevented the attack, but said NSW Police firearms licensing was deficient and the deceased shooter's licence should have been refused. Attack-specific findings were withheld to protect criminal proceedings against the surviving suspect, who faces 78 charges.",
+    "ja": "2025年12月14日のボンダイ・ハヌカ襲撃と反ユダヤ主義を調べた豪州の王立委員会は12月18日、最終報告書を提出した。3巻1,025ページ、勧告は70超、証人348人・意見20,203件・審理62日を経た。情報機関の失敗があった、あるいは対テロ資源が多ければ襲撃を防げたとする合理的な根拠はないとした一方、ニューサウスウェールズ州警察の銃免許審査は不十分で、死亡した犯人の免許は拒否すべきだったと指摘。襲撃自体に関する認定は、78件の罪に問われる生存容疑者の刑事手続きを守るため非公表とされた。"
+   },
+   "sources": [
+    "AP",
+    "Australian Security Magazine",
+    "ABC News"
+   ]
+  },
+  {
+   "id": "argentina-senate-budget-super-rigi-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Politics / Economy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina Senate approves amended 2027 budget with 44 votes in favour, sending it back to Deputies",
+    "ja": "アルゼンチン上院、修正2027年予算を賛成44票で可決し下院へ差し戻し",
+    "es": "El Senado argentino aprueba el Presupuesto 2027 modificado con 44 votos a favor y lo devuelve a Diputados"
+   },
+   "summary": {
+    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported.",
+    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。",
+    "es": "El Senado argentino aprobo el Presupuesto 2027 modificado la noche del 17 de diciembre con 44 votos a favor y una abstencion; los informes difieren sobre los votos en contra (25 o 27). Las modificaciones devuelven el texto a Diputados, previsto para el 22 de diciembre. No se informo aun la votacion final del Super RIGI."
+   },
+   "sources": [
+    "Infobae",
+    "Forbes Argentina",
+    "La Nacion"
+   ]
+  },
   {
    "id": "japan-core-cpi-26-nov-dec18",
    "region": "Asia",
@@ -6508,27 +6550,6 @@
     "Reuters",
     "Asahi Shimbun",
     "Jiji Press via nippon.com"
-   ]
-  },
-  {
-   "id": "argentina-senate-budget-super-rigi-dec17",
-   "region": "South America",
-   "place": "Buenos Aires, Argentina",
-   "field": "Politics / Economy",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Argentina Senate debates 2027 budget and Super RIGI investment regime; final vote not yet reported",
-    "ja": "アルゼンチン上院、2027年予算と大型投資優遇「スーパーRIGI」を審議　最終採決は未確認",
-    "es": "El Senado argentino debate el Presupuesto 2027 y el Super RIGI; aun no se informo la votacion final"
-   },
-   "summary": {
-    "en": "Argentina's Senate opened its session on Dec. 17 to debate the 2027 budget and the expanded Super RIGI large-investment regime, approving four judicial appointments 66-1 in an early vote; no final budget vote had been reported in sources checked. The budget assumes 4% growth, 18% inflation and an official exchange rate of 1,847.60 pesos per dollar at end-2027, adds 1.95 trillion pesos for 61 national universities (about 9.7 trillion in total), and restores a 1.9% cap for ARCA tax-agency funding. Super RIGI targets investments above $1 billion; if the Senate amends either text, both return to the lower house, targeted for Dec. 22.",
-    "ja": "アルゼンチン上院は12月17日、2027年予算と大型投資優遇制度の拡大版「スーパーRIGI」の審議を開始し、冒頭で司法人事4件を66対1で承認した。予算の最終採決は確認した範囲では未報道。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とし、国立61大学向けに1.95兆ペソを追加（総額約9.7兆ペソ）、税務当局ARCAの財源上限1.9%を復活させる。スーパーRIGIは10億ドル超の投資が対象で、上院が修正すれば両案とも12月22日を目標に下院へ戻る。"
-   },
-   "sources": [
-    "Infobae",
-    "La Nacion"
    ]
   },
   {
@@ -7268,12 +7289,14 @@
     "ar": "إسرائيل تدفع خطط أكثر من 3000 منزل استيطاني في الضفة الغربية في عهد حكومة آيزنكوت"
    },
    "summary": {
-    "en": "Israel's Defense Ministry advanced plans for more than 3,000 settler homes in the occupied West Bank on Dec. 17, a sharp turn from Prime Minister Gadi Eisenkot's promises to improve Israel's international standing, Naharnet reported. The same day Eisenkot's office announced his first meeting with US President Donald Trump on Tuesday in Florida, while former PM Benjamin Netanyahu urged nationwide protests against Eisenkot's week-old coalition.",
-    "ja": "イスラエル国防省は12月17日、占領下のヨルダン川西岸で入植者住宅3,000戸超の計画を進めた。国際的地位の改善を約束したアイゼンコット首相の方針からの大きな転換だとナハルネットが報じた。同日、首相府は火曜日にフロリダでトランプ米大統領と初の会談を行うと発表し、ネタニヤフ前首相は発足1週間のアイゼンコット連立政権への全国抗議を呼びかけた。"
+    "en": "Israel's Defense Ministry advanced plans for more than 3,000 settler homes in the occupied West Bank on Dec. 17, a sharp turn from Prime Minister Gadi Eisenkot's promises to improve Israel's international standing, Naharnet reported. The same day Eisenkot's office announced his first meeting with US President Donald Trump on Tuesday in Florida, while former PM Benjamin Netanyahu urged nationwide protests against Eisenkot's week-old coalition. France on Dec. 17 called the approvals a 'worrying signal'; counts differ by source (3,104 homes per Peace Now/Reuters reporting, 938 finally approved plus 2,166 for public review, versus 3,028 in Israeli official figures), with the 938 final approvals agreed.",
+    "ja": "イスラエル国防省は12月17日、占領下のヨルダン川西岸で入植者住宅3,000戸超の計画を進めた。国際的地位の改善を約束したアイゼンコット首相の方針からの大きな転換だとナハルネットが報じた。同日、首相府は火曜日にフロリダでトランプ米大統領と初の会談を行うと発表し、ネタニヤフ前首相は発足1週間のアイゼンコット連立政権への全国抗議を呼びかけた。 フランスは17日、この承認を「憂慮すべき兆候」と批判した。戸数は出典で割れ、Peace Now/Reuters系は3,104戸（最終承認938戸＋公開審査2,166戸）、イスラエル当局発表は3,028戸で、最終承認938戸は一致する。"
    },
    "sources": [
     "Naharnet",
-    "Gulf News"
+    "Gulf News",
+    "Arab News",
+    "Times of Israel"
    ]
   },
   {
