@@ -1,6 +1,42 @@
 {
  "briefs": [
   {
+   "id": "korea-seoul-land-permit-zones-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Economy / Housing",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea extends land-transaction permit zones in all 25 Seoul districts and 12 Gyeonggi areas for six months to June 2027",
+    "ja": "韓国、ソウル25区と京畿道12地域の土地取引許可区域を2027年6月まで6か月延長",
+    "ko": "정부, 서울 25개 구·경기 12곳 토지거래허가구역 내년 6월까지 6개월 연장"
+   },
+   "sources": [
+    "Edaily",
+    "News1",
+    "Herald Business"
+   ]
+  },
+  {
+   "id": "ukraine-zelensky-no-deescalation-dec17",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "War / Diplomacy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Zelensky says Russia is not ready for genuine de-escalation or serious negotiations before spring",
+    "ja": "ゼレンスキー大統領「ロシアは春まで本格的な交渉の用意がない」",
+    "uk": "Зеленський: Росія не готова до справжньої деескалації чи серйозних переговорів до весни"
+   },
+   "sources": [
+    "Kyiv Independent",
+    "Kyiv Post",
+    "APA"
+   ]
+  },
+  {
    "id": "sudan-guterres-eastern-border-dec17",
    "region": "Africa",
    "place": "Gedaref, Sudan",
@@ -6703,7 +6739,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 16:11 JST",
+ "edition": "2026-12-18 16:41 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6733,6 +6769,59 @@
     "NTV",
     "Asahi Shimbun",
     "Nikkei"
+   ]
+  },
+  {
+   "id": "japan-security-docs-nuclear-sub-dec17",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics / Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan cabinet adopts revised security documents: 66.3 trillion yen defence plan, nuclear-submarine decision in fiscal 2027",
+    "ja": "安保3文書を閣議決定　防衛費5年で66.3兆円、原潜導入は2027年度中に結論、非核三原則は堅持",
+    "es": "Japón adopta sus documentos de seguridad revisados: plan de defensa de 66,3 billones de yenes y decisión sobre submarinos nucleares en 2027",
+    "ko": "일본, 안보 3문서 각의 결정…5년간 방위비 66.3조 엔, 원자력 잠수함은 2027년도 중 결론",
+    "zh": "日本内阁通过安保三文件：五年防卫费66.3万亿日元，核潜艇2027年度内得出结论"
+   },
+   "summary": {
+    "en": "Japan's cabinet adopted revised versions of its three security documents on Dec. 18, a year ahead of schedule. Defence spending for fiscal 2027-2031 is set at about 66.3 trillion yen (about $410 billion) on an expenditure basis, roughly 1.5 times the current 43 trillion yen plan, rising to about 90 trillion yen including related spending and about 3% of GDP in fiscal 2031, up from the previous 2% target. On nuclear-powered submarines the documents say the government will examine introduction and reach a conclusion during fiscal 2027; a large submarine with vertical launch tubes for long-range missiles is funded at about 1.3 trillion yen. The three non-nuclear principles are stated as maintained as policy, with no explicit emergency exception for bringing nuclear weapons in. The Ground Self-Defense Force will merge its eastern and northeastern armies, going from five to four regional armies, and cut authorised strength from 149,000 to 139,000 over about a decade as unmanned systems spread.",
+    "ja": "政府は12月18日午後の臨時閣議で、国家安全保障戦略など安保関連3文書の改定を閣議決定した。当初予定より1年前倒し。2027〜2031年度の5年間の防衛費は歳出ベースで66.3兆円程度（契約ベース約70兆円）と現行計画43兆円の約1.5倍で、関連経費を合わせると5年間で90兆円程度、2031年度にはGDP比約3%に達する見込み。原子力潜水艦については「導入について検討の上、2027年度中を目途に結論を得る」と明記し、VLS搭載大型潜水艦の建造費など約1.3兆円を計上。非核三原則は「政策上の方針として堅持する」とし、「持ち込ませず」の例外明文化は見送った。陸上自衛隊は東部・東北方面隊を統合して5方面隊から4方面隊体制へ再編し、定員は約10年後までに14万9千人から13万9千人へ削減する。",
+    "ko": "일본 정부는 12월 18일 오후 임시 각의에서 국가안전보장전략 등 안보 관련 3문서 개정을 각의 결정했다. 2027~2031년도 5년간 방위비는 지출 기준 66.3조 엔 정도로 현행 43조 엔의 약 1.5배이며, 관련 경비를 합하면 5년간 약 90조 엔, 2031년도에는 GDP의 약 3%에 달할 전망이다. 원자력 잠수함은 도입을 검토해 2027년도 중 결론을 내기로 명기했고, 비핵 3원칙은 정책 방침으로 견지한다고 밝혔다."
+   },
+   "sources": [
+    "Nikkei",
+    "Kyodo via Okinawa Times",
+    "Sankei News",
+    "nippon.com (Jiji)",
+    "Reuters",
+    "Asahi Shimbun",
+    "NTV News",
+    "FNN Prime Online"
+   ]
+  },
+  {
+   "id": "saudi-najran-houthi-missiles-dec18",
+   "region": "Middle East",
+   "place": "Najran, Saudi Arabia",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saudi air defences destroy two Houthi ballistic missiles fired toward Najran, coalition says",
+    "ja": "サウジ防空部隊、ナジュラン向けフーシ派弾道ミサイル2発を迎撃　連合軍発表",
+    "ar": "الدفاعات الجوية السعودية تدمر صاروخين باليستيين أطلقهما الحوثيون باتجاه نجران، بحسب التحالف"
+   },
+   "summary": {
+    "en": "Saudi Arabia's Civil Defense issued two early-warning alerts for the southern city of Najran early on Dec. 18, each later lifted, and coalition spokesman Turki al-Maliki said air defences intercepted and destroyed two ballistic missiles launched by Yemen's Houthis toward Najran. Debris fell and a damage assessment was under way; no casualties were reported in the initial statements. The launches follow Dec. 17 attacks in which the coalition said it destroyed two missiles fired toward eastern Saudi Arabia.",
+    "ja": "サウジアラビア民間防衛当局は12月18日未明、南部ナジュランに2度の早期警戒警報を出し、いずれも後に解除した。連合軍報道官トゥルキ・アルマリキ氏は、防空部隊がイエメンのフーシ派がナジュランに向けて発射した弾道ミサイル2発を迎撃・破壊したと発表した。破片が落下し被害確認が進められているが、初期発表で死傷者は報告されていない。前日17日にも東部向けミサイル2発を破壊したと連合軍は発表していた。",
+    "ar": "أصدر الدفاع المدني السعودي إنذارين مبكرين لمدينة نجران جنوبي المملكة فجر 18 ديسمبر، رُفع كل منهما لاحقًا، وقال المتحدث باسم التحالف تركي المالكي إن الدفاعات الجوية اعترضت ودمرت صاروخين باليستيين أطلقهما الحوثيون باتجاه نجران. وسقطت شظايا وكان تقييم الأضرار جاريًا، دون تقارير أولية عن إصابات."
+   },
+   "sources": [
+    "Saudi-led coalition statement via Nessma",
+    "Anadolu",
+    "Al Jazeera"
    ]
   },
   {
@@ -8255,29 +8344,6 @@
    "sources": [
     "Segye Ilbo",
     "Newsis"
-   ]
-  },
-  {
-   "id": "japan-security-docs-nuclear-sub-dec17",
-   "region": "Asia",
-   "place": "Tokyo, Japan",
-   "field": "Politics / Defence",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Japan ruling parties approve revised security documents; nuclear-submarine decision by fiscal 2027, cabinet adoption set for Dec. 18",
-    "ja": "安保3文書改定、与党が政府案了承　原潜導入は2027年度めどに結論、18日に閣議決定へ",
-    "es": "Los partidos gobernantes de Japón aprueban los documentos de seguridad revisados; decisión sobre submarinos nucleares en el año fiscal 2027"
-   },
-   "summary": {
-    "en": "The LDP and Japan Innovation Party approved the government's draft revision of the three security documents on Dec. 17, with cabinet adoption planned for Dec. 18. On nuclear-powered submarines the draft says a conclusion will be reached around fiscal 2027 after examining consistency with the Atomic Energy Basic Act, technical feasibility and cost; a VLS-equipped submarine is envisaged if adopted. The three non-nuclear principles are stated as maintained, with no explicit emergency exception for nuclear introduction, while wording on strengthening US extended deterrence was added.",
-    "ja": "自民党と日本維新の会は12月17日の実務者協議で安保関連3文書改定の政府案を了承し、政府は18日に閣議決定する方針。原子力潜水艦については、原子力基本法との整合性や技術的実現可能性、経費を検討し、2027年度をめどに結論を得ると明記。導入する場合は垂直ミサイル発射システム搭載潜水艦の動力化が想定される。非核三原則は「堅持する」とのみ記し、持ち込み例外の明文化は見送る一方、米国の拡大抑止の実効性強化の文言が追加された。"
-   },
-   "sources": [
-    "Nikkei",
-    "Kyodo via Okinawa Times",
-    "Sankei News",
-    "nippon.com (Jiji)"
    ]
   },
   {
