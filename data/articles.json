@@ -1,6 +1,73 @@
 {
  "briefs": [
   {
+   "id": "sudan-guterres-eastern-border-dec17",
+   "region": "Africa",
+   "place": "Gedaref, Sudan",
+   "field": "War / Diplomacy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN chief Guterres warns Sudan war could spread across eastern border as allied brigade heads to Al-Fashaga",
+    "ja": "国連総長、スーダン戦争の東部国境拡大を警告　同盟旅団はアルファシャガへ",
+    "ar": "غوتيريش يحذر من انتشار حرب السودان عبر الحدود الشرقية مع توجه لواء حليف إلى الفشقة"
+   },
+   "sources": [
+    "Sudan Tribune",
+    "Ultra Sudan"
+   ]
+  },
+  {
+   "id": "chile-bus-truck-crash-maule-dec17",
+   "region": "South America",
+   "place": "Retiro, Maule, Chile",
+   "field": "Disaster",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chile bus-truck crash on Ruta 5 Sur in Maule kills 3, injures about 25",
+    "ja": "チリ・マウレの国道5号線でバスとトラック衝突、3人死亡・約25人負傷",
+    "es": "Choque de bus y camión en la Ruta 5 Sur, Maule, deja 3 muertos y unos 25 heridos"
+   },
+   "sources": [
+    "Chilevision",
+    "Emol"
+   ]
+  },
+  {
+   "id": "china-visa-fee-cut-2027-dec17",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Diplomacy / Travel",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China extends 25% visa-fee cut through end-2027, embassy says (single chain)",
+    "ja": "中国、ビザ手数料25%引き下げを2027年末まで延長　大使館（単一系統）",
+    "zh": "中国将签证费25%减免延长至2027年底，使馆称（单一来源链）"
+   },
+   "sources": [
+    "Maeil Business (Chinese Embassy in Korea)"
+   ]
+  },
+  {
+   "id": "india-khera-plea-dismissed-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Courts",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India Supreme Court dismisses Pawan Khera plea in Modi remarks case, sets 8-month trial deadline",
+    "ja": "インド最高裁、モディ首相発言事件でケラ氏の申立て棄却　裁判は8か月以内",
+    "hi": "सुप्रीम कोर्ट ने मोदी टिप्पणी मामले में पवन खेड़ा की याचिका खारिज की, 8 माह में ट्रायल का निर्देश"
+   },
+   "sources": [
+    "CNBC-TV18",
+    "New Indian Express (PTI)"
+   ]
+  },
+  {
    "id": "korea-kospi-close-5150-dec18",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -6636,7 +6703,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 15:41 JST",
+ "edition": "2026-12-18 16:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6654,8 +6721,8 @@
     "ko": "일본은행, 정책금리 1.5%로 인상…7대 2 결정, 31년 만 최고 수준"
    },
    "summary": {
-    "en": "The Bank of Japan raised its policy rate by 25 basis points to about 1.50% from 1.25% on Dec. 18, the highest level since 1995, in a 7-2 vote, as it moved to head off inflation overshooting its 2% target. Board members Toichiro Asada and Ayano Sato dissented, preferring to assess the effects of past hikes. It was the third hike of 2026, after June and September — three hikes in one year for the first time since 1989. The decision came hours after November core inflation accelerated to 2.6%. The dollar traded around 161.30 yen after the announcement, down about 0.16% on the day. Governor Kazuo Ueda was to hold a news conference at 15:30 JST. The benchmark 10-year government bond yield rose 6 basis points to 2.715% in early trading.",
-    "ja": "日本銀行は12月18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度へ0.25ポイント引き上げることを7対2の賛成多数で決めた。1995年以来約31年ぶりの高水準で、物価上昇が2%目標を上回るリスクに対応する。浅田統一郎委員と佐藤綾野委員は、これまでの利上げの影響を見極めたいとして反対した。利上げは6月、9月に続き今年3回目で、1年で3回は1989年以来37年ぶり。同日朝には11月のコアCPIが2.6%上昇と発表されていた。発表後のドル円は161円30銭前後で推移した。植田和男総裁は同日15時30分から記者会見する予定。長期金利の指標である10年物国債利回りは早朝取引で6ベーシスポイント上昇し2.715%となった。",
+    "en": "The Bank of Japan raised its policy rate by 25 basis points to about 1.50% from 1.25% on Dec. 18, the highest level since 1995, in a 7-2 vote, as it moved to head off inflation overshooting its 2% target. Board members Toichiro Asada and Ayano Sato dissented, preferring to assess the effects of past hikes. It was the third hike of 2026, after June and September — three hikes in one year for the first time since 1989. The decision came hours after November core inflation accelerated to 2.6%. The dollar traded around 161.30 yen after the announcement, down about 0.16% on the day. At his 15:30 JST news conference Governor Kazuo Ueda said the economy is recovering moderately and will keep growing moderately, naming Middle East conditions, AI trends and foreign-exchange moves as risks, and warned inflation could overshoot the 2% target. He said financial conditions remain accommodative even after the hike and that the BOJ will continue raising the policy rate and adjusting the degree of easing, judging at each meeting. The benchmark 10-year government bond yield rose 6 basis points to 2.715% in early trading.",
+    "ja": "日本銀行は12月18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度へ0.25ポイント引き上げることを7対2の賛成多数で決めた。1995年以来約31年ぶりの高水準で、物価上昇が2%目標を上回るリスクに対応する。浅田統一郎委員と佐藤綾野委員は、これまでの利上げの影響を見極めたいとして反対した。利上げは6月、9月に続き今年3回目で、1年で3回は1989年以来37年ぶり。同日朝には11月のコアCPIが2.6%上昇と発表されていた。発表後のドル円は161円30銭前後で推移した。植田和男総裁は同日15時30分からの記者会見で、景気は緩やかに回復し先行きも緩やかな成長を続けるとの認識を示し、リスク要因に中東情勢、AIをめぐる動向、為替相場の変動を挙げ、物価が2%目標を上回って上ぶれするリスクを指摘した。金融環境は利上げ後も緩和状態が維持されるとし、「引き続き政策金利を引き上げ、金融緩和の度合いを調整していく」と述べた。長期金利の指標である10年物国債利回りは早朝取引で6ベーシスポイント上昇し2.715%となった。",
     "es": "El Banco de Japón subió el 18 de diciembre su tasa de política monetaria en 25 puntos básicos, del 1,25% al 1,50%, el nivel más alto desde 1995, por 7 votos a 2, para evitar que la inflación supere su objetivo del 2%. Es la tercera subida de 2026, algo no visto desde 1989. El gobernador Kazuo Ueda ofrecerá una rueda de prensa a las 15:30 hora de Tokio."
    },
    "sources": [
@@ -6663,7 +6730,55 @@
     "Nikkei Asia",
     "Sankei",
     "TBS News Dig",
-    "NTV"
+    "NTV",
+    "Asahi Shimbun",
+    "Nikkei"
+   ]
+  },
+  {
+   "id": "korea-hacking-penalties-double-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Technology / Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea to double hacking prison terms as data breaches triple to 1,508",
+    "ja": "韓国、ハッキング刑を倍に　個人情報漏えい報告は1,508件と3倍超",
+    "ko": "정부, 해킹 형량 2배로…개인정보 유출 신고 1,508건으로 3배 이상"
+   },
+   "summary": {
+    "en": "South Korea said on Dec. 18 it will double maximum prison sentences for hacking from five to 10 years, and for attacks on critical information infrastructure such as telecoms and finance from 10 to 20 years, after reported personal-data breaches reached 1,508 in January-November 2026, more than triple the 447 in all of 2025, with 487 in November alone. Companies that conceal or falsify evidence face fines of up to 3% of sales; preventive investment can cut fines by up to 40%.",
+    "ja": "韓国政府は12月18日、ハッキングの最高刑を懲役5年から10年へ、通信・金融など重要情報インフラへの攻撃は10年から20年へ倍増させる方針を発表した。個人情報漏えいの報告は2026年1〜11月に1,508件と、2025年通年の447件の3倍超に達し、11月だけで487件だった。証拠の隠蔽・改ざんには売上高の最大3%の罰金が科され、予防投資で罰金は最大40%減額される。",
+    "ko": "한국 정부는 12월 18일 해킹 최고 형량을 징역 5년에서 10년으로, 통신·금융 등 핵심 정보 인프라 공격은 10년에서 20년으로 두 배로 늘리겠다고 발표했다. 개인정보 유출 신고는 2026년 1~11월 1,508건으로 2025년 전체 447건의 3배를 넘었고, 11월에만 487건이었다. 증거를 은폐·조작한 기업에는 매출의 최대 3% 과징금이 부과된다."
+   },
+   "sources": [
+    "Reuters",
+    "Korea Times",
+    "Channel NewsAsia"
+   ]
+  },
+  {
+   "id": "lebanon-south-strikes-dec18",
+   "region": "Middle East",
+   "place": "South Lebanon",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli jets strike several south Lebanon sites on Dec. 18 morning, Lebanese media report",
+    "ja": "イスラエル機、18日朝に南レバノン各地を空爆　レバノンメディア報道",
+    "ar": "غارات إسرائيلية على عدة مواقع في جنوب لبنان صباح 18 ديسمبر، بحسب إعلام لبناني"
+   },
+   "summary": {
+    "en": "Lebanon's state NNA and MTV Lebanon reported a series of Israeli airstrikes on south Lebanon on the morning of Dec. 18, around 07:51-08:01 Beirut time, targeting the area near the Al-Mabarrat school in Khiam, Aita al-Jabal, the vicinity of Beaufort Castle, and between Nabatieh al-Fawqa and Kfartebnit. No casualty figures were confirmed in the initial reports.",
+    "ja": "レバノン国営NNAとMTVレバノンは12月18日朝、ベイルート時間07時51分〜08時01分ごろ、イスラエル戦闘機が南レバノン各地を一連の空爆を行ったと報じた。対象はヒアムのアル・マバラット学校周辺、アインタ・アルジャバル、ボーフォート城周辺、ナバティエ・アルファウカとクファルテブニットの間とされる。初期報道で死傷者数は確認されていない。",
+    "ar": "أفادت الوكالة الوطنية للإعلام وMTV لبنان بسلسلة غارات إسرائيلية على جنوب لبنان صباح 18 ديسمبر، نحو الساعة 07:51-08:01 بتوقيت بيروت، استهدفت محيط مدرسة المبرات في الخيام وعيتا الجبل ومحيط قلعة الشقيف وبين النبطية الفوقا وكفرتبنيت. ولم تُؤكد أعداد الضحايا في التقارير الأولية."
+   },
+   "sources": [
+    "NNA",
+    "MTV Lebanon",
+    "Kataeb"
    ]
   },
   {
@@ -7425,11 +7540,12 @@
     "pt": "Moraes inicia recálculo das penas do 8 de janeiro; Bolsonaro e outros 454 podem ter redução"
    },
    "summary": {
-    "en": "Supreme Court justice Alexandre de Moraes on Dec. 17 began recalculating sentences of those convicted over the Jan. 8, 2023 coup attempt after the court upheld the Dosimetria law 8-2 on Dec. 15, prioritising imprisoned defendants and shorter sentences. The law bars summing coup and violent-abolition penalties from the same context and could cut terms for Jair Bolsonaro (defence asks 27 years 3 months to 22 years 1 month 10 days), Anderson Torres (24 years to 13 years 1 month 10 days) and Braga Netto (to 14 years 1 month 10 days), among 454 others.",
-    "ja": "連邦最高裁のアレシャンドレ・デ・モラエス判事は17日、量刑調整法（Dosimetria）を15日に8対2で合憲としたことを受け、2023年1月8日クーデター未遂事件の有罪者の量刑再計算を開始した。収監中の被告と短い刑期を優先する。同法は同一文脈でのクーデター罪と民主的法治国家暴力廃止罪の合算を禁じ、ボルソナロ（弁護側は27年3か月から22年1か月10日への減刑を請求）、アンデルソン・トーレス（24年から13年1か月10日）、ブラガ・ネット（14年1か月10日へ）ら計455人の減刑につながり得る。"
+    "en": "Supreme Court justice Alexandre de Moraes on Dec. 17 began recalculating sentences of those convicted over the Jan. 8, 2023 coup attempt after the court upheld the Dosimetria law 8-2 on Dec. 15, prioritising imprisoned defendants and shorter sentences. The law bars summing coup and violent-abolition penalties from the same context and could cut terms for Jair Bolsonaro (defence asks 27 years 3 months to 22 years 1 month 10 days), Anderson Torres (24 years to 13 years 1 month 10 days) and Braga Netto (to 14 years 1 month 10 days), among 454 others. On Dec. 17 Moraes reduced the sentences of 37 Jan. 8 convicts, prioritising those imprisoned, applying the minimum one-third crowd-context reduction; the largest group fell from 14 years to 9 years 6 months and the longest reviewed from 17 years to 12 years 6 months.",
+    "ja": "連邦最高裁のアレシャンドレ・デ・モラエス判事は17日、量刑調整法（Dosimetria）を15日に8対2で合憲としたことを受け、2023年1月8日クーデター未遂事件の有罪者の量刑再計算を開始した。収監中の被告と短い刑期を優先する。同法は同一文脈でのクーデター罪と民主的法治国家暴力廃止罪の合算を禁じ、ボルソナロ（弁護側は27年3か月から22年1か月10日への減刑を請求）、アンデルソン・トーレス（24年から13年1か月10日）、ブラガ・ネット（14年1か月10日へ）ら計455人の減刑につながり得る。 12月17日、モラエス判事は収監者を優先して1月8日事件の有罪者37人の刑を減軽し、最大の集団は14年から9年6か月へ、最長は17年から12年6か月へ短縮された。"
    },
    "sources": [
-    "UOL / Estadão Conteúdo"
+    "UOL / Estadão Conteúdo",
+    "g1"
    ]
   },
   {
