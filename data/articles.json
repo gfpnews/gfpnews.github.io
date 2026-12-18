@@ -1,6 +1,44 @@
 {
  "briefs": [
   {
+   "id": "eu-safe-127bn-allocation-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Defence / Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU Commission adopts tentative 12.7 billion euro SAFE allocation in second call",
+    "ja": "EU委員会、SAFE第2回で127億ユーロの暫定配分を採択"
+   },
+   "summary": {
+    "en": "The European Commission said on Dec. 18 it adopted a tentative allocation of the remaining 12.7 billion euros under the SAFE defence-loan instrument in its second call; a country-by-country split was not in the announcement (single official source so far).",
+    "ja": "欧州委員会は12月18日、防衛融資枠SAFEの残額127億ユーロについて第2回募集の暫定配分を採択したと発表した。国別内訳は発表に含まれていない（現時点で公式単独ソース）。"
+   },
+   "sources": [
+    "European Commission Daily News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "latam-currencies-dec18-peso20",
+   "region": "Latin America",
+   "place": "Mexico City, Mexico",
+   "field": "Economy / Markets",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexican peso slips past 20 per dollar; LatAm currencies mixed on Dec. 18",
+    "ja": "メキシコペソ、1ドル20ペソ台へ下落　中南米通貨はまちまち"
+   },
+   "summary": {
+    "en": "The Mexican peso fell 1.15% on the afternoon of Dec. 18 to 20.1330 per dollar, a day after Banxico held its rate at 6.25%, Reuters reported; Mexico's S&P/BMV IPC was up 2.2% before the close. The Colombian peso rose 0.86% to 3,429 and Brazil's real gained 0.31% to 5.6592, while Argentina's wholesale peso eased 0.31% to 1,625 as the central bank bought $36 million in the session and $348 million in the week.",
+    "ja": "メキシコペソは12月18日午後、1.15%下落して1ドル=20.1330ペソとなった。前日に中銀が政策金利を6.25%に据え置いていたとロイターが報じた。メキシコのS&P/BMV IPCは引け前に2.2%高。コロンビアペソは0.86%高の3,429、ブラジルレアルは0.31%高の5.6592、アルゼンチンの卸売ペソは0.31%安の1,625で、中銀は当日に3,600万ドル、週内に3億4,800万ドルを買い入れた。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
    "id": "meta-teen-safeguards-rollout-dec16",
    "region": "North America",
    "place": "United States",
@@ -8572,9 +8610,54 @@
    ]
   }
  ],
- "edition": "2026-12-19 05:41 JST",
+ "edition": "2026-12-19 06:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "china-xinjiang-mers-3cases-dec18",
+   "region": "Asia",
+   "place": "Urumqi, China",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China reports first MERS cases since 2015: three confirmed in Xinjiang, one death",
+    "ja": "中国、新疆で2015年以来初のMERS感染3例を確認、1人死亡",
+    "zh": "中国新疆确诊3例MERS，为2015年以来首次，1人死亡"
+   },
+   "summary": {
+    "en": "Urumqi health authorities announced on Dec. 18 three confirmed cases of Middle East respiratory syndrome (MERS), China's first since 2015, Reuters reported. A 79-year-old woman died, a 54-year-old man has clinically recovered and an 83-year-old woman's condition has improved; the pneumonia patients were identified from Nov. 30. Officials said there were no additional cases and no abnormalities among close contacts, but did not answer how the patients were infected or whether the cases were imported.",
+    "ja": "ウルムチの衛生当局は12月18日、中東呼吸器症候群（MERS）の感染3例を確認したと発表した。中国では2015年以来初とロイターが報じた。79歳女性が死亡し、54歳男性は臨床的に回復、83歳女性は症状が改善した。肺炎患者は11月30日から確認されていた。当局は追加感染や濃厚接触者の異常はないとしたが、感染経路や輸入例かどうかには答えていない。",
+    "zh": "据路透社报道，乌鲁木齐卫生部门12月18日宣布确诊3例中东呼吸综合征（MERS），为中国2015年以来首次。79岁女性死亡，54岁男性临床康复，83岁女性病情好转；肺炎患者自11月30日起被发现。官方称无新增病例、密切接触者无异常，但未说明感染来源及是否为输入病例。"
+   },
+   "sources": [
+    "Reuters via CNA (Dec. 18)",
+    "People's Daily citing Urumqi CDC (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-stocks-close-dec18-third-gain",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Economy / Markets",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Wall Street closes higher for third straight day as rally extends after BoJ hike",
+    "ja": "米株、3日続伸で引け　日銀利上げ後もラリー継続",
+    "es": "Wall Street cierra al alza por tercer dia seguido tras la subida del Banco de Japon"
+   },
+   "summary": {
+    "en": "US stocks closed higher on Friday Dec. 18 for a third straight session, Yahoo Finance figures carried by two outlets showed: the S&P 500 rose 1.46% to 7,301.69, the Nasdaq Composite gained 1.92% to 24,888.18 and the Dow Jones Industrial Average added 601.40 points, or 1.23%, to 49,575.19. Reuters reported indexes more than 1% higher during the session as the yen recovered from a four-month low after the Bank of Japan's expected rate hike to 1.5% before paring gains. One market roundup published different closing levels, so the exact figures await a wire close.",
+    "ja": "12月18日の米国株は3日続伸で引けた。2媒体が伝えたYahoo Financeの数値では、S&P500は1.46%高の7,301.69、ナスダック総合は1.92%高の24,888.18、ダウ平均は601.40ドル（1.23%）高の49,575.19。ロイターによると、日銀の予想通りの1.5%への利上げ後に円が4か月ぶり安値から持ち直す中、指数は取引時間中1%超上昇した。別の市場まとめは異なる終値を公表しており、正確な数値は通信社の確定値を待つ。",
+    "es": "Las acciones estadounidenses cerraron al alza el viernes 18 de diciembre por tercera sesion consecutiva, segun cifras de Yahoo Finance recogidas por dos medios: el S&P 500 subio 1,46% hasta 7.301,69, el Nasdaq gano 1,92% hasta 24.888,18 y el Dow Jones sumo 601,40 puntos, o 1,23%, hasta 49.575,19. Reuters informo de indices mas de 1% arriba durante la sesion. Un resumen de mercado publico niveles de cierre distintos, por lo que las cifras exactas esperan la confirmacion de una agencia."
+   },
+   "sources": [
+    "Yahoo Finance via Cranes Financial News (Dec. 18)",
+    "Yahoo Finance via The BoomBust (Dec. 18)",
+    "Reuters intraday (Dec. 18)"
+   ]
+  },
   {
    "id": "us-guantanamo-detention-vacated-dec18",
    "region": "North America",
@@ -8909,14 +8992,15 @@
     "ar": "آيزنكوت يقول إن القوات الإسرائيلية ستبقى في غزة لفترة طويلة جدا حتى تفكيك قوة حماس"
    },
    "summary": {
-    "en": "Israeli Prime Minister Gadi Eisenkot, touring the Gaza border on Dec. 18, said Israeli troops will remain deployed in Gaza for a very long time and that the deployment will not end in the foreseeable future until the military and governing power of Hamas and Islamic Jihad is dismantled. He reiterated destroying Hamas's capability within 18 months and dismissed reliance on a 500-strong foreign force.",
-    "ja": "イスラエルのガディ・アイゼンコット首相は12月18日、ガザ境界を視察し、イスラエル軍は非常に長期にわたりガザに駐留し、ハマスとイスラム聖戦の軍事力と統治力が解体されるまで、近い将来に駐留が終わることはないと述べた。18カ月以内にハマスの能力を破壊すると改めて表明し、500人規模の外国部隊への依存を退けた。",
+    "en": "Israeli Prime Minister Gadi Eisenkot, touring the Gaza border on Dec. 18, said Israeli troops will remain deployed in Gaza for a very long time and that the deployment will not end in the foreseeable future until the military and governing power of Hamas and Islamic Jihad is dismantled. He reiterated destroying Hamas's capability within 18 months and dismissed reliance on a 500-strong foreign force. Israeli Channel 12 reported on the evening of Dec. 18, via Arabic outlets, that Eisenkot and Defence Minister Avigdor Lieberman aim to close the Gaza fighting front within four months through Hamas disarmament, voluntarily or by force, and that Lieberman asked the army to prepare plans including possible reoccupation of Gaza City and central camps; this four-month plan rests on a single Israeli TV report relayed in Arabic and is not yet independently confirmed.",
+    "ja": "イスラエルのガディ・アイゼンコット首相は12月18日、ガザ境界を視察し、イスラエル軍は非常に長期にわたりガザに駐留し、ハマスとイスラム聖戦の軍事力と統治力が解体されるまで、近い将来に駐留が終わることはないと述べた。18カ月以内にハマスの能力を破壊すると改めて表明し、500人規模の外国部隊への依存を退けた。 イスラエルのチャンネル12は12月18日夜、アラビア語媒体経由で、アイゼンコット氏とリーベルマン国防相がハマスの武装解除（自主的または武力）により4か月以内にガザ戦線の終結を目指し、リーベルマン氏がガザ市や中部キャンプの再占領を含む計画策定を軍に求めたと報じた。この4か月計画はアラビア語で中継された単独のイスラエルTV報道に基づき、独立した裏付けはまだない。",
     "ar": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت، خلال جولة على حدود غزة في 18 ديسمبر، إن القوات الإسرائيلية ستبقى منتشرة في غزة لفترة طويلة جدا وإن الانتشار لن ينتهي في المستقبل المنظور حتى تفكيك القوة العسكرية والحكم لحماس والجهاد الإسلامي. وكرر تدمير قدرات حماس خلال 18 شهرا ورفض الاعتماد على قوة أجنبية قوامها 500 جندي."
    },
    "sources": [
     "Al Jazeera (Dec. 18)",
     "AFP via Arab News (Dec. 18)",
-    "Haaretz (Dec. 18)"
+    "Haaretz (Dec. 18)",
+    "Channel 12 via Quds Net (Dec. 18, single chain)"
    ]
   },
   {
@@ -21247,15 +21331,15 @@
    "place": "South Korea / USA",
    "field": "Diplomacy",
    "date": "2026-12-16",
-   "tag": "OFFICIAL",
+   "tag": "ONGOING",
    "headline": {
     "en": "South Korea's Lee to meet Trump again Dec. 19 KST at Mar-a-Lago, fourth summit, after Peru visit",
     "ja": "韓国・李大統領、19日朝にマール・ア・ラーゴでトランプ氏と再会談へ　就任後4回目、ペルー訪問後",
     "ko": "이재명 대통령, 19일 마러라고서 트럼프와 네 번째 정상회담"
    },
    "summary": {
-    "en": "National Security Adviser Wi Sung-lac announced in Miami that President Lee Jae-myung, after a Dec. 16-17 official visit to Peru, will return to Miami at Trump's invitation for a summit at 16:00 Dec. 18 local (06:00 Dec. 19 KST). Nuclear-powered submarine construction, uranium enrichment, spent-fuel reprocessing and wartime operational-control transfer are expected agenda items, reported but not confirmed.",
-    "ja": "魏聖洛国家安保室長がマイアミで発表。李在明大統領は16〜17日のペルー公式訪問後、トランプ氏の招待でマイアミに戻り、現地18日16時（韓国19日6時）に会談する。原子力潜水艦建造、ウラン濃縮・使用済み燃料再処理、戦時作戦統制権移管などが議題とみられる。"
+    "en": "National Security Adviser Wi Sung-lac announced in Miami that President Lee Jae-myung, after a Dec. 16-17 official visit to Peru, will return to Miami at Trump's invitation for a summit at 16:00 Dec. 18 local (06:00 Dec. 19 KST). Nuclear-powered submarine construction, uranium enrichment, spent-fuel reprocessing and wartime operational-control transfer are expected agenda items, reported but not confirmed. Lee arrived back in Miami on the morning of Dec. 18 and the summit began at 16:00 local time at Mar-a-Lago, the first time Trump has hosted an Asian leader there in his second term (Yonhap); no readout had been published as of 06:11 JST on Dec. 19, and no joint press statement or leaders' dinner was planned, Korean media reported.",
+    "ja": "魏聖洛国家安保室長がマイアミで発表。李在明大統領は16〜17日のペルー公式訪問後、トランプ氏の招待でマイアミに戻り、現地18日16時（韓国19日6時）に会談する。原子力潜水艦建造、ウラン濃縮・使用済み燃料再処理、戦時作戦統制権移管などが議題とみられる。 李大統領は12月18日朝にマイアミへ戻り、会談は現地16時にマール・ア・ラーゴで始まった。トランプ氏が第2期にアジア首脳を同地に招くのは初（聯合ニュース）。12月19日06:11 JST時点で結果発表はなく、共同発表や首脳夕食会の予定もないと韓国メディアが報じている。"
    },
    "sources": [
     "Yonhap",
