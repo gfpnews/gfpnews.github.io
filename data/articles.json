@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "us-sport-49ers-76ers-dec17",
+   "region": "North America",
+   "place": "Inglewood / Philadelphia, United States",
+   "field": "Sport",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "49ers beat Chargers 31-21 to reach 13-1; 76ers edge Mavericks 111-108 despite Flagg triple-double",
+    "ja": "49ersがチャージャーズに31対21で13勝1敗、76ersはフラッグのトリプル・ダブルを退け111対108"
+   },
+   "sources": [
+    "Sportradar",
+    "Philstar/AFP"
+   ]
+  },
+  {
    "id": "canada-asylum-charter-challenges-dec17",
    "region": "North America",
    "place": "Ottawa, Canada",
@@ -6420,7 +6436,7 @@
    ]
   }
  ],
- "edition": "2026-12-18 13:41 JST",
+ "edition": "2026-12-18 14:11 JST",
  "edition_date": "2026-12-18",
  "stories": [
   {
@@ -6448,6 +6464,96 @@
     "Sankei",
     "TBS News Dig",
     "NTV"
+   ]
+  },
+  {
+   "id": "argentina-kirchner-ankle-monitor-removed-dec17",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Justice",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Court removes Cristina Kirchner's ankle monitor and visitor restrictions under house arrest",
+    "ja": "裁判所、クリスティーナ・キルチネル氏の足首監視装置と面会制限を解除",
+    "es": "La Cámara de Casación retira la tobillera electrónica y las restricciones de visitas a Cristina Kirchner"
+   },
+   "summary": {
+    "en": "Argentina's Federal Criminal Cassation Chamber voted 2-1 on Dec. 17 to remove former President Cristina Kirchner's electronic ankle monitor and end the requirement for prior authorisation of visitors during her house arrest, with the device reportedly removed that night. She remains under a six-year sentence in the Vialidad road-works case and must not disturb neighbours.",
+    "ja": "アルゼンチンの連邦刑事破棄院は12月17日、2対1で、クリスティーナ・キルチネル元大統領の電子式足首監視装置を外し、自宅拘禁中の面会に必要な事前許可も廃止した。装置は同夜に取り外されたと報じられる。ビアリダード道路工事事件の懲役6年は継続し、近隣の平穏を乱さない条件は残る。",
+    "es": "La Cámara Federal de Casación Penal votó 2 a 1 el 17 de diciembre retirar la tobillera electrónica de la expresidenta Cristina Kirchner y eliminar la autorización previa para visitas durante su prisión domiciliaria. Sigue cumpliendo seis años por la causa Vialidad y no debe perturbar a los vecinos."
+   },
+   "sources": [
+    "LA NACION",
+    "Clarin",
+    "El Cronista"
+   ]
+  },
+  {
+   "id": "ukraine-crimean-bridge-strikes-claim-dec18",
+   "region": "Europe",
+   "place": "Kerch, Crimea",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Reports say 5-6 strikes hit Crimean Bridge rail arch overnight; no official confirmation",
+    "ja": "クリミア橋の鉄道アーチに5〜6発命中との報道、公式確認なし",
+    "uk": "Повідомляють про 5-6 влучань у залізничну арку Кримського мосту; офіційного підтвердження немає"
+   },
+   "summary": {
+    "en": "Explosions and Russian air-defence fire were reported around Kerch overnight on Dec. 18. Local accounts relayed by monitoring channels said five or six strikes hit the Crimean Bridge railway arch, which reportedly remained standing; neither Ukraine nor the occupation authorities had officially confirmed damage, so this remains an unverified claim.",
+    "ja": "12月18日未明、ケルチ周辺で爆発とロシア軍の防空射撃が報じられた。監視チャンネルが伝えた住民証言ではクリミア橋の鉄道アーチに5〜6発が命中したが、アーチは残ったとされる。ウクライナ側・占領当局とも損害を公式確認しておらず、未確認の主張にとどまる。",
+    "uk": "У ніч на 18 грудня навколо Керчі повідомляли про вибухи та роботу російської ППО. Місцеві свідчення, передані моніторинговими каналами, говорять про п'ять-шість влучань у залізничну арку Кримського мосту, яка нібито встояла; ні Україна, ні окупаційна влада офіційно не підтвердили пошкоджень."
+   },
+   "sources": [
+    "Ukrainska Pravda",
+    "NV",
+    "RBC-Ukraine"
+   ]
+  },
+  {
+   "id": "gaza-toll-1788-dec17",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "War",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gaza health ministry reports two killed in 24 hours, post-ceasefire toll 1,788; Israel confirms two Hamas deaths",
+    "ja": "ガザ保健省、24時間で2人死亡・停戦後の死者1,788人と発表　イスラエルはハマス構成員2人の殺害を確認",
+    "ar": "وزارة الصحة في غزة: قتيلان خلال 24 ساعة وحصيلة ما بعد وقف إطلاق النار 1788؛ وإسرائيل تؤكد مقتل اثنين من حماس"
+   },
+   "summary": {
+    "en": "Gaza's Health Ministry reported two Palestinians killed and 10 wounded in the 24 hours covered on Dec. 17, taking its post-ceasefire toll to 1,788 killed and 6,480 wounded. Israel separately confirmed killing a Hamas political-bureau member's son in Nuseirat and a Hamas naval platoon commander in Khan Younis. Both sides' figures are attributed, not independently verified here.",
+    "ja": "ガザ保健省は12月17日に集計した24時間でパレスチナ人2人が死亡、10人が負傷し、停戦後の死者は1,788人、負傷者は6,480人になったと発表した。イスラエルは別途、ヌセイラートでハマス政治局員の息子、カーン・ユニスでハマス海軍部隊の小隊長を殺害したと確認した。双方の数字は帰属付きで、ここでは独立確認していない。",
+    "ar": "أعلنت وزارة الصحة في غزة مقتل فلسطينيين اثنين وإصابة 10 خلال 24 ساعة حتى 17 ديسمبر، لترتفع حصيلة ما بعد وقف إطلاق النار إلى 1788 قتيلا و6480 جريحا. وأكدت إسرائيل بشكل منفصل مقتل نجل عضو في المكتب السياسي لحماس في النصيرات وقائد فصيل بحري في خان يونس."
+   },
+   "sources": [
+    "Al Jazeera",
+    "Times of Israel"
+   ]
+  },
+  {
+   "id": "germany-afd-bundesrat-review-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Ten German states seek joint legal review of AfD as party takes first Bundesrat seats",
+    "ja": "ドイツ10州がAfDへの法的対応の共同検討を提案、AfDは初めて連邦参議院に参加",
+    "de": "Zehn Länder fordern gemeinsame rechtliche Prüfung der AfD; Partei erstmals im Bundesrat"
+   },
+   "summary": {
+    "en": "Germany's Bundesrat debates on Dec. 18 a ten-state proposal for a federal-state working group to examine measures against the AfD, including a possible party-ban case, reporting by Nov. 1, 2027. Interior Minister Alexander Dobrindt instead proposes a six-judge expert panel. Saxony-Anhalt gives the AfD four of the chamber's 69 votes, its first seats in the body; no decision had been reported at the time of writing.",
+    "ja": "ドイツ連邦参議院は12月18日、政党禁止手続きの可能性を含めAfDへの対応を検討する連邦・州共同作業部会の設置を求める10州の提案を審議する。報告期限は2027年11月1日で、ドブリント内相は代わりに判事6人の専門家委員会を提案している。ザクセン＝アンハルト州によりAfDは69票中4票を持ち、初めて同院に参加した。執筆時点で決定は報じられていない。",
+    "de": "Der Bundesrat berät am 18. Dezember über einen Vorschlag von zehn Ländern für eine Bund-Länder-Arbeitsgruppe, die Maßnahmen gegen die AfD einschließlich eines möglichen Verbotsverfahrens prüfen und bis zum 1. November 2027 berichten soll. Innenminister Alexander Dobrindt schlägt stattdessen ein Expertengremium aus sechs Richtern vor. Sachsen-Anhalt gibt der AfD vier der 69 Stimmen."
+   },
+   "sources": [
+    "Bundesrat via PopPress",
+    "Baden24"
    ]
   },
   {
@@ -6995,8 +7101,8 @@
     "ar": "إيران: لا مفاوضات جدية مع الولايات المتحدة ووزراء أوروبيون وشرق أوسطيون يجتمعون في برلين"
    },
    "summary": {
-    "en": "Iranian Foreign Minister Abbas Araghchi said on state television on Dec. 17 that messages are being exchanged with the United States but there is no serious negotiation process, repeating that reopening the Strait of Hormuz requires fulfilling the seven conditions of the June interim agreement. Britain's foreign minister was to meet counterparts from France, Germany, Italy, Saudi Arabia, Pakistan, Egypt and Turkey in Berlin on Dec. 18. Brent crude traded at $89.54 early on Dec. 18, heading for a weekly gain of about 5%, after Iran hit at least eight oil tankers in a day, the biggest single-day total since the war began in February.",
-    "ja": "イランのアラグチ外相は12月17日、国営テレビで米国とのメッセージ交換はあるが「真剣な交渉プロセスはない」と述べ、ホルムズ海峡の再開には6月の暫定合意の7条件履行が必要だと繰り返した。英国の外相は18日、ベルリンでフランス、ドイツ、イタリア、サウジアラビア、パキスタン、エジプト、トルコの外相と会談する予定。イランが1日で少なくとも石油タンカー8隻を攻撃し、2月の開戦以来最多となったことを受け、北海ブレント原油は18日早朝に1バレル89.54ドルで推移し、週間で約5%上昇する見込み。"
+    "en": "Iranian Foreign Minister Abbas Araghchi said on state television on Dec. 17 that messages are being exchanged with the United States but there is no serious negotiation process, repeating that reopening the Strait of Hormuz requires fulfilling the seven conditions of the June interim agreement. Britain's foreign minister was to meet counterparts from France, Germany, Italy, Saudi Arabia, Pakistan, Egypt and Turkey in Berlin on Dec. 18. Brent crude traded at $89.54 early on Dec. 18, heading for a weekly gain of about 5%, after Iran hit at least eight oil tankers in a day, the biggest single-day total since the war began in February. The Berlin agenda covers Iran diplomacy, Gaza, Syria, Ukraine and attacks on merchant shipping; Turkiye says 69 merchant vessels have been hit in the Black Sea, roughly one in ten Turkish-owned.",
+    "ja": "イランのアラグチ外相は12月17日、国営テレビで米国とのメッセージ交換はあるが「真剣な交渉プロセスはない」と述べ、ホルムズ海峡の再開には6月の暫定合意の7条件履行が必要だと繰り返した。英国の外相は18日、ベルリンでフランス、ドイツ、イタリア、サウジアラビア、パキスタン、エジプト、トルコの外相と会談する予定。イランが1日で少なくとも石油タンカー8隻を攻撃し、2月の開戦以来最多となったことを受け、北海ブレント原油は18日早朝に1バレル89.54ドルで推移し、週間で約5%上昇する見込み。 ベルリン会合の議題はイラン外交、ガザ、シリア、ウクライナ、商船攻撃で、トルコによれば黒海では商船69隻が被弾し、約1割がトルコ所有だった。"
    },
    "sources": [
     "Reuters",
@@ -7009,20 +7115,20 @@
    "place": "Pyeongtaek, South Korea",
    "field": "Disaster",
    "date": "2026-12-18",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Pyeongtaek warehouse collapse: one of two trapped workers found dead after 20 hours, second still missing",
-    "ja": "韓国・平沢の倉庫棚崩落、閉じ込められた2人のうち1人を20時間後に遺体で発見　残る1人は捜索中",
-    "ko": "평택 창고 붕괴 20시간 만에 매몰자 1명 숨진 채 발견, 1명 수색 중"
+    "en": "Pyeongtaek warehouse collapse: both trapped workers found dead after 21 hours",
+    "ja": "平沢倉庫崩壊、作業員2人とも死亡確認　崩壊から21時間後",
+    "ko": "평택 창고 붕괴, 매몰 작업자 2명 모두 숨진 채 발견"
    },
    "summary": {
-    "en": "Rescuers recovered a man in his 30s dead at 10:13 KST on Dec. 18, about 20 hours after a roughly 20-metre, seven-tier steel rack collapsed at a hazardous-materials warehouse in Cheongbuk-eup, Pyeongtaek, at about 14:12 on Dec. 17. The second trapped worker, a forklift driver in his 40s, was still missing, with about 170 personnel and 40 vehicles deployed amid flammable-vapour and secondary-collapse risk. Earlier, 22 people were evacuated and one worker was lightly injured.",
-    "ja": "12月17日14時12分ごろ韓国・京畿道平沢市青北邑の危険物倉庫で高さ約20メートル、7段の鉄製棚が崩落した事故で、18日10時13分（韓国時間）、約20時間後に30代男性作業員1人が遺体で発見された。閉じ込められたもう1人、40代のフォークリフト運転手は依然行方不明で、可燃性蒸気や二次崩落の危険の中、約170人と車両約40台が捜索を続けている。これまでに22人が避難し、作業員1人が軽傷を負った。"
+    "en": "Both workers trapped by the Dec. 17 collapse of a roughly 20-metre, seven-tier rack at a hazardous-materials warehouse in Pyeongtaek were found dead on Dec. 18: a man in his 30s recovered at 10:13 KST and the forklift driver in his 40s found at 11:14 and recovered by 11:43, about 21 hours after the 14:12 collapse. The response level was lifted at 12:21; 243 personnel and 46 vehicles were deployed, 22 people had been evacuated and one worker lightly injured.",
+    "ja": "平沢の危険物倉庫で12月17日に高さ約20メートル・7段の棚が崩壊し閉じ込められた作業員2人は、18日にいずれも死亡状態で発見された。30代男性が10時13分に収容され、40代フォークリフト運転手が11時14分に発見、11時43分までに収容された。崩壊（17日14時12分）から約21時間後で、対応段階は12時21分に解除された。投入は243人・46台、避難22人、軽傷1人。"
    },
    "sources": [
     "Yonhap",
     "News1",
-    "Incheon Ilbo"
+    "JoongAng Ilbo"
    ]
   },
   {
@@ -7467,8 +7573,8 @@
     "es": "El Senado argentino aprueba el presupuesto 2027 por 44 a 27 y el Súper RIGI por 42 a 28; ambos vuelven a Diputados"
    },
    "summary": {
-    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed. After midnight the Senate also approved the Super RIGI investment-incentive regime in general by 42 votes to 28 with no abstentions, with amendments, so it too returns to the Chamber of Deputies for final sanction. The regime targets new-industry projects of at least US$1 billion, with at least 20% disbursed in the first two years; amendments include a 20% national-purchases quota, with local goods allowed to cost up to 15% above a comparable foreign offer.",
-    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。上院は17日22時42分（アルゼンチン時間）にSuper RIGI投資制度の審議を開始し、23時35分時点でも審議中で最終採決は報じられていない。修正案（最低投資10億ドル、最初の2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）は下院へ差し戻される。米国との戦略同盟・貿易協定の扱いは延期された。 12月18日0時37分（アルゼンチン時間）時点でも上院のSuper RIGI審議は続き、最終採決は報じられていない。修正案は最低10億ドルの新規産業投資（2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）が対象で、修正可決なら下院へ戻る。",
+    "en": "Argentina's Senate approved the amended 2027 budget on the evening of Dec. 17 with 44 votes in favour and one abstention; reports conflict on the against tally (25 or 27), so it is not stated here. Amendments send the text back to the lower house, expected Dec. 22. The budget assumes 4% growth, 18% inflation and an official rate of 1,847.60 pesos per dollar at end-2027. No final tally on the Super RIGI large-investment regime had been reported. The Senate opened debate on the Super RIGI investment regime at 22:42 ART on Dec. 17 and was still debating at 23:35, with no final tally reported; the amended text (minimum US$1 billion investment, 20% disbursed in the first two years, at least 20% national suppliers, 15% corporate tax, five-year adhesion and 30-year stability) must return to Deputies. Treatment of the US strategic-alliance and trade agreements was postponed. After midnight the Senate also approved the Super RIGI investment-incentive regime in general by 42 votes to 28 with no abstentions, with amendments, so it too returns to the Chamber of Deputies for final sanction. The regime targets new-industry projects of at least US$1 billion, with at least 20% disbursed in the first two years; amendments include a 20% national-purchases quota, with local goods allowed to cost up to 15% above a comparable foreign offer. The university allocation was set at 9.3 trillion pesos after an agreement with rectors, below the 11 trillion approved by Deputies.",
+    "ja": "アルゼンチン上院は12月17日夜、修正2027年予算を賛成44票・棄権1で可決した。反対票数は報道で25票と27票に割れているためここでは明記しない。修正により法案は12月22日見込みで下院へ戻る。予算は成長率4%、インフレ率18%、2027年末の公式為替レート1ドル=1,847.60ペソを前提とする。大型投資優遇「スーパーRIGI」の最終採決は未報道。上院は17日22時42分（アルゼンチン時間）にSuper RIGI投資制度の審議を開始し、23時35分時点でも審議中で最終採決は報じられていない。修正案（最低投資10億ドル、最初の2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）は下院へ差し戻される。米国との戦略同盟・貿易協定の扱いは延期された。 12月18日0時37分（アルゼンチン時間）時点でも上院のSuper RIGI審議は続き、最終採決は報じられていない。修正案は最低10億ドルの新規産業投資（2年で20%実行、国内調達20%以上、法人税15%、加入5年・安定性30年）が対象で、修正可決なら下院へ戻る。 大学向け予算は学長側との合意で9.3兆ペソとなり、下院可決時の11兆ペソを下回った。",
     "es": "El Senado argentino aprobo el Presupuesto 2027 modificado la noche del 17 de diciembre con 44 votos a favor y una abstencion; los informes difieren sobre los votos en contra (25 o 27). Las modificaciones devuelven el texto a Diputados, previsto para el 22 de diciembre. No se informo aun la votacion final del Super RIGI."
    },
    "sources": [
@@ -9310,21 +9416,22 @@
    "region": "South America",
    "place": "Bogota, Colombia",
    "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "CONFIRMED",
+   "date": "2026-12-17",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Colombia lower house backs six months of decree powers for president to reorganise state, 105-52",
-    "ja": "コロンビア下院、大統領に6カ月の国家再編権限を105対52で承認",
-    "es": "La Cámara aprueba facultades extraordinarias por seis meses para reorganizar el Estado, 105-52"
+    "en": "Colombia Senate backs six-month decree powers for president 60-27, after lower house 105-52",
+    "ja": "コロンビア上院、大統領への6か月の特別権限を60対27で承認　下院105対52に続き",
+    "es": "El Senado de Colombia respalda por 60 a 27 las facultades extraordinarias de seis meses para el presidente"
    },
    "summary": {
-    "en": "Colombia's Chamber of Representatives on Dec. 16 approved by 105 votes to 52 an article of the Economic Rescue Law granting President Abelardo de la Espriella six months of extraordinary powers to merge, abolish or split ministries and other national entities, Infobae and La Republica reported. The measure targets accumulated savings of at least 2% of GDP by 2030 but bars creating taxes or issuing statutory laws; the bill still needs further votes in both chambers, with debate resuming Dec. 17 and extraordinary sessions running to Dec. 21.",
-    "ja": "コロンビア下院は12月16日、経済救済法の条項を105対52で承認し、アベラルド・デ・ラ・エスプリエラ大統領に省庁などの統合・廃止・分割を行う6カ月の特別権限を与えたとInfobaeとLa Repúblicaが伝えた。2030年までにGDP比少なくとも2%の累積節減を目標とするが、新税創設や法定法の制定は禁じられる。法案は両院でさらなる採決が必要で、審議は12月17日に再開、臨時会期は12月21日まで。"
+    "en": "Colombia's Senate voted 60-27 on the night of Dec. 17 for Article 7 of the Economic Rescue Law, granting President Abelardo de la Espriella six months of extraordinary powers to suppress, merge or reorganise executive-branch entities, after the Chamber approved the same article 105-52 on Dec. 16. The measure targets accumulated savings of at least 2% of GDP by 2030 but bars creating taxes or issuing statutory laws; the full 161-article bill still had to complete passage by Dec. 21.",
+    "ja": "コロンビア上院は12月17日夜、「経済救済法」第7条を60対27で可決し、アベラルド・デ・ラ・エスプリエージャ大統領に行政機関の廃止・統合・再編を行う6か月の特別権限を認めた。下院でも16日に105対52で可決済み。2030年までにGDP比2%以上の累積節減を目標とし、課税創設や法定法の制定は禁じられる。全161条の法案全体は21日までに審議を終える必要がある。"
    },
    "sources": [
-    "Infobae",
-    "La Republica",
-    "El Universal"
+    "El Heraldo",
+    "Infobae Colombia",
+    "Canal 1",
+    "La Republica"
    ]
   },
   {
