@@ -1,6 +1,90 @@
 {
  "briefs": [
   {
+   "id": "france-diane-basque-beaches-closed-dec19",
+   "region": "Europe",
+   "place": "Atlantic coast, France",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Storm Diane closes Basque beaches from midday Saturday; 52 departments on yellow wind alert",
+    "ja": "Dianeでバスク海岸が土曜正午から閉鎖、52県に風の黄色警戒",
+    "fr": "Tempete Diane : plages basques fermees des samedi midi, 52 departements en vigilance jaune vent"
+   },
+   "summary": {
+    "en": "Meteo-France put 52 departments on yellow wind alert for Saturday with gusts near 100 km/h, 30-50 mm of rain in the west and waves near 10 metres off Landes; Anglet banned access to dikes and beaches from noon. No damage toll yet.",
+    "ja": "Météo-Franceは土曜に52県へ風の黄色警戒を出し、突風約100km/h、西部で雨30〜50mm、ランド沖で波高約10m。アングレット市は正午から堤防・海水浴場を立入禁止とした。被害集計はまだない。"
+   },
+   "sources": [
+    "Meteo-France",
+    "Ville d'Anglet",
+    "BFMTV"
+   ]
+  },
+  {
+   "id": "japan-honda-aviation-wreck-raised-dec19",
+   "region": "Asia",
+   "place": "Ikata, Ehime, Japan",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Wreck of Honda Aviation plane that crashed off Ehime killing three raised from sea",
+    "ja": "愛媛沖で乗員3人死亡の本田航空機、機体を引き揚げ"
+   },
+   "summary": {
+    "en": "The training plane that crashed off Ikata on Dec. 11 after leaving Oita Airport, killing its three crew, was raised at about 10:20 on Dec. 19 by a salvage company arranged by Honda Aviation, the Japan Coast Guard said.",
+    "ja": "11日に大分空港を離陸後、愛媛県伊方沖に墜落し乗員3人が死亡した訓練機は19日午前10時20分ごろ、本田航空が手配した海難救助会社により引き揚げられたと海上保安庁が発表した。"
+   },
+   "sources": [
+    "Ai TV/Yahoo News Japan",
+    "Japan Coast Guard",
+    "TBS",
+    "Sankei"
+   ]
+  },
+  {
+   "id": "japan-kumamoto-house-fires-3-dead-dec19",
+   "region": "Asia",
+   "place": "Kumamoto, Japan",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two house fires in Kumamoto overnight leave three dead",
+    "ja": "熊本で住宅火事2件相次ぎ、合わせて3人死亡"
+   },
+   "summary": {
+    "en": "Two houses burned down in Kumamoto prefecture from the night of Dec. 18 into the early hours of Dec. 19, and three bodies were found in the ruins, NHK reported.",
+    "ja": "18日夜から19日未明にかけて熊本県内で住宅が全焼する火事が2件相次ぎ、焼け跡から合わせて3人の遺体が見つかったとNHKが報じた。"
+   },
+   "sources": [
+    "NHK"
+   ]
+  },
+  {
+   "id": "us-nba-nhl-dec18-finals",
+   "region": "North America",
+   "place": "United States / Canada",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "NBA/NHL Dec. 18: Lakers beat Timberwolves 131-116; Penguins and Sabres win in overtime",
+    "ja": "NBA・NHL 12月18日：レイカーズ131-116、ペンギンズとセイバーズは延長勝ち"
+   },
+   "summary": {
+    "en": "NBA finals included Lakers 131-116 over Minnesota, Bulls 111-107 over San Antonio and Celtics 144-129 over Utah. In the NHL, Pittsburgh beat Seattle 5-4 in overtime and Buffalo beat Montreal 4-3 in overtime.",
+    "ja": "NBAはレイカーズがミネソタに131-116、ブルズがサンアントニオに111-107、セルティックスがユタに144-129。NHLはピッツバーグがシアトルに延長5-4、バッファローがモントリオールに延長4-3で勝った。"
+   },
+   "sources": [
+    "Sportradar",
+    "TSN",
+    "NHL.com"
+   ]
+  },
+  {
    "id": "australia-travis-head-adelaide-century-dec19",
    "region": "Oceania",
    "place": "Adelaide, Australia",
@@ -169,12 +253,12 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "BYU leads defending champion Indiana 28-14 in third quarter of CFP opener",
-    "ja": "CFP開幕戦、BYUが前年王者インディアナに28-14でリード（第3Q）"
+    "en": "BYU leads defending champion Indiana 31-21 late in CFP opener (not yet final)",
+    "ja": "CFP初戦、BYUが前回王者インディアナに終盤31-21とリード（終了未確認）"
    },
    "summary": {
-    "en": "No. 8 BYU led No. 9 Indiana 28-14 at halftime and into the third quarter in Provo. Faletau Satuala opened the scoring with a 99/100-yard pick-six — sources differ on yardage, reported as a CFP-record longest pick-six — before Bear Bachmeier threw TDs to Kyler Kasper (13 yd) and Noah Moeaki (1 yd). The winner faces No. 1 Georgia in the Peach Bowl on Jan. 1.",
-    "ja": "第8シードBYUが第9シード・インディアナに前半28-14。第1Q、サトゥアラの99〜100ヤードのインターセプト・リターンTD（CFP最長記録と報道、ヤード数は出典間で差）で先制し、バクマイヤーがカスパー13ヤード、モエアキ1ヤードへTDパス。勝者は1月1日ピーチボウルで第1シード・ジョージアと対戦。"
+    "en": "No. 8 BYU led No. 9 Indiana 28-14 at halftime and into the third quarter in Provo. Faletau Satuala opened the scoring with a 99/100-yard pick-six — sources differ on yardage, reported as a CFP-record longest pick-six — before Bear Bachmeier threw TDs to Kyler Kasper (13 yd) and Noah Moeaki (1 yd). The winner faces No. 1 Georgia in the Peach Bowl on Jan. 1. Late update: BYU led 31-21 with 2:00 left in the fourth quarter; final score not yet confirmed.",
+    "ja": "第8シードBYUが第9シード・インディアナに前半28-14。第1Q、サトゥアラの99〜100ヤードのインターセプト・リターンTD（CFP最長記録と報道、ヤード数は出典間で差）で先制し、バクマイヤーがカスパー13ヤード、モエアキ1ヤードへTDパス。勝者は1月1日ピーチボウルで第1シード・ジョージアと対戦。 終盤続報：第4Q残り2分で31-21。最終スコアは未確認。"
    },
    "sources": [
     "USA TODAY live (Dec. 18)",
@@ -189,12 +273,12 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Vancouver and New England scoreless at halftime in MLS Cup before record 54,620 crowd",
-    "ja": "MLSカップ決勝、バンクーバー対ニューイングランドは前半0-0、クラブ記録5万4,620人"
+    "en": "Vancouver leads New England 1-0 in stoppage time in MLS Cup (not yet final)",
+    "ja": "MLSカップ、バンクーバーが後半アディショナルタイムで1-0リード（終了未確認）"
    },
    "summary": {
-    "en": "Vancouver Whitecaps and New England Revolution were 0-0 at halftime at BC Place before a club MLS-era record 54,620 fans. Vancouver led shots 14-1, but Matt Turner denied Tristan Blackmon and a Caicedo breakaway in stoppage time; Edier Ocampo left injured in the 41st minute. Both clubs seek a first MLS Cup.",
-    "ja": "BCプレイスで前半終了0-0。バンクーバーがシュート14-1と圧倒したが、GKマット・ターナーがブラックモンとカイセドの決定機を止めた。オカンポは41分に負傷交代。両チームとも初優勝を狙う。"
+    "en": "Vancouver Whitecaps and New England Revolution were 0-0 at halftime at BC Place before a club MLS-era record 54,620 fans. Vancouver led shots 14-1, but Matt Turner denied Tristan Blackmon and a Caicedo breakaway in stoppage time; Edier Ocampo left injured in the 41st minute. Both clubs seek a first MLS Cup. Late update: Mathias Laborda, on for the injured Edier Ocampo, scored at 63 minutes for 1-0; latest feed was 90+2 minutes, final not yet confirmed.",
+    "ja": "BCプレイスで前半終了0-0。バンクーバーがシュート14-1と圧倒したが、GKマット・ターナーがブラックモンとカイセドの決定機を止めた。オカンポは41分に負傷交代。両チームとも初優勝を狙う。 終盤続報：負傷交代で入ったラボルダが63分に決め1-0、最新情報は90+2分で終了未確認。"
    },
    "sources": [
     "USA TODAY live (Dec. 18)",
@@ -10054,9 +10138,96 @@
    ]
   }
  ],
- "edition": "2026-12-19 12:41 JST",
+ "edition": "2026-12-19 13:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-trump-kim-meeting-next-year-dec18",
+   "region": "Asia",
+   "place": "Palm Beach, United States / Seoul, South Korea",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump says meeting with Kim Jong Un will be scheduled sometime next year, at Lee summit opening",
+    "ja": "トランプ氏、李大統領との会談冒頭で「来年、金正恩氏との会談日程が組まれる」",
+    "ko": "트럼프, 이 대통령 회담 모두에서 내년 김정은 회담 일정 잡힐 것"
+   },
+   "summary": {
+    "en": "At the Dec. 18 Mar-a-Lago meeting with South Korean President Lee Jae Myung, US President Donald Trump said he has a very good relationship with North Korean leader Kim Jong Un and that a meeting would likely be scheduled sometime in 2027, without giving a date or place. The remark came a day after North Korea convened a key party plenary in Pyongyang.",
+    "ja": "トランプ米大統領は18日、マールアラーゴでの李在明大統領との会談冒頭、金正恩氏と非常に良好な関係にあるとし、2027年中のいずれかに会談日程が組まれる見通しを示したが、時期・場所は明かさなかった。北朝鮮が平壌で党中央委員会総会を開いた翌日の発言。"
+   },
+   "sources": [
+    "Reuters",
+    "Yonhap",
+    "Hankyoreh",
+    "Channel NewsAsia"
+   ]
+  },
+  {
+   "id": "gaza-infant-cold-death-third-dec18",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Third infant dies of cold in Gaza this winter; ministry puts ceasefire-period toll at 1,788",
+    "ja": "ガザで寒さによる乳児死亡3人目　保健省、停戦後死者は1,788人"
+   },
+   "summary": {
+    "en": "Gaza's Health Ministry said 33-day-old Raja Abu Hatab died on Dec. 18 after six days in intensive care, the third infant cold death this winter; Al-Araby reported a second child death the same day, which would make four, a discrepancy not yet reconciled. Ministry figures cited Friday put deaths since the October 2025 ceasefire at 1,788 and the total since October 2023 at 74,908.",
+    "ja": "ガザ保健省によると生後33日の女児が集中治療6日後の18日に死亡し、今冬の乳児の寒冷死は3人目となった。Al-Arabyは同日もう1人の子どもの死亡も報じており計4人となるが、食い違いは未解消。保健省数値では2025年10月の停戦後1,788人、2023年10月以来計74,908人。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Haaretz",
+    "WAFA",
+    "Arab News/AP"
+   ]
+  },
+  {
+   "id": "sudan-fifa-2030-world-cup-request-dec18",
+   "region": "Africa",
+   "place": "Khartoum, Sudan",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sudan asks FIFA for automatic 2030 World Cup place on humanitarian grounds",
+    "ja": "スーダン、人道的理由で2030年W杯自動出場をFIFAに要請"
+   },
+   "summary": {
+    "en": "Sudan Football Association president Mutasim Jaafar Sir Al-Khatim said on Dec. 18 the association had written to FIFA seeking an exceptional direct berth at the 2030 World Cup citing civil-war displacement, plus centenary recognition and a meeting with FIFA leadership. FIFA had not responded; Africa has nine direct places including co-host Morocco.",
+    "ja": "スーダンサッカー協会会長は18日、内戦による避難を理由に2030年ワールドカップへの例外的な直接出場枠、100周年での顕彰、FIFA幹部との面会を書簡で求めたと発表した。FIFAは未回答。アフリカ枠は共催モロッコ含め直接9枠。"
+   },
+   "sources": [
+    "Reuters",
+    "Channel NewsAsia",
+    "Sudan Football Association"
+   ]
+  },
+  {
+   "id": "canada-retail-sales-october-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada retail sales fall 1.0% in October to C$74.4 billion",
+    "ja": "カナダ小売売上高、10月は1.0%減の744億カナダドル"
+   },
+   "summary": {
+    "en": "Statistics Canada said retail sales fell 1.0% in October to C$74.4 billion, down in seven of nine subsectors, with core sales down 0.7% and volume down 1.3%. The November advance estimate was minus 0.2%; October's fall was smaller than the 1.5% decline expected.",
+    "ja": "カナダ統計局によると10月の小売売上高は1.0%減の744億カナダドルで、9業種中7業種が減少、コアは0.7%減、数量ベースは1.3%減。11月の速報見通しは0.2%減で、10月の落ち込みは予想の1.5%減より小幅だった。"
+   },
+   "sources": [
+    "Statistics Canada",
+    "WSJ/Dow Jones",
+    "Canadian Press"
+   ]
+  },
   {
    "id": "ukraine-zaluzhnyi-resigns-uk-ambassador-dec18",
    "region": "Europe",
@@ -10229,13 +10400,13 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Fire guts market homes in Can Tho; one body found, four still missing",
-    "ja": "カントーの市場で火災、1人の遺体発見　4人を捜索中",
+    "en": "Can Tho market fire: at least two bodies found from family of five, search continues",
+    "ja": "カントー市場火災：5人家族のうち少なくとも2遺体発見、捜索続く",
     "vi": "Chay cho o Can Tho: tim thay mot thi the, con bon nguoi mat tich"
    },
    "summary": {
-    "en": "A fire starting around 00:27 on Dec. 19 in a phone shop at Trung An market, Trung Nhut ward, Can Tho, spread to neighbouring homes and was put out by about 03:00. Five people from one family were unaccounted for; rescuers found one body by about 08:00-08:30 and continued searching for four. Reports differ on whether six or seven houses were affected.",
-    "ja": "19日午前0時27分ごろ、カントー市チュンアンマーケットの携帯電話店から出火し、近隣住宅に延焼、午前3時ごろ鎮火した。1家族5人が行方不明となり、午前8時〜8時30分ごろ1人の遺体が見つかり、残る4人の捜索が続く。被災家屋数は6棟／7棟と報道が割れている。"
+    "en": "A fire starting around 00:27 on Dec. 19 in a phone shop at Trung An market, Trung Nhut ward, Can Tho, spread to neighbouring homes and was put out by about 03:00. Five people from one family were unaccounted for; rescuers found one body by about 08:00-08:30 and continued searching for four. Reports differ on whether six or seven houses were affected. Update Dec. 19 late morning: VnExpress and Tuoi Tre reported two bodies recovered by about 10:00-10:15 from the five trapped family members, with the search continuing; a Thanh Nien report of three bodies by 09:15 is unconfirmed.",
+    "ja": "19日午前0時27分ごろ、カントー市チュンアンマーケットの携帯電話店から出火し、近隣住宅に延焼、午前3時ごろ鎮火した。1家族5人が行方不明となり、午前8時〜8時30分ごろ1人の遺体が見つかり、残る4人の捜索が続く。被災家屋数は6棟／7棟と報道が割れている。 19日午前遅くの続報：VnExpressとTuoi Treは10時〜10時15分までに2遺体を収容し捜索継続と報じた。9時15分までに3遺体とするThanh Nienの報道は未確認。"
    },
    "sources": [
     "VnExpress",
@@ -10597,8 +10768,8 @@
     "uk": "Нічна атака на Запоріжжя: загинув 44-річний чоловік, троє поранених, серед них 5-річна дитина"
    },
    "summary": {
-    "en": "A Russian attack on Zaporizhzhia overnight on Dec. 19 killed a 44-year-old man and injured a 5-year-old girl, a 58-year-old man and a 60-year-old woman, acting regional head Mykhailo Semikin said; a residential building was damaged and three more houses hit. In Kharkiv, Mayor Ihor Terekhov reported at least four Shahed hits across three districts, one falling on a childrens playground in an apartment courtyard; no Kharkiv casualties were reported in these accounts.",
-    "ja": "12月19日未明のザポリージャ市へのロシア軍攻撃で44歳男性が死亡し、5歳女児、58歳男性、60歳女性が負傷したとセミキン州知事代行が発表した。集合住宅1棟が損傷し、住宅3棟にも命中した。ハルキウではテレホウ市長がシャヘド少なくとも4発の着弾を報告し、1発は集合住宅の中庭の遊び場に落下した。ハルキウの死傷者はこれらの報道では伝えられていない。"
+    "en": "A Russian attack on Zaporizhzhia overnight on Dec. 19 killed a 44-year-old man and injured a 5-year-old girl, a 58-year-old man and a 60-year-old woman, acting regional head Mykhailo Semikin said; a residential building was damaged and three more houses hit. In Kharkiv, Mayor Ihor Terekhov reported at least four Shahed hits across three districts, one falling on a childrens playground in an apartment courtyard; no Kharkiv casualties were reported in these accounts. Update Dec. 19: UNN reported a fourth injured person, aged 68, in Zaporizhzhia's Dniprovskyi district, and Kharkiv officials said the four drones there injured two people including a 12-year-old.",
+    "ja": "12月19日未明のザポリージャ市へのロシア軍攻撃で44歳男性が死亡し、5歳女児、58歳男性、60歳女性が負傷したとセミキン州知事代行が発表した。集合住宅1棟が損傷し、住宅3棟にも命中した。ハルキウではテレホウ市長がシャヘド少なくとも4発の着弾を報告し、1発は集合住宅の中庭の遊び場に落下した。ハルキウの死傷者はこれらの報道では伝えられていない。 19日続報：UNNはザポリージャのドニプロウ地区でも68歳1人が負傷し負傷者は計4人と報じ、ハルキウ当局はドローン4機で12歳含む2人が負傷したと発表した。"
    },
    "sources": [
     "Kyiv Independent (Dec. 19)",
