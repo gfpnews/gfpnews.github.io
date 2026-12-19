@@ -1,6 +1,84 @@
 {
  "briefs": [
   {
+   "id": "sea-games-2027-46-sports-494-events-dec18",
+   "region": "Asia",
+   "place": "Malaysia",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "SEA Games 2027 final programme set at 46 sports and 494 events, adding climbing, triathlon and beach volleyball",
+    "ja": "2027年SEAゲームズ、46競技494種目に確定　クライミング・トライアスロン・ビーチバレーが追加"
+   },
+   "sources": [
+    "Madani News",
+    "MediaAku",
+    "BeritaJejaring"
+   ]
+  },
+  {
+   "id": "maya-yoshida-v-varen-nagasaki-dec19",
+   "region": "Asia",
+   "place": "Nagasaki, Japan",
+   "field": "Football",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Former Japan captain Maya Yoshida joins hometown J1 club V-Varen Nagasaki",
+    "ja": "元日本代表主将・吉田麻也、J1長崎に加入"
+   },
+   "sources": [
+    "Kyodo News",
+    "Yamagata Shimbun"
+   ]
+  },
+  {
+   "id": "meiji-university-football-title-dec19",
+   "region": "Asia",
+   "place": "Komazawa, Tokyo, Japan",
+   "field": "Football",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Meiji University beat Kwansei Gakuin 3-0 for fifth national university football title",
+    "ja": "明治大、関西学院大に3―0でインカレ5度目の優勝"
+   },
+   "sources": [
+    "Sports Hochi"
+   ]
+  },
+  {
+   "id": "vietnam-global-ai-expert-network-dec18",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Science / Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam launches global Vietnamese AI expert network at Hanoi forum",
+    "ja": "ベトナム、世界のベトナム人AI専門家ネットワークを発足"
+   },
+   "sources": [
+    "VOV1"
+   ]
+  },
+  {
+   "id": "spain-se-acabo-financing-detentions-dec19",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics / Justice",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spanish police detain three over alleged illegal financing of Se Acabó La Fiesta; €100,000 payment cited",
+    "ja": "スペイン警察、政党Se Acabó La Fiestaの違法資金疑惑で3人拘束　10万ユーロの支払いが焦点"
+   },
+   "sources": [
+    "El Riu"
+   ]
+  },
+  {
    "id": "us-warns-aes-secondary-sanctions-iran-dec18",
    "region": "Africa",
    "place": "Niamey / Washington",
@@ -403,14 +481,14 @@
    "place": "Adelaide, Australia",
    "field": "Sport",
    "date": "2026-12-19",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Adelaide Test day 3 tea: Australia 290-7 replying to New Zealand's 384, Head out for 151",
-    "ja": "アデレード・テスト3日目ティー、オーストラリア290-7　ヘッド151で退場、NZの384に94点差"
+    "en": "Australia bowled out for 363, trailing New Zealand by 21, despite Head 151; Nathan Smith takes 5-45",
+    "ja": "豪州363点で全員アウト、NZに21点差　ヘッド151点もスミスが5-45"
    },
    "sources": [
-    "Channel NewsAsia / Reuters",
-    "News18 live"
+    "Channel News Asia",
+    "Reuters"
    ]
   },
   {
@@ -10558,9 +10636,128 @@
    ]
   }
  ],
- "edition": "2026-12-19 16:11 JST",
+ "edition": "2026-12-19 16:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-tariff-refunds-smaller-importers-30bn-dec18",
+   "region": "North America",
+   "place": "Manhattan, United States",
+   "field": "Trade / Law",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US court opens up to $30 billion in tariff refunds to smaller importers who never sued; Customs given 60 days",
+    "ja": "米裁判所、提訴しなかった中小輸入業者にも最大300億ドルの関税還付を開放　税関に60日の猶予"
+   },
+   "summary": {
+    "en": "A Dec. 18 order by Judge Richard Eaton requires Customs to extend its electronic refund system within 60 days to importers who did not individually sue over IEEPA tariffs the Supreme Court ruled illegal. The class could recover as much as $30 billion; $138 billion of an estimated $166 billion had already been returned by Nov. 24. The government reserved its right to appeal.",
+    "ja": "12月18日のイートン判事の命令で、税関は60日以内に、最高裁が違法としたIEEPA関税について個別提訴しなかった輸入業者へも電子還付システムを広げる。対象額は最大300億ドルで、推定1660億ドルのうち1380億ドルは11月24日までに返還済み。政府は控訴権を留保した。"
+   },
+   "sources": [
+    "Reuters",
+    "The Daily Star",
+    "Washington Trade & Tariff Letter"
+   ]
+  },
+  {
+   "id": "japan-central-asia-summit-tokyo-dec19",
+   "region": "Central Asia",
+   "place": "Tokyo, Japan",
+   "field": "Diplomacy / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan opens first leaders-level Central Asia summit in Tokyo Dec. 19-20; Kazakhstan deals put at over $3.7 billion",
+    "ja": "日本、中央アジア5か国と初の首脳級会合を東京で開幕（12月19〜20日）　カザフスタンとは37億ドル超の合意見込み"
+   },
+   "summary": {
+    "en": "Prime Minister Sanae Takaichi chairs the first Central Asia + Japan leaders summit with all five Central Asian presidents, covering trade, logistics, energy, critical minerals and digital technology. Kazakhstan agreements are put at over $3.7 billion across more than 40 deals; President Tokayev signed a strategic-partnership statement on Dec. 18.",
+    "ja": "高市首相が中央アジア5か国首脳全員と初の首脳級会合を主宰し、貿易・物流・エネルギー・重要鉱物・デジタルを協議する。カザフスタンとの合意は40件超・37億ドル超とされ、トカエフ大統領は18日に戦略的パートナーシップ声明に署名した。"
+   },
+   "sources": [
+    "The Times of Central Asia"
+   ]
+  },
+  {
+   "id": "eu-central-asia-financial-ban-dec18",
+   "region": "Central Asia",
+   "place": "Bishkek / Astana / Tashkent / Ashgabat",
+   "field": "Finance / Sanctions",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "EU transaction ban hits seven Central Asian financial institutions from Dec. 18 in 22nd Russia sanctions package",
+    "ja": "EU、対ロシア第22次制裁で中央アジアの金融機関7社との取引を12月18日から禁止"
+   },
+   "summary": {
+    "en": "The ban covers MBANK, TokenSpot, Tsunami Payments and Bit Uni Broker in Kyrgyzstan, NomaPay in Kazakhstan and Asterium in Uzbekistan from Dec. 18, with a wind-down window to Jan. 7, 2027; Turkmenvnesheconombank follows on June 19, 2027. No Tajik firms are listed, and EU Russia sanctions were extended to end-2029.",
+    "ja": "対象はキルギスのMBANKなど4社、カザフスタンのNomaPay、ウズベキスタンのAsteriumで、清算猶予は2027年1月7日まで。トルクメニスタンの対外経済銀行は2027年6月19日から対象となる。タジキスタン企業は含まれず、EUの対ロシア制裁は2029年末まで延長された。"
+   },
+   "sources": [
+    "Asia-Plus",
+    "VRK"
+   ]
+  },
+  {
+   "id": "pakistan-reko-diq-dossier-dec18",
+   "region": "Asia",
+   "place": "Islamabad, Pakistan",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Pakistan to share Reko Diq attack dossier with embassies, alleges Afghan planning and Indian sponsorship",
+    "ja": "パキスタン、Reko Diq襲撃の情報文書を各国大使館へ共有へ　アフガンでの計画とインドの関与を主張"
+   },
+   "summary": {
+    "en": "Foreign Office spokesman Sajjad Haider Khan said the intelligence dossier on the Dec. 4-5 Chagai camp attack, which killed about nine people including two South Africans and an Australian, is nearly complete. Islamabad demanded verifiable action against more than 20 militant groups it says operate from Afghanistan; the UN puts TTP fighters at 6,000-7,000. The allegations are Pakistan’s account.",
+    "ja": "外務省報道官は、約9人（南アフリカ人2人、豪州人1人含む）が死亡した12月4〜5日のチャガイ襲撃に関する文書がほぼ完成したと説明した。アフガニスタン拠点とされる20超の武装組織への検証可能な措置を求め、国連はTTP戦闘員を6,000〜7,000人と推計する。主張はパキスタン側の説明である。"
+   },
+   "sources": [
+    "Dawn",
+    "The Express Tribune"
+   ]
+  },
+  {
+   "id": "sri-lanka-growth-4pct-2026-dec18",
+   "region": "Asia",
+   "place": "Colombo, Sri Lanka",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sri Lanka sees 2026 growth slowing to about 4% after Q3 three-year low of 2.6%, targets 5% rebound in 2027",
+    "ja": "スリランカ、2026年成長率は約4％に鈍化見通し　第3四半期は3年ぶり低水準の2.6％、2027年は5％回復目標"
+   },
+   "summary": {
+    "en": "Deputy Minister Anil Jayantha Fernando cited El Niño farm disruption and high energy costs as the $2.9 billion IMF programme nears its March end, with at least $2 billion more needed for fuel imports this year after $5.2 billion spent to October. Colombo plans 2 trillion rupees ($6 billion) of 2027 capital spending and expects reserves to reach the $8.5 billion target for 2026.",
+    "ja": "フェルナンド副大臣は、29億ドルのIMFプログラムが3月に終了する中、エルニーニョによる農業被害と高エネルギーコストを要因に挙げた。燃料輸入には10月までの52億ドルに加え今年さらに20億ドル以上が必要とされる。2027年には2兆ルピー（60億ドル）の資本支出を計画し、外貨準備は2026年目標85億ドル到達見込み。"
+   },
+   "sources": [
+    "Business Recorder (Reuters)",
+    "Press of Asia"
+   ]
+  },
+  {
+   "id": "mexico-buen-fin-record-241bn-dec18",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico El Buen Fin sales hit record 241.5 billion pesos, up 12.7%; November economy up 2.8% year on year",
+    "ja": "メキシコ「エル・ブエン・フィン」売上、過去最高2415億ペソで12.7％増　11月経済は前年比2.8％増"
+   },
+   "summary": {
+    "en": "The Economy Secretariat said Dec. 18 El Buen Fin 2026 closed with record sales of 241.5 billion pesos, up 12.7% from the previous edition, with more than 150,000 businesses taking part across all 32 states. INEGI’s timely indicator put November activity up 2.8% year on year despite a 0.1% monthly dip.",
+    "ja": "経済省は12月18日、エル・ブエン・フィン2026の売上が過去最高の2415億ペソ、前回比12.7％増で、全32州から15万超の事業者が参加したと発表した。INEGIの速報指標では11月の経済活動は前年同月比2.8％増、前月比0.1％減だった。"
+   },
+   "sources": [
+    "Maya Comunicación (citing Economy Secretariat / INEGI)"
+   ]
+  },
   {
    "id": "houthi-saudi-energy-claim-jazan-hit-dec18",
    "region": "Middle East",
