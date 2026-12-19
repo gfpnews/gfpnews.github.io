@@ -1,6 +1,172 @@
 {
  "briefs": [
   {
+   "id": "spain-renfe-cyberattack-wave-dec18",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Cybersecurity",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Renfe discloses Dec. 11 data theft as Spain's cyberattack wave hits rail, airports, tax agency and LaLiga",
+    "ja": "スペインでサイバー攻撃の波　Renfeが12月11日のデータ窃取を公表、空港・税務当局・ラリーガにも",
+    "es": "Renfe revela un robo de datos del 11 de diciembre en una oleada de ciberataques en Espana"
+   },
+   "summary": {
+    "en": "Spain's Renfe said on Dec. 18 its passenger division was attacked on Dec. 11, with registered users' emails, phone numbers, loyalty-card numbers and encrypted passwords stolen. EFE and AFP tallied a wave also hitting airport operator Aena (unauthorised access found Dec. 14), the tax agency (mass unauthorised queries Dec. 4-9), LaLiga (data extracted Nov. 13-16), Indra's Nuek payments unit and Redsys (about 500,000 cards potentially compromised on Nov. 30); no direct link between the incidents has been established.",
+    "ja": "スペイン国鉄Renfeは12月18日、旅客部門が11日に攻撃を受け、登録利用者のメールアドレス、電話番号、会員番号、暗号化されたパスワードが盗まれたと発表した。EFEとAFPによると被害は空港運営Aena（14日に不正アクセス判明）、税務当局（4〜9日に大量の不正照会）、ラリーガ（11月13〜16日にデータ抽出）、Indra傘下Nuek、Redsys（11月30日に約50万枚のカードが侵害の可能性）にも及ぶが、各事件の直接の関連は確認されていない。"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 18)",
+    "AFP via Swissinfo (Dec. 18)"
+   ]
+  },
+  {
+   "id": "kenya-six-iranians-meth-convicted-dec18",
+   "region": "Africa",
+   "place": "Shanzu, Kenya",
+   "field": "Crime / Courts",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kenyan court convicts six Iranians over 1,036 kg meth haul worth KSh 8.2 billion, country's largest seizure",
+    "ja": "ケニアの裁判所、イラン人6人に有罪判決　覚醒剤1036キロ・82億シリング相当は国内最大の押収"
+   },
+   "summary": {
+    "en": "A Shanzu court convicted six Iranian nationals on Dec. 18 of trafficking 1,036.044 kg of methamphetamine valued at KSh 8.2 billion (about $62 million) aboard the unregistered, stateless vessel Mashaallah in international waters on Oct. 17-20, 2025, rejecting their claim they were unaware fishermen. Sentencing is set for Jan. 20-22, 2027.",
+    "ja": "ケニア・シャンズの裁判所は12月18日、2025年10月17〜20日に公海上の無登録・無国籍船Mashaallahでメタンフェタミン1036.044キロ（82億ケニアシリング、約6200万ドル相当）を密輸したとしてイラン人6人に有罪判決を下し、知らなかった漁師だという主張を退けた。量刑は2027年1月20〜22日に決まる。"
+   },
+   "sources": [
+    "NTV Kenya (Dec. 18)",
+    "KBC (Dec. 18)"
+   ]
+  },
+  {
+   "id": "mozambique-manica-cholera-222-dec18",
+   "region": "Africa",
+   "place": "Manica Province, Mozambique",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cholera in Mozambique's Manica: 222 cases in three months, 150 still in hospital, no new cases since Tuesday",
+    "ja": "モザンビーク・マニカ州でコレラ、3か月で222例・150人入院中　火曜以降新規なし",
+    "pt": "Colera em Manica: 222 casos em tres meses, 150 internados"
+   },
+   "summary": {
+    "en": "Health officials said on Dec. 18 that 222 cholera cases were confirmed over three months in Sussundenga and Mossurize districts of central Manica province, with 150 patients still hospitalised; unclean water and contaminated food were identified as the main cause and no new cases had been reported since Tuesday. No Manica death toll was reported. WHO figures cited put Africa's 2026 cholera surge at 160,799 cases and 2,466 deaths across 19 countries.",
+    "ja": "保健当局は12月18日、中部マニカ州ススンデンガとモスリゼの両地区で3か月間にコレラ222例が確認され、150人が入院中だと発表した。主な原因は汚染された水と食品で、火曜以降の新規報告はない。マニカ州の死者数は公表されていない。引用されたWHO集計では2026年のアフリカ全体で19か国、16万799例、2466人が死亡している。"
+   },
+   "sources": [
+    "AP via The Hindu (Dec. 18)",
+    "AP via La Nacion (Dec. 18)"
+   ]
+  },
+  {
+   "id": "nz-nzqa-digital-exam-review-dec18",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Society / Education",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "NZQA commissions independent review after four digital NCEA exam disruptions",
+    "ja": "NZ、デジタル試験障害4件で資格当局が独立調査を開始"
+   },
+   "summary": {
+    "en": "The New Zealand Qualifications Authority board commissioned an independent review on Dec. 18 into disruption of the 2026 end-of-year digital exams, led by Debbie Francis with Independent Quality Assurance New Zealand, reporting around mid-April. Terms of reference cite four major disruptions, including Nov. 12 Level 2 English (about 38,000 digital candidates, some lost work) and Nov. 17 Level 1 English (about 32,000), and the review must set conditions before the platform is relied on for 2027 exams.",
+    "ja": "ニュージーランド資格当局（NZQA）理事会は12月18日、2026年末デジタル試験の障害についてデビー・フランシス氏主導の独立調査を委託し、報告は4月中旬予定。付託事項は重大障害4件で、11月12日のレベル2英語（デジタル受験約3万8000人、一部で答案消失）や17日のレベル1英語（約3万2000人）を含み、2027年試験でプラットフォームを使う条件を示す。"
+   },
+   "sources": [
+    "NZQA (Dec. 18)",
+    "1News (Dec. 18)",
+    "Newstalk ZB (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-vimo-health-exchange-breach-104k-dec18",
+   "region": "North America",
+   "place": "Illinois and Nevada, United States",
+   "field": "Cybersecurity",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Vimo confirms health-exchange data exposed for 104,000+ in Illinois and Nevada; unemployment portals still down in at least seven states",
+    "ja": "米医療保険取引所、イリノイとネバダで10.4万人超のデータ露出　失業給付ポータルは少なくとも7州で停止続く"
+   },
+   "summary": {
+    "en": "Vendor Vimo confirmed on Dec. 18 that a Dec. 10 cyber incident exposed a limited subset of consumer data for 63,126 Illinois customers and about 41,000 in Nevada, while the other seven Vimo states were said to remain secure and all nine exchanges were restored. Separately, unemployment-insurance portals remained offline at midday Dec. 18 in at least Connecticut, Georgia, Kansas, Maryland, Mississippi, Missouri and Texas after attacks beginning Dec. 4; Maryland and Missouri declared cybersecurity emergencies. No link between the two waves has been confirmed.",
+    "ja": "業者Vimoは12月18日、10日のサイバー事案でイリノイ州6万3126人、ネバダ州約4万1000人の消費者データの一部が露出したと確認した。他の7州は安全とされ、9州の取引所は復旧した。一方、4日に始まった攻撃で失業給付ポータルは18日昼時点で少なくともコネチカット、ジョージア、カンザス、メリーランド、ミシシッピ、ミズーリ、テキサスの7州で停止が続き、メリーランドとミズーリは非常事態を宣言した。両攻撃の関連は未確認。"
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "Becker's Hospital Review (Dec. 18)"
+   ]
+  },
+  {
+   "id": "colombia-reservoirs-lowest-since-1982-dec18",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Energy / Climate",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia reservoir inflows fall to lowest since records began in 1982 as El Nino cuts hydro generation and gas output",
+    "ja": "コロンビア貯水池への流入、1982年の記録開始以来最低　エルニーニョで水力とガス生産低下",
+    "es": "El caudal a los embalses de Colombia cae al nivel mas bajo desde 1982"
+   },
+   "summary": {
+    "en": "Bloomberg reported on Dec. 18 that water flowing into Colombia's reservoirs has fallen to the lowest level since records began in 1982 amid intense El Nino drought. November hydro supplied about half of grid electricity; reservoirs were near 74.5-74.7% of useful capacity in December, below the 80% target, and November inflows were 46.08% of the historical mean in earlier XM data. Gas reserves fell 39% in 2022-2025 and 2026 LNG imports hit a record 3.2 million tonnes, up 62% year on year.",
+    "ja": "ブルームバーグは12月18日、強いエルニーニョの干ばつでコロンビア貯水池への流入が1982年の記録開始以来最低に落ちたと報じた。11月の水力は系統電力の約半分を供給し、貯水率は12月に有効容量の74.5〜74.7％付近で目標80％を下回った。11月流入量はXMデータで平年の46.08％。ガス埋蔵量は2022〜2025年に39％減り、2026年のLNG輸入は前年比62％増の過去最高320万トンに達した。"
+   },
+   "sources": [
+    "Bloomberg Linea (Dec. 18)",
+    "Infobae/Bancolombia background (Dec. 14)"
+   ]
+  },
+  {
+   "id": "venezuela-karpowership-200mw-maracaibo-dec18",
+   "region": "South America",
+   "place": "Maracaibo, Venezuela",
+   "field": "Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Venezuela signs Karpowership deal for two floating plants adding 200 MW at Maracaibo; start date not given",
+    "ja": "ベネズエラ、Karpowershipと浮体発電2基200MWで合意　マラカイボ設置、開始時期未定",
+    "es": "Venezuela firma con Karpowership dos plantas flotantes de 200 MW en Maracaibo"
+   },
+   "summary": {
+    "en": "Corpoelec and Turkish firm Karpowership signed agreements, announced by acting president Delcy Rodriguez and detailed on Dec. 18, to deploy two powerships on Lake Maracaibo connected at the Ramon Laguna plant, adding 200 MW for Maracaibo and Zulia state. Supply begins only after grid connection and commissioning; no operating date was given. TeleSUR also reported Siemens spare parts arriving to recover 600 MW at Termozulia.",
+    "ja": "Corpoelecとトルコ企業Karpowershipは、デルシー・ロドリゲス大統領代行が発表し12月18日に詳述された合意で、マラカイボ湖に浮体発電船2基を配備し、ラモン・ラグナ発電所で系統接続してマラカイボとスリア州に200MWを追加する。供給開始は接続と試運転の完了後で、運転開始日は示されていない。teleSURはTermozuliaで600MW回復向けのSiemens部品到着も報じた。"
+   },
+   "sources": [
+    "PR Newswire / Karpowership (Dec. 18)",
+    "CORPOELEC (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-jharkhand-minister-birua-dies-dec18",
+   "region": "Asia",
+   "place": "Ranchi, India",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Jharkhand minister Deepak Birua dies at 58 in Mumbai hospital; two-day state mourning declared",
+    "ja": "インド・ジャールカンド州閣僚ビルア氏が58歳で死去　2日間の州喪に"
+   },
+   "summary": {
+    "en": "Jharkhand transport and land-revenue minister Deepak Birua, 58, died of multiple organ failure at Kokilaben Hospital in Mumbai on Dec. 18 after being airlifted from Ranchi on Dec. 16; he had been suffering from cancer, Chief Minister Hemant Soren said. The four-term JMM legislator from Chaibasa since 2009 was the party's first Ho tribal leader to become a minister. The state declared mourning on Dec. 19-20, with government offices closed on Dec. 19. Some outlets gave his age as 59.",
+    "ja": "インド・ジャールカンド州のビルア運輸・土地歳入相（58歳）が12月18日、ムンバイのコキラベン病院で多臓器不全のため死去したとソレン州首相が発表した。がんを患い、16日にランチから空路移送されていた。2009年からチャイバサ選挙区選出のJMM議員4期目で、同党初のホー部族出身閣僚だった。州は19〜20日を喪に服す期間とし、19日は州政府機関を閉鎖する。一部報道は年齢を59歳としている。"
+   },
+   "sources": [
+    "The Hindu (Dec. 18)",
+    "PTI via ThePrint (Dec. 18)",
+    "Times of India (Dec. 18)"
+   ]
+  },
+  {
    "id": "us-consumer-sentiment-564-dec18",
    "region": "North America",
    "place": "Ann Arbor, United States",
@@ -9340,9 +9506,156 @@
    ]
   }
  ],
- "edition": "2026-12-19 09:11 JST",
+ "edition": "2026-12-19 09:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "romania-sulina-three-ships-drones-dec18",
+   "region": "Europe",
+   "place": "Sulina, Romania",
+   "field": "Security / Shipping",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Drones hit three merchant ships off Romania's Sulina; tanker captain missing, six jets scrambled",
+    "ja": "ルーマニア沖スリナで商船3隻にドローン命中、タンカー船長行方不明、戦闘機6機緊急発進"
+   },
+   "summary": {
+    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made.",
+    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。"
+   },
+   "sources": [
+    "Al Jazeera (Dec. 18)",
+    "Reuters via Arab News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-warmest-december-first-half-125y-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Weather / Climate",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India's first half of December was warmest in 125 years of records, IMD data show",
+    "ja": "インド、12月前半が125年の観測史上最も温暖に　気象局データ",
+    "hi": "भारत में दिसंबर का पहला पखवाड़ा 125 वर्षों में सबसे गर्म रहा: IMD"
+   },
+   "summary": {
+    "en": "India's average mean temperature for Dec. 1-15 was 20.67C, 0.74C above normal, the warmest first half of December since records began in 1901, India Meteorological Department data showed on Dec. 18. Average minimum temperature was 14.35C, a +2.08C anomaly and the warmest nights on record, while the average maximum of 26.99C matched December 2016. Experts cited an intense El Nino peaking this month, after a 13% monsoon rainfall deficit.",
+    "ja": "インド気象局のデータで、12月1〜15日の平均気温は20.67度（平年比+0.74度）と、1901年の観測開始以来12月前半として最も高かったことが18日に分かった。平均最低気温14.35度（平年比+2.08度）は夜間として過去最高、平均最高気温26.99度は2016年12月と並んだ。専門家は今月ピークを迎える強いエルニーニョを挙げ、モンスーン期の雨量は13％不足だった。"
+   },
+   "sources": [
+    "New Indian Express citing IMD data (Dec. 18)",
+    "EdexLive roundup citing IMD (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-air-india-saf-london-first-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Energy / Aviation",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Air India flies Delhi-London on India's first indigenous sustainable aviation fuel for an international commercial flight",
+    "ja": "エア・インディア、インド国産SAFでデリー―ロンドン線　国際商業便で初"
+   },
+   "summary": {
+    "en": "Air India operated its New Delhi-London flight AI2015, an A350-900, on Dec. 18 using sustainable aviation fuel produced by Indian Oil at its Panipat refinery from used cooking oil through co-processing with 1% treated used-cooking-oil feedstock, the government said - the country's first international commercial flight on indigenous SAF. India's indicative blending targets for international flights are 1% in 2027, 2% in 2028 and 5% in 2030, and ministers put potential domestic SAF capacity at 847.6 million litres a year. The civil aviation minister said 1% blending would affect airfares by about 0.8%.",
+    "ja": "エア・インディアは12月18日、デリー―ロンドン線AI2015便（A350-900）に、インディアン・オイルがパニパット製油所で廃食油から共処理（処理済み廃食油1％投入）で製造した持続可能な航空燃料（SAF）を使用し、インド国産SAFによる国際商業便として初となったと政府が発表した。国際線の混合目標は2027年1％、2028年2％、2030年5％で、国内生産能力は年8億4760万リットルと見積もられる。民間航空相は1％混合による航空運賃への影響を約0.8％とした。"
+   },
+   "sources": [
+    "Press Information Bureau, Ministry of Civil Aviation (Dec. 18)",
+    "PTI via The Week (Dec. 18)",
+    "The Hindu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "indonesia-fuel-lpg-power-price-freeze-dec31-dec18",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia freezes fuel, LPG and electricity prices through Dec. 31 despite crude near $95 a barrel",
+    "ja": "インドネシア、燃料・LPG・電気料金を12月31日まで据え置き　原油95ドルでも",
+    "id": "Indonesia bekukan harga BBM, LPG dan listrik hingga 31 Desember"
+   },
+   "summary": {
+    "en": "Energy minister Bahlil Lahadalia said on Dec. 18 there will be no increase in fuel or LPG prices or electricity tariffs through Dec. 31, 2026, for the Christmas-New Year period, even though the Indonesian Crude Price averages about $95 a barrel against a $70 budget assumption. Officials put national fuel stocks at 17-96 days of cover (Pertalite 26.39 days, Solar 17.05 days), LPG at 15-16 days with consumption seen up 2.8%, and power reserves at 8.6 GW (19%) at Christmas rising to 12.4 GW (30%) at New Year.",
+    "ja": "バフリル・エネルギー相は12月18日、クリスマスから年末年始に向け、燃料・LPG価格と電気料金を2026年12月31日まで上げないと発表した。インドネシア原油価格は予算前提の70ドルに対し平均約95ドルとなっている。当局によると燃料在庫は17〜96日分（プルタライト26.39日、ソーラー17.05日）、LPGは15〜16日分で消費は2.8％増の見込み、電力予備力はクリスマス時に8.6GW（19％）、年越し時に12.4GW（30％）とされた。"
+   },
+   "sources": [
+    "Investor Daily (Dec. 18)",
+    "Bloomberg Technoz (Dec. 18)",
+    "ESDM ministry release (Dec. 18)"
+   ]
+  },
+  {
+   "id": "egypt-gaza-police-training-deal-dec18",
+   "region": "Middle East",
+   "place": "Cairo, Egypt / Gaza",
+   "field": "Diplomacy / Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Egypt signs deal to train new Gaza civilian police; about 400 recruits expected for 10-week course in January",
+    "ja": "エジプト、ガザ新市民警察の訓練協定に署名　1月に約400人が10週間課程へ",
+    "ar": "مصر توقع اتفاقا لتدريب شرطة مدنية جديدة في غزة"
+   },
+   "summary": {
+    "en": "The US-backed Board of Peace and the National Committee for the Administration of Gaza signed an agreement with Egypt, announced Dec. 17-18, for Egypt's Interior Ministry to train a new Gaza civilian police force including female officers, with no deployment date given. Board officials told the New York Times nearly 400 Palestinians are expected in a 10-week programme starting in January; Egyptian sources told Reuters Egypt is expected to train about 3,000 in total.",
+    "ja": "米主導の「平和評議会」とガザ行政国家委員会はエジプトと協定を結び（12月17〜18日発表）、エジプト内務省が女性警察官を含むガザの新市民警察を訓練することになった。配置時期は示されていない。評議会関係者はニューヨーク・タイムズに、1月開始の10週間課程に約400人が参加する見込みと述べ、エジプト筋はロイターに総計約3000人の訓練が見込まれると語った。"
+   },
+   "sources": [
+    "Al Jazeera (Dec. 18)",
+    "Reuters via Straits Times (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-commerce-entity-list-47-megaspeed-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Trade / Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US Commerce adds 47 entities in 12 countries to export blacklist over advanced-chip diversion, including Megaspeed Indonesia",
+    "ja": "米商務省、先端半導体の迂回で12カ国47団体を輸出ブラックリストに追加　Megaspeedインドネシア含む",
+    "zh": "美国商务部将12国47个实体列入出口黑名单"
+   },
+   "summary": {
+    "en": "The US Commerce Department on Dec. 18 added 47 entities across 12 countries - including Brazil, China, Japan, Taiwan and Megaspeed International Indonesia - to the Entity List effective Dec. 18, with licence requirements for all covered items and a presumption of denial. Commerce cited diversion to unauthorised end users of advanced semiconductors and servers used for 'super intelligence' technology; formal Federal Register publication is scheduled for Dec. 22.",
+    "ja": "米商務省は12月18日、ブラジル、中国、日本、台湾、Megaspeed International Indonesiaなど12カ国の47団体を同日付でEntity List（輸出管理リスト）に追加した。対象品目はすべて許可が必要で、原則不許可となる。商務省は「超知能」技術向けの先端半導体・サーバーが無許可のエンドユーザーへ迂回されたことを理由とし、連邦官報への正式掲載は22日予定。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "Al Jazeera (Dec. 18)"
+   ]
+  },
+  {
+   "id": "denmark-sampt-8bn-kroner-dec18",
+   "region": "Europe",
+   "place": "Copenhagen, Denmark",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Denmark to spend about 8 billion kroner on more Franco-Italian SAMP/T air defence, eyes Aster missile production at home",
+    "ja": "デンマーク、仏伊共同SAMP/T防空システム追加に約80億クローネ　アスター・ミサイル国内生産も検討",
+    "fr": "Le Danemark va consacrer environ 8 milliards de couronnes a de nouveaux SAMP/T franco-italiens"
+   },
+   "summary": {
+    "en": "Denmark announced on Dec. 18 it will buy additional SAMP/T long-range air-defence systems and missiles for an estimated 8 billion kroner (about $1.15 billion, over 1 billion euros) over 2026-2035, and signed a declaration with France including a study on assembling and maintaining Aster missiles in Denmark. The defence ministry withheld numbers of systems and delivery dates for security reasons.",
+    "ja": "デンマークは12月18日、SAMP/T長距離防空システムとミサイルの追加購入に2026〜2035年で推定80億クローネ（約11億5000万ドル、10億ユーロ超）を投じると発表し、フランスとアスター・ミサイルの国内組立・整備の検討を含む宣言に署名した。国防省は安全保障上の理由で基数と納期を公表していない。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "AFP via Firstpost (Dec. 18)"
+   ]
+  },
   {
    "id": "ukraine-zaluzhny-resigns-uk-ambassador-dec18",
    "region": "Europe",
