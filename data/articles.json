@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "japan-jma-heavy-snow-kanto-tokyo-5cm-dec19",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Weather / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan Meteorological Agency forecasts heavy snow for Kanto: up to 20 cm in northern mountains, 5 cm possible in central Tokyo by Dec. 21 evening",
+    "ja": "気象庁、関東に大雪予報　北部山地で最大20センチ、東京都心でも5センチの可能性"
+   },
+   "sources": [
+    "Yomiuri Shimbun via dmenu News",
+    "TBS News Dig/UTY"
+   ]
+  },
+  {
    "id": "japan-jr-east-azusa-kaiji-snow-cancellations-dec20",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -10972,9 +10988,71 @@
    ]
   }
  ],
- "edition": "2026-12-20 00:11 JST",
+ "edition": "2026-12-20 00:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "colombia-rescue-law-senate-chamber-dec18",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia House approves Economic Rescue tax law 102-40, sending it to conciliation",
+    "ja": "コロンビア下院、経済救済税法案を102対40で可決　両院協議へ",
+    "es": "El Senado aprueba la Ley de Rescate Económico de 164 artículos; la Cámara avala el 95%"
+   },
+   "summary": {
+    "en": "Colombia's House of Representatives approved the government's Economic Rescue tax and austerity bill 102-40 in a vote late on Dec. 18 into Dec. 19, after Senate approval reported as 56-24. About 30 articles differ between the two texts, including a revived wealth tax; a conciliation committee meets Dec. 20 with final votes due Dec. 21.",
+    "ja": "コロンビア下院は12月18日深夜から19日にかけて、政府の経済救済税制・緊縮法案を102対40で可決した。上院では56対24で可決したと報じられている。富裕税の復活など約30条文で両院の文案が異なり、12月20日に両院協議会、21日に最終採決の予定。"
+   },
+   "sources": [
+    "Bloomberg Línea",
+    "Infobae/EFE"
+   ]
+  },
+  {
+   "id": "mexico-america-femenil-rayadas-42-nine-players-dec19",
+   "region": "Americas",
+   "place": "Monterrey, Mexico",
+   "field": "Sport / Football",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "América Femenil beats Rayadas 4-2 with nine players in Liga MX Femenil final first leg",
+    "ja": "リーガMX女子決勝第1戦、アメリカが9人でラジャダスに4-2逆転勝ち"
+   },
+   "summary": {
+    "en": "América Femenil came back from 0-2 to beat Rayadas 4-2 in the Liga MX Femenil final first leg before 39,285 fans in Monterrey, with Irene Guerrero scoring twice. Red cards in the 65th and about the 88th minute left América with nine players, yet Montserrat Saldívar made it 4-2 in stoppage time ahead of the Dec. 22 return leg.",
+    "ja": "リーガMX女子決勝第1戦で、アメリカ・フェメニルはモンテレイの3万9,285人の観衆の前で0-2から逆転し、ラジャダスに4-2で勝った。イレーネ・ゲレーロが2得点。65分と88分ごろの退場で9人となったが、後半アディショナルタイムにモンセラート・サルディーバルが4点目を決めた。第2戦は12月22日。"
+   },
+   "sources": [
+    "La Jornada",
+    "Proceso",
+    "Claro Sports"
+   ]
+  },
+  {
+   "id": "new-zealand-no-government-six-weeks-dec19",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "New Zealand still without a government six weeks after election as coalition talks drag",
+    "ja": "ニュージーランド、総選挙から6週間たっても政権発足せず　連立交渉難航"
+   },
+   "summary": {
+    "en": "Caretaker Prime Minister Christopher Luxon criticised Opportunity party leader Qiulae Wong's suggestion of bypassing NZ First as coalition talks dragged six weeks after the election. Reported seat maths puts National 40, ACT 13 and NZ First 12 at 65 in the 130-seat Parliament, one short of a majority, with Opportunity's 7 seats taking a four-party deal to 72; Parliament is due to open by Jan. 14.",
+    "ja": "暫定首相のクリストファー・ラクソン氏は、総選挙から6週間たっても連立交渉が難航する中、オポチュニティ党のチウラエ・ウォン党首がNZファーストを外す案を示したことを批判した。報じられている議席計算では国民党40、ACT13、NZファースト12の計65で、130議席の議会で過半数に1議席足りず、オポチュニティの7議席を加えた4党連立なら72となる。国会は1月14日までに開会予定。"
+   },
+   "sources": [
+    "RNZ",
+    "Press.nz via Kiwi News/Newswire"
+   ]
+  },
   {
    "id": "france-sfr-split-2035bn-binding-deal-dec19",
    "region": "Europe",
@@ -13249,28 +13327,6 @@
    ]
   },
   {
-   "id": "colombia-rescue-law-senate-chamber-dec18",
-   "region": "South America",
-   "place": "Bogota, Colombia",
-   "field": "Politics / Economy",
-   "date": "2026-12-18",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Colombia Senate approves 164-article economic rescue law; Chamber clears 95% of articles",
-    "ja": "コロンビア上院、164条の経済救済法を可決　下院も95％承認",
-    "es": "El Senado aprueba la Ley de Rescate Económico de 164 artículos; la Cámara avala el 95%"
-   },
-   "summary": {
-    "en": "Colombia's Senate closed its vote around 2 a.m. on Dec. 18 with a 164-article economic rescue law, 16 articles added and 13 dropped; fiscal measures are estimated at 52.8 trillion pesos for 2028, 27.7 trillion below the government's initial aim, with a debt cap of 71% of GDP (55% anchor) and a 20% personnel-spending cut. The Chamber approved a 22-article block 79-38 the same day, including raising corporate income tax from 35% to 40% for firms earning over 2 billion pesos a year; 14 articles remained, conciliation is due by Dec. 21 and nothing is yet in force.",
-    "ja": "コロンビア上院は18日未明2時ごろ、164条の経済救済法を可決した（16条追加・13条削除）。財政措置は2028年に52.8兆ペソ見込みで政府当初案より27.7兆ペソ少なく、債務上限はGDP比71％（アンカー55％）、人件費は20％削減。下院は同日22条を79対38で承認し、年利益20億ペソ超企業の法人税35％→40％を含む。残り14条で、調整期限は21日、未施行。"
-   },
-   "sources": [
-    "Canal 1",
-    "Infobae Colombia",
-    "El Universal"
-   ]
-  },
-  {
    "id": "senegal-creditors-assurances-imf-dec18",
    "region": "Africa",
    "place": "Dakar, Senegal",
@@ -14371,18 +14427,18 @@
    "place": "Sulina, Romania",
    "field": "Security / Shipping",
    "date": "2026-12-19",
-   "tag": "CLAIM",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Romania and EU blame Russia for drone strikes on three merchant ships off Sulina; captain missing",
-    "ja": "ルーマニアとEU、スリナ沖商船3隻へのドローン攻撃をロシアの仕業と非難　船長行方不明"
+    "en": "Romania blames Russia for drone strikes on three merchant ships; F-16s shoot down drone over Romania",
+    "ja": "ルーマニア、商船3隻へのドローン攻撃をロシアと非難　F-16が領空のドローンを撃墜"
    },
    "summary": {
-    "en": "President Nicușor Dan said on Dec. 19 the drones that hit three merchant ships near the Sulina Canal on Dec. 18 were Russian, launched from Crimea; European Council President António Costa condemned the attacks the same day. Two ships were in Romanian waters and the third just outside; that vessel's captain was missing and one sailor injured. No Russian response or independent debris verification was in the reports.",
-    "ja": "ニクショル・ダン大統領は12月19日、18日にスリナ運河付近で商船3隻に命中したドローンはクリミアから発射されたロシア製だと述べた。欧州理事会のコスタ議長も同日攻撃を非難した。2隻はルーマニア領海内、1隻はそのすぐ外にあり、その船の船長が行方不明、船員1人が負傷した。ロシア側の反応や残骸の独立検証は報道に含まれていない。"
+    "en": "President Nicușor Dan said on Dec. 19 that Russian drones launched from Crimea struck three merchant vessels near the Sulina Canal on Dec. 18; one captain remained missing and one sailor was injured. Romanian F-16s shot down a drone that entered Romanian airspace on the afternoon of Dec. 19, and reports put 18 cargo ships hit along the route in 10 weeks. No Russian response was in the reports.",
+    "ja": "ニクショル・ダン大統領は12月19日、18日にスリナ運河付近で商船3隻に命中したドローンはクリミアから発射されたロシア製だと述べた。船長1人が行方不明、船員1人が負傷している。ルーマニア空軍のF-16は19日午後に領空に侵入したドローンを撃墜し、この航路では10週間で貨物船18隻が攻撃を受けたと報じられている。ロシア側の反応は報道に含まれていない。"
    },
    "sources": [
-    "AFP/Reuters via Straits Times",
-    "AFP via Rapporteur"
+    "Reuters",
+    "Associated Press"
    ]
   },
   {
@@ -16847,23 +16903,21 @@
    "region": "Middle East",
    "place": "Iraq",
    "field": "Security",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Iraqi forces take full control of Jurf al-Sakhar as Kataib Hezbollah brigades dissolve",
-    "ja": "イラク治安部隊、フルフ・アルサハルを完全掌握　カターイブ・ヒズボラ旅団解散後",
+    "en": "Iraq PM enters Kataib Hezbollah stronghold Jurf al-Sakhar as disarmament deadline expires; withdrawal unconfirmed",
+    "ja": "イラク首相、カタイブ・ヒズボラ拠点ジュルフ・アルサハル入り　武装解除期限切れも撤退未確認",
     "ar": "القوات العراقية تسيطر بالكامل على جرف الصخر بعد حل ألوية كتائب حزب الله"
    },
    "summary": {
-    "en": "PM Ali Faleh al-Zaidi ordered the army's 9th Armoured Division to move toward Jurf al-Nasr overnight Dec. 16-17, the Iraqi News Agency reported via a security source, after dissolving Kataib Hezbollah-linked Brigades 45, 46 and 47 and giving members 72 hours to report to Popular Mobilisation camps and hand over headquarters, weapons and vehicles. The government said about 4,000 members had joined other PMF formations and about 6,000 displaced families await return from Jan. 2; reports conflict on the withdrawal deadline date. Federal Police, Defence Ministry and PMF forces took full control of Jurf al-Sakhar (Jurf al-Nasr), about 60 km south of Baghdad and a Kataib Hezbollah stronghold since 2014, on Dec. 17 after the dissolution of Brigades 45, 46 and 47; Baghdad said about 4,000 members had already joined other PMF formations.",
-    "ja": "アリー・ファーレフ・ザイディ首相は12月16日夜〜17日未明、陸軍第9機甲師団にジャルフ・ナスルへの進出を命令したとイラク国営通信が報じた。カターイブ・ヒズボラ系第45・46・47旅団は解散され、隊員には72時間以内の出頭と司令部・武器・車両の引き渡しが指示された。政府は約4,000人が他部隊へ合流し、避難民約6,000世帯が1月2日からの帰還を待つと説明する。 連邦警察・国防省・人民動員隊の部隊は12月17日、第45・46・47旅団の解散を受け、2014年以来カターイブ・ヒズボラの拠点だったバグダッド南方約60キロのフルフ・アルサハル（フルフ・アルナスル）を完全掌握した。政府によると約4,000人がすでに人民動員隊の他の部隊に合流している。"
+    "en": "Prime Minister Ali al-Zaidi entered Jurf al-Sakhar, 60 km southwest of Baghdad, on Dec. 18 as the deadline expired for three Kataib Hezbollah-linked brigades to disband and hand over weapons within 72 hours, reported Dec. 19. Officials said about 2,000 fighters had remained in the town; the group publicly defied the order and withdrawal was unconfirmed.",
+    "ja": "アリ・ザイディ首相は12月18日、バグダッド南西60キロのジュルフ・アルサハルに入った。カタイブ・ヒズボラ系3旅団に72時間以内の解散と武器引き渡しを求めた期限が切れたためで、19日に報じられた。当局によると町には約2,000人の戦闘員が残っており、同組織は命令への反抗を公言し、撤退は確認されていない。"
    },
    "sources": [
-    "Al Arabiya",
-    "Al-Mashhad",
-    "INA via Shorouk",
-    "The National (Dec. 17)",
-    "Al Jazeera (Dec. 17)"
+    "Reuters via Haaretz/Dawn",
+    "Al Jazeera",
+    "Arab News"
    ]
   },
   {
@@ -18097,20 +18151,21 @@
    "region": "Asia",
    "place": "Taichung, Taiwan",
    "field": "Health",
-   "date": "2026-12-17",
+   "date": "2026-12-19",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Taiwan confirms first locally acquired Zika case in 23 years of monitoring, in Taichung man in his 60s",
-    "ja": "台湾、監視23年で初の国内ジカウイルス感染　台中の60代男性、感染源不明",
+    "en": "Taiwan finds 4 positive mosquito breeding sites after first locally acquired Zika case in 23 years",
+    "ja": "台湾、23年ぶりの国内ジカ熱感染確認後に蚊の発生源4か所で陽性",
     "zh": "台灣監測23年首例本土茲卡病毒感染，台中60多歲男子感染源不明"
    },
    "summary": {
-    "en": "Taiwan's Centers for Disease Control announced on Dec. 17 the first indigenous Zika virus case in 23 years of monitoring: a man in his 60s in Taichung with body aches, fever and cough, confirmed after three medical visits and still hospitalised, with no overseas travel history. He frequently exercised on the Yaorengoukeng trail in Taiping District, where chemical control has been completed and the public is advised to avoid the area until Jan. 17. Seven cohabitants and close contacts show no symptoms; the infection source is still being investigated.",
-    "ja": "台湾疾病管制署は17日、監視開始から23年で初の国内感染ジカウイルス確定例を発表した。台中市の60代男性で、全身の痛み・発熱・咳があり3度の受診で確定、入院中。海外渡航歴はない。太平区の咬人狗坑歩道を頻繁に利用しており、同地の化学的防除は完了、1月17日まで立ち入り自粛が呼びかけられている。同居家族7人と濃厚接触者に症状はなく、感染源は調査中。"
+    "en": "Taiwan's Centers for Disease Control said on Dec. 19 that teams inspected 260 households around the Taichung home of a man in his 60s with no overseas travel, the first locally acquired Zika case in 23 years of monitoring announced Dec. 17. They found 68 water-holding containers and 4 positive mosquito breeding sites, and captured 10 adult Asian tiger mosquitoes for testing.",
+    "ja": "台湾疾病管制署は12月19日、海外渡航歴のない台中の60代男性（17日に発表された、23年間の監視で初の国内感染ジカ熱症例）の自宅周辺260世帯を調査したと発表した。水のたまった容器68個と蚊の発生源4か所で陽性が確認され、ヒトスジシマカ成虫10匹を捕獲して検査している。"
    },
    "sources": [
-    "CNA (Central News Agency)",
-    "Liberty Times"
+    "Taiwan CDC via Newswire",
+    "Focus Taiwan/CNA",
+    "Taipei Times"
    ]
   },
   {
@@ -28086,19 +28141,20 @@
    "region": "Africa",
    "place": "Uganda",
    "field": "Politics",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Uganda army arrests ex-commander and opposition leader Mugisha Muntu, 68, for court martial; defence chief says death sentence will be sought",
-    "ja": "ウガンダ軍、元司令官で野党指導者のムントゥ氏（68）を逮捕し軍法会議へ　国防軍司令官は死刑求刑を表明"
+    "en": "Family petitions court over incommunicado detention of Uganda ex-army chief Mugisha Muntu",
+    "ja": "ウガンダ元軍司令官ムントゥ氏の家族、所在不明の拘束で裁判所に人身保護請求"
    },
    "summary": {
-    "en": "The army confirmed it arrested retired Maj. Gen. Gregory Mugisha Muntu, president of the opposition Alliance for National Transformation, and will charge him before the General Court Martial over alleged subversive activities. Chief of Defence Forces Gen. Muhoozi Kainerugaba said he ordered the arrest and prosecutors would seek the death sentence; the army gave no specific offences, detention place or court date.",
-    "ja": "ウガンダ軍は、野党「国家変革同盟」党首で退役少将のグレゴリー・ムギシャ・ムントゥ氏を逮捕し、破壊活動の疑いで軍法会議に起訴すると確認した。ムホージ国防軍司令官は自ら逮捕を命じ、検察が死刑を求刑すると述べた。軍は具体的な容疑、拘束場所、開廷日を示していない。"
+    "en": "The family of Gregory Mugisha Muntu, army commander from 1989 to 1998 and opposition leader, filed a habeas corpus petition on Dec. 19 after he was taken from a Kampala hotel on Dec. 15 and his whereabouts remained undisclosed. The military says he will face the General Court Martial for alleged subversive activities; Human Rights Watch reported the detention on Dec. 18-19.",
+    "ja": "1989年から1998年まで軍司令官を務めた野党指導者グレゴリー・ムギシャ・ムントゥ氏の家族は、氏が12月15日にカンパラのホテルから連行されて所在が明かされないままであるとして、19日に人身保護請求を裁判所に提出した。軍は破壊活動の疑いで軍法会議にかける方針で、ヒューマン・ライツ・ウォッチも18〜19日に拘束を報じた。"
    },
    "sources": [
-    "Reuters via Straits Times",
-    "Daily Express Uganda"
+    "Human Rights Watch",
+    "Daily Monitor",
+    "AFP via Bangkok Post"
    ]
   },
   {
@@ -30289,20 +30345,19 @@
    "region": "Africa",
    "place": "Mozambique",
    "field": "Conflict",
-   "date": "2026-12-15",
-   "tag": "REPORTED",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
    "headline": {
-    "en": "Mozambique bishops denounce Namuno 'massacre'; toll disputed at 25 to 45-plus",
-    "ja": "モザンビーク司教団、ナムーノ「虐殺」を非難　死者数は25人〜45人超で対立"
+    "en": "Health-centre source claims at least 72 killed in Mozambique army-Naparama clash, against official toll of 25",
+    "ja": "モザンビーク軍とナパラマ民兵の衝突、保健センター関係者が死者72人以上と主張　公式発表は25人"
    },
    "summary": {
-    "en": "Catholic bishops in northern Mozambique demanded an investigation into the Dec 8 clash at Nkumpe, Namuno, citing testimonies of more than 45 dead among the Naparama self-defence group. The provincial government confirms 25 Naparama dead, a figure that may rise, and says more than 54,000 people displaced in Namuno and Balama are receiving assistance. On Dec 15 the government set up a specialised commission to investigate the clashes; spokesperson Inocêncio Impissa said there is still no conclusive data on deaths or displacement, and a figure of about 25,000 displaced is unconfirmed.",
-    "ja": "モザンビーク北部のカトリック司教団は、12月8日のナムーノ郡ンクンペでの衝突について、自警団ナパラマの死者が45人超との証言を挙げて調査を要求した。州政府はナパラマの死者25人を確認し、増える可能性もあるとした。ナムーノとバラマで避難した5万4,000人超が支援を受けているという。 政府は15日、衝突を調査する専門委員会を設置した。インピッサ報道官は死者・避難者数について確定的なデータはまだなく、約2万5000人という避難者数も未確認だと述べた。"
+    "en": "A health-centre source in Namuno, Cabo Delgado, said at least 72 people were killed when the army confronted the Naparama militia on Dec. 8, a figure not independently confirmed and reported on Dec. 19. Cabo Delgado's secretary of state previously confirmed at least 25 Naparama members killed, Catholic bishops cited testimonies of more than 45 dead, and the prime minister pledged an investigation on Dec. 17.",
+    "ja": "カーボデルガード州ナムノの保健センター関係者は、12月8日に軍がナパラマ民兵と衝突した際、少なくとも72人が死亡したと述べ、19日に報じられた。この数字は独立に確認されていない。同州の国務長官はナパラマ側少なくとも25人の死亡を確認し、カトリック司教団は45人超の死者証言を挙げ、首相は17日に調査を約束した。"
    },
    "sources": [
-    "Ikweli",
-    "Fundacao AIS",
-    "Lusa via Club of Mozambique"
+    "AllAfrica via Vesper News",
+    "Xinhua/Ghana News Agency"
    ]
   },
   {
