@@ -1,6 +1,87 @@
 {
  "briefs": [
   {
+   "id": "israel-eisenkot-hamas-4-months-dec18",
+   "region": "Middle East",
+   "place": "Israel",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Eisenkot to give Hamas 4 months to disarm or face major Gaza campaign, Channel 12 reports",
+    "ja": "アイゼンコット首相、ハマス武装解除に「4か月」期限か　不履行なら大規模作戦と報道"
+   },
+   "summary": {
+    "en": "Prime Minister Gadi Eisenkot's government plans to give Hamas four months to implement the Board of Peace disarmament plan, after which the IDF would launch a major campaign possibly including reoccupying Gaza City, Channel 12 reported Dec. 18. Eisenkot separately pledged to dismantle Hamas's military and governing wings within 18 months.",
+    "ja": "チャンネル12は18日、アイゼンコット政権がハマスに和平評議会の武装解除計画実施へ4か月を与え、不履行ならガザ市再占領を含む大規模作戦に踏み切ると報じた。首相は別に、ハマスの軍事・統治部門解体を18か月以内と述べた。"
+   },
+   "sources": [
+    "Times of Israel",
+    "Haaretz"
+   ]
+  },
+  {
+   "id": "brazil-lula-trabuco-fiscal-dec18",
+   "region": "South America",
+   "place": "Sao Paulo, Brazil",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula defends fiscal restraint beside incoming finance chief Trabuco after 2027 budget vote",
+    "ja": "ルラ大統領、次期財務相トラブコ氏と財政規律を擁護 2027年予算成立翌日",
+    "pt": "Lula defende equilibrio fiscal ao lado de Trabuco, futuro ministro da Fazenda"
+   },
+   "summary": {
+    "en": "President Lula told ExpoCatadores in Sao Paulo on Dec. 18 that no one can spend more than they earn and denied making cuts, standing with Luiz Carlos Trabuco, set to become finance minister in January 2027. Congress approved the 2027 budget on Dec. 17 with a forecast R$108.5 billion surplus versus a R$73.2 billion fiscal target and R$57.4 billion in parliamentary amendments.",
+    "ja": "サンパウロのExpoCatadoresで「収入以上に使えない」と述べ、削減ではないと強調。2027年1月就任予定のルイス・カルロス・トラブコ次期財務相が同席。前日に成立した2027年予算は黒字見通し1,085億レアル、財政目標732億レアル、議員修正枠574億レアル。"
+   },
+   "sources": [
+    "Correio Braziliense (cm.com.br)",
+    "UOL"
+   ]
+  },
+  {
+   "id": "us-nhl-flyers-redwings-5-2-dec18",
+   "region": "North America",
+   "place": "Philadelphia, USA",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Barkey scores twice as Flyers beat Red Wings 5-2 for fourth straight win",
+    "ja": "NHLフライヤーズ、レッドウィングスに5-2で4連勝 バーキーが2ゴール"
+   },
+   "summary": {
+    "en": "Denver Barkey scored consecutive second-period goals and Cole Knuble had three assists as Philadelphia beat Detroit 5-2 on Friday night for its fourth straight victory, snapping Detroit's four-game point streak.",
+    "ja": "デンバー・バーキーが第2ピリオドに連続ゴール、コール・クヌーブルが3アシスト。フィラデルフィアがデトロイトに5-2で勝ち4連勝、デトロイトの4試合連続ポイント獲得は止まった。"
+   },
+   "sources": [
+    "TSN",
+    "NHL.com"
+   ]
+  },
+  {
+   "id": "us-nhl-predators-rangers-5-1-dec18",
+   "region": "North America",
+   "place": "New York, USA",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Predators pull away in third to beat Rangers 5-1 in New York",
+    "ja": "NHLプレデターズ、レンジャーズに5-1 フォルスベリが勝ち越し弾"
+   },
+   "summary": {
+    "en": "Filip Forsberg broke a tie on a power play late in the second period with his 13th goal, Jack Drury scored 26 seconds into the third, and Nashville beat the New York Rangers 5-1 on Friday night.",
+    "ja": "フィリップ・フォルスベリが第2ピリオド終盤のパワープレーで今季13点目の勝ち越しゴール、ジャック・ドゥルーリーが第3ピリオド開始26秒で追加点。ナッシュビルがニューヨークで5-1。"
+   },
+   "sources": [
+    "TSN",
+    "Reuters"
+   ]
+  },
+  {
    "id": "iran-500-weapons-seized-us-arming-claim-dec19",
    "region": "Middle East",
    "place": "Iran",
@@ -48,12 +129,12 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "BYU leads defending champion Indiana 28-14 at halftime in College Football Playoff first round",
-    "ja": "カレッジフットボール・プレーオフ1回戦、BYUが前回王者インディアナに前半28-14とリード"
+    "en": "BYU leads defending champion Indiana 28-14 in third quarter of CFP opener",
+    "ja": "CFP開幕戦、BYUが前年王者インディアナに28-14でリード（第3Q）"
    },
    "summary": {
-    "en": "No. 8 BYU led No. 9 Indiana 28-14 at halftime of the CFP first-round game at LaVell Edwards Stadium on Dec. 18 (8 p.m. ET kickoff). Faletau Satuala opened the scoring with a 100-yard interception return and Bear Bachmeier threw three touchdown passes; Indiana replied through Charlie Becker's 61-yard touchdown catch and Lee Beebe Jr.'s 7-yard run. The winner faces top-seeded Georgia in the Peach Bowl on Jan. 1. Final result not yet reported at this edition.",
-    "ja": "12月18日夜（米東部時間20時キックオフ）、ユタ州プロボで行われたCFP1回戦は、前半を終えて第8シードBYUが第9シードで前回王者のインディアナに28-14とリードした。ファレタウ・サトゥアラの100ヤード・インターセプト・リターンで先制し、ベア・バッハマイヤーがTDパス3本を記録。勝者は1月1日のピーチボウルで第1シードのジョージアと対戦する。今号時点で最終結果は未報。"
+    "en": "No. 8 BYU led No. 9 Indiana 28-14 at halftime and into the third quarter in Provo. Faletau Satuala opened the scoring with a 99/100-yard pick-six — sources differ on yardage, reported as a CFP-record longest pick-six — before Bear Bachmeier threw TDs to Kyler Kasper (13 yd) and Noah Moeaki (1 yd). The winner faces No. 1 Georgia in the Peach Bowl on Jan. 1.",
+    "ja": "第8シードBYUが第9シード・インディアナに前半28-14。第1Q、サトゥアラの99〜100ヤードのインターセプト・リターンTD（CFP最長記録と報道、ヤード数は出典間で差）で先制し、バクマイヤーがカスパー13ヤード、モエアキ1ヤードへTDパス。勝者は1月1日ピーチボウルで第1シード・ジョージアと対戦。"
    },
    "sources": [
     "USA TODAY live (Dec. 18)",
@@ -68,12 +149,12 @@
    "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "MLS Cup final goalless early as Vancouver Whitecaps host New England Revolution, both chasing first title",
-    "ja": "MLSカップ決勝、バンクーバー対ニューイングランドは序盤0-0　両チームとも初優勝狙う"
+    "en": "Vancouver and New England scoreless at halftime in MLS Cup before record 54,620 crowd",
+    "ja": "MLSカップ決勝、バンクーバー対ニューイングランドは前半0-0、クラブ記録5万4,620人"
    },
    "summary": {
-    "en": "The Vancouver Whitecaps and New England Revolution were tied 0-0 around the 26th minute of MLS Cup at BC Place on Dec. 18 (21:17 ET kickoff), in the first final played on a Friday and the latest in league history. Vancouver, hosting for the first time after losing last year's final to Inter Miami, started Thomas Muller and Brian White; New England, in its sixth final after losing all five previous appearances, started goalkeeper Matt Turner. Neither club has ever won the trophy. Final result not yet reported at this edition.",
-    "ja": "12月18日夜、バンクーバーのBCプレイスで行われたMLSカップ決勝は、前半26分時点でバンクーバー・ホワイトキャップスとニューイングランド・レボリューションが0-0だった。金曜開催は史上初で、開催日もリーグ史上最も遅い。両チームとも優勝経験はない。今号時点で最終結果は未報。"
+    "en": "Vancouver Whitecaps and New England Revolution were 0-0 at halftime at BC Place before a club MLS-era record 54,620 fans. Vancouver led shots 14-1, but Matt Turner denied Tristan Blackmon and a Caicedo breakaway in stoppage time; Edier Ocampo left injured in the 41st minute. Both clubs seek a first MLS Cup.",
+    "ja": "BCプレイスで前半終了0-0。バンクーバーがシュート14-1と圧倒したが、GKマット・ターナーがブラックモンとカイセドの決定機を止めた。オカンポは41分に負傷交代。両チームとも初優勝を狙う。"
    },
    "sources": [
     "USA TODAY live (Dec. 18)",
@@ -145,16 +226,16 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 3: Australia 201-3 chasing New Zealand's 384, Head 116",
-    "ja": "アデレード・テスト3日目：豪201/3、NZ384を追う　ヘッド116"
+    "en": "Adelaide Test day 3 lunch: Head's fifth straight Adelaide century, Australia 207-4 chasing 384",
+    "ja": "ヘッドがアデレード5試合連続の100点、豪州207-4で昼食"
    },
    "summary": {
-    "en": "Live score on day three: Australia 201-3 in 62.4 overs replying to New Zealand's 384, Travis Head 116 off 162 balls.",
-    "ja": "3日目の確認時点でオーストラリア201/3（62.4オーバー）、ニュージーランド384への返答でヘッドが162球116点。"
+    "en": "Travis Head reached lunch on day three unbeaten on 121 off 177 balls, his fifth century in five Tests at Adelaide Oval and his 14th Test hundred, passing 5,000 Test runs. Australia were 207-4 replying to New Zealand's 384, trailing by 177; Steve Smith made 42 and Cameron Green 24, while Nathan Smith had 3-32.",
+    "ja": "トラビス・ヘッドは3日目昼食時点で177球121点無敗。アデレード・オーバルでの5テスト連続100点、通算14回目の100点で、テスト通算5,000点も突破した。豪州はNZの384点に対し207-4で177点差。スミス42点、グリーン24点、NZのネイサン・スミスは3-32。"
    },
    "sources": [
-    "Cricbuzz live (Dec. 19)",
-    "NZ Herald live (Dec. 19)"
+    "Reuters",
+    "ESPNcricinfo"
    ]
   },
   {
@@ -9933,9 +10014,177 @@
    ]
   }
  ],
- "edition": "2026-12-19 11:41 JST",
+ "edition": "2026-12-19 12:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-korea-trump-lee-troop-withdrawal-dec18",
+   "region": "Asia",
+   "place": "Palm Beach, Florida, USA",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump warns US could leave South Korea without trade and troop-cost deal, tells Lee at Mar-a-Lago",
+    "ja": "トランプ氏、在韓米軍撤退の可能性に言及　李大統領とマールアラーゴで会談",
+    "ko": "트럼프, 무역·주둔비 합의 없으면 주한미군 철수 가능성 언급"
+   },
+   "summary": {
+    "en": "At Mar-a-Lago on Dec. 18, President Donald Trump told South Korean President Lee Jae Myung the US might have to withdraw its troops unless Seoul eliminates its trade surplus and pays more for their presence. Trump claimed 45,000 US troops are in South Korea and cited a $90 billion US trade deficit; Korean reporting puts the actual troop level at about 28,500 and Seoul's 2026 stationing contribution at 1.52 trillion won ($1.13 billion), up 8.3%. Lee said South Korea is raising defence spending toward 3.5% of GDP. Trump also said he expects to meet North Korean leader Kim Jong Un sometime in 2027.",
+    "ja": "トランプ米大統領は18日、マールアラーゴで李在明大統領と会談し、対米貿易黒字の解消と駐留費負担増で合意できなければ在韓米軍を撤退させる可能性に言及した。トランプ氏は駐留米軍を4万5,000人、対韓貿易赤字を900億ドルと述べたが、韓国側報道では実際の駐留規模は約2万8,500人、2026年の韓国の駐留費負担は1兆5,200億ウォン（約11億3,000万ドル、前年比8.3％増）。李氏は国防費をGDP比3.5％へ引き上げる方針を示した。トランプ氏は2027年中の金正恩氏との会談見通しも述べた。"
+   },
+   "sources": [
+    "Anadolu",
+    "The RADAR"
+   ]
+  },
+  {
+   "id": "germany-potsdam-ice-car-crash-dec19",
+   "region": "Europe",
+   "place": "Potsdam-Werder, Brandenburg, Germany",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ICE train hits car near Potsdam, killing 2; about 120 aboard unhurt",
+    "ja": "ポツダム近郊でICEが車と衝突、2人死亡・乗客約120人は無事",
+    "de": "ICE erfasst Auto bei Potsdam: zwei Tote, rund 120 Insassen unverletzt"
+   },
+   "summary": {
+    "en": "An ICE travelling toward Potsdam struck a car at a level crossing around midnight on Dec. 19. Both people in the car died, the locomotive derailed, none of about 120 train occupants was injured, and the line was closed until further notice, federal and Brandenburg police told dpa.",
+    "ja": "19日午前0時頃、ポツダムへ向かうICEが踏切で車に衝突し、車内の2人が死亡した。機関車は脱線したが乗客約120人に負傷者はなく、路線は当面閉鎖されたと連邦警察などがdpaに述べた。"
+   },
+   "sources": [
+    "dpa via NZZ",
+    "Sueddeutsche Zeitung"
+   ]
+  },
+  {
+   "id": "us-trump-taiwan-chips-made-in-china-dec18",
+   "region": "Asia",
+   "place": "Palm Beach, Florida, USA",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Trump calls Taiwan-made chips 'made in China'; State Dept rejects Beijing's quote",
+    "ja": "トランプ氏「台湾製チップは中国製」　国務省は中国側の引用を否定",
+    "zh": "特朗普称台湾制造芯片为\"中国制造\"，国务院否认北京引述"
+   },
+   "summary": {
+    "en": "Asked about semiconductor export controls on Dec. 18 before meeting Lee Jae Myung, President Trump said: 'They're made in Taiwan, to be exact — they're made in China.' The same day, a US State Department official said China's foreign ministry inaccurately quoted Trump from his Dec. 15 dinner with Xi Jinping as saying Washington 'does not support the views and actions of the leader of the Taiwan region,' adding that US Taiwan policy has not changed.",
+    "ja": "トランプ氏は18日、半導体輸出規制を問われ「正確には台湾製だ。中国製だ」と繰り返した。同日、米国務省当局者は、習近平氏との夕食会でトランプ氏が「台湾地域指導者の考えと行動を支持しない」と述べたとする中国外務省の引用を「不正確」とし、対台湾政策は不変だと述べた。"
+   },
+   "sources": [
+    "AFP via Malay Mail",
+    "Lianhe Zaobao (AFP/Bloomberg)"
+   ]
+  },
+  {
+   "id": "vietnam-can-tho-market-fire-dec19",
+   "region": "Asia",
+   "place": "Can Tho, Vietnam",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Fire guts market homes in Can Tho; one body found, four still missing",
+    "ja": "カントーの市場で火災、1人の遺体発見　4人を捜索中",
+    "vi": "Chay cho o Can Tho: tim thay mot thi the, con bon nguoi mat tich"
+   },
+   "summary": {
+    "en": "A fire starting around 00:27 on Dec. 19 in a phone shop at Trung An market, Trung Nhut ward, Can Tho, spread to neighbouring homes and was put out by about 03:00. Five people from one family were unaccounted for; rescuers found one body by about 08:00-08:30 and continued searching for four. Reports differ on whether six or seven houses were affected.",
+    "ja": "19日午前0時27分ごろ、カントー市チュンアンマーケットの携帯電話店から出火し、近隣住宅に延焼、午前3時ごろ鎮火した。1家族5人が行方不明となり、午前8時〜8時30分ごろ1人の遺体が見つかり、残る4人の捜索が続く。被災家屋数は6棟／7棟と報道が割れている。"
+   },
+   "sources": [
+    "VnExpress",
+    "Dan Tri"
+   ]
+  },
+  {
+   "id": "gaza-shujaiya-two-boys-killed-dec18",
+   "region": "Middle East",
+   "place": "Shujaiya, Gaza City",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli strike kills 2 boys aged 13 and 15 east of Gaza City, hospital officials say",
+    "ja": "ガザ市東部シュジャイヤで13歳と15歳の少年2人死亡、病院関係者",
+    "ar": "مقتل صبيين 13 و15 عاما في ضربة إسرائيلية شرق مدينة غزة"
+   },
+   "summary": {
+    "en": "Health officials at Shifa Hospital and civil defence said two boys aged 13 and 15 were killed and others injured near Shujaiya junction on Dec. 18. The IDF said it struck suspects who crossed the Yellow Line and posed a threat. Safa reported 4 dead in total; that higher toll is unconfirmed.",
+    "ja": "18日、シュジャイヤ交差点付近で13歳と15歳の少年2人が死亡し、他にも負傷者が出たとシファ病院関係者らが述べた。イスラエル軍は「イエローライン」を越えた容疑者を攻撃したと説明。サファ通信の「計4人死亡」は未確認。"
+   },
+   "sources": [
+    "Times of Israel",
+    "Jerusalem Post",
+    "Channel NewsAsia"
+   ]
+  },
+  {
+   "id": "serbia-prva-iskra-toll-16-dec18",
+   "region": "Europe",
+   "place": "Baric, Serbia",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Serbia raises Prva Iskra explosives plant death toll to 16; 48 rescued",
+    "ja": "セルビア爆薬工場爆発、死者16人に　48人救出"
+   },
+   "summary": {
+    "en": "Serbia's emergency headquarters said Dec. 18 that 16 people, including a firefighter, died in the 12 chain-reaction blasts at the state-owned Prva Iskra plant in Baric, 20 km southwest of Belgrade; 48 were rescued from rubble and about 1,000 rescuers took part. The previous toll was 14 dead and more than 1,800 injured; the cause remains unexplained.",
+    "ja": "セルビア非常事態本部は18日、ベオグラード南西20kmバリチの国営Prva Iskra工場で起きた12回の連鎖爆発の死者が消防士1人を含む16人になったと発表した。48人ががれきから救出され、約1,000人が対応。従来は死者14人・負傷者1,800人超、原因は未解明。"
+   },
+   "sources": [
+    "Reuters",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "turkiye-istanbul-sweep-1160-detained-dec19",
+   "region": "Middle East",
+   "place": "Istanbul, Turkiye",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Istanbul police detain 1,160 in overnight sweep, including 733 wanted suspects",
+    "ja": "イスタンブール夜間一斉取締りで1,160人拘束、うち指名手配733人",
+    "tr": "Istanbul'da gece denetiminde 733'u aranan 1.160 kisi yakalandi"
+   },
+   "summary": {
+    "en": "In a two-stage operation at 188 points overnight Dec. 18-19, police checked 316,860 people and detained 1,160, including 733 wanted for various offences. They seized 13 unlicensed pistols, 2 rifles and 670 g of drugs, checked 38,928 vehicles and issued 2,370,290 lira in traffic fines.",
+    "ja": "188地点での2段階作戦で316,860人を照会し、各種容疑で手配中の733人を含む1,160人を拘束した。無許可拳銃13丁、ライフル2丁、薬物670gを押収し、車両38,928台を検査、交通反則金は237万290リラに上った。"
+   },
+   "sources": [
+    "Sozcu",
+    "TRT Haber"
+   ]
+  },
+  {
+   "id": "korea-judges-22-courts-impeachment-protest-dec19",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Judges at 22 South Korean courts protest chief justice impeachment",
+    "ja": "大法院長弾劾に22裁判所の判事が会議　韓国司法に波紋",
+    "ko": "대법원장 탄핵에 전국 22개 법원 판사회의"
+   },
+   "summary": {
+    "en": "By Dec. 19, judges at 22 courts nationwide had held meetings and issued positions after parliament impeached Chief Justice Cho Hee-dae on Dec. 10, with more than 10 further court meetings planned. The national judges' representative conference meets Dec. 21 and Seoul Central District Court holds a full judges' meeting Dec. 23. Seoul High Court judges voted 121 of 122 on Dec. 14 to express regret over the impeachment.",
+    "ja": "国会が10日に曺喜大（チョ・ヒデ）大法院長の弾劾訴追を可決して以降、19日までに全国22裁判所で判事会議が開かれ立場が表明された。追加会議は10カ所以上。21日に全国法官代表会議、23日にソウル中央地裁全体会議が予定される。ソウル高裁では14日、投票した122人中121人が弾劾への遺憾表明に賛成した。"
+   },
+   "sources": [
+    "Yonhap",
+    "eToday"
+   ]
+  },
   {
    "id": "venezuela-pardon-list-1007-dec18",
    "region": "South America",
