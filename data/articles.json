@@ -1,6 +1,86 @@
 {
  "briefs": [
   {
+   "id": "iran-500-weapons-seized-us-arming-claim-dec19",
+   "region": "Middle East",
+   "place": "Iran",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran says nearly 500 smuggled weapons seized in past month, accuses US of arming dissidents",
+    "ja": "イラン「過去1か月で密輸武器約500点を押収、米国が反体制派を武装」と主張"
+   },
+   "summary": {
+    "en": "Iran claimed on Dec. 19 that intelligence forces seized nearly 500 smuggled weapons over the past month and accused the US of continuing to arm dissidents, state media reported; no independent verification was found. President Trump separately said he needs a defence bill allowing his administration to finish the job with Iran.",
+    "ja": "イランは19日、情報機関が過去1か月に密輸武器約500点を押収したとし、米国が反体制派への武装を続けていると非難した（国営メディア）。独立した裏取りは得られていない。トランプ大統領は別途、イランとの「仕事を終わらせる」ための国防法案が必要だと述べた。"
+   },
+   "sources": [
+    "Al Jazeera live blog (Dec. 19)",
+    "Dawn (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-child-internet-regulation-report-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Society / Technology",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan panel backs mandatory risk assessments, age checks for SNS and online games used by children",
+    "ja": "こども家庭庁有識者会議、SNS・オンラインゲーム事業者にリスク評価と年齢確認の義務付けを提言"
+   },
+   "summary": {
+    "en": "A Children and Families Agency expert panel broadly finalised a report Dec. 18 requiring SNS and online-game operators meeting set conditions - recommendation algorithms, user interaction or in-app purchases, and a threshold of child users - to conduct service risk assessments and age verification, with fines for defying improvement orders. Generative-AI chat services were left outside the scope for now and no uniform age ban was included; the government aims to submit related legislation to next year's ordinary Diet session.",
+    "ja": "こども家庭庁の有識者会議は12月18日、「おすすめ」アルゴリズムや利用者間交流、課金機能を持ち子どもの利用者数が一定以上のSNS・オンラインゲーム事業者に、サービスのリスク評価と年齢確認を義務付け、改善命令に従わない場合は罰金を科す報告書を概ね取りまとめた。生成AIチャットは当面対象外で、年齢による一律制限も盛り込まれていない。政府は来年の通常国会への法案提出を目指す。"
+   },
+   "sources": [
+    "FNN (Dec. 18)",
+    "Asahi morning summary (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-cfp-byu-indiana-halftime-dec18",
+   "region": "North America",
+   "place": "Provo, Utah, United States",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "BYU leads defending champion Indiana 28-14 at halftime in College Football Playoff first round",
+    "ja": "カレッジフットボール・プレーオフ1回戦、BYUが前回王者インディアナに前半28-14とリード"
+   },
+   "summary": {
+    "en": "No. 8 BYU led No. 9 Indiana 28-14 at halftime of the CFP first-round game at LaVell Edwards Stadium on Dec. 18 (8 p.m. ET kickoff). Faletau Satuala opened the scoring with a 100-yard interception return and Bear Bachmeier threw three touchdown passes; Indiana replied through Charlie Becker's 61-yard touchdown catch and Lee Beebe Jr.'s 7-yard run. The winner faces top-seeded Georgia in the Peach Bowl on Jan. 1. Final result not yet reported at this edition.",
+    "ja": "12月18日夜（米東部時間20時キックオフ）、ユタ州プロボで行われたCFP1回戦は、前半を終えて第8シードBYUが第9シードで前回王者のインディアナに28-14とリードした。ファレタウ・サトゥアラの100ヤード・インターセプト・リターンで先制し、ベア・バッハマイヤーがTDパス3本を記録。勝者は1月1日のピーチボウルで第1シードのジョージアと対戦する。今号時点で最終結果は未報。"
+   },
+   "sources": [
+    "USA TODAY live (Dec. 18)",
+    "IndyStar live (Dec. 18)"
+   ]
+  },
+  {
+   "id": "canada-mls-cup-whitecaps-revolution-live-dec18",
+   "region": "North America",
+   "place": "Vancouver, Canada",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "MLS Cup final goalless early as Vancouver Whitecaps host New England Revolution, both chasing first title",
+    "ja": "MLSカップ決勝、バンクーバー対ニューイングランドは序盤0-0　両チームとも初優勝狙う"
+   },
+   "summary": {
+    "en": "The Vancouver Whitecaps and New England Revolution were tied 0-0 around the 26th minute of MLS Cup at BC Place on Dec. 18 (21:17 ET kickoff), in the first final played on a Friday and the latest in league history. Vancouver, hosting for the first time after losing last year's final to Inter Miami, started Thomas Muller and Brian White; New England, in its sixth final after losing all five previous appearances, started goalkeeper Matt Turner. Neither club has ever won the trophy. Final result not yet reported at this edition.",
+    "ja": "12月18日夜、バンクーバーのBCプレイスで行われたMLSカップ決勝は、前半26分時点でバンクーバー・ホワイトキャップスとニューイングランド・レボリューションが0-0だった。金曜開催は史上初で、開催日もリーグ史上最も遅い。両チームとも優勝経験はない。今号時点で最終結果は未報。"
+   },
+   "sources": [
+    "USA TODAY live (Dec. 18)",
+    "Yahoo Sports live (Dec. 18)"
+   ]
+  },
+  {
    "id": "thailand-us-trade-deal-2027-dec18",
    "region": "Asia",
    "place": "Bangkok, Thailand",
@@ -394,12 +474,14 @@
     "ja": "イタリア2027年予算、委員会混乱で日曜審議・月曜信任投票へずれ込み"
    },
    "summary": {
-    "en": "The Chamber starts debating the 2027 budget at 16:00 on Sunday Dec. 20, with a confidence vote at 19:00 Monday and final vote Tuesday evening; the Senate final vote is expected Dec. 29, failing which provisional spending applies from Jan. 1. The Budget Committee was suspended repeatedly on Dec. 18 amid opposition filibuster threats over a tax-amnesty extension.",
-    "ja": "下院の2027年予算審議は12月20日日曜16時開始、月曜19時に信任投票、火曜夜に最終投票の見通し。上院の最終投票は29日想定で、年内不成立なら1月1日から暫定予算となる。18日は税恩赦延長を巡り予算委員会が度々中断した。"
+    "en": "The Chamber starts debating the 2027 budget at 16:00 on Sunday Dec. 20, with a confidence vote at 19:00 Monday and final vote Tuesday evening; the Senate final vote is expected Dec. 29, failing which provisional spending applies from Jan. 1. The Budget Committee was suspended repeatedly on Dec. 18 amid opposition filibuster threats over a tax-amnesty extension. The Budget Committee resumed work at 03:28 on Dec. 19 with reformulated amendments including 15 million euros at regime for CNR and research precari, a Venice access contribution of up to 20 euros, and a post-hospital fund for severe burn patients such as Crans-Montana victims (ANSA, la Repubblica).",
+    "ja": "下院の2027年予算審議は12月20日日曜16時開始、月曜19時に信任投票、火曜夜に最終投票の見通し。上院の最終投票は29日想定で、年内不成立なら1月1日から暫定予算となる。18日は税恩赦延長を巡り予算委員会が度々中断した。予算委員会は19日午前3時28分に審議を再開し、CNR等研究職非正規への恒常1500万ユーロ、ベネチア入域負担金の上限20ユーロ、クラン・モンタナ被害者のような重度熱傷患者向け退院後基金などの修正案が示された（ANSA、レプッブリカ）。"
    },
    "sources": [
     "LaPresse (Dec. 18)",
-    "Sky TG24 via Polling Forecast (Dec. 18)"
+    "Sky TG24 via Polling Forecast (Dec. 18)",
+    "ANSA (Dec. 19)",
+    "la Repubblica (Dec. 19)"
    ]
   },
   {
@@ -6314,23 +6396,6 @@
    ]
   },
   {
-   "id": "chile-cabinet-reshuffle-reported-dec16",
-   "region": "Americas",
-   "place": "Santiago, Chile",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Chile's Kast accepts labour minister's resignation in fourth cabinet reshuffle in nine months, ceremony set for Friday",
-    "ja": "チリ・カスト政権、9か月で4度目の内閣改造　失業率約10％で労働相辞任、式典は18日朝",
-    "es": "Kast acepta la renuncia de Rau y prepara su cuarto cambio de gabinete en nueve meses"
-   },
-   "sources": [
-    "BioBioChile",
-    "El Líbero",
-    "Cooperativa"
-   ]
-  },
-  {
    "id": "mali-army-strikes-sandare-kidal-dec16",
    "region": "Africa",
    "place": "Sandare and Kidal, Mali",
@@ -9868,9 +9933,178 @@
    ]
   }
  ],
- "edition": "2026-12-19 11:11 JST",
+ "edition": "2026-12-19 11:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "venezuela-pardon-list-1007-dec18",
+   "region": "South America",
+   "place": "Caracas, Venezuela",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Venezuela publishes official list of 1,007 people pardoned under interim president Delcy Rodriguez's decree",
+    "ja": "ベネズエラ、ロドリゲス暫定大統領の恩赦対象1,007人の公式リストを公表",
+    "es": "Venezuela publica la lista oficial de 1.007 indultados por el decreto de la presidenta interina Delcy Rodriguez"
+   },
+   "summary": {
+    "en": "Venezuela's government published the names of 1,007 pardon beneficiaries in Official Gazette Extraordinary No. 7,110 on Dec. 18, four days after interim president Delcy Rodriguez signed decree No. 5,476 on Dec. 14. Of the 1,007, 925 hold Venezuelan ID cards and 82 foreign or Colombian documents or passports; the decree extinguishes criminal action or sentence but excludes grave human-rights violations and crimes against humanity. Rights group Foro Penal had verified 238 releases, with some people still under judicial restrictions.",
+    "ja": "ベネズエラ政府は12月18日、デルシー・ロドリゲス暫定大統領が14日に署名した恩赦令（政令第5,476号）の対象者1,007人の氏名を官報号外第7,110号で公表した。内訳はベネズエラ身分証925人、外国人証・コロンビア文書・旅券82人で、刑事手続き・刑は消滅するが重大な人権侵害と人道に対する罪は除外される。人権団体フォロ・ペナルは238人の釈放を確認し、一部には司法上の制限が残るとしている。"
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "El Nacional (Dec. 18)",
+    "TalCual (Dec. 18)"
+   ]
+  },
+  {
+   "id": "korea-lee-nis-unification-appointments-dec19",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Lee appoints Kang Kum-sil as intelligence chief, Hong Ihk-pyo as unification minister despite opposition boycott",
+    "ja": "李大統領、野党ボイコットの中、国家情報院長に姜錦実氏・統一部長官に洪翼杓氏を任命",
+    "ko": "이재명 대통령, 야당 보이콧 속 강금실 국정원장·홍익표 통일부 장관 임명"
+   },
+   "summary": {
+    "en": "President Lee Jae Myung on Dec. 19 approved Kang Kum-sil as National Intelligence Service director and Hong Ihk-pyo as unification minister after the opposition People Power Party boycott kept the National Assembly from adopting confirmation-hearing reports by the Friday deadline; hearing reports are non-binding, so Lee could proceed. Kang's hearing was Dec. 11 and Hong's Dec. 14, boycotted mid-session; the appointments bring to six the ministerial-level officials Lee has named without lawmakers' sign-off, and he signed off while in Florida for the Trump summit.",
+    "ja": "李在明大統領は12月19日、野党・国民の力のボイコットで国会が人事聴聞報告書を金曜の期限までに採択できなかったことを受け、姜錦実氏を国家情報院長、洪翼杓氏を統一部長官に任命した。聴聞報告書に法的拘束力はないため任命が可能だった。姜氏の聴聞は12月11日、洪氏は14日（途中で野党退席）で、国会の同意なしに任命された閣僚級はこれで6人。李氏はトランプ氏との会談で滞在中のフロリダで署名した。"
+   },
+   "sources": [
+    "Yonhap (Dec. 19)",
+    "Korea Herald (Dec. 19)"
+   ]
+  },
+  {
+   "id": "taiwan-f16v-eight-delivered-dec19",
+   "region": "Asia",
+   "place": "Taitung, Taiwan",
+   "field": "Defence",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Three more US F-16V jets land in Taiwan, eight delivered in total; Lai urges swift defence-budget passage",
+    "ja": "米製F-16V新たに3機が台湾到着、累計8機に　頼総統、国防予算の早期審議を要請",
+    "zh": "美製F-16V再抵台3架、累計8架；賴總統籲速審國防預算"
+   },
+   "summary": {
+    "en": "President Lai Ching-te said Dec. 19 that the first wave of the third batch of new F-16V (Block 70) fighters, three aircraft, landed Dec. 18 at Chihhang Air Base in Taitung, bringing deliveries to eight in total. Lai urged the Legislative Yuan's ruling and opposition caucuses to pass next year's defence budget quickly so training, maintenance and supply for the new equipment are funded. He also mourned a navy petty officer who died fighting a fire during maintenance aboard the frigate Yi Yang on Dec. 18.",
+    "ja": "頼清徳総統は12月19日、第三陣の第一波となる新型F-16V（Block 70）3機が18日に台東・志航基地に到着し、累計8機が引き渡されたと発表した。訓練・整備・補給の予算確保のため、立法院与野党に来年度国防予算の早期審議を要請した。また18日にフリゲート「宜陽」の整備中に起きた火災で消火にあたった海軍上士が殉職したことに哀悼を示した。"
+   },
+   "sources": [
+    "UDN / CNA (Dec. 19)",
+    "Focus Taiwan (Dec. 18)",
+    "Taipei Times (Dec. 19)"
+   ]
+  },
+  {
+   "id": "portugal-storm-diane-red-alert-18m-dec19",
+   "region": "Europe",
+   "place": "Portugal west coast",
+   "field": "Weather / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Portugal puts entire west coast on red alert for Storm Diane, waves up to 18 metres",
+    "ja": "ポルトガル、西海岸全域に暴風雨ディアーヌの赤色警報　波高最大18メートル",
+    "pt": "Portugal coloca toda a costa oeste em alerta vermelho pela depressao Diane, ondas ate 18 metros"
+   },
+   "summary": {
+    "en": "Portugal's IPMA issued a red warning for the entire western coast from 12:00 local time Saturday Dec. 19 to 07:00 Sunday, covering 10 districts including Lisbon and Porto, with maximum waves up to 18 m. Gusts may reach about 80 km/h on the coast and 100 km/h in highlands, with snow on Serra da Estrela. It is distinct from the France and Spain Diane items already reported, where French Atlantic waves were put at 8-9 m.",
+    "ja": "ポルトガル気象庁IPMAは19日正午から20日午前7時まで、リスボンやポルトを含む10地区の西海岸全域に赤色警報を発令し、最大波高18メートルを予想した。沿岸で時速約80キロ、高地で100キロの突風とエストレラ山脈の降雪も見込まれる。既報のフランス（大西洋8〜9メートル）・スペインのディアーヌ記事とは別の警報。"
+   },
+   "sources": [
+    "Euronews / IPMA (Dec. 18)",
+    "IPMA coastal event warning (Dec. 19)"
+   ]
+  },
+  {
+   "id": "gaza-maghazi-house-strike-2-killed-dec19",
+   "region": "Middle East",
+   "place": "Maghazi, Gaza",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two killed, several wounded in Israeli strike on house in Gaza's Maghazi camp",
+    "ja": "ガザ中部マガジ難民キャンプの住宅にイスラエル空爆、2人死亡・複数負傷"
+   },
+   "summary": {
+    "en": "Two people were killed and several wounded in an Israeli air attack on a house in the Maghazi refugee camp in central Gaza in the early hours of Dec. 19, Al-Aqsa Hospital sources told Al Jazeera. It follows Dec. 18 strikes east of Gaza City and at Qarara that killed four, including boys aged 13 and 15.",
+    "ja": "12月19日未明、ガザ中部マガジ難民キャンプの住宅がイスラエルの空爆を受け、2人が死亡、複数が負傷した（アクサ病院関係者がアルジャジーラに確認）。前日18日にはガザ市東部とカララへの攻撃で13歳と15歳の少年を含む4人が死亡している。"
+   },
+   "sources": [
+    "Middle East Eye (Dec. 19)",
+    "Al Jazeera Arabic (Dec. 19)"
+   ]
+  },
+  {
+   "id": "nigeria-plateau-bokkos-ambush-5-killed-dec18",
+   "region": "Africa",
+   "place": "Bokkos, Plateau State, Nigeria",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gunmen kill five, injure two in two ambushes in Nigeria's Plateau State",
+    "ja": "ナイジェリア・プラトー州で待ち伏せ2件、5人死亡・2人負傷"
+   },
+   "summary": {
+    "en": "Gunmen killed five people and injured two in ambushes at about 09:30 and 11:30 on Dec. 18 along the Horop and Kaban roads in Mushere District, Bokkos LGA, Plateau State, local sources said. It comes barely two weeks after more than 100 were killed in coordinated attacks in Barkin Ladi on Dec. 3-5.",
+    "ja": "12月18日午前9時半と11時半ごろ、ナイジェリア・プラトー州ボッコス地区ムシェレのホロップ／カバン両道路で待ち伏せ攻撃があり、5人が死亡、2人が負傷した。12月3〜5日にバルキン・ラディで100人超が殺害された協調攻撃から約2週間後の事件。"
+   },
+   "sources": [
+    "Vanguard (Dec. 18)",
+    "Sahara Reporters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "chile-kast-fourth-reshuffle-dec18",
+   "region": "South America",
+   "place": "Santiago, Chile",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Chile's Kast reshuffles cabinet for fourth time in nine months amid record unemployment pressure",
+    "ja": "チリのカスト大統領、就任9か月で4度目の内閣改造　記録的失業率の圧力受け",
+    "es": "Kast realiza su cuarto cambio de gabinete en nueve meses en Chile"
+   },
+   "summary": {
+    "en": "President Jose Antonio Kast led his fourth cabinet reshuffle since taking power in March at a La Moneda ceremony on Dec. 18, strengthening the traditional centre-right in his economic team. Diego Schalper (RN) took Labour, Guillermo Ramirez (UDI) took Energy, and Ximena Rincon moved from Energy to Economy, replacing Daniel Mas. AP reports the move comes amid a record unemployment rate and weak economic indicators.",
+    "ja": "ホセ・アントニオ・カスト大統領は12月18日、モネダ宮殿で3月の就任以来4度目となる内閣改造を行い、経済チームに伝統的右派の比重を高めた。労働相にディエゴ・シャルペル氏（RN）、エネルギー相にギジェルモ・ラミレス氏（UDI）が就き、ヒメナ・リンコン氏はエネルギー相から経済相へ移ってダニエル・マス氏と交代した。APは記録的な失業率と弱い経済指標への圧力が背景と伝えた。"
+   },
+   "sources": [
+    "AP (Dec. 18)",
+    "El Pais Chile (Dec. 18)",
+    "La Tercera (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-psb-fdi-49-bill-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India to table bill raising foreign-investment cap in public-sector banks from 20% to 49%",
+    "ja": "インド政府、公営銀行の外資上限を20%から49%へ引き上げる法案を提出へ",
+    "hi": "भारत सार्वजनिक क्षेत्र के बैंकों में विदेशी निवेश सीमा 20% से 49% करने का विधेयक लाएगा"
+   },
+   "summary": {
+    "en": "The Banking Corporate Governance Reforms Bill, 2026, listed for Parliament's Winter Session among seven government bills, proposes raising the foreign-investment ceiling in public-sector banks from 20% to 49% while retaining majority government ownership and control. Anyone other than the Union government acquiring 5% or more of paid-up capital or voting rights would need prior Reserve Bank of India approval, and every public-sector bank board would be required to have at least one woman independent director. Congress said it will oppose the bill as a prelude to privatisation.",
+    "ja": "冬期国会に提出予定の政府法案7本の一つ「2026年銀行ガバナンス改革法案」は、公営銀行の外国投資上限を20%から49%に引き上げつつ、政府の過半数保有と支配は維持する内容。政府以外が払込資本・議決権の5%以上を取得する場合はインド準備銀行の事前承認が必要で、全公営銀行の取締役会に女性独立取締役を最低1人置くことも義務付ける。野党コングレスは民営化への布石として反対を表明した。"
+   },
+   "sources": [
+    "The Hindu (Dec. 18)",
+    "Moneycontrol (Dec. 18)"
+   ]
+  },
   {
    "id": "france-storm-diane-dec19",
    "region": "Europe",
@@ -10143,14 +10377,16 @@
     "ja": "ルーマニア沖スリナで商船3隻にドローン命中、タンカー船長行方不明、戦闘機6機緊急発進"
    },
    "summary": {
-    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made. Search continued overnight into Dec. 19 with the captain still officially missing; reports of an afternoon rescue were unconfirmed. The GMA Sultan had 16 crew (15 Syrians and one Egyptian), fire aboard and radio contact lost, with a rescue vessel dispatched. Later reports said the GMA Sultan fire was out at 21:39 local time on Dec. 18 and all 16 crew were back aboard by 22:10; the Oris Sofi captain remained missing, with one conflicting report of a rescue unconfirmed by officials.",
-    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。 捜索は12月19日未明まで続き、船長は公式には行方不明のまま。午後に救助されたとの報道は未確認。GMA Sultanは乗員16人（シリア人15人、エジプト人1人）で火災が発生し無線連絡が取れず、救助船が派遣された。 その後の報道では、GMA Sultanの火災は18日現地21:39に鎮火し、22:10までに乗員16人全員が船に戻った。Oris Sofi船長は依然行方不明で、救助されたとの一報は当局未確認。"
+    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made. Search continued overnight into Dec. 19 with the captain still officially missing; reports of an afternoon rescue were unconfirmed. The GMA Sultan had 16 crew (15 Syrians and one Egyptian), fire aboard and radio contact lost, with a rescue vessel dispatched. Later reports said the GMA Sultan fire was out at 21:39 local time on Dec. 18 and all 16 crew were back aboard by 22:10; the Oris Sofi captain remained missing, with one conflicting report of a rescue unconfirmed by officials. Later reports put the GMA Sultan crew at 16 (15 Syrians and 1 Egyptian) carrying steel wire from Turkey, with no casualties on the Queen B II; the Oris Sofi captain remained missing (Spotmedia, News.ro, Dec. 19).",
+    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。 捜索は12月19日未明まで続き、船長は公式には行方不明のまま。午後に救助されたとの報道は未確認。GMA Sultanは乗員16人（シリア人15人、エジプト人1人）で火災が発生し無線連絡が取れず、救助船が派遣された。 その後の報道では、GMA Sultanの火災は18日現地21:39に鎮火し、22:10までに乗員16人全員が船に戻った。Oris Sofi船長は依然行方不明で、救助されたとの一報は当局未確認。その後の報道では、GMAスルタン号の乗組員は16人（シリア人15人、エジプト人1人）でトルコから鋼線を輸送中、クイーンB II号に死傷者はなし。オリス・ソフィ号の船長は依然行方不明（Spotmedia、News.ro、19日）。"
    },
    "sources": [
     "Al Jazeera (Dec. 18)",
     "Reuters via Arab News (Dec. 18)",
     "Reuters (Dec. 18)",
-    "SeaNews Turkiye (Dec. 18)"
+    "SeaNews Turkiye (Dec. 18)",
+    "Spotmedia (Dec. 19)",
+    "News.ro (Dec. 19)"
    ]
   },
   {
@@ -11757,13 +11993,15 @@
     "es": "Desactivan un paquete explosivo dirigido al presidente de YPF en la sede central de Buenos Aires"
    },
    "summary": {
-    "en": "Police deactivated a homemade explosive package addressed to Horacio Marin, president and CEO of Argentina’s state oil company YPF, at its headquarters in Puerto Madero, Buenos Aires, authorities disclosed on Dec. 18. The device, which had detonation capacity, was detected during mail scanning at about 15:00 on Dec. 17 and neutralised by the city police bomb squad; no one was injured. Federal judge Ariel Lijo is investigating the case as public intimidation; the suspect allegedly posed as a Correo Argentino employee and arrived in a white van. The package arrived the same day as a year-end gathering of executives and journalists at the building.",
-    "ja": "アルゼンチンの国営石油会社YPFのブエノスアイレス・プエルトマデロ本社で、マリン社長宛ての手製爆発物入り小包が見つかり、警察が無力化したと当局が12月18日に明らかにした。小包は17日15時ごろ郵便物の検査で発見され、起爆能力のある装置が市警察の爆発物処理班によって処理された。けが人はなかった。連邦判事アリエル・リホ氏が公衆脅迫の疑いで捜査しており、容疑者は郵便公社職員を装い白いバンで訪れたとされる。小包が届いた日には同ビルで幹部や記者を集めた年末行事が開かれていた。",
+    "en": "Police deactivated a homemade explosive package addressed to Horacio Marin, president and CEO of Argentina’s state oil company YPF, at its headquarters in Puerto Madero, Buenos Aires, authorities disclosed on Dec. 18. The device, which had detonation capacity, was detected during mail scanning at about 15:00 on Dec. 17 and neutralised by the city police bomb squad; no one was injured. Federal judge Ariel Lijo is investigating the case as public intimidation; the suspect allegedly posed as a Correo Argentino employee and arrived in a white van. The package arrived the same day as a year-end gathering of executives and journalists at the building. President Milei said on Dec. 18 the package was an attempt to assassinate YPF chief Horacio Marin and revealed a second explosive device sent to National Parks director Sergio Martin Alvarez, detected the same day at a Correo Argentino plant in Monte Grande with no injuries; the judiciary is investigating a link between the two.",
+    "ja": "アルゼンチンの国営石油会社YPFのブエノスアイレス・プエルトマデロ本社で、マリン社長宛ての手製爆発物入り小包が見つかり、警察が無力化したと当局が12月18日に明らかにした。小包は17日15時ごろ郵便物の検査で発見され、起爆能力のある装置が市警察の爆発物処理班によって処理された。けが人はなかった。連邦判事アリエル・リホ氏が公衆脅迫の疑いで捜査しており、容疑者は郵便公社職員を装い白いバンで訪れたとされる。小包が届いた日には同ビルで幹部や記者を集めた年末行事が開かれていた。ミレイ大統領は18日、この小包はYPFのマリン社長暗殺を狙ったものだと述べ、国立公園局長官セルヒオ・マルティン・アルバレス氏宛ての2つ目の爆発物が同日モンテ・グランデの郵便施設で発見され、負傷者はなかったことも明らかにした。司法当局が両事件の関連を調べている。",
     "es": "La policía desactivó un paquete explosivo casero dirigido a Horacio Marín, presidente y CEO de YPF, en la sede central de Puerto Madero, Buenos Aires, según se informó el 18 de diciembre. El artefacto fue detectado el 17 de diciembre hacia las 15:00 durante el escaneo de correspondencia y neutralizado sin heridos. El juez federal Ariel Lijo investiga por intimidación pública."
    },
    "sources": [
     "LA NACION (Dec. 18)",
-    "TN (Dec. 18)"
+    "TN (Dec. 18)",
+    "EFE (Dec. 19)",
+    "DW Spanish (Dec. 18)"
    ]
   },
   {
@@ -17190,8 +17428,8 @@
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "The death toll from the Dec. 13 blast at the Chinakuri mine in Asansol, West Bengal, rose to 42 on Dec. 18 after rescue teams located six more bodies underground, reaching about 3,000 metres inside the 3.1km mine. Estimates of workers still missing differ between reports (15 to 21). Prime Minister Narendra Modi chaired a high-level review of the rescue after returning to Delhi; compensation of 9.9 million rupees per family was reported.",
-    "ja": "西ベンガル州アサンソルのチナクリ炭鉱で12月13日に起きた爆発の死者は、12月18日に地下でさらに6人の遺体が見つかり42人となった。救助隊は全長3.1kmの坑道の約3,000m地点まで到達した。行方不明者の推定は報道により15人から21人と食い違う。モディ首相はデリー帰着後、救助活動のハイレベル協議を主宰した。1家族あたり990万ルピーの補償が報じられている。"
+    "en": "The death toll from the Dec. 13 blast at the Chinakuri mine in Asansol, West Bengal, rose to 42 on Dec. 18 after rescue teams located six more bodies underground, reaching about 3,000 metres inside the 3.1km mine. Estimates of workers still missing differ between reports (15 to 21). Prime Minister Narendra Modi chaired a high-level review of the rescue after returning to Delhi; compensation of 9.9 million rupees per family was reported. Rescue operations resumed on Dec. 19 after a 12-hour halt caused by a ventilation-fan malfunction on Dec. 18; the death toll remained 42, with 19 to 20 miners still feared trapped depending on the outlet (News18, Hindustan Times).",
+    "ja": "西ベンガル州アサンソルのチナクリ炭鉱で12月13日に起きた爆発の死者は、12月18日に地下でさらに6人の遺体が見つかり42人となった。救助隊は全長3.1kmの坑道の約3,000m地点まで到達した。行方不明者の推定は報道により15人から21人と食い違う。モディ首相はデリー帰着後、救助活動のハイレベル協議を主宰した。1家族あたり990万ルピーの補償が報じられている。救助活動は、18日の換気ファン故障による12時間の中断を経て19日に再開された。死者数は42人のままで、閉じ込められているとみられる作業員は報道により19〜20人と幅がある（News18、ヒンドゥスタン・タイムズ）。"
    },
    "sources": [
     "PTI via The Week",
@@ -17207,7 +17445,9 @@
     "Daily Pioneer",
     "Aaj Tak",
     "Business Today",
-    "India TV"
+    "India TV",
+    "News18 (Dec. 19)",
+    "Hindustan Times live (Dec. 19)"
    ]
   },
   {
