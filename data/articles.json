@@ -1,6 +1,102 @@
 {
  "briefs": [
   {
+   "id": "poland-cba-detains-former-transport-minister-dec19",
+   "region": "Europe",
+   "place": "Gdansk, Poland",
+   "field": "Crime / Corruption",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland's CBA detains former transport minister and two others in joint Polish-Ukrainian corruption probe (CBA, single source)",
+    "ja": "ポーランド汚職対策局、元運輸相ら3人拘束　ウクライナとの共同捜査（単独ソース）"
+   },
+   "sources": [
+    "Central Anti-Corruption Bureau (CBA)"
+   ]
+  },
+  {
+   "id": "japan-ota-woman-dead-grandson-arrested-dec20",
+   "region": "Asia",
+   "place": "Ota, Gunma, Japan",
+   "field": "Crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Woman, 78, found dead with knife wound in Ota, Gunma; cohabiting grandson, 32, arrested on theft suspicion",
+    "ja": "群馬・太田で78歳女性が腹部刺し傷で死亡　同居の孫32歳を窃盗容疑で逮捕"
+   },
+   "sources": [
+    "FNN Prime Online",
+    "TBS News Dig"
+   ]
+  },
+  {
+   "id": "croatia-sipic-return-majority-dec19",
+   "region": "Europe",
+   "place": "Zagreb, Croatia",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Croatia demography minister expected back in parliament as Plenkovic rebuilds majority after coalition split",
+    "ja": "クロアチア人口相、国会復帰へ　連立離脱受けプレンコビッチ首相が過半数再構築"
+   },
+   "sources": [
+    "wo.news",
+    "Straits Times (background)"
+   ]
+  },
+  {
+   "id": "uruguay-google-datacenter-850m-dec17",
+   "region": "South America",
+   "place": "Canelones, Uruguay",
+   "field": "Technology / Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Google's $850m-plus Canelones data centre, its second in Latin America, goes operational in Uruguay",
+    "ja": "グーグル、ウルグアイ・カネロネスの8億5000万ドル超データセンター稼働　中南米2か所目",
+    "es": "El centro de datos de Google en Canelones, de más de US$850 millones, entra en funcionamiento en Uruguay"
+   },
+   "sources": [
+    "Google blog",
+    "Infobae",
+    "Ámbito"
+   ]
+  },
+  {
+   "id": "kosovo-antidrug-officers-detention-dec18",
+   "region": "Europe",
+   "place": "Pristina and Gjilan, Kosovo",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two Kosovo anti-drug officers held 30 days over alleged help to traffickers; 14,215 euros seized",
+    "ja": "コソボ麻薬捜査官2人を30日拘束　密売支援疑い、1万4215ユーロ押収"
+   },
+   "sources": [
+    "Albeu (KALLXO.com)",
+    "Politiko"
+   ]
+  },
+  {
+   "id": "hungary-surveillance-report-orban-dec10",
+   "region": "Europe",
+   "place": "Budapest, Hungary",
+   "field": "Politics / Security",
+   "date": "2026-12-10",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Declassified report says Orban-era agency ran unlawful surveillance on Magyar and opponents (released Dec. 10, reported Dec. 19)",
+    "ja": "機密解除報告書、オルバン政権下の機関がマジャル氏ら野党側を違法監視と指摘（12月10日公表、19日報道）"
+   },
+   "sources": [
+    "Deutsche Welle"
+   ]
+  },
+  {
    "id": "india-nia-arrests-unlf-jiribam-dec19",
    "region": "Asia",
    "place": "Jiribam, Manipur, India",
@@ -545,14 +641,16 @@
    "place": "Jabal Sheikh, Syria",
    "field": "Diplomacy / Peacekeepers",
    "date": "2026-12-19",
-   "tag": "OFFICIAL",
+   "tag": "REPORTED",
    "headline": {
-    "en": "UN Security Council condemns attack that killed four Nepalese UNDOF peacekeepers",
-    "ja": "国連安保理、ネパール人UNDOF要員4人死亡の攻撃を非難"
+    "en": "Syria and Nepal demand independent UN probe after Israeli shell killed four Nepalese UNDOF peacekeepers",
+    "ja": "シリアとネパール、イスラエル砲撃でネパール人UNDOF要員4人死亡受け国連独立調査を要求"
    },
    "sources": [
-    "SANA",
-    "Arab News"
+    "Reuters",
+    "Times of Israel",
+    "Arab News",
+    "Dawn (UN Peacekeeping)"
    ]
   },
   {
@@ -11248,9 +11346,181 @@
    ]
   }
  ],
- "edition": "2026-12-20 02:11 JST",
+ "edition": "2026-12-20 02:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-kyiv-car-bomb-suspect-charged-dec19",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "War / Security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ukraine charges 66-year-old suspect over Kyiv car bomb that killed general and three others",
+    "ja": "ウクライナ、キーウ車爆弾で将官ら4人死亡　66歳容疑者を訴追",
+    "es": "Ucrania acusa a un sospechoso de 66 años por el coche bomba de Kiev que mató a un general y a tres personas más"
+   },
+   "summary": {
+    "en": "Ukraine's SBU security service said on Dec. 19 it had charged a Russian-born 66-year-old man from Myrnohrad with organising the Dec. 11 car bombing in central Kyiv that killed Brig. Gen. Serhiy Sirchenko, two other officers and a driver. The SBU said the car carried a GSM module and audio device for remote detonation, that officers were lured with invitations to a fictitious defence-industry forum, and that the suspect fled via Poland to Belarus. Russia had not responded in the reports; the charges are the Ukrainian authorities' account.",
+    "ja": "ウクライナ保安局（SBU）は19日、キーウ中心部で12月11日に准将セルヒー・シルチェンコ氏ら将校3人と運転手の計4人が死亡した車爆弾事件について、ミルノフラド在住のロシア出身66歳の男を組織者として訴追したと発表した。SBUによると車には遠隔起爆用のGSMモジュールと盗聴装置が仕掛けられ、将校らは架空の防衛産業フォーラムへの招待で誘い出された。容疑者はポーランド経由でベラルーシへ逃れたという。ロシア側の反応は報じられておらず、訴追内容はウクライナ当局の説明である。"
+   },
+   "sources": [
+    "AP via Manila Times / Arab News",
+    "Interfax-Ukraine (SBU, Prosecutor General)",
+    "Ukrainska Pravda"
+   ]
+  },
+  {
+   "id": "bangladesh-gopalganj-clashes-4-dead-dec19",
+   "region": "Asia",
+   "place": "Gopalganj and Madaripur, Bangladesh",
+   "field": "Politics / Unrest",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Clashes kill at least four in Bangladesh as Hasina supporters blockade roads",
+    "ja": "バングラデシュで衝突、少なくとも4人死亡　ハシナ氏支持者が道路封鎖"
+   },
+   "summary": {
+    "en": "At least four people were killed and 33 wounded in Gopalganj on Dec. 19, authorities said, as supporters of ousted leader Sheikh Hasina blockaded roads in her hometown ahead of her vowed return by the end of December. Two of the dead had head gunshot wounds at Muksudpur, and two more died with eight admitted to hospital in Rajoir, Madaripur, reports said. One aggregator put the toll possibly at five; that figure was not confirmed.",
+    "ja": "バングラデシュ当局によると19日、ゴパルガンジで少なくとも4人が死亡し33人が負傷した。失脚したシェイク・ハシナ氏の支持者が、12月末までの帰国表明を前に同氏の地元で道路を封鎖していた。ムクスドプルでは頭部銃創の2人が死亡し、マダリプル県ラジョイルでも2人が死亡、8人が入院したと報じられた。死者5人とする集計もあったが確認されていない。"
+   },
+   "sources": [
+    "Dawn (AFP)",
+    "Gulf News",
+    "Al Mayadeen"
+   ]
+  },
+  {
+   "id": "venezuela-delcy-rodriguez-immunity-miami-dec19",
+   "region": "North America",
+   "place": "Miami, United States",
+   "field": "Justice / Diplomacy",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Miami judge dismisses claims against Venezuela's Delcy Rodriguez, citing head-of-state immunity",
+    "ja": "マイアミ連邦裁、ベネズエラのデルシー・ロドリゲス氏への訴え棄却　元首免除を認定",
+    "es": "Un juez de Miami desestima las demandas contra Delcy Rodríguez por inmunidad de jefa de Estado"
+   },
+   "summary": {
+    "en": "A Miami federal judge dismissed civil claims against Venezuela's acting president Delcy Rodriguez on Dec. 17, ruling she holds sovereign immunity while in office after the US State Department recognised her as head of state in a June 11 letter, EFE and Bloomberg reported on Dec. 19. The suit was brought by ten people, including three US citizens held hostage for nearly two years under Nicolas Maduro; dismissal was without prejudice. A judgment of more than $314 million against Maduro and others who never responded remains in force, Infobae reported.",
+    "ja": "マイアミの連邦判事は17日、ベネズエラのデルシー・ロドリゲス大統領代行に対する民事請求を棄却した。米国務省が6月11日付書簡で同氏を元首と認めたため、在任中は主権免除が認められると判断したもので、EFEとブルームバーグが19日に報じた。訴えはマドゥロ政権下で約2年間拘束された米国人3人を含む10人が起こした。再訴を妨げない棄却で、応訴しなかったマドゥロ氏らに対する3億1400万ドル超の判決は有効なままだとインフォバエは伝えた。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "Bloomberg via Bloomberg Línea"
+   ]
+  },
+  {
+   "id": "us-entity-list-japan-3-firms-47-dec19",
+   "region": "Asia",
+   "place": "Tokyo, Japan / Washington, United States",
+   "field": "Trade / Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US adds three Japanese firms among 47 entities to export-control blacklist over AI chip diversion",
+    "ja": "米商務省、日本企業3社含む47事業者を輸出規制リストへ　AI半導体横流し関与と指摘"
+   },
+   "summary": {
+    "en": "The US Commerce Department said on Dec. 18 it had added 47 entities, including three Tokyo firms — Ubitus, NHP Solution and Visual Technology — to its Entity List, effectively barring access to US goods and technology, Japanese media reported on Dec. 19. Washington said the Japan and Taiwan entities were involved in diverting advanced AI semiconductors and servers to unauthorised end users. Ubitus, founded in 2012, received Nvidia investment in 2024 and a Japanese government subsidy for a Blackwell-based data-centre project in 2025. Listing is an administrative measure, not a criminal conviction.",
+    "ja": "米商務省は18日、ユビタス、NHPソリューション、ビジュアルテクノロジーの東京の3社を含む47事業者を、事実上の禁輸措置となるエンティティーリストに追加したと発表した。日本メディアが19日に報じた。米側は日本と台湾の事業者が先端AI半導体やサーバーを無許可の最終需要者へ横流しする行為に関与したと説明した。ユビタスは2012年設立で2024年にエヌビディアの出資を受け、2025年にはブラックウェルを使ったデータセンター事業で経済産業省の補助事業に採択されていた。リスト掲載は行政措置であり刑事有罪判決ではない。"
+   },
+   "sources": [
+    "Nikkei Asia (Kyodo)",
+    "Asahi Shimbun",
+    "Mainichi Shimbun",
+    "Yomiuri Shimbun"
+   ]
+  },
+  {
+   "id": "montenegro-minister-radunovic-detained-dec19",
+   "region": "Europe",
+   "place": "Podgorica, Montenegro",
+   "field": "Crime / Corruption",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Montenegro spatial-planning minister held up to 72 hours in bribery probe over wind-farm permits",
+    "ja": "モンテネグロ国土計画相、風力発電許可巡る贈収賄捜査で最長72時間拘束"
+   },
+   "summary": {
+    "en": "Montenegro's Special State Prosecutor ordered Spatial Planning Minister Slaven Radunovic and State Secretary Milena Zivanovic detained for up to 72 hours after questioning, Vijesti reported on Dec. 19; both were arrested on Dec. 18. Radunovic is suspected of accepting a bribe and unlawful influence over permits for a private wind farm on Sinjajevina — 17 turbines on about 279 hectares of state land — and denies wrongdoing. Three business figures were also detained, and police searched the ministry and the New Serbian Democracy party headquarters. Reports described it as the first arrest of a sitting minister in Montenegro, an EU candidate country.",
+    "ja": "モンテネグロ特別検察は、国土計画・都市・国有財産相スラベン・ラドゥノビッチ氏と次官ミレナ・ジバノビッチ氏を尋問後、最長72時間拘束するよう命じたとビイェスティが19日に報じた。両氏は18日に逮捕されていた。ラドゥノビッチ氏はシニャイェビナの民間風力発電所（国有地約279ヘクタールに風車17基）の許可を巡る収賄と不当な影響力行使の疑いが持たれ、容疑を否認している。実業家ら3人も拘束され、警察は省庁と新セルビア民主党本部を捜索した。EU加盟候補国モンテネグロで現職閣僚の逮捕は初めてと報じられた。"
+   },
+   "sources": [
+    "Vijesti",
+    "CdM",
+    "Keystone-SDA via Bluewin"
+   ]
+  },
+  {
+   "id": "malaysia-duitnow-cap-rm10000-dec19",
+   "region": "Asia",
+   "place": "Kuala Lumpur, Malaysia",
+   "field": "Finance / Cybersecurity",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Malaysia caps digital payments at RM10,000 per transaction as cyber-threat level raised",
+    "ja": "マレーシア、デジタル決済を1回1万リンギに制限　サイバー脅威水準引き上げ"
+   },
+   "summary": {
+    "en": "Malaysia imposed a temporary RM10,000 (about US$2,400) limit per transaction from Dec. 19 on DuitNow Transfer, DuitNow QR and Instant Transfer via the Shared ATM Network, covering retail and corporate customers, under a joint PayNet and Association of Banks statement. The national cyber-threat level was raised from moderate to caution. Channel News Asia and the Straits Times reported the measure on Dec. 19.",
+    "ja": "マレーシアは19日から、DuitNow送金、DuitNow QR、共有ATMネットワーク経由の即時送金について、個人・法人を問わず1回あたり1万リンギ（約2400米ドル）の暫定上限を設けた。PayNetと銀行協会の共同声明による。国のサイバー脅威水準は中程度から警戒へ引き上げられた。チャンネル・ニュース・アジアとストレーツ・タイムズが19日に報じた。"
+   },
+   "sources": [
+    "Channel News Asia",
+    "Straits Times",
+    "PayNet / Association of Banks in Malaysia statement"
+   ]
+  },
+  {
+   "id": "colombia-valdivia-displacement-110-families-dec19",
+   "region": "South America",
+   "place": "Valdivia, Antioquia, Colombia",
+   "field": "Conflict / Humanitarian",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Whole Colombian village displaced: 110 families, 340 people flee fighting in Valdivia",
+    "ja": "コロンビアの村全体が避難　バルディビアで110世帯340人が戦闘から逃れる",
+    "es": "Una vereda entera desplazada en Colombia: 110 familias, 340 personas, huyen de los combates en Valdivia"
+   },
+   "summary": {
+    "en": "The entire village of Los Pomos in Valdivia, Antioquia — 110 families, 340 people by the Dec. 19 census, up from 103 families a day earlier — fled fighting between the Clan del Golfo and ELN and FARC dissidents, Caracol Radio and Minuto30 reported. It was the second displacement in the area in under 20 days; residents were reportedly given three hours to leave amid contradictory orders from armed groups. BluRadio put the number above 400 people, which was not reconciled with the 340 census figure.",
+    "ja": "アンティオキア県バルディビアのロス・ポモス村全体が、クラン・デル・ゴルフォとELN・FARC離脱派の戦闘から避難した。19日の集計では110世帯340人で、前日の103世帯から増えたとカラコル・ラジオとミヌート30が報じた。同地域で20日足らずのうち2度目の避難で、住民は武装集団の矛盾する命令の中、3時間で退去するよう言われたという。ブルラジオは400人超としたが、340人の集計とは一致していない。"
+   },
+   "sources": [
+    "Caracol Radio",
+    "Minuto30",
+    "BluRadio"
+   ]
+  },
+  {
+   "id": "mexico-mazatlan-officials-detained-dec19",
+   "region": "North America",
+   "place": "Mazatlan, Sinaloa, Mexico",
+   "field": "Crime / Justice",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Three Mexican officials detained over disappearance of four tourists in Mazatlan",
+    "ja": "メキシコ・マサトランで観光客4人失踪、職員3人を拘束",
+    "es": "Tres funcionarios mexicanos detenidos por la desaparición de cuatro turistas en Mazatlán"
+   },
+   "summary": {
+    "en": "Mexico's federal prosecutor said three officials — a public-ministry agent, a Navy member and a Federal Protection Service agent — were detained over the disappearance of four men in Mazatlan on Feb. 3, 2026, El Pais and La Jornada reported on Dec. 19. The four remain missing after more than ten months; rewards of up to 4 million pesos, 1 million per person, are offered, and 22 people had already been detained in the case.",
+    "ja": "メキシコ連邦検察は、2026年2月3日にマサトランで男性4人が失踪した事件で、検察職員、海軍隊員、連邦警護局職員の3人を拘束したと発表した。エル・パイスとラ・ホルナーダが19日に報じた。4人は10か月以上たっても行方不明で、1人100万ペソ、計400万ペソの懸賞金がかけられ、これまでに22人が拘束されている。"
+   },
+   "sources": [
+    "El País México",
+    "La Jornada",
+    "Infobae"
+   ]
+  },
   {
    "id": "ukraine-ilsky-refinery-ninth-strike-dec19",
    "region": "Europe",
@@ -12468,20 +12738,20 @@
    "place": "Molsheim, France",
    "field": "Industry / Accident",
    "date": "2026-12-19",
-   "tag": "OFFICIAL",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Fire at Safran Seveso site in Molsheim controlled; four lightly injured",
-    "ja": "仏モルスハイムのサフランSeveso工場で火災、鎮圧　軽傷4人",
-    "fr": "Incendie maîtrisé sur le site Seveso de Safran à Molsheim ; quatre blessés légers"
+    "en": "Fire at Safran Seveso site in Molsheim controlled; five lightly injured",
+    "ja": "仏モルスハイムのサフランSeveso工場で火災、鎮圧　軽傷5人",
+    "fr": "Incendie maîtrisé sur le site Seveso de Safran à Molsheim ; cinq blessés légers"
    },
    "summary": {
-    "en": "A fire broke out shortly before 08:00 on Dec. 19 in a storage building at Safran's Seveso high-threshold industrial site in Molsheim, Alsace, and was controlled by about 11:00, the prefecture and the town's mayor said. Four people were lightly injured, three of them affected by smoke. Some 71 firefighters with 35 vehicles and about 40 gendarmes were deployed, and confinement measures for residents were lifted; the site employs about 1,100 people.",
-    "ja": "12月19日午前8時直前、アルザス地方モルスハイムにあるサフランのSeveso高リスク指定工場の保管棟で火災が発生し、午前11時ごろ鎮圧されたと県当局と町長が発表した。軽傷者は4人で、うち3人が煙の影響を受けた。消防士71人・車両35台と憲兵約40人が投入され、住民への屋内退避措置は解除された。同工場の従業員は約1,100人。"
+    "en": "A fire broke out shortly before 08:00 on Dec. 19 in a 150-200 sq m storage area holding acids, oils, solvents and paint at Safran Landing Systems' upper-tier Seveso site in Molsheim, Alsace, and was controlled by about 11:00. The prefecture revised the toll to five lightly injured, one taken to a medical centre. Some 71 firefighters with 35 vehicles were deployed, shelter measures were lifted late morning, no toxicity was detected in smoke analyses, and the cause is under investigation; the site employs about 1,100 people.",
+    "ja": "12月19日午前8時直前、アルザス地方モルスハイムのサフラン・ランディング・システムズのSeveso上位区分工場で、酸・油・溶剤・塗料を保管する150〜200平方メートルの倉庫から出火し、午前11時ごろ鎮圧された。県当局は軽傷者を5人に修正し、うち1人が医療機関へ運ばれた。消防隊員71人と車両35台が出動し、屋内退避措置は昼前に解除された。煙の分析で毒性は検出されず、原因は調査中。同工場の従業員は約1100人。"
    },
    "sources": [
-    "AFP via Boursorama",
-    "AFP via Orange",
-    "Le Figaro"
+    "AFP",
+    "Euronews",
+    "Prefecture / mayor statements"
    ]
   },
   {
@@ -15291,22 +15561,22 @@
    "region": "North America",
    "place": "New York, United States",
    "field": "Diplomacy",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "UN Security Council fails to agree on new secretary-general, to pick caretaker chief as Guterres term ends Dec. 31",
-    "ja": "国連安保理、次期事務総長で合意できず　グテレス氏任期満了へ代行選出へ",
+    "en": "UN Security Council draft names Catherine Pollard caretaker chief after failing to pick secretary-general",
+    "ja": "国連安保理、事務総長代行にキャサリン・ポラード氏を指名する決議案　後任選出できず",
     "es": "El Consejo de Seguridad no logra acuerdo sobre el nuevo secretario general y elegirá un interino",
     "fr": "Le Conseil de sécurité échoue à choisir un secrétaire général et optera pour un intérimaire"
    },
    "summary": {
-    "en": "Security Council members have failed to agree on a successor to Secretary-General Antonio Guterres, whose term ends Dec. 31, and resolved on Friday to pick a caretaker to oversee the organisation, a senior diplomat told Reuters. Panama's ambassador Eloy Alfaro de Alba said members would consult capitals and meet again Monday on a caretaker appointment, initially for two months and extendable. Three people familiar with the talks said senior UN official Catherine Pollard of Guyana had been put forward. The UN Charter is silent on a leadership vacancy, and no secretary-general has reached the end of a term without a replacement. In the 11th straw poll on Dec. 16, Costa Rica's Rebeca Grynspan led with 10 encourage votes but faced two permanent-member discourages; the UAE's Lana Nusseibeh and the IAEA's Rafael Grossi each had eight.",
-    "ja": "国連安全保障理事会は、12月31日に任期が終わるグテレス事務総長の後任で合意できず、代行を選ぶ方針を決めたと外交筋がロイターに語った。パナマのアルファロ・デ・アルバ大使は、各国首都と協議し月曜に再会合すると述べた。代行は当初2か月で延長可能。関係者3人によると、ガイアナ出身の国連高官キャサリン・ポラード氏が候補に挙がった。国連憲章に空席時の規定はなく、後任なしで任期を終える事務総長は前例がない。12月16日の第11回非公式投票ではコスタリカのグリンスパン氏が賛成10で首位だが常任理事国2か国が反対し、UAEのヌセイベ氏とIAEAのグロッシ氏が各8だった。"
+    "en": "The UN Security Council failed in 11 votes since July to choose a successor to Secretary-General Antonio Guterres, whose 10-year term ends Dec. 31 — the first such failure since 1961 — and on Dec. 19 published a draft resolution naming Catherine Pollard of Guyana, 66, under-secretary-general for management strategy, as caretaker chief, diplomats told AP and Reuters. Members were to consult capitals over the weekend and meet again on Dec. 21; the 193-nation General Assembly makes the final decision. The caretaker would serve about two months, extendable, running the bureaucracy without appointments or diplomatic initiatives.",
+    "ja": "国連安全保障理事会は7月以来11回の投票でも、12月31日に10年の任期を終えるアントニオ・グテレス事務総長の後任を選べず、1961年以来初めて選出に失敗した。19日にはガイアナ出身で経営戦略担当事務次長のキャサリン・ポラード氏（66）を代行に指名する決議案が公表されたと外交筋がAPとロイターに語った。理事国は週末に本国と協議し21日に再会合する予定で、最終決定は193か国の総会が行う。代行の任期は約2か月で延長可能とされ、人事や外交的イニシアチブは行わず事務局運営に当たる見通し。"
    },
    "sources": [
-    "Reuters (Dec. 18)",
-    "NHK WORLD-JAPAN (Dec. 17)",
-    "Al Jazeera (Dec. 17)"
+    "AP via The Hindu / Straits Times",
+    "Reuters via Al Jazeera",
+    "Prothom Alo"
    ]
   },
   {
