@@ -1,6 +1,46 @@
 {
  "briefs": [
   {
+   "id": "australia-travis-head-adelaide-century-dec19",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Travis Head hits fifth straight Adelaide century, 121 not out as Australia reply to New Zealand's 384",
+    "ja": "トラビス・ヘッド、アデレードで5試合連続センチュリー　121得点で継続中"
+   },
+   "summary": {
+    "en": "Head was 121 not out off 177 balls at lunch on day three of the second Test, his 14th Test century, with Australia 207-4 replying to New Zealand's 384 and trailing by 177; the four-Test series is level 0-0.",
+    "ja": "第2テスト3日目の昼時点でヘッドは177球121得点（ノットアウト）で通算14回目のセンチュリー。オーストラリアは207-4、ニュージーランドの384点に177点差。4試合シリーズは0-0。"
+   },
+   "sources": [
+    "Reuters",
+    "BSS / AFP"
+   ]
+  },
+  {
+   "id": "japan-okinawa-us-soldier-dui-dec19",
+   "region": "Asia",
+   "place": "Okinawa City, Japan",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US soldier arrested for drink-driving in Okinawa days after liberty rules tightened",
+    "ja": "沖縄で米兵を飲酒運転容疑で逮捕　外出規制強化の直後"
+   },
+   "summary": {
+    "en": "Okinawa police arrested a 29-year-old US Army specialist from Torii Station at 01:15 on Dec. 19 on suspicion of driving under the influence in Okinawa City, a possible breach of the revised liberty policy effective Dec. 7 banning off-base drinking and junior-enlisted outings between midnight and 05:00.",
+    "ja": "沖縄県警は19日午前1時15分、沖縄市で酒気帯び運転の疑いでトリイ・ステーション所属の米陸軍専門官（29）を逮捕した。12月7日施行の改定外出規制（基地外飲酒禁止、深夜0時〜午前5時の下士官以下外出禁止）に違反する可能性がある。"
+   },
+   "sources": [
+    "Ryukyu Shimpo",
+    "Kyodo"
+   ]
+  },
+  {
    "id": "israel-eisenkot-hamas-4-months-dec18",
    "region": "Middle East",
    "place": "Israel",
@@ -10014,9 +10054,110 @@
    ]
   }
  ],
- "edition": "2026-12-19 12:11 JST",
+ "edition": "2026-12-19 12:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-zaluzhnyi-resigns-uk-ambassador-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom / Kyiv, Ukraine",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zaluzhnyi submits resignation as Ukraine's ambassador to Britain; Zelenskiy has yet to receive letter",
+    "ja": "ザルジニー駐英大使が辞表提出　ゼレンスキー大統領は未受領と側近"
+   },
+   "summary": {
+    "en": "Valerii Zaluzhnyi, Ukraine's former commander-in-chief (July 2021-February 2024) and ambassador to Britain since 2024, submitted his resignation on Dec. 18, his media adviser Oksana Torop confirmed. President Volodymyr Zelenskiy's office said the letter had not yet been received and the two had not spoken in recent days; the president must approve the resignation before it takes effect, days before a planned Dec. 22 diplomatic reshuffle.",
+    "ja": "ウクライナのザルジニー駐英大使（前軍総司令官、2024年から駐英）が18日に辞表を提出したと側近が確認した。ゼレンスキー大統領側は辞表をまだ受け取っておらず、数日間連絡もないと説明。正式な辞任には大統領の承認が必要で、22日には外交団の人事刷新が予定されている。"
+   },
+   "sources": [
+    "Reuters",
+    "Kyiv Independent",
+    "Interfax-Ukraine"
+   ]
+  },
+  {
+   "id": "spain-storm-diane-red-alert-dec19",
+   "region": "Europe",
+   "place": "Galicia, Asturias and Cantabria, Spain",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Spain puts northern coasts on red alert for 8-10 metre waves from Storm Diane",
+    "ja": "スペイン北部沿岸に赤色警報　嵐ダイアンで波高8〜10メートル"
+   },
+   "summary": {
+    "en": "Spain's AEMET issued red (maximum) coastal warnings for Saturday Dec. 19 - Galicia from 12:00, Asturias from 18:00 and Cantabria from 21:00, with the Basque coast following Sunday - forecasting significant waves of 8-10 metres, individual waves possibly near 20 metres off Galicia, gusts of 90-100 km/h, rain up to 60 litres per square metre and at least 20 cm of snow in 24 hours above 1,000 metres. The episode is expected to last until at least Dec. 22.",
+    "ja": "スペイン気象庁AEMETは19日、ガリシア（12時から）、アストゥリアス（18時から）、カンタブリア（21時から）の沿岸に最高レベルの赤色警報を出し、バスク沿岸も20日に続く見通し。波高8〜10メートル、ガリシア沖では個別の波が約20メートルに達する可能性、突風90〜100km/h、雨量最大60リットル/平方メートル、標高1000メートル以上で24時間に20センチ以上の雪が予想され、少なくとも22日まで続く見込み。"
+   },
+   "sources": [
+    "El Pais",
+    "Proteccion Civil / AEMET"
+   ]
+  },
+  {
+   "id": "china-sichuan-shale-oil-289mt-dec19",
+   "region": "Asia",
+   "place": "Chongqing, China",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sichuan Basin's first 100-million-tonne shale oil field certified, reserves reach 289 million tonnes",
+    "ja": "四川盆地初の1億トン級シェールオイル田を認定　埋蔵量2億8939万トンに"
+   },
+   "summary": {
+    "en": "Sinopec's Fuxing field in Chongqing added 269.29 million tonnes of proven oil geological reserves, plus 131.74 billion cubic metres of gas and 30 million cubic metres of helium, in figures approved by China's Ministry of Natural Resources and announced Dec. 18-19. Cumulative proven oil reserves reached 289.39 million tonnes, making it the Sichuan Basin's first 100-million-tonne-class shale oil field.",
+    "ja": "重慶市のシノペック復興油田で、石油の確認地質埋蔵量2億6929万トン、ガス1317億4000万立方メートル、ヘリウム3000万立方メートルが新たに認定され、累計の石油確認埋蔵量は2億8939万トンに達した。自然資源部の承認を受けた数字で、四川盆地初の1億トン級シェールオイル田となった。"
+   },
+   "sources": [
+    "Chongqing Municipal Government",
+    "China Times / CCTV"
+   ]
+  },
+  {
+   "id": "us-quest-diagnostics-breach-245m-dec18",
+   "region": "North America",
+   "place": "United States",
+   "field": "Health / Cybersecurity",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Quest Diagnostics says about 2.45 million people affected by October data breach",
+    "ja": "クエスト・ダイアグノスティクス、10月の情報漏えい対象は約245万人"
+   },
+   "summary": {
+    "en": "Quest Diagnostics said in a Dec. 18 SEC filing that it is notifying approximately 2.45 million people after unauthorised access, discovered Oct. 21, to its Quanum Lab Services Manager system. Data that may have been accessed includes names, dates of birth, Social Security numbers, lab tests and results, diagnosis codes and health-insurance identifiers; the company said operations were not materially disrupted.",
+    "ja": "米クエスト・ダイアグノスティクスは18日のSEC提出文書で、10月21日に判明した検査管理システムへの不正アクセスにより約245万人に通知していると明らかにした。アクセスされた可能性があるのは氏名、生年月日、社会保障番号、検査項目と結果、診断コード、健康保険の識別情報などで、事業への重大な支障はないとしている。"
+   },
+   "sources": [
+    "Reuters",
+    "BleepingComputer"
+   ]
+  },
+  {
+   "id": "us-current-account-deficit-361bn-q3-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US current-account deficit jumps 39% to $361.4 billion in third quarter",
+    "ja": "米経常赤字、第3四半期に39％増の3614億ドル"
+   },
+   "summary": {
+    "en": "The US Bureau of Economic Analysis said on Dec. 18 the current-account deficit widened by $101.4 billion, or 39.0%, to $361.4 billion in July-September 2026, equal to 4.4% of GDP, up from a revised $260.0 billion (3.2%) in the second quarter. Reuters attributed the widening mainly to record goods imports boosted by business AI spending; the US net international investment position was minus $23.18 trillion at quarter-end.",
+    "ja": "米商務省経済分析局は18日、2026年7〜9月の経常赤字が1014億ドル（39.0％）拡大して3614億ドル、GDP比4.4％になったと発表した。第2四半期は改定値2600億ドル（3.2％）。ロイターは、企業のAI支出に押し上げられた財輸入の記録的増加が主因と報じた。四半期末の対外純投資残高はマイナス23兆1800億ドル。"
+   },
+   "sources": [
+    "US Bureau of Economic Analysis",
+    "Reuters"
+   ]
+  },
   {
    "id": "us-korea-trump-lee-troop-withdrawal-dec18",
    "region": "Asia",
@@ -17669,16 +17810,16 @@
    "region": "Asia",
    "place": "India",
    "field": "Disaster",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine toll rises to 42 as six more bodies found; Modi reviews rescue",
-    "ja": "インド・チナクリ炭鉱爆発、死者42人に　モディ首相が救助を協議",
+    "en": "Chinakuri mine: 34 of 42 located bodies recovered by Dec. 19 morning, search continues",
+    "ja": "インド炭鉱爆発、確認42体のうち34体を収容　捜索続く",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "The death toll from the Dec. 13 blast at the Chinakuri mine in Asansol, West Bengal, rose to 42 on Dec. 18 after rescue teams located six more bodies underground, reaching about 3,000 metres inside the 3.1km mine. Estimates of workers still missing differ between reports (15 to 21). Prime Minister Narendra Modi chaired a high-level review of the rescue after returning to Delhi; compensation of 9.9 million rupees per family was reported. Rescue operations resumed on Dec. 19 after a 12-hour halt caused by a ventilation-fan malfunction on Dec. 18; the death toll remained 42, with 19 to 20 miners still feared trapped depending on the outlet (News18, Hindustan Times).",
-    "ja": "西ベンガル州アサンソルのチナクリ炭鉱で12月13日に起きた爆発の死者は、12月18日に地下でさらに6人の遺体が見つかり42人となった。救助隊は全長3.1kmの坑道の約3,000m地点まで到達した。行方不明者の推定は報道により15人から21人と食い違う。モディ首相はデリー帰着後、救助活動のハイレベル協議を主宰した。1家族あたり990万ルピーの補償が報じられている。救助活動は、18日の換気ファン故障による12時間の中断を経て19日に再開された。死者数は42人のままで、閉じ込められているとみられる作業員は報道により19〜20人と幅がある（News18、ヒンドゥスタン・タイムズ）。"
+    "en": "Eastern Coalfields Limited said in its 08:00 bulletin on Dec. 19 that 42 bodies had been located after the Dec. 13 blast at the Chinakuri No. 3 colliery near Asansol, West Bengal, of which 34 had been recovered, including 11 brought up overnight. Rescue had resumed after a roughly 12-hour halt caused by a ventilation-fan malfunction; estimates of workers still unaccounted for differ between reports.",
+    "ja": "東部炭田公社（ECL）は19日午前8時の発表で、12月13日に西ベンガル州アサンソール近郊のチナクリ第3炭鉱で起きた爆発で42体の遺体を確認し、夜間に引き上げた11体を含む34体を収容したと明らかにした。換気ファン故障による約12時間の中断を経て捜索は再開されたが、行方不明者数は報道により異なる。"
    },
    "sources": [
     "PTI via The Week",
@@ -17696,7 +17837,8 @@
     "Business Today",
     "India TV",
     "News18 (Dec. 19)",
-    "Hindustan Times live (Dec. 19)"
+    "Hindustan Times live (Dec. 19)",
+    "The Statesman / ECL"
    ]
   },
   {
