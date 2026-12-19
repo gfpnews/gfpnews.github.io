@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "us-nba-doncic-42-lakers-timberwolves-dec19",
+   "region": "North America",
+   "place": "Minnesota, United States",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "NBA: Doncic scores 42 as Lakers beat Timberwolves 131-116; Reaves adds 35",
+    "ja": "NBA：ドンチッチ42得点、レイカーズがティンバーウルブズに131-116勝利　リーブス35得点"
+   },
+   "sources": [
+    "AFP via Kuwait Times",
+    "Field Level Media"
+   ]
+  },
+  {
    "id": "pacific-drought-samoa-tonga-water-dec19",
    "region": "Oceania",
    "place": "Samoa / Tonga / Fiji",
@@ -11812,9 +11828,52 @@
    ]
   }
  ],
- "edition": "2026-12-20 07:41 JST",
+ "edition": "2026-12-20 08:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "canada-atlantic-storm-newfoundland-60cm-dec19",
+   "region": "North America",
+   "place": "Newfoundland, Canada",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Atlantic Canada storm forecast: 40-60 cm snow for central Newfoundland, gusts to 120 km/h Sunday night-Monday",
+    "ja": "大西洋カナダに嵐予報　ニューファンドランド中部40〜60センチ積雪、最大瞬間風速120キロ（日曜夜〜月曜）",
+    "fr": "Tempete sur le Canada atlantique : 40 a 60 cm de neige prevus au centre de Terre-Neuve, rafales a 120 km/h dimanche soir-lundi"
+   },
+   "summary": {
+    "en": "Environment Canada's winter storm watch, reported Dec. 19, forecasts 40-60 cm of snow for central and northeastern Newfoundland from Sunday night into Monday night, with gusts shifting from 80-100 km/h to 100-120 km/h and whiteout travel conditions. The Weather Network put central Newfoundland totals at 30-50+ cm around Gander, with about 10 cm possible on the Avalon Peninsula including St. John's. Amounts are forecasts and depend on the storm track; authorities advised preparing for possible power outages.",
+    "ja": "カナダ環境省の冬の嵐注意報（12月19日報道）では、日曜夜から月曜夜にかけてニューファンドランド中部・北東部で40〜60センチの積雪、風速80〜100キロから100〜120キロの突風、ホワイトアウトが予想される。ウェザーネットワークはガンダー周辺で30〜50センチ超、セントジョンズを含むアバロン半島で約10センチとした。積雪量は進路次第の予報値で、停電への備えが呼びかけられている。",
+    "fr": "La veille de tempete hivernale d'Environnement Canada, rapportee le 19 decembre, prevoit 40 a 60 cm de neige au centre et au nord-est de Terre-Neuve de dimanche soir a lundi soir, avec des rafales de 80-100 puis 100-120 km/h et des conditions de blizzard. The Weather Network estime 30 a plus de 50 cm autour de Gander et environ 10 cm sur la peninsule d'Avalon, dont St. John's. Ce sont des previsions dependant de la trajectoire; les autorites conseillent de se preparer a d'eventuelles pannes."
+   },
+   "sources": [
+    "Environment Canada",
+    "The Weather Network"
+   ]
+  },
+  {
+   "id": "japan-tokyo-asagaya-fire-man-dies-dec19",
+   "region": "Asia",
+   "place": "Asagaya, Tokyo, Japan",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Tokyo Asagaya fire burns 4 buildings, 110 sq m; man in his 80s rescued but dies in hospital",
+    "ja": "東京・阿佐谷で建物4軒110平方メートル焼ける火事　80代男性、救助も搬送先で死亡"
+   },
+   "summary": {
+    "en": "A fire reported at about 8:30 p.m. on Dec. 19 in Asagaya-Kita, Suginami Ward, about 250 m north of JR Asagaya Station, burned a two-storey apartment building believed to be the origin and neighbouring homes, 4 buildings and 110 square metres in total, police said. A man believed to be in his 80s was rescued from the first floor unconscious and later confirmed dead in hospital; police are identifying him and investigating the cause. Early reports said 5 buildings; the Dec. 20 update put it at 4.",
+    "ja": "12月19日午後8時半すぎ、JR阿佐ケ谷駅から北約250メートルの杉並区阿佐谷北で火事があり、火元とみられる2階建て共同住宅を含む建物4軒、計110平方メートルが焼けたと警視庁が発表した。共同住宅1階から80代くらいの男性が意識不明で救助され、搬送先で死亡が確認された。警視庁が身元確認と出火原因の調査を進めている。速報段階では5軒とされていたが、20日の続報では4軒となった。"
+   },
+   "sources": [
+    "ANN News",
+    "KBC",
+    "QAB"
+   ]
+  },
   {
    "id": "paraguay-storm-toll-20-dec16",
    "region": "South America",
