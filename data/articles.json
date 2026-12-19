@@ -1,6 +1,21 @@
 {
  "briefs": [
   {
+   "id": "colombia-830-venezuelans-flights-dec19",
+   "region": "South America",
+   "place": "Bogotá–Cúcuta, Colombia",
+   "field": "Migration / Security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia says Air Force flew 830 Venezuelans accused of crimes toward border in nine flights",
+    "ja": "コロンビア空軍、犯罪容疑のベネズエラ人830人を9便で国境方面へ移送"
+   },
+   "sources": [
+    "El Heraldo"
+   ]
+  },
+  {
    "id": "sea-games-2027-46-sports-494-events-dec18",
    "region": "Asia",
    "place": "Malaysia",
@@ -10636,7 +10651,7 @@
    ]
   }
  ],
- "edition": "2026-12-19 18:41 JST",
+ "edition": "2026-12-19 19:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
   {
@@ -10657,6 +10672,145 @@
    "sources": [
     "Interfax-Ukraine",
     "1lurer.am"
+   ]
+  },
+  {
+   "id": "yemen-taiz-511-claim-dec19",
+   "region": "Middle East",
+   "place": "Taiz, Yemen",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Yemeni army claims 511 Houthi fighters killed in Taiz as shelling kills two",
+    "ja": "イエメン政府軍「タイズでフーシ派511人殺害」と主張、砲撃で2人死亡"
+   },
+   "summary": {
+    "en": "Yemen's army said airstrikes and clashes in Taiz province killed 511 Houthi members, while the Houthis said they seized several villages; the figure is a party claim and unverified. Taiz authorities separately said Houthi shelling west of Taiz city killed two people including a child and injured six, and the communications ministry said it will pay Starlink fees for Taiz neighbourhoods for three months amid a communications blockade.",
+    "ja": "イエメン政府軍はタイズ州の空爆と戦闘でフーシ派511人を殺害したと主張し、フーシ派は複数村落の制圧を発表した。511人は当事者の主張で未確認。タイズ当局は別に、タイズ市西部の砲撃で子ども含む2人が死亡、6人が負傷したとし、通信省は通信封鎖下のタイズ各地区のStarlink料金を3か月負担するとした。"
+   },
+   "sources": [
+    "Anadolu Arabic",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "iran-gas-rationing-warning-dec19",
+   "region": "Middle East",
+   "place": "Iran",
+   "field": "Energy / Society",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran warns gas may be rationed as severe cold and winter power cuts worsen",
+    "ja": "イラン、厳寒でガス配給の可能性を警告　冬季停電も悪化"
+   },
+   "summary": {
+    "en": "Iran's Interior Ministry said a forecast severe cold spell could force gas rationing and closures of schools and offices in coming weeks. Winter electricity outages are worsening despite large gas reserves, with sanctions, underinvestment, ageing infrastructure, energy waste and war damage cited as causes.",
+    "ja": "イラン内務省は、予想される厳寒により今後数週間でガス配給や学校・官庁の閉鎖が必要になる可能性があると警告した。豊富なガス埋蔵量にもかかわらず冬季の停電は悪化しており、制裁、投資不足、老朽インフラ、エネルギー浪費、戦争被害が要因に挙げられている。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Anadolu Arabic"
+   ]
+  },
+  {
+   "id": "china-maextro-recall-25000-dec19",
+   "region": "Asia",
+   "place": "China",
+   "field": "Auto Safety",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China releases brake-pedal probe; JAC recalls over 25,000 Maextro EVs",
+    "ja": "中国、ブレーキ欠陥調査を公表　Maextro EV2万5000台超リコール"
+   },
+   "summary": {
+    "en": "Chinese authorities on Dec. 19 released investigation results into brake-pedal bracket fractures on a luxury MPV model, Xinhua reported. JAC is recalling more than 25,000 Maextro electric vehicles over the brake-pedal defect.",
+    "ja": "中国当局は12月19日、高級MPVのブレーキペダル部品破断の調査結果を公表したと新華社が報じた。JACはブレーキペダルの欠陥でMaextro電気自動車2万5000台超をリコールする。"
+   },
+   "sources": [
+    "Xinhua",
+    "East Asia crisis monitor"
+   ]
+  },
+  {
+   "id": "japan-central-asia-justice-dec19",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Diplomacy / Law",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan and five Central Asian states hold first justice ministers meeting, adopt rule-of-law declaration",
+    "ja": "日本・中央アジア初の法相会合、「法の支配」共同宣言を採択"
+   },
+   "summary": {
+    "en": "Japan and Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan held their first justice ministers meeting in Tokyo on Dec. 19 and adopted a joint declaration deepening legal-system support and judicial cooperation. Justice Minister Takashi Yamashita said concrete cooperation must now follow.",
+    "ja": "日本とカザフスタン、キルギス、タジキスタン、トルクメニスタン、ウズベキスタンは12月19日、東京で初の法相会合を開き、法制度整備支援など司法連携を深める共同宣言を採択した。山下貴司法相は具体的協力の推進を強調した。"
+   },
+   "sources": [
+    "Kyodo News"
+   ]
+  },
+  {
+   "id": "germany-fuel-price-cap-bundesrat-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German Bundesrat approves temporary fuel-price cap, first applying Jan. 6",
+    "ja": "ドイツ連邦参議院、燃料価格上限を承認　2027年1月6日に初適用"
+   },
+   "summary": {
+    "en": "The Bundesrat approved the federal fuel-price cap on Dec. 18 after concessions to the Länder averted a mediation committee. The cap is scheduled to take effect for the first time on Jan. 6, 2027.",
+    "ja": "連邦参議院は12月18日、州への譲歩で調停委員会を回避し、連邦の燃料価格上限を承認した。上限は2027年1月6日に初めて適用される予定。"
+   },
+   "sources": [
+    "tagesschau via Tagesbriefing",
+    "nws.news"
+   ]
+  },
+  {
+   "id": "cote-divoire-mirador-7220-dec18",
+   "region": "Africa",
+   "place": "Côte d'Ivoire",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Côte d'Ivoire deploys 7,220 security personnel for year-end operation MIRADOR",
+    "ja": "コートジボワール、年末作戦MIRADORに治安要員7220人を展開"
+   },
+   "summary": {
+    "en": "The National Security Council launched operation MIRADOR on Dec. 18, mobilising 7,220 defence and security personnel nationwide until Jan. 4, 2027. It cited the general security index improving from 1.6 in September to 1.3 in November 2026, about 19%.",
+    "ja": "国家安全保障会議は12月18日、2027年1月4日まで全国に国防・治安要員7220人を動員する作戦MIRADORを開始した。治安指数は2026年9月の1.6から11月に1.3へ約19%改善したとしている。"
+   },
+   "sources": [
+    "National Security Council communiqué via lavenir.ci",
+    "NetAfrique"
+   ]
+  },
+  {
+   "id": "cote-divoire-cocoa-exporters-suspend-dec18",
+   "region": "Africa",
+   "place": "Abidjan, Côte d'Ivoire",
+   "field": "Economy / Agriculture",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Côte d'Ivoire coffee-cocoa exporter groups suspend role in interprofessional body",
+    "ja": "コートジボワールのコーヒー・カカオ輸出業者団体、業界団体への参加を停止"
+   },
+   "summary": {
+    "en": "On Dec. 18 the GNI and C.UCOOPEXCI exporter groups announced suspension of participation in OIA Café-Cacao, citing a governance crisis over management of the 2025/2026 residual stock, until normal functioning is restored.",
+    "ja": "輸出業者団体GNIとC.UCOOPEXCIは12月18日、2025/2026年度残存在庫の管理を巡る統治危機を理由に、正常化までOIA Café-Cacaoへの参加を停止すると発表した。"
+   },
+   "sources": [
+    "Abidjan.net",
+    "AES Insider"
    ]
   },
   {
