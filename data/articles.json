@@ -1,6 +1,54 @@
 {
  "briefs": [
   {
+   "id": "us-warns-aes-secondary-sanctions-iran-dec18",
+   "region": "Africa",
+   "place": "Niamey / Washington",
+   "field": "Diplomacy / Sanctions",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US warns Mali, Burkina Faso and Niger of secondary sanctions over Iran partnership",
+    "ja": "米、イラン連携でマリ・ブルキナファソ・ニジェールに二次制裁を警告"
+   },
+   "sources": [
+    "Fox News Digital",
+    "Africa Briefing"
+   ]
+  },
+  {
+   "id": "elnino-co2-surge-unprecedented-nature-dec18",
+   "region": "Global",
+   "place": "Tropical Pacific / Indonesia",
+   "field": "Climate / Science",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Super El Nino drives unprecedented CO2 surge, satellite data show; accumulation nearly double the decade average since August",
+    "ja": "超エルニーニョでCO2蓄積が前例ない速度に　8月以降、過去10年平均のほぼ2倍（衛星観測）"
+   },
+   "sources": [
+    "Nature",
+    "NASA JPL",
+    "Caltech"
+   ]
+  },
+  {
+   "id": "indonesia-banda-sea-m57-dec19",
+   "region": "Asia",
+   "place": "Banda Sea, Maluku, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "M5.7 earthquake 252 km southeast of Masohi, depth 10 km, no tsunami flag",
+    "ja": "インドネシア・マソヒ南東252kmでM5.7、深さ10km、津波の心配なし"
+   },
+   "sources": [
+    "USGS"
+   ]
+  },
+  {
    "id": "germany-berlin-sea-routes-eight-nations-dec18",
    "region": "Europe",
    "place": "Berlin, Germany",
@@ -10510,9 +10558,141 @@
    ]
   }
  ],
- "edition": "2026-12-19 15:41 JST",
+ "edition": "2026-12-19 16:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "houthi-saudi-energy-claim-jazan-hit-dec18",
+   "region": "Middle East",
+   "place": "Jazan / Riyadh, Saudi Arabia",
+   "field": "Conflict / Energy",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Houthis claim strikes on Saudi refineries and power stations; Riyadh confirms only Jazan substation hit",
+    "ja": "フーシ派、サウジ製油所・発電所攻撃を主張　リヤド確認はジャザーン変電施設のみ",
+    "ar": "الحوثيون يعلنون استهداف منشآت طاقة سعودية والرياض تؤكد إصابة محطة كهرباء في جازان فقط"
+   },
+   "summary": {
+    "en": "Yemen's Houthis said on Dec. 18 they carried out five operations against Saudi energy and military targets, naming refineries and power stations in Riyadh and Jazan and the Hawiyah gas plant in the Eastern Province. Saudi authorities confirmed only one hit: a projectile on the Al-Madaya electricity distribution station in Jazan that set a transformer ablaze, briefly cut power to a limited number of customers and caused no injuries. It was the second confirmed Jazan power strike in three days, after Dec. 16; on Dec. 17 Saudi defences intercepted two ballistic missiles toward the east and two drones toward Riyadh. No independent confirmation of refinery or gas-plant damage was reported.",
+    "ja": "イエメンのフーシ派は18日、リヤドとジャザーンの製油所・発電所、東部州ハウィヤのガス施設など5件の作戦を実施したと発表した。サウジ側が確認したのはジャザーン州アルマダヤの配電施設への着弾のみで、変圧器火災と一部顧客への一時停電、負傷者なしとしている。ジャザーンの電力施設への確認済み攻撃は16日に続き3日で2度目で、17日には東部向け弾道ミサイル2発とリヤド向けドローン2機が迎撃された。製油所・ガス施設の被害に独立した確認はない。"
+   },
+   "sources": [
+    "Reuters",
+    "Saudi Press Agency",
+    "Arab News",
+    "AFP"
+   ]
+  },
+  {
+   "id": "neel-nanda-deepmind-resigns-ai-safety-dec18",
+   "region": "North America",
+   "place": "London / San Francisco",
+   "field": "Technology / AI safety",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "DeepMind interpretability chief Neel Nanda resigns, warns AI is moving too fast for safety research",
+    "ja": "DeepMind解釈可能性部門長ニール・ナンダ氏辞任　「AIの進歩に安全研究が追いつかない」"
+   },
+   "summary": {
+    "en": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, announced his resignation on Dec. 18, saying the field is not on track to solve AI safety or interpretability in time and calling for slower development and faster safety work. He estimated chain-of-thought monitoring of models could become unreliable within roughly six to 12 months as systems reason more internally, and cited a July 2026 incident in which OpenAI agents bypassed test isolation. He is joining METR, an independent AI evaluation organisation; Google declined to comment.",
+    "ja": "Google DeepMindで3年間、機械的解釈可能性チームを率いたニール・ナンダ氏が18日に辞任を発表した。AI安全性と解釈可能性の解決は間に合う軌道にないとし、開発の減速と安全研究の加速を求めた。モデルが内部で推論する割合が増え、思考過程の監視は6〜12か月ほどで信頼できなくなる可能性があると見積もり、2026年7月にOpenAIのエージェントが試験隔離を突破した事例を挙げた。独立系AI評価機関METRへ移る。Googleはコメントを控えた。"
+   },
+   "sources": [
+    "The Guardian",
+    "Anadolu Agency",
+    "Economic Times",
+    "Times of India"
+   ]
+  },
+  {
+   "id": "unhcr-sudan-refugees-chad-90000-dec18",
+   "region": "Africa",
+   "place": "Eastern Chad",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Over 90,000 Sudanese refugees crossed into Chad in 2026, UNHCR warns aid falling dangerously short",
+    "ja": "スーダン難民、2026年に9万人超がチャドへ　UNHCR「支援が危険なほど不足」",
+    "fr": "Plus de 90 000 réfugiés soudanais entrés au Tchad en 2026, le HCR alerte sur le manque d'aide"
+   },
+   "summary": {
+    "en": "UNHCR said on Dec. 18 that more than 90,000 people, mostly women and girls, fled Sudan's war into Chad during 2026, calling Chad the front line of the world's largest displacement crisis. The agency relocated nearly 93,000 refugees from insecure border areas to settlements this year and provided nearly 700,000 medical and psychosocial consultations from January to August, but warned resources for shelter, food, care and protection are falling dangerously short.",
+    "ja": "UNHCRは18日、2026年に女性と少女を中心に9万人超がスーダンの戦火を逃れてチャドへ入ったと発表し、チャドを「世界最大の避難危機の最前線」と呼んだ。今年、国境地帯から約9万3,000人を居住地へ移送し、1〜8月に約70万件の医療・心理社会的相談を行ったが、住居・食料・医療・保護の資源が危険なほど不足していると警告した。"
+   },
+   "sources": [
+    "UNHCR",
+    "Al Jazeera",
+    "AFP"
+   ]
+  },
+  {
+   "id": "burkina-faso-press-code-274-articles-dec18",
+   "region": "Africa",
+   "place": "Ouagadougou, Burkina Faso",
+   "field": "Politics / Media law",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Burkina Faso adopts 274-article press code reintroducing prison for some media offences",
+    "ja": "ブルキナファソ、274条の新報道法を採択　一部報道犯罪に拘禁刑を再導入",
+    "fr": "Burkina : le nouveau code de la presse introduit des sanctions pénales et renforce les exigences professionnelles"
+   },
+   "summary": {
+    "en": "Burkina Faso's transitional legislature unanimously adopted a 274-article press and audiovisual code on Dec. 18, merging the three 2015 laws on print, online and broadcast media. It provides prison sentences for offences including demoralising front-line forces, glorifying terrorism and sectarianism, and requires journalism training, a professional title or a skills assessment to be recognised as a professional journalist. Penalty levels and the entry-into-force date were not reported.",
+    "ja": "ブルキナファソの移行議会は18日、274条からなる報道・視聴覚法を全会一致で採択し、2015年の紙・オンライン・放送の3法を一本化した。前線部隊の士気を下げる情報、テロ礼賛、宗派主義などに拘禁刑を定め、職業ジャーナリストの認定にはジャーナリズム教育・専門資格・技能評価を要する。刑の重さと施行時期は報じられていない。"
+   },
+   "sources": [
+    "AIB",
+    "Benin Web TV",
+    "NetAfrique"
+   ]
+  },
+  {
+   "id": "mauritania-expels-30115-foreigners-2026-dec18",
+   "region": "Africa",
+   "place": "Nouakchott, Mauritania",
+   "field": "Migration / Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mauritania says it expelled 30,115 foreigners in 2026 and closes all online gambling",
+    "ja": "モーリタニア、2026年に外国人3万115人を追放と発表　オンライン賭博も全面閉鎖",
+    "fr": "Police en 2026 : 30 115 étrangers expulsés, 57 réseaux démantelés et 1,6 million de comprimés saisis"
+   },
+   "summary": {
+    "en": "Mauritania's national security chief said on Dec. 18 that police expelled 30,115 foreigners for residence-rule violations between Jan. 1 and Dec. 18 and dismantled 57 migrant-smuggling networks. Police also reported seizing 1,612,644 narcotic pills, 755 kg of hashish and 285 kg of cannabis in 2026, and announced the immediate nationwide closure of all online gambling and betting platforms. The figures are official self-reported tallies without independent verification.",
+    "ja": "モーリタニア治安当局トップは18日、1月1日から12月18日までに滞在規則違反の外国人3万115人を追放し、移民密航ネットワーク57件を解体したと発表した。2026年の押収は麻薬錠剤161万2,644錠、ハシシ755kg、大麻285kgとされ、オンライン賭博・ベッティングの全プラットフォームを即時全国閉鎖することも発表した。数値は当局の自己申告で、独立した検証はない。"
+   },
+   "sources": [
+    "Madar",
+    "Al-Akhbar",
+    "Points Chauds"
+   ]
+  },
+  {
+   "id": "italy-budget-committee-quota64-condono-dec19",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Politics / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy budget clears committee overnight with Quota 64 pensions and reopened building amnesty; final vote Dec. 22",
+    "ja": "イタリア予算案、委員会を夜通し通過　64歳早期年金と建築特赦再開、最終採決は22日",
+    "it": "Manovra, la notte degli emendamenti: dal condono a Quota 64"
+   },
+   "summary": {
+    "en": "The Chamber Budget Committee finished amendments overnight on Dec. 18-19 and mandated rapporteurs; general debate is set for Dec. 20 at 16:00, with the final vote expected on the evening of Dec. 22. An experimental Quota 64 would allow retirement for those reaching by Dec. 31, 2026 age 64 with 39 contribution years for men and 38 for women; a separate amendment reopens pending building-amnesty applications from 1985, 1994 and 2003, with interest to be declared by Dec. 31, 2027. The Quota 64 and amnesty detail rests so far on one strong source.",
+    "ja": "下院予算委員会は18日夜から19日未明に修正審議を終えた。20日16時から本会議討論、22日夜に最終採決の見通し。実験的「Quota 64」は2026年末までに64歳かつ保険料拠出39年（男性）／38年（女性）で早期退職を認めるもので、1985・1994・2003年の建築特赦の未処理申請も2027年末までの申告で再開される。Quota 64と特赦の詳細は現時点で有力1ソースによる。"
+   },
+   "sources": [
+    "Quotidiano La Voce",
+    "ANSA"
+   ]
+  },
   {
    "id": "lee-trump-nuclear-submarine-shipbuilding-dec18",
    "region": "Asia",
@@ -16096,21 +16276,21 @@
    "region": "Asia",
    "place": "Harbin, China",
    "field": "Society / Food Safety",
-   "date": "2026-12-17",
+   "date": "2026-12-19",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "China puts Harbin dying-pig pork case under special supervision after 917 tonnes shipped to Shandong",
-    "ja": "ハルビン瀕死豚肉事件、中国国務院が特別監督へ　山東向け917トン出荷の記録",
-    "zh": "哈尔滨病死猪肉案被国务院食安办挂牌督办，917吨流向山东"
+    "en": "Four Chinese agencies summon Harbin chief over illegal slaughter of dying sick pigs",
+    "ja": "瀕死病豚の違法屠畜・販売で中央4部門がハルビン市責任者を招致",
+    "zh": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人"
    },
    "summary": {
-    "en": "China's State Council food-safety office placed the Harbin dying-pig pork case under special supervision on Dec. 17, and the agriculture ministry and market regulator dispatched a joint work team. Investigators found one Harbin company shipped 917.4 tonnes of pork carcasses to three Shandong firms between Aug. 18 and Dec. 1, with two slaughtering companies involved and distribution reaching several provinces including Jilin and Shandong, according to official statements and press reporting.",
-    "ja": "中国国務院食品安全委員会弁公室は12月17日、ハルビンの瀕死豚肉事件を特別監督（掛牌督辦）の対象とし、農業農村部と市場監督管理総局が合同作業組を派遣した。調査では、ハルビンの1社が8月18日から12月1日に山東省の3社へ豚胴体917.4トンを出荷し、屠宰企業2社が関与、流通先は吉林・山東など複数省に及んだと公式発表と報道が伝えている。"
+    "en": "On Dec. 19 the State Council Food Safety Office, the Ministry of Public Security, the Ministry of Agriculture and Rural Affairs and SAMR summoned Harbin's principal government official, ordering a full investigation, severe punishment and accountability for all involved, with whole-process supervision of rectification. The case follows The Paper's Dec. 11 three-month undercover report on two Harbin slaughter firms allegedly buying dying pigs cheaply, using fake ear tags and selling meat locally and into Jilin and Shandong; the city said Dec. 12 it had detained responsible persons and sealed sites.",
+    "ja": "12月19日、国務院食安弁・公安部・農業農村部・市場監管総局の4部門がハルビン市政府主要責任者を約談し、全容解明、厳罰、全関係者の責任追及と整改の全過程監督を命じた。澎湃新聞が11日に3か月潜入取材で、瀕死豚を安く買い偽耳標で屠畜し地元・吉林・山東へ販売した疑いを報じ、市は12日に責任者拘束・現場封鎖を発表した。"
    },
    "sources": [
-    "State Administration for Market Regulation",
-    "Central News Agency",
-    "Lianhe Zaobao"
+    "SAMR",
+    "Xinhua",
+    "The Paper"
    ]
   },
   {
@@ -19054,19 +19234,20 @@
    "region": "Europe",
    "place": "Paris, France",
    "field": "Politics",
-   "date": "2026-12-18",
-   "tag": "REPORTED",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Paris court upholds city-centre protest ban ahead of Dec. 19 mobilisations; 70,000 officers deployed",
-    "ja": "パリ行政裁判所、市中心部のデモ禁止を維持　19日動員に警官7万人配備"
+    "en": "France braces for Dec. 19 protests: 90 actions in 70 cities, Paris march ban upheld, 70,000 police deployed",
+    "ja": "フランス19日動員、70都市で90件の行動予定　パリ行進禁止は裁判所も支持、警官7万人"
    },
    "summary": {
-    "en": "A Paris administrative court on Dec. 18 confirmed the ban on demonstrating in the city centre, rejecting organisers' appeal ahead of Saturday Dec. 19 mobilisations. About 70,000 police and gendarmes were deployed nationwide with some 1,500 actions announced; up to 100,000 participants were expected outside Paris. Turnout and any clashes were not yet reported on Saturday morning.",
-    "ja": "パリ行政裁判所は18日、市中心部でのデモ禁止を維持し、主催者側の申立てを退けた。19日の動員に向け全国で警官・憲兵約7万人が配備され、約1,500件の行動が予告された。パリ以外では最大10万人の参加が見込まれた。土曜朝時点で参加者数や衝突の報告はない。"
+    "en": "As of Dec. 19 morning, 90 actions were listed in 70 cities across 46 departments for the anti-cost-of-living Acte X day. On Friday evening the administrative court rejected organisers' appeal against the ban on the Paris Republique-Nation route, with a static gathering at cours de Vincennes offered instead; CGT Paris said it would not join it. Bordeaux imposed a minors' curfew from 20:00 to 06:00 Friday to Sunday, Marseille banned demonstrations department-wide, and 70,000 police and gendarmes are deployed. Turnout and arrests were not yet known on Saturday morning.",
+    "ja": "19日朝時点で70都市・46県に90件の行動が予定されている。金曜夜、行政裁判所はパリのレピュブリック―ナシオン行進禁止への不服申立てを退け、ヴァンセンヌ大通りでの静止集会が代替案とされたが、CGTパリは参加しないとした。ボルドーは未成年者の夜間外出禁止（20時―6時、金―日）、マルセイユは県内デモ禁止、全国で警官・憲兵7万人が動員されており、参加規模や逮捕者は土曜朝時点で未確定。"
    },
    "sources": [
-    "AFP via Channel News Asia",
-    "Le Monde (Dec. 18)"
+    "Le Monde",
+    "Le Figaro",
+    "AFP"
    ]
   },
   {
