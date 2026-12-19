@@ -1,6 +1,160 @@
 {
  "briefs": [
   {
+   "id": "germany-berlin-sea-routes-eight-nations-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Diplomacy / Maritime security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Germany hosts eight-nation Berlin talks on safe sea routes amid Black Sea, Hormuz and Bab el-Mandeb attacks",
+    "ja": "ドイツ、ベルリンで8か国会合　黒海・ホルムズ海峡・バブ・エル・マンデブの航行安全を協議"
+   },
+   "sources": [
+    "DW"
+   ]
+  },
+  {
+   "id": "france-nice-basilica-attacker-life-sentence-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Justice",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Paris appeal court confirms life sentence with 30-year security period for 2020 Nice basilica attacker who killed three",
+    "ja": "パリ控訴審、2020年ニース大聖堂襲撃犯への30年保安期間付き終身刑を確認　3人死亡事件"
+   },
+   "sources": [
+    "Temps de France"
+   ]
+  },
+  {
+   "id": "denmark-intelligence-arctic-greenland-report-dec18",
+   "region": "Europe",
+   "place": "Copenhagen, Denmark",
+   "field": "Defence / Intelligence",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Danish intelligence annual report puts Arctic control first, flags lasting US interest in Greenland",
+    "ja": "デンマーク情報機関の年次報告、北極圏の統制を最優先課題に　グリーンランドへの米国の持続的関心を指摘"
+   },
+   "sources": [
+    "Danish intelligence annual report via AdmisConcours"
+   ]
+  },
+  {
+   "id": "air-france-paris-miami-diverts-iceland-dec18",
+   "region": "Europe",
+   "place": "Reykjavik, Iceland",
+   "field": "Aviation",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Air France Paris-Miami flight with over 300 aboard diverts to Iceland after cargo-hold alarm, lands safely",
+    "ja": "エールフランスのパリ発マイアミ行き、貨物室警報でアイスランドへ緊急着陸　300人超搭乗、全員無事"
+   },
+   "sources": [
+    "RTL",
+    "Icelandic police via RTL"
+   ]
+  },
+  {
+   "id": "iraq-pmf-all-factions-umbrella-dec18",
+   "region": "Middle East",
+   "place": "Iraq",
+   "field": "Politics / Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Iraq's Popular Mobilization chief says all armed factions will be brought under its umbrella, no standalone factions",
+    "ja": "イラク人民動員隊トップ「全武装派閥を傘下に、単独派閥は存続させない」"
+   },
+   "sources": [
+    "Iraqi News Agency",
+    "Al-Khaleej"
+   ]
+  },
+  {
+   "id": "morocco-arab-monetary-fund-563m-loan-dec19",
+   "region": "Africa",
+   "place": "Morocco",
+   "field": "Finance",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Arab Monetary Fund signs $563 million extended loan agreement with Morocco, terms not yet reported",
+    "ja": "アラブ通貨基金、モロッコと5億6,300万ドルの拡大融資協定に署名　条件は未公表"
+   },
+   "sources": [
+    "Akhbarna.today digest"
+   ]
+  },
+  {
+   "id": "namibia-daures-green-ammonia-plant-dec18",
+   "region": "Africa",
+   "place": "Daures, Namibia",
+   "field": "Energy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Namibia inaugurates Daures green hydrogen village's green ammonia plant, billed as Africa's first",
+    "ja": "ナミビア、ダウレス・グリーン水素村でアフリカ初のグリーンアンモニア工場を開設"
+   },
+   "sources": [
+    "NAMPA"
+   ]
+  },
+  {
+   "id": "indonesia-death-penalty-procedures-bill-dec18",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Law",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Indonesia's parliament passes bill on death-penalty execution procedures, covering probation and commutations",
+    "ja": "インドネシア国会、死刑執行手続き法案を可決　執行猶予・減刑の枠組み定める"
+   },
+   "sources": [
+    "Bernama via Antara"
+   ]
+  },
+  {
+   "id": "india-nepal-17th-security-group-kathmandu-dec18",
+   "region": "Asia",
+   "place": "Kathmandu, Nepal",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India and Nepal conclude 17th security consultative group talks in Kathmandu, Dec. 17-18",
+    "ja": "インドとネパール、第17回安全保障協議グループ会合をカトマンズで終了"
+   },
+   "sources": [
+    "The Hindu BusinessLine",
+    "Deccan Herald"
+   ]
+  },
+  {
+   "id": "nigeria-world-bank-500m-dares-credit-dec11",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Energy / Finance",
+   "date": "2026-12-11",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "World Bank record shows $500 million IDA credit approved Dec. 11 to expand Nigeria renewable power programme",
+    "ja": "世銀記録、ナイジェリア再生可能電力拡大へ5億ドルIDA融資を12月11日承認と表示"
+   },
+   "sources": [
+    "World Bank project record via Okay News",
+    "Punch"
+   ]
+  },
+  {
    "id": "hongkong-newyear-border-hours-dec18",
    "region": "Asia",
    "place": "Hong Kong",
@@ -10356,9 +10510,173 @@
    ]
   }
  ],
- "edition": "2026-12-19 15:11 JST",
+ "edition": "2026-12-19 15:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "lee-trump-nuclear-submarine-shipbuilding-dec18",
+   "region": "Asia",
+   "place": "Palm Beach, United States / Seoul, South Korea",
+   "field": "Diplomacy / Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lee asks Trump to speed nuclear-submarine talks as leaders agree to accelerate shipbuilding, warships included",
+    "ja": "李大統領、原子力潜水艦協議の加速をトランプ氏に要請　軍艦含む造船協力の具体化でも合意",
+    "ko": "이 대통령, 트럼프에 핵추진 잠수함 협의 가속 요청…군함 포함 조선 협력 구체화도 합의"
+   },
+   "summary": {
+    "en": "South Korean President Lee Jae Myung asked President Donald Trump at Mar-a-Lago on Friday to accelerate consultations on nuclear-powered submarines and nuclear energy, national security adviser Wi Sung-lac told reporters. The leaders also agreed to move faster toward concrete shipbuilding results including warships, under a framework that includes South Korea's $350 billion investment pledge and $150 billion for US shipbuilding.",
+    "ja": "李在明大統領は18日マールアラーゴで、原子力潜水艦と原子力エネルギーに関する協議の加速をトランプ大統領に要請したと、魏聖洛国家安保室長が記者団に述べた。両首脳は軍艦建造を含む造船協力の具体化を急ぐことでも合意した。枠組みには韓国の3,500億ドルの投資約束と米国造船向け1,500億ドルが含まれる。",
+    "ko": "이재명 대통령은 18일 마러라고에서 핵추진 잠수함과 원자력 에너지 관련 협의 가속을 트럼프 대통령에게 요청했다고 위성락 국가안보실장이 밝혔다. 두 정상은 군함 건조를 포함한 조선 협력 구체화를 서두르기로도 합의했다."
+   },
+   "sources": [
+    "Korea Herald",
+    "Korea Times"
+   ]
+  },
+  {
+   "id": "us-iran-petroleum-sanctions-12-companies-dec18",
+   "region": "Middle East",
+   "place": "Iran / United States",
+   "field": "Sanctions / Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US sanctions 12 companies and four individuals over Iran petroleum trade, identifies tanker as blocked property",
+    "ja": "米、イラン石油取引で12社・4個人に制裁、タンカー1隻を凍結対象に指定"
+   },
+   "summary": {
+    "en": "The United States on Friday sanctioned 12 companies and four individuals and identified the Barbados-flagged tanker GAS CONCEPT as blocked property over alleged involvement in Iran's petroleum and petrochemical trade, the State Department said. The firms are based in Iran, Turkey, China, India, Pakistan, Oman and the UAE; Washington said Pakistan-based Salam and Co imported about $14.5 million of Iranian petroleum products between January 2025 and August 2026, and the tanker carried at least eight shipments since January 2025.",
+    "ja": "米国は金曜、イランの石油・石油化学取引への関与を理由に12社・4個人へ制裁し、バルバドス船籍タンカーGAS CONCEPTを凍結対象としたと国務省が発表した。対象企業はイラン、トルコ、中国、インド、パキスタン、オマーン、UAEに所在し、パキスタン企業は2025年1月〜2026年8月に約1,450万ドル分を輸入したとされる。"
+   },
+   "sources": [
+    "US State Department via Rudaw",
+    "Al Jazeera Arabic"
+   ]
+  },
+  {
+   "id": "paris-bhv-liquidation-170-years-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Business / Retail",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Paris department store BHV heads for liquidation after 170 years; about 660 jobs at risk, court to rule Jan. 11",
+    "ja": "パリの老舗百貨店BHV、170年の歴史に幕へ　約660人の雇用危機、1月11日に裁判所判断",
+    "fr": "Le BHV à Paris vers la liquidation après 170 ans ; environ 660 emplois menacés, décision le 11 janvier"
+   },
+   "summary": {
+    "en": "A Paris court retained no takeover offer on Dec. 18 for BHV, opened in 1856, and liquidation is expected to be formally pronounced on Jan. 11, 2027, affecting about 650-660 employees. The sole remaining bid would have kept only 106 of about 650 staff, and administrators said there is no cash to trade beyond Dec. 31, though salaries are guaranteed to that date.",
+    "ja": "パリの裁判所は12月18日、1856年開業のBHVに対する買収提案をいずれも採用せず、2027年1月11日に清算が正式に宣告される見通しで、約650〜660人の従業員に影響する。残っていた唯一の提案でも雇用維持は約650人中106人のみで、管財側は12月31日を超えて営業する資金がないと述べた。",
+    "fr": "Un tribunal parisien n'a retenu aucune offre de reprise le 18 décembre pour le BHV, ouvert en 1856 ; la liquidation devrait être prononcée le 11 janvier 2027, touchant environ 650 à 660 salariés."
+   },
+   "sources": [
+    "Le Monde",
+    "AFP"
+   ]
+  },
+  {
+   "id": "czech-interior-ministry-cyberattack-recovery-dec18",
+   "region": "Europe",
+   "place": "Prague, Czechia",
+   "field": "Cybersecurity / Government",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Czech Interior Ministry says full recovery from cyberattack will take weeks to months; about 3,500 computers to be checked",
+    "ja": "チェコ内務省、サイバー攻撃からの完全復旧に数週間〜数か月　約3,500台を点検へ"
+   },
+   "summary": {
+    "en": "Interior Minister Lubomir Metnar told parliament's security committee on Dec. 18 that restoring internal systems after the Dec. 10 attack will take weeks to a few months, with about 3,500 computers to be checked and cleaned. ID cards, passports and driving licences are being issued again, but services for foreign nationals remain significantly limited and internal email and internet are still down.",
+    "ja": "メトナル内相は12月18日、12月10日の攻撃後の内部システム復旧に数週間〜数か月かかり、約3,500台の点検・クリーニングが必要だと議会委員会で述べた。身分証・パスポート・運転免許の発行は再開したが、外国人向けサービスは大幅に制限されたままで、内部メールとインターネットも停止している。"
+   },
+   "sources": [
+    "Ahoj News",
+    "Around Prague"
+   ]
+  },
+  {
+   "id": "belgium-spyware-politico-journalists-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Press freedom / Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Belgian intelligence finds spyware targeted two Politico journalists; MEPs press Commission to act",
+    "ja": "ベルギー情報機関、Politico記者2人へのスパイウェア使用を確認　欧州議員が欧州委に対応要求"
+   },
+   "summary": {
+    "en": "Belgian intelligence concluded with high confidence that spyware on Brussels Playbook author Gerardo Fortuna's phone connected to a surveillance server on March 3, the day of a WhatsApp call with an EU official about Hungary and Ukraine, and with moderate confidence that a second journalist's phone was targeted on Jan. 29. A nine-minute recording of the call was uploaded to YouTube on March 16 and drew about 5,100 views before removal; the perpetrator has not been identified.",
+    "ja": "ベルギー情報機関は、記者ジェラルド・フォルトゥナ氏の電話のスパイウェアが3月3日（ハンガリーとウクライナをめぐるEU高官とのWhatsApp通話当日）に監視サーバーへ接続したと高い確度で結論し、2人目の記者も1月29日に標的になった可能性を中程度の確度で示した。9分間の録音は3月16日にYouTubeへ投稿され約5,100回再生された後に削除され、実行者は特定されていない。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Politico Europe"
+   ]
+  },
+  {
+   "id": "drc-largu-ituri-attack-9-killed-dec18",
+   "region": "Africa",
+   "place": "Largu, Djugu, Ituri, DR Congo",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "At least nine civilians killed in pre-dawn attack on Largu trading centre in Ituri, local administrator says",
+    "ja": "イトゥリ州ラルグ襲撃で民間人少なくとも9人死亡＝地元行政官、市民社会は11〜12人と主張"
+   },
+   "summary": {
+    "en": "Armed men entered Largu before dawn on Friday, Dec. 18, killing at least nine civilians and wounding several others, Djugu administrator Ruphin Mapela said, while local civil-society representatives put deaths at 11 or 12 including children, a higher figure not independently verified. Families fled toward nearby villages and the Rhoo displacement site, humanitarian and health work around Largu was suspended, and local sources attributed the assault to CODECO-URDPC fighters.",
+    "ja": "12月18日未明、武装集団がラルグに侵入し民間人少なくとも9人が死亡、複数が負傷したとジュグ行政官が発表した。市民社会側は子ども含む11〜12人死亡とするが未確認で、住民は近隣や避難民サイトへ逃れ、人道・医療活動は停止した。地元情報源はCODECO-URDPCの犯行とみている。"
+   },
+   "sources": [
+    "Radio Okapi",
+    "EFE"
+   ]
+  },
+  {
+   "id": "kenya-housing-5546-units-treasury-dec18",
+   "region": "Africa",
+   "place": "Kenya",
+   "field": "Housing / Policy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Kenya delivered 5,546 housing units in 2025/26 against 200,000 annual target, Treasury report shows",
+    "ja": "ケニア、2025/26年度の住宅引渡し5,546戸、年20万戸目標に遠く及ばず＝財務省報告書"
+   },
+   "summary": {
+    "en": "Kenya's National Treasury progress report, launched Dec. 16, counts 5,546 units delivered in July 2025-June 2026 - 2,066 affordable, 3,240 social and 240 institutional - against a 200,000-a-year target. Another 1,360 units were substantially complete awaiting handover and 310,988 remained under construction, with the separate 45,000-by-December-2026 goal expiring in under two weeks.",
+    "ja": "12月16日公表の財務省報告書は2025/26年度の引渡しを5,546戸（手頃な住宅2,066・社会住宅3,240・公務員用240）とし、年20万戸目標との差が大きい。引渡し待ち1,360戸、建設中310,988戸で、2026年12月までに45,000戸という短期目標の期限も2週間を切っている。"
+   },
+   "sources": [
+    "Kenya National Treasury report via Kenyans.co.ke",
+    "Biashara Wire"
+   ]
+  },
+  {
+   "id": "germany-aigner-federal-president-nomination-dec19",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Four German parties nominate Bavarian parliament president Ilse Aigner for federal president; vote set for Jan. 30",
+    "ja": "ドイツ4党、連邦大統領候補にバイエルン州議会議長イルゼ・アグナーを指名　1月30日に選挙"
+   },
+   "summary": {
+    "en": "The CDU, CSU, SPD and Greens have formally nominated Ilse Aigner, president of the Bavarian state parliament, as candidate for federal president, with the Federal Convention vote set for Jan. 30, 2027. The four parties hold a majority in the 1,260-member convention, and incumbent Frank-Walter Steinmeier's term ends March 18, 2027.",
+    "ja": "CDU、CSU、SPD、緑の党は、バイエルン州議会議長イルゼ・アグナー氏を連邦大統領候補に正式指名し、連邦会議での選挙は2027年1月30日に予定されている。4党は1,260人の連邦会議で多数を占め、現職シュタインマイヤー大統領の任期は2027年3月18日に満了する。"
+   },
+   "sources": [
+    "dpa via Kazinform",
+    "TASS via Kazinform"
+   ]
+  },
   {
    "id": "ukraine-155-drones-3-ballistic-cherkasy-dec19",
    "region": "Europe",
