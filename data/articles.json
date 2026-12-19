@@ -1,6 +1,98 @@
 {
  "briefs": [
   {
+   "id": "australia-extreme-fire-danger-sunday-dec19",
+   "region": "Oceania",
+   "place": "South Australia, Australia",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Extreme fire danger forecast Sunday for parts of South and Western Australia; Adelaide 35°C, Melbourne near 40°C by Tuesday",
+    "ja": "豪南部・西部の一部で日曜に極端な火災危険予報　アデレード35度、メルボルンは火曜に40度近く"
+   },
+   "sources": [
+    "Bureau of Meteorology via Nacionale",
+    "ABC via Engstro"
+   ]
+  },
+  {
+   "id": "argentina-ambassador-chile-malvinas-dec19",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Diplomacy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina removes ambassador to Chile amid Falklands/Malvinas shipping-route dispute (single source)",
+    "ja": "アルゼンチン、フォークランド／マルビナス航路問題で駐チリ大使を召還（単独ソース）"
+   },
+   "sources": [
+    "Diario San Francisco"
+   ]
+  },
+  {
+   "id": "japan-oita-small-aircraft-three-dead-dec20",
+   "region": "Asia",
+   "place": "Oita, Japan",
+   "field": "Transport / Accident",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Small aircraft raised from sea off Oita at 66 m depth; three crew confirmed dead, safety board to investigate (TBS, single outlet)",
+    "ja": "大分沖で小型機を水深66メートルから引き揚げ、乗員3人の死亡確認　運輸安全委員会が調査へ（TBS、単独ソース）"
+   },
+   "sources": [
+    "TBS NEWS DIG"
+   ]
+  },
+  {
+   "id": "india-sikkim-snowstorm-3500-rescue-dec19",
+   "region": "Asia",
+   "place": "Sikkim, India",
+   "field": "Weather / Rescue",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Indian Army rescue reported after 3,500 people stranded in Sikkim snowstorm (NDTV Hindi, single source)",
+    "ja": "インド・シッキム州の吹雪で3,500人孤立、軍が救助と報道（NDTV Hindi、単独ソース）"
+   },
+   "sources": [
+    "NDTV Hindi"
+   ]
+  },
+  {
+   "id": "colombia-central-bank-rate-125-dec19",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia central bank raises interest rate from 12.25% to 12.5% amid El Niño heat alerts (Blu Radio, single source)",
+    "ja": "コロンビア中銀、政策金利を12.25％から12.5％へ引き上げ（Blu Radio、単独ソース）"
+   },
+   "sources": [
+    "Blu Radio"
+   ]
+  },
+  {
+   "id": "us-congress-chinese-cars-ban-2042-dec19",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Economy / Trade",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US Congress approves bill banning Chinese-linked car sales, manufacturing and imports until at least 2042, awaiting Trump signature (Brazilian press reports)",
+    "ja": "米議会、中国関連自動車の販売・製造・輸入を少なくとも2042年まで禁じる法案可決　大統領署名待ち（ブラジル報道）"
+   },
+   "sources": [
+    "Jornal da Manhã",
+    "The News CC"
+   ]
+  },
+  {
    "id": "japan-jma-heavy-snow-kanto-tokyo-5cm-dec19",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -176,11 +268,13 @@
    "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "Three rescued after gas explosion and fire at NIPCO refilling plant in Lagos (single outlet chain)",
-    "ja": "ラゴスのガス充填工場で爆発・火災、3人を救助（単一系統報道）"
+    "en": "Gas explosion at Lagos NIPCO refilling plant destroys 42 cars, injures three firefighters; three rescued",
+    "ja": "ラゴスのNIPCOガス充填所で爆発、車42台焼失・消防士3人負傷、3人救助"
    },
    "sources": [
-    "Vanguard News / Lagos State Fire and Rescue Service"
+    "Vanguard News / Lagos State Fire and Rescue Service",
+    "GNATV",
+    "Maliweb"
    ]
   },
   {
@@ -10988,9 +11082,71 @@
    ]
   }
  ],
- "edition": "2026-12-20 00:41 JST",
+ "edition": "2026-12-20 01:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "brazil-brb-rescue-plan-fux-r3bn-caixa-dec19",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy / Finance",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil Supreme Court justice approves BRB rescue plan with R$3 billion Caixa credit line",
+    "ja": "ブラジル最高裁判事、BRB救済計画を承認　カイシャから30億レアル融資枠"
+   },
+   "summary": {
+    "en": "Supreme Court Justice Luiz Fux approved an agreement between the Federal District government and the federal government to restructure Banco de Brasília (BRB), including a R$3 billion credit line from Caixa Econômica Federal, Jornal da Manhã reported on Dec. 19. About R$24 billion in obligations would leave BRB's balance sheet under the plan, replacing an earlier R$6.6 billion FGC loan scheme that never took effect; the deal still depends on adhesion by five courts of justice.",
+    "ja": "ブラジル最高裁のルイス・フックス判事は、連邦区政府と連邦政府によるブラジリア銀行（BRB）再建合意を承認した。カイシャ・エコノミカ・フェデラルからの30億レアルの融資枠を含むと12月19日に報じられた。約240億レアルの債務がBRBの貸借対照表から外れる計画で、実現しなかった当初の66億レアルのFGC融資案に代わる。5つの司法裁判所の参加が条件となる。"
+   },
+   "sources": [
+    "Jornal da Manhã",
+    "The News CC"
+   ]
+  },
+  {
+   "id": "mali-army-claims-1500-fighters-six-weeks-dec19",
+   "region": "Africa",
+   "place": "Mali",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Mali army claims more than 1,500 fighters put out of combat in six weeks",
+    "ja": "マリ軍、6週間で戦闘員1,500人超を戦闘不能にしたと主張"
+   },
+   "summary": {
+    "en": "Mali's armed forces said on Dec. 19 that operations from Nov. 1 to Dec. 14 put more than 1,500 \"terrorists\" out of combat, with 366 airstrikes and 1,254 air sorties totalling over 4,200 flight hours, 8 bases, 134 vehicles and 1,130 motorcycles destroyed, and 42 hostages freed. The figures are an official claim relayed by the Malian press agency; no independent verification was found.",
+    "ja": "マリ軍は12月19日、11月1日から12月14日までの作戦で「テロリスト」1,500人超を戦闘不能にし、空爆366回、飛行1,254回（4,200時間超）で拠点8か所、車両134台、バイク1,130台を破壊、人質42人を解放したと発表した。マリ通信が伝えた公式主張で、独立した裏付けは確認できていない。"
+   },
+   "sources": [
+    "Medi1 News (FAMa/DIRPA briefing via Agence malienne de presse)"
+   ]
+  },
+  {
+   "id": "france-cost-living-1500-actions-70000-police-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Society / Politics",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "About 3,600 join cost-of-living protests across France as 70,000 police deploy; clashes reported in Toulouse and Marseille",
+    "ja": "フランス各地で生活費抗議、約3,600人参加　警察7万人配置、トゥールーズやマルセイユで衝突",
+    "fr": "France : 70 000 policiers et gendarmes pour quelque 1 500 actions contre la vie chère ; la CGT refuse le rassemblement statique à Paris"
+   },
+   "summary": {
+    "en": "About 3,600 protesters had mobilised across France by 14:00 local time on Dec. 19, including 600 in Paris, against roughly 70,000 deployed police and gendarmes, with city-centre marches banned in Paris and other cities. BFMTV reported unauthorised marches in Marseille and Nantes, tensions in Bordeaux, and tear gas and water cannon in Toulouse; final turnout and arrest totals were not yet published.",
+    "ja": "12月19日14時（現地時間）までにフランス全土で約3,600人が生活費抗議に集まり、うちパリは600人だった。警察・国家憲兵隊約7万人が配置され、パリなどでは市中心部の行進が禁止された。BFMTVはマルセイユやナントでの無許可行進、ボルドーでの緊張、トゥールーズでの催涙ガスと放水を報じた。最終的な参加者数や逮捕者数は未公表。"
+   },
+   "sources": [
+    "i24News",
+    "L'Internaute",
+    "BFMTV",
+    "The Scottish Sun"
+   ]
+  },
   {
    "id": "colombia-rescue-law-senate-chamber-dec18",
    "region": "South America",
@@ -11890,27 +12046,6 @@
     "AP",
     "Al Jazeera",
     "Anadolu"
-   ]
-  },
-  {
-   "id": "france-cost-living-1500-actions-70000-police-dec19",
-   "region": "Europe",
-   "place": "Paris, France",
-   "field": "Society / Politics",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "France deploys 70,000 police for about 1,500 cost-of-living actions; CGT rejects Paris static rally",
-    "ja": "仏、生活費抗議約1,500件に警察・憲兵7万人　CGTはパリ静止集会を拒否",
-    "fr": "France : 70 000 policiers et gendarmes pour quelque 1 500 actions contre la vie chère ; la CGT refuse le rassemblement statique à Paris"
-   },
-   "summary": {
-    "en": "France's tenth cost-of-living mobilisation went ahead on Saturday, Dec. 19, the last weekend before Christmas, with organisers listing about 1,500 actions including some 500 demonstrations. Interior Minister Laurent Nuñez deployed 70,000 police and gendarmes and city-centre marches were banned in several cities. In Paris the République-Nation route was banned and CGT Paris said it would not call supporters to the police-proposed static gathering at Cours de Vincennes.",
-    "ja": "フランスで12月19日、クリスマス前最後の週末に第10回生活費抗議が実施され、主催者側はデモ約500件を含む約1,500件の行動を挙げた。ヌニェス内相は警察・憲兵7万人を配置し、複数都市で中心部行進が禁止された。パリではレピュブリック―ナシオン間の行進が禁止され、CGTパリは警察提案のクール・ド・ヴァンセンヌでの静止集会への参加を呼びかけないと述べた。"
-   },
-   "sources": [
-    "i24News",
-    "L'Internaute"
    ]
   },
   {
