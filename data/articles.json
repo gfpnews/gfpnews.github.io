@@ -1,6 +1,96 @@
 {
  "briefs": [
   {
+   "id": "india-nia-arrests-unlf-jiribam-dec19",
+   "region": "Asia",
+   "place": "Jiribam, Manipur, India",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "NIA arrests UNLF member in Jiribam killings case (Aaj Tak, single source)",
+    "ja": "インドNIA、ジリバム殺害事件でUNLF構成員を逮捕（Aaj Tak、単独ソース）"
+   },
+   "sources": [
+    "Aaj Tak"
+   ]
+  },
+  {
+   "id": "ghana-ndc-elects-president-9500-dec19",
+   "region": "Africa",
+   "place": "Accra, Ghana",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Ghana ruling NDC elects new national president before about 9,500 delegates in Accra; winner not yet reported (Maliweb, single source)",
+    "ja": "ガーナ与党NDC、アクラで約9,500人の代議員前に新党首選出　当選者は未報（Maliweb、単独ソース）"
+   },
+   "sources": [
+    "Maliweb"
+   ]
+  },
+  {
+   "id": "eu-sahel-tailored-approach-aes-dec19",
+   "region": "Africa",
+   "place": "Brussels, Belgium / Sahel",
+   "field": "Diplomacy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nine EU capitals and Kallas push tailored approach to Mali, Niger and Burkina Faso as France ends bilateral AFD aid there (Maliweb, single source)",
+    "ja": "EU9か国首都とカラス氏、マリ・ニジェール・ブルキナファソへの個別アプローチ推進　仏はAFD二国間援助終了へ（Maliweb、単独ソース）"
+   },
+   "sources": [
+    "Maliweb"
+   ]
+  },
+  {
+   "id": "germany-ifo-export-expectations-21-dec19",
+   "region": "Europe",
+   "place": "Munich, Germany",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German export expectations fall to 2.1 points in December from 9.1 in November, Ifo says (dpa, single chain)",
+    "ja": "ドイツ輸出期待指数、12月は2.1ポイントに低下（11月9.1）　Ifo（dpa、単独チェーン）"
+   },
+   "sources": [
+    "dpa via NZZ"
+   ]
+  },
+  {
+   "id": "drc-imf-reviews-755m-dec19",
+   "region": "Africa",
+   "place": "Kinshasa, DR Congo",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "IMF completes two programme reviews for DR Congo, unlocking about $755 million (Maliweb, single source)",
+    "ja": "IMF、コンゴ民主共和国向け2件のプログラム審査完了　約7億5,500万ドル拠出へ（Maliweb、単独ソース）"
+   },
+   "sources": [
+    "Maliweb"
+   ]
+  },
+  {
+   "id": "spain-high-speed-rail-interrupted-diane-dec19",
+   "region": "Europe",
+   "place": "Toledo province, Spain",
+   "field": "Transport / Weather",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Madrid-Andalusia high-speed rail interrupted two days after reopening as Storm Diane winds cut catenary power (EFE, single chain)",
+    "ja": "マドリード〜アンダルシア高速鉄道、再開2日後に再び運休　嵐ディアーヌの強風で架線停電（EFE、単独チェーン）"
+   },
+   "sources": [
+    "EFE via Infobae"
+   ]
+  },
+  {
    "id": "indonesia-jakarta-flood-31-rt-dec19",
    "region": "Asia",
    "place": "Jakarta, Indonesia",
@@ -11158,9 +11248,133 @@
    ]
   }
  ],
- "edition": "2026-12-20 01:41 JST",
+ "edition": "2026-12-20 02:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-ilsky-refinery-ninth-strike-dec19",
+   "region": "Europe",
+   "place": "Ilsky, Krasnodar Krai, Russia",
+   "field": "War / Energy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ukraine says it struck Ilsky oil refinery for ninth time in 2026",
+    "ja": "ウクライナ、イルスキー製油所を2026年9回目の攻撃と発表"
+   },
+   "summary": {
+    "en": "Ukraine's General Staff confirmed a strike on the Ilsky oil refinery in Russia's Krasnodar Krai on the night of Dec. 18-19, after explosions and fires were reported in the Seversky district; the plant processes about 6.6 million tonnes of oil a year. RBC-Ukraine reported it as the ninth strike on the refinery in 2026 and the third in just over a month. Russian casualty or damage figures were not independently confirmed.",
+    "ja": "ウクライナ軍参謀本部は、12月18日夜から19日にかけてロシア・クラスノダール地方のイルスキー製油所を攻撃したと確認した。セベルスキー地区では爆発と火災が報告された。同製油所の処理能力は年約660万トン。RBCウクライナは2026年9回目、1か月余りで3回目の攻撃と報じた。ロシア側の死傷・被害の数字は独立に確認されていない。"
+   },
+   "sources": [
+    "Ukrainska Pravda (General Staff)",
+    "RBC-Ukraine"
+   ]
+  },
+  {
+   "id": "singapore-first-f35b-unveiled-texas-dec19",
+   "region": "Asia",
+   "place": "Fort Worth, Texas, United States / Singapore",
+   "field": "Defence",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Singapore unveils first F-35B as it builds 20-jet stealth fleet",
+    "ja": "シンガポール、初のF-35Bを公開　ステルス機20機体制へ"
+   },
+   "summary": {
+    "en": "Singapore rolled out the first of 12 F-35B jets on order, alongside eight F-35As, at Lockheed Martin's Fort Worth plant on Dec. 19, the defence ministry said; aircrew training is to begin in the United States in 2027 and F-16s are to retire from the mid-2030s. A cited US report put the acquisition and related equipment at about $4.06 billion.",
+    "ja": "シンガポールは12月19日、発注済みF-35B 12機の初号機を、F-35A 8機と並ぶ体制の一環として、テキサス州フォートワースのロッキード・マーティン工場で公開したと国防省が発表した。搭乗員訓練は2027年に米国で始まり、F-16は2030年代半ばから退役する。引用された米国の報告では取得と関連装備は約40億6,000万ドルとされる。"
+   },
+   "sources": [
+    "Channel NewsAsia (MINDEF)",
+    "The Straits Times"
+   ]
+  },
+  {
+   "id": "spain-gls-cyberattack-personal-data-dec19",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Technology / Cyber",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Parcel firm GLS Spain says cyberattack exposed recipients' names, addresses, emails and phone numbers",
+    "ja": "スペインの宅配GLS、サイバー攻撃で受取人の氏名・住所・メール・電話番号流出と発表"
+   },
+   "summary": {
+    "en": "GLS Spain said on Dec. 19 that attackers gained unauthorised access to its extranet, used by some business clients to manage shipments, and extracted personal data of some parcel recipients and suppliers, including names, postal addresses, emails and phone numbers; it did not mention passwords or bank data and did not say how many people were affected. The company said the incident was contained, notified Spain's data-protection agency, and warned of possible impersonation fraud during the Christmas campaign.",
+    "ja": "スペインの宅配会社GLS Spainは12月19日、攻撃者が一部法人顧客が配送管理に使うエクストラネットに不正アクセスし、受取人や取引先の一部の氏名、住所、メールアドレス、電話番号を抽出したと発表した。パスワードや銀行情報への言及はなく、影響人数も明らかにしていない。同社は事態を封じ込め、スペインのデータ保護機関に通知したとし、クリスマス商戦期のなりすまし詐欺に注意を呼びかけた。"
+   },
+   "sources": [
+    "El País",
+    "EFE via El País",
+    "Infobae (Europa Press)"
+   ]
+  },
+  {
+   "id": "us-beyond-meat-founder-ceo-exits-dec18",
+   "region": "North America",
+   "place": "El Segundo, California, United States",
+   "field": "Economy / Business",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Beyond Meat founder Ethan Brown exits as CEO after 17 years; about 38 jobs cut",
+    "ja": "ビヨンド・ミート創業者イーサン・ブラウンCEO退任　約38人削減へ"
+   },
+   "summary": {
+    "en": "Beyond Meat said on Dec. 18 that founder Ethan Brown, chief executive since founding the plant-based food maker in 2009, stepped down effective Dec. 17, with chief operating officer Brijesh Krishnaswamy as interim president and CEO; Brown's employment ends Dec. 23. The company also approved cutting about 38 North America jobs, roughly 7% of its global workforce, after third-quarter revenue fell 8.1% to $64.5 million.",
+    "ja": "ビヨンド・ミートは12月18日、2009年の創業以来CEOを務めた創業者イーサン・ブラウン氏が12月17日付で退任し、最高執行責任者のブリジェシュ・クリシュナスワミ氏が暫定社長兼CEOに就いたと発表した。ブラウン氏の雇用は12月23日に終了する。同社は第3四半期売上が8.1％減の6,450万ドルとなったことを受け、北米で約38人（全従業員の約7％）の削減も承認した。"
+   },
+   "sources": [
+    "Reuters",
+    "Wall Street Journal",
+    "Food Dive"
+   ]
+  },
+  {
+   "id": "india-sri-lanka-odi-gill-kohli-273-dec19",
+   "region": "Asia",
+   "place": "Ahmedabad, India",
+   "field": "Sport / Cricket",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Gill 172 and Kohli 107 power India to nine-wicket ODI win over Sri Lanka, series 2-1",
+    "ja": "ギル172点、コーリ107点　インドがスリランカに9ウィケット勝ちでシリーズ2勝1敗"
+   },
+   "summary": {
+    "en": "Captain Shubman Gill (172 not out) and Virat Kohli (107 not out, his 57th ODI century) shared an unbroken 273-run partnership, India's highest in an ODI chase, as India reached 314 for 1 in 47.2 overs to beat Sri Lanka (311 for 5, Kusal Mendis 108) by nine wickets in Ahmedabad on Dec. 19 and take the series 2-1 before about 95,000 fans.",
+    "ja": "主将シュブマン・ギル（172点ノットアウト）とビラート・コーリ（107点ノットアウト、ODI通算57回目のセンチュリー）が無敗の273点パートナーシップ（インドのODI追撃で最高）を築き、インドは12月19日にアフマダーバードで311点のスリランカ（クサル・メンディス108点）を47.2オーバーで314対1と上回り、9ウィケット勝ちでシリーズを2勝1敗とした。観客は約9万5,000人。"
+   },
+   "sources": [
+    "Reuters",
+    "PTI via The Tribune",
+    "ANI via The Tribune"
+   ]
+  },
+  {
+   "id": "japan-himeji-boar-bites-three-dec19",
+   "region": "Asia",
+   "place": "Himeji, Hyogo, Japan",
+   "field": "Society / Wildlife",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Wild boar bites three people in Himeji residential streets before being culled",
+    "ja": "姫路の住宅街でイノシシが3人をかむ　猟友会が駆除"
+   },
+   "summary": {
+    "en": "A male wild boar about 1.3 metres long and 90 kg bit three people in their 70s and 80s in residential streets of Shirahama, Himeji, around noon on Dec. 19; a fourth person, a cyclist in her 60s, fell but was unhurt. The three were taken to hospital with light injuries, and a local hunters association culled the animal about an hour later.",
+    "ja": "体長約1.3メートル、体重約90キロの雄イノシシが12月19日正午ごろ、姫路市白浜町の住宅街で70〜80代の男女3人をかんだ。自転車の60代女性も驚いて転倒したがけがはなかった。3人は軽傷で病院に運ばれ、イノシシは約1時間後に地元猟友会に駆除された。"
+   },
+   "sources": [
+    "Kobe Shimbun",
+    "FNN Prime Online",
+    "Sankei Shimbun"
+   ]
+  },
   {
    "id": "colombia-displacement-929m-court-dec19",
    "region": "South America",
