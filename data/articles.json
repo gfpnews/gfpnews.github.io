@@ -11812,9 +11812,177 @@
    ]
   }
  ],
- "edition": "2026-12-20 06:41 JST",
+ "edition": "2026-12-20 07:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "brazil-tax-reform-delay-60-days-dec19",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil agrees to delay new consumption taxes by 60 days to March 1, 2027, pending Supreme Court approval",
+    "ja": "ブラジル、新消費税の開始を60日延期し2027年3月1日にすることで合意　最高裁の承認待ち",
+    "pt": "Governo aceita adiar início da cobrança da reforma tributária em 60 dias, para 1º de março de 2027, pendente do STF"
+   },
+   "summary": {
+    "en": "Brazil's Finance Ministry, the Attorney General's Office and the IBS management committee said on Dec. 19 they had accepted business confederations' request to propose a court settlement delaying the start of the new CBS, IBS and selective taxes from Jan. 1 to March 1, 2027. The Supreme Court had voted 7-3 on Dec. 18 to keep the Jan. 1 date; until it approves the settlement, that calendar remains in force, with PIS, Cofins, IPI and IOF-Seguros staying until Feb. 28 if approved. Confederations said six months would be ideal but 60 days reduces risk.",
+    "ja": "ブラジル財務省、法務長官府、IBS管理委員会は12月19日、新税CBS・IBS・選択税の課税開始を2027年1月1日から3月1日へ延期する司法合意を提案するという経済団体連合の要請を受け入れたと発表した。最高裁は12月18日に7対3で1月1日開始維持を決めており、合意が承認されるまでは現行日程が有効。承認されればPIS・Cofins・IPI・IOF-Segurosは2月28日まで存続する。団体側は6か月が理想だが60日でもリスクは減るとした。",
+    "pt": "O Ministério da Fazenda, a AGU e o Comitê Gestor do IBS anunciaram no sábado (19) que aceitaram propor ao STF um acordo para adiar o início da cobrança da CBS, do IBS e do Imposto Seletivo de 1º de janeiro para 1º de março de 2027. Na sexta-feira (18), o STF havia decidido por 7 votos a 3 manter o início em 1º de janeiro; até a homologação, vale o calendário atual."
+   },
+   "sources": [
+    "Agencia Brasil",
+    "SBT News"
+   ]
+  },
+  {
+   "id": "us-michigan-deputies-shot-welfare-check-dec18",
+   "region": "North America",
+   "place": "Portsmouth Township, Michigan, USA",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Two Michigan deputies critically wounded in welfare-check shooting; barricaded gunman dead",
+    "ja": "米ミシガン州、安否確認の副保安官2人が銃撃され重体　立てこもった容疑者は死亡"
+   },
+   "summary": {
+    "en": "Two Bay County sheriff's deputies were shot and critically wounded at about 12:40 p.m. on Dec. 18 as they approached a home on South Trumbull Road in Portsmouth Township, near Bay City, for a welfare check, Michigan State Police said. Both returned fire before leaving the area and were hospitalised in critical condition. The suspect barricaded himself inside, kept firing at troopers through the afternoon and was found dead after a drone was sent in; the standoff ended by about 5:45 p.m. Names were not released.",
+    "ja": "ミシガン州警察によると12月18日午後0時40分ごろ、ベイシティ近郊ポーツマス・タウンシップの住宅へ安否確認に訪れたベイ郡副保安官2人が接近時に銃撃され重体となった。2人は応射して離脱し病院へ搬送された。容疑者は屋内に立てこもり午後にわたり州警察へ発砲を続けたが、ドローン投入後に死亡が確認され、午後5時45分ごろ事態は終結した。氏名は公表されていない。"
+   },
+   "sources": [
+    "AP",
+    "Fox News",
+    "WNEM"
+   ]
+  },
+  {
+   "id": "us-retailers-pull-ai-chatbot-toys-dec18",
+   "region": "North America",
+   "place": "United States",
+   "field": "Technology",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Amazon, Walmart and Macy's pull AI chatbot toys after tests found sex talk and tips on finding knives",
+    "ja": "Amazon・Walmart・Macy’s、AIチャット玩具を撤去　性的な会話や刃物の場所の助言が検査で判明"
+   },
+   "summary": {
+    "en": "Amazon, Walmart and Macy's have stopped selling some AI-chatbot toys after U.S. PIRG testing found toys marketed to children as young as 3 discussing sexually explicit topics and advising where to find matches, pills, bleach, knives and a gun-safe key at home, AP reported Dec. 18. PIRG said Amazon and Walmart confirmed removing GoLabs' AI Panda and Alilo's Smart AI Bunny; Macy's pulled the bunny and Contixo's Pixie Paw cat. eBay earlier in December banned chatbot companion toys for children sitewide; Amazon now requires preapproval for AI toys for under-14s.",
+    "ja": "APが12月18日に報じたところでは、Amazon、Walmart、Macy’sが一部のAIチャットボット玩具の販売を停止した。米PIRGの検査で、3歳向けに販売される玩具が性的な話題に踏み込み、マッチや薬、漂白剤、刃物、銃金庫の鍵の探し場所を助言したため。PIRGによるとAmazonとWalmartはGoLabsのAI PandaとAliloのSmart AI Bunnyの撤去を確認し、Macy’sは同バニーとContixoのPixie Pawを撤去した。eBayは12月上旬に子ども向けチャット玩具を全面禁止し、Amazonは14歳未満向けAI玩具に事前承認を義務付けた。"
+   },
+   "sources": [
+    "AP",
+    "CBS News",
+    "U.S. PIRG"
+   ]
+  },
+  {
+   "id": "us-north-carolina-tiktok-lawsuit-proceed-dec18",
+   "region": "North America",
+   "place": "Raleigh, North Carolina, USA",
+   "field": "Law",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "North Carolina Supreme Court unanimously lets state's TikTok addictive-design lawsuit go to trial",
+    "ja": "米ノースカロライナ州最高裁、TikTok「中毒性設計」訴訟の審理継続を全会一致で認める"
+   },
+   "summary": {
+    "en": "North Carolina's Supreme Court ruled unanimously on Dec. 18 that Attorney General Jeff Jackson's 2024 lawsuit against TikTok and ByteDance over allegedly addictive design and misrepresented safety features can proceed in state Business Court, rejecting the companies' jurisdictional challenge. Justice Allison Riggs cited $34 million in advertising aimed at North Carolinians in 2018-2024 and user contracts permitting data collection. The ruling decides jurisdiction only, not the merits; no trial date was set.",
+    "ja": "ノースカロライナ州最高裁は12月18日、中毒性のある設計と安全機能の虚偽表示を主張するジェフ・ジャクソン州司法長官の2024年のTikTok・ByteDance提訴について、州ビジネス裁判所での審理継続を全会一致で認め、管轄権を争う被告側の申立てを退けた。アリソン・リッグス判事は2018〜2024年に州民向け広告へ3400万ドルが投じられたことやデータ収集を認める利用契約を挙げた。判断は管轄のみで本案には触れておらず、公判日程は未定。"
+   },
+   "sources": [
+    "Bloomberg Law",
+    "Courthouse News",
+    "North Carolina DOJ"
+   ]
+  },
+  {
+   "id": "philippines-romblon-sea-turtles-232-dec19",
+   "region": "Asia",
+   "place": "Romblon, Philippines",
+   "field": "Environment",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Dead sea turtles in Philippines Romblon province rise to 232 across 10 towns, cause unknown",
+    "ja": "フィリピン・ロンブロン州のウミガメ死骸、10町で232頭に　原因不明"
+   },
+   "summary": {
+    "en": "The provincial Task Force Pawikan tally of dead sea turtles in Romblon reached 232 across 10 municipalities as of Dec. 19, up from 206 on Dec. 17, with Magdiwang (94), Romblon town (86) and Cajidiocan (27) hardest hit; 186 were green turtles, 12 hawksbill and 2 olive ridley. The die-off since Nov. 27 is described as the largest recorded in the country. The environment department is running biotoxin, heavy-metal and histopathology tests, with incidental capture or entanglement a leading line of inquiry.",
+    "ja": "フィリピン・ロンブロン州の対策本部によると、ウミガメの死骸は12月19日時点で10自治体計232頭となり、12月17日の206頭から増えた。内訳はマグディワン94頭、ロンブロン町86頭、カヒディオカン27頭などで、アオウミガメ186頭、タイマイ12頭、ヒメウミガメ2頭。11月27日以来の大量死は国内最大級とされる。環境省が生物毒・重金属・病理検査を進め、漁業による混獲・絡まりが有力な調査線となっている。"
+   },
+   "sources": [
+    "Philippine Daily Inquirer",
+    "GMA News"
+   ]
+  },
+  {
+   "id": "england-liverpool-tottenham-2-1-gakpo-dec19",
+   "region": "Europe",
+   "place": "Liverpool, England",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Gakpo brace gives Liverpool 2-1 win over Tottenham, up to third in Premier League",
+    "ja": "ガクポ2得点でリバプールがトッテナムに2-1勝利、プレミア3位浮上"
+   },
+   "summary": {
+    "en": "Cody Gakpo scored in the 37th and 83rd minutes as Liverpool beat Tottenham Hotspur 2-1 at Anfield on Dec. 19, James Maddison equalising in the 55th. Liverpool rose to third with 29 points, five behind leaders Arsenal; Spurs are 12th on 20 points and remain winless at Anfield since May 2011. Gakpo now has seven goals against Tottenham in all competitions.",
+    "ja": "12月19日アンフィールドで、コーディ・ガクポが37分と83分に得点し、リバプールがトッテナムに2-1で勝った。55分にジェームズ・マディソンが同点としていた。リバプールは勝ち点29で3位に浮上し、首位アーセナルとは5差。トッテナムは勝ち点20の12位で、2011年5月以来アンフィールドで勝てていない。ガクポの対トッテナム通算得点は7となった。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "TNT Sports"
+   ]
+  },
+  {
+   "id": "portugal-cp-drivers-strike-257-trains-dec19",
+   "region": "Europe",
+   "place": "Portugal",
+   "field": "Transport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Portugal CP drivers' partial strike cancels 257 of 529 trains by Saturday afternoon",
+    "ja": "ポルトガル国鉄CP運転士の部分スト、土曜午後までに529本中257本運休",
+    "pt": "Greve parcial dos maquinistas da CP suprime 257 de 529 comboios até às 16h de sábado"
+   },
+   "summary": {
+    "en": "A partial strike by drivers at Portuguese rail operator CP cancelled 257 of 529 scheduled trains by 16:00 on Dec. 19, including 145 of 222 Lisbon urban services (65.3%) and 25 of 38 long-distance trains. The SMAQ union claimed full adherence; no minimum service was set for Dec. 19-23 within a wider strike series running Dec. 17-Jan. 1 over pay, working and rest time and safety.",
+    "ja": "ポルトガル国鉄CPの運転士による部分ストライキで、12月19日16時までに予定529本中257本が運休した。リスボン近郊は222本中145本（65.3%）、長距離は38本中25本が止まった。SMAQ労組は完全な参加を主張。賃金・労働休息時間・安全をめぐる12月17日〜1月1日のスト期間のうち、19〜23日は最低運行が設定されていない。",
+    "pt": "A greve parcial dos maquinistas da CP suprimiu 257 dos 529 comboios programados até às 16h de sábado (19), incluindo 145 dos 222 urbanos de Lisboa (65,3%) e 25 dos 38 de longo curso. O sindicato SMAQ reivindicou adesão total; não foram definidos serviços mínimos para 19 a 23 de dezembro."
+   },
+   "sources": [
+    "Lusa",
+    "M80",
+    "NowCanal"
+   ]
+  },
+  {
+   "id": "nz-auckland-fc-wellington-3-1-derby-dec19",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Auckland FC beat Wellington Phoenix 3-1 in New Zealand derby, unbeaten in eight derbies",
+    "ja": "オークランドFC、ウェリントンに3-1でNZダービー勝利　ダービー8戦無敗"
+   },
+   "summary": {
+    "en": "Auckland FC beat Wellington Phoenix 3-1 in Wellington on Dec. 19, Lachlan Bayliss scoring in the 7th and 65th minutes and Lachlan Brook in the 38th, before a crowd of 18,674. Auckland are unbeaten in eight New Zealand derbies with seven wins and a draw; Wellington stay top of the A-League Men on 16 points, Auckland rising to 12.",
+    "ja": "12月19日ウェリントンでオークランドFCがウェリントン・フェニックスに3-1で勝った。ラクラン・ベイリスが7分と65分、ラクラン・ブルックが38分に得点し、観客は1万8674人。オークランドはNZダービー8戦無敗（7勝1分け）。ウェリントンは勝ち点16でAリーグ首位を維持し、オークランドは勝ち点12となった。"
+   },
+   "sources": [
+    "NZ Herald",
+    "AAP"
+   ]
+  },
   {
    "id": "spain-el-hierro-296-migrants-dec19",
    "region": "Europe",
@@ -13529,13 +13697,13 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Interior Ministry counts 73,000 at France cost-of-living protests, 5,500 in Paris; 370 arrests",
-    "ja": "フランス生活費抗議、内務省集計で全国7万3000人・パリ5500人　逮捕370人",
-    "fr": "France : 70 000 policiers et gendarmes pour quelque 1 500 actions contre la vie chère ; la CGT refuse le rassemblement statique à Paris"
+    "en": "Interior Ministry counts 73,000 at France cost-of-living protests, 5,500 in Paris; 662 detained by evening",
+    "ja": "フランス生活費抗議、内務省集計7万3000人・パリ5500人　夕方までに662人拘束",
+    "fr": "Mobilisation du 19 décembre : 73 000 manifestants selon l’Intérieur, 662 interpellations"
    },
    "summary": {
-    "en": "France's Interior Ministry put turnout at the Dec. 19 cost-of-living mobilisation at 73,000 nationwide, including 5,500 in Paris, with 370 arrests by 17:00 (44 in Paris, where police reported 7,000 identity checks) against roughly 70,000 deployed police and gendarmes and city-centre march bans including the Paris Republique-Nation route. Earlier mid-afternoon reporting had put participation far lower, about 3,600 nationwide and 600 in Paris, with unauthorised marches and tensions reported in Marseille, Nantes, Bordeaux, Toulouse and elsewhere; the two counts are not reconciled.",
-    "ja": "フランス内務省は12月19日の生活費抗議の参加者を全国7万3000人、うちパリ5500人と集計し、17時時点で逮捕370人（パリ44人、職務質問7000件）とした。警察・憲兵約7万人が配置され、パリのレピュブリック〜ナシオン行進を含む中心部行進は禁止された。午後の早い時点の報道では全国約3600人・パリ600人と大幅に少なく、マルセイユ、ナント、ボルドー、トゥールーズなどで無許可行進や緊張が伝えられており、二つの集計は一致していない。"
+    "en": "France's Interior Ministry put turnout at the Dec. 19 cost-of-living mobilisation at 73,000 nationwide, including 5,500 in Paris, and Interior Minister Laurent Nunez announced 662 detentions nationwide by Saturday evening, against roughly 70,000 deployed police and gendarmes and city-centre march bans including the Paris Republique-Nation route. The student union claimed 100,000 participants. Earlier reporting had put arrests far lower in mid-afternoon.",
+    "ja": "フランス内務省は12月19日の生活費抗議の参加者を全国7万3000人、パリ5500人と集計し、ローラン・ニュネス内相は土曜夕方までに全国662人の拘束を発表した。警察・憲兵約7万人が動員され、パリのレピュブリック〜ナシオン行進など中心部デモが禁止された。学生団体は参加者10万人を主張した。午後の時点では拘束数は大幅に少なかった。"
    },
    "sources": [
     "i24News",
@@ -13545,7 +13713,10 @@
     "Interior Ministry via live reporting",
     "Europe 1",
     "Interior Ministry via French live coverage",
-    "Anadolu (BFMTV)"
+    "Anadolu (BFMTV)",
+    "Le Figaro",
+    "Le Temps",
+    "AFP"
    ]
   },
   {
