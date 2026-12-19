@@ -1,6 +1,52 @@
 {
  "briefs": [
   {
+   "id": "japan-jr-east-azusa-kaiji-snow-cancellations-dec20",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Weather / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "JR East to cancel 18 Azusa/Kaiji limited expresses on Dec. 20 for snow; Ome Line partly suspended after 18:00 (single source)",
+    "ja": "JR東日本、大雪で12月20日に特急あずさ・かいじ18本を計画運休へ（単一出典）"
+   },
+   "sources": [
+    "NTV News NNN"
+   ]
+  },
+  {
+   "id": "thailand-myanmar-mines-arsenic-china-dec19",
+   "region": "Asia",
+   "place": "Chiang Rai, Thailand",
+   "field": "Environment / Diplomacy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand hands China data on 50 Myanmar mines linked to river arsenic at 0.284 mg/L, about 28 times standard (secondary reporting)",
+    "ja": "タイ、河川ヒ素汚染に関連するミャンマー鉱山50件のデータを中国に引き渡し（二次報道）"
+   },
+   "sources": [
+    "Matichon via Thaigest",
+    "Bangkok Scoop"
+   ]
+  },
+  {
+   "id": "south-africa-blood-stocks-3-days-dec19",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Health",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa blood stocks at 3 days against 8-day target; hospitals using about 4,000 units a day (single chain)",
+    "ja": "南アフリカ、血液在庫が目標8日分に対し3日分に低下（単一系統）"
+   },
+   "sources": [
+    "Channel Africa / SABC"
+   ]
+  },
+  {
    "id": "us-lake-america-lawsuit-dec18",
    "region": "Americas",
    "place": "Rochester, United States",
@@ -10926,9 +10972,92 @@
    ]
   }
  ],
- "edition": "2026-12-19 23:41 JST",
+ "edition": "2026-12-20 00:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "france-sfr-split-2035bn-binding-deal-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Business / Telecom",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bouygues, Free and Orange sign binding €20.35 billion deal to split French operator SFR",
+    "ja": "仏SFRをブイグ・フリー・オレンジが分割買収へ、203億5千万ユーロの拘束力ある合意"
+   },
+   "summary": {
+    "en": "Bouygues Telecom, Free-Iliad and Orange signed a binding agreement with Altice France on Dec. 19 to jointly buy SFR at a €20.35 billion enterprise value, with €750 million payable on signing. The split is about 42% Bouygues, 31% Free and 27% Orange; closing could come by end-2027 and still needs competition approval, with no certainty of completion.",
+    "ja": "ブイグ・テレコム、フリー（イリアド）、オレンジは12月19日、アルティス・フランスと、通信事業者SFRを企業価値203億5,000万ユーロで共同買収する拘束力のある合意に署名した。署名時に7億5,000万ユーロが支払われる。分割比率はブイグ約42％、フリー31％、オレンジ27％で、完了は2027年末までの見込みだが競争当局の承認が必要で、成立は保証されていない。"
+   },
+   "sources": [
+    "Reuters",
+    "Le Monde",
+    "GlobeNewswire joint release"
+   ]
+  },
+  {
+   "id": "brazil-banco-master-brb-freeze-r995m-dec19",
+   "region": "Americas",
+   "place": "Brasília, Brazil",
+   "field": "Finance / Justice",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil Supreme Court freezes up to R$995 million in Banco Master/BRB fraud case",
+    "ja": "ブラジル最高裁、バンコ・マスター／BRB不正事件で最大9億9,500万レアルを凍結"
+   },
+   "summary": {
+    "en": "Supreme Court Justice André Mendonça granted a Federal Police request to freeze up to R$995 million in assets of suspects in alleged BRB-Banco Master irregularities, including former Federal District governor Ibaneis Rocha and former Master owner Daniel Vorcaro, in a measure revealed Dec. 18 and reported Dec. 19. The sum matches what BRB disbursed to Master in two private capital-increase operations; the freeze covers property, vehicles, aircraft, jewellery and crypto assets.",
+    "ja": "連邦最高裁のアンドレ・メンドンサ判事は、BRBとバンコ・マスターをめぐる不正疑惑の関係者について、連邦警察の要請を受け最大9億9,500万レアルの資産凍結を認めた。対象には元連邦区知事イバネイス・ロシャ氏やマスター元所有者ダニエル・ヴォルカロ氏らが含まれ、措置は18日に判明し19日に報じられた。金額はBRBが2件の私募増資でマスターに拠出した額に一致し、不動産、車両、航空機、宝飾品、暗号資産が対象。"
+   },
+   "sources": [
+    "g1/Globo",
+    "Jornal da Manhã",
+    "PNBA"
+   ]
+  },
+  {
+   "id": "germany-ice-train-car-potsdam-two-killed-dec19",
+   "region": "Europe",
+   "place": "Potsdam, Germany",
+   "field": "Transport / Accident",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Two killed as ICE train hits car at level crossing near Potsdam; about 120 on train unhurt",
+    "ja": "ポツダム近郊でICE列車が踏切の車と衝突、2人死亡　乗客約120人は無事"
+   },
+   "summary": {
+    "en": "ICE 655 from Bonn to Berlin hit a car at a level crossing between Potsdam and Werder around midnight on Dec. 18-19; both occupants of the car died. None of the roughly 120 people on the train were injured, though the power car derailed and a key east-west route was blocked during pre-Christmas travel.",
+    "ja": "ボン発ベルリン行きICE655列車が12月18日深夜から19日にかけて、ポツダムとヴェルダーの間の踏切で車と衝突し、車の2人が死亡した。列車の約120人にけがはなかったが、動力車が脱線し、クリスマス前の東西主要路線が遮断された。"
+   },
+   "sources": [
+    "Süddeutsche Zeitung (dpa)",
+    "NZZ (dpa)"
+   ]
+  },
+  {
+   "id": "mexico-uif-freeze-nuevo-leon-18bn-pesos-dec19",
+   "region": "Americas",
+   "place": "Nuevo León, Mexico",
+   "field": "Politics / Finance",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mexico financial intelligence unit freezes over 1.8 billion pesos in Nuevo León, papers report",
+    "ja": "メキシコ金融情報機関、ヌエボレオン州で18億ペソ超を凍結と報道"
+   },
+   "summary": {
+    "en": "Mexico's financial intelligence unit UIF froze more than 1.8 billion pesos belonging to two individuals and two companies in Nuevo León, added to the blocked-persons list at the request of the federal audit office ASF over alleged irregularities in public funds, Saturday front pages reported on Dec. 19; about 1.7 billion pesos is linked to a real-estate firm. Governor Samuel García claimed a court injunction freed the funds, but reporting says the injunction does not order their release.",
+    "ja": "メキシコの金融情報機関UIFは、公的資金の不正疑惑をめぐる連邦監査院ASFの要請で、ヌエボレオン州の個人2人と企業2社の18億ペソ超を凍結し、取引停止者リストに加えたと、12月19日付各紙が報じた。うち約17億ペソは不動産会社に関連する。サムエル・ガルシア州知事は裁判所の差し止めで資金が解放されたと主張したが、報道では差し止めは解放を命じていないとされる。"
+   },
+   "sources": [
+    "La Jornada",
+    "Milenio",
+    "El Financiero"
+   ]
+  },
   {
    "id": "mexico-zapatista-searching-mothers-march-dec19",
    "region": "Americas",
@@ -11647,19 +11776,19 @@
    "place": "Lampedusa, Italy",
    "field": "Migration",
    "date": "2026-12-19",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Lampedusa dinghy death toll rises to 17, all women and children; more feared missing",
-    "ja": "ランペドゥーザ難破、死者17人に　全員女性と子ども、行方不明なお",
+    "en": "Lampedusa migrant death toll rises to 19 after two more bodies recovered; 32 rescued",
+    "ja": "ランペドゥーザ沖移民船難、死者19人に　新たに2遺体収容、32人救助",
     "it": "Lampedusa, sale a 17 il bilancio del naufragio: nove donne e otto bambini"
    },
    "summary": {
-    "en": "Italian firefighters on Saturday recovered 2 more bodies from Friday's wreck off Cala Maluk, raising the toll to 17 — 9 women and 8 children — with 32 rescued from the 8-metre dinghy that left Libya on Wednesday carrying 49 people. Survivors say up to 5 more relatives are unaccounted for, so the toll may rise; some outlets still carried 16 pending confirmation.",
-    "ja": "イタリア・ランペドゥーザ島沖で18日未明に岩礁へ衝突したゴムボートの死者は19日、遺体2体が追加収容され女性9人・子ども8人の計17人となった。リビアを水曜に出た49人乗りで32人が救助されたが、最大5人の行方不明が訴えられており、死者は増える可能性がある。"
+    "en": "Rescuers recovered two more bodies on Dec. 19, raising deaths to 19 - nine women, nine children and one teenager, the Italian coast guard said - after an 8-metre dinghy from Libya hit rocks near Cala Maluk shortly after midnight on Dec. 18. Thirty-two people were rescued; passengers were from Ethiopia, Ghana, Nigeria, Sudan and Somalia.",
+    "ja": "救助隊は12月19日に新たに2遺体を収容し、死者は女性9人、子ども9人、10代1人の計19人になったとイタリア沿岸警備隊が発表した。リビア発の8メートル級ゴムボートが18日深夜過ぎにカラ・マルク付近の岩礁に衝突したもので、32人が救助された。乗客はエチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身。"
    },
    "sources": [
-    "AFP",
-    "EFE"
+    "CNN",
+    "AFP via SWI swissinfo"
    ]
   },
   {
@@ -14241,23 +14370,19 @@
    "region": "Europe",
    "place": "Sulina, Romania",
    "field": "Security / Shipping",
-   "date": "2026-12-18",
-   "tag": "OFFICIAL",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
    "headline": {
-    "en": "Drones hit three merchant ships off Romania's Sulina; tanker captain missing, six jets scrambled",
-    "ja": "ルーマニア沖スリナで商船3隻にドローン命中、タンカー船長行方不明、戦闘機6機緊急発進"
+    "en": "Romania and EU blame Russia for drone strikes on three merchant ships off Sulina; captain missing",
+    "ja": "ルーマニアとEU、スリナ沖商船3隻へのドローン攻撃をロシアの仕業と非難　船長行方不明"
    },
    "summary": {
-    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made. Search continued overnight into Dec. 19 with the captain still officially missing; reports of an afternoon rescue were unconfirmed. The GMA Sultan had 16 crew (15 Syrians and one Egyptian), fire aboard and radio contact lost, with a rescue vessel dispatched. Later reports said the GMA Sultan fire was out at 21:39 local time on Dec. 18 and all 16 crew were back aboard by 22:10; the Oris Sofi captain remained missing, with one conflicting report of a rescue unconfirmed by officials. Later reports put the GMA Sultan crew at 16 (15 Syrians and 1 Egyptian) carrying steel wire from Turkey, with no casualties on the Queen B II; the Oris Sofi captain remained missing (Spotmedia, News.ro, Dec. 19).",
-    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。 捜索は12月19日未明まで続き、船長は公式には行方不明のまま。午後に救助されたとの報道は未確認。GMA Sultanは乗員16人（シリア人15人、エジプト人1人）で火災が発生し無線連絡が取れず、救助船が派遣された。 その後の報道では、GMA Sultanの火災は18日現地21:39に鎮火し、22:10までに乗員16人全員が船に戻った。Oris Sofi船長は依然行方不明で、救助されたとの一報は当局未確認。その後の報道では、GMAスルタン号の乗組員は16人（シリア人15人、エジプト人1人）でトルコから鋼線を輸送中、クイーンB II号に死傷者はなし。オリス・ソフィ号の船長は依然行方不明（Spotmedia、News.ro、19日）。"
+    "en": "President Nicușor Dan said on Dec. 19 the drones that hit three merchant ships near the Sulina Canal on Dec. 18 were Russian, launched from Crimea; European Council President António Costa condemned the attacks the same day. Two ships were in Romanian waters and the third just outside; that vessel's captain was missing and one sailor injured. No Russian response or independent debris verification was in the reports.",
+    "ja": "ニクショル・ダン大統領は12月19日、18日にスリナ運河付近で商船3隻に命中したドローンはクリミアから発射されたロシア製だと述べた。欧州理事会のコスタ議長も同日攻撃を非難した。2隻はルーマニア領海内、1隻はそのすぐ外にあり、その船の船長が行方不明、船員1人が負傷した。ロシア側の反応や残骸の独立検証は報道に含まれていない。"
    },
    "sources": [
-    "Al Jazeera (Dec. 18)",
-    "Reuters via Arab News (Dec. 18)",
-    "Reuters (Dec. 18)",
-    "SeaNews Turkiye (Dec. 18)",
-    "Spotmedia (Dec. 19)",
-    "News.ro (Dec. 19)"
+    "AFP/Reuters via Straits Times",
+    "AFP via Rapporteur"
    ]
   },
   {
