@@ -1,6 +1,53 @@
 {
  "briefs": [
   {
+   "id": "us-f1-student-visas-fall-33pc-dec19",
+   "region": "North America",
+   "place": "United States",
+   "field": "Education / Immigration",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US issued 33.4% fewer F-1 student visas in 2025, down to 259,839; India down 60.5% to 30,317 (IW analysis)",
+    "ja": "米国のF-1学生ビザ発給、2025年は33.4%減の25万9839件　インドは60.5%減の3万317件（IW分析）"
+   },
+   "sources": [
+    "Institut der deutschen Wirtschaft via dts",
+    "Inside Higher Ed"
+   ]
+  },
+  {
+   "id": "gabon-onep-strike-notice-totalenergies-dec19",
+   "region": "Africa",
+   "place": "Libreville, Gabon",
+   "field": "Energy / Labour",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gabon oil union ONEP files strike notice against TotalEnergies with Dec. 29 deadline (single source)",
+    "ja": "ガボンの石油労組ONEP、トタルエナジーズに12月29日期限のスト予告（単独ソース）",
+    "fr": "Gabon : l'ONEP dépose un préavis de grève contre TotalEnergies, échéance le 29 décembre"
+   },
+   "sources": [
+    "Africtelegraph via Energie Plurielle"
+   ]
+  },
+  {
+   "id": "germany-spd-bovenschulte-vice-chair-dec19",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "SPD executive board unanimously nominates Bovenschulte as party vice-chair (single source)",
+    "ja": "独SPD執行部、ボーフェンシュルテ氏を副党首に全会一致で指名（単独ソース）"
+   },
+   "sources": [
+    "OSNA.FM"
+   ]
+  },
+  {
    "id": "angola-housing-39607-dec18",
    "region": "Africa",
    "place": "Luanda, Angola",
@@ -11592,9 +11639,131 @@
    ]
   }
  ],
- "edition": "2026-12-20 04:11 JST",
+ "edition": "2026-12-20 04:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "france-vinci-motorway-concessions-refusal-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Economy / Transport",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France refuses Vinci one-year motorway concession extension to offset higher tax",
+    "ja": "フランス、増税補填として求めたヴァンシの高速道路コンセッション1年延長を拒否",
+    "fr": "Autoroutes : le gouvernement refuse de prolonger d'un an les concessions de Vinci"
+   },
+   "summary": {
+    "en": "Transport Minister Philippe Tabarot told Ouest-France on Dec. 18 there would be no extension of Vinci's motorway concessions, rejecting the operator's Dec. 15 request for one extra year to compensate for a higher long-distance transport infrastructure tax in the 2027 budget bill. The state had already refused Vinci's proposed toll rises, capping increases at about 2.5% on average. Vinci's concessions run to 2032 (Escota), 2034 (Cofiroute) and 2036 (ASF), with expiries from 2031 to be retendered as planned.",
+    "ja": "フィリップ・タバロ運輸相は12月18日、2027年予算案の長距離輸送インフラ税引き上げの補填としてヴァンシが15日に求めた高速道路コンセッション1年延長について「延長はない」とウエスト・フランス紙に述べた。政府はヴァンシの料金値上げ案も既に拒否し、平均約2.5%に抑えた。ヴァンシのコンセッションはエスコタ2032年、コフィルート2034年、ASF2036年までで、2031年以降の満了分は予定通り再入札される。"
+   },
+   "sources": [
+    "AFP via Boursorama",
+    "Ouest-France",
+    "TF1 Info"
+   ]
+  },
+  {
+   "id": "chile-expels-52-migrants-2607-year-dec18",
+   "region": "South America",
+   "place": "Arica / Iquique, Chile",
+   "field": "Migration / Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Chile expels 52 migrants by bus; 2,607 expulsions this year, up 82.3%",
+    "ja": "チリ、移民52人をバスで国外追放　今年の追放は2,607人で82.3%増",
+    "es": "Chile expulsa a 52 migrantes en bus; van 2.607 expulsiones este año, un 82,3% más"
+   },
+   "summary": {
+    "en": "Chile expelled 52 migrants by bus before dawn on Dec. 18 from the Arica y Parinacota and Tarapaca regions — 39 Bolivians and 13 Peruvians, all under expulsion orders; officials said 63.4% had entered through unauthorised crossings and 13.4% were drug-law cases. With 18 more expelled by commercial flights, the week totalled 70 and the year 2,607, of which 2,311 under President Jose Antonio Kast, up 82.3% on 2025. By nationality this year: Colombia 972, Venezuela 666, Bolivia 373. Single-source official figures via ADN Radio.",
+    "ja": "チリは12月18日未明、アリカ・イ・パリナコータ州とタラパカ州から移民52人（ボリビア人39人、ペルー人13人、全員追放命令対象）をバスで国外追放した。当局によると63.4%が非正規越境、13.4%が麻薬法事案。民間便での18人を合わせ週70人、今年は2,607人で、うち2,311人がホセ・アントニオ・カスト大統領下、2025年比82.3%増。国籍別ではコロンビア972人、ベネズエラ666人、ボリビア373人。ADNラジオ経由の当局発表（単独ソース）。"
+   },
+   "sources": [
+    "ADN Radio (PDI / Interior undersecretary)"
+   ]
+  },
+  {
+   "id": "kenya-court-caps-state-mining-stake-10pc-dec19",
+   "region": "Africa",
+   "place": "Nairobi, Kenya",
+   "field": "Economy / Law",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kenya High Court caps state mining stake at statutory 10%, voids extra 2017 rules",
+    "ja": "ケニア高等裁判所、鉱業への国家持分を法定10%に制限　2017年規則の上乗せを無効化"
+   },
+   "summary": {
+    "en": "Kenya's High Court upheld the compulsory 10% free-carried state interest in large-scale and strategic mining under section 48 of the Mining Act 2016, but voided 2017 regulations that added non-dilutable equity, board seats and transfer or governance rights beyond the statute. Justice Roselyne Aburili ruled in a petition brought by the Kenya Chamber of Mines; the wider framework was not invalidated. Reported Dec. 19, effectively a single primary source so far.",
+    "ja": "ケニア高等裁判所は、大規模・戦略的鉱業に対する2016年鉱業法48条の国家無償持分10%を支持する一方、希薄化防止持分や取締役席、譲渡・統治権など法定を超える上乗せを定めた2017年規則を無効とした。ローズリン・アブリリ判事がケニア鉱業会議所の申立てに判断を示し、枠組み全体は無効化されていない。12月19日報道、現時点で実質単独の一次ソース。"
+   },
+   "sources": [
+    "Daily Nation / Nation.Africa"
+   ]
+  },
+  {
+   "id": "china-extends-epdm-antidumping-duties-dec19",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Trade / Economy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China extends anti-dumping duties on EPDM rubber five more years from Dec. 20",
+    "ja": "中国、EPDMゴムへのアンチダンピング関税を12月20日からさらに5年延長",
+    "zh": "中国将三元乙丙橡胶反倾销税自12月20日起再延长五年"
+   },
+   "summary": {
+    "en": "China's Commerce Ministry said in a notice dated Dec. 19 it will keep anti-dumping duties on EPDM rubber for five more years from Dec. 20, at 214.9-222% for US firms, 12.5-24.5% for South Korean firms and 14.7-31.7% for EU firms, after a one-year review found dumping could recur. Single-source report citing the ministry notice.",
+    "ja": "中国商務部は12月19日付の公告で、EPDMゴムへのアンチダンピング関税を12月20日からさらに5年間維持するとした。税率は米国企業214.9〜222%、韓国企業12.5〜24.5%、EU企業14.7〜31.7%で、1年間の見直しでダンピング再発の可能性が認められたため。商務部公告を引く単独ソース報道。"
+   },
+   "sources": [
+    "Stockbiz citing China Ministry of Commerce"
+   ]
+  },
+  {
+   "id": "new-zealand-elnino-dairy-margins-dec19",
+   "region": "Oceania",
+   "place": "New Zealand",
+   "field": "Climate / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Record El Nino puts North Island dairy margins near zero, modelling shows",
+    "ja": "記録的エルニーニョで北島の酪農マージンがほぼゼロに、試算"
+   },
+   "summary": {
+    "en": "Pacific ocean temperatures ran 3.05C above average by October, beyond the 2015 benchmark and the strongest on record by that measure, with WMO odds of El Nino persisting through March near 100% and the greatest New Zealand impact expected January-March on east coasts and Northland. DairyNZ modelling puts the national breakeven milk price at $9.07/kgMS, up from $8.62, with production down 3.3%; North Island breakeven of $9.41-9.56/kgMS sits against a forecast farmgate price near $9.50/kgMS. Single-source chain via Stuff summary.",
+    "ja": "太平洋の海水温は10月までに平均を3.05度上回り、2015年の基準を超えて同指標で史上最強。WMOはエルニーニョが3月まで続く確率をほぼ100%とし、ニュージーランドへの影響は1〜3月に東海岸とノースランドで最大と見込まれる。DairyNZの試算では全国の損益分岐乳価は8.62ドルから9.07ドル/kgMSへ上昇し生産は3.3%減、北島の分岐点9.41〜9.56ドルは農家庭先価格見通し約9.50ドルとほぼ同水準。Stuff要約経由の単独ソース。"
+   },
+   "sources": [
+    "Stuff via B2B News summary"
+   ]
+  },
+  {
+   "id": "leverkusen-beat-frankfurt-4-1-bundesliga-top-dec19",
+   "region": "Europe",
+   "place": "Leverkusen, Germany",
+   "field": "Sport / Football",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Leverkusen beat 10-man Frankfurt 4-1 for sixth straight win and Bundesliga lead",
+    "ja": "レバークーゼン、10人のフランクフルトに4-1で6連勝しブンデスリーガ首位へ",
+    "de": "Leverkusen schlägt Frankfurt 4:1 und übernimmt die Tabellenführung"
+   },
+   "summary": {
+    "en": "Bayer Leverkusen beat Eintracht Frankfurt 4-1 on Dec. 19 for a sixth straight league win, moving to 31 points from 14 matches, one ahead of Borussia Dortmund before Dortmund's later match at RB Leipzig; champions Bayern Munich are third on 29. Afonso Moreira scored in the 11th and 88th minutes, Patrik Schick converted an 83rd-minute penalty for his 14th league goal, and Nathan Tella added a stoppage-time fourth; Frankfurt's Elias Baum was sent off in the 63rd minute and Malik Pimpong scored their consolation. The Bundesliga now pauses for its winter break until early January.",
+    "ja": "バイヤー・レバークーゼンは12月19日、アイントラハト・フランクフルトに4-1で勝ちリーグ6連勝、14試合で勝ち点31として、後刻のライプツィヒ戦を控えたドルトムントを1点上回り首位に立った。王者バイエルンは29点で3位。モレイラが11分と88分、シックが83分のPKでリーグ14点目、テラが後半アディショナルタイムに4点目。フランクフルトは63分にバウムが退場し、ピンポンが1点を返した。ブンデスリーガは1月初旬まで冬休みに入る。"
+   },
+   "sources": [
+    "Reuters",
+    "dpa via WELT",
+    "Flashscore"
+   ]
+  },
   {
    "id": "chile-los-bronces-10day-halt-dec19",
    "region": "South America",
@@ -12593,13 +12762,13 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "About 3,600 join cost-of-living protests across France as 70,000 police deploy; 44 arrested in Paris",
-    "ja": "フランス各地で生活費抗議、約3,600人参加　警察7万人配置、トゥールーズやマルセイユで衝突",
+    "en": "Interior Ministry counts 73,000 at France cost-of-living protests, 5,500 in Paris; 370 arrests",
+    "ja": "フランス生活費抗議、内務省集計で全国7万3000人・パリ5500人　逮捕370人",
     "fr": "France : 70 000 policiers et gendarmes pour quelque 1 500 actions contre la vie chère ; la CGT refuse le rassemblement statique à Paris"
    },
    "summary": {
-    "en": "About 3,600 protesters had mobilised across France by mid-afternoon on Dec. 19, including 600 in Paris, against roughly 70,000 deployed police and gendarmes, with city-centre marches banned in Paris and other cities and the Paris Republique-Nation route ban upheld by a court on Dec. 18. BFMTV reported unauthorised marches in Marseille and Nantes, tensions in Bordeaux, and tear gas and water cannon in Toulouse; by 17:18, 44 people had been arrested and 7,000 identity checks carried out in Paris, the Interior Ministry figures cited in live reporting said.",
-    "ja": "12月19日14時（現地時間）までにフランス全土で約3,600人が生活費抗議に集まり、うちパリは600人だった。警察・国家憲兵隊約7万人が配置され、パリなどでは市中心部の行進が禁止された。BFMTVはマルセイユやナントでの無許可行進、ボルドーでの緊張、トゥールーズでの催涙ガスと放水を報じた。最終的な参加者数や逮捕者数は未公表。"
+    "en": "France's Interior Ministry put turnout at the Dec. 19 cost-of-living mobilisation at 73,000 nationwide, including 5,500 in Paris, with 370 arrests by 17:00 (44 in Paris, where police reported 7,000 identity checks) against roughly 70,000 deployed police and gendarmes and city-centre march bans including the Paris Republique-Nation route. Earlier mid-afternoon reporting had put participation far lower, about 3,600 nationwide and 600 in Paris, with unauthorised marches and tensions reported in Marseille, Nantes, Bordeaux, Toulouse and elsewhere; the two counts are not reconciled.",
+    "ja": "フランス内務省は12月19日の生活費抗議の参加者を全国7万3000人、うちパリ5500人と集計し、17時時点で逮捕370人（パリ44人、職務質問7000件）とした。警察・憲兵約7万人が配置され、パリのレピュブリック〜ナシオン行進を含む中心部行進は禁止された。午後の早い時点の報道では全国約3600人・パリ600人と大幅に少なく、マルセイユ、ナント、ボルドー、トゥールーズなどで無許可行進や緊張が伝えられており、二つの集計は一致していない。"
    },
    "sources": [
     "i24News",
@@ -12607,7 +12776,9 @@
     "BFMTV",
     "The Scottish Sun",
     "Interior Ministry via live reporting",
-    "Europe 1"
+    "Europe 1",
+    "Interior Ministry via French live coverage",
+    "Anadolu (BFMTV)"
    ]
   },
   {
@@ -16034,12 +16205,14 @@
     "ja": "ルーマニア、商船3隻へのドローン攻撃をロシアと非難　F-16が領空のドローンを撃墜"
    },
    "summary": {
-    "en": "President Nicușor Dan said on Dec. 19 that Russian drones launched from Crimea struck three merchant vessels near the Sulina Canal on Dec. 18; one captain remained missing and one sailor was injured. Romanian F-16s shot down a drone that entered Romanian airspace on the afternoon of Dec. 19, and reports put 18 cargo ships hit along the route in 10 weeks. No Russian response was in the reports.",
-    "ja": "ニクショル・ダン大統領は12月19日、18日にスリナ運河付近で商船3隻に命中したドローンはクリミアから発射されたロシア製だと述べた。船長1人が行方不明、船員1人が負傷している。ルーマニア空軍のF-16は19日午後に領空に侵入したドローンを撃墜し、この航路では10週間で貨物船18隻が攻撃を受けたと報じられている。ロシア側の反応は報道に含まれていない。"
+    "en": "President Nicușor Dan said on Dec. 19 that Russian drones launched from Crimea struck three merchant vessels near the Sulina Canal on Dec. 18; one captain remained missing and one sailor was injured. Romanian F-16s shot down a drone that entered Romanian airspace on the afternoon of Dec. 19, and reports put 18 cargo ships hit along the route in 10 weeks. No Russian response was in the reports. The three vessels were identified as the Panama-flagged Oris Sofi, whose captain is missing with 13 of 14 crew rescued, the Togo-flagged GMA Sultan and the Cyprus-flagged Queen B II; one report put extra EU search-and-rescue mobilisation at 70 million euros, unconfirmed.",
+    "ja": "ニクショル・ダン大統領は12月19日、18日にスリナ運河付近で商船3隻に命中したドローンはクリミアから発射されたロシア製だと述べた。船長1人が行方不明、船員1人が負傷している。ルーマニア空軍のF-16は19日午後に領空に侵入したドローンを撃墜し、この航路では10週間で貨物船18隻が攻撃を受けたと報じられている。ロシア側の反応は報道に含まれていない。3隻はパナマ船籍オリス・ソフィ（船長行方不明、乗員14人中13人救助）、トーゴ船籍GMAスルタン、キプロス船籍クイーンB IIと特定された。EUが捜索救助に7000万ユーロを追加動員との報道もあるが未確認。"
    },
    "sources": [
     "Reuters",
-    "Associated Press"
+    "Associated Press",
+    "Al Jazeera",
+    "DW"
    ]
   },
   {
