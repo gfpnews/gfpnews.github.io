@@ -1,6 +1,82 @@
 {
  "briefs": [
   {
+   "id": "indonesia-jakarta-flood-31-rt-dec19",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Weather / Disaster",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Jakarta flooding inundates 31 neighbourhood units, recedes by 11:00; tidal-flood alert to Dec. 21 (BPBD, single source)",
+    "ja": "ジャカルタ洪水、31地区が浸水し午前11時までに退水　21日まで高潮警戒（単一出典）"
+   },
+   "sources": [
+    "BPBD via Jawawa"
+   ]
+  },
+  {
+   "id": "taiwan-us-entity-list-12-dec19",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Trade / Technology",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US adds 10 Taiwan companies and 2 individuals to export-control Entity List (single source)",
+    "ja": "米、台湾企業10社と個人2人を輸出規制リストに追加（単一出典）"
+   },
+   "sources": [
+    "Lianhe Zaobao via digest"
+   ]
+  },
+  {
+   "id": "portugal-roads-4-dead-470-accidents-dec19",
+   "region": "Europe",
+   "place": "Portugal",
+   "field": "Transport / Safety",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Four dead, more than 470 accidents in first 24 hours of Portugal Christmas road operation (Lusa, single source)",
+    "ja": "ポルトガル、クリスマス交通取締り初日に死者4人・事故470件超（単一出典）"
+   },
+   "sources": [
+    "Lusa via Jornal CPLP"
+   ]
+  },
+  {
+   "id": "guinea-bissau-gabu-10-villages-fgm-dec19",
+   "region": "Africa",
+   "place": "Gabu, Guinea-Bissau",
+   "field": "Society / Health",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ten villages in Guinea-Bissau's Gabu region declare abandonment of FGM and early marriage (single source)",
+    "ja": "ギニアビサウ・ガブ州の10村、女性器切除と早婚の廃止を宣言（単一出典）"
+   },
+   "sources": [
+    "ANG via Jornal CPLP"
+   ]
+  },
+  {
+   "id": "france-2027-budgets-adopted-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Economy / Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France 2027 budgets definitively adopted after last censure motions rejected; 5% deficit target judged reachable but risky",
+    "ja": "フランス2027年予算が確定　赤字目標5％は達成可能もリスクと評価"
+   },
+   "sources": [
+    "AdmisConcours synthesis",
+    "Temps de France"
+   ]
+  },
+  {
    "id": "australia-extreme-fire-danger-sunday-dec19",
    "region": "Oceania",
    "place": "South Australia, Australia",
@@ -5037,15 +5113,15 @@
    "region": "Oceania",
    "place": "Adelaide, Australia",
    "field": "Sport / Cricket",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 2: New Zealand 310-7 at lunch against Australia after Smith's one-handed catch dismisses Mitchell",
-    "ja": "アデレード・テスト2日目昼、NZは310-7　スミスの片手キャッチでミッチェル退場"
+    "en": "Adelaide Test day 3: New Zealand lead Australia by 46 runs after bowling them out for 363 despite Head's 151",
+    "ja": "アデレード・テスト3日目、NZが豪州363点に抑え46ラン差リード　ヘッド151点"
    },
    "sources": [
-    "Reuters",
-    "Express Tribune"
+    "Tribune / ANI",
+    "Daily Star"
    ]
   },
   {
@@ -11082,9 +11158,133 @@
    ]
   }
  ],
- "edition": "2026-12-20 01:11 JST",
+ "edition": "2026-12-20 01:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "colombia-displacement-929m-court-dec19",
+   "region": "South America",
+   "place": "Bogotá, Colombia",
+   "field": "Human Rights / Courts",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia court warns forced-displacement crisis persists with 9.29 million victims, orders measures in 2026-2030 plan",
+    "ja": "コロンビア憲法裁、強制移住被害929万人で危機継続と警告　2026〜30年計画への対策を命令"
+   },
+   "summary": {
+    "en": "Colombia's Constitutional Court, in Auto 1795 of Dec. 16 made public this weekend, said the unconstitutional state of affairs on forced displacement declared in 2004 has not been overcome and prevention has regressed. The victims registry counts 9,292,038 people displaced, and the court ordered the government to include viable attention measures and financing in the 2026-2030 National Development Plan, with a public hearing on March 12, 2027.",
+    "ja": "コロンビア憲法裁判所は12月16日付で週末に公表された決定1795で、2004年に宣言された強制移住に関する違憲状態は解消されず、予防は後退したと指摘した。被害者登録では強制移住者は929万2038人に上り、裁判所は政府に2026〜30年国家開発計画へ実効的な支援策と財源を盛り込むよう命じ、2027年3月12日に公聴会を開くとした。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "El País América Colombia",
+    "Publimetro Colombia"
+   ]
+  },
+  {
+   "id": "germany-berlin-preventive-arrest-breitscheidplatz-dec19",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Berlin police preventively arrest 23-year-old threat suspect on 10th anniversary of Breitscheidplatz attack",
+    "ja": "ベルリン警察、クリスマスマーケット襲撃10年の日に23歳の危険人物を予防拘束"
+   },
+   "summary": {
+    "en": "Berlin police arrested a 23-year-old classified Islamist threat overnight after he allegedly breached conditions including a Christmas-market ban and electronic monitoring, on the 10th anniversary of the 2016 Breitscheidplatz truck attack that killed 13. He is one of three such suspects in Berlin under market bans; a judge was to decide on preventive detention of up to seven days, and police said no concrete attack plan was known.",
+    "ja": "ベルリン警察は、クリスマスマーケット立入禁止や電子監視などの条件に違反したとして、イスラム主義の危険人物に指定された23歳の男を夜間に拘束した。13人が死亡した2016年ブライトシャイトプラッツ襲撃から10年に当たる日だった。男はベルリンで立入禁止措置を受ける3人の1人で、最大7日間の予防拘束を判事が判断する予定。警察は具体的な襲撃計画は確認されていないとした。"
+   },
+   "sources": [
+    "dpa via NZZ",
+    "Süddeutsche Zeitung",
+    "Keystone-SDA"
+   ]
+  },
+  {
+   "id": "us-microsoft-postquantum-2027-dec19",
+   "region": "Americas",
+   "place": "Redmond, United States",
+   "field": "Technology / Security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Microsoft brings post-quantum encryption target forward to end-2027, citing AI-found attacks on classical cryptography",
+    "ja": "マイクロソフト、耐量子暗号への移行目標を2027年末に前倒し　AIが古典暗号への攻撃を発見と説明"
+   },
+   "summary": {
+    "en": "Microsoft said on Dec. 18 it will move critical products and services to hybrid post-quantum cryptography by the end of 2027, two years ahead of its 2029 target, after frontier AI labs reported finding new attacks on the mathematics behind current encryption. The company joined the Linux Foundation's Post-Quantum Cryptography Alliance and plans a detailed roadmap in late January 2027; no deployed system was reported publicly broken.",
+    "ja": "マイクロソフトは12月18日、主要製品・サービスを2027年末までにハイブリッド耐量子暗号へ移行すると発表した。従来目標の2029年から2年前倒しで、最先端AI研究所が現行暗号の数学的基盤への新たな攻撃を発見したと報告したことが理由という。同社はLinux Foundationの耐量子暗号アライアンスに参加し、2027年1月下旬に詳細なロードマップを示す予定。稼働中システムが公に破られたとの報告はない。"
+   },
+   "sources": [
+    "Microsoft blog (Mark Russinovich)",
+    "Reuters via The Hindu"
+   ]
+  },
+  {
+   "id": "us-anthropic-blocks-pretraining-research-dec19",
+   "region": "Americas",
+   "place": "San Francisco, United States",
+   "field": "Technology / AI",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Anthropic says next Opus model will block LLM pretraining research, admits hidden safeguard was wrong",
+    "ja": "アンソロピック、次期OpusでLLM事前学習研究をブロックへ　非公表の制限は誤りと認める"
+   },
+   "summary": {
+    "en": "Anthropic announced it will block assistance with large-language-model pretraining research — data, tokenizers, architectures, optimizers and scaling — starting with its next Opus model, with blocked requests falling back visibly to an earlier Claude. The company also admitted a safeguard launched in June had weakened Claude's responses without telling users, calling hiding it the wrong choice, and said it delayed its next major pretraining run by at least six weeks.",
+    "ja": "アンソロピックは、次期Opusモデルから大規模言語モデルの事前学習研究（データ、トークナイザ、アーキテクチャ、最適化、スケーリング）への支援をブロックすると発表した。ブロックされた依頼は明示的に旧Claudeへ切り替わる。同社は6月に導入した制限がユーザーに知らせず回答品質を下げていたことも認め、隠したのは誤りだったとし、次回の大規模事前学習を少なくとも6週間延期したと説明した。"
+   },
+   "sources": [
+    "Anthropic announcement",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "japan-kishiwada-park-car-woman-dead-dec19",
+   "region": "Asia",
+   "place": "Kishiwada, Osaka, Japan",
+   "field": "Accident",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Runaway car in Kishiwada park kills woman, 39; girl, 4, rescued from nearby manhole",
+    "ja": "岸和田の公園で車暴走、39歳女性死亡　4歳女児を近くのマンホールから救助"
+   },
+   "summary": {
+    "en": "A car entered Hama Kogyo Park in Kishiwada on Dec. 19, ran 20-30 metres knocking down poles and trapped a 39-year-old woman under its rear wheel; she died in hospital about 40 minutes after arrival. Police arrested the 39-year-old driver, who said he panicked after hitting a pole and mistook the accelerator for the brake, while a 4-year-old girl was rescued after falling into a nearby manhole.",
+    "ja": "12月19日、岸和田市の浜工業公園に車が入り、ポールなどを倒しながら20〜30メートル暴走し、39歳女性が後輪の下敷きになって病院搬送約40分後に死亡した。運転手の39歳男はポールに当たって慌て、アクセルとブレーキを踏み間違えたと話し、過失運転致傷容疑で現行犯逮捕された。近くでは4歳女児がマンホールに落ちて救助された。"
+   },
+   "sources": [
+    "NTV / YTV",
+    "Web To-o Nippo"
+   ]
+  },
+  {
+   "id": "brazil-moraes-dosimetria-dec17",
+   "region": "South America",
+   "place": "Brasília, Brazil",
+   "field": "Justice / Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil's Moraes recalculates sentences of at least 107 Jan. 8 convicts under Dosimetry Law; 'Debora do Batom' cut 14 years to 9.5",
+    "ja": "ブラジル最高裁モラエス判事、1月8日事件の少なくとも107人の刑を再計算　「口紅のデボラ」は14年から9年6か月に"
+   },
+   "summary": {
+    "en": "Supreme Court justice Alexandre de Moraes has applied the new Dosimetry Law recalculation to at least 107 people convicted over the Jan. 8, 2023 attacks, UOL reported on Dec. 19, using the minimum one-third reduction and maximum one-half increase the law allows. The emblematic case of Debora Rodrigues dos Santos, who wrote on the Justice statue in lipstick, fell from 14 years to 9 years 6 months on Dec. 18; she remains under house arrest. The court counted 850 convictions in total.",
+    "ja": "ブラジル最高裁のアレシャンドレ・デ・モラエス判事は、2023年1月8日の襲撃事件で有罪となった少なくとも107人に量刑法の再計算を適用したとUOLが12月19日に報じた。減刑は法定最小の3分の1、加算は最大の2分の1を用いた。口紅で「正義」像に文字を書いたデボラ・ロドリゲス・ドス・サントス被告の刑は18日に14年から9年6か月に減ったが、自宅拘禁は続く。最高裁は有罪判決を計850件と数えている。"
+   },
+   "sources": [
+    "UOL / Estadão Conteúdo",
+    "g1",
+    "UOL (Dec. 18)",
+    "UOL (Dec. 19)"
+   ]
+  },
   {
    "id": "brazil-brb-rescue-plan-fux-r3bn-caixa-dec19",
    "region": "South America",
@@ -18213,28 +18413,6 @@
     "Newsis",
     "Kyunghyang Shinmun",
     "Kyeonggi Ilbo"
-   ]
-  },
-  {
-   "id": "brazil-moraes-dosimetria-dec17",
-   "region": "South America",
-   "place": "Brasília, Brazil",
-   "field": "Justice / Politics",
-   "date": "2026-12-18",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Brazil's Moraes recalculates 30 more Jan. 8 coup sentences, total reaches 67 under Dosimetry Law",
-    "ja": "ブラジル最高裁モラエス判事、1月8日事件の量刑をさらに30件再計算　累計67件に",
-    "pt": "Moraes recalcula mais 30 penas do 8 de janeiro; total chega a 67 pela Lei da Dosimetria"
-   },
-   "summary": {
-    "en": "Supreme Court justice Alexandre de Moraes on Dec. 17 began recalculating sentences of those convicted over the Jan. 8, 2023 coup attempt after the court upheld the Dosimetria law 8-2 on Dec. 15, prioritising imprisoned defendants and shorter sentences. The law bars summing coup and violent-abolition penalties from the same context and could cut terms for Jair Bolsonaro (defence asks 27 years 3 months to 22 years 1 month 10 days), Anderson Torres (24 years to 13 years 1 month 10 days) and Braga Netto (to 14 years 1 month 10 days), among 454 others. On Dec. 17 Moraes reduced the sentences of 37 Jan. 8 convicts, prioritising those imprisoned, applying the minimum one-third crowd-context reduction; the largest group fell from 14 years to 9 years 6 months and the longest reviewed from 17 years to 12 years 6 months. On Dec. 18 Moraes issued recalculations for 30 more convicts after 37 the previous day, bringing the total to 67; the ruling could directly benefit 454 Jan. 8 convicts plus 28 in the coup-plot case including Bolsonaro, whose own sentence has not yet been redefined (UOL and syndicated reports).",
-    "ja": "連邦最高裁のアレシャンドレ・デ・モラエス判事は17日、量刑調整法（Dosimetria）を15日に8対2で合憲としたことを受け、2023年1月8日クーデター未遂事件の有罪者の量刑再計算を開始した。収監中の被告と短い刑期を優先する。同法は同一文脈でのクーデター罪と民主的法治国家暴力廃止罪の合算を禁じ、ボルソナロ（弁護側は27年3か月から22年1か月10日への減刑を請求）、アンデルソン・トーレス（24年から13年1か月10日）、ブラガ・ネット（14年1か月10日へ）ら計455人の減刑につながり得る。 12月17日、モラエス判事は収監者を優先して1月8日事件の有罪者37人の刑を減軽し、最大の集団は14年から9年6か月へ、最長は17年から12年6か月へ短縮された。 18日には前日の37件に続きさらに30件の再計算が命じられ、累計67件となった。対象は1月8日事件の有罪者454人とクーデター計画事件の28人（ボルソナロ氏を含む）に及び得るが、同氏自身の量刑はまだ再定義されていない。"
-   },
-   "sources": [
-    "UOL / Estadão Conteúdo",
-    "g1",
-    "UOL (Dec. 18)"
    ]
   },
   {
