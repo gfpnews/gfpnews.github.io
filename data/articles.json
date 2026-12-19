@@ -1,6 +1,70 @@
 {
  "briefs": [
   {
+   "id": "nigeria-lagos-nipco-gas-explosion-dec19",
+   "region": "Africa",
+   "place": "Lagos, Nigeria",
+   "field": "Accident",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Three rescued after gas explosion and fire at NIPCO refilling plant in Lagos (single outlet chain)",
+    "ja": "ラゴスのガス充填工場で爆発・火災、3人を救助（単一系統報道）"
+   },
+   "sources": [
+    "Vanguard News / Lagos State Fire and Rescue Service"
+   ]
+  },
+  {
+   "id": "north-korea-kim-song-sanctions-nuclear-dec19",
+   "region": "Asia",
+   "place": "New York / Pyongyang",
+   "field": "Diplomacy / Nuclear",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "North Korea tells UN chief sanctions cannot change its nuclear status, KCNA reports",
+    "ja": "北朝鮮国連大使、制裁で核保有の現実は変わらないと国連事務総長に反論"
+   },
+   "sources": [
+    "KCNA",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "china-electricity-november-43pct-dec19",
+   "region": "Asia",
+   "place": "China",
+   "field": "Economy / Energy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China November electricity use rises 4.3% to 872 billion kWh, fastest in second half",
+    "ja": "中国11月電力使用量、前年比4.3％増の8,720億kWh　下半期最速",
+    "zh": "中国11月用电量同比增长4.3%至8720亿千瓦时"
+   },
+   "sources": [
+    "Bloomberg",
+    "National Energy Administration data"
+   ]
+  },
+  {
+   "id": "gaza-hamas-eisenkot-ceasefire-1763-dec19",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "Conflict / Politics",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Hamas accuses Israel's Eisenkot of disregarding Gaza ceasefire; ministry toll since ceasefire at 1,763",
+    "ja": "ハマス、アイゼンコット首相の停戦無視を非難　ガザ保健省集計は停戦以来死者1,763人"
+   },
+   "sources": [
+    "Gulf News",
+    "Al Jazeera / Gaza Health Ministry"
+   ]
+  },
+  {
    "id": "israel-tel-aviv-rally-expected-dec19",
    "region": "Middle East",
    "place": "Tel Aviv, Israel",
@@ -10756,9 +10820,177 @@
    ]
   }
  ],
- "edition": "2026-12-19 22:41 JST",
+ "edition": "2026-12-19 23:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "india-sonia-gandhi-fir-voter-roll-dec19",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Politics / Law",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Delhi court orders FIR against Sonia Gandhi over voter-roll entry before citizenship",
+    "ja": "デリー裁判所、市民権取得前の選挙人名簿登録疑惑でソニア・ガンディー氏へのFIR登録を命令",
+    "hi": "दिल्ली अदालत ने नागरिकता से पहले मतदाता सूची में नाम के मामले में सोनिया गांधी के खिलाफ FIR का आदेश दिया"
+   },
+   "summary": {
+    "en": "A Delhi court on Dec. 19 directed police to register an FIR over allegations Sonia Gandhi was on New Delhi electoral rolls in 1980 (serial 388) and 1983 (serial 236) before acquiring Indian citizenship on April 30, 1983. Police must file a compliance report by Dec. 22; the allegations are unproven and an FIR is not a finding of guilt.",
+    "ja": "デリーの裁判所は19日、ソニア・ガンディー氏が1983年4月30日のインド市民権取得前に1980年と1983年のニューデリー選挙人名簿に載っていたとの疑惑で、警察にFIR（被害届）登録を命じた。警察は22日までに履行報告を提出する。疑惑は未立証で、FIR登録は有罪判断ではない。"
+   },
+   "sources": [
+    "The Hindu",
+    "Live Law",
+    "Deccan Herald"
+   ]
+  },
+  {
+   "id": "us-coons-iran-war-probe-dec19",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Politics / Foreign Policy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Incoming Senate Foreign Relations chair Coons vows probe into how Trump took US to war with Iran",
+    "ja": "次期米上院外交委員長クーンズ氏、イラン開戦経緯の調査を表明"
+   },
+   "summary": {
+    "en": "Sen. Chris Coons, set to chair the Senate Foreign Relations Committee from Jan. 3, told Reuters an early hearing will examine how President Trump entered the Iran war, which began with US-Israeli strikes on Feb. 28, and why NATO and Gulf partners were not consulted. He said Pentagon funding could be leverage if Trump refuses to bend on Iran or Ukraine.",
+    "ja": "1月3日から上院外交委員長に就くクーンズ議員はロイターに、2月28日の米・イスラエル攻撃で始まったイラン戦争にトランプ大統領がどう入ったか、NATOや湾岸諸国になぜ相談しなかったかを初期の公聴会で調べると述べた。イランやウクライナで譲らなければ国防予算が梃子になるとした。"
+   },
+   "sources": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "lithuania-kaunas-balloons-ryanair-dec19",
+   "region": "Europe",
+   "place": "Kaunas, Lithuania",
+   "field": "Security / Aviation",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Balloons with 3,000 packs of contraband cigarettes strike parked Ryanair jet at Kaunas airport",
+    "ja": "カウナス空港で密輸たばこ3,000箱の気球が駐機中のライアンエアー機に接触"
+   },
+   "summary": {
+    "en": "Two boxes suspended from balloons carrying 3,000 packs of Belarus-made contraband cigarettes struck the tail of a parked Ryanair airliner at Kaunas airport at 2:10 a.m. on Dec. 19, officials said. Technicians found no damage and cleared the plane for its morning flight to Malaga; another aircraft delayed landing, and officials said the balloons came from Belarus.",
+    "ja": "19日午前2時10分、リトアニアのカウナス空港でベラルーシ製密輸たばこ3,000箱を吊った気球2個の箱が駐機中のライアンエアー機の尾部に接触したと当局が発表した。整備士は損傷なしと確認しマラガ行き朝便は出発した。別の機は着陸を遅らせ、気球はベラルーシから来たとされる。"
+   },
+   "sources": [
+    "Reuters",
+    "LRT / Public Security Service",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "belgium-bpost-cyber-incident-dec19",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Technology / Logistics",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Bpost cyber incident stops webshops creating shipments in weekend before Christmas",
+    "ja": "ベルギー郵便bpostにサイバー事件、クリスマス前の週末にネット店舗の発送登録が停止"
+   },
+   "summary": {
+    "en": "Belgian postal operator Bpost confirmed on Dec. 19 that unauthorised people accessed some of its platforms, leaving webshops unable to create shipments in Shipping Manager and shutting its stamp e-shop and Mobile Postcard service. Post offices and parcels already in transit were unaffected, and Bpost said it was still examining whether data was stolen.",
+    "ja": "ベルギー郵便bpostは19日、不正アクセスで一部プラットフォームが侵害され、ネット店舗がShipping Managerで発送を作成できず、切手の電子店舗とMobile Postcardも停止したと確認した。郵便局と配送中の荷物に影響はなく、データ窃取の有無は調査中とした。"
+   },
+   "sources": [
+    "VRT NWS",
+    "Le Soir",
+    "Het Nieuwsblad"
+   ]
+  },
+  {
+   "id": "portugal-cyber-crisis-plan-5797-dec19",
+   "region": "Europe",
+   "place": "Lisbon, Portugal",
+   "field": "Security / Technology",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Portugal puts national cyber-crisis plan into force after 5,797 incidents by Dec. 14",
+    "ja": "ポルトガル、大規模サイバー危機対応計画が発効　12月14日までに5,797件"
+   },
+   "summary": {
+    "en": "Portugal's national plan for responding to a large-scale cyber crisis took effect on Dec. 19, putting the Secretary-General of the Internal Security System in charge of a crisis cabinet with police, intelligence services and the national cybersecurity centre. CERT.PT figures put incidents at 5,797 by Dec. 14, about 50% more than in all of 2025, with ransomware up 41%.",
+    "ja": "ポルトガルの大規模サイバー危機対応の国家計画が19日に発効し、内務保安制度事務総長が警察・情報機関・国家サイバーセキュリティセンターを含む危機対策本部を率いる。CERT.PTによると事案は12月14日までに5,797件で2025年通年の約1.5倍、ランサムウェアは41％増えた。"
+   },
+   "sources": [
+    "Lusa",
+    "CERT.PT"
+   ]
+  },
+  {
+   "id": "portugal-cp-strike-1033-trains-dec19",
+   "region": "Europe",
+   "place": "Lisbon, Portugal",
+   "field": "Transport / Labour",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Portugal train drivers warn of near-total paralysis after Friday strike cancelled 1,033 of 1,269 trains",
+    "ja": "ポルトガル鉄道スト、金曜は1,269本中1,033本運休　19〜23日も部分スト継続",
+    "pt": "Maquinistas alertam para paralisação quase total após greve cancelar 1.033 de 1.269 comboios"
+   },
+   "summary": {
+    "en": "The SMAQ drivers' union warned on Dec. 19 that rail traffic could be almost totally paralysed during the Dec. 19-23 partial strike, saying state operator CP had not adapted shifts; CP rejected responsibility. CP's Friday tally showed 1,033 of 1,269 trains cancelled, with none of 76 long-distance or 281 regional trains running.",
+    "ja": "機関士組合SMAQは19日、19〜23日の部分ストでも鉄道がほぼ全面停止しかねないと警告し、国営CPが勤務調整をしていないと主張した。CPは責任を否定した。金曜のCP集計では1,269本中1,033本が運休し、長距離76本と地域281本は1本も走らなかった。"
+   },
+   "sources": [
+    "EFE via SWI swissinfo",
+    "Lusa",
+    "CP figures"
+   ]
+  },
+  {
+   "id": "colombia-bogota-heat-record-243-dec18",
+   "region": "Americas",
+   "place": "Bogota / Natagaima, Colombia",
+   "field": "Climate / Weather",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bogota breaks 1997 heat record at 24.3C as Natagaima hits 42.2C in El Nino peak",
+    "ja": "ボゴタが1997年以来の最高24.3度、ナタガイマ42.2度　エルニーニョ最盛期",
+    "es": "Bogotá rompe el récord de calor de 1997 con 24,3 °C y Natagaima llega a 42,2 °C"
+   },
+   "summary": {
+    "en": "Colombia's Ideam recorded Bogota at 24.3C on Dec. 17, above the 23.8C mark from 1997, while Natagaima reached 42.2C on Dec. 16, above its 41.4C record from 2015. Ideam put 418 municipalities on red forest-fire alert and gave a 61% probability El Nino persists to May 2027.",
+    "ja": "コロンビア気象機関Ideamは、ボゴタが17日に24.3度と1997年の23.8度を上回り、ナタガイマが16日に42.2度と2015年の41.4度を上回ったと記録した。418自治体に森林火災の赤色警報が出され、エルニーニョが2027年5月まで続く確率は61％とされた。"
+   },
+   "sources": [
+    "Ideam via El Espectador",
+    "Noticias Caracol",
+    "Blu Radio"
+   ]
+  },
+  {
+   "id": "brazil-mpox-vaccine-25000-dec18",
+   "region": "Americas",
+   "place": "Brasilia / Sao Paulo, Brazil",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil starts distributing 25,000 mpox vaccine doses, requests 127,000 more",
+    "ja": "ブラジル、mpoxワクチン2万5,000回分の配布開始　追加12万7,000回分を要請",
+    "pt": "Brasil inicia distribuição de 25 mil doses da vacina contra mpox e pede mais 127 mil"
+   },
+   "summary": {
+    "en": "Brazil's Health Ministry began distributing 25,000 new mpox vaccine doses on Dec. 18, sending a first round of 13,120 doses to 18 states, including 3,000 each to Sao Paulo and Rio de Janeiro. It has requested 127,000 more through PAHO from January; Brazil recorded about 3,000 mpox cases in 2026, down 71.7% from the 2022 peak.",
+    "ja": "ブラジル保健省は18日、mpoxワクチン2万5,000回分の配布を始め、第1便1万3,120回分を18州へ送った。サンパウロとリオデジャネイロには各3,000回分。1月以降分として汎米保健機構経由で追加12万7,000回分を要請した。2026年の症例は約3,000件で2022年ピーク比71.7％減。"
+   },
+   "sources": [
+    "Brazil Health Ministry (gov.br)",
+    "Reuters"
+   ]
+  },
   {
    "id": "brazil-oil-slick-northeast-beaches-dec18",
    "region": "Americas",
@@ -13043,16 +13275,17 @@
    "date": "2026-12-19",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Spain puts northern coasts on red alert for 8-10 metre waves from Storm Diane",
-    "ja": "スペイン北部沿岸に赤色警報　嵐ダイアンで波高8〜10メートル"
+    "en": "Storm Diane waves now feared up to 12 metres on Spain's northern coast as buoys pass 9 metres",
+    "ja": "嵐ダイアン、スペイン北部沿岸で波高12メートル級の恐れ　ブイは既に9メートル超"
    },
    "summary": {
-    "en": "Spain's AEMET issued red (maximum) coastal warnings for Saturday Dec. 19 - Galicia from 12:00, Asturias from 18:00 and Cantabria from 21:00, with the Basque coast following Sunday - forecasting significant waves of 8-10 metres, individual waves possibly near 20 metres off Galicia, gusts of 90-100 km/h, rain up to 60 litres per square metre and at least 20 cm of snow in 24 hours above 1,000 metres. The episode is expected to last until at least Dec. 22.",
-    "ja": "スペイン気象庁AEMETは19日、ガリシア（12時から）、アストゥリアス（18時から）、カンタブリア（21時から）の沿岸に最高レベルの赤色警報を出し、バスク沿岸も20日に続く見通し。波高8〜10メートル、ガリシア沖では個別の波が約20メートルに達する可能性、突風90〜100km/h、雨量最大60リットル/平方メートル、標高1000メートル以上で24時間に20センチ以上の雪が予想され、少なくとも22日まで続く見込み。"
+    "en": "AEMET warned on Dec. 19 that Diane's extraordinary sea state on the Galician and Cantabrian coasts could reach significant wave heights of up to 12 metres, up from the earlier 8-10 metre forecast, with buoys at Vilano-Sisargas and Estaca de Bares already above 9 metres at midday. Red alerts cover Galicia, Asturias and Cantabria, with warnings in every part of Spain except the Canary Islands and Navarra, gusts to 110 km/h and 20cm+ of snow above 1,000m.",
+    "ja": "スペイン気象庁AEMETは19日、ガリシア・カンタブリア沿岸でダイアンの波高が当初の8〜10メートル予想から最大12メートル級に達する恐れがあると警告した。ブイは正午時点で既に9メートルを超えた。ガリシア、アストゥリアス、カンタブリアに赤色警報、カナリア諸島とナバラを除く全土に何らかの警報が出ている。"
    },
    "sources": [
     "El Pais",
-    "Proteccion Civil / AEMET"
+    "Proteccion Civil / AEMET",
+    "El Pais / AEMET"
    ]
   },
   {
@@ -20746,13 +20979,13 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine: 34 of 42 located bodies recovered by Dec. 19 morning, search continues",
-    "ja": "インド炭鉱爆発、確認42体のうち34体を収容　捜索続く",
+    "en": "Chinakuri mine: 34 of 42 bodies recovered; three more accused surrender, held reach six",
+    "ja": "アサンソル炭鉱事故、死者42人のうち34遺体収容　取締役ら3人出頭で拘束計6人",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Eastern Coalfields Limited said in its 08:00 bulletin on Dec. 19 that 42 bodies had been located after the Dec. 13 blast at the Chinakuri No. 3 colliery near Asansol, West Bengal, of which 34 had been recovered, including 11 brought up overnight. Rescue had resumed after a roughly 12-hour halt caused by a ventilation-fan malfunction; estimates of workers still unaccounted for differ between reports.",
-    "ja": "東部炭田公社（ECL）は19日午前8時の発表で、12月13日に西ベンガル州アサンソール近郊のチナクリ第3炭鉱で起きた爆発で42体の遺体を確認し、夜間に引き上げた11体を含む34体を収容したと明らかにした。換気ファン故障による約12時間の中断を経て捜索は再開されたが、行方不明者数は報道により異なる。"
+    "en": "Rescuers had recovered 34 of 42 located bodies by Dec. 19 morning at the Chinakuri coal mine in Asansol, and search operations continued. Three accused including a company director surrendered on Dec. 19, bringing those held to six, Indian media reported; the confirmed toll remained 42.",
+    "ja": "アサンソルのチナクリ炭鉱では19日朝までに死者42人のうち34遺体が収容され、捜索が続いた。取締役を含む容疑者3人が19日に出頭し、拘束は計6人になったとインドメディアが伝えた。確認済み死者数は42人のまま。"
    },
    "sources": [
     "PTI via The Week",
@@ -20771,7 +21004,8 @@
     "India TV",
     "News18 (Dec. 19)",
     "Hindustan Times live (Dec. 19)",
-    "The Statesman / ECL"
+    "The Statesman / ECL",
+    "NDTV Hindi"
    ]
   },
   {
