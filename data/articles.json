@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "ceuta-returns-morocco-1000-dec19",
+   "region": "Europe",
+   "place": "Ceuta, Spain / Rabat, Morocco",
+   "field": "Migration",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Rights group: over 1,000 irregular migrants returned from Ceuta to Morocco, 3,000-3,500 remain (AMDH figures, single chain)",
+    "ja": "人権団体「セウタからモロッコへ1000人超送還、3000〜3500人残留」（AMDH数値・単一系統）",
+    "es": "AMDH: mas de 1.000 migrantes irregulares devueltos de Ceuta a Marruecos; quedan entre 3.000 y 3.500 (cifras de la ONG)"
+   },
+   "sources": [
+    "La Reforma Digital (AMDH)",
+    "EFE agenda"
+   ]
+  },
+  {
+   "id": "thailand-dengue-41515-56-dec19",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Health",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand dengue: 41,515 cases and 56 deaths Jan. 1-Dec. 9, deaths up year on year despite fewer cases",
+    "ja": "タイのデング熱、1月1日〜12月9日に4万1515人・56人死亡　感染減も死者は前年超え"
+   },
+   "sources": [
+    "Gavroche Thailande",
+    "Thailandblog"
+   ]
+  },
+  {
+   "id": "brazil-minimum-wage-1743-dec19",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil 2027 minimum wage reported at R$1,743 in Dec. 19 newspaper covers, official text pending",
+    "ja": "ブラジル2027年最低賃金1743レアルと12月19日各紙報道　公式文書は未確認",
+    "pt": "Salario minimo de 2027 de R$ 1.743 nas capas de jornais de 19 de dezembro; texto oficial pendente"
+   },
+   "sources": [
+    "Jornais Brasileiros cover survey",
+    "Bombou Informa"
+   ]
+  },
+  {
    "id": "us-nba-doncic-42-lakers-timberwolves-dec19",
    "region": "North America",
    "place": "Minnesota, United States",
@@ -11828,9 +11878,98 @@
    ]
   }
  ],
- "edition": "2026-12-20 08:11 JST",
+ "edition": "2026-12-20 08:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "japan-majica-breach-748515-dec19",
+   "region": "Asia",
+   "place": "Japan",
+   "field": "Cybersecurity",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Don Quijote e-money majica breach leaks 748,515 customer records, incl. 547 card numbers",
+    "ja": "ドンキ電子マネー「majica」不正アクセス、顧客情報74万8515件漏えい　クレカ番号547件含む"
+   },
+   "summary": {
+    "en": "Pan Pacific International Holdings announced on Dec. 18, reported Dec. 19, that unauthorized access to servers for the majica e-money service used at Don Quijote stores exposed 748,515 customer inquiry records. Leaked items include 566,967 phone numbers, 261,457 names, 547 credit-card numbers, 582 bank-account numbers and 169 passport numbers (counts overlap; no card security codes, expiry dates or passport photos). The intrusion was detected Dec. 16, the server was shut down the same day, and no secondary misuse had been confirmed as of Dec. 18; contacts for 645 business partners also leaked.",
+    "ja": "パン・パシフィック・インターナショナルホールディングスは12月18日に公表（19日報道）、ドン・キホーテなどで使える電子マネー「majica」のサーバへの不正アクセスで、顧客からの問い合わせ記録74万8515件が漏えいしたと発表した。電話番号56万6967件、氏名26万1457件、クレジットカード番号547件、銀行口座番号582件、パスポート番号169件を含む（重複あり。セキュリティコード・有効期限・パスポート写真は含まず）。12月16日に検知し同日サーバを停止、18日時点で二次被害は未確認。取引先645社の担当者情報も漏れた。"
+   },
+   "sources": [
+    "ITmedia NEWS",
+    "Nippon TV (NTV)",
+    "CNET Japan",
+    "Nikkei"
+   ]
+  },
+  {
+   "id": "medina-fourth-world-surf-title-pipeline-dec19",
+   "region": "North America",
+   "place": "Pipeline, Hawaii, USA",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brazil's Medina wins fourth world surfing title at Pipeline, beating Ewing 12.50-10.27",
+    "ja": "ブラジルのメディーナ、パイプラインで4度目の世界王者に　ユーイングに12.50対10.27",
+    "pt": "Medina vence Ewing por 12,50 a 10,27 em Pipeline e conquista o quarto titulo mundial de surfe"
+   },
+   "summary": {
+    "en": "Gabriel Medina, 32, secured his fourth World Surf League world title on Dec. 19 by beating Australia's Ethan Ewing 12.50 to 10.27 in the quarter-finals at Pipeline, Hawaii, making his lead over Italo Ferreira and Griffin Colapinto unassailable. Ewing scored a 9.00 wave but could not back it up; Medina's 7.83 and 4.67 were enough. Titles in 2014, 2018, 2021 and 2026 tie Medina with Mark Richards on four, behind only Kelly Slater's 11, and mark Brazil's ninth men's title in 12 seasons. Medina then lost his semi-final to Leonardo Fioravanti 14.84-10.67.",
+    "ja": "ガブリエル・メディーナ（32）は12月19日、ハワイ・パイプラインの準々決勝でオーストラリアのイーサン・ユーイングに12.50対10.27で勝ち、4度目のWSL世界王者を確定した。ユーイングは9.00点を出したが2本目が続かず、メディーナの7.83点と4.67点が上回った。2014・2018・2021・2026年の4冠はマーク・リチャーズと並び、ケリー・スレーターの11冠に次ぐ。ブラジル勢は12シーズンで9度目の王者。メディーナは準決勝でフィオラヴァンティに10.67対14.84で敗れた。",
+    "pt": "Gabriel Medina, 32, garantiu o quarto titulo mundial da WSL em 19 de dezembro ao vencer o australiano Ethan Ewing por 12,50 a 10,27 nas quartas de final em Pipeline, no Havai, sem poder mais ser alcancado por Italo Ferreira e Griffin Colapinto. Ewing fez uma onda de 9,00, mas nao confirmou; 7,83 e 4,67 bastaram a Medina. Os titulos de 2014, 2018, 2021 e 2026 igualam Mark Richards, atras apenas dos 11 de Kelly Slater, e sao o nono titulo brasileiro em 12 temporadas. Medina perdeu a semifinal para Leonardo Fioravanti por 14,84 a 10,67."
+   },
+   "sources": [
+    "Reuters",
+    "UOL Esporte",
+    "Waves"
+   ]
+  },
+  {
+   "id": "colombia-displacement-crisis-93m-dec19",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Human rights",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Colombia court: forced-displacement crisis not overcome, 9,292,038 registered victims",
+    "ja": "コロンビア憲法裁「強制移住危機は克服されず」　登録被害者929万2038人",
+    "es": "Corte Constitucional: Colombia no supera la crisis del desplazamiento forzado, 9.292.038 victimas registradas"
+   },
+   "summary": {
+    "en": "Colombia's Constitutional Court, in Auto 1795 dated Dec. 16 and made known Dec. 19, ruled that the unconstitutional state of affairs declared 22 years ago over forced displacement persists, with 9,292,038 registered victims as of Oct. 31, 2026. It ordered the government to include victim measures and financing in the 2026-2030 National Development Plan and summoned a public hearing for Mar. 12, 2027.",
+    "ja": "コロンビア憲法裁判所は12月16日付・19日に明らかになった決定（Auto 1795）で、22年前に宣言された強制移住をめぐる違憲状態が続いていると判断した。登録被害者は2026年10月31日時点で929万2038人。政府に2026〜2030年国家開発計画へ被害者対策と財源を盛り込むよう命じ、2027年3月12日に公聴会を招集した。",
+    "es": "La Corte Constitucional, en el Auto 1795 del 16 de diciembre conocido el 19, concluyo que persiste el estado de cosas inconstitucional declarado hace 22 anos por el desplazamiento forzado, con 9.292.038 victimas registradas al 31 de octubre de 2026. Ordeno incluir medidas y financiacion para las victimas en el Plan Nacional de Desarrollo 2026-2030 y convoco una audiencia publica el 12 de marzo de 2027."
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "El Pais Colombia",
+    "Publimetro"
+   ]
+  },
+  {
+   "id": "indonesia-holiday-travellers-12778m-dec19",
+   "region": "Asia",
+   "place": "Hambalang, Bogor, Indonesia",
+   "field": "Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia prepares for 127.78 million Christmas-New Year travellers, peak Dec. 24",
+    "ja": "インドネシア、年末年始の移動1億2778万人に備え　ピークは12月24日"
+   },
+   "summary": {
+    "en": "President Prabowo Subianto summoned senior defence, military, police and cabinet officials on Dec. 19 to review Christmas and New Year security, transport, food-price and energy preparations. The Transport Ministry projected 127.78 million potential travellers with the outbound peak on Dec. 24, and police had earlier announced deployment of 383,376 joint personnel.",
+    "ja": "プラボウォ大統領は12月19日、国防・軍・警察・閣僚幹部を集め、クリスマスと年末年始の警備・輸送・食品価格・エネルギー対策を確認した。運輸省の予測では移動者は1億2778万人、出発ピークは12月24日。警察は合同要員38万3376人の配備を発表している。"
+   },
+   "sources": [
+    "BeritaNow (Cabinet Secretariat)",
+    "Suar Kabar Indonesia",
+    "Lapor.co.id / Liputan6"
+   ]
+  },
   {
    "id": "canada-atlantic-storm-newfoundland-60cm-dec19",
    "region": "North America",
@@ -26301,14 +26440,16 @@
     "ja": "陸自「私的訓練」で3尉死亡、指導役OBら5人を傷害容疑で逮捕"
    },
    "summary": {
-    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death. On Dec. 18, Prime Minister Takaichi said she was first briefed on Dec. 8, about two and a half months after the September death, called it a very grave case and ordered recurrence-prevention measures to be examined as quickly as possible, Kyodo reported.",
-    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。高市首相は12月18日、9月の死亡から約2か月半後の12月8日に初めて報告を受けたと明らかにし、「大変重い事案」と述べ、再発防止策をできるだけ速やかに検討するよう指示したと共同通信が報じた。"
+    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death. On Dec. 18, Prime Minister Takaichi said she was first briefed on Dec. 8, about two and a half months after the September death, called it a very grave case and ordered recurrence-prevention measures to be examined as quickly as possible, Kyodo reported. Update Dec. 19: police found videos of earlier private-training sessions on smartphones seized from the five arrested men, Japanese media reported, and are examining whether the assault caused the officer's death.",
+    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。高市首相は12月18日、9月の死亡から約2か月半後の12月8日に初めて報告を受けたと明らかにし、「大変重い事案」と述べ、再発防止策をできるだけ速やかに検討するよう指示したと共同通信が報じた。 [12/19 update: videos of earlier private training found on seized smartphones; TBS/FNN]"
    },
    "sources": [
     "Kyodo",
     "Asahi Shimbun",
     "Nikkei",
-    "Kyodo via 47NEWS (Dec. 18)"
+    "Kyodo via 47NEWS (Dec. 18)",
+    "TBS NEWS DIG",
+    "FNN Prime Online"
    ]
   },
   {
