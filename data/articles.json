@@ -1,6 +1,89 @@
 {
  "briefs": [
   {
+   "id": "us-consumer-sentiment-564-dec18",
+   "region": "North America",
+   "place": "Ann Arbor, United States",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US consumer sentiment final 56.4 in December, 10-month high",
+    "ja": "米消費者信頼感、12月確定値56.4で10か月ぶり高水準"
+   },
+   "summary": {
+    "en": "The University of Michigan's final December consumer sentiment index was 56.4, revised up from a preliminary 55.7 and up from 51.5 in November, the highest in 10 months, released Dec. 18. Year-ahead inflation expectations eased to 3.5% from 3.7% and long-run expectations to 3.2% from 3.3%, but only 8% of consumers expect good business conditions in the year ahead and at least 65% expect interest rates to rise for a fourth straight month.",
+    "ja": "ミシガン大学の12月消費者信頼感指数確定値は56.4で、速報値55.7から上方修正され、11月の51.5から上昇して10か月ぶりの高水準となった（12月18日発表）。1年先のインフレ期待は3.7％から3.5％、長期期待は3.3％から3.2％に低下したが、今後1年の景況が良いとみる消費者は8％にとどまり、65％以上が4か月連続で金利上昇を予想している。"
+   },
+   "sources": [
+    "University of Michigan via CFO Dive (Dec. 18)",
+    "TheStreet Pro (Dec. 18)"
+   ]
+  },
+  {
+   "id": "canada-hoekstra-auto-tariff-delay-dec17",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Trade",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US ambassador says 50% Canada auto tariff deadline could slip if talks progress",
+    "ja": "駐カナダ米大使、交渉進展なら自動車50％関税の期限延期も",
+    "fr": "L'ambassadeur americain evoque un report des droits de 50% sur l'auto canadienne"
+   },
+   "summary": {
+    "en": "US Ambassador to Canada Pete Hoekstra said on Dec. 17 the Jan. 1 deadline for raising tariffs on Canadian vehicles to 50% could be delayed for a short period if trade negotiations make enough progress, while warning Ottawa to take the threat very seriously, AP reported. No executive order imposing the increase has been issued. Nearly 286,000 people have signed a petition calling for Hoekstra's expulsion.",
+    "ja": "ホークストラ駐カナダ米大使は12月17日、カナダ製自動車への関税を50％に引き上げる1月1日の期限について、貿易交渉が十分進展すれば短期間延期されうると述べつつ、脅威を真剣に受け止めるよう警告したとAPが報じた。引き上げを実施する大統領令はまだ出ていない。ホークストラ氏の追放を求める請願には約28万6000人が署名している。"
+   },
+   "sources": [
+    "AP via ABC News (Dec. 17-18)",
+    "AP via Economic Times (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-tokyo-snow-dec20-21-dec19",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tokyo 23 wards forecast up to 5cm snow Dec. 20-21, Monday commute disruption feared",
+    "ja": "東京23区、20〜21日に最大5センチの降雪予報　月曜通勤への影響懸念"
+   },
+   "summary": {
+    "en": "Snow is forecast across the Kanto region from Dec. 20 to 21 as a low-pressure system passes south of Honshu, with up to 5cm expected in Tokyo's 23 wards and 7cm in southern and northern Saitama in the 24 hours to 06:00 Dec. 21, the Japan Weather Association said on Dec. 19. The Meteorological Agency put the chance of warning-level heavy snow in Tokyo on Dec. 21 at 'medium'; December snow settling in central Tokyo would be the first in 22 years, since 2004.",
+    "ja": "本州南岸を進む低気圧の影響で12月20〜21日に関東の広い範囲で雪が予想され、21日6時までの24時間降雪量は東京23区で最大5センチ、埼玉県南部・北部で7センチの見込みだと日本気象協会が19日に発表した。気象庁は21日の東京地方で警報級大雪の可能性を「中」とした。都心で12月に積雪すれば2004年以来22年ぶりとなる。"
+   },
+   "sources": [
+    "Japan Weather Association tenki.jp (Dec. 19)",
+    "Jiji (Dec. 18)",
+    "FNN (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-saopaulo-house-collapse-dec18",
+   "region": "South America",
+   "place": "Sao Paulo, Brazil",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Three-storey house collapse in Sao Paulo kills police officer and two children",
+    "ja": "サンパウロで3階建て住宅倒壊、警察官と子ども2人死亡",
+    "pt": "Desabamento de casa na zona leste de SP mata PM e dois filhos"
+   },
+   "summary": {
+    "en": "A three-storey house in Itaim Paulista, eastern Sao Paulo, collapsed at about 01:30 on Dec. 18, killing a 45-year-old military police officer and children aged 5 and 3; a woman aged 39 and a teenager aged 15 were rescued in stable condition. The cause is under investigation, UOL and Globo reported.",
+    "ja": "サンパウロ東部イタイン・パウリスタの3階建て住宅が12月18日1時30分ごろ倒壊し、45歳の軍警察官と5歳と3歳の子どもが死亡した。39歳の女性と15歳の少年は救出され容態は安定している。原因は調査中だとUOLとグロボが報じた。"
+   },
+   "sources": [
+    "UOL (Dec. 18)",
+    "Globo (Dec. 18)"
+   ]
+  },
+  {
    "id": "nigeria-grid-collapse-second-dec17",
    "region": "Africa",
    "place": "Nigeria",
@@ -340,12 +423,14 @@
     "zh": "王毅将于12月19日在上海出席世界人工智能合作组织理事会会议"
    },
    "summary": {
-    "en": "China's Foreign Ministry announced on Dec. 18 that Foreign Minister Wang Yi would attend the plenary council session of the World Artificial Intelligence Cooperation Organization in Shanghai on Dec. 19 (single secondary source so far; outcome pending). At the same briefing Beijing opposed the EU's Dec. 17 22nd Russia sanctions package and said it would closely watch Japan's new security documents.",
-    "ja": "中国外務省は12月18日、王毅外相が12月19日に上海で開かれる世界人工知能協力機構の理事会全体会議に出席すると発表した（現時点で二次ソース単独、結果は未確認）。同じ会見で北京はEUが12月17日に採択した対ロシア第22次制裁に反対し、日本の新たな安保関連文書を注視すると述べた。",
+    "en": "China's Foreign Ministry announced on Dec. 18 that Foreign Minister Wang Yi would attend the plenary council session of the World Artificial Intelligence Cooperation Organization (WAICO) in Shanghai on Dec. 19, Xinhua and the ministry said. Twenty-nine countries signed WAICO's founding agreement in Shanghai in July 2026 and the body is headquartered there; Kenya is among 38 founding members and Georgia's deputy prime minister was to speak alongside a 37-company trade mission. No agenda or outcome had been published by 09:11 JST Dec. 19.",
+    "ja": "中国外務省は12月18日、王毅外相が19日に上海で開かれる世界人工知能協力機構（WAICO）の理事会全体会議に出席すると発表したと新華社と同省が伝えた。2026年7月に29か国が上海で設立協定に署名し、本部は上海にある。ケニアは創設メンバー38か国の一つで、ジョージアの副首相が企業37社の貿易使節団とともに登壇予定だった。19日9時11分時点で議題や結果は公表されていない。",
     "zh": "中国外交部12月18日宣布，外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议（目前为单一二手来源，结果待确认）。在同日记者会上，北京反对欧盟12月17日通过的第22轮对俄制裁，并表示将密切关注日本新的安保文件。"
    },
    "sources": [
-    "GSM News citing Chinese Foreign Ministry (Dec. 18)"
+    "China MFA (Dec. 18)",
+    "Xinhua (Dec. 18)",
+    "Lianhe Zaobao (Dec. 18)"
    ]
   },
   {
@@ -2393,9 +2478,14 @@
     "ja": "ネパール外相、18日にシリア・イスラエル訪問へ　平和維持要員4人死亡・11人負傷を受け"
    },
    "sources": [
-    "The Hindu (Nepal MFA)",
-    "AP via ETV Bharat"
-   ]
+    "Times of Israel (Dec. 18)",
+    "Jerusalem Post (Dec. 18)",
+    "Straits Times (Dec. 18)"
+   ],
+   "summary": {
+    "en": "Nepal's Foreign Minister Shisir Khanal will visit Syria and Israel from Dec. 18 to 23 after an Israeli artillery shell killed four Nepali UN peacekeepers and injured 11 in southern Syria on Dec. 16, the foreign ministry said. Dozens protested outside the Israeli embassy in Kathmandu on Dec. 18 demanding investigation and accountability; Israel said the shell inadvertently struck the UN facility and a preliminary probe found human error. The incident was the deadliest in decades for the UNDOF force.",
+    "ja": "ネパールのカナル外相は、12月16日にシリア南部でイスラエル軍の砲弾によりネパール人国連平和維持要員4人が死亡、11人が負傷したことを受け、18日から23日までシリアとイスラエルを訪問すると外務省が発表した。18日にはカトマンズのイスラエル大使館前で数十人が調査と責任追及を求めて抗議した。イスラエルは砲弾が誤って国連施設に当たったとし、予備調査で人的ミスが原因とされた。UNDOFにとって数十年で最悪の死者数となった。"
+   }
   },
   {
    "id": "saudi-coalition-2-houthi-drones-riyadh-dec17",
@@ -9250,9 +9340,116 @@
    ]
   }
  ],
- "edition": "2026-12-19 08:41 JST",
+ "edition": "2026-12-19 09:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-zaluzhny-resigns-uk-ambassador-dec18",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ex-commander Zaluzhny submits resignation as Ukraine's ambassador to Britain",
+    "ja": "ザルジニー前総司令官、駐英大使の辞表提出　大統領の判断待ち",
+    "uk": "Залужний подав у відставку з посади посла у Великій Британії"
+   },
+   "summary": {
+    "en": "Valerii Zaluzhny, Ukraine's former commander-in-chief (July 2021-February 2024) and ambassador to Britain since 2024, has submitted his resignation, his media adviser Oksana Torop confirmed on Dec. 18. Presidential adviser Dmytro Lytvyn said President Volodymyr Zelensky had not received the resignation and the two had not spoken in recent days, so formal acceptance is pending. The Financial Times reported Zaluzhny earlier rejected an offer to become ambassador to the United States and intends to run for president; that intention is attributed reporting, not a statement by Zaluzhny.",
+    "ja": "2021年7月から2024年2月までウクライナ軍総司令官を務め、2024年から駐英大使のワレリー・ザルジニー氏が辞表を提出したと、報道担当オクサナ・トロプ氏が12月18日に確認した。大統領顧問ドミトロ・リトウィン氏は、ゼレンスキー大統領は辞表を受け取っておらず、最近数日話していないと述べ、正式な受理は未定。フィナンシャル・タイムズは、ザルジニー氏が駐米大使の打診を断り大統領選出馬を意図していると報じたが、これは同氏自身の表明ではなく帰属報道である。"
+   },
+   "sources": [
+    "NV English (Dec. 18)",
+    "NV citing Financial Times (Dec. 18)"
+   ]
+  },
+  {
+   "id": "cuba-economy-shrink-12pct-2026-dec18",
+   "region": "North America",
+   "place": "Havana, Cuba",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cuba says economy will shrink about 12% in 2026, worse than during Covid pandemic",
+    "ja": "キューバ経済、2026年は約12％縮小へ　コロナ禍より深刻と政府",
+    "es": "Cuba estima una caida del 12% de su PIB en 2026, mayor que en la pandemia"
+   },
+   "summary": {
+    "en": "Cuba's economy will shrink by about 12% in 2026, worse than the 10.9% fall in pandemic-year 2020 and a fourth straight contraction, Economy Minister Joaquin Alonso Vazquez told parliament on Dec. 18. Inflation is above 34%, the country had only 7% of the fuel it needed, tourist arrivals were 30% of those expected and 73% of hotels were closed, he said. The government projects growth of about 2% in 2027. A new US sanctions package the same day targeted 11 companies and five people, Clarin reported.",
+    "ja": "キューバ経済は2026年に約12％縮小し、コロナ禍の2020年の10.9％減より深刻で、4年連続のマイナス成長になると、アロンソ・バスケス経済相が12月18日に議会で述べた。インフレ率は34％超、燃料は必要量の7％しか確保できず、観光客は見込みの30％、ホテルの73％が閉鎖されているという。政府は2027年に約2％の成長を見込む。同日、米国は企業11社と個人5人を対象とする新たな制裁を発表したとクラリンが報じた。"
+   },
+   "sources": [
+    "AFP via La Nacion (Dec. 18)",
+    "AFP via Diario Libre (Dec. 18)",
+    "Clarin (Dec. 18)"
+   ]
+  },
+  {
+   "id": "france-crepol-11-assises-racism-dec18",
+   "region": "Europe",
+   "place": "Grenoble, France",
+   "field": "Law",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Eleven face life terms in France over Crepol killing as court upholds racism aggravation",
+    "ja": "仏クレポル事件、11人を重罪院送致　人種差別加重事由を控訴院が維持",
+    "fr": "Affaire Crepol : onze jeunes renvoyes aux assises, circonstance de racisme confirmee"
+   },
+   "summary": {
+    "en": "The Grenoble Court of Appeal's investigating chamber on Dec. 18 upheld sending 11 young men to trial for murder aggravated by racism against 'the white race and the French nation' over the fatal stabbing of 16-year-old rugby player Thomas Perotto at Crepol in November 2023. Nineteen direct witnesses reported hearing threats against white and French people, the chamber found sufficient charges to debate the aggravation at trial, and the 11 face life imprisonment; a 12th defendant faces a weapons-violence charge. Defence lawyers said they would appeal to the Court of Cassation. No trial is expected before late 2027 or early 2028.",
+    "ja": "グルノーブル控訴院予審部は12月18日、2023年11月にクレポルで16歳のラグビー選手トマ・ペロットさんが刺殺された事件で、若者11人を「白人種とフランス国民」への人種差別を加重事由とする殺人罪で重罪院に送る決定を維持した。直接の目撃者19人が白人やフランス人への脅迫を聞いたと証言し、予審部は公判で加重事由を審理するに足る嫌疑があると判断した。11人は終身刑の可能性があり、12人目は武器による暴行罪に問われる。弁護側は破棄院への上告を表明した。公判は2027年末から2028年初めまで開かれない見通し。"
+   },
+   "sources": [
+    "AFP via Orange (Dec. 18)",
+    "Le Figaro (Dec. 18)",
+    "EFE via Infobae (Dec. 18)"
+   ]
+  },
+  {
+   "id": "japan-renesas-buy-aras-225bn-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Business / Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Renesas to buy US software firm Aras for $2.25 billion",
+    "ja": "ルネサス、米アラスを約3645億円で買収へ"
+   },
+   "summary": {
+    "en": "Renesas Electronics said on Dec. 18 it will buy US product-lifecycle-management software firm Aras for $2.25 billion in cash, about 364.5 billion yen at 162 yen per dollar, funded from cash on hand and expected to complete in the first half of 2027 subject to approvals. Renesas shares closed Dec. 18 down 8% at 2,659.5 yen, Nikkei reported.",
+    "ja": "ルネサスエレクトロニクスは12月18日、米国の製品ライフサイクル管理ソフトウェア会社アラスを現金22億5000万ドル（1ドル162円換算で約3645億円）で買収すると発表した。手元資金で賄い、当局承認を条件に2027年上半期の完了を見込む。ルネサス株は18日に8％安の2659.5円で引けたと日経が報じた。"
+   },
+   "sources": [
+    "Renesas TDnet release (Dec. 18)",
+    "Nikkei (Dec. 18)",
+    "Reuters via Newsweek Japan (Dec. 18)"
+   ]
+  },
+  {
+   "id": "indonesia-quake-m63-bali-dec18",
+   "region": "Asia",
+   "place": "East Nusa Tenggara, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Magnitude 6.3 quake off eastern Indonesia shakes Bali, no tsunami threat",
+    "ja": "インドネシア東部でM6.3、バリでも揺れ　津波の恐れなし",
+    "id": "Gempa M6,3 di timur Indonesia terasa di Bali, tanpa ancaman tsunami"
+   },
+   "summary": {
+    "en": "A magnitude 6.3 earthquake struck off eastern Indonesia at 14:06 local time on Dec. 18, revised down from 6.8, at a depth of 104km about 101km northwest of Sabu Raijua, the BMKG weather agency said. Shaking reached IV-V on the MMI scale in Sabu Raijua and was felt in Flores, Sumbawa, Lombok and Denpasar in Bali at II-III. BMKG said there was no tsunami potential; no damage toll was reported in sources checked.",
+    "ja": "インドネシア東部沖で12月18日14時6分（現地時間）にマグニチュード6.3の地震があり、気象庁BMKGによると当初の6.8から修正され、震源はサブ・ライジュアの北西約101キロ、深さ104キロだった。揺れはサブ・ライジュアで震度階級IV〜V、フローレス、スンバワ、ロンボク、バリのデンパサールでII〜IIIだった。BMKGは津波の恐れはないとし、確認した報道では被害の報告はなかった。"
+   },
+   "sources": [
+    "BMKG via Bernama (Dec. 18)",
+    "Straits Times (Dec. 18)"
+   ]
+  },
   {
    "id": "ukraine-zelensky-continuous-ceasefire-dec24-jan8-dec18",
    "region": "Europe",
@@ -9351,8 +9548,8 @@
     "ko": "트럼프, 이재명 회담서 \"합의 없으면 주한미군 철수할 수도\" 경고"
    },
    "summary": {
-    "en": "U.S. President Donald Trump told South Korean President Lee Jae-myung at Mar-a-Lago on Dec. 18 that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal on trade and military costs, AP reported. Trump said South Korea had received essentially free military protection while the United States ran large deficits, adding: 'Hopefully we can work something out. And if we can't, we'll have to leave.' Lee said South Korea was moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet North Korea's Kim Jong Un sometime next year, for the first time in more than seven years. No concrete agreement on nuclear-powered submarines, uranium enrichment and reprocessing, wartime operational-control transfer or the $350 billion investment package had been announced by the evening of Dec. 18 EST; no post-meeting readout had been published. Trump cited a claimed $90 billion US trade deficit; about 28,500 US troops are stationed in Korea, though Trump said 45,000, and Korea agreed to pay 1.52 trillion won this year under a cost-sharing deal running through 2030. Lee also raised transfer of wartime operational control and said there had been no inter-Korean dialogue at all. No post-meeting readout or agreement had been announced by 18:11 EST on Dec. 18.",
-    "ja": "トランプ米大統領は12月18日、マールアラーゴで韓国の李在明大統領に対し、貿易と軍事費分担で合意できなければ在韓米軍を撤退させる可能性があると述べたとAPが報じた。韓国は事実上無償の軍事的保護を受けながら米国は大きな赤字を抱えているとし、「合意できればよいが、できなければ去らなければならない」と述べた。李氏は国防費をGDP比3.5%へ引き上げる方向だと説明した。トランプ氏は北朝鮮の金正恩氏と来年中に、7年以上ぶりに会談する計画も示した。原子力潜水艦、ウラン濃縮・再処理、戦時作戦統制権移管、3500億ドル投資に関する具体的合意は18日夜（米東部時間）時点で発表されておらず、会談後の公式発表も出ていない。トランプ氏は対韓貿易赤字900億ドルを挙げた。在韓米軍は約2万8,500人（トランプ氏は4万5,000人と発言）で、韓国は2030年までの分担金協定で今年1兆5,200億ウォンを支払う。李氏は戦時作戦統制権の移管にも触れ、南北対話は「全くない」と述べた。12月18日18時11分（米東部）時点で会談後の発表や合意はなかった。",
+    "en": "U.S. President Donald Trump told South Korean President Lee Jae-myung at Mar-a-Lago on Dec. 18 that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal on trade and military costs, AP reported. Trump said South Korea had received essentially free military protection while the United States ran large deficits, adding: 'Hopefully we can work something out. And if we can't, we'll have to leave.' Lee said South Korea was moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet North Korea's Kim Jong Un sometime next year, for the first time in more than seven years. No concrete agreement on nuclear-powered submarines, uranium enrichment and reprocessing, wartime operational-control transfer or the $350 billion investment package had been announced by the evening of Dec. 18 EST; no post-meeting readout had been published. Trump cited a claimed $90 billion US trade deficit; about 28,500 US troops are stationed in Korea, though Trump said 45,000, and Korea agreed to pay 1.52 trillion won this year under a cost-sharing deal running through 2030. Lee also raised transfer of wartime operational control and said there had been no inter-Korean dialogue at all. No post-meeting readout or agreement had been announced by 18:11 EST on Dec. 18. No post-meeting readout or concrete agreement had been published by 09:11 JST Dec. 19; Korean media reported no joint statement was expected, with follow-up talks on wartime operational control, nuclear-submarine fuel and cost-sharing still to come. AP put the US goods deficit with Korea at $81 billion through October, below Trump's claimed $90 billion.",
+    "ja": "トランプ米大統領は12月18日、マールアラーゴで韓国の李在明大統領に対し、貿易と軍事費分担で合意できなければ在韓米軍を撤退させる可能性があると述べたとAPが報じた。韓国は事実上無償の軍事的保護を受けながら米国は大きな赤字を抱えているとし、「合意できればよいが、できなければ去らなければならない」と述べた。李氏は国防費をGDP比3.5%へ引き上げる方向だと説明した。トランプ氏は北朝鮮の金正恩氏と来年中に、7年以上ぶりに会談する計画も示した。原子力潜水艦、ウラン濃縮・再処理、戦時作戦統制権移管、3500億ドル投資に関する具体的合意は18日夜（米東部時間）時点で発表されておらず、会談後の公式発表も出ていない。トランプ氏は対韓貿易赤字900億ドルを挙げた。在韓米軍は約2万8,500人（トランプ氏は4万5,000人と発言）で、韓国は2030年までの分担金協定で今年1兆5,200億ウォンを支払う。李氏は戦時作戦統制権の移管にも触れ、南北対話は「全くない」と述べた。12月18日18時11分（米東部）時点で会談後の発表や合意はなかった。 12月19日9時11分時点で会談後の読み上げや具体的合意は公表されておらず、韓国メディアは共同声明は出ない見通しで、戦時作戦統制権、原子力潜水艦燃料、防衛費分担の後続協議が残ると報じた。APによると対韓財貿易赤字は10月まで810億ドルで、トランプ氏の主張する900億ドルを下回る。",
     "ko": "트럼프 미국 대통령은 12월 18일 마러라고에서 이재명 대통령에게 무역과 군사비 분담에 합의하지 못하면 주한미군을 철수할 수 있다고 말했다고 AP가 보도했다. 한국이 사실상 무상으로 군사적 보호를 받으면서 미국은 큰 적자를 안고 있다며 \"합의할 수 있으면 좋겠지만, 안 되면 떠나야 한다\"고 했다. 이 대통령은 국방비를 GDP 대비 3.5%로 늘리는 방향이라고 설명했다. 트럼프 대통령은 김정은 북한 국무위원장과 내년 중 7년여 만에 만날 계획도 밝혔다. 핵추진잠수함, 우라늄 농축·재처리, 전시작전통제권 전환, 3500억 달러 투자에 관한 구체적 합의는 18일 밤(미국 동부시간)까지 발표되지 않았고, 회담 후 공식 발표도 나오지 않았다."
    },
    "sources": [
@@ -18879,22 +19076,21 @@
    "region": "South America",
    "place": "Asuncion, Paraguay",
    "field": "Disaster",
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Paraguay El Nino storm death toll rises to 20 as rivers keep rising",
-    "ja": "パラグアイ、エルニーニョ豪雨の死者20人に 河川水位なお上昇",
-    "es": "Suben a 20 los muertos por la tormenta de El Nino en Paraguay mientras los rios siguen creciendo",
+    "en": "Paraguay El Nino floods kill 21, affect 32,830 families",
+    "ja": "パラグアイのエルニーニョ洪水、死者21人・3万2830世帯に影響",
+    "es": "Lluvias de El Nino dejan 21 muertos y 32.830 familias afectadas en Paraguay",
     "pt": "Mortos pela tempestade do El Nino no Paraguai sobem para 20 e rios seguem subindo"
    },
    "summary": {
-    "en": "Two more deaths reported on Dec. 16 - an Indigenous girl in Amambay and a man electrocuted in a flooded Asuncion neighbourhood - raised the toll to 20, EFE reported. The Paraguay River at Asuncion reached 7.3 metres, above the 5.50-metre alert level, officials said 36,485 people in the capital had left flooded homes, and AP put the nationwide affected total above 121,000.",
-    "ja": "16日に新たに2人の死亡が報じられ（アマンバイの先住民の少女と、アスンシオンの浸水地区で感電した男性）、死者は20人になったとEFEが伝えた。アスンシオンのパラグアイ川は警戒水位5.50メートルを上回る7.3メートルに達し、首都で36,485人が浸水した自宅を離れたと当局が発表。APは全国の被災者を12万1,000人超とした。"
+    "en": "El Nino flooding in Paraguay has killed 21 people and affected 32,830 families nationwide, President Pedro Alliana said in an update reported Dec. 17-18. Almost all of Nanawa's about 6,000 residents were evacuated, the Paraguay River at Asuncion reached 7.50 metres on Dec. 17 and could exceed 8 metres by late December, and the government distributed 620 tonnes of food and 6,000 housing kits, EFE and AFP reported. This updates an earlier toll of 20.",
+    "ja": "パラグアイのエルニーニョ洪水による死者は21人、影響を受けた世帯は全国で3万2830世帯に達したと、アリアナ大統領が12月17〜18日に報じられた更新で述べた。ナナワの住民約6000人のほぼ全員が避難し、アスンシオンのパラグアイ川は17日に7.50メートルに達して12月下旬には8メートルを超える恐れがあり、政府は食料620トンと住宅キット6000件を配布したとEFEとAFPが報じた。死者20人とした earlier 報道を更新する。"
    },
    "sources": [
-    "EFE via SWI swissinfo.ch",
-    "AP via La Nacion",
-    "Infobae/Europa Press"
+    "EFE via Swissinfo (Dec. 18)",
+    "AFP via Infobae (Dec. 18)"
    ]
   },
   {
