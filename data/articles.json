@@ -1,6 +1,72 @@
 {
  "briefs": [
   {
+   "id": "estonia-eastern-border-complete-dec18",
+   "region": "Europe",
+   "place": "Estonia / Russia border",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Estonia completes decade-long eastern-border project: 167 million euros, 105 km of patrol roads, 91 km of fencing",
+    "ja": "エストニア、10年がかりの東部国境整備を完了　1億6700万ユーロ、巡回路105km・フェンス91km"
+   },
+   "sources": [
+    "ERR",
+    "APA"
+   ]
+  },
+  {
+   "id": "hong-kong-anti-triad-79-arrested-dec19",
+   "region": "Asia",
+   "place": "Hong Kong",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Hong Kong police arrest 79 people aged 11-72 in three-day anti-triad operation, 81 premises inspected",
+    "ja": "香港警察、3日間の反黒社会作戦で11〜72歳の79人を逮捕、81か所を捜索"
+   },
+   "sources": [
+    "South China Morning Post",
+    "The Standard (Hong Kong)"
+   ]
+  },
+  {
+   "id": "us-israel-arms-package-7bn-reported-dec19",
+   "region": "Middle East",
+   "place": "Washington, United States",
+   "field": "War / Diplomacy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US reportedly moves about $7 billion arms package for Israel; State Department confirms only 13 cases to four countries totalling $7.75 billion",
+    "ja": "米国、イスラエル向け約70億ドルの武器供与を推進と報道　国務省は4か国13件・総額77億5000万ドルのみ確認"
+   },
+   "sources": [
+    "The Hindu (AFP)",
+    "Al Jazeera citing NYT"
+   ]
+  },
+  {
+   "id": "india-pakistan-border-farmer-dispute-dec19",
+   "region": "Asia",
+   "place": "Kasur, Pakistan / India border",
+   "field": "Conflict",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Pakistan condemns BSF killing of farmer near Kasur as unprovoked; BSF says armed intruder fired first 180 m inside India (both sides' claims)",
+    "ja": "パキスタン、国境警備隊による農民射殺を「挑発なし」と非難　インド側は「武装侵入者が先に発砲」と主張（双方の主張）"
+   },
+   "sources": [
+    "Dawn",
+    "Geo TV",
+    "The Hindu",
+    "NDTV"
+   ]
+  },
+  {
    "id": "ethiopia-arsi-orthodox-seven-killed-dec19",
    "region": "Africa",
    "place": "Arsi Zone, Ethiopia",
@@ -736,21 +802,6 @@
    "sources": [
     "Matichon via Thaigest",
     "Bangkok Scoop"
-   ]
-  },
-  {
-   "id": "south-africa-blood-stocks-3-days-dec19",
-   "region": "Africa",
-   "place": "South Africa",
-   "field": "Health",
-   "date": "2026-12-19",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "South Africa blood stocks at 3 days against 8-day target; hospitals using about 4,000 units a day (single chain)",
-    "ja": "南アフリカ、血液在庫が目標8日分に対し3日分に低下（単一系統）"
-   },
-   "sources": [
-    "Channel Africa / SABC"
    ]
   },
   {
@@ -11685,9 +11736,266 @@
    ]
   }
  ],
- "edition": "2026-12-20 05:41 JST",
+ "edition": "2026-12-20 06:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "israel-netanyahu-rally-kahana-siege-dec19",
+   "region": "Middle East",
+   "place": "Tel Aviv / Bnei Dekalim, Israel",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Thousands rally for Netanyahu in Tel Aviv; Knesset speaker extracted after hours-long siege of relatives' home",
+    "ja": "テルアビブでネタニヤフ支持の数千人集会、国会議長は親族宅包囲から警察に救出される"
+   },
+   "summary": {
+    "en": "Thousands rallied on Kaplan Street in Tel Aviv on the night of Dec. 19 against Prime Minister Gadi Eisenkot's government, with Benjamin Netanyahu addressing supporters by live video. Earlier, hundreds besieged the home of relatives of Knesset Speaker Matan Kahana in Bnei Dekalim for about three to four hours (reports differ) before riot police extracted him. The Times of Israel reported six police officers hurt on the Ayalon Highway; about 1,000 police were deployed and organisers had expected some 15,000 people. Haaretz tallied 97 arrests nationwide since the previous Saturday, at least 38 of them minors.",
+    "ja": "12月19日夜、テルアビブのカプラン通りでガディ・アイゼンコット首相の政府に抗議する数千人の集会が開かれ、ベンヤミン・ネタニヤフ氏がライブ映像で支持者に語りかけた。これに先立ち、南部のブネイ・デカリムでは数百人がマタン・カハナ国会議長の親族宅を約3〜4時間包囲し（報道で差あり）、機動隊が議長を救出した。タイムズ・オブ・イスラエルによるとアヤロン高速道路で警官6人が負傷。警察約1000人が配置され、主催者は約1万5000人の参加を見込んでいた。ハアレツの集計では前週土曜以来の逮捕者は全国で97人、うち少なくとも38人が未成年。"
+   },
+   "sources": [
+    "Haaretz",
+    "Jerusalem Post",
+    "Times of Israel",
+    "CNN"
+   ]
+  },
+  {
+   "id": "japan-ukraine-35bn-budget-support-dec19",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine / Tokyo, Japan",
+   "field": "Economy / War",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan pledges $3.5 billion in budget support for Ukraine through World Bank mechanisms",
+    "ja": "日本、ウクライナへ35億ドルの財政支援を表明　世界銀行の枠組みを通じて"
+   },
+   "summary": {
+    "en": "President Volodymyr Zelenskyy announced on Dec. 19 that Japan will provide $3.5 billion in budget support for Ukraine through World Bank mechanisms, covering state-budget programmes and 2027 financing needs. The pledge was made at the Dec. 17 G7 finance ministers' meeting, Ukrinform and the Kyiv Independent reported, with Japanese finance-ministry reporting supporting the mechanism. The announcement follows Japan's Dec. 18 overhaul of its own defence strategy and five-year spending plan.",
+    "ja": "ゼレンスキー大統領は12月19日、日本が世界銀行の枠組みを通じてウクライナに35億ドルの財政支援を行うと発表した。国家予算プログラムと2027年の資金需要を対象とする。約束は12月17日のG7財務相会合で示されたもので、Ukrinformとキーウ・インディペンデントが伝え、日本の財務省筋の報道も枠組みを裏付けた。日本は18日に自国の防衛戦略と5か年支出計画の見直しを発表したばかり。"
+   },
+   "sources": [
+    "Ukrinform",
+    "Kyiv Independent"
+   ]
+  },
+  {
+   "id": "saudi-riyadh-cruise-missile-drone-intercept-dec19",
+   "region": "Middle East",
+   "place": "Riyadh region, Saudi Arabia",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saudi air defences intercept Houthi cruise missile and drone heading for Riyadh region",
+    "ja": "サウジ防空部隊、リヤド方面へ向かうフーシ派の巡航ミサイルとドローンを迎撃",
+    "ar": "الدفاعات السعودية تعترض صاروخ كروز وطائرة مسيرة حوثية باتجاه منطقة الرياض"
+   },
+   "summary": {
+    "en": "Saudi-led coalition spokesman Maj. Gen. Turki Al-Malki said air defences destroyed one Houthi cruise missile and one drone heading for the Riyadh region at about 20:21 UTC on Dec. 19, with no damage or casualties mentioned. The interception followed the Houthis' same-day claim of strikes on three Saudi power stations and a warning for all Saudi Red Sea ports to evacuate. Saudi Press Agency, Gulf News and Al Jazeera's live blog carried the coalition statement; the Houthis had not commented on the interception in the reports found.",
+    "ja": "サウジアラビア主導連合のトゥルキ・アルマリキ報道官は、12月19日20時21分（UTC）ごろ、リヤド方面へ向かっていたフーシ派の巡航ミサイル1発とドローン1機を防空部隊が破壊したと発表した。被害や死傷者への言及はない。同日フーシ派はサウジの発電所3か所への攻撃を主張し、紅海沿岸の全港湾に避難警告を出していた。サウジ通信、ガルフ・ニュース、アルジャジーラが連合の声明を伝え、迎撃に対するフーシ派のコメントは確認できていない。"
+   },
+   "sources": [
+    "Saudi Press Agency via Sabq",
+    "Gulf News",
+    "Al Jazeera live blog"
+   ]
+  },
+  {
+   "id": "argentina-atucha-fourth-nuclear-tender-dec19",
+   "region": "South America",
+   "place": "Lima/Zarate, Buenos Aires province, Argentina",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Argentina to tender privately built fourth nuclear plant at Atucha: 200-400 MW small modular reactor",
+    "ja": "アルゼンチン、アトゥチャ第4原発を民間建設で入札へ　200〜400MWの小型モジュール炉",
+    "es": "Argentina licitara la cuarta central nuclear en Atucha, construida por un inversor privado"
+   },
+   "summary": {
+    "en": "The board of Nucleoeléctrica Argentina approved on Dec. 19 a tender for the country's fourth nuclear plant beside Atucha I and II in Buenos Aires province: a 200-400 MWe small modular reactor built and operated by a private investor under a 70-year surface right. The originating Meitner Energy ACR-300 proposal envisages 300 MWe, about $1.2 billion investment, some 2,000 direct jobs and a roughly five-year build; Meitner may match the best bid within 10%. EFE, La Nación and Clarín reported the decision.",
+    "ja": "アルゼンチン原子力発電公社の取締役会は12月19日、ブエノスアイレス州アトゥチャI・II号機に隣接する国内4基目の原発について入札を承認した。200〜400MWeの小型モジュール炉を民間投資家が70年の地上権で建設・運営する。発端となったマイトナー・エナジーのACR-300案は300MWe、投資約12億ドル、直接雇用約2000人、建設約5年で、同社は最良入札額の10%以内なら同額で落札できる。EFE、ラ・ナシオン、クラリンが伝えた。"
+   },
+   "sources": [
+    "EFE via swissinfo",
+    "La Nación",
+    "Clarín"
+   ]
+  },
+  {
+   "id": "mexico-mazatlan-clandestine-graves-16-dec19",
+   "region": "North America",
+   "place": "Mazatlan, Sinaloa, Mexico",
+   "field": "Crime / Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "16 bodies recovered from clandestine graves near Mazatlan in three-day search",
+    "ja": "メキシコ・マサトラン近郊の秘密墓地から3日間で16人の遺体を収容",
+    "es": "Recuperan 16 cuerpos de fosas clandestinas cerca de Mazatlan"
+   },
+   "summary": {
+    "en": "The search collective Por las Voces sin Justicia recovered 16 bodies, including two women, from clandestine graves in a rural area between Escamillas and Lomas de Monterrey near Mazatlan during searches on Dec. 16-18, eight of them on Dec. 18 alone, Infobae México, El Informador and Revista Espejo reported on Dec. 19. The remains were decomposed and identification is pending at the state forensic service. The State Search Commission, state prosecutor's office, National Guard and municipal police accompanied the search.",
+    "ja": "捜索団体「正義なき声のために」は12月16〜18日の捜索で、マサトラン近郊エスカミリャスとロマス・デ・モンテレイの間の農村地帯にある秘密墓地から、女性2人を含む16人の遺体を収容した。うち8人は18日だけで、インフォバエ・メヒコ、エル・インフォルマドール、レビスタ・エスペホが19日に伝えた。遺体は腐敗が進み、州法医学機関で身元確認が待たれる。捜索には州捜索委員会、州検察、国家警備隊、市警察が同行した。"
+   },
+   "sources": [
+    "Infobae México",
+    "El Informador (SUN)",
+    "Revista Espejo"
+   ]
+  },
+  {
+   "id": "who-yellow-fever-164-cases-10-countries-dec18",
+   "region": "Africa",
+   "place": "WHO African Region",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "WHO: 164 confirmed yellow fever cases and at least 43 deaths across 10 African countries in 2026",
+    "ja": "WHO、アフリカ10か国で黄熱の確定164例・死者少なくとも43人（2026年）",
+    "fr": "OMS : 164 cas confirmes de fievre jaune et au moins 43 deces dans 10 pays africains en 2026"
+   },
+   "summary": {
+    "en": "The World Health Organization said on Dec. 18 that 164 laboratory-confirmed yellow fever cases, including at least 43 deaths, had been reported since Jan. 1, 2026 across 10 countries in its African Region, with country cut-offs varying and the latest data as of Dec. 14. Côte d'Ivoire had the largest total, 59 cases and 19 deaths, followed by Burkina Faso (48 and 11), Ghana (27 and at least three) and South Sudan (11 and eight, outbreak declared Nov. 13). On Dec. 14 the International Coordinating Group approved 758,900 vaccine doses for a South Sudan campaign targeting 683,694 people, planned for mid-January; WHO says immunity there is low as the vaccine is not in the routine schedule.",
+    "ja": "世界保健機関（WHO）は12月18日、2026年1月1日以降アフリカ地域の10か国で黄熱の検査確定164例、死者少なくとも43人が報告されたと発表した。国ごとに集計締切が異なり、最新は12月14日時点。最多はコートジボワールの59例・19人死亡で、ブルキナファソ48例・11人、ガーナ27例・少なくとも3人、南スーダン11例・8人（11月13日に流行宣言）が続く。12月14日には国際調整グループが南スーダン向けにワクチン75万8900回分を承認し、68万3694人を対象に1月中旬の接種が計画される。南スーダンでは定期接種に含まれず免疫水準は低いとWHOは指摘する。"
+   },
+   "sources": [
+    "WHO Disease Outbreak News (Dec. 18)",
+    "Benin Web TV"
+   ]
+  },
+  {
+   "id": "us-cuba-sanctions-11-entities-5-people-dec18",
+   "region": "North America",
+   "place": "Washington, United States / Havana, Cuba",
+   "field": "Diplomacy / Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US sanctions 11 entities and five people tied to Cuba's financial, industrial and energy networks",
+    "ja": "米国、キューバの金融・産業・エネルギー網に関わる11団体と5人に制裁",
+    "es": "EE. UU. sanciona a 11 entidades y cinco personas vinculadas a las redes financiera, industrial y energetica de Cuba"
+   },
+   "summary": {
+    "en": "The US State Department announced on Dec. 18 sanctions on 11 entities and five people linked to Cuba's financial facilitation networks, state manufacturing and energy sector under Executive Order 14404 of May 1, 2026. Targets include London-based Havin Bank, majority-owned by Cuba's central bank, and four of its directors; financial firms Multiserf and its Panamanian subsidiary, Interaudit, Canec and Centro Internacional de La Habana; steel and machinery makers EMTA and Planta Mecánica; and Albus and Sumai, which import Chinese solar panels, plus Cupet subsidiary EPE Occidente. Assets under US jurisdiction are blocked, and foreign banks handling significant transactions for the designees risk losing US correspondent accounts, EFE and Diario Libre reported.",
+    "ja": "米国務省は12月18日、2026年5月1日の大統領令14404に基づき、キューバの金融仲介網、国営製造業、エネルギー部門に関わる11団体と5人への制裁を発表した。対象にはキューバ中央銀行が過半を保有するロンドンのハビン銀行と取締役4人、金融会社ムルティセルフとパナマ子会社、インターオーディット、カネック、ハバナ国際センター、鉄鋼・機械メーカーのEMTAとプランタ・メカニカ、中国製太陽光パネルを輸入するアルブスとスマイ、キューペット子会社EPEオクシデンテが含まれる。米管轄下の資産は凍結され、対象者と重大な取引を行う外国銀行は米国のコルレス口座を失う恐れがあるとEFEとディアリオ・リブレが伝えた。"
+   },
+   "sources": [
+    "EFE via swissinfo",
+    "Diario Libre",
+    "La FM (Colombia)"
+   ]
+  },
+  {
+   "id": "south-africa-ackerman-87-ball-century-dec19",
+   "region": "Africa",
+   "place": "Johannesburg, South Africa",
+   "field": "Sport / Cricket",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ackerman's 87-ball hundred, six fours in one over, keeps South Africa alive in 551 chase against England",
+    "ja": "アッカーマンが87球で100点、1オーバー6本のフォー　551点追撃の南アに望み"
+   },
+   "summary": {
+    "en": "Marques Ackerman hit an unbeaten 108 off 87 balls on Dec. 19 at the Wanderers, the fastest Test century at the ground and by a South African against England, as South Africa reached 160-2 chasing 551 to win the first Test. He struck six fours in one over from Sonny Baker, the first South African and sixth batter overall to do so in Tests, after England captain Joe Root's 148 not out set up a declaration at 328-8. South Africa still needed 391 more runs, with the world-record chase standing at 418; Lhuan-dre Pretorius had fractured a thumb fielding. ESPNcricinfo, Cricbuzz and cricket.com.au reported the day.",
+    "ja": "マルケス・アッカーマンは12月19日、ヨハネスブルクのワンダラーズで87球108点無敗を記録し、南アフリカは第1テスト勝利に必要な551点の追撃で160-2に到達した。同球場最速、対イングランドでは南ア選手最速のテスト100点で、ソニー・ベイカーの1オーバーにフォーを6本放ったのは南ア選手初、テスト史上6人目。イングランドはジョー・ルート主将の148点無敗で328-8で宣言していた。南アはなお391点が必要で、世界記録の追撃は418点。ルアンドレ・プレトリウスは守備で親指を骨折した。ESPNcricinfo、クリックバズ、cricket.com.auが伝えた。"
+   },
+   "sources": [
+    "ESPNcricinfo",
+    "Cricbuzz",
+    "cricket.com.au",
+    "The Times"
+   ]
+  },
+  {
+   "id": "india-bank-maharashtra-92-crore-fraud-dec19",
+   "region": "Asia",
+   "place": "Pune, India",
+   "field": "Crime / Finance",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "About 920 million rupees siphoned from Bank of Maharashtra accounts, including cricket board's",
+    "ja": "インド・マハーラーシュトラ銀行口座から約9億2000万ルピー流出、クリケット協会口座も"
+   },
+   "summary": {
+    "en": "Pune police commissioner Amitesh Kumar said cyber fraudsters exploited online-banking vulnerabilities between Dec. 14 and 17 to siphon about 920 million rupees from Bank of Maharashtra accounts: 880 million from a Maharashtra government rural-roads scheme account and 35 million from the Board of Control for Cricket in India account, with one report putting the total at 925.4 million. A first information report was registered early on Dec. 19. The bank confirmed a cybersecurity incident to exchanges and said no material impact is expected, but has not confirmed the loss figure, NDTV and Mid-Day reported via PTI.",
+    "ja": "プネーのアミテシュ・クマール警察本部長によると、サイバー犯罪者は12月14〜17日にオンラインバンキングの脆弱性を突き、マハーラーシュトラ銀行の口座から約9億2000万ルピーを流出させた。州政府の農村道路事業口座から8億8000万ルピー、インド・クリケット管理委員会の口座から3500万ルピーで、総額9億2540万ルピーとする報道もある。被害届は19日未明に受理された。同行は取引所にサイバーセキュリティ事案を確認し、重大な影響はない見通しとしたが、損失額は確認していないとNDTVとミッドデーがPTI経由で伝えた。"
+   },
+   "sources": [
+    "NDTV / NDTV Profit (PTI)",
+    "Mid-Day (PTI)"
+   ]
+  },
+  {
+   "id": "north-korea-kim-plenary-2027-direction-dec18",
+   "region": "Asia",
+   "place": "Pyongyang, North Korea",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Kim Jong Un chairs enlarged party plenary to set North Korea's 2027 direction",
+    "ja": "金正恩氏、党拡大総会を主宰し北朝鮮の2027年の方向性を協議"
+   },
+   "summary": {
+    "en": "North Korea convened the third enlarged plenary meeting of the ninth Workers' Party Central Committee on Dec. 18 with Kim Jong Un presiding, Yonhap reported via KCNA on Dec. 19, with Reuters and SBS carrying the same account. The agenda covered a review of 2026 policy, the party and state orientation for 2027, party discipline, disability protection, the role of law-enforcement bodies and the 2027 state budget; no decisions had been published in the reports found. Pyongyang also ratified a friendship and cooperation treaty with Belarus on Dec. 18.",
+    "ja": "北朝鮮は12月18日、金正恩氏主宰で朝鮮労働党第9期中央委員会第3回拡大総会を開いたと、聯合ニュースが19日にKCNAを引用して伝え、ロイターとSBSも同内容を報じた。議題は2026年政策の総括、2027年の党・国家の方向性、党規律、障害者保護、法執行機関の役割、2027年国家予算で、決定内容は確認できた報道では未公表。平壌は18日にベラルーシとの友好協力条約も批准した。"
+   },
+   "sources": [
+    "Yonhap citing KCNA",
+    "Reuters via Straits Times",
+    "SBS"
+   ]
+  },
+  {
+   "id": "honduras-imf-programme-120m-dec18",
+   "region": "North America",
+   "place": "Tegucigalpa, Honduras",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Honduras completes IMF programme, unlocking about $120 million final disbursement",
+    "ja": "ホンジュラス、IMFプログラムを完了し最終融資約1億2000万ドルが可能に",
+    "es": "Honduras completa el programa del FMI y desbloquea unos 120 millones de dolares"
+   },
+   "summary": {
+    "en": "The IMF Executive Board approved on Dec. 18 the sixth and final review of Honduras's Extended Fund Facility and Extended Credit Facility arrangements dating from 2023, $830 million in total, enabling a disbursement of about $120 million (SDR 89.24 million). Growth was 3.7% in the first half of 2026 with 3.4% projected for the full year; the government plans to negotiate a new three-year programme in 2027, and the 2027 budget of 455,374 million lempiras was approved by 98 deputies, EFE, La Tribuna and El Heraldo reported.",
+    "ja": "IMF理事会は12月18日、2023年からのホンジュラス向け拡大信用供与・拡大クレジット・ファシリティ（総額8億3000万ドル）の第6回・最終審査を承認し、約1億2000万ドル（8900万SDR超）の融資実行が可能になった。2026年上半期の成長率は3.7%、通年見通しは3.4%。政府は2027年に新たな3か年プログラムを交渉する計画で、2027年予算4553億7400万レンピラは議員98人の賛成で承認されたとEFE、ラ・トリブーナ、エル・エラルドが伝えた。"
+   },
+   "sources": [
+    "EFE via swissinfo",
+    "La Tribuna",
+    "El Heraldo"
+   ]
+  },
+  {
+   "id": "chad-miski-committee-suspends-talks-dec19",
+   "region": "Africa",
+   "place": "Miski, Tibesti, Chad",
+   "field": "Politics / Conflict",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Chad's Miski self-defence committee suspends contacts with government after drone-strike claim",
+    "ja": "チャド北部ミスキの自衛委員会、ドローン攻撃主張を受け政府との接触を停止",
+    "fr": "Tchad : le comite d'autodefense de Miski suspend ses contacts avec le gouvernement"
+   },
+   "summary": {
+    "en": "The self-defence committee of Miski in Chad's northern Tibesti region announced overnight on Dec. 17-18 that it is suspending contacts with the government, RFI Afrique reported on Dec. 19, after more than two months of conflict over gold resources. The committee said a drone strike on Dec. 17 killed three people and wounded six, including two children; AFP reporting quoted the same casualty claim, which has not been independently confirmed, and responsibility for the strike is unattributed in the reports found.",
+    "ja": "チャド北部ティベスティ地方ミスキの自衛委員会は12月17日夜から18日にかけて政府との接触停止を発表したとRFIアフリックが19日に伝えた。金資源をめぐる対立は2か月以上続いている。委員会は17日のドローン攻撃で子ども2人を含む6人が負傷し3人が死亡したと主張し、AFPも同じ死傷者主張を引用したが、独立した確認はなく、攻撃の責任主体も確認できた報道では特定されていない。"
+   },
+   "sources": [
+    "RFI Afrique via Madar",
+    "AFP"
+   ]
+  },
   {
    "id": "uk-haaland-brace-hull-shearer-150-dec19",
    "region": "Europe",
@@ -12567,14 +12875,15 @@
     "ja": "バングラデシュ衝突、死者少なくとも7人・負傷者75人以上　アワミ連盟は13人死亡と主張、未確認"
    },
    "summary": {
-    "en": "Clashes between security forces and supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur on Dec. 19 killed at least seven people, Prothom Alo and The Business Standard reported in updates early Dec. 20, with hospitals confirming six deaths and at least 75 injured; the Daily Star put injuries at over 100. Border Guard Bangladesh deployed 132 platoons, 86 of them in Gopalganj. The Awami League claimed 13 dead on Facebook, unverified; earlier reports put the toll at five, then nine.",
-    "ja": "12月19日にゴパルガンジとマダリプルで起きた治安部隊とハシナ前首相支持者の衝突では、死者が少なくとも7人、負傷者が75人以上となったと地元紙が20日未明に続報した。病院確認は死者6人、負傷者100人超との報道もある。国境警備隊は132個小隊を展開。アワミ連盟は死者13人と主張するが未確認で、当初の死者5人・9人という数字は更新された。"
+    "en": "Clashes between security forces and supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur on Dec. 19 killed at least seven people, Prothom Alo and The Business Standard reported in updates early Dec. 20, with hospitals confirming six deaths and at least 75 injured; the Daily Star put injuries at over 100. Border Guard Bangladesh deployed 132 platoons, 86 of them in Gopalganj. The Awami League claimed 13 dead on Facebook, unverified; earlier reports put the toll at five, then nine. Telegraph India separately put the toll at five killed and 62 injured across Gopalganj, Madaripur and Shariatpur, and reported highway blockades in Shariatpur and Padma Bridge bus services to 11 districts suspended on Dec. 19; the counts differ by source and are not merged here.",
+    "ja": "12月19日にゴパルガンジとマダリプルで起きた治安部隊とハシナ前首相支持者の衝突では、死者が少なくとも7人、負傷者が75人以上となったと地元紙が20日未明に続報した。病院確認は死者6人、負傷者100人超との報道もある。国境警備隊は132個小隊を展開。アワミ連盟は死者13人と主張するが未確認で、当初の死者5人・9人という数字は更新された。 テレグラフ・インディアは別に、ゴパルガンジ・マダリプル・シャリアトプルで死者5人・負傷者62人とし、19日にシャリアトプルで高速道路封鎖、パドマ橋経由11地区へのバス運休があったと伝えた。数字は出典で異なるため統合していない。"
    },
    "sources": [
     "Prothom Alo",
     "The Business Standard",
     "Daily Star",
-    "Reuters/AP (earlier toll)"
+    "Reuters/AP (earlier toll)",
+    "Telegraph India"
    ]
   },
   {
@@ -15911,12 +16220,14 @@
     "ja": "セルビア爆薬工場爆発、死者16人に　48人救出"
    },
    "summary": {
-    "en": "Serbia's emergency headquarters said Dec. 18 that 16 people, including a firefighter, died in the 12 chain-reaction blasts at the state-owned Prva Iskra plant in Baric, 20 km southwest of Belgrade; 48 were rescued from rubble and about 1,000 rescuers took part. The previous toll was 14 dead and more than 1,800 injured; the cause remains unexplained.",
-    "ja": "セルビア非常事態本部は18日、ベオグラード南西20kmバリチの国営Prva Iskra工場で起きた12回の連鎖爆発の死者が消防士1人を含む16人になったと発表した。48人ががれきから救出され、約1,000人が対応。従来は死者14人・負傷者1,800人超、原因は未解明。"
+    "en": "Serbia's emergency headquarters said Dec. 18 that 16 people, including a firefighter, died in the 12 chain-reaction blasts at the state-owned Prva Iskra plant in Baric, 20 km southwest of Belgrade; 48 were rescued from rubble and about 1,000 rescuers took part. The previous toll was 14 dead and more than 1,800 injured; the cause remains unexplained. On Dec. 19 the New York Times, cited by the Kyiv Independent and Ynet, reported a US intelligence assessment blaming Russia's GRU military intelligence for the blasts, putting the injured at more than 1,700; Serbian authorities have announced no cause and sabotage has not been ruled out, so the attribution remains an unconfirmed claim.",
+    "ja": "セルビア非常事態本部は18日、ベオグラード南西20kmバリチの国営Prva Iskra工場で起きた12回の連鎖爆発の死者が消防士1人を含む16人になったと発表した。48人ががれきから救出され、約1,000人が対応。従来は死者14人・負傷者1,800人超、原因は未解明。 19日にはニューヨーク・タイムズが米情報機関の評価として、ロシア軍情報機関GRUの関与を指摘し負傷者を1700人超としたとキーウ・インディペンデントとYnetが伝えた。セルビア当局は原因を発表しておらず破壊工作も排除されていないため、帰属は未確認の主張にとどまる。"
    },
    "sources": [
     "Reuters",
-    "Al Jazeera"
+    "Al Jazeera",
+    "New York Times via Kyiv Independent",
+    "Ynet News"
    ]
   },
   {
