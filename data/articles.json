@@ -1,6 +1,53 @@
 {
  "briefs": [
   {
+   "id": "mexico-jalisco-rain-150mm-dec19",
+   "region": "North America",
+   "place": "Jalisco, Mexico",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico forecasts up to 150 mm of rain in Jalisco on Dec. 19, snow possible in sierras",
+    "ja": "メキシコ、19日にハリスコ州で最大150mmの雨を予報　山地では降雪も"
+   },
+   "sources": [
+    "SMN via Ámbito",
+    "Conagua via Lado.mx"
+   ]
+  },
+  {
+   "id": "australia-sa-fire-bans-six-dec19",
+   "region": "Oceania",
+   "place": "South Australia, Australia",
+   "field": "Weather / Fire",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Six South Australian districts under Extreme fire danger and total fire bans on Dec. 19",
+    "ja": "南オーストラリア州6地区、19日に火災危険度「極端」と全面火気禁止"
+   },
+   "sources": [
+    "SA Country Fire Service",
+    "News.Az"
+   ]
+  },
+  {
+   "id": "south-africa-blood-stocks-3days-dec19",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Health",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa blood stocks fall to three days, service appeals for donors (single-source)",
+    "ja": "南アフリカの血液在庫が3日分に低下、献血呼びかけ（単一ソース）"
+   },
+   "sources": [
+    "SABC News via CrispNG"
+   ]
+  },
+  {
    "id": "colombia-830-venezuelans-flights-dec19",
    "region": "South America",
    "place": "Bogotá–Cúcuta, Colombia",
@@ -10651,7 +10698,7 @@
    ]
   }
  ],
- "edition": "2026-12-19 19:11 JST",
+ "edition": "2026-12-19 19:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
   {
@@ -10672,6 +10719,67 @@
    "sources": [
     "Interfax-Ukraine",
     "1lurer.am"
+   ]
+  },
+  {
+   "id": "zambia-cholera-4913-111-dec18",
+   "region": "Africa",
+   "place": "Lusaka, Zambia",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Zambia cholera total reaches 4,913 cases and 111 deaths since July",
+    "ja": "ザンビアのコレラ、7月以降の累計4,913人・死者111人に"
+   },
+   "summary": {
+    "en": "Zambia's health ministry reported 70 new cholera cases on Dec. 18, taking the cumulative total since July to 4,913 with 111 deaths. More than 2.4 million people, 97% of the target, have been vaccinated in four affected districts, and authorities ordered illegal dumping sites cleared within 14 days.",
+    "ja": "ザンビア保健省は12月18日、新規感染70人を報告し、7月以降の累計は4,913人、死者は111人となった。流行する4地区では目標の97%にあたる240万人超がワクチン接種を終え、当局は違法投棄場の14日以内の撤去を命じた。"
+   },
+   "sources": [
+    "News Diggers",
+    "Diamond TV Zambia",
+    "APA News"
+   ]
+  },
+  {
+   "id": "brazil-brasileirao-2027-var-offside-dec18",
+   "region": "South America",
+   "place": "Rio de Janeiro, Brazil",
+   "field": "Sport / Football",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brasileirão 2027 to use VAR for mistaken corners and semi-automated offside in all matches",
+    "ja": "ブラジル全国選手権2027、誤判定コーナーのVAR是正と全試合の半自動オフサイドを導入"
+   },
+   "summary": {
+    "en": "Brazil's CBF presented 2027 Brasileirão changes on Dec. 18: VAR may correct a corner awarded by mistake if it does not delay the restart, and semi-automated offside will operate in all matches. The foreign-player matchday limit falls from nine to eight, and the season runs Jan. 27 to Dec. 1.",
+    "ja": "ブラジルサッカー連盟（CBF）は12月18日、2027年全国選手権の変更を発表した。再開を遅らせない場合に限り誤って与えられたコーナーキックをVARで是正でき、半自動オフサイド判定は全試合で運用される。外国人選手の試合登録上限は9人から8人に減り、シーズンは1月27日から12月1日まで。"
+   },
+   "sources": [
+    "CBF",
+    "UOL"
+   ]
+  },
+  {
+   "id": "argentina-cielos-patagonicos-60000ha-dec19",
+   "region": "South America",
+   "place": "Santa Cruz, Argentina",
+   "field": "Law / Land",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentine court orders deeper probe into 60,000-hectare border land sale",
+    "ja": "アルゼンチンの裁判所、チリ国境6万ヘクタールの土地売却で捜査深化を命令"
+   },
+   "summary": {
+    "en": "A Buenos Aires federal appeals chamber annulled dismissals benefiting two former officials and ordered deeper investigation into alleged illegal foreign control of about 60,000 rural hectares in Santa Cruz on the Chile border. The case concerns the 2018–2019 sale of nearly 80% of voting shares in the company owning the Cielos Patagónicos estate; the court made no finding that a crime was committed.",
+    "ja": "ブエノスアイレスの連邦控訴院は、元当局者2人への不起訴処分を取り消し、チリ国境のサンタクルス州にある約6万ヘクタールの農村地を外国勢力が違法に支配した疑いについて捜査の深化を命じた。2018〜2019年に「シエロス・パタゴニコス」農場を所有する会社の議決権株式約80%が売却された事案で、裁判所は犯罪の成立自体は認定していない。"
+   },
+   "sources": [
+    "Diario Nuevo Día",
+    "La Ciudad Avellaneda"
    ]
   },
   {
