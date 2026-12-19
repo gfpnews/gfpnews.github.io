@@ -1,6 +1,82 @@
 {
  "briefs": [
   {
+   "id": "pacific-drought-samoa-tonga-water-dec19",
+   "region": "Oceania",
+   "place": "Samoa / Tonga / Fiji",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Pacific drought deepens: Samoa 11 of 77 water systems critical, Tonga emergency to Jan. 14 (single outlet, official figures cited)",
+    "ja": "太平洋の干ばつ深刻化　サモア水道77系統中11が危機的水準、トンガは1月14日まで非常事態（単一媒体・公的数値引用）"
+   },
+   "sources": [
+    "Pacific Media Network"
+   ]
+  },
+  {
+   "id": "venezuela-four-officers-released-dec19",
+   "region": "South America",
+   "place": "Caracas, Venezuela",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Four Venezuelan lieutenant colonels freed under pardon decree listing 1,007 people; 238 releases confirmed by Dec. 18 (single chain)",
+    "ja": "ベネズエラ、恩赦で中佐4人を釈放　対象リスト1,007人、18日までに238人釈放確認（単一チェーン）"
+   },
+   "sources": [
+    "2001 Online"
+   ]
+  },
+  {
+   "id": "poland-budget-2027-senate-amendments-dec18",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Poland's Sejm accepts 15 of 19 Senate amendments to 2027 budget, deficit cap unchanged at 281.2 billion zlotys (Dec. 18 step single-source)",
+    "ja": "ポーランド下院、2027年予算の上院修正19件中15件を受諾　赤字上限2812億ズウォティ据え置き（18日の動きは単一ソース）"
+   },
+   "sources": [
+    "PolNexus",
+    "Strefa Inwestorow (PAP)"
+   ]
+  },
+  {
+   "id": "russia-centre16-cyber-sabotage-claim-dec19",
+   "region": "Europe",
+   "place": "Poland / United Kingdom",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Report: Russian FSB 'Centre 16' unit shifted from espionage to sabotage against Polish and British energy networks (single chain, unverified)",
+    "ja": "報道：ロシアFSB「センター16」、ポーランド・英国のエネルギー網への破壊工作に転換か（単一チェーン・未検証）"
+   },
+   "sources": [
+    "La Repubblica via Zazoom"
+   ]
+  },
+  {
+   "id": "bolivia-chile-pisiga-queue-dec19",
+   "region": "South America",
+   "place": "Pisiga-Colchane border, Bolivia/Chile",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bolivia ombudsman seeks help for travellers sleeping outdoors in Pisiga border queues after scanner failure (official single source)",
+    "ja": "ボリビア・チリ国境で長時間の行列、スキャナー故障で屋外で夜を明かす旅行者も（公式単一ソース）"
+   },
+   "sources": [
+    "Defensoria del Pueblo de Bolivia"
+   ]
+  },
+  {
    "id": "estonia-eastern-border-complete-dec18",
    "region": "Europe",
    "place": "Estonia / Russia border",
@@ -11736,9 +11812,152 @@
    ]
   }
  ],
- "edition": "2026-12-20 06:11 JST",
+ "edition": "2026-12-20 06:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "spain-el-hierro-296-migrants-dec19",
+   "region": "Europe",
+   "place": "La Restinga, El Hierro, Spain",
+   "field": "Humanitarian",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Two boats with 296 migrants, including 31 minors, reach Spain's El Hierro after 6-8 days at sea",
+    "ja": "スペイン・エルイエロ島に移民296人到着、未成年31人　ガンビアとセネガルから6〜8日航海"
+   },
+   "summary": {
+    "en": "Spain's maritime rescue service escorted two cayucos into La Restinga on Dec. 19 carrying 296 people in total, including 53 women and 31 minors, detected by radar 13 and 7 nautical miles off the island. The first boat (222 people) had left Banjul, Gambia, eight days earlier; the second (74 people, Senegalese and Malian nationals) had left Saint-Louis, Senegal, six days earlier, and no hospital transfers were reported.",
+    "ja": "スペイン海上救難当局は12月19日、計296人（女性53人、未成年31人）を乗せた小型船2隻をエルイエロ島ラ・レスティンガ港へ護送した。2隻は島から13海里と7海里でレーダー探知された。1隻目（222人）は8日前にガンビアのバンジュール、2隻目（74人、セネガル人とマリ人）は6日前にセネガルのサンルイを出発し、病院搬送はなかった。"
+   },
+   "sources": [
+    "EFE",
+    "El Hierro Hoy"
+   ]
+  },
+  {
+   "id": "us-cfp-iowa-tennessee-25-24-dec19",
+   "region": "North America",
+   "place": "Knoxville, Tennessee, USA",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "No. 11 Iowa stuns No. 6 Tennessee 25-24 for first College Football Playoff win",
+    "ja": "アイオワ大がテネシー大を25-24で破りCFP初勝利"
+   },
+   "summary": {
+    "en": "Hank Brown's 17-yard touchdown run with 2:35 left gave Iowa a 25-24 upset at Neyland Stadium on Dec. 19, the Hawkeyes' first-ever College Football Playoff victory; Tennessee fell to 0-2 in the playoff. The teams combined for five turnovers and four missed field goals, and Iowa next faces No. 3 Notre Dame in the Cotton Bowl on Jan. 1.",
+    "ja": "12月19日、11位アイオワ大が6位テネシー大の本拠地で25-24と逆転勝ちし、カレッジフットボール・プレーオフ初勝利を挙げた。残り2分35秒のハンク・ブラウンの17ヤードTDランが決勝点で、次戦は1月1日のコットンボウルで3位ノートルダム大と対戦する。"
+   },
+   "sources": [
+    "USA Today",
+    "Knox News",
+    "Sportradar"
+   ]
+  },
+  {
+   "id": "south-africa-transnet-force-majeure-lifted-dec19",
+   "region": "Africa",
+   "place": "Durban / Cape Town / Ngqura, South Africa",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Africa's Transnet lifts force majeure at container terminals after cyberattack, 20 ships still at anchor",
+    "ja": "南アフリカ・トランスネット、サイバー攻撃後のコンテナターミナル不可抗力宣言を解除　待機船20隻"
+   },
+   "summary": {
+    "en": "Transnet Port Terminals said all container terminals are fully operational and external communication links restored after malware forced isolation of its NAVIS terminal system and a force majeure declaration on Dec. 6, with no data compromised. At the time of the statement, reported Dec. 19, 20 vessels were waiting at anchor: 6 at Ngqura, 3 at Durban Pier 1, 1 each at Cape Town and Port Elizabeth, and 9 at the independently run Durban Gateway Terminal.",
+    "ja": "トランスネット・ポート・ターミナルズは、マルウェア検出でターミナル運用システムNAVISを隔離し12月6日に不可抗力を宣言した後、全コンテナターミナルが完全稼働し外部通信も復旧、データ侵害はなかったと発表した。19日に報じられた発表時点で待機船は20隻（ングクラ6隻、ダーバン第1埠頭3隻、ケープタウンとポートエリザベス各1隻、独立運営のダーバン・ゲートウェイ9隻）。"
+   },
+   "sources": [
+    "Xinhua",
+    "Reuters via Maritime Chronicle",
+    "SAnews"
+   ]
+  },
+  {
+   "id": "china-postgraduate-exam-347m-dec19",
+   "region": "Asia",
+   "place": "China (nationwide)",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China's 2027 postgraduate entrance exam opens with 3.47 million applicants",
+    "ja": "中国の2027年大学院入試が開幕、志願者347万人"
+   },
+   "summary": {
+    "en": "The 2027 national postgraduate entrance examination began on Dec. 19 with 3.47 million registered candidates, held Dec. 19-20 at more than 2,400 test sites with about 120,000 exam rooms. Authorities stepped up smart-device screening against new forms of cheating, and the politics paper topped Weibo trending searches as candidates called the multiple-choice questions unusually hard.",
+    "ja": "2027年全国修士課程入学試験が19日に始まり、志願者は347万人、19〜20日に全国2,400か所以上の会場・約12万室で実施される。当局は新型カンニング対策としてスマート機器の検出を強化し、政治科目は微博の検索ランキング1位となった。"
+   },
+   "sources": [
+    "CCTV",
+    "Chinese domestic roundup"
+   ]
+  },
+  {
+   "id": "cuba-diaz-canel-threats-assembly-dec19",
+   "region": "Caribbean",
+   "place": "Havana, Cuba",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Diaz-Canel warns Cuba faces most serious threats in nearly 70 years, rejects any tutelage",
+    "ja": "ディアスカネル大統領「約70年で最も深刻な脅威」、米国の干渉を拒否"
+   },
+   "summary": {
+    "en": "Closing a National Assembly plenary on Dec. 19, President Miguel Diaz-Canel said the most serious threats in almost 70 years of revolution hang over Cuba and that there is no basis for any US aggression. Havana says it does not want confrontation and remains willing to resolve differences through dialogue, days after Washington sanctioned 11 Cuban entities and five people.",
+    "ja": "キューバのディアスカネル大統領は12月19日、国民議会本会議の閉会にあたり、革命以来約70年で最も深刻な脅威に直面していると警告し、米国のいかなる侵略にも根拠はないと述べた。対話による解決の用意はあるとしつつ、他国の「後見」は受け入れないと強調した。"
+   },
+   "sources": [
+    "teleSUR / Cubadebate",
+    "La Jornada"
+   ]
+  },
+  {
+   "id": "belgium-walthery-natacha-dies-80-dec19",
+   "region": "Europe",
+   "place": "Liege, Belgium",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Belgian comics artist Francois Walthery, creator of Natacha, dies aged 80",
+    "ja": "ベルギーの漫画家フランソワ・ワルテリー氏死去、80歳　「ナターシャ」作者"
+   },
+   "summary": {
+    "en": "Publisher Dupuis announced that Francois Walthery died in Liege on Dec. 19 aged 80, calling him a major figure in the history of Spirou magazine. His air-hostess heroine Natacha first appeared in Spirou in February 1970 and became a landmark of Franco-Belgian comics.",
+    "ja": "出版社デュピュイは、フランソワ・ワルテリー氏が12月19日にリエージュで80歳で死去したと発表し、雑誌「スピルー」史上の重要人物と評した。客室乗務員を主人公とする代表作「ナターシャ」は1970年2月にスピルー誌で初登場し、仏ベルギー漫画の金字塔となった。"
+   },
+   "sources": [
+    "Le Temps",
+    "Le Monde",
+    "Dupuis / Spirou"
+   ]
+  },
+  {
+   "id": "india-manipur-nia-unlf-arrest-dec19",
+   "region": "Asia",
+   "place": "Jiribam, Manipur, India",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India's NIA arrests UNLF member over Jiribam killings in Manipur",
+    "ja": "インドNIA、マニプール州ジリバム殺害事件でUNLFメンバーを逮捕"
+   },
+   "summary": {
+    "en": "India's National Investigation Agency on Dec. 19 arrested a member of the banned UNLF, identified in Hindi reports as Meraton Singh, in connection with the Jiribam killings and arson attacks on homes in Manipur. The arrest was reported the same evening by both Aaj Tak and NDTV India; no detailed official NIA statement was in the retrieved reports.",
+    "ja": "インド国家捜査局（NIA）は19日、マニプール州ジリバムの殺害・放火事件に関連し、非合法組織UNLFのメンバー（ヒンディー語報道ではメラトン・シン）を逮捕した。Aaj TakとNDTV Indiaの双方が同日夜に報じたが、詳細な公式発表は取得範囲内では確認できていない。"
+   },
+   "sources": [
+    "Aaj Tak",
+    "NDTV India"
+   ]
+  },
   {
    "id": "israel-netanyahu-rally-kahana-siege-dec19",
    "region": "Middle East",
