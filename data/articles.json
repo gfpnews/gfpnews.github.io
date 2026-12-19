@@ -10756,9 +10756,158 @@
    ]
   }
  ],
- "edition": "2026-12-19 21:11 JST",
+ "edition": "2026-12-19 21:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-somali-refugees-removal-4400-dec19",
+   "region": "Americas",
+   "place": "Washington, United States",
+   "field": "Politics / Immigration",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US opens removal proceedings against more than 4,400 Somali refugees without green cards",
+    "ja": "米、グリーンカードのないソマリア難民4,400人超に退去手続き開始へ",
+    "es": "EE. UU. abre procesos de deportación contra más de 4.400 refugiados somalíes sin tarjeta verde"
+   },
+   "summary": {
+    "en": "Secretary of State Marco Rubio determined on Friday that Somali nationals admitted as refugees who have not acquired lawful permanent residence present serious adverse foreign policy consequences, allowing DHS to begin removal proceedings. The White House put the affected group at more than 4,400 people, out of more than 150,000 Somali refugees admitted since 1991; about 8,600 resettled since October 2022 who already have permanent residence will not be affected, immigration advocates said.",
+    "ja": "ルビオ国務長官は18日、永住権を取得していないソマリア人難民が「深刻な外交上の悪影響」を及ぼすと認定し、国土安全保障省が退去手続きを開始できるようにした。ホワイトハウスは対象を4,400人超とし、1991年以降の受け入れは15万人超。2022年10月以降に再定住し永住権を持つ約8,600人は対象外と移民支援団体は述べた。"
+   },
+   "sources": [
+    "Reuters",
+    "Al Jazeera",
+    "CNN"
+   ]
+  },
+  {
+   "id": "china-c919-shanghai-macau-dec19",
+   "region": "Asia",
+   "place": "Shanghai-Macau, China",
+   "field": "Aviation / Technology",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China Eastern opens daily C919 Shanghai-Macau route; fleet reaches 20 jets, 5 million passengers",
+    "ja": "中国東方航空、C919上海―マカオ線を毎日運航開始　保有20機・旅客500万人超",
+    "zh": "东航开通C919上海—澳门每日航线，机队达20架、旅客超500万"
+   },
+   "summary": {
+    "en": "China Eastern on Dec. 19 opened a scheduled C919 Shanghai Pudong-Macau route, inaugural flight MU2007 flown by B-65CS, described as the world's first air-ground-connected C919 with free in-flight Wi-Fi via a domestically developed satellite system. The daily route completes C919 coverage of Hong Kong and Macau; the airline says its 20-aircraft fleet has flown over 87,000 hours and 35,000 commercial flights carrying over 5 million passengers.",
+    "ja": "中国東方航空は19日、国産旅客機C919による上海浦東―マカオ定期線を開設し、初便MU2007は世界初の「空地接続」型とされる機材が運航、機内Wi-Fiを無料提供する。毎日1往復で香港・マカオ両航点への就航を果たした。同社によるとC919は20機体制で累計8万7,000時間超、商業便3万5,000便超、旅客500万人超を運んだ。"
+   },
+   "sources": [
+    "CCTV News",
+    "China News Service"
+   ]
+  },
+  {
+   "id": "lebanon-drone-strike-two-dead-dec19",
+   "region": "Middle East",
+   "place": "Nabatieh, Lebanon",
+   "field": "Conflict",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two bodies recovered after Israeli drone strike on car in southern Lebanon, state media reports",
+    "ja": "レバノン南部でイスラエル無人機が車を攻撃、2人の遺体収容と国営メディア",
+    "ar": "انتشال جثتين بعد غارة إسرائيلية بمسيّرة على سيارة في جنوب لبنان"
+   },
+   "summary": {
+    "en": "Lebanon's National News Agency said rescuers on Saturday morning recovered the bodies of 2 people killed the previous day when an Israeli drone struck their car on the Jarmaq-Aishiyeh road in Nabatieh district. The Israeli military told AFP it was checking the report, while The Times of Israel reported the IDF said it targeted suspects who approached its south Lebanon buffer zone; the victims were not named.",
+    "ja": "レバノン国営通信によると19日朝、ナバティエ地区の道路で前日にイスラエルの無人機に車を攻撃されて死亡した2人の遺体が収容された。イスラエル軍はAFPに報道を確認中とし、タイムズ・オブ・イスラエルは軍が緩衝地帯に接近した容疑者を標的にしたと伝えた。犠牲者の氏名は未公表。"
+   },
+   "sources": [
+    "AFP via Arab News",
+    "Lebanon NNA",
+    "Times of Israel"
+   ]
+  },
+  {
+   "id": "turkey-illegal-betting-25-arrests-dec18",
+   "region": "Middle East",
+   "place": "Ankara, Türkiye",
+   "field": "Crime / Finance",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Turkey arrests 25 in illegal-betting case after 3.37 billion lira moved through accounts in 5 months",
+    "ja": "トルコ、違法賭博事件で25人逮捕　5カ月で口座取引33億7,200万リラ",
+    "tr": "Yasa dışı bahis soruşturmasında 25 tutuklama: 5 ayda 3,37 milyar lira"
+   },
+   "summary": {
+    "en": "An Ankara court ordered 25 suspects arrested and 10 released under judicial control in an illegal-betting investigation spanning 7 provinces and 34 addresses, prosecutors said on Dec. 18. MASAK data showed 39 suspects' accounts handled 3.37 billion lira in 5 months, and investigators say 2,022 people in 74 provinces let their accounts be used to transfer money to illegal betting sites.",
+    "ja": "アンカラの裁判所は18日、7県34カ所に及ぶ違法賭博捜査で容疑者25人の逮捕と10人の司法統制付き釈放を命じた。MASAKのデータでは容疑者39人の口座で5カ月間に33億7,200万リラが動き、74県で2,022人が違法賭博サイトへの送金に口座を使わせたとされる。"
+   },
+   "sources": [
+    "Hürriyet/DHA",
+    "Sabah",
+    "Türkiye Gazetesi"
+   ]
+  },
+  {
+   "id": "brazil-inmet-storm-heat-alerts-dec19",
+   "region": "Americas",
+   "place": "Brazil",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil puts 675 municipalities on orange storm alert and 104 in Bahia on red heat alert",
+    "ja": "ブラジル、675自治体にオレンジ色の暴風警報、バイーア州104自治体に赤色の熱波警報",
+    "pt": "Brasil coloca 675 municípios em alerta laranja de tempestade e 104 na Bahia em alerta vermelho de calor"
+   },
+   "summary": {
+    "en": "INMET issued an orange storm alert for 675 municipalities in five southern and central states, forecasting 30-60mm of rain per hour or 50-100mm per day, winds of 60-100 km/h and possible hail. Separately, 104 municipalities in Bahia were under a red heat-wave alert with temperatures possibly above 40C; both alerts ran to 23:59 on Saturday Dec. 19.",
+    "ja": "国立気象研究所INMETは南部・中部の5州675自治体にオレンジ色の暴風警報を出し、1時間30〜60mmまたは1日50〜100mmの雨、時速60〜100kmの風、降雹の可能性を予報した。バイーア州104自治体には40度超の可能性を含む赤色の熱波警報が出され、いずれも19日23時59分まで有効とされた。"
+   },
+   "sources": [
+    "g1 (Globo) via INMET",
+    "TMC / Portal das Rádios"
+   ]
+  },
+  {
+   "id": "zambia-mundubile-bail-detained-dec19",
+   "region": "Africa",
+   "place": "Lusaka, Zambia",
+   "field": "Politics / Justice",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zambia court grants opposition leader Mundubile bail after 1,136 hours without court, but he stays detained",
+    "ja": "ザンビア高裁、野党指導者ムンドゥビレ氏に保釈認めるも拘束続く　出廷なし1,136時間超"
+   },
+   "summary": {
+    "en": "The Lusaka High Court on Friday granted constitutional bail of 50,000 kwacha (about $2,300) each to opposition leader Brian Mundubile, running mate Makebi Zulu and co-accused in a treason case, finding they had been held more than 1,136 hours without being brought before court against a 24-hour statutory period. The pair remain in custody because bail was denied in a separate sedition case, adjourned to Jan. 7, 2027; the written ruling was not yet published.",
+    "ja": "ルサカ高等裁判所は18日、反逆罪の野党指導者ムンドゥビレ氏らに各5万クワチャ（約2,300ドル）の憲法上の保釈を認めた。法定24時間に対し1,136時間超も出廷させられていなかったと判断した。ただし別件の扇動罪では保釈が却下され審理は2027年1月7日に延期されたため拘束は続く。"
+   },
+   "sources": [
+    "AFP via Modern Ghana",
+    "Daily Nation Zambia"
+   ]
+  },
+  {
+   "id": "spain-alvise-party-financing-probe-dec18",
+   "region": "Europe",
+   "place": "Madrid-Alicante, Spain",
+   "field": "Politics / Justice",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spanish police detain 3 businessmen in Alvise Pérez party financing probe over €180,713",
+    "ja": "スペイン、アルビセ・ペレス氏の政党資金捜査で実業家3人拘束　疑惑総額18万713ユーロ",
+    "es": "La Policía detiene a tres empresarios en la investigación por la financiación de Se Acabó La Fiesta"
+   },
+   "summary": {
+    "en": "National Police detained three businessmen in Madrid and Alicante on Thursday in the Supreme Court investigation into alleged illegal financing of Luis Alvise Pérez's Se Acabó La Fiesta in the 2024 European election campaign; all three were released pending a possible summons and a fourth was placed under investigation. A police report puts allegedly irregular financing at €180,713, including €100,000 in cash from crypto businessman Álvaro Romillo; Pérez has acknowledged receiving the €100,000 but denied it funded his candidacy. Allegations are unproven.",
+    "ja": "国家警察は18日、アルビセ・ペレス氏の政党「セ・アカボ・ラ・フィエスタ」の2024年欧州議会選をめぐる違法資金疑惑の最高裁捜査で実業家3人を拘束し、召喚判断待ちで釈放した。警察報告書は疑惑資金を18万713ユーロとし、暗号資産実業家からの現金10万ユーロを含む。ペレス氏は受領を認めたが立候補資金への使用を否定。疑惑は未立証。"
+   },
+   "sources": [
+    "Europa Press via Infobae",
+    "elDiario.es via Demócrata"
+   ]
+  },
   {
    "id": "germany-knds-50pct-france-parity-dec18",
    "region": "Europe",
