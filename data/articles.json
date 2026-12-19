@@ -11673,7 +11673,7 @@
  "edition_date": "2026-12-19",
  "stories": [
   {
-   "id": "argentina-ypf-explosive-packages-dec19",
+   "id": "argentina-ypf-explosive-packages-milei-dec18",
    "region": "South America",
    "place": "Buenos Aires, Argentina",
    "field": "Security",
@@ -15126,27 +15126,6 @@
    ]
   },
   {
-   "id": "argentina-ypf-explosive-packages-milei-dec18",
-   "region": "South America",
-   "place": "Buenos Aires, Argentina",
-   "field": "Security",
-   "date": "2026-12-18",
-   "tag": "CLAIM",
-   "headline": {
-    "en": "Milei says explosive package at YPF aimed to kill its chief; second device sent to parks director",
-    "ja": "ミレイ大統領、YPF爆発物小包は社長暗殺狙いと主張　国立公園局長宛てにも第2の装置",
-    "es": "Milei dice que paquete con explosivos en YPF buscaba asesinar al presidente de la firma"
-   },
-   "summary": {
-    "en": "President Javier Milei said on Dec. 18 that an explosive package detected the previous afternoon in the mail reception of state oil firm YPF's Puerto Madero headquarters was an attempt to assassinate YPF president Horacio Marin, and that a second explosive device addressed to National Parks Administration head Sergio Martin Alvarez was found on Dec. 18 at a Correo Argentino plant in Monte Grande. Both were removed with no injuries; courts are investigating authorship and any link. The assassination intent is Milei's assertion.",
-    "ja": "ミレイ大統領は18日、前日午後に国営石油YPF本社（プエルト・マデロ）の郵便受付で発見された爆発物小包はマリン社長の暗殺未遂だと主張し、国立公園管理局長アルバレス宛ての第2の爆発装置が18日にモンテ・グランデの郵便施設で見つかったと述べた。いずれも負傷者はなく、司法当局が犯人と関連を捜査中。暗殺意図はミレイ氏の主張である。"
-   },
-   "sources": [
-    "EFE via Swissinfo",
-    "Diario Uno"
-   ]
-  },
-  {
    "id": "haiti-carrefour-30400-displaced-un-appeal-dec18",
    "region": "Caribbean",
    "place": "Carrefour, Port-au-Prince, Haiti",
@@ -17942,30 +17921,6 @@
     "NTV (Dec. 18)",
     "Hurriyet (Dec. 18)",
     "Cumhuriyet (Dec. 18)"
-   ]
-  },
-  {
-   "id": "argentina-ypf-explosive-package-dec18",
-   "region": "South America",
-   "place": "Buenos Aires, Argentina",
-   "field": "Crime",
-   "date": "2026-12-18",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Explosive package addressed to YPF chief deactivated at oil firm’s Buenos Aires headquarters",
-    "ja": "アルゼンチン国営石油YPF本社宛ての爆発物入り小包を無力化　けが人なし",
-    "es": "Desactivan un paquete explosivo dirigido al presidente de YPF en la sede central de Buenos Aires"
-   },
-   "summary": {
-    "en": "Police deactivated a homemade explosive package addressed to Horacio Marin, president and CEO of Argentina’s state oil company YPF, at its headquarters in Puerto Madero, Buenos Aires, authorities disclosed on Dec. 18. The device, which had detonation capacity, was detected during mail scanning at about 15:00 on Dec. 17 and neutralised by the city police bomb squad; no one was injured. Federal judge Ariel Lijo is investigating the case as public intimidation; the suspect allegedly posed as a Correo Argentino employee and arrived in a white van. The package arrived the same day as a year-end gathering of executives and journalists at the building. President Milei said on Dec. 18 the package was an attempt to assassinate YPF chief Horacio Marin and revealed a second explosive device sent to National Parks director Sergio Martin Alvarez, detected the same day at a Correo Argentino plant in Monte Grande with no injuries; the judiciary is investigating a link between the two.",
-    "ja": "アルゼンチンの国営石油会社YPFのブエノスアイレス・プエルトマデロ本社で、マリン社長宛ての手製爆発物入り小包が見つかり、警察が無力化したと当局が12月18日に明らかにした。小包は17日15時ごろ郵便物の検査で発見され、起爆能力のある装置が市警察の爆発物処理班によって処理された。けが人はなかった。連邦判事アリエル・リホ氏が公衆脅迫の疑いで捜査しており、容疑者は郵便公社職員を装い白いバンで訪れたとされる。小包が届いた日には同ビルで幹部や記者を集めた年末行事が開かれていた。ミレイ大統領は18日、この小包はYPFのマリン社長暗殺を狙ったものだと述べ、国立公園局長官セルヒオ・マルティン・アルバレス氏宛ての2つ目の爆発物が同日モンテ・グランデの郵便施設で発見され、負傷者はなかったことも明らかにした。司法当局が両事件の関連を調べている。",
-    "es": "La policía desactivó un paquete explosivo casero dirigido a Horacio Marín, presidente y CEO de YPF, en la sede central de Puerto Madero, Buenos Aires, según se informó el 18 de diciembre. El artefacto fue detectado el 17 de diciembre hacia las 15:00 durante el escaneo de correspondencia y neutralizado sin heridos. El juez federal Ariel Lijo investiga por intimidación pública."
-   },
-   "sources": [
-    "LA NACION (Dec. 18)",
-    "TN (Dec. 18)",
-    "EFE (Dec. 19)",
-    "DW Spanish (Dec. 18)"
    ]
   },
   {
