@@ -1,6 +1,97 @@
 {
  "briefs": [
   {
+   "id": "poland-cba-eu-grant-detention-dec19",
+   "region": "Europe",
+   "place": "Gdańsk, Poland",
+   "field": "Corruption",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland detains another suspect in EU-grant extortion case now topping PLN 47 million",
+    "ja": "ポーランド、EU補助金詐取事件で新たに1人拘束　被害総額は4,700万ズウォティ超"
+   },
+   "sources": [
+    "Central Anti-Corruption Bureau (CBA)"
+   ]
+  },
+  {
+   "id": "red-bull-genk-200m-investment-dec19",
+   "region": "Europe",
+   "place": "Genk, Belgium",
+   "field": "Industry",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Red Bull to invest over €200 million in former Ford site in Genk (single source)",
+    "ja": "レッドブル、ベルギー・ヘンクの旧フォード工場跡に2億ユーロ超を投資へ（単独ソース）"
+   },
+   "sources": [
+    "Belgium Now"
+   ]
+  },
+  {
+   "id": "gabon-bilie-by-nze-release-refused-dec19",
+   "region": "Africa",
+   "place": "Libreville, Gabon",
+   "field": "Justice",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gabon appeals court refuses provisional release of ex-PM Bilie-By-Nze (single source)",
+    "ja": "ガボン控訴裁、ビリエ＝ビ＝ンゼ元首相の仮釈放を却下（単独ソース）"
+   },
+   "sources": [
+    "CrispNG Africa morning wrap"
+   ]
+  },
+  {
+   "id": "barcelona-tax-complaint-2-7m-dec19",
+   "region": "Europe",
+   "place": "Barcelona, Spain",
+   "field": "Football / Tax",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spanish prosecutors file tax complaint against FC Barcelona over alleged €2.7 million offence (single chain)",
+    "ja": "スペイン検察、FCバルセロナを270万ユーロの税務違反容疑で告発（単独チェーン）",
+    "es": "La fiscalía presenta una querella contra el FC Barcelona por un presunto delito fiscal de 2,7 millones de euros"
+   },
+   "sources": [
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "taiwan-retired-colonel-indicted-spy-dec19",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Espionage / Courts",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Taiwan indicts retired air force colonel accused of passing training material to China-linked spy ring for NT$90,000 (single chain)",
+    "ja": "台湾、退役空軍大佐を起訴　中国系スパイ組織へ教材渡し9万台湾ドル受領疑い（単独チェーン）"
+   },
+   "sources": [
+    "Liberty Times"
+   ]
+  },
+  {
+   "id": "papua-deforestation-4000ha-ngo-dec19",
+   "region": "Asia",
+   "place": "Papua, Indonesia",
+   "field": "Environment",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "NGO says over 4,000 hectares cleared in Papua since Indonesia said plantation deforestation would stop (single chain)",
+    "ja": "パプアで森林伐採停止表明後も4,000ヘクタール超開墾とNGO（単独チェーン）"
+   },
+   "sources": [
+    "AFP via Daily Express Malaysia"
+   ]
+  },
+  {
    "id": "sudan-wfp-aid-cut-700k-200k-dec19",
    "region": "Africa",
    "place": "Gedaref, Sudan",
@@ -11408,9 +11499,178 @@
    ]
   }
  ],
- "edition": "2026-12-20 03:11 JST",
+ "edition": "2026-12-20 03:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "volvo-ghent-geely-75pct-343m-dec18",
+   "region": "Europe",
+   "place": "Ghent, Belgium",
+   "field": "Industry",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Volvo Cars to sell 75% of Ghent plant to Geely in €343 million joint venture",
+    "ja": "ボルボ・カーズ、ベルギー・ヘント工場の75％を吉利へ売却　3億4,300万ユーロの合弁に",
+    "pt": "Volvo Cars venderá 75% da fábrica de Ghent à Geely em joint venture de €343 milhões"
+   },
+   "summary": {
+    "en": "Announced Dec. 18, Volvo Cars will divest 75% of its Ghent plant at a preliminary equity value of €343 million, leaving Volvo 25%, Geely Auto 35% and Geely Holding 40%; closing is expected in June 2027, with the multi-brand joint venture operating from July 2027, subject to shareholder and regulatory approval. Most of the plant's more than 6,000 employees transfer to the venture.",
+    "ja": "12月18日発表。ヘント工場の75％を暫定評価額3億4,300万ユーロで売却し、出資比率はボルボ25％、吉利汽車35％、吉利控股40％となる。2027年6月の完了、7月の合弁稼働を予定し、株主・規制当局の承認が条件。6,000人超の従業員の大半が移籍する。"
+   },
+   "sources": [
+    "Volvo Cars press release",
+    "Reuters via Euronext",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "france-reimbursement-cuts-jan2027-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Health policy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France cuts drug, dental and medical-transport reimbursements from Jan. 1, 2027",
+    "ja": "フランス、2027年1月1日から薬・歯科・医療搬送の保険償還を引き下げ",
+    "fr": "La France réduit les remboursements de médicaments, soins dentaires et transports médicaux au 1er janvier 2027"
+   },
+   "summary": {
+    "en": "An order published in the Journal officiel on Dec. 19 cuts reimbursement for moderate-benefit drugs from 30% to 15% and low-benefit drugs from 15% to 5%, dental care from 60% to 50% and medical transport from 55% to 50%, all from Jan. 1, 2027; some products fall to zero after the €1-per-box deductible. The mutual-insurance federation estimates a €1.5–1.7 billion transfer to complementary insurers in 2027.",
+    "ja": "12月19日官報掲載の省令で、2027年1月1日から有効性中程度の薬は30％→15％、低い薬は15％→5％、歯科は60％→50％、医療搬送は55％→50％に引き下げ。1箱1ユーロの控除で実質ゼロになる薬もある。共済連合は補完保険への移転を2027年に15億〜17億ユーロと推計。"
+   },
+   "sources": [
+    "BFMTV via Orange/L'Express",
+    "Pharmactu",
+    "Le Journal des Français"
+   ]
+  },
+  {
+   "id": "china-snow-600-flights-cancelled-dec19",
+   "region": "Asia",
+   "place": "Central and eastern China",
+   "field": "Weather / Transport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "China snow and freezing rain cancel over 600 flights at 14 airports; 82 trains halted at Hefei South",
+    "ja": "中国中・東部の雪と凍雨、14空港で600便超欠航、合肥南駅で82本運休",
+    "zh": "中國中東部雪及凍雨，14座機場逾600航班取消，合肥南站82趟列車停運"
+   },
+   "summary": {
+    "en": "By 09:33 on Dec. 19 more than 600 flights were cancelled across 14 tracked airports, with cancellation rates above 30% in Nanjing, Wuhan and Hefei, while authorities added 50,000 central relief items for Anhui, Hubei and Hunan on top of 15,000 earlier.",
+    "ja": "19日9時33分時点で対象14空港の欠航は600便超、南京・武漢・合肥は欠航率3割超。安徽・湖北・湖南へ防寒服・毛布など中央救災物資5万点を追加調達した。"
+   },
+   "sources": [
+    "Central News Agency (CNA, citing Yicai/FlightMaster DAST)",
+    "on.cc / Sing Tao Headline"
+   ]
+  },
+  {
+   "id": "australia-fuel-stockholding-restore-dec19",
+   "region": "Oceania",
+   "place": "Canberra, Australia",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Australia to restore fuel stockholding in February 2027 and raise it in July to 30/34/29 days",
+    "ja": "豪州、2027年2月に燃料備蓄義務を復元、7月にガソリン30日・軽油34日・ジェット燃料29日へ"
+   },
+   "summary": {
+    "en": "Energy Minister Chris Bowen announced Dec. 19 that temporary cuts to the Minimum Stockholding Obligation expire Feb. 1, 2027 (27 days petrol, 32 diesel, 27 jet fuel), then rise July 1 to 30, 34 and 29 days. Australia currently holds 41 days of petrol, 33 of diesel and 29 of jet fuel, he said.",
+    "ja": "ボーウェンエネルギー相は12月19日、燃料最低備蓄義務の緩和が2027年2月1日に終了（ガソリン27日・軽油32日・ジェット燃料27日）し、7月1日に30日・34日・29日へ引き上げられると発表した。現在の備蓄は41日・33日・29日。"
+   },
+   "sources": [
+    "AAP",
+    "ABC News"
+   ]
+  },
+  {
+   "id": "senegal-pastef-abstentions-defence-bill-dec19",
+   "region": "Africa",
+   "place": "Dakar, Senegal",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Senegal ruling-party abstentions sink armed-forces bill in committee as 5,722 sign anti-IMF petition",
+    "ja": "セネガル、与党議員の棄権で軍関連法案が委員会否決　IMF融資反対署名は5,722人",
+    "fr": "Sénégal : des abstentions du Pastef font échouer un projet de loi sur les forces armées en commission"
+   },
+   "summary": {
+    "en": "The National Assembly's defence commission rejected the armed-forces ministry's defence-industry orientation bill after unexpected abstentions by ruling Pastef deputies. Separately, a petition launched Dec. 17 urging IMF directors not to approve Senegal's $2.2 billion programme had reached 5,722 signatures.",
+    "ja": "国民議会の国防委員会は、与党Pastef議員の予想外の棄権により、軍省の防衛産業基盤法案を否決した。別途、22億ドルのIMFプログラム承認反対を求める12月17日開始の署名は5,722人に達した。"
+   },
+   "sources": [
+    "SeneNews",
+    "Maliweb",
+    "SeneTimes"
+   ]
+  },
+  {
+   "id": "taiwan-lin-xinwu-death-sentences-overturned-dec18",
+   "region": "Asia",
+   "place": "Tainan, Taiwan",
+   "field": "Courts",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Taiwan appeals court overturns two death sentences for police killer Lin Xinwu, imposes life term",
+    "ja": "台湾高裁、警官2人殺害の林信吾の死刑2件を破棄し無期懲役に",
+    "zh": "台灣高院台南分院撤銷林信吾兩個死刑，改判無期徒刑"
+   },
+   "summary": {
+    "en": "The Tainan branch of Taiwan's High Court on Dec. 18 replaced Lin Xinwu's two death sentences for killing two police officers four years ago with life imprisonment and lifelong deprivation of civil rights, citing alcohol-use disorder as a mental illness barring capital punishment; prosecutors said they will appeal.",
+    "ja": "台湾高等法院台南分院は18日、4年前に警官2人を殺害した林信吾の死刑2件を破棄し、無期懲役・終身公権剥奪とした。重度飲酒による精神障害で死刑を科せないとし、検察は上訴方針。"
+   },
+   "sources": [
+    "Liberty Times",
+    "China Times"
+   ]
+  },
+  {
+   "id": "malaysia-filipinos-jailed-15-years-dec17",
+   "region": "Asia",
+   "place": "Kuala Lumpur, Malaysia",
+   "field": "Courts / Diplomacy",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seven Filipinos jailed 15 years in Malaysia over firearms on boat; five also get 24 cane strokes",
+    "ja": "マレーシアでフィリピン人7人に禁錮15年、5人にむち打ち24回"
+   },
+   "summary": {
+    "en": "Seven Filipino men, including two police officers, were each sentenced on Dec. 17 in Kuala Lumpur to 15 years after pleading guilty to firearms, weapons and immigration offences; five also received 24 cane strokes. A Bangsamoro lawmaker sought consular help, saying engine failure drifted their boat into Malaysian waters on Dec. 8.",
+    "ja": "警官2人を含むフィリピン人7人が銃器・武器・入管違反を認め、12月17日にクアラルンプールで各禁錮15年、うち5人はむち打ち24回の判決を受けた。バンサモロ議員はエンジン故障で12月8日にマレーシア水域へ漂流したと領事支援を求めた。"
+   },
+   "sources": [
+    "Philippine Daily Inquirer",
+    "Asia News Network"
+   ]
+  },
+  {
+   "id": "drc-minembwe-drone-claim-12-dead-dec19",
+   "region": "Africa",
+   "place": "Minembwe, South Kivu, DR Congo",
+   "field": "Conflict",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Armed group claims 12 civilians killed, 35 wounded in drone strike on Minembwe",
+    "ja": "コンゴ東部ミネンブウェへのドローン攻撃、武装勢力が民間人12人死亡・35人負傷と主張"
+   },
+   "summary": {
+    "en": "The FRN said Kinshasa-allied forces began drone attacks on populated areas at about 7 a.m. Dec. 19, putting the provisional toll at 12 dead and 35 wounded; other local estimates range from at least 6 to 12 dead, with no independent confirmation and no government response reported.",
+    "ja": "FRNは12月19日午前7時ごろからキンシャサ側勢力が人口密集地をドローン攻撃し、暫定で12人死亡・35人負傷と主張。地元の推計は死者6〜12人とばらつき、独立確認も政府側の反応も報じられていない。"
+   },
+   "sources": [
+    "The Eastleigh Voice",
+    "The Lens Reports",
+    "Taarifa"
+   ]
+  },
   {
    "id": "japan-security-docs-protest-50k-diet-dec19",
    "region": "Asia",
@@ -11594,19 +11854,20 @@
    "date": "2026-12-19",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Clashes kill five, injure more than 60 in Bangladesh as Hasina supporters blockade roads",
-    "ja": "バングラデシュ衝突、死者5人・負傷者60人超　ハシナ支持者が道路封鎖"
+    "en": "Clashes kill at least five, injure more than 60 in Bangladesh; local outlet later puts toll at nine",
+    "ja": "バングラデシュ衝突、死者少なくとも5人・負傷者60人超　地元報道は死者9人と続報"
    },
    "summary": {
-    "en": "Five people were killed and more than 60 injured on Dec. 19 as security forces clashed with supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur, the Associated Press reported, citing local media, updating earlier reports of four dead and 33 wounded. Protesters blocked highways in support of Hasina's planned return from exile in India by the end of December.",
-    "ja": "バングラデシュのゴパルガンジとマダリプルで12月19日、追放されたハシナ前首相の支持者と治安部隊が衝突し、5人が死亡、60人超が負傷したとAP通信が地元メディアを引用して伝えた。当初は死者4人・負傷者33人と報じられていた。支持者らは、ハシナ氏が12月末までにインド亡命先から帰国する計画を支持して高速道路を封鎖した。"
+    "en": "Five people were killed and more than 60 injured on Dec. 19 as security forces clashed with supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur, the Associated Press reported, citing local media, updating earlier reports of four dead and 33 wounded. Protesters blocked highways in support of Hasina's planned return from exile in India by the end of December. A local outlet, Sarabangla, later on Dec. 19 put the toll at nine, saying a 22-year-old shot in Madaripur's Rajoir died at Dhaka Medical College Hospital; that higher figure was not independently confirmed.",
+    "ja": "バングラデシュのゴパルガンジとマダリプルで12月19日、追放されたハシナ前首相の支持者と治安部隊が衝突し、5人が死亡、60人超が負傷したとAP通信が地元メディアを引用して伝えた。当初は死者4人・負傷者33人と報じられていた。支持者らは、ハシナ氏が12月末までにインド亡命先から帰国する計画を支持して高速道路を封鎖した。地元Saraban­glaは19日夜、死者は9人で、マダリプールで撃たれた22歳男性がダッカの病院で死亡したと報じたが、この数字は独立確認されていない。"
    },
    "sources": [
     "Dawn (AFP)",
     "Gulf News",
     "Al Mayadeen",
     "Reuters (AP)",
-    "Associated Press"
+    "Associated Press",
+    "Sarabangla English"
    ]
   },
   {
@@ -12917,7 +13178,7 @@
    "headline": {
     "en": "Lampedusa migrant death toll rises to 19 after two more bodies recovered; 32 rescued",
     "ja": "ランペドゥーザ沖移民船難、死者19人に　新たに2遺体収容、32人救助",
-    "it": "Lampedusa, sale a 17 il bilancio del naufragio: nove donne e otto bambini"
+    "it": "Lampedusa, sale a 19 il bilancio del naufragio; 32 salvati"
    },
    "summary": {
     "en": "Rescuers recovered two more bodies on Dec. 19, raising deaths to 19 - nine women, nine children and one teenager, the Italian coast guard said - after an 8-metre dinghy from Libya hit rocks near Cala Maluk shortly after midnight on Dec. 18. Thirty-two people were rescued; passengers were from Ethiopia, Ghana, Nigeria, Sudan and Somalia.",
@@ -14933,13 +15194,13 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Can Tho market fire: three bodies found from family of five, search continues for two",
-    "ja": "カントー市場火災、5人家族のうち3人の遺体発見　2人の捜索続く",
+    "en": "Can Tho fire: later reports say five family members killed after three bodies found",
+    "ja": "カントー火災、3遺体発見後に家族5人死亡と続報",
     "vi": "Chay cho o Can Tho: tim thay mot thi the, con bon nguoi mat tich"
    },
    "summary": {
-    "en": "Three bodies had been found by about 11:30 on Dec. 19 after fire swept 6-7 adjoining houses at Trung An market in Can Tho from about 00:30, Vietnamese media reported, with two of the five trapped family members, including a pregnant woman, still being searched for. Damage was estimated at about 7.4 billion dong; the final toll is not confirmed.",
-    "ja": "19日午前0時半ごろカントーのチュンアン市場で隣接する6〜7棟に火が回った火災で、同日午前11時半までに3人の遺体が見つかり、妊婦を含む5人家族の残り2人の捜索が続いているとベトナムメディアが伝えた。被害額は約74億ドンと推定され、最終的な死者数は未確定。"
+    "en": "Three bodies had been found by about 11:30 on Dec. 19 after fire swept 6-7 adjoining houses at Trung An market in Can Tho from about 00:30, Vietnamese media reported, with two of the five trapped family members, including a pregnant woman, still being searched for. Damage was estimated at about 7.4 billion dong; the final toll is not confirmed. Later Dec. 19 reports said a man, his wife, two children and daughter-in-law were killed; that final toll rests on a single reporting chain.",
+    "ja": "19日午前0時半ごろカントーのチュンアン市場で隣接する6〜7棟に火が回った火災で、同日午前11時半までに3人の遺体が見つかり、妊婦を含む5人家族の残り2人の捜索が続いているとベトナムメディアが伝えた。被害額は約74億ドンと推定され、最終的な死者数は未確定。19日の続報では男性と妻、子ども2人、嫁の計5人が死亡したとされるが、最終的な死者数は単独チェーンの報道に基づく。"
    },
    "sources": [
     "VnExpress",
