@@ -1,6 +1,82 @@
 {
  "briefs": [
   {
+   "id": "hongkong-newyear-border-hours-dec18",
+   "region": "Asia",
+   "place": "Hong Kong",
+   "field": "Transport / Tourism",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Hong Kong extends Lo Wu crossing to 3am on New Year's Day, expects 725,000 mainland visitors",
+    "ja": "香港、元日の羅湖検問所を午前3時まで延長　本土客72万5千人見込む"
+   },
+   "sources": [
+    "HKSAR Government",
+    "The Standard"
+   ]
+  },
+  {
+   "id": "india-semicon2-design-200-startups-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Technology / Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India opens Semicon 2.0 design pillar targeting 200 chip-design startups; two Japanese materials firms commit",
+    "ja": "インド、Semicon 2.0設計部門を開始　設計スタートアップ200社支援へ、日本企業2社も投資表明"
+   },
+   "sources": [
+    "Economic Times"
+   ]
+  },
+  {
+   "id": "australia-fatal-crashes-4-dec19",
+   "region": "Oceania",
+   "place": "Victoria / New South Wales, Australia",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Four killed in two Australian highway crashes days before Christmas",
+    "ja": "豪州、クリスマス直前に高速道路2件の事故で4人死亡"
+   },
+   "sources": [
+    "AAP-style wire via Local News"
+   ]
+  },
+  {
+   "id": "russia-rostov-drone-debris-350-evacuated-dec19",
+   "region": "Europe",
+   "place": "Rostov-on-Don, Russia",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Falling UAV debris damages 3 apartment buildings in Rostov-on-Don; 1 injured, 350 evacuated, governor says",
+    "ja": "ロストフ・ナ・ドヌで無人機破片落下、集合住宅3棟損傷・1人負傷・350人避難と知事"
+   },
+   "sources": [
+    "Governor statement via ASTRA (single chain)"
+   ]
+  },
+  {
+   "id": "canada-carney-ethics-fine-100-telesat-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada ethics commissioner fines PM Carney C$100 over undisclosed friendship with Telesat CEO",
+    "ja": "カナダ倫理委員、カーニー首相に100カナダドルの罰金　テレサットCEOとの交友未申告"
+   },
+   "sources": [
+    "Reuters via Gulf Today"
+   ]
+  },
+  {
    "id": "uk-met-police-999-strike-christmas-dec18",
    "region": "Europe",
    "place": "London, United Kingdom",
@@ -4053,16 +4129,15 @@
    "region": "Middle East",
    "place": "Ankara, Turkey",
    "field": "Defence",
-   "date": "2026-12-17",
-   "tag": "OFFICIAL",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
    "headline": {
-    "en": "Turkey says F-35 procurement and S-400 transfer processes can run simultaneously, defence ministry says",
-    "ja": "トルコ国防省「F-35調達とS-400移転は並行可能」",
-    "tr": "MSB: F-35 ve S-400 süreci eş zamanlı yürütülebilir"
+    "en": "Turkey wants to dispose of Russian S-400s, defence minister tells parliament",
+    "ja": "トルコ国防相、ロシア製S-400の処分希望を議会で表明"
    },
    "sources": [
-    "Türkiye Gazetesi",
-    "Yeni Ankara"
+    "Reuters (Dec. 18)",
+    "The Hindu (Dec. 18)"
    ]
   },
   {
@@ -10281,9 +10356,197 @@
    ]
   }
  ],
- "edition": "2026-12-19 14:41 JST",
+ "edition": "2026-12-19 15:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-155-drones-3-ballistic-cherkasy-dec19",
+   "region": "Europe",
+   "place": "Cherkasy-Kaniv, Ukraine",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russia launches 155 drones and 3 ballistic missiles overnight; 65-year-old killed in Cherkasy",
+    "ja": "ロシア、夜間に無人機155機と弾道ミサイル3発　チェルカースィで65歳男性死亡"
+   },
+   "summary": {
+    "en": "Ukraine's Air Force said Russia launched 3 ballistic missiles and 155 strike drones between 18:00 on Dec. 18 and the morning of Dec. 19, 127 of them jet-powered Shaheds; 126 drones were shot down or suppressed by 07:30, with hits at 14 locations and debris at 12 more. Cherkasy regional head Ihor Taburets said a critical-infrastructure facility was damaged; a reported strike on the Kaniv hydroelectric plant was not officially confirmed. A 65-year-old man was killed and 4 people injured in Cherkasy region.",
+    "ja": "ウクライナ空軍によると、ロシアは18日18時から19日朝にかけて弾道ミサイル3発と攻撃無人機155機（うちジェット推進シャヘド127機）を発射し、07:30までに126機が撃墜・無力化された。14か所に着弾、12か所に破片が落下。チェルカースィ州知事は重要インフラの損傷を認めたが、カニウ水力発電所への攻撃報道は公式未確認。同州で65歳男性1人が死亡、4人が負傷した。"
+   },
+   "sources": [
+    "LIGA.net",
+    "Ukraine Air Force tally via MyUkraineIs"
+   ]
+  },
+  {
+   "id": "germany-intelligence-reform-bundesrat-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics / Security",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bundesrat clears Germany's biggest intelligence reform; BND and BfV gain active powers from Dec. 31",
+    "ja": "独連邦参議院、史上最大の情報機関改革を承認　BND・憲法擁護庁に能動的権限、12月31日施行",
+    "de": "Bundesrat billigt größte Geheimdienstreform; BND und BfV erhalten aktive Befugnisse"
+   },
+   "summary": {
+    "en": "The Bundesrat on Dec. 18 let the intelligence-law reform pass without invoking mediation after Bundestag approval; most provisions take effect Dec. 31, 2026. The BND may disable state hacker-group servers abroad and store telecoms content up to 6 months and traffic data up to 12 months; the BfV may, under conditions, secretly enter homes and act against weapons and explosives, while arrests stay with police. Interior state secretary Christoph de Vries called it the largest change to intelligence legal bases in federal German history.",
+    "ja": "連邦参議院は18日、連邦議会承認済みの情報機関法改革を調停委員会に回さず成立させた。大半は12月31日施行。BNDは国外で国家系ハッカー集団のサーバーを無力化でき、通信内容6か月・通信記録12か月の保存が可能。BfVは条件付きで住居への秘密立入や武器・爆発物への対処が可能になる（逮捕は警察のまま）。内務政務次官は「連邦史上最大の改革」と述べた。"
+   },
+   "sources": [
+    "Bundesrat (official)",
+    "dpa-AFX via wallstreet-online",
+    "Anadolu"
+   ]
+  },
+  {
+   "id": "mauritius-uk-chagos-roadmap-dec18",
+   "region": "Africa",
+   "place": "Port Louis, Mauritius",
+   "field": "Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Mauritius says roadmap agreed with UK to resolve Chagos status within two months",
+    "ja": "モーリシャス、チャゴス諸島の地位を2か月以内に解決する工程表で英と合意と発表"
+   },
+   "summary": {
+    "en": "Mauritian Prime Minister Navin Ramgoolam told parliament on Dec. 18 that Mauritius and Britain have an agreed, credible roadmap to resolve the Chagos Islands' status within two months, with a Mauritian delegation expected in London in late January or early February. Britain paused the 2025 sovereignty-transfer deal in April after criticism from US President Donald Trump; under that deal the UK would keep the Diego Garcia US-British base on a 99-year lease at 101 million pounds a year. Downing Street confirmed the two leaders met and agreed to work for progress by year's end.",
+    "ja": "モーリシャスのラムグーラム首相は18日、チャゴス諸島の地位を2か月以内に解決する信頼できる工程表で英国と合意したと議会で表明した。1月下旬〜2月上旬に代表団がロンドンを訪れる見通し。2025年の主権移譲合意は、トランプ米大統領の批判を受け4月に停止されていた。同合意ではディエゴガルシアの米英基地を年1億100万ポンドの99年リースで英国が維持する。英首相官邸も両首脳の会談と年内進展への合意を確認した。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "Al Jazeera (Dec. 18)",
+    "Arab News / PA (Dec. 18)"
+   ]
+  },
+  {
+   "id": "crimea-kherson-zaporizhzhia-power-cuts-dec18",
+   "region": "Europe",
+   "place": "Crimea / Kherson / Zaporizhzhia",
+   "field": "War / Energy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Power cuts hit Crimea and Russian-held Kherson and Zaporizhzhia after incident outside the regions",
+    "ja": "クリミアとロシア占領下ヘルソン・ザポリージャで停電　域外の事故が原因と当局"
+   },
+   "summary": {
+    "en": "Russian-annexed Crimea and Russian-controlled parts of Ukraine's Kherson and Zaporizhzhia regions were without electricity on Dec. 18 after an incident outside those territories, regional officials said. Crimean distributor Krymenergo and the Moscow-installed governors issued near-identical statements saying emergency crews were making repairs; Zaporizhzhia head Yevgeny Balitsky said alternative energy sources were in use for critical sites. No official customer count was given.",
+    "ja": "ロシア併合下のクリミアと、ロシア支配下のウクライナ南部ヘルソン・ザポリージャ両州の一部で18日、域外で起きた事故により停電が発生したと各当局が発表した。クリミアの配電会社クリムエネルゴとモスクワ任命の両州知事はほぼ同文の声明で復旧作業中とし、ザポリージャ州知事は重要施設に代替電源を使用中と述べた。影響世帯数の公式発表はない。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "The Straits Times (Reuters)"
+   ]
+  },
+  {
+   "id": "nigeria-grid-collapse-twice-24h-dec18",
+   "region": "Africa",
+   "place": "Abuja-Lagos, Nigeria",
+   "field": "Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria's grid collapses twice in 24 hours; generation falls to about 16 MW, sabotage not ruled out",
+    "ja": "ナイジェリア送電網が24時間に2度崩壊　発電量約16MWまで低下、破壊工作の可能性否定せず"
+   },
+   "summary": {
+    "en": "Nigeria suffered two nationwide blackouts in under 24 hours: on Dec. 16 four 330kV lines tripped simultaneously, cutting 838.8 MW, and on Dec. 17 a second disturbance dropped generation from 3,874.81 MW to about 16 MW, with only 85 MW allocated to three distribution companies. System operator NISO said a sudden generation loss triggered the second collapse, is investigating with security agencies, and cannot rule out sabotage. It is at least the fourth major grid collapse of 2026; about 86 million Nigerians lack electricity access.",
+    "ja": "ナイジェリアで24時間以内に全国停電が2度発生した。16日は330kV送電線4本が同時遮断し838.8MWを喪失、17日の2度目は発電量が3,874.81MWから約16MWまで低下し、配電会社3社への配分は計85MWのみだった。運営者NISOは急激な発電喪失が原因とし、治安機関と調査中で破壊工作の可能性を否定していない。2026年で少なくとも4度目の大規模崩壊。約8,600万人が電力アクセスを持たない。"
+   },
+   "sources": [
+    "THISDAY (Dec. 18)",
+    "Al Jazeera",
+    "NISO figures via Green Building Africa"
+   ]
+  },
+  {
+   "id": "estonia-border-infrastructure-complete-dec18",
+   "region": "Europe",
+   "place": "Luhamaa-Narva, Estonia",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Estonia completes 167-million-euro Russian-border infrastructure: 91 km of barriers, 26 observation posts",
+    "ja": "エストニア、対ロシア国境インフラ完成　1億6,700万ユーロ、障壁91km・監視所26か所"
+   },
+   "summary": {
+    "en": "Estonia's Police and Border Guard Board announced on Dec. 18 that all planned protective infrastructure along the land border and Narva River with Russia is complete: 167 million euros spent since 2015, 105 km of patrol roads, over 6 km of pontoon roads, 91 km of barriers and fencing, six bridges and 26 observation posts, plus a new border-guard command centre at Luhamaa. All five road crossings into Russia have been suspended since Dec. 1.",
+    "ja": "エストニア警察・国境警備庁は18日、ロシアとの陸上国境とナルヴァ川沿いの防護インフラ全計画の完成を発表した。2015年以来1億6,700万ユーロを投じ、巡回路105km、ポンツーン路6km超、障壁91km、橋6本、監視所26か所を整備し、ルハマーに国境警備司令センターも開設した。ロシアへの道路国境5か所は12月1日から閉鎖中。"
+   },
+   "sources": [
+    "ERR via European Pravda",
+    "LB.ua",
+    "bluewin"
+   ]
+  },
+  {
+   "id": "argentina-ypf-explosive-packages-milei-dec18",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Security",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Milei says explosive package at YPF aimed to kill its chief; second device sent to parks director",
+    "ja": "ミレイ大統領、YPF爆発物小包は社長暗殺狙いと主張　国立公園局長宛てにも第2の装置",
+    "es": "Milei dice que paquete con explosivos en YPF buscaba asesinar al presidente de la firma"
+   },
+   "summary": {
+    "en": "President Javier Milei said on Dec. 18 that an explosive package detected the previous afternoon in the mail reception of state oil firm YPF's Puerto Madero headquarters was an attempt to assassinate YPF president Horacio Marin, and that a second explosive device addressed to National Parks Administration head Sergio Martin Alvarez was found on Dec. 18 at a Correo Argentino plant in Monte Grande. Both were removed with no injuries; courts are investigating authorship and any link. The assassination intent is Milei's assertion.",
+    "ja": "ミレイ大統領は18日、前日午後に国営石油YPF本社（プエルト・マデロ）の郵便受付で発見された爆発物小包はマリン社長の暗殺未遂だと主張し、国立公園管理局長アルバレス宛ての第2の爆発装置が18日にモンテ・グランデの郵便施設で見つかったと述べた。いずれも負傷者はなく、司法当局が犯人と関連を捜査中。暗殺意図はミレイ氏の主張である。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Diario Uno"
+   ]
+  },
+  {
+   "id": "haiti-carrefour-30400-displaced-un-appeal-dec18",
+   "region": "Caribbean",
+   "place": "Carrefour, Port-au-Prince, Haiti",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "UN urges humanitarian access in Haiti's Carrefour as 30,400 flee anti-gang offensive, about 297 dead",
+    "ja": "ハイチ・カルフール、ギャング掃討で3万400人避難・約297人死亡　国連が人道アクセス要請"
+   },
+   "summary": {
+    "en": "UN relief chief Tom Fletcher on Dec. 18 demanded safe, unimpeded humanitarian access to Carrefour, southwest of Port-au-Prince, where more than 30,400 people have fled since Nov. 30 amid a security-force offensive against gangs controlling the area since 2024. UN figures cite about 297 dead and 150 wounded between Dec. 2 and 10, 3,000-4,000 people stranded without assistance, about 90% of schools closed affecting over 127,000 children, and about 500,000 people still living in the zone.",
+    "ja": "国連のフレッチャー人道支援責任者は18日、首都南西カルフールへの安全で妨げのない人道アクセスを要求した。2024年からギャングが支配する同地区への治安部隊の攻勢で、11月30日以降3万400人超が避難。国連集計では12月2〜10日に死者約297人・負傷150人、支援なしで取り残された人が3,000〜4,000人、学校の約9割が閉鎖し児童12万7,000人超に影響、なお約50万人が同地区に残る。"
+   },
+   "sources": [
+    "La Jornada (Dec. 18)",
+    "ReliefWeb/OCHA weekly summary (Dec. 18)"
+   ]
+  },
+  {
+   "id": "korea-daejeon-motel-fire-32-dec19",
+   "region": "Asia",
+   "place": "Daejeon, South Korea",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Daejeon motel fire injures 32; woman in her 30s unconscious after cardiac arrest",
+    "ja": "韓国・大田のモーテル火災で32人負傷　30代女性が心停止後も意識不明",
+    "ko": "대전 모텔 화재로 32명 부상, 30대 여성 의식불명"
+   },
+   "summary": {
+    "en": "Fire broke out at about 08:28 on Dec. 19 on the second floor of a six-storey motel in Jungni-dong, Daedeok-gu, Daejeon; 131 firefighters and 44 vehicles extinguished it by 09:20. Of 32 injured, 7 were taken to four hospitals in Daejeon and Cheongju; a woman in her 30s regained a pulse but remains unconscious. Police and fire officials suspect an electric heater in a vacated room; a joint inspection is set for Dec. 21.",
+    "ja": "19日午前8時28分ごろ、大田市大徳区中里洞の6階建てモーテル2階で出火した。消防131人・44台で午前9時20分に鎮火。負傷32人のうち7人が大田・清州の4病院へ搬送され、心停止した30代女性は脈は戻ったが意識不明。退室済み客室の電気ヒーターが原因とみられ、21日に合同鑑識が予定されている。"
+   },
+   "sources": [
+    "Yonhap",
+    "Newsis",
+    "JTBC"
+   ]
+  },
   {
    "id": "germany-bundestag-ip-retention-3months-dec18",
    "region": "Europe",
@@ -15432,19 +15695,19 @@
    "place": "Padang, Indonesia",
    "field": "Disaster",
    "date": "2026-12-18",
-   "tag": "REPORTED",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "West Sumatra floods: 579 evacuated, 1 dead as heavy rain inundates six districts",
-    "ja": "西スマトラ洪水、579人避難・1人死亡　6県市が浸水",
-    "id": "Banjir Sumatera Barat: 579 warga dievakuasi, 1 meninggal, enam daerah terendam"
+    "en": "West Sumatra floods widen: Padang Pariaman declares 14-day emergency, 3,849 households affected",
+    "ja": "西スマトラ洪水拡大　パダン・パリアマンが14日間の非常事態宣言、3,849世帯に影響"
    },
    "summary": {
-    "en": "Heavy rain since Dec. 17 flooded six districts of West Sumatra, and rescuers had evacuated 580 people by early Dec. 18, of whom 579 survived and one person in Pesisir Selatan regency died, the Padang search-and-rescue chief said. Affected areas include Padang city, Agam, Padang Pariaman, Lima Puluh Kota, Tanah Datar and Pesisir Selatan, with 18 rescue boats, eight special rescue vehicles and six trucks deployed.",
-    "ja": "12月17日からの豪雨でインドネシア西スマトラ州の6県市が浸水し、18日早朝までに580人が避難、うち579人が生存し、ペシシル・スラタン県で1人が死亡したとパダン捜索救助当局の責任者が発表した。被災地はパダン市、アガム、パダン・パリアマン、リマ・プル・コタ、タナ・ダタル、ペシシル・スラタンで、救助ボート18隻、特殊救助車8台、トラック6台が投入されている。"
+    "en": "After about 10 hours of heavy rain from Dec. 17, Padang Pariaman regency declared a 14-day disaster emergency on Dec. 18; flooding 30-150 cm deep hit 17 nagari in 8 districts, with 1,572 residents evacuated there and about 500 homes inundated. In Padang city 455 people were evacuated across 22 incidents. Provincial disaster-agency data as of Dec. 18 put affected households at about 3,849 across six areas, ten regencies and cities hit in total, with one death reported.",
+    "ja": "17日からの約10時間の豪雨を受け、パダン・パリアマン県は18日に14日間の災害非常事態を宣言した。8郡17村で30〜150cm浸水し1,572人が避難、約500戸が浸水。パダン市では22件の災害で455人が避難した。州防災当局の18日時点の集計では6地域で約3,849世帯に影響し、計10県市が被災、死者1人が報告されている。"
    },
    "sources": [
-    "KotaKita",
-    "tvbangsa.id"
+    "Koran Padang",
+    "Tabloid Nusantara",
+    "BPBD Sumbar via Berita Pelita Karawang"
    ]
   },
   {
@@ -18473,22 +18736,19 @@
    "region": "Europe",
    "place": "Paris, France",
    "field": "Politics",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tag": "REPORTED",
    "headline": {
-    "en": "France braces for \"high-risk\" Saturday protests on Dec. 19; up to 100,000 expected outside Paris, about 1,500 actions announced",
-    "ja": "フランス、19日土曜の抗議を「高リスク」と警戒　パリ圏外で最大10万人、約1,500件の行動予告",
-    "fr": "19 décembre : journée « à haut risque », jusqu’à 100 000 manifestants attendus hors région parisienne"
+    "en": "Paris court upholds city-centre protest ban ahead of Dec. 19 mobilisations; 70,000 officers deployed",
+    "ja": "パリ行政裁判所、市中心部のデモ禁止を維持　19日動員に警官7万人配備"
    },
    "summary": {
-    "en": "Interior Minister Laurent Nunez warned prefects in a Dec. 15 telegram, reported by AFP, franceinfo, BFM and Europe 1 on Dec. 16-17, that Saturday Dec. 19 \"presents as high risk\", ordering a robust and reactive security posture. Authorities anticipate up to 100,000 people in the streets outside the Paris agglomeration, with about 1,500 actions announced including some 500 demonstrations, called by student groups and yellow-vest networks against the cost of living. Intelligence fears a repeat of Oct. 17, when the Interior Ministry counted 550,000 demonstrators and shops were looted in Paris, Marseille and other cities; no official police deployment figure had been published.",
-    "ja": "ヌニェス内相は12月15日付の知事宛て電報で、19日土曜が「高リスク」だと警告し、強固で即応的な警備態勢を指示したとAFP、franceinfo、BFM、Europe 1が16〜17日に報じた。当局はパリ都市圏外で最大10万人の参加を見込み、約500件のデモを含む約1,500件の行動が予告されている。学生団体や黄色いベスト系が生活費高騰に抗議して呼びかけた。情報機関は、内務省集計で55万人が参加しパリやマルセイユなどで略奪が起きた10月17日の再来を懸念する。警官配置数は公表されていない。"
+    "en": "A Paris administrative court on Dec. 18 confirmed the ban on demonstrating in the city centre, rejecting organisers' appeal ahead of Saturday Dec. 19 mobilisations. About 70,000 police and gendarmes were deployed nationwide with some 1,500 actions announced; up to 100,000 participants were expected outside Paris. Turnout and any clashes were not yet reported on Saturday morning.",
+    "ja": "パリ行政裁判所は18日、市中心部でのデモ禁止を維持し、主催者側の申立てを退けた。19日の動員に向け全国で警官・憲兵約7万人が配備され、約1,500件の行動が予告された。パリ以外では最大10万人の参加が見込まれた。土曜朝時点で参加者数や衝突の報告はない。"
    },
    "sources": [
-    "AFP via Al Jazeera Arabic",
-    "BFMTV via Orange",
-    "Europe 1",
-    "Le Journal des Français"
+    "AFP via Channel News Asia",
+    "Le Monde (Dec. 18)"
    ]
   },
   {
@@ -22154,21 +22414,19 @@
    "region": "Americas",
    "place": "Mexico City, Mexico",
    "field": "Politics",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Mexico financial-intelligence unit confirms 16 blocked accounts as Nuevo Leon governor seeks unblocking",
-    "ja": "メキシコ金融情報機関、16口座凍結を確認、ヌエボレオン州知事は解除求める",
-    "es": "La UIF de México confirma 16 cuentas bloqueadas; el gobernador de Nuevo León pide desbloquearlas"
+    "en": "Mexico's UIF freezes over 1.8 billion pesos tied to four people in Nuevo Leon probe",
+    "ja": "メキシコ金融情報機関、ヌエボレオン州関連で18億ペソ超を凍結"
    },
    "summary": {
-    "en": "Mexico's UIF confirmed blocking banking operations of 16 people and entities, 8 individuals and 8 companies across five states, amid federal audit investigations. Nuevo Leon Governor Samuel Garcia went to the UIF on Dec. 16 to request a hearing and immediate unblocking, while President Sheinbaum denied political persecution. Audit mapping cited more than 7,212 million pesos routed to companies, of which 728.1 million allegedly reached a law firm linked to Garcia's family; these are allegations, not a final liability finding.",
-    "ja": "メキシコの金融情報機関UIFは、連邦監査の調査に関連し、5州にわたる8個人・8企業の計16件の銀行取引を凍結したと確認した。ヌエボレオン州のサムエル・ガルシア知事は12月16日にUIFを訪れ、聴聞と即時解除を求め、シェインバウム大統領は政治的迫害を否定した。監査当局の分析では企業へ72億1,200万ペソ超が流れ、うち7億2,810万ペソが知事家族と関係する法律事務所に渡ったとされるが、これは疑惑段階で最終的な責任認定ではない。"
+    "en": "The Finance Ministry's Financial Intelligence Unit said on Dec. 18 it immobilised more than 1.8 billion pesos belonging to four persons (two individuals, two companies) in Nuevo Leon over alleged irregular use of public funds, placing them on the Blocked Persons List at the federal audit office's request. The measure is preventive and administrative and determines no final responsibility; reporting links the case to Governor Samuel Garcia's circle, though the statement does not name the governor.",
+    "ja": "メキシコ財務省の金融情報機関UIFは18日、公的資金の不正使用疑惑に関連し、ヌエボレオン州の4者（個人2・法人2）の18億ペソ超を凍結し、連邦監査機関の要請で取引停止リストに載せたと発表した。予防的・行政的措置で最終的な責任認定ではない。声明に知事名はないが、報道はガルシア知事周辺との関連を伝える。"
    },
    "sources": [
-    "La Razon",
-    "El Financiero",
-    "Infobae"
+    "La Jornada (Dec. 18)",
+    "Excelsior (Dec. 18)"
    ]
   },
   {
@@ -23896,18 +24154,21 @@
    "region": "Asia",
    "place": "India",
    "field": "Technology",
-   "date": "2026-12-16",
-   "tag": "REPORTED",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "Meta launches Muse AI agent in India days after rival agents lose WhatsApp access, Reuters reports",
-    "ja": "メタ、AIエージェント「Muse」をインドで開始　競合のWhatsApp排除直後"
+    "en": "India to summon Meta over WhatsApp ban on rival AI assistants days after Muse launch",
+    "ja": "インド政府、WhatsAppで競合AIを締め出すMetaを召喚へ　自社Muse投入の直後"
    },
    "summary": {
-    "en": "Reuters reported Dec. 16 that Meta's Muse AI agent went live for iPhone users in India, with Android to follow, paid tiers at ₹1,599 and ₹8,999 a month plus a free tier, after a September US debut. Days earlier, rival general-purpose agents including Instinct lost WhatsApp business-platform access under Meta's policy. Single-source report; no second source found this run.",
-    "ja": "ロイターによるとメタは12月16日、AIエージェント「Muse」をインドのiPhone利用者向けに開始した。Android版は後日で、有料プランは月額1,599ルピーと8,999ルピー、無料枠もある。数日前には競合の汎用AIエージェントがWhatsAppのビジネス基盤から排除されていた。単一ソース報道。"
+    "en": "IT Minister Ashwini Vaishnaw said on Dec. 18 the government will call Meta to explain its restrictive policy barring third-party general-purpose AI assistants from WhatsApp, directing MeitY to examine it. Rival agents including Instinct lost access on Dec. 14; Meta launched its own agent Muse in India on Dec. 16, partnering with nearly 20 brands including Zomato, Swiggy and MakeMyTrip with UPI payments integrated. Meta did not comment.",
+    "ja": "ヴァイシュナウIT相は18日、第三者製汎用AIアシスタントをWhatsAppから排除するMetaの制限的方針について説明を求めて同社を召喚すると表明し、電子情報技術省に検討を指示した。競合Instinct等は14日にアクセスを失い、Metaは16日に自社エージェントMuseをインドで開始、約20ブランドと提携しUPI決済も統合した。Metaはコメントしていない。"
    },
    "sources": [
-    "Reuters"
+    "Deccan Herald",
+    "Times of India",
+    "Economic Times",
+    "Reuters (Dec. 16 launch)"
    ]
   },
   {
