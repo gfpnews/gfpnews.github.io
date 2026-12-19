@@ -1,6 +1,102 @@
 {
  "briefs": [
   {
+   "id": "thailand-us-trade-deal-2027-dec18",
+   "region": "Asia",
+   "place": "Bangkok, Thailand",
+   "field": "Economy / Trade",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Thailand and US push reciprocal trade deal toward 2027 signing",
+    "ja": "タイ・米国、相互貿易協定の2027年署名へ協議進展"
+   },
+   "summary": {
+    "en": "PM Anutin Charnvirakul discussed the reciprocal trade agreement, investment and energy cooperation with US Assistant Secretary Michael George DeSombre on Dec. 18. Substantive elements were agreed in November; legal procedures remain before signing, targeted toward 2027.",
+    "ja": "アヌティン首相は18日、デソンブル米国務次官補と相互貿易協定・投資・エネルギー協力を協議した。実質合意は11月に成立済みで、署名に向け法的手続きが残る。"
+   },
+   "sources": [
+    "The Nation via Thailand Business News (Dec. 19)"
+   ]
+  },
+  {
+   "id": "vietnam-danang-ev-buses-105-dec19",
+   "region": "Asia",
+   "place": "Da Nang, Vietnam",
+   "field": "Environment / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Da Nang completes switch of all 105 urban buses to electric, four years early",
+    "ja": "ダナン、市内バス105台すべて電動化を4年前倒しで完了"
+   },
+   "summary": {
+    "en": "Da Nang said all 105 urban buses were electric by September 2026, four years ahead of the 2030 target; EVs are about 63% of its 167-bus fleet, with 100% green targeted in 2036-50.",
+    "ja": "ダナン市は、市内バス105台の電動化を2026年9月までに完了し、2030年目標を4年前倒ししたと発表した。全167台の約63%が電動で、2036〜50年に100%を目指す。"
+   },
+   "sources": [
+    "Tuoi Tre (Dec. 19)"
+   ]
+  },
+  {
+   "id": "vietnam-sun-phuquoc-tokyo-busan-dec18",
+   "region": "Asia",
+   "place": "Ho Chi Minh City, Vietnam",
+   "field": "Travel / Business",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sun PhuQuoc Airways opens sales for Ho Chi Minh City-Tokyo and Phu Quoc-Busan routes",
+    "ja": "サンフーコック航空、ホーチミン―東京・フーコック―釜山線の販売開始"
+   },
+   "summary": {
+    "en": "Ticket sales opened Dec. 18: Ho Chi Minh City-Tokyo starts Feb. 26, 2027 and Phu Quoc-Busan Mar. 28, 2027, one daily round trip each; Tokyo is the carrier's first Japan destination, promo fares from VND4.39 million ($168).",
+    "ja": "18日に販売開始。ホーチミン―東京は2027年2月26日、フーコック―釜山は3月28日就航、各1日1往復。東京は同社の日本初就航で、439万ドン（168ドル）から。"
+   },
+   "sources": [
+    "Tuoi Tre (Dec. 19)"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-day3-dec19",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport / Cricket",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Adelaide Test day 3: Australia 201-3 chasing New Zealand's 384, Head 116",
+    "ja": "アデレード・テスト3日目：豪201/3、NZ384を追う　ヘッド116"
+   },
+   "summary": {
+    "en": "Live score on day three: Australia 201-3 in 62.4 overs replying to New Zealand's 384, Travis Head 116 off 162 balls.",
+    "ja": "3日目の確認時点でオーストラリア201/3（62.4オーバー）、ニュージーランド384への返答でヘッドが162球116点。"
+   },
+   "sources": [
+    "Cricbuzz live (Dec. 19)",
+    "NZ Herald live (Dec. 19)"
+   ]
+  },
+  {
+   "id": "cotedivoire-thiam-pdci-annulled-dec17",
+   "region": "Africa",
+   "place": "Abidjan, Cote d'Ivoire",
+   "field": "Politics",
+   "date": "2026-12-17",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Abidjan court annuls Tidjane Thiam's re-election as PDCI-RDA leader (secondary reports)",
+    "ja": "アビジャンの裁判所、ティジャン・ティアム氏のPDCI-RDA党首再選を無効に（二次報道）"
+   },
+   "summary": {
+    "en": "An Abidjan court of first instance annulled Tidjane Thiam's re-election as president of the PDCI-RDA opposition party on Dec. 17 and ordered an interim president be appointed, according to Tchadinfos and Seneweb as aggregated Dec. 18; primary-source confirmation pending.",
+    "ja": "アビジャンの第一審裁判所は17日、主要野党PDCI-RDAのティジャン・ティアム党首の再選を無効とし、暫定党首の任命を命じたと、18日に集約されたチャドインフォとセヌウェブが報じた。一次ソースでの確認は未了。"
+   },
+   "sources": [
+    "Tchadinfos / Seneweb via AfrikaKompas (Dec. 18)"
+   ]
+  },
+  {
    "id": "japan-tokyo-police-stations-merge-dec18",
    "region": "Asia",
    "place": "Tokyo, Japan",
@@ -9772,9 +9868,51 @@
    ]
   }
  ],
- "edition": "2026-12-19 10:11 JST",
+ "edition": "2026-12-19 11:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "france-storm-diane-dec19",
+   "region": "Europe",
+   "place": "France",
+   "field": "Weather / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Storm Diane brings 100 km/h gusts, heavy rain and 8-9 m Atlantic waves to France this weekend",
+    "ja": "低気圧ディアーヌ、週末のフランスに最大100km/hの突風・大雨・大西洋8〜9mの波",
+    "fr": "La depression Diane apporte des rafales de 100 km/h, de fortes pluies et des vagues de 8 a 9 m sur l'Atlantique ce week-end"
+   },
+   "summary": {
+    "en": "Meteo-France warned on Dec. 18 that depression Diane will bring widespread rain, strong wind and mountain snow across France on Dec. 19-20: locally 30-50 mm of rain in the west and eastern ranges, 80-120 mm in western Corsica, gusts of 70-90 km/h on Channel and Atlantic coasts rising locally to 100 km/h on Saturday evening from southern Brittany to Aquitaine, 15-20 cm of snow above 2,000 m in the Alps and Pyrenees, and Atlantic waves of 8-9 m, locally 10 m on Sunday.",
+    "ja": "メテオ・フランスは18日、低気圧ディアーヌが19〜20日にフランス全土へ広い範囲の雨、強風、山岳部の雪をもたらすと警告した。西部と東部山地では局地的に30〜50mm、西コルシカでは80〜120mmの雨、英仏海峡・大西洋沿岸では70〜90km/h、土曜夕方は南ブルターニュからアキテーヌで局地的に100km/hの突風、アルプスとピレネーの標高2,000m以上では15〜20cmの雪、大西洋では8〜9m、日曜には局地的に10mの波が見込まれる。"
+   },
+   "sources": [
+    "Meteo-France (Dec. 18)",
+    "TaMeteo / Meteored (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-192-drones-daytime-dec18",
+   "region": "Europe",
+   "place": "Ukraine",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "192 Russian drones overnight, then 2 killed and 11 injured in daytime strikes across four Ukrainian regions",
+    "ja": "ロシアのドローン192機の夜間攻撃に続き、日中の攻撃でウクライナ4州で2人死亡・11人負傷",
+    "uk": "192 російські дрони вночі, потім денні удари по чотирьох областях: 2 загиблих, 11 поранених"
+   },
+   "summary": {
+    "en": "Ukraine's Air Force said Russia launched 192 drones overnight on Dec. 18, including 131 jet-powered, with 153 downed or suppressed by 07:30 and strikes at 19 locations. Separately, regional authorities reported daytime attacks on Dec. 18 in Vinnytsia, Odesa, Zaporizhzhia and Donetsk regions killed 2 and injured 11; a wooden church on Khortytsia Island in Zaporizhzhia was destroyed by fire, a lyceum sports-hall roof collapsed in Vinnytsia injuring two teenagers, and 8 trucks burned in Odesa. These windows overlap other tallies and are not added to them.",
+    "ja": "ウクライナ空軍によると、ロシアは18日夜間にジェット推進131機を含むドローン192機を発射し、07:30までに153機が撃墜・無力化され、19か所で着弾が記録された。これとは別に、18日日中のヴィーンヌィツャ、オデーサ、ザポリージャ、ドネツィク各州への攻撃で2人が死亡、11人が負傷したと州当局が発表した。ザポリージャのホルティツャ島では木造教会が焼失し、ヴィーンヌィツャでは学校体育館の屋根が崩落して10代2人が負傷、オデーサではトラック8台が焼けた。"
+   },
+   "sources": [
+    "Kyiv Independent (Dec. 18)",
+    "UATV English (Dec. 18)"
+   ]
+  },
   {
    "id": "north-korea-party-plenum-dec18",
    "region": "Asia",
@@ -10005,13 +10143,14 @@
     "ja": "ルーマニア沖スリナで商船3隻にドローン命中、タンカー船長行方不明、戦闘機6機緊急発進"
    },
    "summary": {
-    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made. Search continued overnight into Dec. 19 with the captain still officially missing; reports of an afternoon rescue were unconfirmed. The GMA Sultan had 16 crew (15 Syrians and one Egyptian), fire aboard and radio contact lost, with a rescue vessel dispatched.",
-    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。 捜索は12月19日未明まで続き、船長は公式には行方不明のまま。午後に救助されたとの報道は未確認。GMA Sultanは乗員16人（シリア人15人、エジプト人1人）で火災が発生し無線連絡が取れず、救助船が派遣された。"
+    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made. Search continued overnight into Dec. 19 with the captain still officially missing; reports of an afternoon rescue were unconfirmed. The GMA Sultan had 16 crew (15 Syrians and one Egyptian), fire aboard and radio contact lost, with a rescue vessel dispatched. Later reports said the GMA Sultan fire was out at 21:39 local time on Dec. 18 and all 16 crew were back aboard by 22:10; the Oris Sofi captain remained missing, with one conflicting report of a rescue unconfirmed by officials.",
+    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。 捜索は12月19日未明まで続き、船長は公式には行方不明のまま。午後に救助されたとの報道は未確認。GMA Sultanは乗員16人（シリア人15人、エジプト人1人）で火災が発生し無線連絡が取れず、救助船が派遣された。 その後の報道では、GMA Sultanの火災は18日現地21:39に鎮火し、22:10までに乗員16人全員が船に戻った。Oris Sofi船長は依然行方不明で、救助されたとの一報は当局未確認。"
    },
    "sources": [
     "Al Jazeera (Dec. 18)",
     "Reuters via Arab News (Dec. 18)",
-    "Reuters (Dec. 18)"
+    "Reuters (Dec. 18)",
+    "SeaNews Turkiye (Dec. 18)"
    ]
   },
   {
