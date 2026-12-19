@@ -1,6 +1,112 @@
 {
  "briefs": [
   {
+   "id": "us-lake-america-lawsuit-dec18",
+   "region": "Americas",
+   "place": "Rochester, United States",
+   "field": "Politics / Law",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Rochester and Monroe County sue to void order renaming Lake Ontario 'Lake America' (case 26-cv-7359; secondary reporting)",
+    "ja": "ロチェスター市とモンロー郡、オンタリオ湖改名命令の無効求め提訴（事件26-cv-7359、二次報道）"
+   },
+   "sources": [
+    "Syracuse.com / WHEC via PolicyQuant",
+    "Azat TV"
+   ]
+  },
+  {
+   "id": "tanzania-eacop-first-crude-expected-dec19",
+   "region": "Africa",
+   "place": "Tanga, Tanzania",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tanzania expects first Ugandan crude at EACOP terminal Dec. 20, export vessels from February (single source; expected, not confirmed)",
+    "ja": "タンザニア、ウガンダ産原油の初到着を12月20日に見込む（単一出典・見通し）"
+   },
+   "sources": [
+    "The Citizen (Tanzania)"
+   ]
+  },
+  {
+   "id": "france-roubaix-shooting-dec18",
+   "region": "Europe",
+   "place": "Roubaix, France",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "One killed, one seriously injured in Roubaix shooting; vehicle targeted, witnesses say (single source)",
+    "ja": "仏ルーベで銃撃、1人死亡・1人重傷（単一出典）"
+   },
+   "sources": [
+    "Europe 1"
+   ]
+  },
+  {
+   "id": "china-joint-military-training-regulation-dec19",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Defence / Law",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China issues 82-article regulation on joint military training with foreign forces, effective Jan. 1, 2027 (single chain)",
+    "ja": "中国、外国軍との共同訓練条例82条を公布、2027年1月1日施行（単一系統）"
+   },
+   "sources": [
+    "Lianhe Zaobao"
+   ]
+  },
+  {
+   "id": "turkey-syrian-returns-1524m-dec19",
+   "region": "Middle East",
+   "place": "Ankara, Turkey",
+   "field": "Migration",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "More than 1.524 million Syrians have returned home from Turkey, interior minister says (single outlet)",
+    "ja": "トルコから帰国したシリア人は152万4千人超、内相発表（単一媒体）"
+   },
+   "sources": [
+    "Türkiye Gazetesi"
+   ]
+  },
+  {
+   "id": "india-alipurduar-wedding-deaths-dec19",
+   "region": "Asia",
+   "place": "Alipurduar, India",
+   "field": "Public safety",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Six die at wedding function in West Bengal's Alipurduar; spurious liquor suspected, cause unconfirmed (single source)",
+    "ja": "西ベンガル州の結婚式で6人死亡、密造酒の疑い・原因未確定（単一出典）"
+   },
+   "sources": [
+    "Aaj Tak"
+   ]
+  },
+  {
+   "id": "china-zhang-zhuohua-expelled-dec19",
+   "region": "Asia",
+   "place": "Hunan, China",
+   "field": "Politics / Anti-corruption",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Former University of South China president Zhang Zhuohua expelled from public office, referred to prosecutors (single chain)",
+    "ja": "南華大学元学長・張灼華氏を公職追放、検察へ移送（単一系統）"
+   },
+   "sources": [
+    "Lianhe Zaobao"
+   ]
+  },
+  {
    "id": "nigeria-lagos-nipco-gas-explosion-dec19",
    "region": "Africa",
    "place": "Lagos, Nigeria",
@@ -10820,9 +10926,191 @@
    ]
   }
  ],
- "edition": "2026-12-19 23:11 JST",
+ "edition": "2026-12-19 23:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "mexico-zapatista-searching-mothers-march-dec19",
+   "region": "Americas",
+   "place": "Mexico City, Mexico",
+   "field": "Society / Human rights",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zapatista delegation marches with searching mothers in Mexico City for the disappeared",
+    "ja": "メキシコ市でサパティスタ代表団と「探す母親たち」が行進、失踪者の真実と正義を要求"
+   },
+   "summary": {
+    "en": "Families of the disappeared and searching-mothers collectives marched in Mexico City on Dec. 19 from 16:00 at Metro Zapata toward the Casa de los Pueblos Samir Flores, accompanied by an EZLN delegation and the CNTE teachers' union, with police estimating 2,500 participants. The march marked the first UN International Day of Recognition for Women Searchers; Amnesty International Mexico counts at least 41 searchers killed between 2010 and September 2026.",
+    "ja": "失踪者家族と「探す母親たち」の団体が12月19日16時、メキシコ市のメトロ・サパタ駅からサミル・フローレス先住民の家へ向け、EZLN代表団と教員組合CNTEを伴って行進した。警察の参加見込みは2,500人。国連の「女性捜索者承認国際デー」初回に合わせたもので、アムネスティは2010年〜2026年9月に少なくとも41人の捜索者が殺害されたと数える。"
+   },
+   "sources": [
+    "Infobae",
+    "La Jornada",
+    "SinEmbargo (SSC agenda)"
+   ]
+  },
+  {
+   "id": "uk-fishing-quotas-12bn-2027-dec19",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Economy / Fisheries",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK secures £1.2 billion in 2027 fishing quota deals with EU, Norway and coastal states",
+    "ja": "英国、EU・ノルウェー等と2027年漁獲枠で合意、総額12億ポンド"
+   },
+   "summary": {
+    "en": "Agreements with the EU, Norway and other coastal states give the UK fishing industry over 591,000 tonnes of fishing opportunities for 2027, valued at an estimated £1.2 billion, Defra announced on Dec. 19. The UK-EU bilateral deal alone covers 152,000 tonnes worth about £492 million at historic landing prices, and the UK-EU-Norway trilateral deal 236,000 tonnes in the North Sea worth up to £298 million.",
+    "ja": "EU、ノルウェーなど沿岸国との合意で、英国漁業は2027年に59万1,000トン超、推定12億ポンド相当の漁獲機会を得たと、環境・食料・農村省が12月19日に発表した。英EU二国間分は15万2,000トン・約4億9,200万ポンド、英EUノルウェー三国間分は北海で23万6,000トン・最大2億9,800万ポンドとされる。"
+   },
+   "sources": [
+    "UK Department for Environment, Food & Rural Affairs (press release, Dec. 19)"
+   ]
+  },
+  {
+   "id": "tanzania-uganda-locomotives-mwanza-dec19",
+   "region": "Africa",
+   "place": "Mwanza, Tanzania",
+   "field": "Transport / Trade",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Tanzania hands Uganda two locomotives, each able to haul 1,200 tonnes, to boost cross-border cargo",
+    "ja": "タンザニア、ウガンダに機関車2両引き渡し　各1,200トン牽引可能"
+   },
+   "summary": {
+    "en": "Tanzania handed over two metre-gauge locomotives to Uganda at Mwanza railway station on Dec. 19 to raise freight capacity and cut transport costs on the Central Corridor. Each locomotive, drawn from Tanzania's fleet of 24, can haul up to 20 wagons totalling 1,200 tonnes; the two countries' transport ministers attended.",
+    "ja": "タンザニアは12月19日、ムワンザ駅でメートル軌機関車2両をウガンダに引き渡した。中央回廊の貨物容量拡大と輸送費削減が目的で、各車両はタンザニア保有24両のうちのもので、貨車20両・計1,200トンまで牽引できる。両国の運輸相が出席した。"
+   },
+   "sources": [
+    "The Guardian (IPP Media, Tanzania)",
+    "Daily Monitor / The Citizen (Uganda)"
+   ]
+  },
+  {
+   "id": "us-lax-ground-stop-radar-dec18",
+   "region": "Americas",
+   "place": "Los Angeles, United States",
+   "field": "Transport / Aviation",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Partial radar outage triggers LAX ground stop for 78 minutes in holiday rush; commercial flights unaffected, airport says",
+    "ja": "レーダー部分障害でLAXに78分間の地上停止　定期便への影響なしと空港"
+   },
+   "summary": {
+    "en": "The FAA imposed a ground stop at Los Angeles International Airport from 18:11 to 19:29 PST on Dec. 18 after a partial radar outage at Southern California TRACON, holding LAX-bound flights at departure airports; normal operations resumed before 20:00. An airport spokesperson said scheduled commercial flights were not affected and the stop applied to general-aviation aircraft without prior landing arrangements; the cause was not disclosed. LAX expects about 4.1 million passengers between Dec. 17 and Jan. 3.",
+    "ja": "米連邦航空局は12月18日18時11分〜19時29分（太平洋時間）、南カリフォルニア管制施設のレーダー部分障害を受け、ロサンゼルス国際空港行き便の出発を止める地上停止を実施した。20時前に通常運航に戻った。空港広報は定期便への影響はなく、事前手続きのない一般航空機が対象だったと説明し、原因は公表されていない。LAXは12月17日〜1月3日に約410万人の利用を見込む。"
+   },
+   "sources": [
+    "Reuters via CNBC-TV18",
+    "Los Angeles Times via New York Post",
+    "FAA advisories via Times Now"
+   ]
+  },
+  {
+   "id": "uk-meta-ofcom-high-court-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Law / Technology",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "London High Court dismisses Meta challenge to Ofcom fees and fines based on worldwide revenue",
+    "ja": "ロンドン高等法院、世界売上高基準のOfcom手数料・罰金へのMetaの異議を棄却"
+   },
+   "summary": {
+    "en": "London's High Court on Dec. 18 dismissed all four grounds of Meta's judicial review of how regulator Ofcom calculates fees and maximum penalties under the Online Safety Act, holding the worldwide-revenue rules within Parliament's powers and not irrational. The Act allows fines of up to 10% of qualifying worldwide revenue or £18 million, whichever is greater; the judgment sets no fee or fine for Meta itself.",
+    "ja": "ロンドン高等法院は12月18日、オンライン安全法に基づく手数料と罰金上限の算定方法をめぐるMetaの司法審査請求を全4項目で棄却し、世界売上高を基準とする規則は議会の授権内であり不合理ではないとした。同法の罰金上限は対象世界売上高の10％か1,800万ポンドの高い方で、今回の判決自体はMetaへの手数料・罰金を定めるものではない。"
+   },
+   "sources": [
+    "Reuters via Channel News Asia",
+    "Sky News via Q Radio",
+    "High Court judgment [2026] EWHC 3376 (Admin)"
+   ]
+  },
+  {
+   "id": "taiwan-huang-kuo-chang-tpp-chair-dec19",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Huang Kuo-chang re-elected Taiwan People's Party chair with 6,142 votes; New Taipei mayor-elect names cabinet",
+    "ja": "黄国昌氏が民衆党主席に6,142票で再選　新北市長当選人は小内閣を発表"
+   },
+   "summary": {
+    "en": "Huang Kuo-chang was re-elected chair of the Taiwan People's Party on Dec. 19 with 6,142 votes, saying he would continue Ko Wen-je's line. The same day, New Taipei mayor-elect Lee Ssu-chuan unveiled his team, appointing TPP secretary-general Chou Yu-hsiu as deputy mayor, with women heading 40% of bureaus and offices.",
+    "ja": "黄国昌氏は12月19日、6,142票を得て台湾民衆党主席に再選され、柯文哲氏の路線継続を表明した。同日、新北市長当選人の李四川氏は小内閣を発表し、民衆党秘書長の周榆修氏を副市長に起用、局処長の4割を女性とした。"
+   },
+   "sources": [
+    "CNA",
+    "United Daily News"
+   ]
+  },
+  {
+   "id": "malaysia-digital-payment-cap-rm10000-dec19",
+   "region": "Asia",
+   "place": "Kuala Lumpur, Malaysia",
+   "field": "Finance / Technology",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Malaysian banks cap some digital payments at RM10,000 per transaction amid cybercrime; Maybank app briefly fails",
+    "ja": "マレーシア、デジタル決済に1回1万リンギットの上限　メイバンクのアプリも一時障害"
+   },
+   "summary": {
+    "en": "Malaysian banks and financial institutions imposed a temporary limit of RM10,000 (about US$2,400) per transaction on some digital payment services on Dec. 19, in response to rising cybercrime against the financial sector. The same day, Maybank's app briefly went down, leaving users unable to withdraw cash or make payments.",
+    "ja": "マレーシアの銀行・金融機関は12月19日、金融業界へのサイバー犯罪増加を受け、一部のデジタル決済に1回あたり1万リンギット（約2,400米ドル）の暫定上限を設けた。同日、メイバンクのアプリが一時障害を起こし、出金や支払いができなくなった。"
+   },
+   "sources": [
+    "South China Morning Post",
+    "Sin Chew Daily"
+   ]
+  },
+  {
+   "id": "vatican-pope-juan-carlos-audience-dec19",
+   "region": "Europe",
+   "place": "Vatican City",
+   "field": "Politics / Religion",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Pope Leo XIV receives Spain's former king Juan Carlos I in private Vatican audience",
+    "ja": "ローマ教皇レオ14世、スペイン前国王フアン・カルロス1世とバチカンで私的謁見"
+   },
+   "summary": {
+    "en": "Pope Leo XIV received Juan Carlos I in a strictly private audience at the Apostolic Palace on Dec. 19, at the former king's own request and outside the Spanish royal family's institutional agenda; the Holy See released no details of the talks. Juan Carlos, who turns 89 on Jan. 5 and has lived in Abu Dhabi since August 2020, is in Rome for several days visiting family and friends.",
+    "ja": "レオ14世は12月19日、使徒宮殿でフアン・カルロス1世を本人の希望による私的謁見で迎えた。スペイン王室の公式日程とは別で、教皇庁は会談内容を公表していない。1月5日に89歳となり2020年8月からアブダビに住む前国王は、家族・友人訪問のため数日間ローマに滞在中。"
+   },
+   "sources": [
+    "El País",
+    "EFE"
+   ]
+  },
+  {
+   "id": "australia-victoria-bin-strike-dec21-dec19",
+   "region": "Oceania",
+   "place": "Victoria, Australia",
+   "field": "Labour / Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Hundreds of Victorian bin collectors to strike Monday, disrupting 27 council areas before Christmas",
+    "ja": "豪ビクトリア州で清掃労働者数百人が月曜ストへ、クリスマス前に27自治体で収集混乱の恐れ"
+   },
+   "summary": {
+    "en": "Hundreds of Cleanaway waste workers in Victoria plan to walk off on Monday Dec. 21 after enterprise-bargaining talks with the Transport Workers' Union broke down over pay and safety, following a three-hour stoppage in November. The union flagged 27 council areas where collections could be disrupted; protected action was backed by 95% of metropolitan and 97% of regional workers, and Cleanaway says missed bins will be prioritised the next day.",
+    "ja": "豪ビクトリア州のCleanaway清掃労働者数百人が、賃金と安全をめぐる団体交渉決裂を受け、12月21日月曜にストライキに入る予定。運輸労働者組合は27自治体で収集に影響が出得ると警告し、スト権行使は都市部95％、地方97％の賛成で承認された。会社側は未収集分を翌日優先するとしている。"
+   },
+   "sources": [
+    "ABC News",
+    "WWTG (council notices)"
+   ]
+  },
   {
    "id": "india-sonia-gandhi-fir-voter-roll-dec19",
    "region": "Asia",
@@ -17397,21 +17685,21 @@
    "region": "Africa",
    "place": "Moyale, Kenya",
    "field": "Humanitarian",
-   "date": "2026-12-17",
+   "date": "2026-12-19",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Nearly 64,000 displaced at Kenya-Ethiopia border town Moyale, measles spreading in shelters",
-    "ja": "ケニア・エチオピア国境モヤレで約6万4,000人が避難　避難所では麻疹が拡大",
+    "en": "Kenya gives displaced families 10 days to leave seven Moyale schools; nearly 64,000 displaced, measles in shelters",
+    "ja": "ケニア、避難民にモヤレの学校7校から10日以内の退去を通告　避難民約6万4千人、避難所で麻疹",
     "es": "Casi 64.000 desplazados en Moyale, en la frontera entre Kenia y Etiopía; el sarampión se propaga en los refugios"
    },
    "summary": {
-    "en": "Intercommunal fighting that began on Oct. 18 on the Ethiopian side of the border has displaced 63,925 people in and around Moyale, in Kenya's Marsabit County, with 9 dead, 27 injured and 11 missing from stray fire, OCHA said in a flash update on Dec. 17 (figures as of Dec. 7). A Nov. 26 ceasefire is holding, but overcrowded shelters have produced at least 173 measles cases including 3 deaths, prompting vaccination in four wards. Aid partners need US$28.9 million, about 75% of it still unfunded.",
-    "ja": "10月18日にエチオピア側で始まった民族間衝突により、ケニア北部マルサビット郡モヤレ周辺では6万3,925人が避難し、流れ弾などで9人が死亡、27人が負傷、11人が行方不明となっている。国連OCHAが12月17日の速報（数値は12月7日時点）で発表した。11月26日の停戦は維持されているが、過密な避難所では麻疹が少なくとも173例（死者3人）発生し、4地区でワクチン接種が始まった。支援には2,890万ドルが必要で、約75%が未調達だ。",
+    "en": "Marsabit County authorities have given families displaced by the Moyale cross-border conflict, sheltering in seven schools on the Kenyan side, 10 days to relocate ahead of schools reopening on Jan. 4, 2027, announced after a Dec. 17 multi-agency meeting. OCHA earlier counted 63,925 displaced, 9 dead and 27 injured, with measles in shelters and a 75% funding shortfall; agencies warn return to Ethiopia remains unsafe for many.",
+    "ja": "マルサビット郡当局は、モヤレ国境紛争でケニア側の学校7校に避難する家族に対し、2027年1月4日の学校再開前に10日以内に移動するよう通告した。OCHAは避難民63,925人、死者9人、負傷27人、避難所での麻疹と資金不足75％を報告しており、人道機関はエチオピアへの帰還が依然危険だと警告する。",
     "es": "Los combates intercomunitarios iniciados el 18 de octubre en el lado etíope de la frontera han desplazado a 63.925 personas en Moyale y sus alrededores, en el condado keniano de Marsabit, con 9 muertos, 27 heridos y 11 desaparecidos, según una actualización de OCHA del 17 de diciembre. El alto el fuego del 26 de noviembre se mantiene, pero el hacinamiento ha provocado al menos 173 casos de sarampión, con 3 muertes. Se necesitan 28,9 millones de dólares, con cerca del 75% sin financiar."
    },
    "sources": [
-    "OCHA flash update via EFE/Swissinfo",
-    "AICS Nairobi"
+    "Addis Standard",
+    "UN OCHA"
    ]
   },
   {
@@ -17728,24 +18016,22 @@
    "region": "South America",
    "place": "Puerto Montt, Chile",
    "field": "Disaster / Weather",
-   "date": "2026-12-17",
-   "tag": "CONFIRMED",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
    "headline": {
-    "en": "EF-0 tornado hits Puerto Montt, Chile: Red Alert, 81 homes affected, 3 injured",
-    "ja": "チリ南部プエルトモントで竜巻、81戸被害・3人負傷　赤色警報発令",
+    "en": "Chile upgrades Puerto Montt tornado to EF1 with winds up to 177 km/h; 81 homes affected, 3 injured",
+    "ja": "チリ、プエルトモント竜巻をEF1に格上げ 最大177km/h、住宅81棟被害・3人負傷",
     "es": "Tornado EF-0 en Puerto Montt: Alerta Roja, 81 viviendas afectadas y tres lesionados",
     "pt": "Tornado EF-0 atinge Puerto Montt, no Chile: alerta vermelho, 81 casas afetadas e 3 feridos"
    },
    "summary": {
-    "en": "An EF-0 tornado with estimated winds of 105-137 km/h struck the Puerta Sur and Mirasol districts of Puerto Montt, in Chile's Los Lagos region, at about 14:00 on Dec. 17. The disaster agency Senapred declared a Red Alert that evening, reporting 81 homes affected — 2 destroyed, 7 with major damage and 72 with minor damage — and 3 people injured. About 250 customers remained without electricity, including 8 electro-dependent patients with backup equipment operating. No fatalities were reported. The mayor criticised the roughly five-hour delay before the Red Alert was declared.",
-    "ja": "チリ南部ロスラゴス州プエルトモントのプエルタスール地区とミラソル地区で12月17日14時ごろ、推定風速105〜137キロのEF0級竜巻が発生した。防災機関セナプレドは同日夜に赤色警報を発令し、住宅81戸が被害（全壊2戸、大破7戸、小破72戸）、3人が負傷したと発表した。約250世帯が停電したままで、うち8人は在宅医療機器を使う患者だった。死者は報告されていない。市長は赤色警報発令まで約5時間かかったことを批判した。",
+    "en": "Chile's meteorological service DMC on Dec. 18 reclassified the Dec. 17 Puerto Montt tornado from EF-0 to EF1, estimating winds of 138-177 km/h. SENAPRED's consolidated count is 81 homes affected - 72 minor damage, 7 major, 2 destroyed - and 3 people injured.",
+    "ja": "チリ気象局DMCは12月18日、17日にプエルトモントを襲った竜巻をEF0からEF1へ格上げし、風速を138〜177km/hと推定した。SENAPREDの集計では住宅81棟が被害を受け（軽微72、甚大7、全壊2）、3人が負傷した。",
     "es": "Un tornado EF-0, con vientos estimados de 105 a 137 km/h, golpeó el 17 de diciembre hacia las 14:00 los sectores Puerta Sur y Mirasol de Puerto Montt, en la región de Los Lagos. Senapred decretó Alerta Roja esa noche: 81 viviendas afectadas (2 destruidas, 7 con daño mayor y 72 con daño menor) y tres personas lesionadas. Unos 250 clientes seguían sin electricidad. No se reportaron fallecidos."
    },
    "sources": [
-    "CNN Chile",
-    "Senapred Los Lagos",
-    "BioBioChile",
-    "Diario Los Lagos"
+    "Dirección Meteorológica de Chile via Meteored",
+    "SENAPRED via BioBioChile"
    ]
   },
   {
