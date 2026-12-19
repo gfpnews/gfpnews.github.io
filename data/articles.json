@@ -11812,9 +11812,121 @@
    ]
   }
  ],
- "edition": "2026-12-20 07:11 JST",
+ "edition": "2026-12-20 07:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "paraguay-storm-toll-20-dec16",
+   "region": "South America",
+   "place": "Asuncion, Paraguay",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Paraguay River hits disaster level in Asuncion at 8.07 m; El Nino deaths rise to 24, 34,314 families evacuated",
+    "ja": "パラグアイ川、アスンシオンで災害水位8.07メートル　エルニーニョ死者24人、3万4314世帯避難",
+    "es": "El rio Paraguay alcanza nivel de desastre en Asuncion con 8,07 m; suben a 24 los muertos por El Nino y 34.314 familias fueron evacuadas"
+   },
+   "summary": {
+    "en": "The Paraguay River rose 37 cm in 24 hours to 8.07 m at Asuncion on Dec. 19, well above the 5.5 m alert threshold and about 1 m below the 1983 historic peak, reaching disaster level in five cities. El Nino-linked deaths rose to 24, with 34,314 families evacuated nationwide and 54,835 people in shelters in the capital, updating the earlier toll of 22 dead and almost 33,000 families affected. NGO Tierraviva said more than 8,000 Indigenous families have been displaced in the semi-arid Chaco; whether they are included in the national figure was not clarified.",
+    "ja": "パラグアイ川は12月19日、24時間で37センチ上昇しアスンシオンで8.07メートルに達した。警戒水位5.5メートルを大きく上回り、1983年の歴史的ピークまで約1メートルで、5都市で災害水位となった。エルニーニョ関連の死者は24人、全国で3万4314世帯が避難し、首都の避難所には5万4835人がいる。従来は死者22人・約3万3000世帯だった。NGOティエラビバによると半乾燥のチャコ地方で先住民8000世帯超が避難したが、全国集計に含まれるかは明らかでない。",
+    "es": "El rio Paraguay subio 37 cm en 24 horas hasta 8,07 m en Asuncion el 19 de diciembre, muy por encima del umbral de alerta de 5,5 m y a cerca de 1 m del pico historico de 1983, alcanzando nivel de desastre en cinco ciudades. Las muertes vinculadas a El Nino subieron a 24, con 34.314 familias evacuadas en todo el pais."
+   },
+   "sources": [
+    "Infobae / EFE (Dec. 19)",
+    "ABC Color (Dec. 19)",
+    "Diario Hoy (Dec. 19)",
+    "EFE via Swissinfo",
+    "AFP",
+    "Tierraviva via EFE"
+   ]
+  },
+  {
+   "id": "india-tejas-mk1a-25-airframes-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Defence",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "India air force to accept Tejas Mk1A jets with concessions; HAL has about 25 airframes ready of 180 ordered",
+    "ja": "インド空軍、条件付きでテジャスMk1A受け入れへ　HALは発注180機のうち約25機体を用意",
+    "hi": "भारतीय वायुसेना रियायतों के साथ तेजस Mk1A लेगी; HAL के पास 180 में से करीब 25 विमान तैयार"
+   },
+   "summary": {
+    "en": "The Indian Air Force has told Hindustan Aeronautics Limited and certification agency CEMILAC it is ready to accept Light Combat Aircraft Tejas Mk1A jets with concessions, defence sources said on Dec. 18, keeping induction within the current financial year on track. HAL has readied about 25 airframes and is contracted to supply 180 of the fighters over the next seven to eight years under contracts for 83 and 97 aircraft. Reports on Dec. 19 said at least five jets could join before the end of December, with remaining radar work allowed until March 2027.",
+    "ja": "インド空軍は国営HALと認証機関CEMILACに対し、軽戦闘機テジャスMk1Aを条件付きで受け入れる用意があると伝えたと防衛筋が12月18日に述べた。今年度内の配備開始を目指す。HALは約25機体を用意しており、83機と97機の契約で今後7〜8年に計180機を供給する。19日の報道では少なくとも5機が12月末までに加わり、残るレーダー作業は2027年3月まで認められるという。",
+    "hi": "भारतीय वायुसेना ने HAL और CEMILAC को बताया है कि वह रियायतों के साथ तेजस Mk1A लेने को तैयार है, रक्षा सूत्रों ने 18 दिसंबर को कहा। HAL ने करीब 25 विमान तैयार किए हैं और अगले सात-आठ वर्षों में 180 विमान देने हैं।"
+   },
+   "sources": [
+    "The Hindu (Dec. 18)",
+    "Times of India / ANI (Dec. 18)",
+    "Economic Times / ANI (Dec. 18)",
+    "Republic World (Dec. 19)"
+   ]
+  },
+  {
+   "id": "australia-bennell-pegg-esa-epic1-dec18",
+   "region": "Oceania",
+   "place": "Canberra, Australia",
+   "field": "Science / Space",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Australian astronaut Bennell-Pegg will not fly on ESA EPIC-1 mission after funding talks fail over reported $100 million seat",
+    "ja": "豪宇宙飛行士ベネルペグ氏、ESAのEPIC-1搭乗ならず　約1億ドルの座席費用で合意できず"
+   },
+   "summary": {
+    "en": "Science Minister Tim Ayres confirmed on Dec. 18 that Australia and the European Space Agency could not reach a funding agreement for Katherine Bennell-Pegg to join the EPIC-1 mission to the International Space Station, planned for 2028. The seat, including training in Europe and the United States, was widely reported to cost about $100 million; Australia's final offer was below that and its exact size was not disclosed. The government also rejected two proposals from US company Vast Space, while a 'Fly Katherine' campaign raised more than $6 million. Bennell-Pegg, the 2026 Australian of the Year, qualified under the Australian flag in 2024.",
+    "ja": "エアーズ科学相は12月18日、キャサリン・ベネルペグ氏が2028年予定の国際宇宙ステーション行きEPIC-1ミッションに参加するための資金合意に、豪政府と欧州宇宙機関（ESA）が達しなかったと確認した。欧米での訓練を含む座席費用は約1億ドルと広く報じられ、豪側の最終提示はそれ未満で、正確な額は公表されていない。政府は米ヴァスト社の2案も退け、「フライ・キャサリン」運動は600万ドル超を集めた。2026年のオーストラリア・オブ・ザ・イヤーである同氏は2024年に豪国旗の下で資格を取得した。"
+   },
+   "sources": [
+    "ABC News (Dec. 18)",
+    "The Guardian (Dec. 19)",
+    "Australian Associated Press (Dec. 19)"
+   ]
+  },
+  {
+   "id": "australia-wegovy-pbac-revised-rejected-dec18",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Australia PBAC rejects revised Wegovy subsidy proposal; lowest dose stays $249.99 a pen at private cost",
+    "ja": "豪PBAC、ウィゴービ補助の修正案を却下　最低用量は1本249.99ドルの自己負担続く"
+   },
+   "summary": {
+    "en": "Australia's Pharmaceutical Benefits Advisory Committee published outcomes on Dec. 18 declining to recommend Novo Nordisk's revised proposal to list semaglutide (Wegovy) on the Pharmaceutical Benefits Scheme for adults with established cardiovascular disease and obesity, including a BMI of 35 or more. The committee said the revised economic analysis did not adequately address concerns that expected benefits were overstated, including how long they last after stopping treatment, and that a lower price was required. Its November 2025 recommendation remains, but negotiations have stalled; the lowest dose costs $249.99 a pen privately.",
+    "ja": "豪医薬品給付諮問委員会（PBAC）は12月18日、心血管疾患と肥満（BMI35以上を含む）の成人を対象にセマグルチド（ウィゴービ）を医薬品給付制度へ載せるノボ・ノルディスクの修正案を推奨しないと公表した。修正された経済分析は、治療中止後の効果持続など期待便益の過大評価への懸念に十分応えておらず、より低い価格が必要だとした。2025年11月の推奨は残るが交渉は停滞し、最低用量は1本249.99ドルの自己負担が続く。"
+   },
+   "sources": [
+    "RACGP newsGP (Dec. 18)",
+    "Pharmacy Space (Dec. 18)",
+    "PBAC November 2026 outcomes (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-nba-suggs-45-bulls-spurs-dec19",
+   "region": "North America",
+   "place": "United States",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "NBA: Suggs scores career-high 45 as Magic beat Nets 101-97; Bulls upset Spurs 111-107, Celtics win eighth straight",
+    "ja": "NBA：サッグス自己最多45点でマジックがネッツに101対97　ブルズはスパーズに111対107で金星、セルティックス8連勝"
+   },
+   "summary": {
+    "en": "Jalen Suggs scored a career-high 45 points, including a go-ahead basket with 50.2 seconds left, as Orlando beat Brooklyn 101-97 on Dec. 19. Chicago upset San Antonio 111-107, ending the Spurs' six-game winning run, while Boston beat Utah 144-129 for an eighth straight win behind Jayson Tatum's 35 points. Luka Doncic scored 42 as the Los Angeles Lakers won 131-116 at Minnesota.",
+    "ja": "12月19日、ジェイレン・サッグスが自己最多45点を挙げ、残り50.2秒の勝ち越しシュートでオーランドがブルックリンに101対97で勝った。シカゴはサンアントニオに111対107で勝ち、スパーズの6連勝を止めた。ボストンはジェイソン・テイタムの35点でユタに144対129と勝ち8連勝。ルカ・ドンチッチは42点を挙げ、レイカーズがミネソタに131対116で勝った。"
+   },
+   "sources": [
+    "Field Level Media via SRN News (Dec. 19)",
+    "AFP via Kuwait Times (Dec. 19)"
+   ]
+  },
   {
    "id": "brazil-tax-reform-delay-60-days-dec19",
    "region": "South America",
@@ -26900,28 +27012,6 @@
    "sources": [
     "BNPB via MetroTV/IndoWarta",
     "ANTARA"
-   ]
-  },
-  {
-   "id": "paraguay-storm-toll-20-dec16",
-   "region": "South America",
-   "place": "Asuncion, Paraguay",
-   "field": "Disaster",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Paraguay El Nino floods kill 22, affect almost 33,000 families; 8,000 Indigenous families displaced in Chaco, NGO says",
-    "ja": "パラグアイのエルニーニョ洪水、死者22人・約3万3000世帯に影響　チャコでは先住民8000世帯超が避難とNGO",
-    "es": "Inundaciones por El Nino en Paraguay dejan 22 muertos y casi 33.000 familias afectadas"
-   },
-   "summary": {
-    "en": "El Nino flooding in Paraguay has killed at least 22 people and affected almost 33,000 families, President Pedro Alliana said, updating the earlier toll of 21 dead and 32,830 families. NGO Tierraviva said more than 8,000 Indigenous families have been displaced in the semi-arid Chaco; whether they are included in the national figure was not clarified. Almost all of Nanawa's about 6,000 residents were evacuated earlier, and the government distributed 620 tonnes of food and 6,000 housing kits.",
-    "ja": "パラグアイのエルニーニョ洪水では死者が少なくとも22人、影響を受けた世帯が約3万3000世帯となったとアジャナ大統領が述べた（従来は死者21人・3万2830世帯）。NGOティエラビバによると半乾燥のチャコ地方で先住民8000世帯超が避難したが、全国集計に含まれるかは明らかでない。"
-   },
-   "sources": [
-    "EFE via Swissinfo",
-    "AFP",
-    "Tierraviva via EFE"
    ]
   },
   {
