@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "israel-tel-aviv-rally-expected-dec19",
+   "region": "Middle East",
+   "place": "Tel Aviv, Israel",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Netanyahu-backed Tel Aviv rally expected Saturday evening: about 20,000 people, 300 buses, 1,000 police planned",
+    "ja": "ネタニヤフ氏支持のテルアビブ集会、19日夜に約2万人見込み　バス300台・警察1000人配置へ"
+   },
+   "sources": [
+    "CNA/AFP",
+    "Times of Israel"
+   ]
+  },
+  {
+   "id": "japan-oda-delhi-metro-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Economy / Infrastructure",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan commits ¥111.9 billion ODA loan for Delhi Metro Phase 5A (16.1km, 13 stations) — single-source",
+    "ja": "日本、デリー地下鉄5A期に1119億円のODA借款（16.1km・13駅）＝単一ソース"
+   },
+   "sources": [
+    "Tribune India"
+   ]
+  },
+  {
    "id": "west-bank-closures-19-arrests-dec19",
    "region": "Middle East",
    "place": "West Bank, Palestine",
@@ -109,21 +140,6 @@
    "sources": [
     "SA Country Fire Service",
     "News.Az"
-   ]
-  },
-  {
-   "id": "south-africa-blood-stocks-3days-dec19",
-   "region": "Africa",
-   "place": "South Africa",
-   "field": "Health",
-   "date": "2026-12-19",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "South Africa blood stocks fall to three days, service appeals for donors (single-source)",
-    "ja": "南アフリカの血液在庫が3日分に低下、献血呼びかけ（単一ソース）"
-   },
-   "sources": [
-    "SABC News via CrispNG"
    ]
   },
   {
@@ -6748,26 +6764,6 @@
    ]
   },
   {
-   "id": "drcongo-ebola-tedros-visit-dec17",
-   "region": "Africa",
-   "place": "Geneva, Switzerland / DR Congo",
-   "field": "Health",
-   "date": "2026-12-18",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "WHO chief in Kinshasa urges Ebola truce as DR Congo deaths pass 6,600 and cases top 13,300",
-    "ja": "WHO事務局長がキンシャサ入り、エボラ死者6600人超・感染1万3300人超で停戦訴え",
-    "fr": "Le chef de l'OMS a Kinshasa appelle a une treve Ebola, plus de 6 600 morts en RDC"
-   },
-   "sources": [
-    "WHO",
-    "Anadolu Agency",
-    "Al Jazeera (Dec. 18)",
-    "AP via The Hindu (Dec. 18)",
-    "ECDC (Dec. 15 data)"
-   ]
-  },
-  {
    "id": "us-sudan-tps-terminated-dec16",
    "region": "North America",
    "place": "United States",
@@ -10760,9 +10756,180 @@
    ]
   }
  ],
- "edition": "2026-12-19 20:41 JST",
+ "edition": "2026-12-19 21:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "germany-knds-50pct-france-parity-dec18",
+   "region": "Europe",
+   "place": "Berlin-Paris, Germany/France",
+   "field": "Defence industry",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Germany buys 50% of tank maker KNDS, matching France as equal shareholder",
+    "ja": "ドイツ政府、戦車メーカーKNDSの50％取得　フランスと対等株主に",
+    "de": "Bund steigt mit 50 Prozent bei KNDS ein — Frankreich hält die andere Hälfte",
+    "fr": "La France et l'Allemagne deviennent actionnaires à parité de KNDS"
+   },
+   "summary": {
+    "en": "State bank KfW signed on Friday, for the German federal government, the purchase of 50% of Franco-German land-systems maker KNDS (Leopard 2, Panzerhaubitze 2000; about 11,000 staff, €4.4 billion 2025 revenue), with France retaining the other 50%. Reuters put the price at €6.6 billion based on earlier information; both governments still target a partial IPO in 2027, market conditions permitting.",
+    "ja": "独政府系KfWは18日、独仏防衛企業KNDS（レオパルト2等、従業員約1万1000人、2025年売上44億ユーロ）の株式50％取得契約に署名し、残り50％を持つフランスと対等株主になった。ロイターは価格を66億ユーロと報じ、両政府は2027年の一部上場を目指す。"
+   },
+   "sources": [
+    "German Defence Ministry",
+    "French Finance Ministry",
+    "Reuters",
+    "KNDS"
+   ]
+  },
+  {
+   "id": "china-dune3-premiere-cancelled-dec19",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Culture",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "China cancels Dune: Part Three premiere and early screenings after Dalai Lama costume remarks",
+    "ja": "中国、『デューン3』試写・プレミア中止　ダライ・ラマ衣装発言が波紋",
+    "zh": "中国取消《沙丘3》首映及提前放映，达赖喇嘛服装言论引争议"
+   },
+   "summary": {
+    "en": "The film's official Weibo account cancelled the Dec. 21-22 premiere and related events on Saturday, and the China National Film Museum cancelled Dec. 19-20 advance screenings, with no official reason given. Reuters and CNN report the move followed costume designer Jacqueline West saying a robe for Paul Atreides was inspired by a design she saw the 91-year-old Dalai Lama wear; the Dec. 31 general release remains uncertain.",
+    "ja": "公式Weiboは21〜22日のプレミアと関連上映の中止を19日に発表し、中国国家映画博物館も19〜20日の先行上映を取りやめたが、公式理由は示されていない。衣装デザイナーが主人公のローブについてダライ・ラマの装いから着想したと語ったことが背景と報じられ、12月31日の一般公開の可否も不透明。"
+   },
+   "sources": [
+    "Reuters",
+    "CNN"
+   ]
+  },
+  {
+   "id": "nz-record-meth-781kg-dec18",
+   "region": "Oceania",
+   "place": "Auckland, New Zealand",
+   "field": "Crime",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "New Zealand seizes record 781kg of meth hidden in cosmetic gift boxes",
+    "ja": "NZ史上最大、化粧品箱に隠した覚醒剤781キロ押収"
+   },
+   "summary": {
+    "en": "Police and Customs intercepted nearly 781kg of methamphetamine in a Thai cosmetics shipment, surpassing the previous single-seizure record of 747kg in 2023, and disclosed the operation on Dec. 18. Four men were arrested after seven Auckland warrants; police estimated the street value at NZ$134 million and prevented social harm at NZ$818 million.",
+    "ja": "ニュージーランド警察と税関は、タイからの化粧品貨物に隠されていた覚醒剤約781キロを押収し、2023年の747キロを上回る国内最大の単一押収となった。オークランドでの7件の捜索により男4人が逮捕され、警察は末端価格を1億3,400万NZドルと推定している。"
+   },
+   "sources": [
+    "NZ Police",
+    "1News"
+   ]
+  },
+  {
+   "id": "webb-first-stars-hebe-dec18",
+   "region": "Global",
+   "place": "James Webb Space Telescope",
+   "field": "Science / Space",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Webb spots likely first-generation stars in galaxy seen 440 million years after Big Bang",
+    "ja": "ウェッブ望遠鏡、宇宙最初の星々の証拠を観測か"
+   },
+   "summary": {
+    "en": "NASA said observations of the primordial galaxy Hebe point to Population III stars made almost entirely of hydrogen and helium, with two clusters apparently at least 50% first-generation stars. Models suggest the stars averaged more than 100 times the Sun's mass, though researchers are still refining their exact masses and chemical effects; this is evidence from modelling, not direct confirmation of individual stars.",
+    "ja": "NASAは18日、ビッグバンから4億4,000万年後の原始銀河「ヘーベ」に、ほぼ水素とヘリウムだけでできた第1世代星が含まれる証拠を発表した。二つの星団は少なくとも50％が第1世代星とみられ、平均質量は太陽の100倍を超えた可能性がある。"
+   },
+   "sources": [
+    "NASA via Phys.org",
+    "Space.com"
+   ]
+  },
+  {
+   "id": "pakistan-bsf-farmer-kasur-dec19",
+   "region": "Asia",
+   "place": "Kasur-Ferozepur border, Pakistan/India",
+   "field": "Security / Diplomacy",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Pakistan condemns Indian BSF killing of farmer at Kasur border, demands inquiry; accounts conflict",
+    "ja": "パキスタン、インド国境警備隊による農民射殺を非難し調査要求　説明は食い違い",
+    "hi": "पाकिस्तान ने कासूर सीमा पर किसान की हत्या की निंदा की, भारत से जांच मांगी"
+   },
+   "summary": {
+    "en": "Pakistan's Foreign Office said on Dec. 19 that Aslam of Nagar Amanpura village was an unarmed local farmer with no evidence he was armed or crossed the border, rejecting India's infiltration claim and demanding a transparent investigation. India's BSF said it killed an armed intruder in Punjab's Ferozepur district on Dec. 17 after he fired on a patrol; Pakistan also said two citizens were killed in the same area in October.",
+    "ja": "パキスタン外務省は19日、アスラム氏は非武装の農民で武装や越境の証拠はないとしてインドの「侵入」主張を退け、透明な調査を求めた。インドBSFは17日にフィーローズプルで巡回隊に発砲した武装侵入者を射殺したと主張しており、両国の説明は食い違う。"
+   },
+   "sources": [
+    "Dawn",
+    "The Hindu",
+    "Geo News"
+   ]
+  },
+  {
+   "id": "south-africa-blood-stocks-3days-dec19-story",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Health",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Africa's blood stocks fall to three days as hospitals use 4,000 units a day",
+    "ja": "南アの血液在庫、3日分に低下　病院使用は1日4000単位"
+   },
+   "summary": {
+    "en": "The South African National Blood Service appealed on Saturday for donors, especially group O, before holiday travel, saying reserves cover just 3 days against an 8-day target. Hospitals are issuing about 4,000 units daily while collections fall short of the 3,500-unit daily aim, with KwaZulu-Natal, Eastern Cape, Limpopo, North West and northern Gauteng hardest hit.",
+    "ja": "南アフリカ国立血液サービスは19日、在庫が目標8日分に対し3日分まで落ちたとして、休暇前の献血（特にO型）を呼びかけた。病院への供給は1日約4000単位で、採血目標の同3500単位を下回っており、5地域が特に逼迫している。"
+   },
+   "sources": [
+    "SABC News / Channel Africa",
+    "SANBS"
+   ]
+  },
+  {
+   "id": "italy-lampedusa-dinghy-4-dead-dec18",
+   "region": "Europe",
+   "place": "Lampedusa, Italy",
+   "field": "Migration",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Lampedusa dinghy death toll rises to 17, all women and children; more feared missing",
+    "ja": "ランペドゥーザ難破、死者17人に　全員女性と子ども、行方不明なお",
+    "it": "Lampedusa, sale a 17 il bilancio del naufragio: nove donne e otto bambini"
+   },
+   "summary": {
+    "en": "Italian firefighters on Saturday recovered 2 more bodies from Friday's wreck off Cala Maluk, raising the toll to 17 — 9 women and 8 children — with 32 rescued from the 8-metre dinghy that left Libya on Wednesday carrying 49 people. Survivors say up to 5 more relatives are unaccounted for, so the toll may rise; some outlets still carried 16 pending confirmation.",
+    "ja": "イタリア・ランペドゥーザ島沖で18日未明に岩礁へ衝突したゴムボートの死者は19日、遺体2体が追加収容され女性9人・子ども8人の計17人となった。リビアを水曜に出た49人乗りで32人が救助されたが、最大5人の行方不明が訴えられており、死者は増える可能性がある。"
+   },
+   "sources": [
+    "AFP",
+    "EFE"
+   ]
+  },
+  {
+   "id": "drc-ebola-dec15",
+   "region": "Africa",
+   "place": "DR Congo",
+   "field": "Health",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "WHO chief reaches eastern Congo pressing for six-month Ebola truces as deaths pass 6,700",
+    "ja": "WHO事務局長、コンゴ東部入り　エボラ死者6700人超で6カ月停戦訴え",
+    "fr": "RDC : le chef de l'OMS plaide pour des trêves de six mois face à Ebola"
+   },
+   "summary": {
+    "en": "WHO Director-General Tedros Adhanom Ghebreyesus met officials in Kinshasa on Friday and arrived in Bunia on Saturday, urging truces of at least 6 months in all affected areas after 138 reported attacks on health care (7 dead, 42 injured). DRC health authorities' latest report put confirmed cases at 13,493 with 6,767 deaths (50.2% fatality) as of Thursday.",
+    "ja": "WHOのテドロス事務局長は18日にキンシャサ、19日に東部ブニアに入り、138件の医療襲撃（死者7人）を受け、全流行地域で最低6カ月の停戦を求めた。コンゴ当局の最新集計は木曜時点で確定1万3493人・死者6767人（致死率50.2％）。"
+   },
+   "sources": [
+    "Xinhua",
+    "AP",
+    "Al Jazeera",
+    "Anadolu"
+   ]
+  },
   {
    "id": "france-cost-living-1500-actions-70000-police-dec19",
    "region": "Europe",
@@ -16153,30 +16320,6 @@
     "Le Monde",
     "Le Figaro",
     "EFE"
-   ]
-  },
-  {
-   "id": "italy-lampedusa-dinghy-4-dead-dec18",
-   "region": "Europe",
-   "place": "Lampedusa, Italy",
-   "field": "Migration",
-   "date": "2026-12-19",
-   "tag": "CONFIRMED",
-   "headline": {
-    "en": "Lampedusa dinghy death toll rises to 16; interior minister visits island Dec. 19",
-    "ja": "ランペドゥーザ難破、死者16人に　内相が19日に島を訪問",
-    "it": "Naufragio a Lampedusa: 16 morti, Piantedosi oggi sull'isola"
-   },
-   "summary": {
-    "en": "The toll from the Dec. 17-18 wreck of an 8-metre dinghy at Cala Maluk, Lampedusa, rose to 16 dead, with 32 survivors, four hospitalised, from 49 aboard who had left Zuwarah, Libya, the Coast Guard said via AP; the breakdown of women and children differs between AP and Italian press reports. Interior Minister Matteo Piantedosi was due on Lampedusa on Dec. 19 to review rescue operations. IOM put deaths and disappearances on the central Mediterranean route at more than 1,200 in 2026.",
-    "ja": "17〜18日夜にランペドゥーザ島カラ・マルーク沖で難破した全長8メートルのボートの死者は16人に増えた。リビア・ズワラを出発した49人のうち生存32人、入院4人と沿岸警備隊がAP経由で発表。女性と子どもの内訳はAPと伊報道で食い違う。ピアンタドージ内相が19日に島を訪問し救助活動を確認する予定。IOMによると2026年の地中海中部ルートの死者・行方不明者は1,200人超。"
-   },
-   "sources": [
-    "AP via ETV Bharat",
-    "Adnkronos",
-    "Agenzia Dire via Il Fatto di Sicilia",
-    "Al Jazeera",
-    "AFP"
    ]
   },
   {
@@ -29427,28 +29570,6 @@
    "sources": [
     "IMF PR 26/411",
     "Reuters"
-   ]
-  },
-  {
-   "id": "drc-ebola-dec15",
-   "region": "Africa",
-   "place": "DR Congo",
-   "field": "Health",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "DR Congo Ebola: 13,278 confirmed cases, 6,635 deaths in Dec 15 report",
-    "ja": "コンゴ民主共和国エボラ、確認症例1万3,278件・死者6,635人（12月15日報告）"
-   },
-   "summary": {
-    "en": "A situation report released Dec. 15, with data as of Dec. 13, put DR Congo's Ebola outbreak at 13,278 confirmed cases and 6,635 deaths, a fatality rate of 50%, up from about 20% in early June and 46% in mid-August. Of 67 newly confirmed cases in the latest bulletin, 51 were in North Kivu (26 in Beni) and 15 in Ituri; WHO reported about 34,000 people displaced after two attacks in Mabalako, including about 1,000 untraced contacts.",
-    "ja": "12月15日に公表された状況報告（13日時点のデータ）では、コンゴ民主共和国のエボラは確認症例1万3,278件、死者6,635人、致死率50％で、6月初めの約20％、8月中旬の46％から上昇した。最新速報の新規確定67人のうち51人が北キブ州（ベニ26人）、15人がイトゥリ州。WHOはマバラコでの2度の襲撃で約34,000人が避難し、未追跡接触者が約1,000人いると報告した。"
-   },
-   "sources": [
-    "Xinhua via NDTV",
-    "Premium Times citing Africa CDC",
-    "Reuters",
-    "WHO"
    ]
   },
   {
