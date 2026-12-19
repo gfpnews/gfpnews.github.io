@@ -1,6 +1,54 @@
 {
  "briefs": [
   {
+   "id": "west-bank-closures-19-arrests-dec19",
+   "region": "Middle East",
+   "place": "West Bank, Palestine",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli forces close entrances to West Bank cities, arrest at least 19 Palestinians",
+    "ja": "イスラエル軍、西岸都市の出入口を封鎖　パレスチナ人少なくとも19人拘束"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Gulf News"
+   ]
+  },
+  {
+   "id": "unsc-condemns-undof-attack-four-nepalese-dec19",
+   "region": "Middle East",
+   "place": "Jabal Sheikh, Syria",
+   "field": "Diplomacy / Peacekeepers",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UN Security Council condemns attack that killed four Nepalese UNDOF peacekeepers",
+    "ja": "国連安保理、ネパール人UNDOF要員4人死亡の攻撃を非難"
+   },
+   "sources": [
+    "SANA",
+    "Arab News"
+   ]
+  },
+  {
+   "id": "nigeria-grid-experts-demand-fault-records-dec19",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Experts demand fault records after Nigeria grid collapses twice in 24 hours, losing 838 MW",
+    "ja": "ナイジェリア送電網、24時間で2回崩壊し838MW喪失　専門家が記録公開要求"
+   },
+   "sources": [
+    "Naira Energies",
+    "Republic Online"
+   ]
+  },
+  {
    "id": "india-umar-khalid-interim-bail-dec19",
    "region": "Asia",
    "place": "Delhi, India",
@@ -10712,9 +10760,73 @@
    ]
   }
  ],
- "edition": "2026-12-19 20:11 JST",
+ "edition": "2026-12-19 20:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "france-cost-living-1500-actions-70000-police-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Society / Politics",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "France deploys 70,000 police for about 1,500 cost-of-living actions; CGT rejects Paris static rally",
+    "ja": "仏、生活費抗議約1,500件に警察・憲兵7万人　CGTはパリ静止集会を拒否",
+    "fr": "France : 70 000 policiers et gendarmes pour quelque 1 500 actions contre la vie chère ; la CGT refuse le rassemblement statique à Paris"
+   },
+   "summary": {
+    "en": "France's tenth cost-of-living mobilisation went ahead on Saturday, Dec. 19, the last weekend before Christmas, with organisers listing about 1,500 actions including some 500 demonstrations. Interior Minister Laurent Nuñez deployed 70,000 police and gendarmes and city-centre marches were banned in several cities. In Paris the République-Nation route was banned and CGT Paris said it would not call supporters to the police-proposed static gathering at Cours de Vincennes.",
+    "ja": "フランスで12月19日、クリスマス前最後の週末に第10回生活費抗議が実施され、主催者側はデモ約500件を含む約1,500件の行動を挙げた。ヌニェス内相は警察・憲兵7万人を配置し、複数都市で中心部行進が禁止された。パリではレピュブリック―ナシオン間の行進が禁止され、CGTパリは警察提案のクール・ド・ヴァンセンヌでの静止集会への参加を呼びかけないと述べた。"
+   },
+   "sources": [
+    "i24News",
+    "L'Internaute"
+   ]
+  },
+  {
+   "id": "france-safran-molsheim-fire-four-injured-dec19",
+   "region": "Europe",
+   "place": "Molsheim, France",
+   "field": "Industry / Accident",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Fire at Safran Seveso site in Molsheim controlled; four lightly injured",
+    "ja": "仏モルスハイムのサフランSeveso工場で火災、鎮圧　軽傷4人",
+    "fr": "Incendie maîtrisé sur le site Seveso de Safran à Molsheim ; quatre blessés légers"
+   },
+   "summary": {
+    "en": "A fire broke out shortly before 08:00 on Dec. 19 in a storage building at Safran's Seveso high-threshold industrial site in Molsheim, Alsace, and was controlled by about 11:00, the prefecture and the town's mayor said. Four people were lightly injured, three of them affected by smoke. Some 71 firefighters with 35 vehicles and about 40 gendarmes were deployed, and confinement measures for residents were lifted; the site employs about 1,100 people.",
+    "ja": "12月19日午前8時直前、アルザス地方モルスハイムにあるサフランのSeveso高リスク指定工場の保管棟で火災が発生し、午前11時ごろ鎮圧されたと県当局と町長が発表した。軽傷者は4人で、うち3人が煙の影響を受けた。消防士71人・車両35台と憲兵約40人が投入され、住民への屋内退避措置は解除された。同工場の従業員は約1,100人。"
+   },
+   "sources": [
+    "AFP via Boursorama",
+    "AFP via Orange",
+    "Le Figaro"
+   ]
+  },
+  {
+   "id": "poland-lifts-air-alert-lublin-dec19",
+   "region": "Europe",
+   "place": "Lublin region, Poland",
+   "field": "Defence",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland lifts air-security alert after overnight Russian strikes on Ukraine",
+    "ja": "ポーランド、ロシアの夜間攻撃後に空域警報を解除",
+    "pl": "Polska odwołuje alert bezpieczeństwa powietrznego po nocnych rosyjskich atakach na Ukrainę"
+   },
+   "summary": {
+    "en": "Poland's Government Centre for Security issued three overnight alerts to residents of parts of the eastern Lublin region as air defences were placed on heightened readiness during Russian attacks on neighbouring Ukraine. The latest alert was cancelled shortly after 06:00 local time on Dec. 19 with the message that there was no threat on Polish territory, Anadolu Agency reported.",
+    "ja": "ポーランド政府安全保障センターは、隣国ウクライナへのロシア攻撃に伴い防空態勢が引き上げられる中、東部ルブリン県の一部住民に夜間3回の警報を発令した。最後の警報は12月19日午前6時過ぎ、ポーランド領内に脅威はないとして解除されたとアナドル通信が報じた。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Alert RCB"
+   ]
+  },
   {
    "id": "china-waico-rules-secretary-general-dec19",
    "region": "Asia",
