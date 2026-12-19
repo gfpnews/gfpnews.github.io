@@ -10636,9 +10636,129 @@
    ]
   }
  ],
- "edition": "2026-12-19 16:41 JST",
+ "edition": "2026-12-19 17:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "hormuz-two-tankers-burn-mines-dec19",
+   "region": "Middle East",
+   "place": "Strait of Hormuz, Iran / Oman",
+   "field": "Energy / Security",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Two oil tankers burn after hitting naval mines near Hormuz, Iran says",
+    "ja": "イラン発表、ホルムズ付近で石油タンカー2隻が機雷に触れ炎上"
+   },
+   "summary": {
+    "en": "Iran’s Revolutionary Guards said two oil tankers exploded and kept burning at dawn on Dec. 19 after hitting naval mines, one north of Oman’s Umm al-Ghanam island and one east of Hormuz. UKMTO separately put Hormuz traffic about 80% below pre-war levels and Bab al-Mandeb traffic 23% below pre-blockade levels. The tanker account is Iran’s.",
+    "ja": "イラン革命防衛隊は12月19日未明、石油タンカー2隻が機雷に触れて爆発・炎上したと発表した。1隻はオマーンのウム・アルガナム島北方、もう1隻はホルムズ東方とされる。UKMTOはホルムズ通航量が戦前比約80％減、バブ・エル・マンデブが封鎖前比23％減としている。タンカーに関する説明はイラン側の発表である。"
+   },
+   "sources": [
+    "Al Jazeera Arabic",
+    "Gulf News"
+   ]
+  },
+  {
+   "id": "us-arms-sale-israel-6bn-dec18",
+   "region": "Middle East",
+   "place": "Washington, United States / Israel",
+   "field": "Arms / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US approves $6 billion arms sale to Israel, bypassing congressional review, senator says",
+    "ja": "米、議会審査を迂回しイスラエルへ60億ドルの武器売却と上院議員"
+   },
+   "summary": {
+    "en": "The White House approved $6 billion in weapons for Israel on Dec. 18, Democratic Senator Jeanne Shaheen said, criticising delivery of tens of thousands of pounds of offensive bombs. The State Department confirmed notification to Congress of 13 arms-sale cases to four countries totalling $7.75 billion, without naming recipients or amounts.",
+    "ja": "ホワイトハウスは12月18日にイスラエル向け60億ドルの武器売却を承認したと、民主党のシャヒーン上院議員が批判した。国務省は4か国向け13件、総額77億5,000万ドルの売却を議会に通知したことは確認したが、相手国と内訳は明かしていない。"
+   },
+   "sources": [
+    "Channel News Asia (AFP)",
+    "Dawn"
+   ]
+  },
+  {
+   "id": "france-budgets-2027-adopted-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics / Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France adopts 2027 state and social-security budgets after four no-confidence motions fail",
+    "ja": "フランス、2027年予算成立　不信任案4件いずれも否決"
+   },
+   "summary": {
+    "en": "The National Assembly definitively adopted both budgets on Dec. 18 after no-confidence motions drew only 119, 120, 149 and 142 votes, well short of the 288 needed to topple Prime Minister Sébastien Lecornu’s government. The budget targets a public deficit of 5% of GDP in 2027.",
+    "ja": "国民議会は12月18日、国家予算と社会保障予算を最終採択した。不信任案4件の賛成は119票、120票、149票、142票で、政府打倒に必要な288票に届かなかった。2027年の財政赤字目標はGDP比5％である。"
+   },
+   "sources": [
+    "Le Monde",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "eisenkot-hamas-four-months-disarm-dec18",
+   "region": "Middle East",
+   "place": "Gaza / Israel",
+   "field": "War / Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Eisenkot government reportedly gives Hamas four months to disarm or face renewed campaign",
+    "ja": "アイゼンコット政権、ハマスに武装解除まで4か月と報道"
+   },
+   "summary": {
+    "en": "Israeli television reported Dec. 18 that Prime Minister Gadi Eisenkot’s government plans to give Hamas four months to implement the Board of Peace disarmament plan, or face another major campaign possibly including reoccupation of Gaza City. Eisenkot told Gaza-border mayors he wants pressure to start within one month, within an 18-month pledge to dismantle Hamas’s military and governing capacity.",
+    "ja": "イスラエルのテレビは12月18日、アイゼンコット政権がハマスに和平評議会の武装解除計画実施まで4か月を与え、応じなければガザ市再占領を含む大規模作戦もあり得ると報じた。アイゼンコット氏は1か月以内の圧力開始と、18か月以内のハマス軍事・統治能力解体を語ったとされる。"
+   },
+   "sources": [
+    "The Times of Israel",
+    "Mako / N12"
+   ]
+  },
+  {
+   "id": "brazil-sues-meta-tiktok-betting-ads-dec18",
+   "region": "South America",
+   "place": "Brasília, Brazil",
+   "field": "Law / Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil sues Meta and TikTok over betting ads after ban, seeking at least R$3.14 million",
+    "ja": "ブラジル政府、禁止後の賭博広告でMetaとTikTokを提訴　少なくとも314万レアル請求"
+   },
+   "summary": {
+    "en": "Brazil’s federal advocacy office filed a public civil action on Dec. 18 seeking at least R$3.14 million from Meta (R$1.77 million) and TikTok (R$1.37 million) over paid betting ads after the September 2026 ban. Monitoring found 1,770 illegal-game ads on Meta from Oct. 13 to Nov. 30 and 1,372 betting ads on TikTok in November; the suit also seeks automated blocking and a minimum R$1,000 daily fine per irregular ad.",
+    "ja": "ブラジル連邦法務総局は12月18日、2026年9月の禁止後も賭博広告を掲載したとしてMetaとTikTokを提訴し、少なくとも314万レアル（Meta 177万、TikTok 137万）の返還を求めた。監視では10月13日〜11月30日にMetaで違法ゲーム広告1,770件、11月にTikTokで賭博広告1,372件が確認された。自動ブロックと違反広告1件あたり日額最低1,000レアルの制裁金も求めている。"
+   },
+   "sources": [
+    "Agência Gov",
+    "Agência Brasil"
+   ]
+  },
+  {
+   "id": "korea-judges-protest-cho-impeachment-dec19",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics / Law",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "South Korean judges at 22 courts protest chief justice impeachment; Yonsei students to hold assembly",
+    "ja": "韓国、大法院長弾劾に22裁判所の判事が反発　延世大も学生総会へ"
+   },
+   "summary": {
+    "en": "After the impeachment motion against Chief Justice Cho Hee-dae, judges at 22 courts nationwide have held meetings and issued statements, with more scheduled. Yonsei University’s student council decided late Dec. 18 to hold a student assembly condemning the impeachment, following moves at Korea University and Seoul National University.",
+    "ja": "曺喜大（チョ・ヒデ）大法院長への弾劾訴追を受け、全国22裁判所の判事が会議を開いて立場を表明し、追加の判事会議も予定されている。延世大学も18日夜、高麗大・ソウル大に続き弾劾糾弾の学生総会開催を決めた。"
+   },
+   "sources": [
+    "Yonhap",
+    "Ssukssak"
+   ]
+  },
   {
    "id": "us-tariff-refunds-smaller-importers-30bn-dec18",
    "region": "North America",
