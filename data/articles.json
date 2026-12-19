@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "india-umar-khalid-interim-bail-dec19",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Law",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Delhi court grants Umar Khalid 4 days' interim bail, Dec. 22-26, to visit sick mother",
+    "ja": "デリーの裁判所、ウマル・ハリド氏に病気の母親訪問のため4日間の中間保釈"
+   },
+   "sources": [
+    "Aaj Tak",
+    "Times Now Navbharat"
+   ]
+  },
+  {
+   "id": "australia-victoria-severe-heatwave-dec19",
+   "region": "Oceania",
+   "place": "Victoria, Australia",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Severe heatwave warning for most of Victoria Dec. 19-22; Melbourne forecast 40C Tuesday",
+    "ja": "豪ビクトリア州大半に深刻な熱波警報（19〜22日）、メルボルンは火曜40度予報"
+   },
+   "sources": [
+    "Bureau of Meteorology"
+   ]
+  },
+  {
    "id": "mexico-jalisco-rain-150mm-dec19",
    "region": "North America",
    "place": "Jalisco, Mexico",
@@ -545,12 +576,12 @@
    "date": "2026-12-19",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Australia bowled out for 363, trailing New Zealand by 21, despite Head 151; Nathan Smith takes 5-45",
-    "ja": "豪州363点で全員アウト、NZに21点差　ヘッド151点もスミスが5-45"
+    "en": "Adelaide day 3: NZ 25/0, lead Australia by 46 after hosts bowled out for 363; Head 151, Inglis 99",
+    "ja": "アデレード3日目、NZは25/0で豪州に46点リード　豪州363点、ヘッド151・イングリス99"
    },
    "sources": [
-    "Channel News Asia",
-    "Reuters"
+    "Tribune India (ANI)",
+    "Sky Sports via CricketScore"
    ]
   },
   {
@@ -568,23 +599,6 @@
    "sources": [
     "UOL Noticias",
     "EFE via Infobae"
-   ]
-  },
-  {
-   "id": "china-waico-first-plenary-dec19",
-   "region": "Asia",
-   "place": "Shanghai, China",
-   "field": "Technology",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "China-led WAICO holds first council plenary in Shanghai; no outcome document released yet",
-    "ja": "中国主導のWAICO、上海で初の理事会全体会合　成果文書は未公表"
-   },
-   "sources": [
-    "China Foreign Ministry via Xinhua",
-    "MonoScoops",
-    "Digital Marketing Observer"
    ]
   },
   {
@@ -10698,9 +10712,132 @@
    ]
   }
  ],
- "edition": "2026-12-19 19:41 JST",
+ "edition": "2026-12-19 20:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "china-waico-rules-secretary-general-dec19",
+   "region": "Asia",
+   "place": "Shanghai, China",
+   "field": "Technology / Diplomacy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China-led WAICO adopts operating rules and appoints first secretary-general at Shanghai council",
+    "ja": "中国主導WAICO、上海理事会で運営規則採択・初代事務総長を任命",
+    "zh": "中国主导的WAICO在上海理事会通过运行规则并任命首任秘书长"
+   },
+   "summary": {
+    "en": "The council of the World Artificial Intelligence Cooperation Organization met in Shanghai on Dec. 19, adopted rules of procedure for the council and working regulations for its secretariat, appointed its first secretary-general and discussed key work for 2027, Xinhua reported; the initial report did not name the appointee. WAICO was founded by an agreement signed in Shanghai on July 16, 2026 by a first batch of 29 countries, is headquartered in Shanghai, and Foreign Minister Wang Yi attended for China.",
+    "ja": "世界人工知能協力機構（WAICO）の理事会は12月19日、上海で会合を開き、理事会の手続き規則と事務局の運営規程を採択し、初代事務総長を任命して2027年の重点業務を協議したと新華社が報じた。最初の報道では任命者の氏名は示されていない。WAICOは2026年7月16日に上海で29か国が署名した協定で設立され、本部は上海にあり、中国からは王毅外相が出席した。"
+   },
+   "sources": [
+    "Xinhua",
+    "IRNA",
+    "Lianhe Zaobao"
+   ]
+  },
+  {
+   "id": "taiwan-probe-us-blacklisted-firms-dec19",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Technology / Trade",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan rejects 'made in China' chip remarks and will probe firms blacklisted by US",
+    "ja": "台湾、「中国製」半導体発言に反論、米制裁対象企業の調査へ"
+   },
+   "summary": {
+    "en": "Taiwan pushed back on Dec. 19 against President Trump's Dec. 18 remarks suggesting advanced chips made on the island were 'made in China', with its foreign ministry calling the remarks false. The Ministry of Economic Affairs said it would investigate local companies placed on a US export-control blacklist — Washington added 10 Taiwan companies and two individuals on Dec. 18 — including site visits and export-record checks.",
+    "ja": "台湾は12月19日、島で製造される先端半導体を「中国製」と示唆したトランプ大統領の12月18日の発言に反論し、外交部は発言を虚偽と呼んだ。経済部は、米国の輸出規制リストに載せられた地元企業を、現地調査や輸出記録の確認を含めて調査すると発表した。米商務省は12月18日に台湾企業10社と個人2人をリストに追加していた。"
+   },
+   "sources": [
+    "The Straits Times",
+    "Business Today Malaysia (Bloomberg)"
+   ]
+  },
+  {
+   "id": "panama-naviferias-four-deaths-dec19",
+   "region": "Americas",
+   "place": "Panama City, Panama",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Panama president dismisses criticism after four deaths at subsidised Christmas food sales",
+    "ja": "パナマ大統領、補助食品販売で4人死亡への批判を「政治的」と一蹴",
+    "es": "Mulino califica de politiquería las críticas tras cuatro muertes vinculadas a las Naviferias"
+   },
+   "summary": {
+    "en": "President Jose Raul Mulino called criticism 'politiqueria' after four deaths linked to the IMA Naviferias, which plan to sell 500,000 subsidised Christmas bags at $15 across 163 localities, while backing IMA director Nilo Murillo. Two criminal complaints filed on Dec. 17 ask prosecutors to investigate possible negligent homicide, abuse of authority and breach of public duty; medical causes are still pending official reports.",
+    "ja": "ホセ・ラウル・ムリーノ大統領は、163カ所で15ドルのクリスマス食品袋50万個を販売予定のIMA「ナビフェリアス」で4人が死亡したことへの批判を「政治的」と呼び、IMA長官ニロ・ムリージョを支持した。12月17日に提出された刑事告発2件は、過失致死、権限濫用、公務員の義務違反の可能性の捜査を求めており、医学的原因は公式報告待ちである。"
+   },
+   "sources": [
+    "EFE via Infobae",
+    "La Prensa Panama",
+    "Mi Diario"
+   ]
+  },
+  {
+   "id": "fiji-disaster-extension-30-days-dec19",
+   "region": "Oceania",
+   "place": "Suva, Fiji",
+   "field": "Climate / Drought",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Fiji extends national state of disaster by 30 days as El Nino drought deepens",
+    "ja": "フィジー、エルニーニョ干ばつで国家災害事態を30日延長"
+   },
+   "summary": {
+    "en": "Prime Minister Sitiveni Rabuka extended Fiji's national state of disaster, in place since Nov. 18, for a further 30 days through Jan. 16, with 29 of 44 monitored water sources at critical levels. The Fiji Meteorological Service forecasts below-average rainfall until at least March, and the town of Ba recorded no rain throughout November, unmatched since 1914.",
+    "ja": "シティベニ・ランブカ首相は、11月18日から続く国家災害事態を1月16日までさらに30日延長した。監視対象の水源44カ所中29カ所が危機的水準にある。フィジー気象局は少なくとも3月まで平年を下回る雨量を予測し、バの町では11月に雨が全く降らず、1914年以来の記録となった。"
+   },
+   "sources": [
+    "Manila Times",
+    "PMN"
+   ]
+  },
+  {
+   "id": "gaza-maghazi-family-three-killed-dec19",
+   "region": "Middle East",
+   "place": "Maghazi, Gaza",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli strike kills Palestinian man, wife and 14-year-old daughter in central Gaza, hospital says",
+    "ja": "ガザ中部でイスラエル軍の攻撃により夫婦と14歳の娘が死亡、病院発表"
+   },
+   "summary": {
+    "en": "Israeli forces killed Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old daughter on Dec. 19 in central Gaza, according to a nearby hospital; Haaretz, citing Palestinian reports, said three family members were killed and three others wounded in a strike on a house in the al-Maghazi refugee camp area. It is separate from an earlier Dec. 19 Maghazi house strike that killed two.",
+    "ja": "近くの病院によると、イスラエル軍は12月19日にガザ中部でモハメド・アドナン・アブドゥル・ラフマンさん（46）、妻（43）、14歳の娘を殺害した。ハアレツはパレスチナ側の報道として、マガジ難民キャンプ地区の住宅への攻撃で家族3人が死亡し、3人が負傷したと伝えた。同日未明に2人が死亡したマガジの住宅攻撃とは別の件である。"
+   },
+   "sources": [
+    "Gulf News",
+    "Haaretz"
+   ]
+  },
+  {
+   "id": "eu-ets2-revision-blocked-seven-dec19",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Climate / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seven EU states block ETS2 carbon-market revision in late-night Brussels vote (single-source)",
+    "ja": "EU7か国、ETS2見直しを深夜投票で阻止（単一ソース）"
+   },
+   "summary": {
+    "en": "Romania joined Italy, Greece, Poland, Czechia, Hungary and Slovakia — seven states — in a blocking minority against revising the EU emissions trading system, after talks past midnight from Friday into Saturday, one report said. ETS2 would extend carbon pricing to road transport and building heating; negotiations on ETS2 and ETS1 are expected to resume from January 2027.",
+    "ja": "ルーマニアはイタリア、ギリシャ、ポーランド、チェコ、ハンガリー、スロバキアと計7か国で阻止少数派を形成し、金曜深夜から土曜未明の協議でEU排出量取引制度の見直しを止めたと1件の報道が伝えた。ETS2は道路輸送と建物暖房へ炭素価格を広げる仕組みで、交渉は2027年1月から再開見込みとされる。"
+   },
+   "sources": [
+    "Geneva Times (single-source)"
+   ]
+  },
   {
    "id": "ukraine-eu-15bn-45bn-dec19",
    "region": "Europe",
@@ -12812,17 +12949,17 @@
    "date": "2026-12-19",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Storm Diane brings 100 km/h gusts, heavy rain and 8-9 m Atlantic waves to France this weekend",
-    "ja": "低気圧ディアーヌ、週末のフランスに最大100km/hの突風・大雨・大西洋8〜9mの波",
+    "en": "Storm Diane: 62 French departments on yellow alert, 6 m waves at Belle-Ile, gusts to 130 km/h expected",
+    "ja": "低気圧ディアーヌ、フランス62県に黄色警戒、ベルイルで6mの波、突風130km/h予想",
     "fr": "La depression Diane apporte des rafales de 100 km/h, de fortes pluies et des vagues de 8 a 9 m sur l'Atlantique ce week-end"
    },
    "summary": {
-    "en": "Meteo-France warned on Dec. 18 that depression Diane will bring widespread rain, strong wind and mountain snow across France on Dec. 19-20: locally 30-50 mm of rain in the west and eastern ranges, 80-120 mm in western Corsica, gusts of 70-90 km/h on Channel and Atlantic coasts rising locally to 100 km/h on Saturday evening from southern Brittany to Aquitaine, 15-20 cm of snow above 2,000 m in the Alps and Pyrenees, and Atlantic waves of 8-9 m, locally 10 m on Sunday.",
-    "ja": "メテオ・フランスは18日、低気圧ディアーヌが19〜20日にフランス全土へ広い範囲の雨、強風、山岳部の雪をもたらすと警告した。西部と東部山地では局地的に30〜50mm、西コルシカでは80〜120mmの雨、英仏海峡・大西洋沿岸では70〜90km/h、土曜夕方は南ブルターニュからアキテーヌで局地的に100km/hの突風、アルプスとピレネーの標高2,000m以上では15〜20cmの雪、大西洋では8〜9m、日曜には局地的に10mの波が見込まれる。"
+    "en": "Meteo-France placed 62 departments on yellow alert on Dec. 19 as Storm Diane approached from the Celtic Sea, with gusts of 70-90 km/h from Brittany to the Basque Country, peaks of 100-105 km/h on exposed capes, 30-50 mm of rain locally and Atlantic waves up to 10 m. Six-metre waves were measured at the Belle-Ile buoy on Saturday morning, with gusts possibly reaching 130 km/h there in the evening; no department was on orange alert at that stage and no damage toll had been reported.",
+    "ja": "メテオ・フランスは12月19日、ケルト海から近づく低気圧ディアーヌで62県に黄色警戒を出した。ブルターニュからバスク地方では70〜90km/h、露出した岬では100〜105km/hの突風、局地的に30〜50mmの雨、大西洋では最大10mの波が見込まれた。土曜朝にはベルイルのブイで6mの波が観測され、夕方には同地で130km/hの突風の可能性も示された。その時点で橙色警戒の県はなく、被害の集計は報じられていない。"
    },
    "sources": [
-    "Meteo-France (Dec. 18)",
-    "TaMeteo / Meteored (Dec. 18)"
+    "Linternaute / Meteo-France",
+    "La Chaine Meteo"
    ]
   },
   {
