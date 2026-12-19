@@ -1,6 +1,58 @@
 {
  "briefs": [
   {
+   "id": "korea-yonsei-student-assembly-dec19",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Yonsei University calls Dec. 22 student assembly to protest chief justice impeachment, after Korea University vote",
+    "ja": "延世大、22日深夜に大法院長弾劾糾弾の学生総会招集　高麗大に続き",
+    "ko": "연세대, 22일 자정 대법원장 탄핵 규탄 학생총회 소집…고려대 이어"
+   },
+   "sources": [
+    "Yonhap",
+    "SBS News",
+    "Newsis",
+    "Kyunghyang Shinmun"
+   ]
+  },
+  {
+   "id": "china-blizzard-orange-warning-dec19",
+   "region": "Asia",
+   "place": "Anhui, Zhejiang, Hubei, Hunan and Jiangxi, China",
+   "field": "Weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China renews orange blizzard warning: heavy snow 20-25mm in parts of Anhui and Zhejiang, new snow up to 20cm-plus locally",
+    "ja": "中国、暴雪オレンジ警報を継続　安徽・浙江の一部で大暴雪20〜25ミリ、積雪局地20センチ超"
+   },
+   "sources": [
+    "China Meteorological Administration via China Weather Network",
+    "Guangzhou Daily Dayoo"
+   ]
+  },
+  {
+   "id": "egypt-short-selling-80-dec17",
+   "region": "Africa",
+   "place": "Cairo, Egypt",
+   "field": "Economy",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Egypt launches short selling on 80 EGX100 securities, first time on its exchange",
+    "ja": "エジプト、EGX100の80銘柄で空売り制度を開始　取引所初"
+   },
+   "sources": [
+    "Egypt Financial Regulatory Authority",
+    "Business Monthly Egypt",
+    "Business Today Egypt"
+   ]
+  },
+  {
    "id": "france-diane-basque-beaches-closed-dec19",
    "region": "Europe",
    "place": "Atlantic coast, France",
@@ -10138,9 +10190,121 @@
    ]
   }
  ],
- "edition": "2026-12-19 13:11 JST",
+ "edition": "2026-12-19 13:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "japan-nidec-fridge-parts-223m-dec18",
+   "region": "Asia",
+   "place": "Kyoto, Japan",
+   "field": "Business",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nidec fridge ice-maker parts in 22.3 million units breached chemical limit; six makers file voluntary recall",
+    "ja": "ニデック製製氷機部品、冷蔵庫約2230万台で基準超化学物質　家電6社が自主回収届け出",
+    "ko": "니덱 냉장고 제빙기 부품 2,230만 대서 화학물질 기준 초과…제조사 6곳 자발적 회수 신고"
+   },
+   "summary": {
+    "en": "Motor maker Nidec said on Dec. 18 that a resin gear in automatic ice-maker water pumps made by its subsidiary Nidec Instruments from 1994 to March 2025 contained bisphenol A compounds above the Food Sanitation Act limit (up to about 830 micrograms per gram against a 500 limit), affecting about 22.3 million refrigerators from six makers including Panasonic, Sharp and Hitachi. Tests found no leaching into water and no health harm has been reported; the health ministry said the six makers filed voluntary recall notices. Nidec acknowledged it learned of the violation in 2019 but did not report it for years.",
+    "ja": "モーター大手ニデックは18日、子会社ニデックインスツルメンツが1994年から2025年3月に製造した冷蔵庫の自動製氷機用給水ポンプの樹脂製ギアに、食品衛生法の基準（1グラム当たり500マイクログラム以下）を超えるビスフェノールA類（最大約830マイクログラム）が含まれていたと発表した。対象はパナソニック、シャープ、日立など家電6社の冷蔵庫約2230万台。溶出試験では水への溶け出しは確認されず、健康被害の報告はない。厚生労働省によると6社は自主回収を届け出た。ニデックは2019年に法令違反を把握しながら長年申告していなかったと認めた。"
+   },
+   "sources": [
+    "Kyodo via Tokyo Shimbun",
+    "Asahi Shimbun",
+    "FNN",
+    "Nippon TV",
+    "Japan Ministry of Health, Labour and Welfare"
+   ]
+  },
+  {
+   "id": "australia-kmart-yotpo-breach-dec19",
+   "region": "Oceania",
+   "place": "Sydney, Australia",
+   "field": "Technology",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kmart Australia apologises after Yotpo cyberattack exposes customer names, emails and orders",
+    "ja": "豪Kmart、Yotpoへのサイバー攻撃で顧客の氏名・メール・注文情報が流出と謝罪",
+    "pt": "Kmart da Austrália pede desculpas após ataque à Yotpo expor nomes, e-mails e pedidos de clientes"
+   },
+   "summary": {
+    "en": "Kmart Australia apologised on Dec. 19 after an unauthorised third party accessed customer information held by e-commerce marketing platform Yotpo, including names, email addresses, order numbers and products ordered. Kmart said no phone numbers, addresses, passwords, payment details or account information were accessed and the incident is contained; Yotpo said it learned of the access claims on Dec. 10 and had contained it by Dec. 14. The number of affected Kmart customers was not disclosed.",
+    "ja": "オーストラリアのKmartは19日、ECマーケティング基盤Yotpoが保管していた顧客情報に第三者が不正アクセスし、氏名、メールアドレス、注文番号、購入商品が対象になったとして謝罪した。電話番号、住所、パスワード、支払い情報、アカウント情報は含まれず、事態は収束したという。Yotpoは12月10日に不正アクセスの主張を把握し、14日までに封じ込めたとしている。影響を受けたKmart顧客数は公表されていない。"
+   },
+   "sources": [
+    "Reuters",
+    "Channel NewsAsia",
+    "The Straits Times"
+   ]
+  },
+  {
+   "id": "india-uidai-aadhaar-30m-dec18",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India deactivates over 30 million Aadhaar numbers of deceased people, UIDAI says",
+    "ja": "インド、死者のAadhaar番号3000万件超を無効化　UIDAI発表",
+    "hi": "भारत ने मृत व्यक्तियों के 3 करोड़ से अधिक आधार नंबर निष्क्रिय किए: UIDAI"
+   },
+   "summary": {
+    "en": "India's Unique Identification Authority said on Dec. 18 it has deactivated more than 30 million (3 crore) Aadhaar numbers belonging to deceased individuals, using data from the Registrar General, state governments, the public distribution system, banks and social assistance programmes. The numbers will never be reassigned, to prevent identity fraud and misuse of welfare benefits, and families can now report a death through the myAadhaar portal without visiting a centre.",
+    "ja": "インド固有識別庁（UIDAI）は18日、死者に属するAadhaar番号3000万件（3クローレ）超を無効化したと発表した。データは戸籍登録総局、州政府、公共配給制度、銀行、社会扶助制度などから集めた。番号は再割り当てされず、なりすましや福祉給付の不正利用防止が目的。家族はセンターに行かずmyAadhaarポータルで死亡を報告できるようになった。"
+   },
+   "sources": [
+    "UIDAI / Ministry of Electronics and Information Technology",
+    "The Hindu BusinessLine",
+    "Business Today",
+    "ANI via Tribune India"
+   ]
+  },
+  {
+   "id": "ethiopia-fitch-ccc-plus-dec18",
+   "region": "Africa",
+   "place": "Addis Ababa, Ethiopia",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Fitch lifts Ethiopia out of restricted default to CCC+ after $1 billion Eurobond exchange",
+    "ja": "フィッチ、エチオピアを制限的デフォルトからCCC+へ格上げ　10億ドル債交換受け"
+   },
+   "summary": {
+    "en": "Fitch Ratings upgraded Ethiopia's long-term foreign-currency rating to CCC+ from restricted default on Dec. 18, saying relations with external commercial creditors have normalised after bondholders accepted exchanging the $1 billion Eurobond for $880 million in new notes (98.46% of principal consenting, above the 75% threshold). Fitch balanced low government debt and strong growth against low international liquidity and the domestic conflict that resumed in September 2026; it is the third agency upgrade in three days, after Moody's and S&P.",
+    "ja": "フィッチ・レーティングスは18日、エチオピアの長期外貨建て格付けを制限的デフォルトからCCC+へ引き上げた。10億ドルのユーロ債を8億8000万ドルの新債と交換する提案に元本の98.46%が同意し、75%の閾値を超えたことで、対外民間債権者との関係が正常化したと判断した。政府債務の低さと高成長の一方、国際流動性の低さと2026年9月に再燃した国内紛争をリスクに挙げた。ムーディーズ、S&Pに続き3日間で3社目の格上げ。"
+   },
+   "sources": [
+    "Fitch Ratings",
+    "Al Arabiya English",
+    "BiFinances"
+   ]
+  },
+  {
+   "id": "japan-mynapoint-leak-65139-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "MyNa Point office breach leaks 65,139 personal records; My Numbers and PINs not included",
+    "ja": "マイナポイント事務局に不正アクセス、個人情報6万5139件流出　個人番号・暗証番号は含まず"
+   },
+   "summary": {
+    "en": "The Cashless Promotion Council, which ran the secretariat for Japan's second MyNa Point programme, said on Dec. 18 that unauthorised access on Dec. 8 to its business portal leaked 65,139 confirmed personal records, including 57,795 call-centre inquiry records with names, phone numbers and email addresses, plus 5,929 payment-service change applications. My Numbers and card PINs were not held and did not leak. A further 163,808 files may contain personal information, including up to 74,472 payment-service IDs; no secondary misuse had been confirmed as of Dec. 17.",
+    "ja": "マイナポイント第2弾の事務局を担ったキャッシュレス推進協議会は18日、12月8日に事業ポータルへ不正アクセスがあり、氏名・電話番号・メールアドレスなどを含むコールセンター問い合わせ記録5万7795件、決済サービス変更申請5929件など、計6万5139件の個人情報流出が確認されたと発表した。マイナンバーとカード暗証番号は保有しておらず流出していない。ほかに個人情報を含む可能性のあるファイル16万3808件（決済サービスID最大7万4472件）が取得されたおそれがあり、17日時点で二次被害は確認されていない。"
+   },
+   "sources": [
+    "Cashless Promotion Council",
+    "Nikkei (Kyodo)",
+    "CNET Japan via Yahoo News",
+    "TBS News Dig"
+   ]
+  },
   {
    "id": "us-trump-kim-meeting-next-year-dec18",
    "region": "Asia",
