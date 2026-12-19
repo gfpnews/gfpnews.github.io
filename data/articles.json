@@ -10636,9 +10636,130 @@
    ]
   }
  ],
- "edition": "2026-12-19 17:41 JST",
+ "edition": "2026-12-19 18:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "ukraine-eu-15bn-45bn-dec19",
+   "region": "Europe",
+   "place": "Brussels, Belgium / Kyiv, Ukraine",
+   "field": "Diplomacy / War Finance",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Zelensky expects up to €1.5 billion more from EU next week, seeks €45 billion decision for 2027",
+    "ja": "ゼレンスキー氏、来週EUから最大15億ユーロ期待　2027年向け450億ユーロの決定も要求"
+   },
+   "summary": {
+    "en": "President Volodymyr Zelensky said on Dec. 19 Ukraine expects to receive €1.43–1.5 billion in EU financial assistance next week, on top of €3.5 billion in budget support recognised by European leaders, and still expects a decision on €45 billion in additional funding for 2027. He also said all EU accession negotiating clusters would be opened by year-end, Ukraine’s visa-free travel with the EU was extended two more years, and a drone-cooperation memorandum was signed with Commission President Ursula von der Leyen. The €45 billion remains an expected decision, not an approved allocation.",
+    "ja": "ゼレンスキー大統領は12月19日、欧州首脳が認めた35億ユーロの財政支援に加え、来週EUから14.3億〜15億ユーロの金融支援を受け取る見通しだと述べ、2027年向け追加450億ユーロの決定もなお求めた。EU加盟交渉の全クラスターが年末までに開かれ、EUとの査証免除が2年延長され、フォン・デア・ライエン欧州委員長とドローン協力覚書に署名したとも述べた。450億ユーロは決定待ちであり、承認済み配分ではない。"
+   },
+   "sources": [
+    "Interfax-Ukraine",
+    "1lurer.am"
+   ]
+  },
+  {
+   "id": "spain-caretaker-shield-decree-dec19",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Politics / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain’s caretaker government to extend anti-takeover and anti-bankruptcy shields by urgent decree",
+    "ja": "スペイン暫定政府、買収防衛・倒産保護を緊急政令で延長へ"
+   },
+   "summary": {
+    "en": "Spain’s caretaker government will take a single urgent decree-law to the Council of Ministers on Monday Dec. 21 extending the pandemic-era anti-takeover shield — government say over foreign stakes generally from 10% — until Dec. 31, 2027, and anti-bankruptcy protection until July 2027, alongside energy-crisis tax relief. The decree must then be validated by the new Congress, constituted Dec. 23 with a PP–Vox majority, in what is expected to be Pedro Sánchez’s last Council of Ministers.",
+    "ja": "スペイン暫定政府は12月21日（月）の閣議に緊急政令を提出し、パンデミック期に導入された買収防衛措置（原則10％以上の外国資本取得への政府審査）を2027年12月31日まで、倒産保護を2027年7月まで延長し、エネルギー危機対応の税軽減も盛り込む見通しだ。政令は、PPとVoxが過半数を占め12月23日に成立する新議会の承認が必要で、サンチェス首相最後の閣議になるとみられる。"
+   },
+   "sources": [
+    "El País",
+    "Europa Press"
+   ]
+  },
+  {
+   "id": "sudan-army-kordofan-blue-nile-dec19",
+   "region": "Africa",
+   "place": "Kordofan and Blue Nile, Sudan",
+   "field": "War / Humanitarian",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Sudan army reports advances in Kordofan and Blue Nile as senior RSF figures defect",
+    "ja": "スーダン軍、コルドファンと青ナイルで前進主張　RSF幹部離反も"
+   },
+   "summary": {
+    "en": "Sudan’s army reported fresh territorial gains in Kordofan and Blue Nile in reporting dated Dec. 19, alongside defections by senior Rapid Support Forces military and intelligence figures; the territorial claims are army assertions without independent ground verification. IOM figures cited in the reports put displacement at 439,791 people across the three Kordofan states and 257,020 in Blue Nile between Jan. 11 and Nov. 25.",
+    "ja": "スーダン軍は12月19日付報道で、コルドファンと青ナイルで新たな領地前進を主張し、即応支援部隊（RSF）の軍・情報幹部らの離反も伝えられた。領地主張は軍側の発表で、独立した現地確認はない。報道が引用したIOM統計では、1月11日から11月25日にコルドファン3州で43万9,791人、青ナイルで25万7,020人が避難している。"
+   },
+   "sources": [
+    "Addis Standard",
+    "ZenaHub"
+   ]
+  },
+  {
+   "id": "poland-tusk-cyber-orlen-tauron-dec18",
+   "region": "Europe",
+   "place": "Warsaw, Poland",
+   "field": "Security / Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Poland moves to tighten cybersecurity after attacks on Orlen and Tauron",
+    "ja": "ポーランド、オルレンとタウロンへの攻撃受けサイバー対策強化へ"
+   },
+   "summary": {
+    "en": "Prime Minister Donald Tusk announced on Dec. 18 new cybersecurity recommendations and legal changes for public institutions and state-owned companies after incidents at fuel group Orlen and energy firm Tauron. Orlen said on Dec. 18 it had restored all fuel bases affected by a cyberattack that had disrupted card payments at stations and aircraft refuelling at Warsaw Chopin Airport, while Tauron had warned on Dec. 17 of a possible leak of customer data from two sales companies.",
+    "ja": "トゥスク首相は12月18日、燃料大手オルレンとエネルギー企業タウロンの事案を受け、公的機関と国営企業向けの新たなサイバーセキュリティ勧告と法改正を発表した。オルレンは同日、給油所のカード決済やワルシャワ・ショパン空港の航空機給油を妨げたサイバー攻撃の影響を受けた全燃料基地を復旧したとし、タウロンは17日に販売会社2社からの顧客データ漏えいの可能性を警告していた。"
+   },
+   "sources": [
+    "PAP",
+    "CyberDefence24"
+   ]
+  },
+  {
+   "id": "iran-hajiabad-mosque-shooting-dec18",
+   "region": "Middle East",
+   "place": "Hajiabad, South Khorasan, Iran",
+   "field": "Crime / Public Safety",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Gunman kills worshippers near mosque in eastern Iran; toll reported rising to four",
+    "ja": "イラン東部モスク近くで銃撃、死者4人との報道も"
+   },
+   "summary": {
+    "en": "A shooting after Friday prayers in Hajiabad, Zirkuh County, South Khorasan, was initially reported on Dec. 18 as killing 2 people and wounding 10 others, with the suspect arrested and officials saying preliminary inquiries pointed to mental-health problems rather than terrorism. A later update the same day reported 4 dead and 8 injured, so the final toll is not yet settled.",
+    "ja": "南ホラーサーン州ジルクー郡ハジアバードで金曜礼拝後に起きた銃撃は12月18日当初、死者2人・負傷者10人と報じられ、容疑者は逮捕された。当局は予備調査でテロではなく精神的健康問題が示唆されるとした。同日遅くの続報では死者4人・負傷者8人とされ、最終的な犠牲者数は確定していない。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "AFP",
+    "Al Khaleej"
+   ]
+  },
+  {
+   "id": "canada-india-250bn-fdi-dec19",
+   "region": "Asia",
+   "place": "New Delhi, India / Ottawa, Canada",
+   "field": "Trade / Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Canada commits US$250 billion investment in India over 15 years, Hindu reports",
+    "ja": "カナダ、15年でインドに2,500億ドル投資約束とヒンドゥー紙"
+   },
+   "summary": {
+    "en": "Canada has committed US$250 billion in foreign direct investment in India over 15 years, The Hindu reported in its Dec. 19 front-page headlines; no second independent outlet confirming the figure was seen. Prime Minister Mark Carney separately described a Canada–India trade agreement as beneficial for workers and businesses, Amar Ujala reported the same day.",
+    "ja": "カナダは15年間でインドに2,500億ドルの直接投資を約束したと、ヒンドゥー紙が12月19日付1面見出しで報じた。この金額を裏付ける第2の独立報道は確認できていない。カーニー首相は別に、カナダ・インド貿易協定が労働者と企業に有益だと述べたとアマル・ウジャラが同日報じた。"
+   },
+   "sources": [
+    "The Hindu",
+    "Amar Ujala"
+   ]
+  },
   {
    "id": "kerch-bridge-strike-holiday-truce-dec18",
    "region": "Europe",
@@ -19678,13 +19799,14 @@
     "ja": "フランス19日動員、70都市で90件の行動予定　パリ行進禁止は裁判所も支持、警官7万人"
    },
    "summary": {
-    "en": "As of Dec. 19 morning, 90 actions were listed in 70 cities across 46 departments for the anti-cost-of-living Acte X day. On Friday evening the administrative court rejected organisers' appeal against the ban on the Paris Republique-Nation route, with a static gathering at cours de Vincennes offered instead; CGT Paris said it would not join it. Bordeaux imposed a minors' curfew from 20:00 to 06:00 Friday to Sunday, Marseille banned demonstrations department-wide, and 70,000 police and gendarmes are deployed. Turnout and arrests were not yet known on Saturday morning.",
-    "ja": "19日朝時点で70都市・46県に90件の行動が予定されている。金曜夜、行政裁判所はパリのレピュブリック―ナシオン行進禁止への不服申立てを退け、ヴァンセンヌ大通りでの静止集会が代替案とされたが、CGTパリは参加しないとした。ボルドーは未成年者の夜間外出禁止（20時―6時、金―日）、マルセイユは県内デモ禁止、全国で警官・憲兵7万人が動員されており、参加規模や逮捕者は土曜朝時点で未確定。"
+    "en": "As of Dec. 19 morning, 90 actions were listed in 70 cities across 46 departments for the anti-cost-of-living Acte X day. On Friday evening the administrative court rejected organisers' appeal against the ban on the Paris Republique-Nation route, with a static gathering at cours de Vincennes offered instead; CGT Paris said it would not join it. Bordeaux imposed a minors' curfew from 20:00 to 06:00 Friday to Sunday, Marseille banned demonstrations department-wide, and 70,000 police and gendarmes are deployed. Turnout and arrests were not yet known on Saturday morning. Organisers counted about 1,500 actions including roughly 500 demonstrations for the tenth national cost-of-living protest day, dubbed “Noël du peuple”; Interior Minister Laurent Nuñez deployed specialised units including RAID, GIGN and BRI.",
+    "ja": "19日朝時点で70都市・46県に90件の行動が予定されている。金曜夜、行政裁判所はパリのレピュブリック―ナシオン行進禁止への不服申立てを退け、ヴァンセンヌ大通りでの静止集会が代替案とされたが、CGTパリは参加しないとした。ボルドーは未成年者の夜間外出禁止（20時―6時、金―日）、マルセイユは県内デモ禁止、全国で警官・憲兵7万人が動員されており、参加規模や逮捕者は土曜朝時点で未確定。 主催者は「民衆のクリスマス」と銘打った生活費高騰への第10回全国抗議日について、デモ約500件を含む約1,500の行動を数えた。ニュネス内相はRAID、GIGN、BRIなど特殊部隊も投入した。"
    },
    "sources": [
     "Le Monde",
     "Le Figaro",
-    "AFP"
+    "AFP",
+    "i24News"
    ]
   },
   {
