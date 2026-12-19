@@ -1,6 +1,312 @@
 {
  "briefs": [
   {
+   "id": "japan-tokyo-police-stations-merge-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Society / Policing",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tokyo police to merge 14 stations into seven from October 2027, first reorganisation since 1960",
+    "ja": "警視庁、14署を7署に統合へ　1960年以来の再編、2027年10月から"
+   },
+   "summary": {
+    "en": "The Metropolitan Police Department said on Dec. 18 it will merge 14 of Tokyo 102 police stations into seven from Oct. 1, 2027, the first reorganisation since 1960, to concentrate staff against anonymous fluid crime groups and major disasters amid recruitment shortages. Including the already-decided Harajuku-Yoyogi merger, the total falls to 94; merged sites stay as branch offices for licence and lost-property services.",
+    "ja": "警視庁は12月18日、東京都内102署のうち14署を2027年10月1日から7署に統合する再編計画を発表した。統合は1960年以来で、匿流犯罪や大規模災害への対応力強化が狙い。原宿・代々木署の統合を含め94署体制となり、統合先は分庁舎として窓口業務を維持する。"
+   },
+   "sources": [
+    "Jiji (Dec. 18)",
+    "Yomiuri via Yahoo News (Dec. 18)",
+    "FNN (Dec. 19)"
+   ]
+  },
+  {
+   "id": "georgia-election-board-unconstitutional-dec17",
+   "region": "North America",
+   "place": "Atlanta, United States",
+   "field": "Courts / Elections",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Georgia Supreme Court rules party-nominee election boards unconstitutional, forcing statewide restructuring",
+    "ja": "ジョージア州最高裁、政党指名の選挙管理委員会は違憲と判断"
+   },
+   "summary": {
+    "en": "The Georgia Supreme Court ruled unanimously on Dec. 17 that requiring Fulton County commissioners to appoint political-party nominees to the election board is an unconstitutional delegation of appointment power to a private party. Boards statewide must be restructured and the State Election Board may be affected; past decisions stand but future actions face challenge until lawmakers change the rules.",
+    "ja": "ジョージア州最高裁は12月17日、フルトン郡の選挙管理委員を政党指名者から任命させる法律は民間への任命権委譲で違憲だと全会一致で判断した。州内の委員会は再編が必要で、州選挙委員会にも影響し得る。過去の決定は有効だが、法改正まで将来の決定は訴訟リスクを負う。"
+   },
+   "sources": [
+    "AP via La Nacion (Dec. 18)",
+    "Capitol Beat (Dec. 18)"
+   ]
+  },
+  {
+   "id": "china-humanoid-robot-standards-100-dec18",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China issues humanoid-robot standards blueprint: at least 100 key standards by 2028, 200+ adopters",
+    "ja": "中国、ヒューマノイドロボット標準体系指針を公表　2028年までに重要標準100件以上",
+    "zh": "中国发布人形机器人标准体系指南：2028年前完成至少100项关键标准"
+   },
+   "summary": {
+    "en": "Nine departments including MIIT issued the 2026 humanoid-robot industry standards guideline on Dec. 18, covering six areas across 50 directions. Targets: at least 100 key standards completed by 2028 and promotion in more than 200 enterprises and institutions; only six national standards have been published so far.",
+    "ja": "工業情報化部など9部門が12月18日、ヒューマノイドロボット産業標準体系建設指南（2026版）を公表した。6分野50方向で、2028年までに重要標準100件以上、普及200社・機関超が目標。公表済み国家標準はまだ6件。"
+   },
+   "sources": [
+    "Sina Finance (Dec. 18)",
+    "IT Home (Dec. 18)"
+   ]
+  },
+  {
+   "id": "vietnam-song-chanh-3-port-dec18",
+   "region": "Asia",
+   "place": "Quang Ninh, Vietnam",
+   "field": "Infrastructure",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Vietnam breaks ground on Song Chanh 3 port: 3.82 trillion dong, six berths, 12m tonnes a year",
+    "ja": "ベトナム、ソン・チャイン3港を起工　3.82兆ドン、6バース・年1,200万トン"
+   },
+   "summary": {
+    "en": "HATECO and DEEP C broke ground on Dec. 18 in Quang Yen coastal economic zone on Song Chanh 3 port, a 3,822.8 billion dong (nearly US$150 million) project on 124.65 hectares with six berths for vessels up to 50,000 DWT and capacity of about 12 million tonnes a year. Phases open in Q1 2028, Q1 2030 and Q1 2035.",
+    "ja": "HATECOとDEEP Cが12月18日、クアンニン省でソン・チャイン3港を起工した。投資額3兆8,228億ドン（約1.5億ドル）、124.65ha、5万DWT級対応6バース、年約1,200万トン。2028・2030・2035年各第1四半期に段階開業予定。"
+   },
+   "sources": [
+    "BNEWS (Dec. 18)",
+    "VnExpress (Dec. 18)"
+   ]
+  },
+  {
+   "id": "eu-uk-fishing-2027-337248t-dec18",
+   "region": "Europe",
+   "place": "Brussels, Belgium",
+   "field": "Economy / Fisheries",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EU and UK agree 2027 fishing opportunities of about 337,248 tonnes for EU fleet, worth over 1.55 billion euros",
+    "ja": "EUと英国、2027年漁獲枠で合意　EU船団分は約33万7,248トン、15.5億ユーロ超"
+   },
+   "summary": {
+    "en": "The EU and UK agreed on Dec. 18 fishing opportunities for the EU fleet in 2027 of around 337,248 tonnes, worth more than 1.55 billion euros at wholesale prices, covering more than 93 total allowable catches in the North-East Atlantic. Cod, haddock, whiting, sole and plaice in the Celtic Sea, Irish Sea and Channel remain below critical biological limits.",
+    "ja": "EUと英国は12月18日、2027年のEU船団向け漁獲機会を約33万7,248トン（卸売価格15.5億ユーロ超）、北東大西洋の93超の漁獲可能量枠で合意した。ケルト海等のタラなどは依然、生物学的限界を下回る。"
+   },
+   "sources": [
+    "European Commission (Dec. 18)",
+    "Anadolu (Dec. 18)"
+   ]
+  },
+  {
+   "id": "germany-bundesbank-forecast-2027-dec18",
+   "region": "Europe",
+   "place": "Frankfurt, Germany",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bundesbank raises German growth forecast to 1.0% in 2026 and 1.1% in 2027, but sees inflation rising to 3.2%",
+    "ja": "独連銀、成長率見通しを2026年1.0%・2027年1.1%に上方修正　インフレは3.2%へ"
+   },
+   "summary": {
+    "en": "The Bundesbank Dec. 18 forecast puts calendar-adjusted real GDP growth at 1.0% in 2026 (June: 0.5%) and 1.1% in 2027 (June: 0.8%), then 1.0% in 2028 and 0.9% in 2029. HICP inflation is seen rising from 2.7% in 2026 to 3.2% in 2027 before easing to 2.1% in 2029, with the deficit ratio climbing from 4.1% to 5.2% of GDP by 2029.",
+    "ja": "ドイツ連邦銀行は12月18日、実質GDP成長率見通しを2026年1.0%（6月0.5%）、2027年1.1%（同0.8%）に引き上げた。インフレ率は2027年に3.2%へ上昇し、財政赤字は2029年にGDP比5.2%まで拡大する見通し。"
+   },
+   "sources": [
+    "Anadolu (Dec. 18)",
+    "dpa-AFX via Ariva (Dec. 18)",
+    "Dow Jones via finanzen.at (Dec. 18)"
+   ]
+  },
+  {
+   "id": "uk-antisocial-behaviour-surge-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Society / Policing",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK government unveils antisocial-behaviour surge response, floats live facial recognition on public transport",
+    "ja": "英政府、反社会的行為への「サージ対応」発表　公共交通でのリアルタイム顔認証も検討"
+   },
+   "summary": {
+    "en": "The government announced on Dec. 18 extra police and specialist units for England and Wales communities where antisocial behaviour reaches unacceptable levels, stronger powers for mayors, councils and police chiefs, and possible live facial recognition on some public transport. It cited Rochdale (town-centre antisocial behaviour and neighbourhood crime down over 30%) and Ipswich (111 arrests, about 500,000 pounds of cocaine seized in six months); 1.5 million pounds backs an illegal-working pilot.",
+    "ja": "英政府は12月18日、反社会的行為が深刻な地域への警察増派と、公共交通でのリアルタイム顔認証導入の可能性を発表した。先行地ロッチデールでは中心部の犯罪が30%超減少、イプスウィッチでは6か月で111人逮捕としている。"
+   },
+   "sources": [
+    "GOV.UK (Dec. 18)",
+    "Britains News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "brazil-lula-flavio-dark-horse-dec18",
+   "region": "South America",
+   "place": "Sao Paulo, Brazil",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Lula says Flavio Bolsonaro fled to US fearing 'Dark Horse' film-financing probe",
+    "ja": "ルラ大統領「フラビオ氏は映画『Dark Horse』資金捜査を恐れて米国へ」",
+    "pt": "Lula diz que Flavio Bolsonaro foi aos EUA por medo de investigacao sobre filme 'Dark Horse'"
+   },
+   "summary": {
+    "en": "President Lula said on Dec. 18 in Sao Paulo that defeated rival Flavio Bolsonaro went to the United States fearing investigation into financing of \"Dark Horse\", the Jair Bolsonaro biopic. UOL reports the Supreme Court is investigating suspected corruption, money laundering and currency evasion; Flavio sought R$134 million from ex-Banco Master owner Daniel Vorcaro and admitted receiving over US$12 million, while saying no public funds were used. The motive is Lula allegation, not proven.",
+    "ja": "ルラ大統領は12月18日、フラビオ・ボルソナロ氏が伝記映画「Dark Horse」の資金捜査を恐れて米国へ逃れたと主張した。UOLによると最高裁は汚職・マネーロンダリング等を捜査中で、フラビオ氏は1億3,400万レアルを求め1,200万ドル超の受領を認めているが公的資金はないとしている。動機はルラ氏の主張で立証されていない。"
+   },
+   "sources": [
+    "UOL (Dec. 18)",
+    "Folha / Poder360 via Ground News (Dec. 18)"
+   ]
+  },
+  {
+   "id": "peru-bcrp-growth-3pct-el-nino-dec18",
+   "region": "South America",
+   "place": "Lima, Peru",
+   "field": "Economy / Climate",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru central bank cuts 2026 growth forecast to 3.0% on extraordinary El Nino",
+    "ja": "ペルー中銀、異常なエルニーニョで2026年成長見通しを3.0%に下方修正"
+   },
+   "summary": {
+    "en": "The BCRP on Dec. 18 cut its 2026 GDP growth forecast from 3.2% to 3.0%, kept 2027 at 3.0% (2028: 4.2%), and raised the combined 2026-27 El Nino hit to 2.3 points of GDP. Primary sectors are seen contracting 3.1% in 2026, fishing down 35.7%; inflation is projected to close 2026 at 6.8%, above the 1-3% target, returning to 2% in 2027.",
+    "ja": "ペルー中央準備銀行は12月18日、2026年成長見通しを3.2%から3.0%に引き下げ、2027年3.0%を維持、2026〜27年のエルニーニョ影響をGDP比2.3ポイントに上方修正した。一次産業は3.1%減、漁業35.7%減、インフレ率は目標超の6.8%で年末を迎える見通し。"
+   },
+   "sources": [
+    "RPP (Dec. 18)",
+    "EFE via ABC (Dec. 18)",
+    "El Comercio (Dec. 18)"
+   ]
+  },
+  {
+   "id": "us-harvard-foreign-students-appeal-moot-dec18",
+   "region": "North America",
+   "place": "Boston, United States",
+   "field": "Courts",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US appeals court ends Trump bid to revive Harvard foreign-student ban as proclamation expired",
+    "ja": "米控訴裁、ハーバード外国人学生禁止の復活請求を終了　布告は失効済み"
+   },
+   "summary": {
+    "en": "The Boston-based 1st Circuit held on Dec. 18 it could not review the June 2025 order blocking the Harvard foreign-student entry ban, because the six-month proclamation expired in December 2025 and was never extended, making the appeal moot (single wire chain). It left to the district judge whether the injunction should now be vacated; no new ban takes effect.",
+    "ja": "第1巡回区控訴裁は12月18日、6か月の布告が2025年12月に失効し延長されなかったため、ハーバード外国人学生入国禁止を差し止めた命令への控訴は争訟性を失ったと判断した（単一通信社系）。差止命令を取り消すかは地裁判事に委ねられ、新たな禁止は発効しない。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)"
+   ]
+  },
+  {
+   "id": "venezuela-daniella-cabello-sanctions-lifted-dec17",
+   "region": "South America",
+   "place": "Caracas, Venezuela",
+   "field": "Sanctions",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US removes Venezuela tourism minister Daniella Cabello from sanctions list",
+    "ja": "米国、ベネズエラ観光相ダニエラ・カベージョ氏を制裁リストから除外"
+   },
+   "summary": {
+    "en": "The US Treasury OFAC removed Tourism Minister Daniella Cabello Contreras, daughter of Interior Minister Diosdado Cabello, from its sanctions list on Dec. 17 with no reason given. She was designated in November 2024 with 20 other officials and became minister on Feb. 2, 2026; her father remains sanctioned.",
+    "ja": "米財務省OFACは12月17日、ダニエラ・カベージョ観光相を理由を示さず制裁リストから除外した。2024年11月に他の20人と指定され2026年2月2日に観光相就任。父の内相は制裁対象のまま。"
+   },
+   "sources": [
+    "Reuters via La Nacion (Dec. 17)",
+    "El Pais (Dec. 17)",
+    "CNN Espanol (Dec. 17)"
+   ]
+  },
+  {
+   "id": "colombia-ecopetrol-moodys-ba2-negative-dec18",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Energy / Finance",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Moody's keeps Ecopetrol at Ba2 with negative outlook over government fuel-fund arrears",
+    "ja": "ムーディーズ、エコペトロールをBa2・ネガティブ見通しで据え置き"
+   },
+   "summary": {
+    "en": "Moody's on Dec. 18 affirmed state oil company Ecopetrol (88.5% state-owned) at Ba2 with negative outlook, citing credit links to the government and uncertainty over Fuel Price Stabilisation Fund payments, with 11.4 trillion pesos (about US$3.26 billion) still receivable; 1.56 trillion pesos is due in cash by Mar. 31, 2027, later dates unfixed.",
+    "ja": "ムーディーズは12月18日、国営石油エコペトロール（政府保有88.5%）のBa2とネガティブ見通しを据え置いた。燃料価格安定化基金の未収金は11.4兆ペソ（約32.6億ドル）で、1.56兆ペソが2027年3月31日までに現金払いされるが、それ以降は未定。"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 18)",
+    "La Republica (Dec. 18)"
+   ]
+  },
+  {
+   "id": "thailand-chiang-dao-meth-275m-dec17",
+   "region": "Asia",
+   "place": "Chiang Dao, Thailand",
+   "field": "Crime",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Thai troops seize 2.75 million meth pills after Chiang Dao border firefight",
+    "ja": "タイ軍、チェンダオ国境の銃撃戦後に覚醒剤275万錠を押収"
+   },
+   "summary": {
+    "en": "Pha Muang Task Force troops exchanged fire for five to 10 minutes before dawn on Dec. 17 with 10-12 suspected couriers at Nong Waen crossing in Chiang Dao, who fled leaving 11 sacks with about 2.75 million methamphetamine pills valued at 412.5 million baht. Since Oct. 1 the task force reports 94 interceptions, 89 arrests and 74.46 million meth pills seized.",
+    "ja": "パー・ムアン部隊は12月17日未明、チェンマイ県チェンダオで運び屋とみられる10〜12人と5〜10分銃撃戦となり、逃走したグループが残した11袋から覚醒剤約275万錠（4億1,250万バーツ相当）を押収した。10月1日以降の遮断は94回・逮捕89人・覚醒剤7,445万錠超。"
+   },
+   "sources": [
+    "Nation Thailand (Dec. 18)",
+    "Daily News Thailand (Dec. 18)"
+   ]
+  },
+  {
+   "id": "gaza-khan-younis-qarara-strike-dec18",
+   "region": "Middle East",
+   "place": "Khan Younis, Gaza",
+   "field": "War",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Israeli drone strike in Mawasi al-Qarara, Khan Younis, kills one Palestinian and wounds three, medical sources say",
+    "ja": "ハンユニス西部カララでドローン攻撃、パレスチナ人1人死亡・3人負傷"
+   },
+   "summary": {
+    "en": "Palestinian medical sources said an Israeli drone strike on Dec. 18 in Mawasi al-Qarara, north-west of Khan Younis, killed Mohammed Adnan Abu Haddaf and wounded three others. Day-total reporting for Gaza on Dec. 18 conflicts (four or five dead including two children), so no reconciled total is given here.",
+    "ja": "パレスチナ医療筋によると12月18日、ハンユニス北西カララのマワーシ地区へのイスラエル軍ドローン攻撃で男性1人が死亡、3人が負傷した。同日のガザ全体の死者数は4人／5人と媒体で食い違うため、確定した合計は示さない。"
+   },
+   "sources": [
+    "Quds Net (Dec. 18)",
+    "WAFA (Dec. 18)",
+    "Fana / QNA (Dec. 18)"
+   ]
+  },
+  {
+   "id": "italy-budget-timetable-sunday-confidence-dec18",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Politics / Budget",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Italy 2027 budget slips to Sunday debate and Monday confidence vote after committee chaos over tax amnesty",
+    "ja": "イタリア2027年予算、委員会混乱で日曜審議・月曜信任投票へずれ込み"
+   },
+   "summary": {
+    "en": "The Chamber starts debating the 2027 budget at 16:00 on Sunday Dec. 20, with a confidence vote at 19:00 Monday and final vote Tuesday evening; the Senate final vote is expected Dec. 29, failing which provisional spending applies from Jan. 1. The Budget Committee was suspended repeatedly on Dec. 18 amid opposition filibuster threats over a tax-amnesty extension.",
+    "ja": "下院の2027年予算審議は12月20日日曜16時開始、月曜19時に信任投票、火曜夜に最終投票の見通し。上院の最終投票は29日想定で、年内不成立なら1月1日から暫定予算となる。18日は税恩赦延長を巡り予算委員会が度々中断した。"
+   },
+   "sources": [
+    "LaPresse (Dec. 18)",
+    "Sky TG24 via Polling Forecast (Dec. 18)"
+   ]
+  },
+  {
    "id": "spain-renfe-cyberattack-wave-dec18",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -661,28 +967,6 @@
    },
    "sources": [
     "Xinhua via China News Service (Dec. 19)"
-   ]
-  },
-  {
-   "id": "india-bjp-national-executive-dec19",
-   "region": "Asia",
-   "place": "Delhi, India",
-   "field": "Politics",
-   "date": "2026-12-19",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "India's BJP opens two-day national executive in Delhi under new president Nitin Nabin",
-    "ja": "インド与党BJP、デリーで2日間の全国執行部会議、新総裁ナビン氏主宰",
-    "hi": "भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी बैठक दिल्ली में शुरू, नए अध्यक्ष नितिन नबीन की अध्यक्षता"
-   },
-   "summary": {
-    "en": "India's ruling BJP holds its national executive and office-bearers' meeting in Delhi on Dec. 19-20, the first major organisational event under new president Nitin Nabin, with Prime Minister Narendra Modi expected to address the closing session, Hindi media reported. The meeting is expected to review strategy for the 2027 assembly elections in states including Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur, with security agencies on alert and a three-level cordon around the venue.",
-    "ja": "インド与党BJPは12月19〜20日、デリーで全国執行部・役員会議を開く。新総裁ニティン・ナビン氏の下で初の主要組織行事となり、モディ首相が閉会セッションで演説する見通しだとヒンディー語メディアが報じた。ウッタルプラデシュ、パンジャブ、ウッタラーカンド、ゴア、マニプルなど2027年の州議会選挙に向けた戦略が協議される見込みで、会場周辺には3重の警備線が敷かれている。",
-    "hi": "भारतीय जनता पार्टी 19 और 20 दिसंबर को नई दिल्ली में अपनी राष्ट्रीय कार्यकारिणी और राष्ट्रीय पदाधिकारियों की बैठक आयोजित कर रही है। नवनियुक्त अध्यक्ष नितिन नबीन की अध्यक्षता में यह पहला बड़ा संगठनात्मक कार्यक्रम होगा और प्रधानमंत्री नरेंद्र मोदी के समापन सत्र को संबोधित करने की संभावना है। बैठक में 2027 के विधानसभा चुनावों की रणनीति पर मंथन होगा।"
-   },
-   "sources": [
-    "Prabhasakshi (Dec. 18)",
-    "Navbharat Times (Dec. 18)"
    ]
   },
   {
@@ -2890,24 +3174,6 @@
     "The Hindu",
     "Business Today",
     "Times of India"
-   ]
-  },
-  {
-   "id": "korea-seoul-land-permit-zones-dec18",
-   "region": "Asia",
-   "place": "Seoul, South Korea",
-   "field": "Economy / Housing",
-   "date": "2026-12-18",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "South Korea extends land-transaction permit zones in all 25 Seoul districts and 12 Gyeonggi areas for six months to June 2027",
-    "ja": "韓国、ソウル25区と京畿道12地域の土地取引許可区域を2027年6月まで6か月延長",
-    "ko": "정부, 서울 25개 구·경기 12곳 토지거래허가구역 내년 6월까지 6개월 연장"
-   },
-   "sources": [
-    "Edaily",
-    "News1",
-    "Herald Business"
    ]
   },
   {
@@ -9506,9 +9772,227 @@
    ]
   }
  ],
- "edition": "2026-12-19 09:41 JST",
+ "edition": "2026-12-19 10:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "north-korea-party-plenum-dec18",
+   "region": "Asia",
+   "place": "Pyongyang, North Korea",
+   "field": "Politics / Defence",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "North Korea convenes key party plenary under Kim Jong Un to set 2027 direction, nuclear measures expected",
+    "ja": "北朝鮮、労働党全員会議を招集　金正恩氏が主宰、2027年方針と核戦力措置へ",
+    "ko": "북한, 노동당 전원회의 확대회의 소집…김정은 주재, 2027년 방향 논의",
+    "pt": "Coreia do Norte convoca reuniao plenaria do partido sob Kim Jong Un para definir rumos de 2027"
+   },
+   "summary": {
+    "en": "North Korea convened the Third Enlarged Plenary Meeting of the Ninth Central Committee of the Workers Party in Pyongyang on Dec. 18, presided over by Kim Jong Un, KCNA reported on Dec. 19. The meeting will review implementation of 2026 party and state policies and set the direction for 2027, including the state budget, law-enforcement roles and measures to protect people with disabilities; additional measures to strengthen nuclear forces are expected to be proposed, after Kim inspected nuclear weapons facilities on Nov. 25 and Dec. 14. No details of Kim remarks were released.",
+    "ja": "北朝鮮は12月18日、平壌で労働党中央委員会第9期第3回全員会議拡大会議を金正恩氏の主宰で招集したと、朝鮮中央通信が19日に報じた。2026年の党・国家政策の執行を点検し、国家予算、法執行機関の役割、障害者保護策を含む2027年の方向を確定する。金氏が11月25日と12月14日に核兵器施設を視察した後で、核戦力強化の追加措置も提案される見通し。金氏の発言内容は公表されていない。",
+    "ko": "북한은 12월 18일 평양에서 김정은 위원장 주재로 노동당 중앙위원회 제9기 제3차 전원회의 확대회의를 소집했다고 조선중앙통신이 19일 보도했다. 2026년 당·국가정책 집행을 점검하고 국가예산 등을 포함한 2027년 방향을 확정하며, 핵무력 강화 추가 조치도 제안될 전망이다.",
+    "pt": "A Coreia do Norte convocou em 18 de dezembro, em Pyongyang, a Terceira Reuniao Plenaria Ampliada do Nono Comite Central do Partido dos Trabalhadores, presidida por Kim Jong Un, informou a KCNA em 19 de dezembro. A reuniao revisara as politicas de 2026 e definira as prioridades de 2027, com medidas adicionais para fortalecer as forcas nucleares esperadas."
+   },
+   "sources": [
+    "KCNA via Reuters (Dec. 19)",
+    "SBS (Dec. 19)",
+    "Korea Times / Yonhap (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-polymarket-soldier-wire-fraud-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Courts / Finance",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Soldier who bet on Maduro capture convicted of wire fraud, acquitted of misusing classified information",
+    "ja": "マドゥロ拘束に賭けた米特殊部隊員、通信詐欺で有罪　機密情報悪用は無罪",
+    "es": "Soldado que aposto por la captura de Maduro, condenado por fraude electronico"
+   },
+   "summary": {
+    "en": "A Manhattan federal jury on Dec. 18 convicted Special Forces Master Sgt. Gannon Ken Van Dyke, 38, of wire fraud over more than US$400,000 won on Polymarket bets that Nicolas Maduro would be ousted, placed with about US$32,000 in 13 bets in the days before the Jan. 3 capture raid he took part in. He was acquitted of four other charges including unlawful use of confidential government information and commodities fraud. Sentencing is set for June 25; wire fraud carries up to 20 years. It is the first criminal case involving prediction markets.",
+    "ja": "マンハッタンの連邦陪審は12月18日、特殊部隊のガノン・ケン・ヴァン・ダイク曹長（38）が、自身が参加した1月3日のマドゥロ拘束作戦の数日前に約3万2,000ドルを13件賭けて40万ドル超を得た件で通信詐欺の有罪評決を出した。機密政府情報の不正使用や商品詐欺など他の4件は無罪。量刑言い渡しは6月25日で、通信詐欺の法定刑は最長20年。予測市場を巡る初の刑事事件とされる。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "CNN (Dec. 18)",
+    "Straits Times (Dec. 18)"
+   ]
+  },
+  {
+   "id": "ukraine-zaporizhzhia-kharkiv-overnight-dec19",
+   "region": "Europe",
+   "place": "Zaporizhzhia / Kharkiv, Ukraine",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian overnight attack kills 44-year-old man in Zaporizhzhia, wounds three including 5-year-old; at least four Shahed hits in Kharkiv",
+    "ja": "ザポリージャ夜間攻撃で44歳男性死亡、5歳児含む3人負傷　ハルキウにもシャヘド少なくとも4発着弾",
+    "uk": "Нічна атака на Запоріжжя: загинув 44-річний чоловік, троє поранених, серед них 5-річна дитина"
+   },
+   "summary": {
+    "en": "A Russian attack on Zaporizhzhia overnight on Dec. 19 killed a 44-year-old man and injured a 5-year-old girl, a 58-year-old man and a 60-year-old woman, acting regional head Mykhailo Semikin said; a residential building was damaged and three more houses hit. In Kharkiv, Mayor Ihor Terekhov reported at least four Shahed hits across three districts, one falling on a childrens playground in an apartment courtyard; no Kharkiv casualties were reported in these accounts.",
+    "ja": "12月19日未明のザポリージャ市へのロシア軍攻撃で44歳男性が死亡し、5歳女児、58歳男性、60歳女性が負傷したとセミキン州知事代行が発表した。集合住宅1棟が損傷し、住宅3棟にも命中した。ハルキウではテレホウ市長がシャヘド少なくとも4発の着弾を報告し、1発は集合住宅の中庭の遊び場に落下した。ハルキウの死傷者はこれらの報道では伝えられていない。"
+   },
+   "sources": [
+    "Kyiv Independent (Dec. 19)",
+    "NV (Dec. 19)",
+    "Interfax-Ukraine (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-measles-22-deaths-9210-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Health",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US measles deaths rise to 22 in 2026, cases pass 9,200 in worst outbreak in 35 years",
+    "ja": "米国の麻疹死者2026年22人に、症例9,200件超　35年で最悪の流行"
+   },
+   "summary": {
+    "en": "The CDC raised US measles-related deaths in 2026 to 22 on Dec. 18, from 17 a week earlier, with 9,210 confirmed cases across 47 jurisdictions as of Dec. 17, up 1,382 in a week. Pennsylvania reported 11 deaths, Wisconsin four, Indiana three, New York two, and Virginia and Ohio one each; 930 people, 10% of confirmed cases, have been hospitalised. Only three measles deaths were reported in all of 2025.",
+    "ja": "米CDCは12月18日、2026年の麻疹関連死者を1週間前の17人から22人に引き上げた。12月17日時点の確定症例は47管轄区で9,210件、1週間で1,382件増。死者はペンシルベニア州11人、ウィスコンシン州4人、インディアナ州3人、ニューヨーク州2人、バージニア州とオハイオ州各1人。入院は確定症例の10%に当たる930人。2025年通年の麻疹死者は3人だった。"
+   },
+   "sources": [
+    "Reuters (Dec. 18)",
+    "CIDRAP (Dec. 18)",
+    "ContagionLive / CDC (Dec. 18)"
+   ]
+  },
+  {
+   "id": "korea-public-debt-1912tn-dec18",
+   "region": "Asia",
+   "place": "Sejong, South Korea",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea public-sector debt tops 1,900 trillion won for first time, 71.4% of GDP",
+    "ja": "韓国公共部門債務、初の1,900兆ウォン突破　GDP比71.4%で過去最高",
+    "ko": "공공부문 부채 첫 1,900조 돌파, GDP 대비 71.4% 역대 최고"
+   },
+   "summary": {
+    "en": "Public-sector debt including state firms reached 1,912.3 trillion won at end-2025, up 173.7 trillion won in a year, the Ministry of Planning and Budget said on Dec. 18; the ratio to GDP rose 3.6 points to 71.4%, above 70% for the first time and past the previous record 69.5% in 2023. General government debt alone passed 1,400 trillion won at 1,427 trillion, 53.3% of GDP, also a record.",
+    "ja": "企画予算処は12月18日、公企業を含む2025年末の公共部門債務が前年比173.7兆ウォン増の1,912.3兆ウォンとなり、GDP比は3.6ポイント上昇して71.4%と、初めて70%を超え2023年の69.5%を上回る過去最高になったと発表した。一般政府債務だけでも初めて1,400兆ウォンを超える1,427兆ウォン、GDP比53.3%で過去最高。"
+   },
+   "sources": [
+    "Newsis (Dec. 18)",
+    "JoongAng (Dec. 18)",
+    "Seoul Economic Daily (Dec. 18)"
+   ]
+  },
+  {
+   "id": "korea-bok-relocation-rally-lee-dec18",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics / Economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "About 1,400 Bank of Korea staff rally against headquarters relocation; Lee tells them to cooperate",
+    "ja": "韓国銀行職員約1,400人が本店地方移転に反対集会、李大統領は協力を要請",
+    "ko": "한국은행 직원 약 1,400명, 본점 지방 이전 반대 집회…이 대통령 협력 요청"
+   },
+   "summary": {
+    "en": "About 1,400 Bank of Korea employees (union estimate, over half of roughly 2,500 total staff) rallied near Cheong Wa Dae on Dec. 18 against moving the headquarters out of Seoul, the first street rally since November 1997; the union is pushing a strike vote. President Lee Jae-myung, in the US, posted on Dec. 19 that relocation of public institutions is unavoidable for balanced development and policy independence is no exception, ahead of the government Dec. 23 second relocation plan covering some 350 institutions.",
+    "ja": "韓国銀行職員約1,400人（労組推計、全職員約2,500人の半数超）が12月18日、青瓦台近くで本店地方移転反対集会を開いた。街頭集会は1997年11月以来29年ぶりで、労組はスト投票も推進している。訪米中の李在明大統領は12月19日、公共機関移転は国土均衡発展のため不可避で政策独立性も例外にならないと投稿した。政府は12月23日に約350機関を対象とする第2次移転計画を発表予定。"
+   },
+   "sources": [
+    "Kyeonggi (Dec. 18)",
+    "JoongAng (Dec. 18)",
+    "Edaily (Dec. 18)",
+    "Asiae (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-defence-industry-strategy-1tn-dec18",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Defence / Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan compiles first defence-industry strategy, targets about 1 trillion yen in equipment transfers around FY2035",
+    "ja": "日本、初の防衛産業基盤戦略を策定　2035年度頃に装備移転約1兆円目標"
+   },
+   "summary": {
+    "en": "The government compiled its first defence industry foundation strategy on Dec. 18 alongside the revised security documents, setting a first numerical target of about 1 trillion yen in defence equipment transfers around fiscal 2035. A new independent administrative institution to support firms starts with about 300 staff, rising to about 600 in five years, with 9.5 billion yen in fiscal-loan funding requested for next fiscal year.",
+    "ja": "政府は12月18日、安保3文書改定にあわせ初の防衛産業基盤戦略を策定し、2035年度頃に防衛装備移転約1兆円という初の数値目標を設定した。新設の独立行政法人は約300人体制で発足し5年後に約600人規模、来年度は財政投融資95億円を要求する。"
+   },
+   "sources": [
+    "Asahi (Dec. 18)",
+    "Jiji via Nippon.com (Dec. 18)"
+   ]
+  },
+  {
+   "id": "indonesia-ieu-cepa-jan1-trade30-dec18",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Trade",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia-EU pact to take effect Jan. 1, 2027; Jakarta targets 30% trade rise to US$25.39bn",
+    "ja": "インドネシア・EU協定、2027年1月1日発効へ　貿易30%増・253.9億ドル目標"
+   },
+   "summary": {
+    "en": "Coordinating Minister Airlangga Hartarto said on Dec. 18 the IEU-CEPA will provisionally apply from Jan. 1, 2027, after the European Parliament approved it on Dec. 16 (448 votes, 70.2% for the cover agreement) and Indonesia ratified by presidential regulation. From day one 90.4% of Indonesian tariff lines get zero EU duty; Jakarta targets 2027 bilateral trade of US$25.39 billion, about 30% above the US$19.6 billion projected without the pact.",
+    "ja": "アイルランガ経済担当調整相は12月18日、IEU-CEPAが2027年1月1日から暫定適用されると発表。欧州議会は12月16日に承認（包括協定448票・70.2%）、インドネシアも大統領令で批准済み。発効初日からインドネシア産品の90.4%の品目がEU関税ゼロとなり、2027年貿易額253.9億ドル（協定なし想定196億ドル比約30%増）を目標とする。"
+   },
+   "sources": [
+    "ANTARA (Dec. 18)",
+    "InvestorTrust (Dec. 18)"
+   ]
+  },
+  {
+   "id": "peru-mape-law-reinfo-closure-dec18",
+   "region": "South America",
+   "place": "Lima, Peru",
+   "field": "Mining / Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Peru promulgates MAPE small-mining law, closes Reinfo registry on Dec. 31",
+    "ja": "ペルー、小規模鉱業法MAPEを公布　Reinfo登録は12月31日で終了",
+    "es": "Peru promulga la ley MAPE de pequena mineria y cierra el registro Reinfo el 31 de diciembre"
+   },
+   "summary": {
+    "en": "President Keiko Fujimori promulgated the Small-Scale and Artisanal Mining Law (MAPE) on Dec. 18; the Reinfo formalisation registry closes definitively on Dec. 31, 2026, with a non-extendable one-year adjustment period through Dec. 31, 2027 only for operators with valid registration, aiming to formalise about 31,000 miners. Illegal mining carries 5-8 years in prison and illicit mineral trafficking 6-9 years; the Senate approved the text 40-13 on Dec. 12.",
+    "ja": "ケイコ・フジモリ大統領は12月18日に小規模・零細鉱業法（MAPE）を公布した。正式化登録Reinfoは2026年12月31日に完全終了し、有効な登録を持つ事業者のみ2027年末までの延長不可の調整期間が与えられ、約3万1,000人の正式化を目指す。違法採掘は懲役5〜8年、違法鉱物取引は6〜9年。法案は12月12日に上院を40対13で通過した。"
+   },
+   "sources": [
+    "El Peruano (Dec. 18)",
+    "El Comercio (Dec. 18)",
+    "EFE via Infobae (Dec. 18)"
+   ]
+  },
+  {
+   "id": "nigeria-inec-54-officials-suspended-dec18",
+   "region": "Africa",
+   "place": "Abuja, Nigeria",
+   "field": "Politics / Elections",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nigeria's INEC suspends 54 officials in 10 states over voter-register irregularities, bars them from 2027 polls",
+    "ja": "ナイジェリア選管、選挙人名簿不正で10州54職員を停職　2027年選挙業務からも排除"
+   },
+   "summary": {
+    "en": "INEC said it has suspended 54 permanent and ad hoc personnel across 10 states over alleged voter-registration manipulation, referred them to police and barred them from 2027 election duties. It also removed 4,026,443 invalid records, cutting the register from 103,428,715 to 100,679,324 ahead of presidential and National Assembly polls on Jan. 16, 2027 and governorship polls on Feb. 6.",
+    "ja": "ナイジェリア独立国家選挙委員会（INEC）は、選挙人登録操作の疑いで10州の職員54人を停職・警察送致し、2027年選挙業務から外したと発表した。無効記録402万6,443件を削除し、名簿は1億428万7,715人から1億67万9,324人になった。2027年1月16日に大統領・国会選挙、2月6日に知事選挙が予定される。"
+   },
+   "sources": [
+    "Punch (Dec. 18)",
+    "Vanguard (Dec. 18)",
+    "Blueprint (Dec. 18)"
+   ]
+  },
   {
    "id": "romania-sulina-three-ships-drones-dec18",
    "region": "Europe",
@@ -9521,12 +10005,13 @@
     "ja": "ルーマニア沖スリナで商船3隻にドローン命中、タンカー船長行方不明、戦闘機6機緊急発進"
    },
    "summary": {
-    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made.",
-    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。"
+    "en": "Romanian officials said drones struck three merchant ships in two waves on Dec. 18 near Sulina on the Black Sea. The Panama-flagged tanker Oris Sofi, with 14 crew, was hit about 13km southeast of Sulina and caught fire; 13 crew were brought ashore, one injured, the captain was missing and firefighting was abandoned. The Togo-flagged GMA Sultan could not be reached by radio, while the Cyprus-flagged Queen B II's 13 crew - three Russians and 10 Azerbaijanis - were safe. All three had sailed from Turkish ports toward Danube ports. Romania scrambled six fighter jets and logged seven aerial targets; no attribution was made. Search continued overnight into Dec. 19 with the captain still officially missing; reports of an afternoon rescue were unconfirmed. The GMA Sultan had 16 crew (15 Syrians and one Egyptian), fire aboard and radio contact lost, with a rescue vessel dispatched.",
+    "ja": "ルーマニア当局によると12月18日、黒海沿岸スリナ近海で2波にわたり商船3隻にドローンが命中した。乗員14人のパナマ船籍タンカーOris Sofiはスリナ南東約13キロで被弾して炎上し、13人が上陸（1人負傷）、船長が行方不明で消火は断念された。トーゴ船籍GMA Sultanとは無線連絡が取れず、キプロス船籍Queen B IIの乗員13人（ロシア人3人、アゼルバイジャン人10人）は無事だった。3隻ともトルコの港からドナウ川の港へ向かっていた。ルーマニアは戦闘機6機を緊急発進させ、空中目標7つを記録した。攻撃主体は特定されていない。 捜索は12月19日未明まで続き、船長は公式には行方不明のまま。午後に救助されたとの報道は未確認。GMA Sultanは乗員16人（シリア人15人、エジプト人1人）で火災が発生し無線連絡が取れず、救助船が派遣された。"
    },
    "sources": [
     "Al Jazeera (Dec. 18)",
-    "Reuters via Arab News (Dec. 18)"
+    "Reuters via Arab News (Dec. 18)",
+    "Reuters (Dec. 18)"
    ]
   },
   {
@@ -10068,8 +10553,8 @@
     "ar": "إعلام فلسطيني: مقتل فتيين في غارة على غزة؛ والجيش الإسرائيلي يقول إن مشتبهين عبروا خط وقف إطلاق النار"
    },
    "summary": {
-    "en": "Palestinian media reported that an Israeli strike in the Shejaiya area east of Gaza City on Dec. 18 killed two boys aged 15 and 13, identified as Siraj Hamada Abu Bayed and Ziad Khaled Jundiya. The IDF said it struck several suspects who crossed the Yellow Line ceasefire boundary and acted in a suspicious manner posing a threat to troops. Separately, Anadolu reported a 19-year-old wounded by Israeli fire in Beit Lahia and a man moderately wounded east of Deir al-Balah the same day, with heavy fire in Khan Younis and no casualties reported there. Gaza's Health Ministry put Palestinian deaths since the October 2025 ceasefire at 1,788, with 6,480 wounded.",
-    "ja": "パレスチナメディアによると、12月18日にガザ市東部シェジャイヤ地区へのイスラエルの攻撃で15歳と13歳の少年2人が死亡した。イスラエル軍は、停戦境界のイエローラインを越え、部隊に脅威を与える不審な行動をした複数の容疑者を攻撃したと発表した。アナドル通信は同日、ベイトラヒヤで19歳が、デイルアルバラ東部で男性がイスラエル軍の銃撃で負傷し、ハンユニスでも激しい銃撃があったが死傷者は報告されていないと伝えた。ガザ保健省によると、2025年10月の停戦以降のパレスチナ人の死者は1,788人、負傷者は6,480人。",
+    "en": "Palestinian media reported that an Israeli strike in the Shejaiya area east of Gaza City on Dec. 18 killed two boys aged 15 and 13, identified as Siraj Hamada Abu Bayed and Ziad Khaled Jundiya. The IDF said it struck several suspects who crossed the Yellow Line ceasefire boundary and acted in a suspicious manner posing a threat to troops. Separately, Anadolu reported a 19-year-old wounded by Israeli fire in Beit Lahia and a man moderately wounded east of Deir al-Balah the same day, while Palestinian medical sources separately reported a drone strike in Mawasi al-Qarara, Khan Younis, killing one man and wounding three, and a 33-day-old baby died from severe cold, the third child cold death this winter. Gaza's Health Ministry put Palestinian deaths since the October 2025 ceasefire at 1,788, with 6,480 wounded.",
+    "ja": "パレスチナメディアによると、12月18日にガザ市東部シェジャイヤ地区へのイスラエルの攻撃で15歳と13歳の少年2人が死亡した。イスラエル軍は、停戦境界のイエローラインを越え、部隊に脅威を与える不審な行動をした複数の容疑者を攻撃したと発表した。アナドル通信は同日、ベイトラヒヤで19歳が、デイルアルバラ東部で男性がイスラエル軍の銃撃で負傷し、パレスチナ医療筋は別に、ハンユニス西部カララのドローン攻撃で男性1人が死亡・3人が負傷し、生後33日の乳児が厳しい寒さで死亡して今冬の子どもの寒さによる死者は3人になったと伝えた。ガザ保健省によると、2025年10月の停戦以降のパレスチナ人の死者は1,788人、負傷者は6,480人。",
     "ar": "أفاد إعلام فلسطيني بأن غارة إسرائيلية في منطقة الشجاعية شرق مدينة غزة في 18 ديسمبر قتلت فتيين يبلغان 15 و13 عاما. وقال الجيش الإسرائيلي إنه استهدف عدة مشتبهين عبروا الخط الأصفر لوقف إطلاق النار وتصرفوا بطريقة مريبة شكلت تهديدا للقوات. وذكرت الأناضول إصابة شاب يبلغ 19 عاما في بيت لاهيا ورجل شرق دير البلح في اليوم نفسه. وقالت وزارة الصحة في غزة إن عدد القتلى الفلسطينيين منذ وقف إطلاق النار في أكتوبر 2025 بلغ 1,788، والجرحى 6,480."
    },
    "sources": [
@@ -10184,14 +10669,13 @@
     "es": "Wall Street cierra al alza por tercer dia seguido tras la subida del Banco de Japon"
    },
    "summary": {
-    "en": "US stocks closed higher on Friday Dec. 18 for a third straight session, Yahoo Finance figures carried by two outlets showed: the S&P 500 rose 1.46% to 7,301.69, the Nasdaq Composite gained 1.92% to 24,888.18 and the Dow Jones Industrial Average added 601.40 points, or 1.23%, to 49,575.19. Reuters reported indexes more than 1% higher during the session as the yen recovered from a four-month low after the Bank of Japan's expected rate hike to 1.5% before paring gains. One market roundup published different closing levels, so the exact figures await a wire close.",
-    "ja": "12月18日の米国株は3日続伸で引けた。2媒体が伝えたYahoo Financeの数値では、S&P500は1.46%高の7,301.69、ナスダック総合は1.92%高の24,888.18、ダウ平均は601.40ドル（1.23%）高の49,575.19。ロイターによると、日銀の予想通りの1.5%への利上げ後に円が4か月ぶり安値から持ち直す中、指数は取引時間中1%超上昇した。別の市場まとめは異なる終値を公表しており、正確な数値は通信社の確定値を待つ。",
+    "en": "US stocks closed higher on Friday Dec. 18 for a third straight session, wire figures showed: the Dow rose 600.84 points (1.23%) to 49,574.63, the S&P 500 gained 104.73 (1.46%) to 7,301.33 and the Nasdaq added 468.00 (1.92%) to 24,888.18, as the yen recovered after the Bank of Japan rate hike to 1.5%. Over three sessions the S&P 500 rose 5.9% and the Nasdaq 7.7%, their best runs since April 2025. Earlier provisional figures differed slightly and are superseded.",
+    "ja": "12月18日の米国株は3日続伸で引けた。通信社の確定値ではダウ平均が600.84ドル（1.23%）高の49,574.63、S&P500が104.73（1.46%）高の7,301.33、ナスダック総合が468.00（1.92%）高の24,888.18。3日間でS&P500は5.9%、ナスダックは7.7%上昇し2025年4月以来の伸び。暫定値とはわずかに異なり、こちらが確定値。",
     "es": "Las acciones estadounidenses cerraron al alza el viernes 18 de diciembre por tercera sesion consecutiva, segun cifras de Yahoo Finance recogidas por dos medios: el S&P 500 subio 1,46% hasta 7.301,69, el Nasdaq gano 1,92% hasta 24.888,18 y el Dow Jones sumo 601,40 puntos, o 1,23%, hasta 49.575,19. Reuters informo de indices mas de 1% arriba durante la sesion. Un resumen de mercado publico niveles de cierre distintos, por lo que las cifras exactas esperan la confirmacion de una agencia."
    },
    "sources": [
-    "Yahoo Finance via Cranes Financial News (Dec. 18)",
-    "Yahoo Finance via The BoomBust (Dec. 18)",
-    "Reuters intraday (Dec. 18)"
+    "Reuters via CNA (Dec. 18)",
+    "Xinhua (Dec. 19)"
    ]
   },
   {
@@ -11077,8 +11561,8 @@
     "ko": "일본 기상청, 홋카이도 앞바다 규모 7.4 지진 후 후발지진 주의정보 발표…182개 지자체 1주일 경계"
    },
    "summary": {
-    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi). JR Hokkaido said it would suspend Hanasaku Line trains between Kushiro and Nemuro and Senmo Line trains between Kushiro and Midori from the first train until 13:40 on Dec. 19, cancelling 10 trains (Hokkaido Shimbun, single source for the train count). If no further major quake occurs, the advisory call ends at 22:00 on Dec. 25 (Nikkei). JR Hokkaido suspended Hanawa-line and Senmo-line services for safety checks, cancelling 10 trains on Dec. 19 with suspensions until 13:40. No injuries were reported; part of the ceiling fell at Nakashibetsu town hall, which recorded lower 5, and no abnormalities were found at the Higashidori or Tomari nuclear plants. The advisory is the third since its creation in December 2022.",
-    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。 JR北海道は19日始発から13時40分まで花咲線の釧路―根室間と釧網線の釧路―緑間で運転を見合わせ、10本を運休するとした（北海道新聞、運休本数は単独報道）。新たな大地震がなければ注意の呼びかけは25日22時に終了する（日本経済新聞）。JR北海道は安全点検のため花咲線と釧網線の運転を見合わせ、19日は10本を運休し13時40分まで見合わせる。けが人の報告はなく、震度5弱の中標津町役場では天井の一部が落下した。東通原発と泊原発に異常はなかった。注意情報の発表は2022年12月の新設以来3回目。"
+    "en": "A preliminary magnitude 7.2 earthquake struck off eastern Hokkaido at about 21:55 JST on Dec. 18 at a depth of 40 km, with maximum intensity upper 5 on Japan's 0-7 scale in Betsukai and lower 5 in Nemuro and other municipalities. The Japan Meteorological Agency issued no tsunami warning or advisory and said there was no tsunami danger. No casualties or property damage had been reported in initial coverage; checks were continuing. As of 22:30 JST no casualties or damage had been reported to Hokkaido authorities or police; Nemuro city was checking two reports of collapsed building walls, part of a ceiling fell at Nakashibetsu town hall, JR Nemuro and Senmo line trains were delayed, and no abnormality was found at the Higashidori nuclear plant in Aomori or the Tomari plant, officials and local media said. The Meteorological Agency said it was examining whether the quake meets the criteria for a Hokkaido-Sanriku offshore follow-up earthquake advisory and would brief at midnight; it was Hokkaido's first upper-5 intensity since April 2026, and the government set up a liaison office at the prime minister's crisis management centre. At 00:15 JST on Dec. 19 the Meteorological Agency and the disaster-prevention agency issued a Hokkaido-Sanriku offshore follow-up earthquake advisory, saying the chance of a larger quake is higher than usual and urging one week of vigilance across 182 municipalities in seven prefectures from Hokkaido to Chiba, without calling for blanket pre-evacuation. It is the third such advisory, after December 2025 and April 2026; a hypothetical follow-up megaquake could reach magnitude 9 class. The agency stressed the information is highly uncertain: worldwide, a large follow-up within a week of an M7-class quake occurs roughly once in 100 cases. JR Hokkaido suspended Hanawa-line Kushiro-Nemuro and Senmo-line Kushiro-Midori services from the first trains until 13:40 on Dec. 19, cancelling 10 trains for safety checks, with still no injuries reported and no blackouts or Tomari plant abnormality. Magnitude figures differ by source: Hokkaido Shimbun and Nikkei give M7.2 at about 40 km depth, while Asahi and Sanyo give a provisional M7.4 at 52 km. If no major quake follows, the vigilance call ends at 22:00 on Dec. 25, the agency said; no injuries, blackouts or Tomari plant abnormality had been reported by early Dec. 19. Correction Dec. 19: Kyodo reported at 02:05 JST that the Meteorological Agency upgraded the quake from the initial M7.2 to M7.4 and revised the depth from 40 km to 52 km, matching the provisional Asahi and Nikkei figures; Hokkaido Shimbun had kept M7.2 at about 40 km in its 01:41 update. No injuries had been reported overnight. Minor damage was reported overnight: part of a ceiling fell at Nakashibetsu town hall with no injuries, a five-storey apartment block in the town had a displaced communal hot-water pipe venting steam, and Nemuro city received two reports of collapsed building walls that were still being verified, with no human-casualty reports (Hokkaido Shimbun, Asahi). JR Hokkaido said it would suspend Hanasaku Line trains between Kushiro and Nemuro and Senmo Line trains between Kushiro and Midori from the first train until 13:40 on Dec. 19, cancelling 10 trains (Hokkaido Shimbun, single source for the train count). If no further major quake occurs, the advisory call ends at 22:00 on Dec. 25 (Nikkei). JR Hokkaido suspended Hanawa-line and Senmo-line services for safety checks, cancelling 10 trains on Dec. 19 with suspensions until 13:40. No injuries were reported; part of the ceiling fell at Nakashibetsu town hall, which recorded lower 5, and no abnormalities were found at the Higashidori or Tomari nuclear plants. The advisory is the third since its creation in December 2022. The government held an inter-ministry disaster-alert meeting from 1:45 a.m. on Dec. 19; the disaster minister urged residents of the 182 target municipalities to secure furniture and be ready to evacuate immediately for about a week while continuing daily life calmly.",
+    "ja": "12月18日21時55分ごろ、北海道東方沖の深さ40kmを震源とするマグニチュード7.2の地震があり、別海町で震度5強、根室市などで震度5弱を観測した。気象庁は津波警報・注意報を出さず、津波の心配はないとした。初期報道では死傷者や建物被害は確認されておらず、確認が続いている。22時30分時点で道や道警に死傷者・被害の報告はなく、根室市は建物の壁が崩れたとの情報2件を確認中、中標津町役場では天井の一部が落ち、JR根室線・釧網線に遅れが出た。青森県の東通原発と泊原発に異常は確認されていない。気象庁は北海道・三陸沖後発地震注意情報の基準を満たすか精査中とし、19日午前0時から会見する。北海道で震度5強は2026年4月以来で、政府は首相官邸危機管理センターに官邸連絡室を設置した。気象庁と防災庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表し、平常時より大きな地震の可能性が高まっているとして、北海道から千葉県までの7道県182市町村に今後1週間の警戒を呼びかけた。一律の事前避難は求めていない。注意情報の発表は2025年12月、2026年4月に続き3度目で、想定される後発の巨大地震はM9クラスに達する可能性がある。気象庁は極めて不確実性が高い情報だとし、世界的にM7級の地震から1週間以内に大規模な後発地震が起きるのは100回に1回程度だとしている。JR北海道は12月19日、始発から13時40分まで花咲線釧路―根室間と釧網線釧路―緑間の運転を見合わせ、安全点検のため列車計10本を運休する。けが人の報告は依然なく、停電や泊原発の異常も確認されていない。規模は情報源で異なり、北海道新聞・日経はM7.2・深さ約40キロ、朝日・山陽は暫定値M7.4・深さ52キロとしている。巨大地震が続かなければ、警戒の呼びかけは12月25日22時に終了すると気象庁は説明した。12月19日未明時点でけが人、停電、泊原発の異常の報告はない。 共同通信は19日2時5分、気象庁が規模を当初のM7.2からM7.4へ、深さを40キロから52キロへ修正したと報じた。朝日・日経の暫定値と一致し、北海道新聞は1時41分更新時点でM7.2・約40キロとしていた。未明時点でけが人の報告はない。 未明には軽微な被害も報告された。中標津町役場で天井の一部が落下（けが人なし）、同町の5階建て集合住宅で共用給湯管がずれ蒸気が噴出、根室市では建物の壁が崩れたとの情報2件が確認中だった。人的被害の報告はない（北海道新聞・朝日新聞）。 JR北海道は19日始発から13時40分まで花咲線の釧路―根室間と釧網線の釧路―緑間で運転を見合わせ、10本を運休するとした（北海道新聞、運休本数は単独報道）。新たな大地震がなければ注意の呼びかけは25日22時に終了する（日本経済新聞）。JR北海道は安全点検のため花咲線と釧網線の運転を見合わせ、19日は10本を運休し13時40分まで見合わせる。けが人の報告はなく、震度5弱の中標津町役場では天井の一部が落下した。東通原発と泊原発に異常はなかった。注意情報の発表は2022年12月の新設以来3回目。 政府は12月19日午前1時45分から関係府省庁の災害警戒会議を開催し、防災相は対象182自治体の住民に約1週間、家具固定と即時避難の備えをしながら冷静に日常生活を続けるよう呼びかけた。"
    },
    "sources": [
     "NHK WORLD-JAPAN (Dec. 18)",
@@ -11094,7 +11578,8 @@
     "Nikkei (Dec. 19)",
     "Kyodo News (Dec. 19)",
     "Hokkaido Shimbun (Dec. 19)",
-    "Nikkei (Dec. 19)"
+    "Nikkei (Dec. 19)",
+    "47NEWS (Dec. 19)"
    ]
   },
   {
@@ -16424,22 +16909,24 @@
    "region": "Americas",
    "place": "Ascension, Huancavelica, Peru",
    "field": "Disaster",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tag": "ONGOING",
    "headline": {
-    "en": "Peru Huancavelica landslide toll rises to 19 dead, 15 missing; 9 injured",
-    "ja": "ペルー・ワンカベリカ地滑り、死者19人・行方不明15人に　負傷9人",
+    "en": "Peru Huancavelica landslide toll rises to 21 dead, 13 missing; 60-day emergency declared",
+    "ja": "ペルー・ワンカベリカ土砂災害、死者21人に　13人不明、60日間の非常事態宣言",
     "es": "Suben a 19 los muertos por deslizamiento en Huancavelica, Perú; 15 desaparecidos y 9 heridos"
    },
    "summary": {
-    "en": "The death toll from the Dec. 16 evening mud-and-rock slide at Quinta Boliviana, Ascensión, rose from 13 to 19 on Dec. 17, with 15 missing and 9 injured, regional health director Wendy Pompilio said; three children and two adolescents are among the dead and two bodies remain unidentified. About 60 homes were affected; Indeci's preliminary count lists 23 homes destroyed, 54 damaged and 500m of local road hit, while Pompilio put the displaced at 169 against Indeci's 68 displaced plus 127 affected — figures not yet reconciled. More than 300 police plus an armed-forces USAR team are searching. The injured count was revised down from an earlier 12 to 9. The government declared a 60-day state of emergency in Ascensión district by Supreme Decree 160-2026-PCM, classed as a level-4 emergency, RPP and Andina reported Dec. 18; missing counts still differ between officials (13 to 15).",
-    "ja": "16日夕方アセンシオンのキンタ・ボリビアーナで起きた土石流の死者は17日に13人から19人へ増え、行方不明15人、負傷9人となった（州保健局長ウェンディ・ポンピリオ氏）。死者には子ども3人と未成年2人が含まれ、2人の身元が未確認。約60戸が被災し、Indeci暫定集計では全壊23戸・損壊54戸・生活道路500m。被災者数は169人との発表と、Indeciの避難68人＋影響127人で食い違う。警察300人超と軍USAR部隊が捜索中。負傷者数は当初の12人から9人に修正された。政府は最高政令160-2026-PCMでアセンシオン地区に60日間の非常事態を宣言し、レベル4の緊急事態と位置付けた（RPP・アンディーナ、12月18日）。行方不明者数は当局間で13〜15人と食い違う。"
+    "en": "The toll from the Dec. 16 mud-and-rock slide at Quinta Boliviana, Ascension, rose to 21 dead on Dec. 18, with 13 missing (COER figure; one report says 11), 9 injured, 190 people left homeless and 132 affected; 40 homes were destroyed and 40 declared uninhabitable. The government declared a 60-day state of emergency in Ascension by Supreme Decree 160-2026-PCM.",
+    "ja": "12月16日にアセンシオン地区キンタ・ボリビアーナで起きた土砂災害の死者は12月18日に21人、不明13人（COER発表、11人とする報道もあり）、負傷9人、住居を失った人190人、被災132人となった。住宅40棟が全壊、40棟が居住不能。政府は最高政令160-2026-PCMで60日間の非常事態を宣言した。"
    },
    "sources": [
     "EFE via ABC Color",
     "EFE via Infobae",
     "RPP (Dec. 18)",
-    "Andina (Dec. 18)"
+    "Andina (Dec. 18)",
+    "EFE via Swissinfo (Dec. 18)",
+    "Reuters (Dec. 18)"
    ]
   },
   {
