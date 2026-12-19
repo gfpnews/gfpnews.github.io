@@ -1,6 +1,56 @@
 {
  "briefs": [
   {
+   "id": "brazil-lula-amendments-robbery-dec18",
+   "region": "South America",
+   "place": "Sao Bernardo do Campo, Brazil",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula calls record R$68.7 billion in congressional amendments 'a robbery' after 2027 budget passes",
+    "ja": "ルーラ大統領、2027年予算の議員修正枠687億レアルを「強奪」と批判",
+    "pt": "Lula critica R$ 68,7 bi em emendas do Congresso: 'Um assalto'"
+   },
+   "sources": [
+    "UOL Noticias",
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "china-waico-first-plenary-dec19",
+   "region": "Asia",
+   "place": "Shanghai, China",
+   "field": "Technology",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "China-led WAICO holds first council plenary in Shanghai; no outcome document released yet",
+    "ja": "中国主導のWAICO、上海で初の理事会全体会合　成果文書は未公表"
+   },
+   "sources": [
+    "China Foreign Ministry via Xinhua",
+    "MonoScoops",
+    "Digital Marketing Observer"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-day3-281-6-dec19",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Adelaide Test day 3: Australia 281-6 replying to New Zealand's 384, Nathan Smith takes five wickets",
+    "ja": "アデレード・テスト3日目、オーストラリア281-6　NZの384を追う、スミス5ウィケット"
+   },
+   "sources": [
+    "News18 live",
+    "Reuters"
+   ]
+  },
+  {
    "id": "korea-yonsei-student-assembly-dec19",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -298,46 +348,6 @@
    ]
   },
   {
-   "id": "us-cfp-byu-indiana-halftime-dec18",
-   "region": "North America",
-   "place": "Provo, Utah, United States",
-   "field": "Sport",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "BYU leads defending champion Indiana 31-21 late in CFP opener (not yet final)",
-    "ja": "CFP初戦、BYUが前回王者インディアナに終盤31-21とリード（終了未確認）"
-   },
-   "summary": {
-    "en": "No. 8 BYU led No. 9 Indiana 28-14 at halftime and into the third quarter in Provo. Faletau Satuala opened the scoring with a 99/100-yard pick-six — sources differ on yardage, reported as a CFP-record longest pick-six — before Bear Bachmeier threw TDs to Kyler Kasper (13 yd) and Noah Moeaki (1 yd). The winner faces No. 1 Georgia in the Peach Bowl on Jan. 1. Late update: BYU led 31-21 with 2:00 left in the fourth quarter; final score not yet confirmed.",
-    "ja": "第8シードBYUが第9シード・インディアナに前半28-14。第1Q、サトゥアラの99〜100ヤードのインターセプト・リターンTD（CFP最長記録と報道、ヤード数は出典間で差）で先制し、バクマイヤーがカスパー13ヤード、モエアキ1ヤードへTDパス。勝者は1月1日ピーチボウルで第1シード・ジョージアと対戦。 終盤続報：第4Q残り2分で31-21。最終スコアは未確認。"
-   },
-   "sources": [
-    "USA TODAY live (Dec. 18)",
-    "IndyStar live (Dec. 18)"
-   ]
-  },
-  {
-   "id": "canada-mls-cup-whitecaps-revolution-live-dec18",
-   "region": "North America",
-   "place": "Vancouver, Canada",
-   "field": "Sport",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Vancouver leads New England 1-0 in stoppage time in MLS Cup (not yet final)",
-    "ja": "MLSカップ、バンクーバーが後半アディショナルタイムで1-0リード（終了未確認）"
-   },
-   "summary": {
-    "en": "Vancouver Whitecaps and New England Revolution were 0-0 at halftime at BC Place before a club MLS-era record 54,620 fans. Vancouver led shots 14-1, but Matt Turner denied Tristan Blackmon and a Caicedo breakaway in stoppage time; Edier Ocampo left injured in the 41st minute. Both clubs seek a first MLS Cup. Late update: Mathias Laborda, on for the injured Edier Ocampo, scored at 63 minutes for 1-0; latest feed was 90+2 minutes, final not yet confirmed.",
-    "ja": "BCプレイスで前半終了0-0。バンクーバーがシュート14-1と圧倒したが、GKマット・ターナーがブラックモンとカイセドの決定機を止めた。オカンポは41分に負傷交代。両チームとも初優勝を狙う。 終盤続報：負傷交代で入ったラボルダが63分に決め1-0、最新情報は90+2分で終了未確認。"
-   },
-   "sources": [
-    "USA TODAY live (Dec. 18)",
-    "Yahoo Sports live (Dec. 18)"
-   ]
-  },
-  {
    "id": "thailand-us-trade-deal-2027-dec18",
    "region": "Asia",
    "place": "Bangkok, Thailand",
@@ -392,26 +402,6 @@
    },
    "sources": [
     "Tuoi Tre (Dec. 19)"
-   ]
-  },
-  {
-   "id": "australia-nz-adelaide-day3-dec19",
-   "region": "Oceania",
-   "place": "Adelaide, Australia",
-   "field": "Sport / Cricket",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Adelaide Test day 3 lunch: Head's fifth straight Adelaide century, Australia 207-4 chasing 384",
-    "ja": "ヘッドがアデレード5試合連続の100点、豪州207-4で昼食"
-   },
-   "summary": {
-    "en": "Travis Head reached lunch on day three unbeaten on 121 off 177 balls, his fifth century in five Tests at Adelaide Oval and his 14th Test hundred, passing 5,000 Test runs. Australia were 207-4 replying to New Zealand's 384, trailing by 177; Steve Smith made 42 and Cameron Green 24, while Nathan Smith had 3-32.",
-    "ja": "トラビス・ヘッドは3日目昼食時点で177球121点無敗。アデレード・オーバルでの5テスト連続100点、通算14回目の100点で、テスト通算5,000点も突破した。豪州はNZの384点に対し207-4で177点差。スミス42点、グリーン24点、NZのネイサン・スミスは3-32。"
-   },
-   "sources": [
-    "Reuters",
-    "ESPNcricinfo"
    ]
   },
   {
@@ -10190,9 +10180,118 @@
    ]
   }
  ],
- "edition": "2026-12-19 13:41 JST",
+ "edition": "2026-12-19 14:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "us-israel-arms-sales-7bn-dec18",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US advances nearly $7 billion in Israel arms sales past congressional holds, timing notice to holiday recess",
+    "ja": "米政権、イスラエル向け約70億ドルの武器売却を議会留保を越えて前進　休会に合わせ通知",
+    "ar": "واشنطن تمضي في مبيعات أسلحة لإسرائيل بنحو 7 مليارات دولار متجاوزة اعتراضات في الكونغرس"
+   },
+   "summary": {
+    "en": "The State Department on Dec. 18 formally notified Congress of 13 arms sales to four countries totalling nearly $7.8 billion, about $7 billion of it for Israel, despite holds placed by Senator Jeanne Shaheen and Representative Gregory Meeks, the New York Times reported. The Israel packages include 40,000 2,000-pound bombs and 20,000 bunker-penetrating warheads valued at $2.8 billion, $3.2 billion in Boeing guided munitions and $1 billion in interceptor missiles. The 15-day congressional review clock runs through the holiday recess and expires just before Democrats take control of both chambers on Jan. 3.",
+    "ja": "米国務省は18日、4カ国向け13件・総額約78億ドルの武器売却を議会に正式通知し、うちイスラエル向けは約70億ドルだったとニューヨーク・タイムズが報じた。シャヒーン上院議員とミークス下院議員の留保を越えた形で、2,000ポンド爆弾4万発とバンカー貫通弾頭2万発（28億ドル）、ボーイング製誘導弾32億ドル、迎撃ミサイル10億ドルを含む。15日間の議会審査期間は休会中も進み、民主党が両院を掌握する1月3日の直前に満了する。"
+   },
+   "sources": [
+    "New York Times via The Straits Times",
+    "Ynet",
+    "Times of India"
+   ]
+  },
+  {
+   "id": "ecuador-elnino-manabi-12-dead-dec18",
+   "region": "South America",
+   "place": "Manta and San Vicente, Manabi, Ecuador",
+   "field": "Disaster",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "El Nino rains kill 12 on Ecuador's Manabi coast; more than 10,000 affected in Manta",
+    "ja": "エクアドル・マナビ沿岸、エルニーニョ豪雨で12人死亡　マンタで1万人超被災",
+    "es": "Lluvias de El Nino dejan 12 muertos en Manabi; mas de 10.000 afectados en Manta"
+   },
+   "summary": {
+    "en": "Ecuador's government raised the toll on Dec. 18 to 12 dead - nine in San Vicente and three in Manta, Manabi province, including a child - after El Nino-linked floods and landslides, EFE reported. Manta's preliminary count put more than 10,000 people affected and 3,133 homes damaged; 120 families were evacuated in San Vicente and 150 firefighters, police and troops deployed. The toll is preliminary pending police verification.",
+    "ja": "エクアドル政府は18日、エルニーニョに伴う洪水・土砂崩れの死者をマナビ県サン・ビセンテ9人、マンタ3人（子ども1人含む）の計12人と発表した。マンタでは暫定で1万人超が被災し住宅3,133棟が損傷、サン・ビセンテでは120世帯が避難し、消防・警察・軍150人が投入された。死者数は警察の確認待ちの暫定値。"
+   },
+   "sources": [
+    "Ecuavisa",
+    "EFE via Infobae",
+    "El Diario Ecuador"
+   ]
+  },
+  {
+   "id": "us-block-cashapp-964m-dec17",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Business",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Block admits Cash App anti-money-laundering failures, agrees to $964 million Justice Department resolution",
+    "ja": "Block、Cash Appのマネロン対策不備を認め司法省と9億6400万ドルで和解"
+   },
+   "summary": {
+    "en": "Payments firm Block, operator of Cash App, agreed on Dec. 17 to a $964 million resolution with the US Department of Justice, admitting it willfully failed to maintain an effective anti-money-laundering programme from at least November 2019 through March 2023. Under a three-year deferred prosecution agreement it will pay $764 million in forfeiture and a $200 million penalty, credited for prior regulatory settlements, cooperate and reform its compliance programme; prosecutors will seek dismissal if it complies. The Justice Department said the failures let bad actors move billions of dollars in suspicious or criminal transactions.",
+    "ja": "Cash Appを運営する決済企業Blockは17日、米司法省と9億6400万ドルで和解し、少なくとも2019年11月から2023年3月にかけて実効性のあるマネーロンダリング対策を故意に維持しなかったと認めた。3年間の起訴猶予合意で、没収7億6400万ドルと罰金2億ドル（既存の規制和解分は控除）を支払い、捜査協力と対策改革を行う。遵守すれば検察は起訴取り下げを求める。司法省は、不備により悪意ある利用者が数十億ドルの不審・犯罪取引を行えたとした。"
+   },
+   "sources": [
+    "US Department of Justice",
+    "Reuters via Channel NewsAsia",
+    "CoinDesk"
+   ]
+  },
+  {
+   "id": "canada-mls-cup-vancouver-first-title-dec18",
+   "region": "North America",
+   "place": "Vancouver, Canada",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Vancouver Whitecaps win first MLS Cup, beating New England 1-0 on Laborda's 63rd-minute goal",
+    "ja": "バンクーバー、ラボルダの63分弾でMLSカップ初優勝　ニューイングランドに1-0",
+    "es": "Vancouver Whitecaps gana su primera MLS Cup: 1-0 a New England con gol de Laborda"
+   },
+   "summary": {
+    "en": "The Vancouver Whitecaps won their first MLS Cup on Dec. 18, defeating the New England Revolution 1-0 at BC Place before 54,620 fans. Substitute Mathias Laborda, on for injured Edier Ocampo and named MVP, tapped in fellow substitute Emmanuel Sabbi's low cross in the 63rd minute. Vancouver outshot New England 22-5 and became the second Canadian champion after Toronto FC in 2017.",
+    "ja": "バンクーバー・ホワイトキャップスは18日、BCプレイスでニューイングランド・レボリューションを1-0で破りMLSカップ初優勝を果たした。観衆は54,620人。負傷交代で入ったマティアス・ラボルダが63分、同じく途中出場のエマニュエル・サビのクロスを決めてMVPに選ばれた。シュート数は22対5で、カナダ勢の優勝は2017年のトロントFC以来2例目。"
+   },
+   "sources": [
+    "Reuters",
+    "MLSsoccer.com",
+    "Canadian Press via TSN",
+    "USA Today"
+   ]
+  },
+  {
+   "id": "us-cfp-byu-indiana-final-dec18",
+   "region": "North America",
+   "place": "Provo, Utah, United States",
+   "field": "Sport",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "No. 8 BYU stuns defending champion Indiana 31-21 in College Football Playoff first round",
+    "ja": "BYU、王者インディアナを31-21で破りCFP準々決勝へ"
+   },
+   "summary": {
+    "en": "No. 8 BYU beat No. 9 and defending national champion Indiana 31-21 on Dec. 18 in Provo in the College Football Playoff first round. Quarterback Bear Bachmeier accounted for 242 yards and three touchdowns and Faletau Satuala returned an interception 100 yards for a score before a crowd of 65,462, in BYU's first CFP win. BYU advances to face No. 1 Georgia on Jan. 1; Indiana finished 11-3.",
+    "ja": "第8シードBYUは18日、プロボで王者・第9シードのインディアナを31-21で破り、カレッジフットボール・プレーオフ1回戦を突破した。QBベア・バックマイヤーが242ヤード3TD、ファレタウ・サトゥアラが100ヤードのインターセプト・リターンTDを決め、65,462人の観衆の前でBYUがCFP初勝利を挙げた。準々決勝で第1シードのジョージアと対戦する。インディアナは11勝3敗で終了した。"
+   },
+   "sources": [
+    "Associated Press via NBC Sports",
+    "USA Today",
+    "theScore"
+   ]
+  },
   {
    "id": "japan-nidec-fridge-parts-223m-dec18",
    "region": "Asia",
@@ -10564,17 +10663,19 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Can Tho market fire: at least two bodies found from family of five, search continues",
-    "ja": "カントー市場火災：5人家族のうち少なくとも2遺体発見、捜索続く",
+    "en": "Can Tho market fire: three bodies found from family of five, search continues for two",
+    "ja": "カントー市場火災、5人家族のうち3人の遺体発見　2人の捜索続く",
     "vi": "Chay cho o Can Tho: tim thay mot thi the, con bon nguoi mat tich"
    },
    "summary": {
-    "en": "A fire starting around 00:27 on Dec. 19 in a phone shop at Trung An market, Trung Nhut ward, Can Tho, spread to neighbouring homes and was put out by about 03:00. Five people from one family were unaccounted for; rescuers found one body by about 08:00-08:30 and continued searching for four. Reports differ on whether six or seven houses were affected. Update Dec. 19 late morning: VnExpress and Tuoi Tre reported two bodies recovered by about 10:00-10:15 from the five trapped family members, with the search continuing; a Thanh Nien report of three bodies by 09:15 is unconfirmed.",
-    "ja": "19日午前0時27分ごろ、カントー市チュンアンマーケットの携帯電話店から出火し、近隣住宅に延焼、午前3時ごろ鎮火した。1家族5人が行方不明となり、午前8時〜8時30分ごろ1人の遺体が見つかり、残る4人の捜索が続く。被災家屋数は6棟／7棟と報道が割れている。 19日午前遅くの続報：VnExpressとTuoi Treは10時〜10時15分までに2遺体を収容し捜索継続と報じた。9時15分までに3遺体とするThanh Nienの報道は未確認。"
+    "en": "Three bodies had been found by about 11:30 on Dec. 19 after fire swept 6-7 adjoining houses at Trung An market in Can Tho from about 00:30, Vietnamese media reported, with two of the five trapped family members, including a pregnant woman, still being searched for. Damage was estimated at about 7.4 billion dong; the final toll is not confirmed.",
+    "ja": "19日午前0時半ごろカントーのチュンアン市場で隣接する6〜7棟に火が回った火災で、同日午前11時半までに3人の遺体が見つかり、妊婦を含む5人家族の残り2人の捜索が続いているとベトナムメディアが伝えた。被害額は約74億ドンと推定され、最終的な死者数は未確定。"
    },
    "sources": [
     "VnExpress",
-    "Dan Tri"
+    "Dan Tri",
+    "Tuoi Tre",
+    "VietnamNet"
    ]
   },
   {
@@ -10759,12 +10860,13 @@
     "ja": "ガザ中部マガジ難民キャンプの住宅にイスラエル空爆、2人死亡・複数負傷"
    },
    "summary": {
-    "en": "Two people were killed and several wounded in an Israeli air attack on a house in the Maghazi refugee camp in central Gaza in the early hours of Dec. 19, Al-Aqsa Hospital sources told Al Jazeera. It follows Dec. 18 strikes east of Gaza City and at Qarara that killed four, including boys aged 13 and 15.",
+    "en": "Two people were killed and several wounded in an Israeli air attack on a house in the Maghazi refugee camp in central Gaza in the early hours of Dec. 19, Al-Aqsa Hospital sources told Al Jazeera; Palestinian media named them as Suha Abd al-Rahman, 42, and Alma Ismail, 15, from the Abu Shawarb family home near al-Istiqama mosque (single reporting chain). It follows Dec. 18 strikes east of Gaza City and at Qarara that killed four, including boys aged 13 and 15. Gaza health authorities put deaths since the ceasefire at 1,788.",
     "ja": "12月19日未明、ガザ中部マガジ難民キャンプの住宅がイスラエルの空爆を受け、2人が死亡、複数が負傷した（アクサ病院関係者がアルジャジーラに確認）。前日18日にはガザ市東部とカララへの攻撃で13歳と15歳の少年を含む4人が死亡している。"
    },
    "sources": [
-    "Middle East Eye (Dec. 19)",
-    "Al Jazeera Arabic (Dec. 19)"
+    "Al Jazeera",
+    "Quds Net via Nabd",
+    "Anadolu"
    ]
   },
   {
