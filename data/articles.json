@@ -1,6 +1,36 @@
 {
  "briefs": [
   {
+   "id": "senegal-livestock-feed-800k-dec19",
+   "region": "Africa",
+   "place": "Senegal",
+   "field": "Agriculture",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Senegal announces 3.1 billion CFA francs for 14,706 tonnes of livestock feed, about 800,000 households (single chain)",
+    "ja": "セネガル、家畜飼料1万4706トンに31億CFAフラン、約80万世帯対象（単一系統）"
+   },
+   "sources": [
+    "Seneweb / Le Soleil"
+   ]
+  },
+  {
+   "id": "nigeria-south-africa-onoh-g20-dec19",
+   "region": "Africa",
+   "place": "Abuja / Pretoria",
+   "field": "Diplomacy",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Ex-Tinubu spokesman accuses South Africa of hypocrisy over G20 exclusion; his figures on Nigerians killed are unverified",
+    "ja": "ナイジェリア前大統領報道官、南アのG20排除批判を偽善と非難　自国民死者数など主張側数字は未検証"
+   },
+   "sources": [
+    "The Nation (Nigeria)"
+   ]
+  },
+  {
    "id": "us-f1-student-visas-fall-33pc-dec19",
    "region": "North America",
    "place": "United States",
@@ -11639,9 +11669,115 @@
    ]
   }
  ],
- "edition": "2026-12-20 04:41 JST",
+ "edition": "2026-12-20 05:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "argentina-ypf-explosive-packages-dec19",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Explosive packages sent to YPF chief and national parks director; Milei calls them assassination attempts",
+    "ja": "アルゼンチン国営石油YPFトップと国立公園局長宛てに爆発物小包、ミレイ大統領は暗殺未遂と主張",
+    "es": "Paquetes explosivos contra el jefe de YPF y el director de Parques Nacionales; Milei habla de intentos de asesinato"
+   },
+   "summary": {
+    "en": "An improvised explosive device addressed to YPF president Horacio Marin was intercepted on Dec. 17 in the mail room of the state oil company's Puerto Madero headquarters and neutralised without injuries, YPF said. A second detonating device addressed to national parks chief Sergio Martin Alvarez was found on Dec. 18 at a Correo Argentino plant in Monte Grande; a third suspect package tested negative. President Javier Milei said on Dec. 18 the YPF package aimed to kill Marin. Federal judge Ariel Lijo is investigating the sends as public intimidation; two packages bore the handwritten phrase 'Always with the wild land. Always for anarchy,' local outlets reported. No suspect has been named.",
+    "ja": "国営石油YPFのオラシオ・マリン社長宛ての即製爆発装置が12月17日、ブエノスアイレス・プエルトマデロの本社郵便室で発見され、けが人なく無力化された。18日には国立公園局長セルヒオ・マルティン・アルバレス宛ての起爆装置がモンテグランデの郵便施設で見つかり、3件目の不審小包は陰性だった。ミレイ大統領は18日、YPF宛て小包はマリン氏殺害を狙ったものだと述べた。アリエル・リホ連邦判事が公衆威嚇として捜査しており、2件には「常に野生の土地とともに。常にアナーキーのために」と手書きがあったと地元メディアが伝えた。容疑者は公表されていない。"
+   },
+   "sources": [
+    "EFE via swissinfo",
+    "iProfesional",
+    "Diario El Norte"
+   ]
+  },
+  {
+   "id": "portugal-carris-gloria-suspect-dec18",
+   "region": "Europe",
+   "place": "Lisbon, Portugal",
+   "field": "Transport / Justice",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lisbon transport operator Carris made formal suspect in Gloria funicular crash that killed 16",
+    "ja": "リスボンのグロリア・ケーブルカー事故（16人死亡）、運行会社Carrisが正式に捜査対象に",
+    "pt": "Carris constituida arguida no processo do acidente do Elevador da Gloria, que matou 16 pessoas"
+   },
+   "summary": {
+    "en": "Prosecutors made Carris, Lisbon's municipal transport company, an arguida (formal suspect) on Dec. 18 in the criminal inquiry into the Sept. 3, 2025 derailment of the Elevador da Gloria, which killed 16 people and injured more than 20. Carris confirmed the step in a statement; the status is not a formal charge and does not settle the company's degree of responsibility, its chairman Rui Lopo told staff. A preliminary technical report in October 2025 blamed a broken cable that met neither passenger-transport rules nor Carris's own requirements. Lusa reported prosecutors expect to decide on charges by the end of the first quarter of 2027, when the final technical report is also due.",
+    "ja": "検察は12月18日、2025年9月3日に16人が死亡し20人超が負傷したリスボンのグロリア・ケーブルカー脱線事故の刑事捜査で、市営交通会社Carrisを正式な捜査対象（arguida）にした。同社は声明で確認し、ルイ・ロポ会長は職員に対し、これは正式起訴ではなく責任の程度を決めるものでもないと説明した。2025年10月の予備技術報告は、旅客輸送規則も同社自体の要件も満たさないケーブルの破断が原因としていた。Lusaによると検察は、最終技術報告が出る2027年第1四半期末までに起訴判断を行う見通し。"
+   },
+   "sources": [
+    "Carris statement",
+    "EFE via Infobae",
+    "Lusa via The Portugal Brief"
+   ]
+  },
+  {
+   "id": "france-paris-metro-mf19-7bn-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Transport / Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Paris metro renewal put at 7 billion euros: 350-410 MF19 trains for eight lines by 2033",
+    "ja": "パリ地下鉄更新は70億ユーロ規模、2033年までに8路線へMF19を350〜410編成",
+    "fr": "Renouvellement du metro parisien : 7 milliards d'euros, 350 a 410 rames MF19 sur huit lignes d'ici 2033"
+   },
+   "summary": {
+    "en": "Ile-de-France Mobilites is investing 3 billion euros in 350 to 410 Alstom MF19 trains and 4 billion euros adapting depots, stations and infrastructure, its president Valerie Pecresse told Le Figaro in a report published Dec. 18. Line 7bis switched fully to MF19 on Dec. 14, replacing MF88 trains in service since 1993; by 2033 eight lines (3, 3bis, 7, 7bis, 8, 10, 12 and 13) should be equipped, half the network's trains. Punctuality in October was 87.06% on line 13 against a 92% target, 86.17% on line 8 against 91%, and 89.96% on line 12 against 92.5%.",
+    "ja": "イル・ド・フランス・モビリテのヴァレリー・ペクレス会長は12月18日付ル・フィガロで、アルストム製MF19を350〜410編成購入するのに30億ユーロ、車両基地・駅・インフラ適応に40億ユーロを投じると述べた。7bis線は12月14日に1993年以来のMF88からMF19へ全面移行し、2033年までに3・3bis・7・7bis・8・10・12・13の8路線、ネットワークの半数の列車が新型になる見通し。10月の定時率は13号線87.06%（目標92%）、8号線86.17%（同91%）、12号線89.96%（同92.5%）だった。"
+   },
+   "sources": [
+    "Le Figaro",
+    "Ile-de-France Mobilités / RATP programme data"
+   ]
+  },
+  {
+   "id": "india-ncpcr-child-social-media-draft-dec19",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "Society / Technology",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "India child-rights body proposes no algorithmic feeds, autoplay or personalised ads for under-18s",
+    "ja": "インド児童権利機関、18歳未満へのアルゴリズムフィード・自動再生・個人化広告の停止を提案",
+    "hi": "NCPCR ka prastav: 18 saal se kam umr ke liye algorithmic feed aur autoplay band"
+   },
+   "summary": {
+    "en": "India's National Commission for Protection of Child Rights released draft guidelines, open for comment until Jan. 20, 2027, proposing that platforms switch off autoplay, algorithmic feeds, recommendations and personalised advertising for users under 18. For ages 13 to 15 it proposes no infinite scroll, livestreaming or AI companions, and notifications muted from 22:00 to 07:00 and during school hours. The commission has no power to fine platforms, so the guidelines would be recommendations, not enforceable rules.",
+    "ja": "インド国家児童権利保護委員会は2027年1月20日まで意見募集する指針案を公表し、18歳未満の利用者について自動再生、アルゴリズムフィード、推薦、個人化広告を停止するよう提案した。13〜15歳については無限スクロール、ライブ配信、AIコンパニオンを不可とし、22時〜7時と授業時間中は通知を止める案。ただし同委員会にはプラットフォームへの罰金権限がなく、指針は強制力のない勧告にとどまる。"
+   },
+   "sources": [
+    "The Hindu",
+    "Outlook India"
+   ]
+  },
+  {
+   "id": "australia-woolworths-supplier-fallout-dec19",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Business / Cyber",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Woolworths cyber shutdown spreads to suppliers: Inghams warns of A$10-20 million hit, dairy dumps 10,000 litres of milk",
+    "ja": "豪ウールワースのサイバー障害、供給業者に波及　鶏肉大手は最大2000万豪ドルの影響、牛乳1万リットル廃棄"
+   },
+   "summary": {
+    "en": "Suppliers to Woolworths, which holds about 40% of Australian grocery sales, reported mounting losses on Dec. 19 as the retailer's online shopping stayed down after its cyberattack. Poultry producer Inghams warned of a A$10 million to A$20 million hit, and a dairy supplier dumped 10,000 litres of milk it could not move. Woolworths had earlier disclosed a A$180 million impact for Dec. 8-13; online shopping is not expected back until the new year.",
+    "ja": "豪州食料品販売の約40%を占めるウールワースのサイバー攻撃でオンライン販売が止まり続ける中、12月19日には供給業者の損失拡大が伝えられた。鶏肉大手インガムズは1000万〜2000万豪ドルの影響を警告し、乳業供給業者は出荷できない牛乳1万リットルを廃棄した。ウールワースは12月8〜13日の影響を1億8000万豪ドルと既に開示しており、オンライン販売の再開は年明け以降の見通し。"
+   },
+   "sources": [
+    "Bloomberg via Sulat",
+    "Cairns Punjabi News"
+   ]
+  },
   {
    "id": "france-vinci-motorway-concessions-refusal-dec18",
    "region": "Europe",
@@ -15015,19 +15151,21 @@
    "region": "Caribbean",
    "place": "Carrefour, Port-au-Prince, Haiti",
    "field": "Humanitarian",
-   "date": "2026-12-18",
-   "tag": "ONGOING",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
    "headline": {
-    "en": "UN urges humanitarian access in Haiti's Carrefour as 30,400 flee anti-gang offensive, about 297 dead",
-    "ja": "ハイチ・カルフール、ギャング掃討で3万400人避難・約297人死亡　国連が人道アクセス要請"
+    "en": "Haiti extends state of emergency 3 months as Carrefour offensive leaves about 300 dead, over 30,000 fled",
+    "ja": "ハイチ、非常事態を3カ月延長　首都近郊カルフールの攻勢で死者約300人・3万人超避難"
    },
    "summary": {
-    "en": "UN relief chief Tom Fletcher on Dec. 18 demanded safe, unimpeded humanitarian access to Carrefour, southwest of Port-au-Prince, where more than 30,400 people have fled since Nov. 30 amid a security-force offensive against gangs controlling the area since 2024. UN figures cite about 297 dead and 150 wounded between Dec. 2 and 10, 3,000-4,000 people stranded without assistance, about 90% of schools closed affecting over 127,000 children, and about 500,000 people still living in the zone.",
-    "ja": "国連のフレッチャー人道支援責任者は18日、首都南西カルフールへの安全で妨げのない人道アクセスを要求した。2024年からギャングが支配する同地区への治安部隊の攻勢で、11月30日以降3万400人超が避難。国連集計では12月2〜10日に死者約297人・負傷150人、支援なしで取り残された人が3,000〜4,000人、学校の約9割が閉鎖し児童12万7,000人超に影響、なお約50万人が同地区に残る。"
+    "en": "UN agencies estimate about 300 people dead and more than 30,000 fled since the anti-gang offensive in Carrefour, near Port-au-Prince, began; Doctors Without Borders put deaths at at least 300 and said surgical services were paralysed. Haiti's government extended the state of emergency in Ouest, Artibonite and Centre departments for three months, reports on Dec. 19 said.",
+    "ja": "国連機関は、首都ポルトープランス近郊カルフールでのギャング掃討作戦開始以来、死者約300人、避難者3万人超と推計し、国境なき医師団も死者少なくとも300人で外科医療が麻痺しているとした。ハイチ政府は西部・アルティボニット・中央の3県の非常事態を3カ月延長したと12月19日に伝えられた。"
    },
    "sources": [
     "La Jornada (Dec. 18)",
-    "ReliefWeb/OCHA weekly summary (Dec. 18)"
+    "ReliefWeb/OCHA weekly summary (Dec. 18)",
+    "MSF via Infobae",
+    "Juventud Rebelde / DW"
    ]
   },
   {
@@ -23447,24 +23585,26 @@
    "region": "North America",
    "place": "Haiti",
    "field": "Security",
-   "date": "2026-12-16",
-   "tag": "ONGOING",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
    "headline": {
-    "en": "UN raises Haiti capital displaced to over 30,400 since Nov. 30; 297 killed in Carrefour",
-    "ja": "ハイチ首都近郊、2週間で3万人超が避難＝国連　カルフールの作戦で297人死亡",
+    "en": "Haiti extends state of emergency 3 months as Carrefour offensive leaves about 300 dead, over 30,000 fled",
+    "ja": "ハイチ、非常事態を3カ月延長　首都近郊カルフールの攻勢で死者約300人・3万人超避難",
     "es": "ONU: 297 muertos y 150 heridos en una operación de nueve días contra pandillas cerca de Puerto Príncipe",
     "fr": "ONU : 297 morts et 150 blessés lors d'une opération de neuf jours contre les gangs près de Port-au-Prince"
    },
    "summary": {
-    "en": "The UN said on Dec. 16 that more than 30,000 people have been displaced in Port-au-Prince and neighbouring Carrefour since Nov. 30, nearly double the roughly 17,000 counted on Dec. 13. An anti-gang operation in Carrefour by Haitian security forces, supported by Salvadoran troops and a private security firm, left at least 297 dead and 150 wounded between Dec. 2 and 10, and about 90% of schools there remained closed on Dec. 14, leaving more than 127,000 children out of class. Figures are preliminary UN counts. OCHA updated the figure on Dec. 17 to more than 30,400 displaced since Nov. 30, with 3,000-4,000 people in Carrefour still without assistance awaiting sea evacuation; IOM put total internal displacement at 1,494,456 in November.",
-    "ja": "国連は12月16日、11月30日以降にハイチの首都ポルトープランスと隣接するカルフールで避難した人が3万人を超え、12月13日時点の約1万7000人からほぼ倍増したと発表した。カルフールではエルサルバドル軍と民間警備会社の支援を受けた治安部隊の対ギャング作戦で12月2〜10日に少なくとも297人が死亡、150人が負傷し、14日時点で同地の学校の約9割が閉鎖され、12万7000人超の子どもが授業を受けられていない。いずれも国連の暫定集計である。"
+    "en": "UN agencies estimate about 300 people dead and more than 30,000 fled since the anti-gang offensive in Carrefour, near Port-au-Prince, began; Doctors Without Borders put deaths at at least 300 and said surgical services were paralysed. Haiti's government extended the state of emergency in Ouest, Artibonite and Centre departments for three months, reports on Dec. 19 said.",
+    "ja": "国連機関は、首都ポルトープランス近郊カルフールでのギャング掃討作戦開始以来、死者約300人、避難者3万人超と推計し、国境なき医師団も死者少なくとも300人で外科医療が麻痺しているとした。ハイチ政府は西部・アルティボニット・中央の3県の非常事態を3カ月延長したと12月19日に伝えられた。"
    },
    "sources": [
     "UN News",
     "Infobae / EFE",
     "El Nuevo Dia",
     "Hoy (Dominican Republic)",
-    "OCHA"
+    "OCHA",
+    "MSF via Infobae",
+    "Juventud Rebelde / DW"
    ]
   },
   {
