@@ -1,6 +1,141 @@
 {
  "briefs": [
   {
+   "id": "uk-met-police-999-strike-christmas-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Labour",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Met Police 999 call handlers to strike from Christmas Eve to Boxing Day over pay",
+    "ja": "ロンドン警視庁の999受付職員、クリスマスイブから26日朝までストへ"
+   },
+   "sources": [
+    "PCS union statement",
+    "Daily Mail",
+    "Evening Standard / Mirror"
+   ]
+  },
+  {
+   "id": "spain-transport-strike-jan15-dec18",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Labour / Transport",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Spain road-transport unions cancel Christmas strike, call indefinite strike from Jan. 15, 2027",
+    "ja": "スペイン陸運労組、クリスマスストを中止し2027年1月15日から無期限ストへ",
+    "es": "La huelga del transporte se traslada al 15 de enero, con carácter indefinido"
+   },
+   "sources": [
+    "Transporte.com",
+    "Camion Actualidad"
+   ]
+  },
+  {
+   "id": "egypt-afdb-500m-loan-dec18",
+   "region": "Africa",
+   "place": "Egypt",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "AfDB approves $500 million concessional loan for Egypt reforms, announced Dec. 18",
+    "ja": "アフリカ開発銀行、エジプト改革向け5億ドルの譲許的融資を承認（18日発表）"
+   },
+   "sources": [
+    "African Development Bank",
+    "Investor Egypt"
+   ]
+  },
+  {
+   "id": "cotedivoire-gold-miners-expulsion-dec17",
+   "region": "Africa",
+   "place": "Abidjan, Cote d'Ivoire",
+   "field": "Security / Environment",
+   "date": "2026-12-17",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cote d'Ivoire to expel 1,468 detained foreign illegal gold miners; all 891 illegal sites cleared",
+    "ja": "コートジボワール、拘束中の外国人不法金採掘者1,468人を国外追放へ　不法採掘地891カ所を撤去",
+    "fr": "La Côte d'Ivoire va expulser 1 468 orpailleurs clandestins étrangers détenus"
+   },
+   "sources": [
+    "AFP via Le360 Afrique",
+    "National Security Council communique via KOACI"
+   ]
+  },
+  {
+   "id": "greece-kefalonia-car-sea-2-dead-dec18",
+   "region": "Europe",
+   "place": "Sami, Kefalonia, Greece",
+   "field": "Accident",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Car plunges into sea on Kefalonia; girl, 17, and boy, 11, killed, two 18-year-olds survive",
+    "ja": "ケファロニア島で車が海に転落、17歳少女と11歳少年死亡、18歳2人は脱出"
+   },
+   "sources": [
+    "Ta Nea / Newsit",
+    "TVXS",
+    "iefimerida"
+   ]
+  },
+  {
+   "id": "italy-ponza-hydrofoil-commander-investigated-dec18",
+   "region": "Europe",
+   "place": "Ponza, Italy",
+   "field": "Maritime",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ponza hydrofoil commander investigated for negligent shipwreck after Rigel sinks; five crew injured",
+    "ja": "ポンツァ島水中翼船座礁、船長を業務上難破容疑で捜査　乗員5人負傷",
+    "it": "Aliscafo affondato a Ponza: comandante indagato per naufragio colposo"
+   },
+   "sources": [
+    "Corriere Roma",
+    "Geopop",
+    "CityNotizie"
+   ]
+  },
+  {
+   "id": "senegal-faye-domestic-debt-schedule-dec18",
+   "region": "Africa",
+   "place": "Dakar, Senegal",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Senegal's Faye orders timetable to pay state debts owed to businesses",
+    "ja": "セネガル大統領、企業への政府債務支払い日程の策定を指示",
+    "fr": "Le président Faye demande un calendrier de règlement de la dette de l'État envers les entreprises"
+   },
+   "sources": [
+    "Xinhua",
+    "SeneTimes press review"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-day3-290-7-dec19",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Adelaide Test day 3 tea: Australia 290-7 replying to New Zealand's 384, Head out for 151",
+    "ja": "アデレード・テスト3日目ティー、オーストラリア290-7　ヘッド151で退場、NZの384に94点差"
+   },
+   "sources": [
+    "Channel NewsAsia / Reuters",
+    "News18 live"
+   ]
+  },
+  {
    "id": "brazil-lula-amendments-robbery-dec18",
    "region": "South America",
    "place": "Sao Bernardo do Campo, Brazil",
@@ -32,22 +167,6 @@
     "China Foreign Ministry via Xinhua",
     "MonoScoops",
     "Digital Marketing Observer"
-   ]
-  },
-  {
-   "id": "australia-nz-adelaide-day3-281-6-dec19",
-   "region": "Oceania",
-   "place": "Adelaide, Australia",
-   "field": "Sport",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Adelaide Test day 3: Australia 281-6 replying to New Zealand's 384, Nathan Smith takes five wickets",
-    "ja": "アデレード・テスト3日目、オーストラリア281-6　NZの384を追う、スミス5ウィケット"
-   },
-   "sources": [
-    "News18 live",
-    "Reuters"
    ]
   },
   {
@@ -4565,24 +4684,6 @@
    "sources": [
     "Eje Central",
     "24 Horas"
-   ]
-  },
-  {
-   "id": "colombia-rescue-bill-78pct-undebated-dec17",
-   "region": "South America",
-   "place": "Bogotá, Colombia",
-   "field": "Economy",
-   "date": "2026-12-17",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Colombia's economic rescue tax bill still has 78% of articles undebated with Dec. 21 deadline, expected yield cut to 53 trillion pesos",
-    "ja": "コロンビア経済救済法案、条文の78％が未審議のまま21日期限　期待税収は80兆ペソから53兆ペソに縮小",
-    "es": "Ley de Rescate Económico: más del 78% del articulado sigue sin debatirse y el recaudo esperado baja a $53 billones"
-   },
-   "sources": [
-    "Infobae Colombia",
-    "La República",
-    "Bloomberg Línea"
    ]
   },
   {
@@ -10180,9 +10281,159 @@
    ]
   }
  ],
- "edition": "2026-12-19 14:11 JST",
+ "edition": "2026-12-19 14:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "germany-bundestag-ip-retention-3months-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Technology / Privacy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bundestag passes three-month blanket IP-address retention, ending a 20-year dispute",
+    "ja": "独連邦議会、IPアドレス3か月一律保存法を可決　20年来の争いに決着",
+    "de": "Bundestag beschließt dreimonatige IP-Adressspeicherung"
+   },
+   "summary": {
+    "en": "Germany's Bundestag on Dec. 18 passed an IP-retention act with CDU/CSU and SPD votes against the AfD, Greens and Die Linke, ending a dispute of about 20 years. Providers must store assigned IP addresses, with port and line identifiers to the second, for three months regardless of suspicion; access is allowed only on initial suspicion of a specific offence. The Bundesrat cannot veto the law, and providers get up to six months after promulgation to comply.",
+    "ja": "ドイツ連邦議会は18日、CDU/CSUとSPDの賛成でIP保存法を可決した（AfD・緑の党・左翼党は反対）。約20年来の争いに決着した。事業者は嫌疑の有無を問わず、割当IPアドレスをポート・回線識別子とともに秒単位で3か月保存し、アクセスは具体的犯罪の嫌疑がある場合のみ認められる。連邦参議院に拒否権はなく、公布後最大6か月の移行期間がある。"
+   },
+   "sources": [
+    "dpa-AFX via Ariva",
+    "Security Insider",
+    "Bundestag Drucksache 21/9929"
+   ]
+  },
+  {
+   "id": "philippines-ofw-saudi-charter-301-dec19",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "field": "Labour",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "301 Filipinos return from Saudi Arabia on government charter amid flight disruption",
+    "ja": "サウジからフィリピン人301人が政府チャーター便で帰国、欠航相次ぐ"
+   },
+   "summary": {
+    "en": "A government-chartered flight brought 297 overseas Filipino workers and four dependents from Saudi Arabia to Manila's NAIA Terminal 1 around 2 a.m. on Dec. 19, after Middle East tensions caused flight cancellations. The migrant-workers department said 2,135 workers had been repatriated from Saudi Arabia since October, with another charter of about 350 targeted by Dec. 28.",
+    "ja": "中東情勢による欠航を受け、政府チャーター便で海外フィリピン人労働者297人と家族4人の計301人が19日午前2時ごろマニラに到着した。移住労働者省によると、10月以降サウジアラビアからの帰国支援は2,135人に達し、28日までに約350人の次便も計画されている。"
+   },
+   "sources": [
+    "Inquirer",
+    "GMA News",
+    "ABS-CBN"
+   ]
+  },
+  {
+   "id": "colombia-rescue-law-senate-chamber-dec18",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics / Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia Senate approves 164-article economic rescue law; Chamber clears 95% of articles",
+    "ja": "コロンビア上院、164条の経済救済法を可決　下院も95％承認",
+    "es": "El Senado aprueba la Ley de Rescate Económico de 164 artículos; la Cámara avala el 95%"
+   },
+   "summary": {
+    "en": "Colombia's Senate closed its vote around 2 a.m. on Dec. 18 with a 164-article economic rescue law, 16 articles added and 13 dropped; fiscal measures are estimated at 52.8 trillion pesos for 2028, 27.7 trillion below the government's initial aim, with a debt cap of 71% of GDP (55% anchor) and a 20% personnel-spending cut. The Chamber approved a 22-article block 79-38 the same day, including raising corporate income tax from 35% to 40% for firms earning over 2 billion pesos a year; 14 articles remained, conciliation is due by Dec. 21 and nothing is yet in force.",
+    "ja": "コロンビア上院は18日未明2時ごろ、164条の経済救済法を可決した（16条追加・13条削除）。財政措置は2028年に52.8兆ペソ見込みで政府当初案より27.7兆ペソ少なく、債務上限はGDP比71％（アンカー55％）、人件費は20％削減。下院は同日22条を79対38で承認し、年利益20億ペソ超企業の法人税35％→40％を含む。残り14条で、調整期限は21日、未施行。"
+   },
+   "sources": [
+    "Canal 1",
+    "Infobae Colombia",
+    "El Universal"
+   ]
+  },
+  {
+   "id": "senegal-creditors-assurances-imf-dec18",
+   "region": "Africa",
+   "place": "Dakar, Senegal",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Senegal's official creditors give financing assurances for $2.2 billion IMF programme",
+    "ja": "セネガル公式債権者、IMF22億ドル融資への資金保証を表明",
+    "fr": "Les créanciers officiels du Sénégal apportent leurs assurances pour le programme FMI de 2,2 milliards de dollars"
+   },
+   "summary": {
+    "en": "The Official Creditor Committee for Senegal, co-chaired by China and France after meeting on Dec. 3, said in a joint statement on Dec. 18 that it supports the envisaged IMF programme and calls for rapid board approval. The three-year Extended Credit Facility is SDR 1,537.1 million, 475% of quota, agreed at staff level on Sept. 1; funds are not yet disbursed and a reported board date of Dec. 21-22 is unconfirmed by the IMF.",
+    "ja": "中国とフランスが共同議長を務めるセネガル公式債権者委員会（12月3日会合）は18日の共同声明で、IMFプログラムへの支持と理事会の早期承認を要請した。3年間の拡大信用供与は15億3,710万SDR（クォータの475％）で9月1日に事務レベル合意済み。資金は未実行で、報じられた理事会日程21〜22日はIMF未確認。"
+   },
+   "sources": [
+    "Bloomberg via Dakaractu",
+    "SeneWeb",
+    "Ndarinfo"
+   ]
+  },
+  {
+   "id": "uganda-domestic-borrowing-cut-331-dec18",
+   "region": "Africa",
+   "place": "Kampala, Uganda",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Uganda plans to cut domestic borrowing 33.1% in 2027/28 to 8.01 trillion shillings",
+    "ja": "ウガンダ、2027/28年度の国内借入を33.1％削減し8.01兆シリングへ"
+   },
+   "summary": {
+    "en": "A finance-ministry budget framework tabled on Dec. 17 puts Uganda's 2027/28 domestic borrowing at 8.01 trillion shillings ($1.83 billion), down 33.1% from 11.97 trillion, inside a 79.22 trillion-shilling envelope targeting 9.1% growth against 5.8% projected this year, Reuters reported on Dec. 18. It is a framework, not the final budget; parliament scrutinises it in January.",
+    "ja": "12月17日に議会提出された予算枠組みでは、ウガンダの2027/28年度国内借入は11.97兆から33.1％減の8.01兆シリング（18.3億ドル）、歳出枠は79.22兆シリング、成長目標は9.1％（今年度見通し5.8％）とロイターが18日に報じた。最終予算ではなく、1月に議会審査を受ける。"
+   },
+   "sources": [
+    "Reuters via CNBC Africa",
+    "New Vision",
+    "Uganda Ministry of Finance framework"
+   ]
+  },
+  {
+   "id": "nz-foodstuffs-merger-remitted-dec18",
+   "region": "Oceania",
+   "place": "Wellington, New Zealand",
+   "field": "Business",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "High Court sends Foodstuffs North-South merger back to Commerce Commission",
+    "ja": "NZ高裁、フードスタッフス南北合併を競争当局に差し戻し"
+   },
+   "summary": {
+    "en": "New Zealand's High Court remitted the Foodstuffs North Island-South Island merger clearance to the Commerce Commission in a judgment reissued on Dec. 18, finding errors in its competition test and market definition; it did not grant clearance. The court directed reconsideration of three of four harm theories - buyer power, supplier innovation and entry barriers - and dismissed the fourth, tacit price coordination with Woolworths.",
+    "ja": "ニュージーランド高裁は18日に再発出された判決で、フードスタッフス北島・南島の合併認可申請を競争委員会に差し戻した。競争判定と市場定義に誤りがあったとし、合併自体は認可していない。4つの懸念のうち買い手支配力、供給者革新、参入障壁の3点の再検討を求め、ウールワースとの暗黙の価格協調は退けた。"
+   },
+   "sources": [
+    "RNZ",
+    "Newstalk ZB",
+    "Waikato Times / Stuff"
+   ]
+  },
+  {
+   "id": "china-central-rural-work-conference-dec18",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Agriculture / Policy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China sets 2027 rural priorities: farmer incomes, grain supply, 1.8-billion-mu farmland red line",
+    "ja": "中国、2027年農村方針を決定　農民所得・食糧供給・耕地18億ムー堅持",
+    "zh": "中央农村工作会议在京召开，部署2027年“三农”工作"
+   },
+   "summary": {
+    "en": "China's Central Rural Work Conference met in Beijing on Dec. 17-18 to set 2027 agriculture and rural policy, with Xi Jinping instructing stable grain and key-product supply, quality high-standard farmland, stronger disaster capacity and multi-channel farmer-income growth, Xinhua reported. The meeting reaffirmed the 1.8-billion-mu (120-million-hectare) cultivated-land red line and discussed a draft central rural-policy document; Premier Li Qiang addressed it.",
+    "ja": "中央農村工作会議が12月17〜18日に北京で開かれ、2027年の農業・農村政策を定めたと新華社が報じた。習近平氏は食糧等の安定供給、高水準農地の質、防災能力、多経路での農民所得増を指示。会議は耕地18億ムー（1億2,000万ヘクタール）の下限堅持を再確認し、李強首相が出席して講話した。"
+   },
+   "sources": [
+    "Xinhua",
+    "China Times"
+   ]
+  },
   {
    "id": "us-israel-arms-sales-7bn-dec18",
    "region": "North America",
@@ -14039,25 +14290,23 @@
    "region": "Europe",
    "place": "Lampedusa, Italy",
    "field": "Migration",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Lampedusa dinghy wreck kills 15 women and children; 32 rescued, two missing",
-    "ja": "ランペドゥーザ沖でボート難破、女性と子ども15人死亡、32人救助・2人行方不明",
-    "it": "Sale a 14 morti il bilancio del gommone a Lampedusa; 32 salvati dopo lo schianto sugli scogli"
+    "en": "Lampedusa dinghy death toll rises to 16; interior minister visits island Dec. 19",
+    "ja": "ランペドゥーザ難破、死者16人に　内相が19日に島を訪問",
+    "it": "Naufragio a Lampedusa: 16 morti, Piantedosi oggi sull'isola"
    },
    "summary": {
-    "en": "An 8-metre dinghy that left Zuwarah, Libya, with 49 people aboard from Ethiopia, Ghana, Nigeria, Sudan and Somalia hit rocks at Cala Maluk, Lampedusa, overnight Dec. 17-18. Fifteen people died - eight women and seven children (five boys and two girls) - 32 were rescued, four of them hospitalised, and two remained missing, Al Jazeera, AFP and AP reported on Dec. 18. IOM put deaths and disappearances on the central Mediterranean route at more than 1,200 in 2026; sea arrivals in Italy stood at 30,648 by Dec. 18, against 65,644 a year earlier.",
-    "ja": "リビアのズワラを出港し、エチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身の49人を乗せた全長8メートルのボートが12月17日夜から18日にかけてランペドゥーザ島カラ・マルークの岩礁に衝突した。女性8人と子ども7人（男児5人、女児2人）の計15人が死亡し、32人が救助され（うち4人入院）、2人が行方不明だとアルジャジーラ、AFP、APが18日に報じた。IOMによると2026年の地中海中央ルートの死者・行方不明者は1,200人超。イタリアへの海路到着者は18日時点で30,648人で、前年の65,644人を下回る。",
-    "it": "Il bilancio del gommone schiantatosi sugli scogli a Cala Maluk, Lampedusa, nella notte tra il 17 e il 18 dicembre è salito a 14 morti, ha detto la Croce Rossa Italiana tramite AFP ed EFE, dopo che Reuters lo aveva stimato a dieci, tra cui tre bambini. Trentadue persone sono state salvate, tre ricoverate; secondo i superstiti a bordo erano circa 48, partiti mercoledì da Zuwarah, in Libia, con passeggeri di Etiopia, Ghana, Nigeria, Sudan e Somalia, e le ricerche proseguono. Secondo l'OIM via Reuters, morti e dispersi sulla rotta del Mediterraneo centrale nel 2026 sono circa 1.186."
+    "en": "The toll from the Dec. 17-18 wreck of an 8-metre dinghy at Cala Maluk, Lampedusa, rose to 16 dead, with 32 survivors, four hospitalised, from 49 aboard who had left Zuwarah, Libya, the Coast Guard said via AP; the breakdown of women and children differs between AP and Italian press reports. Interior Minister Matteo Piantedosi was due on Lampedusa on Dec. 19 to review rescue operations. IOM put deaths and disappearances on the central Mediterranean route at more than 1,200 in 2026.",
+    "ja": "17〜18日夜にランペドゥーザ島カラ・マルーク沖で難破した全長8メートルのボートの死者は16人に増えた。リビア・ズワラを出発した49人のうち生存32人、入院4人と沿岸警備隊がAP経由で発表。女性と子どもの内訳はAPと伊報道で食い違う。ピアンタドージ内相が19日に島を訪問し救助活動を確認する予定。IOMによると2026年の地中海中部ルートの死者・行方不明者は1,200人超。"
    },
    "sources": [
-    "Italian Red Cross via AFP/EFE",
-    "Reuters",
-    "ANSA",
-    "Al Jazeera (Dec. 18)",
-    "AFP via Boursorama (Dec. 18)",
-    "AP (Dec. 18)"
+    "AP via ETV Bharat",
+    "Adnkronos",
+    "Agenzia Dire via Il Fatto di Sicilia",
+    "Al Jazeera",
+    "AFP"
    ]
   },
   {
