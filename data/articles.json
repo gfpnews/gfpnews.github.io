@@ -1,6 +1,68 @@
 {
  "briefs": [
   {
+   "id": "sudan-wfp-aid-cut-700k-200k-dec19",
+   "region": "Africa",
+   "place": "Gedaref, Sudan",
+   "field": "Humanitarian",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Sudan refugee commission says WFP to cut food-aid recipients from about 700,000 to 200,000 (single source)",
+    "ja": "スーダン難民委員会、WFP食料支援を約70万人から20万人へ削減と発表（単独ソース）"
+   },
+   "sources": [
+    "DNE Africa (Sudan Commission for Refugees)"
+   ]
+  },
+  {
+   "id": "venezuela-returns-surge-iom-dec19",
+   "region": "South America",
+   "place": "Cucuta border, Venezuela",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Venezuelan returns surge for Christmas: entries 61% of monitored land-border movements, IOM data via AFP (single wire)",
+    "ja": "ベネズエラ帰国者がクリスマスに急増　入国が陸路移動の61％、IOM（単独ソース）",
+    "es": "Aumentan los retornos de venezolanos por Navidad: las entradas son el 61% de los movimientos fronterizos, según la OIM vía AFP"
+   },
+   "sources": [
+    "AFP via El Nacional (IOM data)"
+   ]
+  },
+  {
+   "id": "canada-senate-centrist-coalition-30-dec19",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "More than 30 Canadian senators form new independent Senate Centrist Coalition (Canadian Press, single chain)",
+    "ja": "カナダ上院議員30人超が新たな中道連合を結成（単独ソース）"
+   },
+   "sources": [
+    "Canadian Press via NCR Now"
+   ]
+  },
+  {
+   "id": "korea-daegu-expressway-pileup-21-injured-dec19",
+   "region": "Asia",
+   "place": "Daegu, South Korea",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ten vehicles in chain collisions on Gyeongbu Expressway near Daegu; 21 lightly injured, none hospitalised",
+    "ja": "大邱近郊の京釜高速で10台玉突き、21人軽傷　入院者なし"
+   },
+   "sources": [
+    "Chosun",
+    "Newsis"
+   ]
+  },
+  {
    "id": "poland-cba-detains-former-transport-minister-dec19",
    "region": "Europe",
    "place": "Gdansk, Poland",
@@ -11346,9 +11408,162 @@
    ]
   }
  ],
- "edition": "2026-12-20 02:41 JST",
+ "edition": "2026-12-20 03:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "japan-security-docs-protest-50k-diet-dec19",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Organisers say 50,000 protest outside Japan's Diet against new security documents and ¥66.3tn defence plan",
+    "ja": "安保3文書決定翌日、国会前に主催者発表5万人　防衛費66.3兆円に抗議",
+    "es": "Los organizadores cifran en 50.000 los manifestantes ante la Dieta de Japón contra los nuevos documentos de seguridad"
+   },
+   "summary": {
+    "en": "Protesters gathered outside Japan's National Diet on Dec. 19, a day after the cabinet approved revised security documents setting defence spending at ¥66.3 trillion for fiscal 2027-31, about 1.5 times the previous ¥43 trillion plan. Organisers put the Tokyo crowd at 50,000, with about 900 more near JR Osaka Station and demonstrations planned at 418 locations across all 47 prefectures, the Asahi Shimbun reported; police had not released an independent crowd estimate. The monthly '19th Action' rally also opposed cuts to proportional-representation seats.",
+    "ja": "安全保障関連3文書が閣議決定された翌日の12月19日、国会議事堂前で抗議集会が開かれた。2027～31年度の防衛費総額は66.3兆円で、前回計画43兆円の約1.5倍。主催者発表では国会前に5万人、JR大阪駅近くに約900人が集まり、全国47都道府県418カ所でデモが企画されたと朝日新聞が伝えた。警察による独立した人数発表はなかった。月例の「19日行動」では衆院比例定数の削減にも反対の声が上がった。"
+   },
+   "sources": [
+    "Asahi Shimbun",
+    "RIA Novosti via MK",
+    "Phoenix TV"
+   ]
+  },
+  {
+   "id": "costa-rica-extradites-tam-zhang-us-dec19",
+   "region": "Americas",
+   "place": "Liberia, Costa Rica",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Costa Rica extradites alleged cocaine-network leader Guobin Tam Zhang to the United States",
+    "ja": "コスタリカ、コカイン組織首謀者とされる男を米国へ引き渡し",
+    "es": "Costa Rica extradita a Estados Unidos al presunto líder de una red de cocaína Guobin Tam Zhang"
+   },
+   "summary": {
+    "en": "Costa Rica on Dec. 19 extradited naturalised Chinese-Costa Rican businessman Guobin Tam Zhang to Fort Lauderdale, Florida, to face seven US charges over an alleged international cocaine-trafficking and money-laundering network, authorities said. His plane left Liberia at 09:10 local time; more than $500,000 was seized in the investigation running since January 2026, he was arrested on Oct. 2, and the United States guaranteed any sentence would not exceed 50 years. Officials called him Costa Rica's last extraditee of 2026.",
+    "ja": "コスタリカ当局は12月19日、国際コカイン密売・資金洗浄組織の首謀者とされる中国系コスタリカ人実業家グオビン・タム・チャン容疑者を米フロリダ州フォートローダーデールへ引き渡した。7件の訴因で起訴されている。航空機は現地時間午前9時10分にリベリアを出発。2026年1月からの捜査で50万ドル超が押収され、容疑者は10月2日に逮捕された。米国側は刑期が50年を超えないことを保証した。当局は2026年最後の引き渡しだとしている。"
+   },
+   "sources": [
+    "Reuters",
+    "EFE via SWI swissinfo",
+    "La Nación (Costa Rica)",
+    "El Observador CR"
+   ]
+  },
+  {
+   "id": "cameroon-kamto-candidacy-invalidated-dec18",
+   "region": "Africa",
+   "place": "Yaounde, Cameroon",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Cameroon Constitutional Council invalidates Maurice Kamto's legislative candidacy list",
+    "ja": "カメルーン憲法院、野党カムト氏の議会選候補リストを無効化",
+    "fr": "Le Conseil constitutionnel du Cameroun invalide la liste de Maurice Kamto aux législatives"
+   },
+   "summary": {
+    "en": "Cameroon's Constitutional Council on the evening of Dec. 18 annulled the electoral body's Dec. 8 validation of opposition leader Maurice Kamto's MRC list for the Feb. 7, 2027 legislative elections in Mfoundi, ruling that 13 of its 14 candidates were not indigenous to the constituency against one who was. The final-instance decision came among 124 appeals lodged overall for 180 seats; Kamto, 72, was already excluded from the 2025 presidential race.",
+    "ja": "カメルーン憲法院は12月18日夜、2027年2月7日の国民議会選挙に向けた野党指導者モーリス・カムト氏率いるMRCのムフンディ選挙区候補リストについて、選挙管理機関が12月8日に認めた登録を無効とした。候補14人中13人が同選挙区の出身者でないことが理由。180議席を巡り計124件の不服申し立てが出ており、今回の判断は最終審。72歳のカムト氏は2025年の大統領選からも排除されていた。"
+   },
+   "sources": [
+    "AFP via SeneNews",
+    "EFE via SWI swissinfo",
+    "TRT Afrika"
+   ]
+  },
+  {
+   "id": "france-edf-epr2-civil-works-12bn-dec18",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Energy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "EDF signs €12bn civil-works contract for six EPR2 reactors with Vinci, Bouygues, Eiffage consortium",
+    "ja": "EDF、EPR2原子炉6基の土木工事120億ユーロ契約を締結",
+    "fr": "EDF signe un contrat de génie civil de 12 milliards d'euros pour six réacteurs EPR2"
+   },
+   "summary": {
+    "en": "EDF on Dec. 18 signed the main civil-works contract, worth about €12 billion in 2020 euros, for three pairs of EPR2 reactors at Penly, Gravelines and Bugey with the NEXEN-EPR2 consortium of Eiffage, Bouygues Construction and Vinci Construction (26.8% each) plus NGE and Razel-Bec (9.8% each). First concrete at Penly is planned for March 2029, with reactors entering service between 2038 and 2043.",
+    "ja": "フランス電力公社EDFは12月18日、パンレー、グラヴリーヌ、ビュジェに建設するEPR2原子炉3組6基の主要土木工事について、エファージュ、ブイグ建設、ヴァンシ建設（各26.8％）とNGE、ラゼル・ベック（各9.8％）の共同体NEXEN-EPR2と、2020年価格で約120億ユーロの契約を結んだ。パンレーでの初コンクリート打設は2029年3月、運転開始は2038～43年の見通し。"
+   },
+   "sources": [
+    "EDF / Eiffage",
+    "Vinci",
+    "Bouygues Construction",
+    "AFP via Boursorama"
+   ]
+  },
+  {
+   "id": "us-guggenheim-36-jobs-cut-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "Culture",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Guggenheim Museum cuts 36 New York jobs, about 14% of staff, a week after $1bn Abu Dhabi opening",
+    "ja": "グッゲンハイム美術館、NYで36人削減　アブダビ館開館の1週間後"
+   },
+   "summary": {
+    "en": "The Solomon R. Guggenheim Museum announced on Dec. 18 it is laying off 36 employees in New York, about 14% of a workforce of roughly 250, across curatorial, conservation, education, exhibition-design and publications teams, citing longstanding financial challenges. The cuts, the fourth round since 2020, came exactly a week after the foundation opened its $1 billion Abu Dhabi museum on Dec. 11; UAW Local 2110 said 21 of those laid off are its members and it received no advance notice.",
+    "ja": "ニューヨークのグッゲンハイム美術館は12月18日、約250人の職員のうち36人（約14％）を削減すると発表した。学芸、保存修復、教育、展示デザイン、出版部門が対象で、長年の財政難が理由としている。2020年以降4回目の削減で、10億ドルを投じたアブダビ館が12月11日に開館したちょうど1週間後だった。労組UAW Local 2110は、対象者のうち21人が組合員で、事前通知はなかったとしている。"
+   },
+   "sources": [
+    "The Art Newspaper",
+    "Artnet News",
+    "Straits Times"
+   ]
+  },
+  {
+   "id": "colombia-venezuela-ricaurte-pipeline-2027-dec19",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia ambassador says 220km gas pipeline from Venezuela could operate again in 2027",
+    "ja": "コロンビア大使、ベネズエラからのガスパイプライン2027年再稼働見通し",
+    "es": "El embajador de Colombia dice que el gasoducto de 220 km desde Venezuela podría operar de nuevo en 2027"
+   },
+   "summary": {
+    "en": "Colombia's ambassador to Venezuela, Jorge Jaller, said on Dec. 19 that the more than 220km Antonio Ricaurte gas pipeline, idle since 2015, could carry gas to Colombia again by the second quarter of 2027, with the technical diagnosis done, the Venezuelan section pressurised and the Colombian side under repair; he said the ELN had allegedly stolen 5.5km of pipe. The restart date is the ambassador's projection. He also confirmed 15 pardoned Colombians had been repatriated.",
+    "ja": "コロンビアのハジェル駐ベネズエラ大使は12月19日、2015年から停止している全長220キロ超のアントニオ・リカウルテ・ガスパイプラインについて、技術診断が終わりベネズエラ側は加圧済み、コロンビア側は修理中で、2027年第2四半期にコロンビアへガス供給を再開できる見通しだと述べた。ELNが配管5.5キロを盗んだ疑いも指摘した。再開時期は大使の見通し。大使は恩赦を受けたコロンビア人15人の帰国も確認した。"
+   },
+   "sources": [
+    "El Tiempo via Minuto30",
+    "Radio Mitre"
+   ]
+  },
+  {
+   "id": "lebanon-israeli-drone-strike-2-killed-dec19",
+   "region": "Middle East",
+   "place": "Southern Lebanon",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two killed in Israeli drone strike in southern Lebanon, bodies recovered Saturday",
+    "ja": "レバノン南部でイスラエル無人機攻撃、2人死亡　遺体を土曜に収容"
+   },
+   "summary": {
+    "en": "Two people were killed in an Israeli drone strike in southern Lebanon on Dec. 18 and their bodies were recovered on Dec. 19, Lebanon's National News Agency said, reporting a car was hit on the Jarmaq-Aaichiyeh road. Israel's military said it struck two Hezbollah operatives on a motorcycle near Dimashqiyeh. The vehicle and the identities of the dead are described differently by each side; reports called it the first fatal Israeli strike in Lebanon in weeks.",
+    "ja": "レバノン国営通信によると、12月18日にレバノン南部でイスラエルの無人機攻撃があり2人が死亡し、遺体は19日に収容された。ジャルマク―アイシヤ道路で車が攻撃されたという。一方イスラエル軍は、ディマシュキヤ付近でバイクに乗ったヒズボラ工作員2人を攻撃したと発表した。車両や死者の身元に関する説明は双方で異なる。レバノンでの死者を伴うイスラエルの攻撃は数週間ぶりと報じられた。"
+   },
+   "sources": [
+    "Lebanon NNA via Arab News / AFP",
+    "Times of Israel (IDF statement)",
+    "AP via CNBC-TV18"
+   ]
+  },
   {
    "id": "ukraine-kyiv-car-bomb-suspect-charged-dec19",
    "region": "Europe",
@@ -11379,17 +11594,19 @@
    "date": "2026-12-19",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Clashes kill at least four in Bangladesh as Hasina supporters blockade roads",
-    "ja": "バングラデシュで衝突、少なくとも4人死亡　ハシナ氏支持者が道路封鎖"
+    "en": "Clashes kill five, injure more than 60 in Bangladesh as Hasina supporters blockade roads",
+    "ja": "バングラデシュ衝突、死者5人・負傷者60人超　ハシナ支持者が道路封鎖"
    },
    "summary": {
-    "en": "At least four people were killed and 33 wounded in Gopalganj on Dec. 19, authorities said, as supporters of ousted leader Sheikh Hasina blockaded roads in her hometown ahead of her vowed return by the end of December. Two of the dead had head gunshot wounds at Muksudpur, and two more died with eight admitted to hospital in Rajoir, Madaripur, reports said. One aggregator put the toll possibly at five; that figure was not confirmed.",
-    "ja": "バングラデシュ当局によると19日、ゴパルガンジで少なくとも4人が死亡し33人が負傷した。失脚したシェイク・ハシナ氏の支持者が、12月末までの帰国表明を前に同氏の地元で道路を封鎖していた。ムクスドプルでは頭部銃創の2人が死亡し、マダリプル県ラジョイルでも2人が死亡、8人が入院したと報じられた。死者5人とする集計もあったが確認されていない。"
+    "en": "Five people were killed and more than 60 injured on Dec. 19 as security forces clashed with supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur, the Associated Press reported, citing local media, updating earlier reports of four dead and 33 wounded. Protesters blocked highways in support of Hasina's planned return from exile in India by the end of December.",
+    "ja": "バングラデシュのゴパルガンジとマダリプルで12月19日、追放されたハシナ前首相の支持者と治安部隊が衝突し、5人が死亡、60人超が負傷したとAP通信が地元メディアを引用して伝えた。当初は死者4人・負傷者33人と報じられていた。支持者らは、ハシナ氏が12月末までにインド亡命先から帰国する計画を支持して高速道路を封鎖した。"
    },
    "sources": [
     "Dawn (AFP)",
     "Gulf News",
-    "Al Mayadeen"
+    "Al Mayadeen",
+    "Reuters (AP)",
+    "Associated Press"
    ]
   },
   {
@@ -11816,19 +12033,21 @@
    "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "About 3,600 join cost-of-living protests across France as 70,000 police deploy; clashes reported in Toulouse and Marseille",
+    "en": "About 3,600 join cost-of-living protests across France as 70,000 police deploy; 44 arrested in Paris",
     "ja": "フランス各地で生活費抗議、約3,600人参加　警察7万人配置、トゥールーズやマルセイユで衝突",
     "fr": "France : 70 000 policiers et gendarmes pour quelque 1 500 actions contre la vie chère ; la CGT refuse le rassemblement statique à Paris"
    },
    "summary": {
-    "en": "About 3,600 protesters had mobilised across France by 14:00 local time on Dec. 19, including 600 in Paris, against roughly 70,000 deployed police and gendarmes, with city-centre marches banned in Paris and other cities. BFMTV reported unauthorised marches in Marseille and Nantes, tensions in Bordeaux, and tear gas and water cannon in Toulouse; final turnout and arrest totals were not yet published.",
+    "en": "About 3,600 protesters had mobilised across France by mid-afternoon on Dec. 19, including 600 in Paris, against roughly 70,000 deployed police and gendarmes, with city-centre marches banned in Paris and other cities and the Paris Republique-Nation route ban upheld by a court on Dec. 18. BFMTV reported unauthorised marches in Marseille and Nantes, tensions in Bordeaux, and tear gas and water cannon in Toulouse; by 17:18, 44 people had been arrested and 7,000 identity checks carried out in Paris, the Interior Ministry figures cited in live reporting said.",
     "ja": "12月19日14時（現地時間）までにフランス全土で約3,600人が生活費抗議に集まり、うちパリは600人だった。警察・国家憲兵隊約7万人が配置され、パリなどでは市中心部の行進が禁止された。BFMTVはマルセイユやナントでの無許可行進、ボルドーでの緊張、トゥールーズでの催涙ガスと放水を報じた。最終的な参加者数や逮捕者数は未公表。"
    },
    "sources": [
     "i24News",
     "L'Internaute",
     "BFMTV",
-    "The Scottish Sun"
+    "The Scottish Sun",
+    "Interior Ministry via live reporting",
+    "Europe 1"
    ]
   },
   {
@@ -14257,21 +14476,24 @@
    "region": "South America",
    "place": "Manta and San Vicente, Manabi, Ecuador",
    "field": "Disaster",
-   "date": "2026-12-18",
-   "tag": "OFFICIAL",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
    "headline": {
-    "en": "El Nino rains kill 12 on Ecuador's Manabi coast; more than 10,000 affected in Manta",
-    "ja": "エクアドル・マナビ沿岸、エルニーニョ豪雨で12人死亡　マンタで1万人超被災",
-    "es": "Lluvias de El Nino dejan 12 muertos en Manabi; mas de 10.000 afectados en Manta"
+    "en": "Ecuador El Nino death toll rises to 74 with 17 missing; search continues in Manabi",
+    "ja": "エクアドル、エルニーニョ豪雨の死者74人・行方不明17人　マナビで捜索続く",
+    "es": "Sube a 74 la cifra de muertos por El Niño en Ecuador, con 17 desaparecidos"
    },
    "summary": {
-    "en": "Ecuador's government raised the toll on Dec. 18 to 12 dead - nine in San Vicente and three in Manta, Manabi province, including a child - after El Nino-linked floods and landslides, EFE reported. Manta's preliminary count put more than 10,000 people affected and 3,133 homes damaged; 120 families were evacuated in San Vicente and 150 firefighters, police and troops deployed. The toll is preliminary pending police verification.",
-    "ja": "エクアドル政府は18日、エルニーニョに伴う洪水・土砂崩れの死者をマナビ県サン・ビセンテ9人、マンタ3人（子ども1人含む）の計12人と発表した。マンタでは暫定で1万人超が被災し住宅3,133棟が損傷、サン・ビセンテでは120世帯が避難し、消防・警察・軍150人が投入された。死者数は警察の確認待ちの暫定値。"
+    "en": "Ecuador's El Nino-linked floods and landslides have killed 74 people and left 17 missing, 83 injured and 265,039 affected since August, the national risk secretariat SNGR said in figures reported on Dec. 19, with 70,745 homes affected and 307 destroyed. Twelve of the deaths came on Dec. 18 in Manabi province - nine in San Vicente and three in Manta - and rescue teams searched on Dec. 19 for 17 missing, 14 of them from Friday's San Vicente landslide. A contingency bond covers 57,511 families at more than $18.4 million.",
+    "ja": "エクアドルでエルニーニョに伴う洪水・土砂災害により、8月以降の死者は74人、行方不明17人、負傷者83人、被災者は26万5,039人に上ると国家リスク庁SNGRが12月19日に報じられた集計で示した。住宅7万745棟が被害を受け307棟が全壊。死者のうち12人は18日にマナビ県で出て、サン・ビセンテで9人、マンタで3人が死亡した。19日も行方不明17人（うち14人はサン・ビセンテの土砂災害）の捜索が続いた。5万7,511世帯に総額1,840万ドル超の緊急給付が行われる。"
    },
    "sources": [
     "Ecuavisa",
     "EFE via Infobae",
-    "El Diario Ecuador"
+    "El Diario Ecuador",
+    "EFE via Infobae / SWI swissinfo",
+    "El Universo",
+    "SNGR"
    ]
   },
   {
@@ -22247,8 +22469,8 @@
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers had recovered 34 of 42 located bodies by Dec. 19 morning at the Chinakuri coal mine in Asansol, and search operations continued. Three accused including a company director surrendered on Dec. 19, bringing those held to six, Indian media reported; the confirmed toll remained 42.",
-    "ja": "アサンソルのチナクリ炭鉱では19日朝までに死者42人のうち34遺体が収容され、捜索が続いた。取締役を含む容疑者3人が19日に出頭し、拘束は計6人になったとインドメディアが伝えた。確認済み死者数は42人のまま。"
+    "en": "Rescuers had recovered 34 of 42 located bodies by Dec. 19 morning at the Chinakuri coal mine in Asansol, and search operations continued. Three accused including a company director surrendered on Dec. 19, bringing those held to six, Indian media reported; the confirmed toll remained 42. Reuters separately reported on Dec. 19 that 50 bodies had been located with about eight workers missing; that figure had not been reconciled with the official 42 located in The Hindu's Dec. 19 evening live report.",
+    "ja": "アサンソルのチナクリ炭鉱では19日朝までに死者42人のうち34遺体が収容され、捜索が続いた。取締役を含む容疑者3人が19日に出頭し、拘束は計6人になったとインドメディアが伝えた。確認済み死者数は42人のまま。なおロイターは19日、遺体50体が確認され約8人が行方不明と報じたが、同日夜のヒンドゥー紙ライブ報道の公式確認42体とは食い違いが解消されていない。"
    },
    "sources": [
     "PTI via The Week",
