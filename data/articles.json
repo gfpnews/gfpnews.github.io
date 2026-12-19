@@ -10636,7 +10636,7 @@
    ]
   }
  ],
- "edition": "2026-12-19 18:11 JST",
+ "edition": "2026-12-19 18:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
   {
@@ -10697,6 +10697,46 @@
    "sources": [
     "Addis Standard",
     "ZenaHub"
+   ]
+  },
+  {
+   "id": "ghana-appropriation-2027-dec18",
+   "region": "Africa",
+   "place": "Accra, Ghana",
+   "field": "Economy / Budget",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ghana parliament approves GH¢421.18 billion appropriation for 2027",
+    "ja": "ガーナ議会、2027年歳出GH¢4,211.8億を承認"
+   },
+   "summary": {
+    "en": "Parliament passed the Appropriation Bill, 2026 by voice vote at about 19:30 GMT on Dec. 18, authorising GH¢421,177,508,984 for Jan. 1–Dec. 31, 2027, up about GH¢64.07 billion or 17.9% from GH¢357.11 billion for 2026. Finance Minister Cassiel Ato Forson put primary expenditure at GH¢314 billion excluding interest, against projected revenue and grants of GH¢323.4 billion.",
+    "ja": "ガーナ議会は12月18日19時30分GMTごろ、2026年歳出法案を声決で可決し、2027年1月1日〜12月31日にGH¢421,177,508,984の支出を認めた。2026年のGH¢3,571.1億から約GH¢640.7億、17.9%増である。カシエル・アト・フォーソン財務相は利払いを除く一次支出をGH¢3,140億、歳入・贈与見込みをGH¢3,234億とした。"
+   },
+   "sources": [
+    "Ghana News Agency",
+    "3news.com",
+    "Modern Ghana"
+   ]
+  },
+  {
+   "id": "canada-russian-steel-surtax-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "Trade / Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada extends 25% surtax to non-US steel and aluminium containing Russian inputs",
+    "ja": "カナダ、ロシア産原料を含む非米国産鋼材・アルミにも25%追加関税を拡大"
+   },
+   "summary": {
+    "en": "Canada's Department of Finance announced on Dec. 18 that, effective Dec. 17, a 25% tariff applies to certain non-US steel and aluminium imports, such as steel sheets and aluminium extrusions, containing steel melted and poured in Russia or aluminium smelted and cast in Russia. The government framed the expansion as protection for domestic steel and aluminium supply chains.",
+    "ja": "カナダ財務省は12月18日、12月17日発効で、ロシアで溶解・鋳造された鋼材やアルミを含む一部の非米国産鋼板・アルミ押出材などに25%の追加関税を適用すると発表した。政府は国内の鉄鋼・アルミ供給網の保護と位置づけた。"
+   },
+   "sources": [
+    "Department of Finance Canada"
    ]
   },
   {
