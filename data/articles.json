@@ -10636,9 +10636,129 @@
    ]
   }
  ],
- "edition": "2026-12-19 17:11 JST",
+ "edition": "2026-12-19 17:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "kerch-bridge-strike-holiday-truce-dec18",
+   "region": "Europe",
+   "place": "Kerch Bridge, Crimea",
+   "field": "War / Diplomacy",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ukraine hits Kerch Bridge again as Zelensky urges longer holiday ceasefire",
+    "ja": "ウクライナがケルチ橋を再攻撃、ゼレンスキー氏は年末年始停戦の延長訴え"
+   },
+   "summary": {
+    "en": "Ukraine attacked the 19-kilometre Kerch Bridge on Dec. 18, suspending rail traffic for hours; services resumed shortly after 13:30 Moscow time, with four long-distance trains delayed by more than 3.5 hours and no critical structural damage reported. The strike came six days before the first of three planned 48-hour ceasefires between Dec. 24 and Jan. 8. President Volodymyr Zelensky said he urged President Donald Trump to extend the pauses beyond Jan. 8 and proposed further US-brokered talks in Abu Dhabi after the holidays.",
+    "ja": "ウクライナは12月18日、全長19キロのケルチ橋を攻撃し、鉄道運行が数時間停止した。モスクワ時間13時30分過ぎに再開し、長距離列車4本が3時間半以上遅れたが、構造への致命的損傷は報告されていない。攻撃は12月24日から1月8日の間に予定される48時間停戦3回の初回開始6日前だった。ゼレンスキー大統領はトランプ米大統領に1月8日以降への延長を求め、休暇後のアブダビでの米仲介交渉も提案した。"
+   },
+   "sources": [
+    "Arab News",
+    "AAP"
+   ]
+  },
+  {
+   "id": "brazil-lula-budget-amendments-dec18",
+   "region": "South America",
+   "place": "São Bernardo do Campo / Brasília, Brazil",
+   "field": "Politics / Public Finance",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula attacks record R$68.7bn for lawmakers in Brazil's 2027 budget",
+    "ja": "ルラ大統領、2027年予算の議員枠687億レアルを批判"
+   },
+   "summary": {
+    "en": "President Lula on Dec. 18 criticised Congress's 2027 budget for reserving a record R$68.7 billion subject to parliamentary amendments — R$57.4 billion in individual and collective amendments plus R$11.3 billion negotiable through government-controlled actions — up from R$61 billion in 2026 and 28% above the government's original proposal. The budget, totalling about R$7.5 trillion with the minimum wage set at R$1,743, still awaits presidential sanction.",
+    "ja": "ルラ大統領は12月18日、議会が可決した2027年予算で議員の修正枠が過去最大の687億レアル（個別・集団枠574億＋交渉可能な113億）に上ることを批判した。2026年の610億レアルから増え、政府原案を28％上回る。総額約7.5兆レアル、最低賃金1,743レアルの予算は大統領裁可待ちである。"
+   },
+   "sources": [
+    "UOL Notícias",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "canada-us-tariff-deal-almost-dec18",
+   "region": "North America",
+   "place": "Ottawa, Canada / Washington, United States",
+   "field": "Trade / Politics",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Carney says Canada–US tariff deal is \"almost there\" ahead of Jan. 1 auto deadline",
+    "ja": "カーニー首相、米加関税合意は「もう少し」　1月1日の自動車50％期限迫る"
+   },
+   "summary": {
+    "en": "Prime Minister Mark Carney said on Dec. 18 that Canada is \"almost there, but not yet\" on a tariff-relief deal with Washington and will work through the Christmas holidays, though finalisation may slip into the new year. The urgency is President Trump's threat to raise tariffs on Canadian-made vehicles to 50% from Jan. 1; Carney said US demands on Canadian culture and French had been dropped and supply-managed agriculture guaranteed.",
+    "ja": "カナダのカーニー首相は12月18日、米国との関税軽減合意について「もう少しだが、まだ到達していない」と述べ、クリスマス休暇中も交渉を続けるとした。最終合意は年明けにずれ込む可能性もある。トランプ大統領は1月1日からカナダ製自動車への関税を50％に引き上げると警告しており、カナダ文化・仏語に関する米側要求の撤回と供給管理農業の保証は得たとしている。"
+   },
+   "sources": [
+    "AP",
+    "Bloomberg"
+   ]
+  },
+  {
+   "id": "mozambique-drought-five-million-dec18",
+   "region": "Africa",
+   "place": "Mozambique",
+   "field": "Climate / Disaster",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mozambique warns drought could affect over five million, 24 districts lack response funding",
+    "ja": "モザンビーク、干ばつ影響500万人超の恐れ　24地区は対策資金なし"
+   },
+   "summary": {
+    "en": "Disaster institute INGD president Luísa Meque warned that more than five million people in southern and central Mozambique could be affected by severe El Niño-linked drought across six provinces. Early action is active in 39 of 40 monitored districts but 24 have no funding or partner support; the IFRC approved about €1 million covering 12,100 people and the UN made $5 million available, while 1.84 million people may face crisis-level food insecurity between October 2026 and March 2027.",
+    "ja": "モザンビーク防災機関INGDのルイーザ・メケ総裁は、エルニーニョに伴う深刻な干ばつで南部・中部6州の500万人超が影響を受ける恐れがあると警告した。監視対象40地区中39地区で早期対策が始まったが24地区は資金・支援がなく、IFRCは1万2,100人対象に約100万ユーロ、国連は500万ドルを拠出した。2026年10月〜2027年3月に184万人が危機水準以上の食料不安に直面する見通しも示された。"
+   },
+   "sources": [
+    "Diário Económico (Lusa)",
+    "Club of Mozambique"
+   ]
+  },
+  {
+   "id": "brics-sherpa-jaipur-handover-dec19",
+   "region": "Asia",
+   "place": "Jaipur, India",
+   "field": "Diplomacy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "BRICS Sherpas meet in Jaipur as India prepares to hand 2027 chairship to China",
+    "ja": "BRICSシェルパ会合がジャイプルで開幕、議長国はインドから中国へ"
+   },
+   "summary": {
+    "en": "The fourth BRICS Sherpas and Sous-Sherpas meeting under India's chairship began in Jaipur on Dec. 19 and runs to Dec. 20, chaired by Secretary (East) Rudrendra Tandon, according to India's external affairs ministry via ANI. The meeting wraps up India's 2026 chairship and oversees the formal handover to China, which will lead the bloc in 2027.",
+    "ja": "インド議長下で4回目となるBRICSシェルパ・スーシェルパ会合が12月19日、ジャイプルで始まり20日まで開かれる。議長はルドレンドラ・タンドン外務次官（東担当）で、インドの2026年議長任期の締めくくりと、2027年に議長を務める中国への正式引き継ぎが行われる。"
+   },
+   "sources": [
+    "ANI",
+    "The Tribune"
+   ]
+  },
+  {
+   "id": "ecowas-eco-unit-2027-notes-2030-dec18",
+   "region": "Africa",
+   "place": "Abuja, Nigeria / West Africa",
+   "field": "Economy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ECOWAS: Eco could start as unit of account in 2027, banknotes not before about 2030",
+    "ja": "ECOWAS、単一通貨エコは2027年に計算単位から　紙幣は2030年頃"
+   },
+   "summary": {
+    "en": "The ECOWAS Commission clarified that the Dec. 13 Abuja summit of its 12 member states did not discuss printing or circulating Eco banknotes, and that physical issuance is envisaged only around 2030 under the Agenda Eco 2027–2030. The possible first step in 2027 is use as a regional unit of account, without notes or coins in circulation.",
+    "ja": "ECOWAS委員会は、12月13日にアブジャで開かれた加盟12か国首脳会議でエコ紙幣の印刷・流通は議論されず、物理的発行は「アジェンダ・エコ2027–2030」の下で2030年頃の見通しだと明確化した。2027年の第一歩として想定されるのは、紙幣・硬貨を伴わない地域の計算単位としての利用である。"
+   },
+   "sources": [
+    "APAnews",
+    "Seneweb"
+   ]
+  },
   {
    "id": "hormuz-two-tankers-burn-mines-dec19",
    "region": "Middle East",
