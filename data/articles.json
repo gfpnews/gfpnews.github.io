@@ -1,6 +1,97 @@
 {
  "briefs": [
   {
+   "id": "angola-housing-39607-dec18",
+   "region": "Africa",
+   "place": "Luanda, Angola",
+   "field": "Housing / Politics",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Angola says 11 new towns and 12 housing developments will benefit 39,607 people, mostly young",
+    "ja": "アンゴラ、新市街11地区と住宅開発12地区で3万9607人が受益と発表"
+   },
+   "sources": [
+    "ANGOP",
+    "Angola 24 Horas"
+   ]
+  },
+  {
+   "id": "paraguay-chaco-indigenous-8000-dec19",
+   "region": "South America",
+   "place": "Chaco, Paraguay",
+   "field": "Disaster / Indigenous",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "El Nino rains displace more than 8,000 Indigenous families in Paraguay's Chaco, NGO says (single source)",
+    "ja": "パラグアイ・チャコ地方、エルニーニョ豪雨で先住民8000世帯超が避難とNGO（単一出典）"
+   },
+   "sources": [
+    "EFE via Swissinfo (single chain)"
+   ]
+  },
+  {
+   "id": "yemen-ras-isa-coalition-strike-dec19",
+   "region": "Middle East",
+   "place": "Ras Isa Port, Yemen",
+   "field": "Conflict / Energy",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Saudi-led coalition says it struck Houthi resources at Ras Isa Port and acted against three smuggling vessels (single chain)",
+    "ja": "サウジ主導連合軍、ラスイーサ港のフーシ派資源を攻撃し密輸船3隻に対処と発表（単一経路）"
+   },
+   "sources": [
+    "Gulf News citing Saudi Gazette (single chain)"
+   ]
+  },
+  {
+   "id": "pakistan-balochistan-7-militants-dec19",
+   "region": "Asia",
+   "place": "Kech and Kharan, Pakistan",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Pakistani forces kill seven militants in two Balochistan operations, local outlet reports (single source)",
+    "ja": "パキスタン治安部隊、バロチスタン州の2作戦で武装勢力7人を殺害と地元報道（単一出典）"
+   },
+   "sources": [
+    "CGN Today (single source)"
+   ]
+  },
+  {
+   "id": "afghanistan-helmand-roadside-bomb-dec19",
+   "region": "Asia",
+   "place": "Musa Qala, Helmand, Afghanistan",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Roadside bomb kills three, wounds two in Afghanistan's Helmand province (single chain)",
+    "ja": "アフガニスタン南部ヘルマンド州で路傍爆弾、3人死亡・2人負傷（単一経路）"
+   },
+   "sources": [
+    "Xinhua citing Bakhtar News Agency (single chain)"
+   ]
+  },
+  {
+   "id": "pakistan-orakzai-constable-killed-dec19",
+   "region": "Asia",
+   "place": "Orakzai, Pakistan",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Police constable killed, two injured in militant attack in northwest Pakistan's Orakzai (single wire)",
+    "ja": "パキスタン北西部オラクザイで武装勢力の銃撃、警察官1人死亡・2人負傷（単一通信）"
+   },
+   "sources": [
+    "PTI via The Week / Daily Excelsior (single chain)"
+   ]
+  },
+  {
    "id": "poland-cba-eu-grant-detention-dec19",
    "region": "Europe",
    "place": "Gdańsk, Poland",
@@ -653,10 +744,12 @@
    "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "Six die at wedding function in West Bengal's Alipurduar; spurious liquor suspected, cause unconfirmed (single source)",
-    "ja": "西ベンガル州の結婚式で6人死亡、密造酒の疑い・原因未確定（単一出典）"
+    "en": "Six die at wedding function in West Bengal's Alipurduar, six hospitalised and four detained; methanol suspected, cause unconfirmed",
+    "ja": "西ベンガル州の結婚式で6人死亡、6人入院・4人拘束　メタノール疑いも原因未確定"
    },
    "sources": [
+    "UNI",
+    "Times of India",
     "Aaj Tak"
    ]
   },
@@ -11499,9 +11592,217 @@
    ]
   }
  ],
- "edition": "2026-12-20 03:41 JST",
+ "edition": "2026-12-20 04:11 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "chile-los-bronces-10day-halt-dec19",
+   "region": "South America",
+   "place": "Los Bronces, Chile",
+   "field": "Environment / Mining",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Chilean court authorises 10-day halt at Anglo American's Los Bronces copper mine after new discharge",
+    "ja": "チリ裁判所、アングロ・アメリカンのロス・ブロンセス銅鉱山に10日間の操業停止を許可"
+   },
+   "summary": {
+    "en": "Chile's Second Environmental Tribunal authorised a 10-day shutdown of extraction and copper processing at Los Bronces, 65 km from Santiago, after a new discharge of metal-rich solution at about 340 litres per second into the San Francisco River, a Mapocho tributary — at least the third episode since Nov. 25. The regulator SMA had sought 30 days; Anglo American said it would comply immediately. Forbes Chile reports six drinking-water plants serving about 500,000 people in eastern Santiago out of service.",
+    "ja": "サンティアゴから65キロのロス・ブロンセス鉱山で、金属を含む溶液が毎秒約340リットル、支流サン・フランシスコ川へ新たに流出したことを受け、第2環境裁判所は採掘・製錬の10日間停止を認めた。11月25日以降少なくとも3回目の流出。規制当局は30日間を求め、会社は即時遵守を表明した。東部サンティアゴの約50万人向け飲料水プラント6か所が停止しているとの報道もある。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "Emol",
+    "Forbes Chile"
+   ]
+  },
+  {
+   "id": "us-ohio-gender-drugs-ban-upheld-dec19",
+   "region": "North America",
+   "place": "Ohio, United States",
+   "field": "Law / Health",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+    "ja": "米オハイオ州最高裁、未成年への性別移行薬禁止を合憲と判断"
+   },
+   "summary": {
+    "en": "Ohio's Supreme Court ruled on Dec. 19 that House Bill 68, the SAFE Act barring physicians from prescribing cross-sex hormones or puberty blockers to minors for gender transition, is constitutional, reversing a 2025 appeals ruling that had blocked it. The case, Moe v. Wilson No. 2025-0472, was remanded for two remaining constitutional claims.",
+    "ja": "オハイオ州最高裁は12月19日、未成年へのクロスセックスホルモンや思春期ブロッカー処方を禁じる州法（HB68）が合憲と判断し、2025年の控訴審判断を覆した。残る2つの憲法上の主張は差し戻された。"
+   },
+   "sources": [
+    "Reuters",
+    "Court News Ohio / Supreme Court of Ohio"
+   ]
+  },
+  {
+   "id": "portugal-drug-network-speedboats-dec19",
+   "region": "Europe",
+   "place": "Benavente / Torres Vedras, Portugal",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Portugal dismantles maritime drug-trafficking support network, seizing 5 speedboats and 14,780 litres of fuel",
+    "ja": "ポルトガル、海上麻薬密輸の支援網を摘発　高速艇5隻と燃料1万4780リットル押収"
+   },
+   "summary": {
+    "en": "The GNR said a Dec. 14-16 operation detained three Moroccan men aged 25-45, two resident in Spain, and seized one ready speedboat, four under construction, four engines, three heavy vehicles and five semi-trailers. The two Spain residents must report monthly in Vila Real de Santo Antonio; the third surrendered his passport.",
+    "ja": "GNRによると12月14〜16日の作戦で25〜45歳のモロッコ人男性3人を拘束し、うち2人はスペイン在住。完成済み高速艇1隻、建造中4隻、エンジン4基、大型車両3台、セミトレーラー5台を押収した。スペイン在住の2人は月1回の出頭が義務付けられた。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "ERZ.pt citing GNR Santarem"
+   ]
+  },
+  {
+   "id": "brazil-boulos-erika-hilton-pt-dec18",
+   "region": "South America",
+   "place": "Sao Bernardo do Campo, Brazil",
+   "field": "Politics",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Boulos and Erika Hilton leave PSOL for Lula's PT with 13 others; PT bench rises to 74",
+    "ja": "ブラジル、ボウロス氏とエリカ・ヒルトン氏がPSOLを離れルーラ大統領のPTへ　PT議席は74に",
+    "pt": "Boulos e Erika Hilton deixam o PSOL e se filiam ao PT com outros 13; bancada do PT sobe para 74"
+   },
+   "summary": {
+    "en": "Presidency secretary-general Guilherme Boulos and federal deputy Erika Hilton, Brazil's most-voted deputy in October with 1,596,472 votes, formalised their move from PSOL to the Workers' Party (PT) on Dec. 18 alongside President Lula, with 13 other politicians from their Revolucao Solidaria current. The move takes the PT to 74 federal deputies in the next legislature, still the second-largest bench behind the PL, while PSOL falls from 14 to 10.",
+    "ja": "大統領府事務総長のギリェルメ・ボウロス氏と、10月選挙で159万6472票を得たエリカ・ヒルトン下院議員が12月18日、ルーラ大統領同席のもとPSOLから労働者党（PT）への移籍を正式化した。同派の他の13人も移り、次期議会でPTは74議席、PSOLは14から10議席に減る。"
+   },
+   "sources": [
+    "UOL",
+    "EFE via Swissinfo",
+    "PT (pt.org.br)"
+   ]
+  },
+  {
+   "id": "brazil-gm-ceara-plant-14bn-dec18",
+   "region": "South America",
+   "place": "Horizonte, Ceara, Brazil",
+   "field": "Industry",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "GM agrees to buy former Ford plant in Ceara, invest R$1.4 billion in electrified models",
+    "ja": "GM、ブラジル・セアラー州の旧フォード工場買収で合意　電動車に14億レアル投資へ",
+    "pt": "GM compra fabrica ex-Ford no Ceara e investira R$ 1,4 bilhao em eletrificados"
+   },
+   "summary": {
+    "en": "General Motors said on Dec. 18 it agreed to buy the Planta Automotiva do Ceara (PACE) in Horizonte from Comexport and invest an additional 1.4 billion reais (about $247 million) over the next few years, on top of 10.5 billion reais announced for 2024-2028. The plant, formerly Ford's Troller site closed in 2021, already builds GM electrified models under contract; closing is expected in the first half of 2027 subject to regulatory approval including Cade. The purchase price was not disclosed.",
+    "ja": "GMは12月18日、セアラー州オリゾンテの自動車工場PACEをComexportから買収し、今後数年で追加14億レアル（約2億4700万ドル）を投資すると発表した。2024〜2028年の105億レアル計画に上乗せとなる。旧フォード／トローラー工場で、現在もGMの電動車を受託生産中。2027年上半期の完了予定で、Cadeなど規制当局の承認が条件。買収額は非公表。"
+   },
+   "sources": [
+    "Reuters",
+    "Bloomberg Linea",
+    "Adece Ceara"
+   ]
+  },
+  {
+   "id": "uk-cambridge-chancellor-steps-back-dec19",
+   "region": "Europe",
+   "place": "Cambridge, United Kingdom",
+   "field": "Education",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Cambridge chancellor Chris Smith steps back from some duties amid serious-misconduct investigation, denies wrongdoing",
+    "ja": "ケンブリッジ大学総長クリス・スミス氏、一部職務を離れる　重大不正の調査で本人は否認"
+   },
+   "summary": {
+    "en": "Cambridge and Pembroke College said complaints received in April over Smith's 2015-2025 mastership, including alleged inappropriate staff-student relationships, led to an independent investigation in May. Smith, 75, said he regretted a consensual kiss almost a decade ago with a mature postgraduate student but denied misconduct.",
+    "ja": "ケンブリッジ大学とペンブルック・カレッジは、2015〜2025年の学寮長在任中に関する4月の苦情を受け5月に独立調査を開始したと発表した。75歳のスミス氏は約10年前の成人大学院生との合意あるキスを後悔するとしつつ、不正行為は否認した。"
+   },
+   "sources": [
+    "Reuters",
+    "AFP via Arab News",
+    "Sky News via Manx Radio"
+   ]
+  },
+  {
+   "id": "germany-streamer-investment-8pct-dec18",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Culture / Media",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "German parliament passes law requiring streamers to invest 8% of German net turnover in European works",
+    "ja": "ドイツ議会、配信事業者に国内純売上高の8％を欧州作品へ投資義務付け"
+   },
+   "summary": {
+    "en": "The Bundestag passed the MedienInvestVG on Dec. 17, reported Dec. 18, with CDU/CSU, SPD and Greens in favour and AfD and Linke against; at least 60% must be new European works, 70% German-original-language and 70% independent producers. Bundesrat review is set for Jan. 29, 2027, with entry into force expected in February 2027.",
+    "ja": "連邦議会は12月17日に法案を可決した（18日報道）。CDU/CSU・SPD・緑の党が賛成、AfDと左派党が反対。投資の60％以上は新規欧州作品、70％はドイツ語原語作品、70％は独立系制作者向け。連邦参議院は2027年1月29日に審議し、2月施行が見込まれる。"
+   },
+   "sources": [
+    "Bundestag hib / committee paper 21/9941",
+    "Hollywood Reporter Germany",
+    "Dresdner Blatt"
+   ]
+  },
+  {
+   "id": "uk-cma-construction-bid-rigging-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Economy / Competition",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UK regulator provisionally finds 13 construction firms rigged more than 1,100 tenders",
+    "ja": "英競争当局、建設13社が1100件超の入札で談合と暫定認定"
+   },
+   "summary": {
+    "en": "The CMA said tenders worth up to 3.5 million pounds each, over 800 of them for school repairs, were allegedly allocated with cover prices between Oct. 1, 2019 and Dec. 10, 2024. Findings are provisional; firms may respond from January to June 2027 and no breach should be assumed.",
+    "ja": "競争・市場庁（CMA）によると、1件最大350万ポンド、うち800件超が学校修繕の入札で、2019年10月1日〜2024年12月10日に受注調整とカバー価格の疑いがある。暫定認定であり、企業は2027年1〜6月に反論できる。違反が確定したわけではない。"
+   },
+   "sources": [
+    "CMA release via UKTech",
+    "The Times"
+   ]
+  },
+  {
+   "id": "spain-barcelona-datacentre-moratorium-dec18",
+   "region": "Europe",
+   "place": "Barcelona, Spain",
+   "field": "Technology / Urban policy",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Barcelona suspends new data-centre licences for up to one year while it drafts regulation",
+    "ja": "バルセロナ、新規データセンター許可を最大1年停止し規制計画を策定へ",
+    "es": "Barcelona suspende nuevas licencias de centros de datos hasta un ano mientras prepara su regulacion"
+   },
+   "summary": {
+    "en": "The moratorium took effect Dec. 18 on publication in the provincial bulletin and covers data-processing and hosting activity, with exceptions including the Barcelona Supercomputing Center area and La Rambla. The city will draft a special plan on location, size and power requirements.",
+    "ja": "停止措置は12月18日に発効し、データ処理・ホスティング業が対象。バルセロナ・スーパーコンピューティング・センター周辺など例外がある。市は立地・規模・電力要件に関する特別計画を策定する。"
+   },
+   "sources": [
+    "EFE via Swissinfo",
+    "El Pais"
+   ]
+  },
+  {
+   "id": "canada-wainwright-firefighters-trauma-dec19",
+   "region": "North America",
+   "place": "CFB Wainwright, Alberta, Canada",
+   "field": "Defence / Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ottawa to pay trauma-care costs for Wainwright civilian firefighters after union protest",
+    "ja": "カナダ政府、ワインライト基地の民間消防士のトラウマ治療費を全額負担へ"
+   },
+   "summary": {
+    "en": "Defence Minister David McGuinty said on Dec. 19 Ottawa will fully cover specialised trauma care, including reimbursement, for civilian firefighters who rescued soldiers in the Oct. 17 CFB Wainwright fire that killed five soldiers and injured 38, with 17 still in hospital. The union said at least 14 of 32 base firefighters joined the rescue and had been paying $200-$250 an hour privately; a $28 million Wainwright recovery support initiative was also cited.",
+    "ja": "マクギンティ国防相は12月19日、10月17日の火災（兵士5人死亡、38人負傷、17人が入院中）で救助に当たった民間消防士について、専門的なトラウマ治療費の全額負担と立替分の返金を表明した。組合によると基地消防士32人のうち少なくとも14人が救助に参加し、時給200〜250ドルを自費で払っていた。"
+   },
+   "sources": [
+    "CBC News",
+    "Global News via secondary reporting"
+   ]
+  },
   {
    "id": "volvo-ghent-geely-75pct-343m-dec18",
    "region": "Europe",
@@ -11852,22 +12153,20 @@
    "place": "Gopalganj and Madaripur, Bangladesh",
    "field": "Politics / Unrest",
    "date": "2026-12-19",
-   "tag": "CONFIRMED",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Clashes kill at least five, injure more than 60 in Bangladesh; local outlet later puts toll at nine",
-    "ja": "バングラデシュ衝突、死者少なくとも5人・負傷者60人超　地元報道は死者9人と続報"
+    "en": "Bangladesh clashes kill at least seven, injure at least 75; Awami League claims 13 dead, unverified",
+    "ja": "バングラデシュ衝突、死者少なくとも7人・負傷者75人以上　アワミ連盟は13人死亡と主張、未確認"
    },
    "summary": {
-    "en": "Five people were killed and more than 60 injured on Dec. 19 as security forces clashed with supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur, the Associated Press reported, citing local media, updating earlier reports of four dead and 33 wounded. Protesters blocked highways in support of Hasina's planned return from exile in India by the end of December. A local outlet, Sarabangla, later on Dec. 19 put the toll at nine, saying a 22-year-old shot in Madaripur's Rajoir died at Dhaka Medical College Hospital; that higher figure was not independently confirmed.",
-    "ja": "バングラデシュのゴパルガンジとマダリプルで12月19日、追放されたハシナ前首相の支持者と治安部隊が衝突し、5人が死亡、60人超が負傷したとAP通信が地元メディアを引用して伝えた。当初は死者4人・負傷者33人と報じられていた。支持者らは、ハシナ氏が12月末までにインド亡命先から帰国する計画を支持して高速道路を封鎖した。地元Saraban­glaは19日夜、死者は9人で、マダリプールで撃たれた22歳男性がダッカの病院で死亡したと報じたが、この数字は独立確認されていない。"
+    "en": "Clashes between security forces and supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur on Dec. 19 killed at least seven people, Prothom Alo and The Business Standard reported in updates early Dec. 20, with hospitals confirming six deaths and at least 75 injured; the Daily Star put injuries at over 100. Border Guard Bangladesh deployed 132 platoons, 86 of them in Gopalganj. The Awami League claimed 13 dead on Facebook, unverified; earlier reports put the toll at five, then nine.",
+    "ja": "12月19日にゴパルガンジとマダリプルで起きた治安部隊とハシナ前首相支持者の衝突では、死者が少なくとも7人、負傷者が75人以上となったと地元紙が20日未明に続報した。病院確認は死者6人、負傷者100人超との報道もある。国境警備隊は132個小隊を展開。アワミ連盟は死者13人と主張するが未確認で、当初の死者5人・9人という数字は更新された。"
    },
    "sources": [
-    "Dawn (AFP)",
-    "Gulf News",
-    "Al Mayadeen",
-    "Reuters (AP)",
-    "Associated Press",
-    "Sarabangla English"
+    "Prothom Alo",
+    "The Business Standard",
+    "Daily Star",
+    "Reuters/AP (earlier toll)"
    ]
   },
   {
@@ -12319,17 +12618,17 @@
    "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "Colombia House approves Economic Rescue tax law 102-40, sending it to conciliation",
-    "ja": "コロンビア下院、経済救済税法案を102対40で可決　両院協議へ",
-    "es": "El Senado aprueba la Ley de Rescate Económico de 164 artículos; la Cámara avala el 95%"
+    "en": "Colombia Congress passes watered-down fiscal rescue law; adjustment put at 2.3% of GDP, conciliation Monday",
+    "ja": "コロンビア議会、骨抜きの財政再建法を可決　調整幅はGDP比2.3％、月曜に両院協議",
+    "es": "Congreso de Colombia aprueba ley de rescate fiscal diluida; ajuste del 2,3% del PIB, conciliacion el lunes"
    },
    "summary": {
-    "en": "Colombia's House of Representatives approved the government's Economic Rescue tax and austerity bill 102-40 in a vote late on Dec. 18 into Dec. 19, after Senate approval reported as 56-24. About 30 articles differ between the two texts, including a revived wealth tax; a conciliation committee meets Dec. 20 with final votes due Dec. 21.",
-    "ja": "コロンビア下院は12月18日深夜から19日にかけて、政府の経済救済税制・緊縮法案を102対40で可決した。上院では56対24で可決したと報じられている。富裕税の復活など約30条文で両院の文案が異なり、12月20日に両院協議会、21日に最終採決の予定。"
+    "en": "Colombia's Congress approved the Economic Rescue fiscal law around midnight on Dec. 19, after House approval of 102-40 and Senate approval reported as 56-24, with preliminary projections of about 2.3% of GDP adjustment (about 50 trillion pesos, $14.51 billion, in 2027), roughly half the original 4% proposal. Senate and House commissions must still reconcile texts on Dec. 21 before presidential signature. It sets a temporary five-point income surtax on the largest companies in 2027-28, taking the rate to 40%; the fiscal-rule committee CARF warned it is insufficient for debt sustainability.",
+    "ja": "コロンビア議会は12月19日深夜、下院102対40・上院56対24と報じられた経済救済財政法を承認した。2027年の調整幅は約50兆ペソ（GDP比2.3％、約145億ドル）で当初案4％の約半分。12月21日の両院協議と大統領署名が残る。大企業には2027〜28年に5ポイントの臨時上乗せで税率40％となるが、財政規律委員会CARFは債務持続性には不十分と警告した。"
    },
    "sources": [
-    "Bloomberg Línea",
-    "Infobae/EFE"
+    "Reuters (ES/EN)",
+    "Bloomberg Linea / Infobae-EFE (House vote)"
    ]
   },
   {
@@ -15192,21 +15491,21 @@
    "place": "Can Tho, Vietnam",
    "field": "Disaster",
    "date": "2026-12-19",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Can Tho fire: later reports say five family members killed after three bodies found",
-    "ja": "カントー火災、3遺体発見後に家族5人死亡と続報",
-    "vi": "Chay cho o Can Tho: tim thay mot thi the, con bon nguoi mat tich"
+    "en": "Can Tho market fire kills five family members; seven adjoining houses hit, damage about 7.47 billion dong",
+    "ja": "カントー市場火災、家族5人が死亡　隣接7棟に延焼、被害約74億7000万ドン",
+    "vi": "Chay cho Can Tho: nam nguoi trong mot gia dinh thiet mang, thiet hai khoang 7,47 ty dong"
    },
    "summary": {
-    "en": "Three bodies had been found by about 11:30 on Dec. 19 after fire swept 6-7 adjoining houses at Trung An market in Can Tho from about 00:30, Vietnamese media reported, with two of the five trapped family members, including a pregnant woman, still being searched for. Damage was estimated at about 7.4 billion dong; the final toll is not confirmed. Later Dec. 19 reports said a man, his wife, two children and daughter-in-law were killed; that final toll rests on a single reporting chain.",
-    "ja": "19日午前0時半ごろカントーのチュンアン市場で隣接する6〜7棟に火が回った火災で、同日午前11時半までに3人の遺体が見つかり、妊婦を含む5人家族の残り2人の捜索が続いているとベトナムメディアが伝えた。被害額は約74億ドンと推定され、最終的な死者数は未確定。19日の続報では男性と妻、子ども2人、嫁の計5人が死亡したとされるが、最終的な死者数は単独チェーンの報道に基づく。"
+    "en": "All five bodies were found by 12:30 on Dec. 19 after fire swept the family's house at Trung An market in Can Tho from about 00:30, fire police said; the victims were a couple, their son, daughter and pregnant daughter-in-law. Seven adjoining houses of six households were affected, with initial damage estimated at about 7.47 billion dong (about $281,000).",
+    "ja": "19日午前0時半ごろカントーのチュンアン市場で起きた火災では、同日12時半までに家族5人全員の遺体が見つかったと消防警察が発表した。夫婦と息子、娘、妊娠中の嫁が亡くなった。6世帯の隣接7棟に延焼し、被害は約74億7000万ドン（約28万1000ドル）と見積もられる。"
    },
    "sources": [
-    "VnExpress",
-    "Dan Tri",
-    "Tuoi Tre",
-    "VietnamNet"
+    "Baotintuc citing Can Tho fire police",
+    "Tien Phong",
+    "VietnamNet",
+    "VnExpress"
    ]
   },
   {
@@ -18918,23 +19217,22 @@
    "region": "South America",
    "place": "Brasilia, Brazil",
    "field": "Justice",
-   "date": "2026-12-17",
-   "tag": "ONGOING",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Brazil Supreme Court forms majority for binding rule barring unfunded spending laws",
-    "ja": "ブラジル最高裁、「財政爆弾」規制で7対0　拘束判例成立まであと1票",
-    "pt": "STF chega a 7 a 0 contra as 'pautas-bomba', a um voto da tese vinculante"
+    "en": "Brazil Supreme Court approves binding rule against unfunded spending laws 10-0",
+    "ja": "ブラジル最高裁、財源なき支出法を禁じる拘束判例を10対0で承認",
+    "pt": "STF aprova por 10 a 0 sumula vinculante contra leis de gasto sem fonte de custeio"
    },
    "summary": {
-    "en": "Brazil's Supreme Federal Court reached seven votes to none by the evening of Dec. 17 in a virtual plenary session on a binding precedent that would declare unconstitutional laws raising spending or cutting taxes without a funding source and impact estimates, the so-called 'pautas-bomba'. Eight votes are needed; three justices had yet to vote before the session closes at 23:59 on Dec. 18. On Dec. 18 reporting listed eight ministers in favour, the two-thirds quorum for a binding precedent (sumula vinculante) against laws creating mandatory spending or tax breaks without budget-impact estimates and compensation; formal proclamation was still to be confirmed (ConJur, single source for the Dec. 18 tally).",
-    "ja": "ブラジル連邦最高裁は12月17日夕方までに、財源と影響試算を伴わない支出増・減税法（いわゆる「pautas-bomba＝財政爆弾」）を違憲とする拘束判例案について、バーチャル本会議で7対0に達した。成立には8票が必要で、12月18日23時59分の締切までに3人の判事が未投票だった。",
+    "en": "Brazil's Supreme Federal Court closed its virtual plenary late on Dec. 18 approving Binding Precedent Proposal 150 by 10-0, declaring unconstitutional any law creating mandatory spending or revenue waivers without a budget-impact estimate during passage. It applies to the Union, states, Federal District and municipalities; binding effect still awaits official publication and it does not automatically void existing laws.",
+    "ja": "ブラジル連邦最高裁は12月18日夜、予算影響の試算なしに義務的支出や税収放棄を生む法律を違憲とする拘束判例案150号を10対0で承認した。連邦・州・連邦区・市町村に適用されるが、効力発生には官報掲載が必要で、既存法が自動的に無効になるわけではない。",
     "pt": "O Supremo Tribunal Federal chegou a sete votos a zero na noite de 17 de dezembro, em plenário virtual, sobre a tese vinculante que declara inconstitucionais leis que aumentam gastos ou cortam impostos sem fonte de custeio e estimativa de impacto, as chamadas 'pautas-bomba'. São necessários oito votos; três ministros ainda não haviam votado antes do encerramento às 23h59 de 18 de dezembro."
    },
    "sources": [
-    "UOL",
-    "Times Brasil/CNBC",
-    "Claudio Dantas",
-    "ConJur (Dec. 18)"
+    "O Segundo citing STF",
+    "NC News",
+    "Revista Sapiencias"
    ]
   },
   {
@@ -25559,21 +25857,21 @@
    "region": "South America",
    "place": "Asuncion, Paraguay",
    "field": "Disaster",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Paraguay El Nino floods kill 21, affect 32,830 families",
-    "ja": "パラグアイのエルニーニョ洪水、死者21人・3万2830世帯に影響",
-    "es": "Lluvias de El Nino dejan 21 muertos y 32.830 familias afectadas en Paraguay",
-    "pt": "Mortos pela tempestade do El Nino no Paraguai sobem para 20 e rios seguem subindo"
+    "en": "Paraguay El Nino floods kill 22, affect almost 33,000 families; 8,000 Indigenous families displaced in Chaco, NGO says",
+    "ja": "パラグアイのエルニーニョ洪水、死者22人・約3万3000世帯に影響　チャコでは先住民8000世帯超が避難とNGO",
+    "es": "Inundaciones por El Nino en Paraguay dejan 22 muertos y casi 33.000 familias afectadas"
    },
    "summary": {
-    "en": "El Nino flooding in Paraguay has killed 21 people and affected 32,830 families nationwide, President Pedro Alliana said in an update reported Dec. 17-18. Almost all of Nanawa's about 6,000 residents were evacuated, the Paraguay River at Asuncion reached 7.50 metres on Dec. 17 and could exceed 8 metres by late December, and the government distributed 620 tonnes of food and 6,000 housing kits, EFE and AFP reported. This updates an earlier toll of 20.",
-    "ja": "パラグアイのエルニーニョ洪水による死者は21人、影響を受けた世帯は全国で3万2830世帯に達したと、アリアナ大統領が12月17〜18日に報じられた更新で述べた。ナナワの住民約6000人のほぼ全員が避難し、アスンシオンのパラグアイ川は17日に7.50メートルに達して12月下旬には8メートルを超える恐れがあり、政府は食料620トンと住宅キット6000件を配布したとEFEとAFPが報じた。死者20人とした earlier 報道を更新する。"
+    "en": "El Nino flooding in Paraguay has killed at least 22 people and affected almost 33,000 families, President Pedro Alliana said, updating the earlier toll of 21 dead and 32,830 families. NGO Tierraviva said more than 8,000 Indigenous families have been displaced in the semi-arid Chaco; whether they are included in the national figure was not clarified. Almost all of Nanawa's about 6,000 residents were evacuated earlier, and the government distributed 620 tonnes of food and 6,000 housing kits.",
+    "ja": "パラグアイのエルニーニョ洪水では死者が少なくとも22人、影響を受けた世帯が約3万3000世帯となったとアジャナ大統領が述べた（従来は死者21人・3万2830世帯）。NGOティエラビバによると半乾燥のチャコ地方で先住民8000世帯超が避難したが、全国集計に含まれるかは明らかでない。"
    },
    "sources": [
-    "EFE via Swissinfo (Dec. 18)",
-    "AFP via Infobae (Dec. 18)"
+    "EFE via Swissinfo",
+    "AFP",
+    "Tierraviva via EFE"
    ]
   },
   {
