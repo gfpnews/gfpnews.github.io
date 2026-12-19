@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "ethiopia-arsi-orthodox-seven-killed-dec19",
+   "region": "Africa",
+   "place": "Arsi Zone, Ethiopia",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Seven Ethiopian Orthodox Christians, including a priest, killed in Arsi attacks on Dec. 5 and 16, diocese says (reported Dec. 19)",
+    "ja": "エチオピア・アルシで正教会信徒7人死亡、司祭含む　教区発表、12月5日と16日の襲撃（19日報道）"
+   },
+   "sources": [
+    "Daily News Egypt Africa",
+    "Borkena (Arsi Diocese)"
+   ]
+  },
+  {
    "id": "senegal-livestock-feed-800k-dec19",
    "region": "Africa",
    "place": "Senegal",
@@ -11669,9 +11685,96 @@
    ]
   }
  ],
- "edition": "2026-12-20 05:11 JST",
- "edition_date": "2026-12-19",
+ "edition": "2026-12-20 05:41 JST",
+ "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "uk-haaland-brace-hull-shearer-150-dec19",
+   "region": "Europe",
+   "place": "Manchester, England",
+   "field": "Sport / Football",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Haaland brace beats Hull 2-1, equals Shearer's fastest 150 Premier League goal involvements",
+    "ja": "ハーランド2得点でハルに2-1勝利、プレミア最速150得点関与のシアラー記録に並ぶ"
+   },
+   "summary": {
+    "en": "Erling Haaland scored in the 42nd and 76th minutes, his 14th and 15th league goals of the season, as Manchester City beat Hull City 2-1 at the Etihad on Dec. 19, Ilyas Ansah replying in the 86th after a Donnarumma error. City moved within three points of leaders Arsenal. Reuters said Haaland's opener took him to 150 Premier League goal involvements in 148 appearances, equalling Alan Shearer's record pace; after the second he stood at 127 goals and 24 assists.",
+    "ja": "アーリング・ハーランドが42分と76分に今季リーグ14・15点目を決め、マンチェスター・シティは12月19日、エティハドでハル・シティに2-1で勝った。86分にドンナルンマのミスからイリャス・アンサーが返した。シティは首位アーセナルに3点差に迫った。ロイターによるとハーランドは先制点で148試合150得点関与に到達し、アラン・シアラーの最速記録に並んだ。2点目時点で127ゴール24アシスト。"
+   },
+   "sources": [
+    "Reuters",
+    "NBC Sports",
+    "beIN Sports/AFP"
+   ]
+  },
+  {
+   "id": "argentina-country-risk-805-swap-imf-dec19",
+   "region": "South America",
+   "place": "Buenos Aires, Argentina",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Argentina country risk falls to 805 points after US $20 billion swap renewal and IMF $900 million",
+    "ja": "アルゼンチンのカントリーリスク805ポイントに低下　米200億ドル通貨スワップ更新とIMF9億ドルで",
+    "es": "El riesgo país argentino cae a 805 puntos tras la renovación del swap de US$20.000 millones y US$900 millones del FMI"
+   },
+   "summary": {
+    "en": "Argentina's country risk closed the week at 805 basis points, down more than 166 points in the week, after the US Treasury renewed a $20 billion currency swap line and the IMF approved its third review, releasing about $900 million, La Nación and TN reported on Dec. 19. TN put 2027 foreign-currency maturities at about $28,411 million, starting with about $4,400 million on Jan. 9, 2027.",
+    "ja": "アルゼンチンのカントリーリスクは週末805ベーシスポイントで引け、週で166ポイント超低下した。米財務省が200億ドルの通貨スワップ枠を更新し、IMFが第3次審査を承認して約9億ドルを拠出したことを受けたもので、12月19日にラ・ナシオンとTNが報じた。TNによると2027年の外貨建て償還は約284億1100万ドルで、2027年1月9日の約44億ドルから始まる。"
+   },
+   "sources": [
+    "La Nación",
+    "TN",
+    "La Gaceta"
+   ]
+  },
+  {
+   "id": "yemen-houthi-saudi-ports-evacuation-warning-dec19",
+   "region": "Middle East",
+   "place": "Jazan, Saudi Arabia / Sanaa, Yemen",
+   "field": "War / Shipping",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Houthis claim strikes on three Saudi power stations, warn all Saudi Red Sea ports to evacuate",
+    "ja": "フーシ派、サウジ発電所3カ所への攻撃を主張し紅海沿岸の全港湾に退避警告",
+    "ar": "الحوثيون يعلنون استهداف ثلاث محطات كهرباء سعودية ويحذرون موانئ البحر الأحمر السعودية بالإخلاء"
+   },
+   "summary": {
+    "en": "Houthi spokesman Yahya Saree said on Dec. 19 the group struck three power stations in Saudi Arabia's Jazan region, including al-Madaya for a second time, and warned Jeddah and all Saudi Red Sea ports would be targets, after the Saudi-led coalition said it acted against three vessels and supplies at Yemen's Ras Isa port. Houthi-run Saba said Saudi strikes on Sanaa killed seven people, including two women, and wounded 20; a later EFE report put the Sanaa toll at nine dead and 29 wounded. The figures are not independently verified and no Saudi confirmation of damage to the power stations was reported.",
+    "ja": "フーシ派報道官ヤヒヤ・サリーは12月19日、サウジアラビアのジャザン地方の発電所3カ所（アル・マダヤは2回目）を攻撃したと主張し、ジェッダを含むサウジの紅海沿岸全港湾が標的になると警告した。サウジ主導連合がイエメンのラスイーサ港で船舶3隻と物資に対して行動したと発表した後のこと。フーシ派系サバ通信はサウジのサヌア空爆で女性2人を含む7人死亡・20人負傷と伝え、後のEFE報道は死者9人・負傷者29人とした。数字は独立に確認されておらず、発電所の被害についてサウジ側の確認は報じられていない。"
+   },
+   "sources": [
+    "Al Jazeera",
+    "Gulf News",
+    "Anadolu Agency",
+    "EFE"
+   ]
+  },
+  {
+   "id": "us-state-dept-systems-offline-nemesiis-dec19",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Security / Technology",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "US State Department takes systems offline over 'potential security incident' amid Microsoft IIS hacking wave",
+    "ja": "米国務省、「潜在的セキュリティ事案」で一部システム停止　Microsoft IIS脆弱性の攻撃波の中で"
+   },
+   "summary": {
+    "en": "The US State Department has taken some systems offline following a 'potential security incident', according to an internal memo seen by Reuters on Dec. 17 and reported Dec. 19; its Cyber Incident Response Team is investigating and affected systems will stay deactivated during investigation and remediation. The department said it patched aggressively after disclosure of the NemesIIS flaw (CVE-2026-142748, CVSS 9.8) in Microsoft Internet Information Services, patched Dec. 8 and listed by CISA as exploited on Dec. 9, but has not confirmed an intrusion or a link to the flaw. An official told ABC News there was no major operational impact and no sign data was improperly accessed. Reuters reported roughly 80 federal agencies were targeted in the wider wave, and the Justice Department confirmed a breach of a legacy emergency alert system.",
+    "ja": "米国務省は「潜在的セキュリティ事案」を受け一部システムを停止した。12月17日にロイターが確認し19日に報じられた内部メモによる。サイバー事案対応チームが調査中で、対象システムは調査・復旧の間停止を続ける。国務省はMicrosoft Internet Information Servicesの脆弱性NemesIIS（CVE-2026-142748、CVSS 9.8、12月8日パッチ公開、9日にCISAが悪用確認リスト掲載）の公表後に集中的にパッチを適用したと説明したが、侵入の有無や同脆弱性との関連は確認していない。当局者はABCニュースに、大きな業務影響はなくデータへの不正アクセスの兆候もないと述べた。ロイターは連邦機関約80が標的になったと報じ、司法省は旧式の緊急警報システムへの侵入を確認した。"
+   },
+   "sources": [
+    "Reuters",
+    "ABC News",
+    "Ars Technica (NemesIIS/CVSS)"
+   ]
+  },
   {
    "id": "argentina-ypf-explosive-packages-milei-dec18",
    "region": "South America",
@@ -13539,28 +13642,6 @@
    "sources": [
     "CCTV News",
     "China News Service"
-   ]
-  },
-  {
-   "id": "lebanon-drone-strike-two-dead-dec19",
-   "region": "Middle East",
-   "place": "Nabatieh, Lebanon",
-   "field": "Conflict",
-   "date": "2026-12-19",
-   "tag": "REPORTED",
-   "headline": {
-    "en": "Two bodies recovered after Israeli drone strike on car in southern Lebanon, state media reports",
-    "ja": "レバノン南部でイスラエル無人機が車を攻撃、2人の遺体収容と国営メディア",
-    "ar": "انتشال جثتين بعد غارة إسرائيلية بمسيّرة على سيارة في جنوب لبنان"
-   },
-   "summary": {
-    "en": "Lebanon's National News Agency said rescuers on Saturday morning recovered the bodies of 2 people killed the previous day when an Israeli drone struck their car on the Jarmaq-Aishiyeh road in Nabatieh district. The Israeli military told AFP it was checking the report, while The Times of Israel reported the IDF said it targeted suspects who approached its south Lebanon buffer zone; the victims were not named.",
-    "ja": "レバノン国営通信によると19日朝、ナバティエ地区の道路で前日にイスラエルの無人機に車を攻撃されて死亡した2人の遺体が収容された。イスラエル軍はAFPに報道を確認中とし、タイムズ・オブ・イスラエルは軍が緩衝地帯に接近した容疑者を標的にしたと伝えた。犠牲者の氏名は未公表。"
-   },
-   "sources": [
-    "AFP via Arab News",
-    "Lebanon NNA",
-    "Times of Israel"
    ]
   },
   {
