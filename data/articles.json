@@ -10756,9 +10756,95 @@
    ]
   }
  ],
- "edition": "2026-12-19 21:41 JST",
+ "edition": "2026-12-19 22:41 JST",
  "edition_date": "2026-12-19",
  "stories": [
+  {
+   "id": "brazil-oil-slick-northeast-beaches-dec18",
+   "region": "Americas",
+   "place": "Pitimbu, Paraiba, Brazil",
+   "field": "Environment",
+   "date": "2026-12-18",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Oil-like slicks wash onto at least five beaches in northeast Brazil; 200km of coast on alert",
+    "ja": "ブラジル北東部の少なくとも5海岸に油状物質、200kmの沿岸に警戒",
+    "pt": "Manchas semelhantes a óleo atingem pelo menos cinco praias do Nordeste; 200 km de litoral em alerta"
+   },
+   "summary": {
+    "en": "Brazilian environmental officials said on Dec. 18 they are investigating dark, oil-like slicks on at least five beaches in Paraiba, Rio Grande do Norte and Pernambuco, with the origin and composition still unknown. About five tonnes had been collected, satellite images showed a floating slick 4.5km across breaking into smaller patches, and roughly 200km of coastline was placed on alert; the navy sampled cargo from two of about 30 vessels that passed the area.",
+    "ja": "ブラジル環境当局は18日、パライーバ、リオグランデ・ド・ノルテ、ペルナンブーコ各州の少なくとも5海岸に漂着した油状の黒い物質を調査していると発表した。起源と組成は不明で、約5トンが回収され、衛星画像では直径4.5kmの浮遊物が小さく分裂していた。約200kmの沿岸が警戒下に置かれ、海軍は付近を通過した約30隻のうち石油を運ぶ2隻の貨物を採取した。",
+    "pt": "Autoridades ambientais brasileiras disseram em 18 de dezembro que investigam manchas escuras semelhantes a óleo em pelo menos cinco praias da Paraíba, do Rio Grande do Norte e de Pernambuco, com origem e composição ainda desconhecidas. Cerca de cinco toneladas já foram recolhidas, imagens de satélite mostraram uma mancha flutuante de 4,5 km se fragmentando, e cerca de 200 km de litoral foram colocados em alerta."
+   },
+   "sources": [
+    "AFP/Keystone",
+    "La Nacion/AP",
+    "Ibama"
+   ]
+  },
+  {
+   "id": "us-uc-energy-grants-reinstated-dec18",
+   "region": "Americas",
+   "place": "San Francisco, United States",
+   "field": "Law / Energy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US judge orders Energy Department to reinstate University of California grants worth over $1.25 billion",
+    "ja": "米判事、カリフォルニア大関連の12.5億ドル超のエネルギー助成復活を命令"
+   },
+   "summary": {
+    "en": "US District Judge Rita Lin ruled on Dec. 18 that the Energy Department's October 2025 termination of grants violated equal protection, after the department admitted grants were selected by the political identity of recipients' states. The order reinstates about a dozen grants tied to University of California researchers - plaintiffs put the total above $1.25 billion, including the ARCHES hydrogen hub with up to $1.2 billion in potential funding - plus no-cost extensions; the department said it is weighing an appeal.",
+    "ja": "リタ・リン連邦地裁判事は18日、エネルギー省が2025年10月に行った助成取消しは法の下の平等に反すると判断した。同省は、受給者の州の政治的傾向で対象を選んだと認めていた。判決はカリフォルニア大学研究者関連の約12件（原告側試算で総額12.5億ドル超、最大は最大12億ドルの水素ハブARCHES）の復活と期間延長を命じ、同省は控訴を検討していると述べた。"
+   },
+   "sources": [
+    "Farella Braun + Martel (plaintiffs' counsel)",
+    "Courthouse News Service",
+    "GSM News"
+   ]
+  },
+  {
+   "id": "brazil-agu-sues-meta-tiktok-betting-ads-dec18",
+   "region": "Americas",
+   "place": "Brasilia, Brazil",
+   "field": "Law / Technology",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil sues Meta and TikTok over 3,144 illegal betting ads, seeks at least R$3.14 million",
+    "ja": "ブラジル、違法賭博広告3,144件でメタとTikTokを提訴　314万レアル超請求",
+    "pt": "AGU processa Meta e TikTok por 3.144 anúncios de bets ilegais e pede ao menos R$ 3,14 milhões"
+   },
+   "summary": {
+    "en": "Brazil's Attorney General's Office filed a public civil action on Dec. 18 against Meta and TikTok for running paid betting ads after fixed-odds betting was banned in September 2026. Monitoring found 1,772 illegal-gambling ads on Meta platforms from Oct. 13 to Nov. 30 and 1,372 on TikTok in November; the suit seeks at least R$3.14 million (R$1.77 million from Meta, R$1.37 million from TikTok) plus automated blocking tools and daily fines of at least R$1,000 per irregular ad.",
+    "ja": "ブラジル連邦法務総局は18日、2026年9月の固定オッズ賭博禁止後も有料賭博広告を掲載したとしてメタとTikTokを提訴した。監視では10月13日〜11月30日にメタで1,772件、11月にTikTokで1,372件の違法賭博広告が確認され、少なくとも314万レアル（メタ177万、TikTok137万）の返還と自動ブロック手段、不正広告1件あたり日額1,000レアル以上の罰金を求めている。",
+    "pt": "A AGU ajuizou em 18 de dezembro ação civil pública contra Meta e TikTok por veicularem anúncios pagos de bets após a proibição das apostas de quota fixa em setembro de 2026. O monitoramento identificou 1.772 anúncios de jogos ilegais na Meta entre 13 de outubro e 30 de novembro e 1.372 no TikTok em novembro; a ação pede ao menos R$ 3,14 milhões, ferramentas automatizadas de bloqueio e multa diária mínima de R$ 1 mil por anúncio irregular."
+   },
+   "sources": [
+    "UOL",
+    "Agencia Gov",
+    "InfoMoney"
+   ]
+  },
+  {
+   "id": "nasa-quarc-single-photons-aircraft-dec18",
+   "region": "Global",
+   "place": "Cleveland, United States",
+   "field": "Science / Space",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "NASA sends single photons between aircraft and ground in first for US researchers",
+    "ja": "NASA、航空機と地上間で単一光子伝送に成功　米研究者として初"
+   },
+   "summary": {
+    "en": "NASA announced on Dec. 18 that its QUARC team sent individual photons between a Pilatus PC-12 aircraft and a rooftop telescope at Glenn Research Center in Cleveland during October flights, a first for US researchers. It was the first of three planned flight campaigns toward airborne quantum networks; NASA published no distance, photon-rate or error-rate figures and did not claim a usable encryption key.",
+    "ja": "NASAは18日、QUARCチームが10月の飛行でピラタスPC-12機とクリーブランドのグレン研究センター屋上望遠鏡の間で単一光子を送ったと発表した。米研究者として初の成功で、航空量子ネットワークに向けた3回の飛行キャンペーンの第1回。距離や光子率、誤り率は公表されず、利用可能な暗号鍵の生成も主張されていない。"
+   },
+   "sources": [
+    "NASA"
+   ]
+  },
   {
    "id": "us-somali-refugees-removal-4400-dec19",
    "region": "Americas",
