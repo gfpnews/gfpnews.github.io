@@ -1,6 +1,118 @@
 {
  "briefs": [
   {
+   "id": "burkina-faso-aes-council-ouagadougou-dec20",
+   "region": "Africa",
+   "place": "Ouagadougou, Burkina Faso",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "AES ministers open confederal Council in Ouagadougou; heads-of-state session reported Dec. 23",
+    "ja": "AES閣僚、ワガドゥグで連合評議会を開会　首脳会合は23日予定"
+   },
+   "sources": [
+    "Burkina24 (Dec. 20)",
+    "Libreinfo (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-ice-somali-5400-arrests-dec20",
+   "region": "North America",
+   "place": "United States",
+   "field": "Immigration",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "ICE prepares arrests of about 5,400 Somali nationals; removal proceedings reported to begin Monday",
+    "ja": "米ICE、ソマリア難民ら約5,400人の逮捕準備　月曜に送還手続き開始か"
+   },
+   "sources": [
+    "Anadolu citing CBS (Dec. 20)",
+    "Al Jazeera (Dec. 20)"
+   ]
+  },
+  {
+   "id": "cuba-diaz-canel-hell-on-earth-dec19",
+   "region": "Caribbean",
+   "place": "Havana, Cuba",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Diaz-Canel: Cuba does not want confrontation, but an invader would find 'hell on Earth'",
+    "ja": "ディアスカネル大統領「侵略者は地上の地獄を見る」"
+   },
+   "sources": [
+    "CNN en Espanol / Reuters (Dec. 19)",
+    "La Jornada (Dec. 20)"
+   ]
+  },
+  {
+   "id": "brazil-northeast-oil-beaches-update-dec20",
+   "region": "South America",
+   "place": "Paraiba / Rio Grande do Norte / Pernambuco, Brazil",
+   "field": "Environment",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Oil residues on 11 beaches (another count 13) in Brazil's northeast; about 5 tonnes collected at Pitimbu, source unknown",
+    "ja": "ブラジル北東部11海岸に油残留物（13との集計も）　ピチンブで約5トン回収、発生源不明"
+   },
+   "sources": [
+    "Globo (Dec. 20)",
+    "Ibama / Gov.br (Dec. 19)"
+   ]
+  },
+  {
+   "id": "peru-huancavelica-landslide-update-dec20",
+   "region": "South America",
+   "place": "Huancavelica, Peru",
+   "field": "Disaster",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Huancavelica landslide (Dec. 16) rescue update: 21 dead, 7 missing, 34 homes destroyed",
+    "ja": "ペルー・ワンカベリカ地滑り（16日発生）続報：死者21人、行方不明7人、家屋34棟倒壊"
+   },
+   "sources": [
+    "EFE via SWI (Dec. 20)",
+    "Indeci via EFE (Dec. 18)"
+   ]
+  },
+  {
+   "id": "korea-cho-heedae-impeachment-counsel-dec20",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics / Judiciary",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ruling party names nine-member counsel team for Chief Justice Cho Hee-dae impeachment",
+    "ja": "与党、曺喜大最高裁長官弾劾の弁護団9人を発表"
+   },
+   "sources": [
+    "Yonhap News TV (Dec. 20)",
+    "NEXT Journal citing Yonhap (Dec. 20)"
+   ]
+  },
+  {
+   "id": "australia-nz-adelaide-chase-351-dec20",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Injury-hit Australia 9-0 chasing record 351 to beat New Zealand in Adelaide Test",
+    "ja": "アデレード・テスト、ニュージーランドが豪州に351点の目標提示"
+   },
+   "sources": [
+    "Cricket.com.au (Dec. 20)",
+    "The Daily Star (Dec. 20)"
+   ]
+  },
+  {
    "id": "japan-hokkaido-tour-bus-fire-43-dec20",
    "region": "Asia",
    "place": "Iwamizawa, Hokkaido, Japan",
@@ -13614,9 +13726,287 @@
    ]
   }
  ],
- "edition": "2026-12-21 00:11 JST",
- "edition_date": "2026-12-20",
+ "edition": "2026-12-21 01:41 JST",
+ "edition_date": "2026-12-21",
  "stories": [
+  {
+   "id": "ukraine-eu-985bn-disburse-2026-dec20",
+   "region": "Europe",
+   "place": "Kyiv, Ukraine",
+   "field": "Politics / War finance",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Zelensky says EU will disburse EUR9.85 billion to Ukraine by end of 2026",
+    "ja": "ゼレンスキー氏、EUが年内に98.5億ユーロ拠出と発表"
+   },
+   "summary": {
+    "en": "President Volodymyr Zelensky said on Dec. 20 the European Union will disburse EUR9.85 billion to Ukraine by the end of 2026, including more than EUR8 billion for defence and EUR1.45 billion in macro-financial assistance, as the remainder of the 2026 portion of the EUR90 billion EU loan.",
+    "ja": "ゼレンスキー大統領は20日、EUが2026年内にウクライナへ98.5億ユーロを拠出すると発表した。うち80億ユーロ超が防衛、14.5億ユーロが財政支援で、900億ユーロ融資の2026年分の残りに当たる。"
+   },
+   "sources": [
+    "Kyiv Independent (Dec. 20)",
+    "Ukrinform (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-takaichi-approval-503-nuclear-sub-dec20",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Takaichi cabinet approval flat at 50.3% as Japan splits over nuclear submarine plan",
+    "ja": "高市内閣支持率50.3％で横ばい、原子力潜水艦計画に賛否割れる"
+   },
+   "summary": {
+    "en": "A Kyodo News survey put Prime Minister Sanae Takaichi's cabinet approval at 50.3%, little changed from the previous month. Opinion was split over the government's plan to consider acquiring a nuclear submarine as part of its defence overhaul. Single-source poll, reported as such.",
+    "ja": "共同通信の世論調査で高市内閣の支持率は50.3％と前月からほぼ横ばいだった。防衛力整備の一環として検討される原子力潜水艦の取得計画については意見が割れた。"
+   },
+   "sources": [
+    "Kyodo News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "iraq-al-faw-tanker-projectile-dec20",
+   "region": "Middle East",
+   "place": "Al Faw, Iraq",
+   "field": "Security / Maritime",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Tanker damaged by unknown projectile south of Iraq's Al Faw, UKMTO says",
+    "ja": "イラク・アルファウ沖でタンカーが正体不明の飛翔体に被弾し損傷"
+   },
+   "summary": {
+    "en": "A tanker was hit and damaged by an unknown projectile about 22.5 nautical miles south of Al Faw on Dec. 20, the UK Maritime Trade Operations centre reported. No attacker, casualties or vessel name were given in the reports.",
+    "ja": "英国海事貿易業務局（UKMTO）によると20日、アルファウ南方約22.5海里でタンカーが正体不明の飛翔体に当たり損傷した。攻撃主体や死傷者、船名は報じられていない。"
+   },
+   "sources": [
+    "Gulf News (Dec. 20)",
+    "Al Jazeera live (Dec. 20)"
+   ]
+  },
+  {
+   "id": "gaza-three-killed-dec20-ceasefire-toll",
+   "region": "Middle East",
+   "place": "Gaza",
+   "field": "War",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Three Palestinians killed in Israeli attacks on Sunday, fourth dies of Saturday wounds",
+    "ja": "ガザで日曜にパレスチナ人3人死亡、前日の負傷者1人も死亡"
+   },
+   "summary": {
+    "en": "Three Palestinians were killed in Israeli attacks on Sunday Dec. 20 in al-Mawasi and Abu Houli, and a fourth died of wounds from Saturday, reports said. Gaza's health ministry put Saturday's cumulative figures since the Oct. 10, 2025 ceasefire at 1,794 killed and 6,490 wounded.",
+    "ja": "20日、アルマワシとアブハウリへのイスラエルの攻撃でパレスチナ人3人が死亡し、前日の負傷者1人も死亡したと報じられた。ガザ保健省は2025年10月10日の停戦以降の累計を死者1,794人、負傷者6,490人としている。"
+   },
+   "sources": [
+    "Anadolu (Dec. 20)",
+    "Al Jazeera live (Dec. 20)"
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah-rally-return-shooting-dec20",
+   "region": "Middle East",
+   "place": "Beirut, Lebanon",
+   "field": "Security",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Gunman kills one, wounds three as Hezbollah supporters return from Beirut rally",
+    "ja": "ベイルート集会帰りのヒズボラ支持者に発砲、1人死亡3人負傷"
+   },
+   "summary": {
+    "en": "A gunman killed one person and wounded three as Hezbollah supporters returned from a large anti-government rally in Beirut on Dec. 20, and the army arrested a suspect, Reuters reported citing two security officials.",
+    "ja": "20日、ベイルートの大規模反政府集会から戻るヒズボラ支持者に向けて男が発砲し、1人が死亡、3人が負傷した。軍は容疑者を逮捕したと、治安当局者2人を引用してロイターが伝えた。"
+   },
+   "sources": [
+    "Al Jazeera live (Dec. 20)",
+    "Gulf News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "ukraine-zaporizhzhia-drone-toll-disputed-dec20",
+   "region": "Europe",
+   "place": "Zaporizhzhia, Ukraine",
+   "field": "War",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Zaporizhzhia drone attacks on Sunday: toll reported as 3 dead or 5 dead, unreconciled",
+    "ja": "ザポリージャ日曜のドローン攻撃、死者3人と5人の報道が食い違い"
+   },
+   "summary": {
+    "en": "Emergency services reported 3 dead and 4 injured in drone attacks on Zaporizhzhia on Sunday Dec. 20, while a separate report put the toll at 5 dead and 7 wounded. The figures had not been reconciled; this is distinct from Saturday night's 3 dead and 21 injured.",
+    "ja": "20日のザポリージャへのドローン攻撃で、緊急当局は死者3人・負傷者4人と発表した一方、別の報道は死者5人・負傷者7人とした。数字は確定しておらず、前夜の死者3人・負傷者21人とは別の攻撃である。"
+   },
+   "sources": [
+    "UNN (Dec. 20)",
+    "NFormat (Dec. 20)"
+   ]
+  },
+  {
+   "id": "serbia-prva-iskra-probe-international-dec20",
+   "region": "Europe",
+   "place": "Serbia",
+   "field": "Security / Investigation",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Serbia internationalises explosives-factory blast probe; GRU blame claimed, Russia dismisses it",
+    "ja": "セルビア、爆薬工場爆発の捜査を国際化　GRU関与説をロシアは否定"
+   },
+   "summary": {
+    "en": "Serbia is internationalising its probe into the Dec. 12 Prva Iskra blast that killed 16 and injured 1,700-1,800, with Eurojust sending three magistrates and two experts on Dec. 21 and UK and US FBI help offered. US officials cited by the New York Times blamed Russia's GRU; Russia's foreign ministry dismissed the claim on Dec. 18 and Serbia has announced no cause.",
+    "ja": "12月12日に16人が死亡、1,700〜1,800人が負傷したプルヴァ・イスクラ爆発について、セルビアは捜査を国際化し、Eurojustが21日に判事3人と専門家2人を派遣する。米当局者はロシアGRUの関与を主張したが、ロシア外務省は18日に否定し、セルビアは原因を発表していない。"
+   },
+   "sources": [
+    "CNN (Dec. 20)",
+    "CNA / AFP (Dec. 20)",
+    "Le Temps (Dec. 20)"
+   ]
+  },
+  {
+   "id": "brazil-moraes-dosimetria-107-dec19",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Courts / Politics",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Moraes cuts sentences of 107 convicted over 8 January 2023 attacks",
+    "ja": "ブラジル最高裁、2023年議会襲撃事件の107人の刑を減軽"
+   },
+   "summary": {
+    "en": "Supreme Court Justice Alexandre de Moraes signed 40 more sentence recalculations on Saturday Dec. 19, bringing to 107 the number reduced under the new Dosimetria law. A 14-year sentence falls to 9 years 6 months under the calculation applied; the court has recorded 850 convictions over the Jan. 8, 2023 attacks, and the ruling could directly benefit 454 convicted people.",
+    "ja": "モラエス判事は19日に新たに40件の再計算に署名し、新しい量刑法による減軽は計107人に達した。懲役14年は9年6か月となり、対象は直接454人に及ぶ可能性がある。"
+   },
+   "sources": [
+    "UOL Noticias (Dec. 19)",
+    "Agencia Brasil via O Segundo Noticias (Dec. 19)"
+   ]
+  },
+  {
+   "id": "india-modi-women-reservation-33-2029-dec20",
+   "region": "Asia",
+   "place": "India",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Modi says 33% women's reservation in Parliament and assemblies applies from 2029",
+    "ja": "モディ首相、女性33％留保は2029年総選挙から適用と表明"
+   },
+   "summary": {
+    "en": "Prime Minister Narendra Modi said on the evening of Dec. 20 that the 33% women's reservation in Parliament and state assemblies will apply from the 2029 Lok Sabha election, and cited 8% growth.",
+    "ja": "モディ首相は20日夜、国会と州議会での女性33％留保が2029年の下院選挙から適用されると述べ、8％の経済成長にも言及した。"
+   },
+   "sources": [
+    "Aaj Tak (Dec. 20)",
+    "TV9 Hindi (Dec. 20)"
+   ]
+  },
+  {
+   "id": "indonesia-net89-15-years-7871-victims-dec20",
+   "region": "Asia",
+   "place": "Indonesia",
+   "field": "Courts / Fraud",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "NET89 trading-robot bosses sentenced to 15 years in absentia; 7,871 victims",
+    "ja": "インドネシアNET89事件、首謀者らに欠席裁判で懲役15年　被害者7,871人"
+   },
+   "summary": {
+    "en": "NET89 trading-robot bosses Andreas Andreyanto and Lauw Swan Hie Samuel were sentenced to 15 years in absentia, with Rp1.5 trillion seized and 7,871 victims; 14 people have been sentenced in total, Indonesian media reported on Dec. 20.",
+    "ja": "取引ロボットNET89の首謀者アンドレアス・アンドレヤントら2人に欠席裁判で懲役15年が言い渡され、1.5兆ルピアが押収された。被害者は7,871人で、有罪判決は計14人に上る。"
+   },
+   "sources": [
+    "CNN Indonesia (Dec. 20)",
+    "NadiKabar (Dec. 20)"
+   ]
+  },
+  {
+   "id": "china-hainan-ftp-one-year-zero-tariff-dec20",
+   "region": "Asia",
+   "place": "Hainan, China",
+   "field": "Economy / Trade",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Hainan free trade port one year after closure: zero-tariff goods up 34.2%, travellers up 19.8%",
+    "ja": "海南自由貿易港、閉鎖1年でゼロ関税品34.2％増、旅客19.8％増"
+   },
+   "summary": {
+    "en": "One year after the Hainan free trade port closure, zero-tariff goods reached 38.64 billion yuan, up 34.2%, and travellers numbered 2.722 million, up 19.8%, CCTV reported on Dec. 20. Single-source official figures, reported as such.",
+    "ja": "海南自由貿易港の「封関」から1年、ゼロ関税品は386.4億元で34.2％増、旅客は272.2万人で19.8％増だったとCCTVが20日に伝えた。単一出典の公式数値として報じる。"
+   },
+   "sources": [
+    "CCTV (Dec. 20)"
+   ]
+  },
+  {
+   "id": "philippines-tawi-tawi-sabah-seven-appeal-dec20",
+   "region": "Asia",
+   "place": "Tawi-Tawi, Philippines",
+   "field": "Diplomacy / Courts",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tawi-Tawi governor appeals for release of seven Filipinos jailed 15 years each in Sabah",
+    "ja": "タウィタウィ知事、サバで懲役15年のフィリピン人7人の釈放を訴え"
+   },
+   "summary": {
+    "en": "Tawi-Tawi Governor Sali appealed on Dec. 20 for the release of seven Filipinos sentenced on Dec. 17 to 15 years each in Sabah, Malaysia, after their arrest on Dec. 8.",
+    "ja": "タウィタウィ州のサリ知事は20日、マレーシア・サバで17日に各懲役15年を言い渡されたフィリピン人7人（8日に逮捕）の釈放を訴えた。"
+   },
+   "sources": [
+    "GMA (Dec. 20)",
+    "SunStar (Dec. 20)"
+   ]
+  },
+  {
+   "id": "nigeria-mahamid-transfer-chad-12998-dec20",
+   "region": "Africa",
+   "place": "Nigeria / Chad",
+   "field": "Humanitarian",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Nigeria weighs transferring about 12,998 Mahamid Arabs who fled Niger to Chad; rights body warns",
+    "ja": "ナイジェリア、ニジェールから逃れたマハミド系約1万2,998人のチャド移送を検討"
+   },
+   "summary": {
+    "en": "Nigeria is weighing transferring about 12,998 Mahamid Arabs from 1,878 households who fled Niger to Chad, Anadolu reported on Dec. 20; the African Commission on Human and Peoples' Rights warned against collective expulsion. Single-source report.",
+    "ja": "ナイジェリアは、ニジェールから逃れた1,878世帯・約1万2,998人のマハミド系アラブ人をチャドへ移送することを検討しているとアナドルが20日に伝えた。アフリカ人権委員会は集団追放に警告している。"
+   },
+   "sources": [
+    "Anadolu (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-gsdf-training-death-assaults-dec20",
+   "region": "Asia",
+   "place": "Matsumoto, Nagano, Japan",
+   "field": "Security / Courts",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "GSDF private-training death: assaults concentrated on dead 25-year-old officer over four days",
+    "ja": "陸自私的訓練死、死亡した25歳幹部に4日間暴行集中か"
+   },
+   "summary": {
+    "en": "Assaults were concentrated over four days including nights on the 25-year-old officer who died after private training in Matsumoto, Nagano, on Sept. 19-22, possibly as sanction for a secrecy-clause breach, NHK and Jiji reported on Dec. 20. Organiser Abe Ryo, 35, is named in reports; the officer died on Sept. 24.",
+    "ja": "9月19〜22日に長野県松本市で行われた私的訓練で死亡した25歳幹部には、夜間を含む4日間に暴行が集中していたとNHKと時事通信が20日に伝えた。秘密保持条項違反への制裁だった可能性が指摘され、幹部は9月24日に死亡した。"
+   },
+   "sources": [
+    "NHK (Dec. 20)",
+    "Jiji Press (Dec. 20)"
+   ]
+  },
   {
    "id": "iran-safadasht-car-bomb-expert-dec20",
    "region": "Middle East",
