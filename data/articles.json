@@ -13347,9 +13347,96 @@
    ]
   }
  ],
- "edition": "2026-12-20 21:11 JST",
+ "edition": "2026-12-20 21:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "vietnam-wang-huning-hanoi-visit-dec20",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Politics / Diplomacy",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China's Wang Huning arrives in Hanoi for Dec. 20-22 working visit to Vietnam",
+    "ja": "中国の王滬寧氏がハノイ到着　12月20〜22日にベトナム訪問",
+    "vi": "Ông Vương Hỗ Ninh của Trung Quốc đến Hà Nội, thăm làm việc tại Việt Nam từ 20-22/12",
+    "zh": "王沪宁抵达河内，12月20日至22日对越南进行工作访问"
+   },
+   "summary": {
+    "en": "Wang Huning, chairman of China's CPPCC and a member of the Communist Party Politburo Standing Committee, arrived in Hanoi at noon on Dec. 20 leading a party delegation for a working visit through Dec. 22, at the invitation of the Communist Party of Vietnam Central Committee. He was greeted by Foreign Minister Le Hoai Trung and other officials; Vietnamese state media framed the trip as completing visits to Vietnam by all key leaders of the Chinese party's 20th Congress.",
+    "ja": "中国人民政治協商会議主席で共産党政治局常務委員の王滬寧氏が12月20日正午、党代表団を率いてハノイに到着し、ベトナム共産党中央委員会の招きで22日まで滞在する。レ・ホアイ・チュン外相らが出迎えた。ベトナム国営メディアは、中国共産党第20期の主要指導者全員によるベトナム訪問がこれで完了すると伝えている。"
+   },
+   "sources": [
+    "VietnamPlus / VNA (Dec. 20)",
+    "Lao Dong (Dec. 20)",
+    "SGGP English (Dec. 20)"
+   ]
+  },
+  {
+   "id": "indonesia-iesf-dota2-world-title-dec20",
+   "region": "Asia",
+   "place": "Banten, Indonesia",
+   "field": "Sport / Esports",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Indonesia wins IESF Dota 2 world title at home, beating Belarus 2-0 in final",
+    "ja": "インドネシアがIESFドータ2世界選手権で優勝　決勝でベラルーシに2-0",
+    "id": "Indonesia juara dunia Dota 2 IESF di kandang sendiri, kalahkan Belarus 2-0 di final"
+   },
+   "summary": {
+    "en": "Indonesia won the IESF World Esports Championship Dota 2 title on home soil on Dec. 20, beating Belarus 2-0 in the final at ICE BSD City in Banten. The games finished 25-18 in 40 minutes 46 seconds and 32-22 in 47 minutes 8 seconds, earning the $45,000 first prize from a $100,000 pool and repeating Indonesia's home win in Bali in 2022.",
+    "ja": "12月20日、バンテン州ICE BSDシティで行われたIESF世界eスポーツ選手権ドータ2決勝で、インドネシアがベラルーシを2-0で破り地元優勝を果たした。第1ゲームは40分46秒で25-18、第2ゲームは47分8秒で32-22。賞金総額10万ドルのうち優勝賞金4万5000ドルを獲得し、2022年バリ大会に続く地元優勝となった。"
+   },
+   "sources": [
+    "ANTARA (Dec. 20)",
+    "Esports.id (Dec. 20)",
+    "Esport Vision (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-koshien-bowl-ritsumeikan-threepeat-dec20",
+   "region": "Asia",
+   "place": "Nishinomiya, Japan",
+   "field": "Sport / American Football",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ritsumeikan beats Kwansei Gakuin 17-10 for third straight Koshien Bowl title",
+    "ja": "甲子園ボウル、立命館大が関西学院大に17-10で3連覇"
+   },
+   "summary": {
+    "en": "Ritsumeikan University beat Kwansei Gakuin University 17-10 in the 81st Koshien Bowl at Hanshin Koshien Stadium on Dec. 20, winning its 11th title and a third straight championship, the first three-peat since 2002-04. MVP quarterback Kenta Ando completed 15 of 19 passes for 235 yards and two touchdowns with no interceptions before a crowd of about 20,000, avenging a 3-24 league defeat earlier in the season.",
+    "ja": "12月20日、阪神甲子園球場で行われた第81回甲子園ボウルで立命館大が関西学院大を17-10で破り、11回目の優勝と2002〜04年以来の3連覇を達成した。MVPのQB安藤健太は19投15成功235ヤード2タッチダウン、インターセプトなし。観客は約2万人で、リーグ戦3-24の敗戦の雪辱を果たした。"
+   },
+   "sources": [
+    "Sanspo (Dec. 20)",
+    "Sankei (Dec. 20)",
+    "Nikkei / Kyodo (Dec. 20)"
+   ]
+  },
+  {
+   "id": "netherlands-moergestel-bird-flu-cull-dec20",
+   "region": "Europe",
+   "place": "Moergestel, Netherlands",
+   "field": "Health / Agriculture",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bird flu at Dutch turkey farm: about 18,000 birds to be culled, 10 km restriction zone set",
+    "ja": "オランダの七面鳥農場で鳥インフルエンザ　約1万8000羽を殺処分、半径10キロに制限区域",
+    "nl": "Vogelgriep op kalkoenenbedrijf in Moergestel: circa 18.000 dieren geruimd, beperkingszone van 10 km"
+   },
+   "summary": {
+    "en": "Bird flu was confirmed on Dec. 20 at a turkey farm in Moergestel, Noord-Brabant, and the food-safety authority NVWA said about 18,000 birds would be culled (one headline put the figure at 19,000). A 10 km restriction zone was imposed, with a 3 km protection area covering two other poultry farms to be screened and an immediate transport ban. Nationwide indoor-keeping rules for poultry have been in force since Oct. 28.",
+    "ja": "12月20日、北ブラバント州モールヘステルの七面鳥農場で鳥インフルエンザが確認され、食品安全当局NVWAは約1万8000羽を殺処分すると発表した（一部報道は1万9000羽）。半径10キロに制限区域が設けられ、半径3キロの防護区域内の養鶏農場2か所が検査対象となり、輸送は即時禁止された。全国の家禽の屋内飼育義務は10月28日から続いている。"
+   },
+   "sources": [
+    "Dutch government / LVVN and NVWA (Dec. 20)",
+    "Omroep Brabant (Dec. 20)"
+   ]
+  },
   {
    "id": "mozambique-67792-displaced-north-dec18",
    "region": "Africa",
@@ -13601,8 +13688,8 @@
     "FNN (Dec. 20)"
    ],
    "summary": {
-    "en": "Independent incumbent Yoshinori Yamaguchi, 61, was projected certain to win a fourth term when polls closed at 20:00 JST on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer, in a conservative-split race. Estimated turnout including early voting had already reached 44.45% by 16:00, more than 16 points above the previous election four years ago; voting ran at 296 polling stations and final counts were still pending.",
-    "ja": "無所属現職の山口祥義氏（61）が12月20日20時の投票締め切り時点で4選確実と報じられた。保守分裂の構図で、新人の元航空自衛官・吉田ゆかり氏（52）を破った。期日前投票を含む推定投票率は16時時点で44.45％と4年前を16ポイント以上上回り、投票所は296か所。最終得票数は集計中。"
+    "en": "Independent incumbent Yoshinori Yamaguchi, 61, was projected certain to win a fourth term when polls closed at 20:00 JST on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer, in a conservative-split race. By 21:30 Saga TV counted 63,442 votes for Yamaguchi against 49,257 for Yoshida, with counting continuing. Estimated turnout including early voting had already reached 44.45% by 16:00, more than 16 points above the previous election four years ago; voting ran at 296 polling stations.",
+    "ja": "無所属現職の山口祥義氏（61）が12月20日20時の投票締め切り時点で4選確実と報じられた。保守分裂の構図で、新人の元航空自衛官・吉田ゆかり氏（52）を破った。サガテレビの21時30分時点の集計では山口氏63,442票、吉田氏49,257票で、開票は続いている。期日前投票を含む推定投票率は16時時点で44.45％と4年前を16ポイント以上上回り、投票所は296か所。"
    }
   },
   {
