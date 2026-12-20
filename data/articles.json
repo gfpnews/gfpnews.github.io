@@ -1,6 +1,53 @@
 {
  "briefs": [
   {
+   "id": "portland-charlotte-nba-119-108-ot-dec19",
+   "region": "North America",
+   "place": "Charlotte, USA",
+   "field": "Sport / Basketball",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Morant's 31 and Camara's late three lift Portland past Charlotte 119-108 in overtime",
+    "ja": "モラント31得点、カマラの同点3点弾でポートランドがシャーロットに119-108で延長勝利"
+   },
+   "sources": [
+    "Press Box Pulse (Dec. 19)",
+    "Sportradar (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-koshigaya-car-pedestrians-dec20",
+   "region": "Asia",
+   "place": "Koshigaya, Saitama, Japan",
+   "field": "Accident",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Car hits multiple pedestrians near Koshigaya Laketown station; three taken to hospital (single source)",
+    "ja": "越谷レイクタウン駅近くで車が複数の歩行者をはねる　3人搬送（単一ソース）"
+   },
+   "sources": [
+    "NHK News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "colombia-court-displacement-93m-dec19",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Society / Human rights",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Colombia's Constitutional Court warns of setback on forced displacement, 9.3 million victims; hearing set March 12 (single source)",
+    "ja": "コロンビア憲法裁判所、強制移住対策の後退を警告　被害者930万人、3月12日に公聴会（単一ソース）",
+    "es": "La Corte Constitucional de Colombia alerta de un retroceso en desplazamiento forzado: 9,3 millones de víctimas"
+   },
+   "sources": [
+    "El Pais Mexico via Tejas Latino (Dec. 19)"
+   ]
+  },
+  {
    "id": "korea-us-nuclear-talks-early-2027-dec19",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -12751,9 +12798,116 @@
    ]
   }
  ],
- "edition": "2026-12-20 13:41 JST",
+ "edition": "2026-12-20 14:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "miami-texas-tech-cfp-35-33-2ot-dec19",
+   "region": "North America",
+   "place": "Miami Gardens, Florida, USA",
+   "field": "Sport / College football",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Miami beats Texas Tech 35-33 in double overtime in CFP first round; Fiesta Bowl vs Utah next",
+    "ja": "マイアミ、CFP初戦でテキサス工科大に35-33で2OT勝利　次はフィエスタボウルでユタ大戦",
+    "pt": "Miami vence Texas Tech por 35 a 33 na segunda prorrogação do CFP; próximo é o Fiesta Bowl contra Utah",
+    "es": "Miami vence 35-33 a Texas Tech en doble prórroga en la primera ronda del CFP; sigue el Fiesta Bowl ante Utah"
+   },
+   "summary": {
+    "en": "No. 7 Miami (12-2) beat No. 10 Texas Tech (11-3) 35-33 in double overtime at Hard Rock Stadium on Dec. 19, the first overtime game in the 12-team College Football Playoff first round. Miami trailed 20-17 with under a minute left before Jake Weinberg's field goal with six seconds remaining tied it 20-20; Darian Mensah, who threw for 360 yards, hit Cooper Barkate for a 3-yard touchdown in the second overtime, and Texas Tech's deciding two-point conversion fell incomplete. Miami faces No. 2 Utah (13-0) in the Fiesta Bowl on Dec. 30.",
+    "ja": "12月19日、CFP（カレッジフットボール・プレーオフ）初戦で7位マイアミ（12勝2敗）が10位テキサス工科大（11勝3敗）に35-33で2度の延長戦の末に勝利した。12チーム制初戦で初の延長戦。残り1分を切って17-20と劣勢だったが、残り6秒のFGで20-20に追いつき、360ヤードを投げたメンサーの3ヤードTDパスで勝ち越し、相手の同点を狙う2ポイントコンバージョンを止めた。マイアミは12月30日のフィエスタボウルで2位ユタ大（13勝0敗）と対戦する。"
+   },
+   "sources": [
+    "AP via NBC Sports (Dec. 19)",
+    "USA TODAY (Dec. 19)",
+    "Palm Beach Post (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-caribbean-boat-strike-kills-4-dec19",
+   "region": "North America",
+   "place": "Caribbean Sea",
+   "field": "Security / Drug trafficking",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US says Caribbean drug-boat strike kills four; campaign toll passes 250, occupants unverified",
+    "ja": "米軍「カリブ海の麻薬船攻撃で4人死亡」　作戦全体の死者は250人超、乗員情報は未確認",
+    "es": "EE. UU. dice que un ataque a una lancha en el Caribe dejó cuatro muertos; la campaña supera los 250 muertos"
+   },
+   "summary": {
+    "en": "The US Southern Command announced on Dec. 20 a strike the previous day on a vessel it described as a drug-trafficking boat in the Caribbean, killing four people, Spanish-language outlets reported. The wider campaign against alleged drug boats has killed more than 250 people in roughly 70 to 80 operations, according to the reports; the occupants' identities and any cargo were not independently verified. A separate strike on Dec. 17 killed three people.",
+    "ja": "米南方軍は12月20日、前日にカリブ海で麻薬密輸船とされる船舶を攻撃し4人が死亡したと発表したとスペイン語メディアが報じた。麻薬船とされる船舶への作戦全体では約70〜80回の攻撃で250人超が死亡しているという。乗員の身元や積み荷は独立に確認されていない。12月17日にも別の攻撃で3人が死亡している。"
+   },
+   "sources": [
+    "SWI / EFE (Dec. 20)",
+    "Infobae (Dec. 20)",
+    "US Southern Command statement"
+   ]
+  },
+  {
+   "id": "indonesia-us-eu-trade-deals-statement-dec20",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Economy / Trade",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia hails US and EU trade deals; IEU-CEPA backed 471-171 in Strasbourg, duty-free for 90.4% of products from 2027",
+    "ja": "インドネシア、米国・EUとの貿易合意を歓迎　IEU-CEPAは欧州議会で471対171、2027年から品目の90.4％が無関税へ",
+    "id": "Indonesia sambut kesepakatan dagang AS dan Uni Eropa; IEU-CEPA didukung 471-171, bebas bea 90,4% produk mulai 2027"
+   },
+   "summary": {
+    "en": "Coordinating Minister Airlangga Hartarto said in a written statement on Sunday, Dec. 20, that Indonesia had secured two strategic trade deals in one week: a US reciprocal-trade protocol amendment signed Dec. 15 and European Parliament approval of the Indonesia-EU Comprehensive Economic Partnership Agreement on Dec. 16, backed by 471 of 642 MEPs present (73.4%). Provisional application is targeted for Jan. 1, 2027, with zero duty for 90.4% of Indonesian products.",
+    "ja": "インドネシアのアイルランガ経済担当調整相は12月20日（日曜）の声明で、1週間のうちに米国との相互貿易議定書の改正（12月15日署名）と、インドネシア・EU包括的経済連携協定（IEU-CEPA）の欧州議会承認（12月16日、出席642人中471人＝73.4％が賛成）という2つの戦略的合意を得たと発表した。暫定適用は2027年1月1日を目指し、インドネシア製品の90.4％が無関税になる見通し。"
+   },
+   "sources": [
+    "NTVNews.id (Dec. 20)",
+    "Coordinating Ministry statement via NTVNews.id"
+   ]
+  },
+  {
+   "id": "japan-teshikaga-man-dead-woman-arrested-dec20",
+   "region": "Asia",
+   "place": "Teshikaga, Hokkaido, Japan",
+   "field": "Crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Man found dead in Hokkaido housing block; woman from same block arrested 120 km away with machete",
+    "ja": "北海道・弟子屈の共同住宅で男性遺体　同じ住宅の40歳女を約120キロ先でナタ所持容疑で逮捕"
+   },
+   "summary": {
+    "en": "Police were called before 09:00 on Dec. 19 after blood was reported on a road near a housing block in Sakuraoka, Teshikaga, Hokkaido, and found a man dead with head injuries inside, FNN reported on Dec. 20. A 40-year-old woman living in the same block was found about 120 km away in Honbetsu and arrested on suspicion of violating the firearms and swords law for carrying one machete (nata); police are investigating a possible connection.",
+    "ja": "12月19日午前9時前、北海道弟子屈町桜丘の共同住宅近くの路上で血痕の通報があり、警察が住宅内で頭部に傷のある男性の遺体を発見したとFNNが20日に報じた。同じ共同住宅に住む40歳の女が約120キロ離れた本別町で見つかり、ナタ1本を所持していたとして銃刀法違反の疑いで逮捕された。警察は事件との関連を調べている。"
+   },
+   "sources": [
+    "FNN Prime Online (Dec. 20)",
+    "ABC News via dmenu News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "korea-gangwon-snow-cold-dec20",
+   "region": "Asia",
+   "place": "Gangwon, South Korea",
+   "field": "Weather",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea below freezing nationwide; up to 30 cm or more snow forecast for southern Gangwon mountains",
+    "ja": "韓国全土で氷点下　江原道南部の山地では30センチ以上の降雪予想",
+    "ko": "전국 영하권 추위… 강원 남부 산지 30cm 이상 눈 예보"
+   },
+   "summary": {
+    "en": "Most of South Korea fell below freezing on Dec. 20, around minus 5 degrees Celsius in central inland areas, with heavy wet snow warned for the Gangwon and north-eastern Gyeongbuk mountains, Yonhap News TV reported. Newsis said 5 to 20 cm was forecast for the Gangwon mountains generally and 30 cm or more in the southern Gangwon mountains, under a forecast issued Dec. 19 for Dec. 20.",
+    "ja": "12月20日、韓国は中部内陸で氷点下5度前後となるなど全土で氷点下となり、江原道と慶尚北道北東部の山地では湿った大雪への警戒が呼びかけられたと聯合ニュースTVが報じた。Newsisによると江原道山地では5〜20センチ、南部山地では30センチ以上の降雪が予想されている（19日発表の20日向け予報）。"
+   },
+   "sources": [
+    "Yonhap News TV (Dec. 20)",
+    "Newsis (Dec. 20)"
+   ]
+  },
   {
    "id": "rubio-hormuz-80-percent-claim-dec20",
    "region": "Middle East",
@@ -13720,8 +13874,8 @@
     "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
    },
    "summary": {
-    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi.",
-    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00.",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
@@ -13729,7 +13883,10 @@
     "Japan Meteorological Agency",
     "Kyoto Shimbun via Yahoo News",
     "UTY TV Yamanashi via TBS News Dig (Dec. 20)",
-    "TV Asahi (Dec. 20)"
+    "TV Asahi (Dec. 20)",
+    "KHB / JMA (Dec. 20)",
+    "UTY via TBS News Dig (Dec. 20)",
+    "Kyoto Shimbun (Dec. 20)"
    ]
   },
   {
@@ -16088,16 +16245,18 @@
    "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "Brazil Supreme Court justice approves BRB rescue plan with R$3 billion Caixa credit line",
-    "ja": "ブラジル最高裁判事、BRB救済計画を承認　カイシャから30億レアル融資枠"
+    "en": "Brazil signs MP 1.408/2026 authorising Caixa R$3 billion 10-year line to BRB; Congress approval pending",
+    "ja": "ブラジル、BRB向けCaixaの30億レアル・10年融資枠を認める暫定措置令1.408/2026に署名　議会承認待ち"
    },
    "summary": {
-    "en": "Supreme Court Justice Luiz Fux approved an agreement between the Federal District government and the federal government to restructure Banco de Brasília (BRB), including a R$3 billion credit line from Caixa Econômica Federal, Jornal da Manhã reported on Dec. 19. About R$24 billion in obligations would leave BRB's balance sheet under the plan, replacing an earlier R$6.6 billion FGC loan scheme that never took effect; the deal still depends on adhesion by five courts of justice.",
-    "ja": "ブラジル最高裁のルイス・フックス判事は、連邦区政府と連邦政府によるブラジリア銀行（BRB）再建合意を承認した。カイシャ・エコノミカ・フェデラルからの30億レアルの融資枠を含むと12月19日に報じられた。約240億レアルの債務がBRBの貸借対照表から外れる計画で、実現しなかった当初の66億レアルのFGC融資案に代わる。5つの司法裁判所の参加が条件となる。"
+    "en": "President Lula signed provisional measure MP 1.408/2026 on Saturday, Dec. 19, published in an extra edition of the Diario Oficial da Uniao and sent to Congress, authorising Caixa Economica Federal to grant Banco de Brasilia (BRB) a R$3 billion liquidity line over 10 years at up to 100% of the average CDI rate, four outlets reported. About R$24 billion in judicial deposits and other obligations would move to a new non-financial public company created by the Federal District, with no Union guarantee; BRB remains public under district control. Supreme Court Justice Luiz Fux had homologated the Union-district agreement on Dec. 18. The rescue follows losses after BRB bought credit portfolios from Banco Master.",
+    "ja": "ルーラ大統領は12月19日（土曜）、連邦官報の号外で公布され議会へ送られた暫定措置令MP 1.408/2026に署名し、Caixa連邦貯蓄銀行がブラジリア銀行（BRB）に30億レアルの流動性融資枠（10年、金利はCDI平均の100％まで）を提供できるようにしたと4媒体が報じた。司法預金など約240億レアルの義務は連邦区が新設する非金融公社へ移り、連邦政府の保証はない。BRBは連邦区の管理下で公営のまま残る。最高裁のフックス判事は18日に連邦・連邦区間の合意を承認していた。救済はBRBがBanco Masterから債権ポートフォリオを買い取った後の損失を受けたもの。"
    },
    "sources": [
-    "Jornal da Manhã",
-    "The News CC"
+    "Portal da Noticia (Dec. 19)",
+    "Negocios Agora (Dec. 19)",
+    "Fercal News (Dec. 20)",
+    "QTU (Dec. 19)"
    ]
   },
   {
