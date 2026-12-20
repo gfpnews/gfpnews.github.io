@@ -13347,9 +13347,53 @@
    ]
   }
  ],
- "edition": "2026-12-20 20:41 JST",
+ "edition": "2026-12-20 21:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "mozambique-67792-displaced-north-dec18",
+   "region": "Africa",
+   "place": "Cabo Delgado, Niassa and Nampula, Mozambique",
+   "field": "Humanitarian",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Nearly 68,000 displaced in northern Mozambique in under three weeks, 56% of them children",
+    "ja": "モザンビーク北部で3週間弱に約6万8千人が避難、56％が子ども",
+    "pt": "Quase 68 mil deslocados no norte de Moçambique em menos de três semanas, 56% crianças"
+   },
+   "summary": {
+    "en": "The IOM recorded 67,792 people displaced between Nov. 24 and Dec. 11 across Cabo Delgado, Niassa and Nampula, including 37,868 children (56%); about 40,200 fled Balama alone. Host families are sheltering roughly 90% of the displaced. Mozambique's 2026 humanitarian appeal had received $241 million of $534 million sought (45.1%) by Dec. 18.",
+    "ja": "IOMは11月24日から12月11日にカボデルガド、ニアッサ、ナンプーラで6万7,792人の避難を記録し、うち3万7,868人（56％）が子どもだった。バラマだけで約4万200人が逃れた。避難者の約90％は受け入れ家庭に身を寄せている。モザンビークの2026年人道支援要請は12月18日時点で必要額5億3,400万ドルのうち2億4,100万ドル（45.1％）しか集まっていない。"
+   },
+   "sources": [
+    "Norwegian Refugee Council via ReliefWeb (Dec. 18)",
+    "Save the Children (Dec. 18)",
+    "IOM displacement data (Nov. 24-Dec. 11)"
+   ]
+  },
+  {
+   "id": "india-ukshi-express-derailment-dec20",
+   "region": "Asia",
+   "place": "Ukshi, Maharashtra, India",
+   "field": "Transport / Accident",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mangaluru-Mumbai express coach derails at Ukshi; no injuries, about 300 passengers transferred",
+    "ja": "インドでムンバイ行き急行が脱線、けが人なし　乗客約300人を代替列車へ",
+    "hi": "उक्शी में मंगलुरु-मुंबई एक्सप्रेस का डिब्बा पटरी से उतरा; कोई घायल नहीं, करीब 300 यात्री स्थानांतरित"
+   },
+   "summary": {
+    "en": "The fifth coach from the rear of the 16-coach Mangaluru-CSMT Express (Train 12134) derailed on the loop line at Ukshi station at about 02:45 IST on Dec. 20. There were no casualties; affected coaches were detached, the train departed at 06:28, and roughly 300 passengers were moved to Train 11100 at Chiplun. Konkan Railway said the cause is under investigation and the second line was unaffected.",
+    "ja": "12月20日午前2時45分ごろ、16両編成のマンガルール発ムンバイ行き急行（12134列車）の後方から5両目がマハラシュトラ州ウクシ駅の待避線で脱線した。けが人はなく、該当車両を切り離して列車は6時28分に出発、乗客約300人はチプルンで11100列車へ乗り換えた。コンカン鉄道は原因を調査中とし、もう一方の線路に影響はないとした。"
+   },
+   "sources": [
+    "ThePrint/PTI (Dec. 20)",
+    "Times of India (Dec. 20)",
+    "ABP Live (Dec. 20)"
+   ]
+  },
   {
    "id": "guinea-first-senate-election-dec20",
    "region": "Africa",
@@ -19058,20 +19102,21 @@
    "region": "Europe",
    "place": "Lampedusa, Italy",
    "field": "Migration",
-   "date": "2026-12-19",
-   "tag": "CONFIRMED",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Lampedusa migrant death toll rises to 19 after two more bodies recovered; 32 rescued",
-    "ja": "ランペドゥーザ沖移民船難、死者19人に　新たに2遺体収容、32人救助",
+    "en": "Lampedusa migrant shipwreck toll rises to 19, including nine children; search continues",
+    "ja": "ランペドゥーザ沖難破、死者19人に　子ども9人、捜索続く",
     "it": "Lampedusa, sale a 19 il bilancio del naufragio; 32 salvati"
    },
    "summary": {
-    "en": "Rescuers recovered two more bodies on Dec. 19, raising deaths to 19 - nine women, nine children and one teenager, the Italian coast guard said - after an 8-metre dinghy from Libya hit rocks near Cala Maluk shortly after midnight on Dec. 18. Thirty-two people were rescued; passengers were from Ethiopia, Ghana, Nigeria, Sudan and Somalia.",
-    "ja": "救助隊は12月19日に新たに2遺体を収容し、死者は女性9人、子ども9人、10代1人の計19人になったとイタリア沿岸警備隊が発表した。リビア発の8メートル級ゴムボートが18日深夜過ぎにカラ・マルク付近の岩礁に衝突したもので、32人が救助された。乗客はエチオピア、ガーナ、ナイジェリア、スーダン、ソマリア出身。"
+    "en": "Rescuers recovered four more bodies on Dec. 19 after a rubber dinghy that left Zuwara, Libya, on Dec. 16 with about 50 people struck rocks at Cala Maluk on Lampedusa. The confirmed toll is 19 dead - nine women, nine children aged 5-12 and one young man - with 32 survivors, four hospitalised, and survivors reporting about three people still missing, including two children. Agrigento prosecutors opened a negligent-shipwreck investigation.",
+    "ja": "12月16日にリビアのズワラを約50人で出発したゴムボートがランペドゥーザ島カラ・マルクで岩に衝突し、19日にさらに4遺体が収容された。死者は女性9人、5〜12歳の子ども9人、若い男性1人の計19人で、生存者は32人（4人入院）、生存者によれば子ども2人を含む約3人が行方不明。アグリジェント検察は過失難破の疑いで捜査を開始した。"
    },
    "sources": [
-    "CNN",
-    "AFP via SWI swissinfo"
+    "El Pais (Dec. 19)",
+    "Dawn/ANSA (Dec. 20)",
+    "BusinessMirror/AP, Italian coast guard (Dec. 20)"
    ]
   },
   {
@@ -22698,21 +22743,22 @@
    "region": "Africa",
    "place": "Abuja, Nigeria",
    "field": "Politics / Security",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "tag": "REPORTED",
    "headline": {
-    "en": "Nigeria peace committee counts 23 deaths in 241 election-related incidents ahead of January polls",
-    "ja": "ナイジェリア、選挙関連事件241件で23人死亡＝平和委員会、1月総選挙を前に",
+    "en": "Monitors count at least 34 killed in 200+ election incidents ahead of Nigeria's January 2027 vote",
+    "ja": "ナイジェリア、選挙関連暴力で少なくとも34人死亡　2027年1月投票を前に",
     "fr": "Nigeria : 23 morts dans 241 incidents liés aux élections avant les scrutins de janvier, selon le comité de paix"
    },
    "summary": {
-    "en": "Nigeria's National Peace Committee said its Election Security Information Hub recorded 241 election-related incidents and 23 deaths between Aug. 19 and Dec. 16, chairman Abdulsalami Abubakar told a stakeholders' meeting in Abuja on Dec. 17, in reporting published Dec. 18. The electoral commission INEC separately documented 209 incidents to Dec. 7, a different window. Presidential and National Assembly elections are set for Jan. 16, 2027, with governorship polls on Feb. 6. The committee published no victim list or counting method, so the figures are attributed to it.",
-    "ja": "ナイジェリア国家平和委員会は、選挙治安情報ハブが8月19日から12月16日までに選挙関連事件241件と死者23人を記録したと発表した。アブドゥルサラミ・アブバカル委員長が12月17日にアブジャの関係者会合で述べたもので、報道は18日。選挙管理委員会INECは別に12月7日までに209件を記録している。大統領・国民議会選挙は2027年1月16日、州知事選挙は2月6日に予定されている。委員会は犠牲者名簿や集計方法を公表していないため、数値は同委員会の発表として伝える。",
+    "en": "Kimpact Development Initiative counted at least 34 people killed in more than 200 election-related incidents from January to Dec. 13, with incidents up 86.5% between Oct. 28 and Dec. 6; Amnesty International separately documented 70 attacks killing 27 people in 19 states plus Abuja from January to October. President Bola Ahmed Tinubu seeks a second term in the Jan. 16, 2027 election. An earlier peace-committee count put deaths at 23 in 241 incidents.",
+    "ja": "Kimpact Development Initiativeは1月から12月13日までに選挙関連事件200件超で少なくとも34人の死亡を数え、事件数は10月28日から12月6日に86.5％増えた。アムネスティは別に1〜10月に19州とアブジャで70件の襲撃、27人死亡を記録した。ティヌブ大統領は2027年1月16日の選挙で再選を目指す。以前の平和委員会の集計では241件で23人死亡だった。",
     "fr": "Le Comité national de paix du Nigeria a recensé 241 incidents liés aux élections et 23 morts entre le 19 août et le 16 décembre, a déclaré son président Abdulsalami Abubakar le 17 décembre à Abuja, selon des rapports publiés le 18 décembre. Les élections présidentielle et législatives sont prévues le 16 janvier 2027."
    },
    "sources": [
-    "TheCable (Dec. 18)",
-    "TVC News (Dec. 18)"
+    "Al Jazeera (Dec. 20)",
+    "Kimpact Development Initiative count to Dec. 13",
+    "Amnesty International (Jan.-Oct.)"
    ]
   },
   {
