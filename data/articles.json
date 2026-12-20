@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "vietnam-hanoi-warehouse-fire-dec20",
+   "date": "2026-12-20",
+   "region": "Asia",
+   "place": "Binh Phu, Hanoi, Vietnam",
+   "field": "Disaster",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Fire guts 350-400 sq m of Hanoi industrial-zone warehouse, no casualties",
+    "ja": "ハノイ工業団地の倉庫で火災、350〜400平方メートル焼失・けが人なし"
+   },
+   "sources": [
+    "VietnamNet (Dec. 20)",
+    "Hanoimoi (Dec. 20)"
+   ]
+  },
+  {
+   "id": "india-jaipur-highway-crash-3-dead-dec20",
+   "date": "2026-12-20",
+   "region": "Asia",
+   "place": "Jaipur, Rajasthan, India",
+   "field": "Accident",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Speeding car rams truck on Ajmer-Delhi highway in Jaipur; 3 young women killed",
+    "ja": "ジャイプルで高速の車がトラックに追突、若い女性3人死亡"
+   },
+   "sources": [
+    "TV9 Hindi (Dec. 20)",
+    "Aaj Tak (Dec. 20)"
+   ]
+  },
+  {
    "id": "india-annamalai-party-pongal-dec19",
    "region": "Asia",
    "place": "Tamil Nadu, India",
@@ -12606,9 +12638,159 @@
    ]
   }
  ],
- "edition": "2026-12-20 12:11 JST",
+ "edition": "2026-12-20 12:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "turkiye-van-earthquake-m57-dec20",
+   "date": "2026-12-20",
+   "region": "Middle East",
+   "place": "Muradiye, Van, Turkiye",
+   "field": "Disaster",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Magnitude 5.7 earthquake hits Turkiye's Van province; 5 injured, no deaths reported",
+    "ja": "トルコ東部ヴァン県でM5.7地震、5人負傷・死者の報告なし",
+    "tr": "Van Muradiye'de 5,7 buyuklugunde deprem: 5 yarali, can kaybi yok"
+   },
+   "summary": {
+    "en": "A magnitude 5.7 earthquake struck Muradiye district in Turkiye's eastern Van province at 00:36 local time on Dec. 20, at a depth of 10.16 km, disaster agency AFAD said. Interior Minister Mustafa Ciftci said five people in Uluşar neighbourhood were injured and in hospital, with no deaths reported, two houses partially damaged in Zincirli hamlet, and 74 aftershocks recorded. Tremors were felt in five provinces: Van, Agri, Igdir, Hakkari and Bitlis. Some 344 personnel, 88 vehicles and 3 drones were deployed for field scans; a mosque minaret balcony collapsed in Muradiye.",
+    "ja": "トルコ東部ヴァン県ムラディエ地区で12月20日午前0時36分（現地時間）、深さ10.16キロを震源とするマグニチュード5.7の地震があったと災害当局AFADが発表した。チフトチ内相によるとウルシャル地区で5人が負傷し入院中、死者の報告はなく、ジンジルリ集落で住宅2棟が部分損壊し、余震は74回記録された。揺れはヴァン、アール、ウードゥル、ハッキャリ、ビトリスの5県で感じられた。344人・車両88台・ドローン3機が現地調査に投入され、ムラディエではモスクのミナレットの一部が崩落した。"
+   },
+   "sources": [
+    "AFAD via Hurriyet (Dec. 20)",
+    "TRT Haber (Dec. 20)",
+    "Milliyet (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-vance-heckled-americafest-dec19",
+   "date": "2026-12-19",
+   "region": "North America",
+   "place": "Phoenix, Arizona, USA",
+   "field": "Politics",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Vance heckled and booed at Turning Point AmericaFest in Phoenix, challenges critics to debate on stage",
+    "ja": "ヴァンス副大統領、フェニックスの保守集会で野次とブーイング　批判者に登壇討論を挑む"
+   },
+   "summary": {
+    "en": "US Vice President JD Vance faced repeated heckling, boos and chants of 'Never Vance' and 'End the War' as he addressed Turning Point USA's AmericaFest conference in Phoenix on Dec. 19, in normally friendly territory for Republicans. Vance challenged a heckler to come on stage and debate; nobody did, and security escorted several disruptors out during his roughly 40-minute speech. One attendee estimated about 50 people booed. The reception laid bare divisions over the Iran war after Republican losses in November's midterm elections.",
+    "ja": "JD・ヴァンス米副大統領は12月19日、フェニックスで開かれた保守団体ターニング・ポイントUSAの大会「アメリカフェスト」で、繰り返しの野次やブーイング、「ネバー・ヴァンス」「戦争を終わらせろ」の唱和に直面した。通常は共和党に友好的な場である。ヴァンス氏は野次を飛ばす人物に登壇して討論するよう挑んだが応じる者はおらず、約40分の演説の間に警備員が妨害者数人を退場させた。参加者の一人はブーイングした人数を約50人と推定した。11月の中間選挙敗北後、イラン戦争を巡る保守陣営の分裂が浮き彫りになった。"
+   },
+   "sources": [
+    "USA TODAY / Arizona Republic (Dec. 19)",
+    "Reuters via Straits Times (Dec. 19)",
+    "New York Post (Dec. 19)"
+   ]
+  },
+  {
+   "id": "libya-fed-suspends-central-bank-dec19",
+   "date": "2026-12-19",
+   "region": "Africa",
+   "place": "Tripoli, Libya",
+   "field": "Economy",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US Fed suspends transactions with Libya's central bank, squeezing import financing as dinar slides to near 12 per dollar",
+    "ja": "米連銀、リビア中央銀行との取引を停止　輸入金融が逼迫、ディナールは1ドル約12に下落"
+   },
+   "summary": {
+    "en": "The US Federal Reserve suspended transactions with the Central Bank of Libya this autumn, restricting access to billions of dollars in foreign reserves and straining the country's ability to finance imports, three Libyan officials and a US official told Reuters in a report published Dec. 18-19. The Fed reportedly holds about two-thirds of Libya's accessible reserves; the bank can no longer withdraw or transfer funds from its Fed accounts or cover letters of credit for imports. The move followed the disputed Nov. 2 appointment of governor Fawzi Abu Khazam. The dinar has fallen on unofficial markets to almost 12 per dollar from nine in October. The New York Fed and US Treasury declined to comment.",
+    "ja": "米連邦準備制度（FRB）が今秋、リビア中央銀行との取引を停止し、数十億ドル規模の外貨準備へのアクセスを制限したことで、同国の輸入金融が逼迫していると、リビア当局者3人と米当局者がロイターに語った（12月18〜19日報道）。FRBはリビアの利用可能な外貨準備の約3分の2を保有するとされ、中銀はFRB口座からの引き出しや送金、輸入用信用状のカバーができなくなった。措置は11月2日のファウジ・アブ・ハザム総裁の任命を巡る対立の後に取られた。ディナールは非公式市場で10月の1ドル9から約12まで下落した。ニューヨーク連銀と米財務省はコメントを控えた。"
+   },
+   "sources": [
+    "Reuters via Sowetan (Dec. 19)",
+    "Reuters via Libya Review (Dec. 19)",
+    "Madar (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-trump-china-interference-taskforce-dec19",
+   "date": "2026-12-19",
+   "region": "North America",
+   "place": "Washington, USA",
+   "field": "Politics",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Trump extends China-interference task force to Jan. 28, citing 'extremely sensitive' documents not yet released",
+    "ja": "トランプ氏、中国干渉調査チームを2027年1月28日まで延長　「極めて機密」の文書に言及も未公開"
+   },
+   "summary": {
+    "en": "President Donald Trump said on Dec. 19 he had asked a White House task force examining whether China interfered in the 2020 election to keep working until Jan. 28, 2027, past its Dec. 31 end date. In a Truth Social post he said the group had 'recently located some documents that are extremely sensitive that must see the light of day', without identifying the documents or their source agency. No documents or evidence were released on Saturday; the contents remain unconfirmed.",
+    "ja": "トランプ米大統領は12月19日、2020年大統領選への中国の干渉の有無を調べるホワイトハウスの調査チームについて、12月31日の期限を2027年1月28日まで延長するよう求めたと述べた。トゥルース・ソーシャルへの投稿で、同チームが「日の目を見るべき極めて機密の文書」を最近発見したと主張したが、文書の内容や出所機関は明らかにしなかった。土曜日に文書や証拠の公開はなく、内容は未確認である。"
+   },
+   "sources": [
+    "Reuters (Dec. 19)",
+    "AsiaOne / Reuters (Dec. 19)"
+   ]
+  },
+  {
+   "id": "indonesia-serang-tornado-158-houses-dec19",
+   "date": "2026-12-19",
+   "region": "Asia",
+   "place": "Pontang, Serang, Banten, Indonesia",
+   "field": "Disaster",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Whirlwind damages 158 houses in Serang, Indonesia; 8 lightly injured, 653 people affected",
+    "ja": "インドネシア・セランで竜巻、158棟損壊・8人軽傷、653人に影響",
+    "id": "Puting beliung rusak 158 rumah di Serang, 8 luka ringan, 653 jiwa terdampak"
+   },
+   "summary": {
+    "en": "A whirlwind struck three villages in Pontang district, Serang regency, Banten, at about 13:30 local time on Dec. 19 amid heavy rain, the Serang disaster agency BPBD said. It recorded 158 houses lightly damaged, 8 public/social facilities affected, eight people lightly injured and 172 families (653 people) affected across Kubang Puji, Kaserangan and Linduk villages, with no deaths or missing. Police counts of damaged buildings differed slightly (153 in four villages); BPBD's figure is the latest official count.",
+    "ja": "インドネシア・バンテン州セラン県ポンタン地区の3村を12月19日午後1時30分ごろ、豪雨の中で竜巻が襲ったとセラン県災害当局BPBDが発表した。住宅158棟が軽度に損壊し、公共・社会施設8か所に影響、8人が軽傷、クバンプジ、カセランガン、リンドゥクの3村で172世帯（653人）に影響が出た。死者・行方不明者はいない。警察の建物損壊数は153棟（4村）とやや異なるが、BPBDの数字が最新の公式集計である。"
+   },
+   "sources": [
+    "BPBD Serang via Detik / Lapor.co.id (Dec. 20)",
+    "IndoposOnline (Dec. 20)",
+    "Antara Foto (Dec. 19)"
+   ]
+  },
+  {
+   "id": "india-nagaur-bus-tanker-4-dead-dec19",
+   "date": "2026-12-19",
+   "region": "Asia",
+   "place": "Nagaur, Rajasthan, India",
+   "field": "Disaster / Transport",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Wedding-return bus collides with tanker in Rajasthan's Nagaur; 4 dead, 27 injured",
+    "ja": "インド・ラージャスターン州ナーガウルで結婚式帰りのバスとタンク車衝突、4人死亡・27人負傷",
+    "hi": "नागौर में शादी से लौट रही बस टैंकर से टकराई, 4 की मौत, 27 घायल"
+   },
+   "summary": {
+    "en": "A tourist bus carrying 31 people returning from a wedding in Bikaner to Jodhpur collided with a tanker near Chimanani village on the Nagaur-Jodhpur highway in Rajasthan on the evening of Dec. 19. Police confirmed four deaths and 27 injured; all passengers were taken to JLN Hospital in Nagaur, with 15 seriously injured referred to Jodhpur. Injured counts in some reports ranged up to 32, and one news flash put deaths at six, which police had not confirmed.",
+    "ja": "ビーカーネールでの結婚式からジョードプルへ戻る31人を乗せた観光バスが12月19日夕方、ラージャスターン州ナーガウル―ジョードプル高速道路のチマナニ村近くでタンク車と衝突した。警察は4人の死亡と27人の負傷を確認した。全乗客がナーガウルのJLN病院に運ばれ、重傷者15人がジョードプルへ転送された。一部報道では負傷者は最大32人、死者6人とする速報もあったが、警察は確認していない。"
+   },
+   "sources": [
+    "Republic World (Dec. 20)",
+    "Punjab Kesari (Dec. 20)",
+    "Zee News Hindi (Dec. 20)",
+    "NDTV Rajasthan (Dec. 20)"
+   ]
+  },
+  {
+   "id": "sudan-fifa-2030-world-cup-berth-dec18",
+   "date": "2026-12-18",
+   "region": "Africa",
+   "place": "Khartoum, Sudan",
+   "field": "Sports",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sudan asks FIFA for automatic 2030 World Cup place on humanitarian grounds amid civil war",
+    "ja": "スーダン、内戦の人道的理由でFIFAに2030年W杯の自動出場枠を要請"
+   },
+   "summary": {
+    "en": "The Sudan Football Association has asked FIFA to grant its national team an automatic place on an exceptional basis at the 2030 World Cup, citing the humanitarian crisis caused by the country's civil war, SFA president Mutasim Jaafar Sir Al-Khatim said on Dec. 18. The letter sought a direct berth in recognition of Sudan's founding role in African football and the World Cup centenary, and a chance to present the proposal to FIFA leadership. FIFA did not immediately respond; the 2030 finals will be hosted mainly by Spain, Portugal and Morocco, with all six host nations qualifying automatically.",
+    "ja": "スーダンサッカー協会は、内戦による人道危機を理由に、2030年ワールドカップへの例外的な自動出場枠をFIFAに要請したと、ムタシム・ジャファル会長が12月18日に発表した。書簡では、アフリカサッカー創設国としての役割とW杯100周年の精神を認める直接枠と、FIFA首脳への提案機会を求めた。FIFAは即時のコメントを控えた。2030年大会は主にスペイン、ポルトガル、モロッコで開催され、開催6か国すべてが自動出場する。"
+   },
+   "sources": [
+    "Reuters via Channel NewsAsia (Dec. 18)",
+    "Reuters via Straits Times (Dec. 18)",
+    "Daily Sabah (Dec. 19)"
+   ]
+  },
   {
    "id": "indonesia-pln-100gw-solar-dec19",
    "region": "Asia",
@@ -13350,18 +13532,20 @@
    "date": "2026-12-19",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Nearly 1,800 evacuated in Argentina's Chaco as Parana and Paraguay rivers rise",
-    "ja": "アルゼンチン・チャコ州で1790人避難　パラナ川・パラグアイ川増水",
-    "es": "Casi 1.800 evacuados en el Chaco argentino por la crecida del Parana y el Paraguay"
+    "en": "Nearly 2,000 evacuated in Argentina's Chaco as Parana and Paraguay rivers rise",
+    "ja": "アルゼンチン・チャコ州で1956人避難　パラナ川・パラグアイ川増水",
+    "es": "Casi 2.000 evacuados en el Chaco argentino por la crecida del Parana y el Paraguay"
    },
    "summary": {
-    "en": "Chaco province's official report issued Saturday Dec. 19 at 06:54 counted 1,790 people evacuated from 528 households, 29 more than Friday, as the Paraguay River reached 8.51 m at Isla del Cerrito and the Parana 7.53 m. Ten localities were under red alert, and 198 people from 47 families were staying in three provincial shelters.",
-    "ja": "チャコ州の公式報告（12月19日06:54）では、避難者は528世帯1790人で前日から29人増。パラグアイ川はイスラ・デル・セリートで8.51m、パラナ川は7.53mに達し、10自治体が赤色警戒下にある。47世帯198人が州の避難所3か所に滞在している。"
+    "en": "Chaco governor Leandro Zdero said 1,956 people had evacuated or self-evacuated by Dec. 19 as the Paraguay River reached 8.51 m at Isla del Cerrito and the Parana about 7.53-7.60 m at Barranqueras, above the 6.50 m evacuation level, after more than 200 mm of rain in places. The province's earlier official report that day counted 1,790 people from 528 households; ten localities were under red alert.",
+    "ja": "チャコ州のスデロ知事は12月19日までに1956人が避難・自主避難したと述べた。パラグアイ川はイスラ・デル・セリートで8.51メートル、パラナ川はバランケラスで約7.53〜7.60メートルに達し、避難水位6.50メートルを超えた。場所により200ミリ超の雨が降った。同日の州公式報告では528世帯1790人で、10自治体が赤色警戒下にあった。"
    },
    "sources": [
     "La Nacion",
     "Diario Chaco",
-    "Radioban"
+    "Radioban",
+    "Infobae (Dec. 19)",
+    "Diario Popular (Dec. 19)"
    ]
   },
   {
@@ -28047,8 +28231,8 @@
     "ja": "陸自「私的訓練」で3尉死亡、指導役OBら5人を傷害容疑で逮捕"
    },
    "summary": {
-    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death. On Dec. 18, Prime Minister Takaichi said she was first briefed on Dec. 8, about two and a half months after the September death, called it a very grave case and ordered recurrence-prevention measures to be examined as quickly as possible, Kyodo reported. Update Dec. 19: police found videos of earlier private-training sessions on smartphones seized from the five arrested men, Japanese media reported, and are examining whether the assault caused the officer's death.",
-    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。高市首相は12月18日、9月の死亡から約2か月半後の12月8日に初めて報告を受けたと明らかにし、「大変重い事案」と述べ、再発防止策をできるだけ速やかに検討するよう指示したと共同通信が報じた。 [12/19 update: videos of earlier private training found on seized smartphones; TBS/FNN]"
+    "en": "Nagano police arrested five men on Dec. 17 — a former GSDF member who organised the training and four serving soldiers who acted as instructors — on suspicion of assaulting a GSDF second lieutenant in his 20s during unofficial training in the mountains of Matsumoto on Sept. 19-22, after which he died. Police are still investigating the cause and circumstances of the death. On Dec. 18, Prime Minister Takaichi said she was first briefed on Dec. 8, about two and a half months after the September death, called it a very grave case and ordered recurrence-prevention measures to be examined as quickly as possible, Kyodo reported. Update Dec. 19: police found videos of earlier private-training sessions on smartphones seized from the five arrested men, Japanese media reported, and are examining whether the assault caused the officer's death. Update Dec. 20: NHK reported participants were allegedly made to sign a consent form saying organisers would bear no responsibility, and the defence minister had received reports three times while details remained unknown until Dec. 8 reporting.",
+    "ja": "長野県警は17日、9月19〜22日に松本市の山中で行われた私的訓練で20代の3等陸尉に暴行しけがを負わせたとして、訓練を企画した陸自OBと指導役の現役隊員4人の計5人を傷害容疑で逮捕した。死亡の経緯・死因は引き続き捜査中。高市首相は12月18日、9月の死亡から約2か月半後の12月8日に初めて報告を受けたと明らかにし、「大変重い事案」と述べ、再発防止策をできるだけ速やかに検討するよう指示したと共同通信が報じた。 [12/19 update: videos of earlier private training found on seized smartphones; TBS/FNN]参加者は主催者が責任を負わない旨の同意書に署名させられていた疑いをNHKが報道。防衛相は計3回報告を受けたが、詳細は12月8日の報道まで不明だったとされる。"
    },
    "sources": [
     "Kyodo",
@@ -28056,7 +28240,8 @@
     "Nikkei",
     "Kyodo via 47NEWS (Dec. 18)",
     "TBS NEWS DIG",
-    "FNN Prime Online"
+    "FNN Prime Online",
+    "NHK (Dec. 20)"
    ]
   },
   {
