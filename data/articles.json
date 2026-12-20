@@ -1,6 +1,23 @@
 {
  "briefs": [
   {
+   "id": "tanzania-eacop-first-crude-expected-dec19",
+   "region": "Africa",
+   "place": "Tanga, Tanzania",
+   "field": "Energy",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ugandan crude due to start moving Dec. 20 through 1,447 km EACOP pipeline to Tanzania's Tanga; start unconfirmed",
+    "ja": "ウガンダ原油、1447キロのEACOPでタンザニア・タンガへ20日に送油開始予定　開始は未確認"
+   },
+   "sources": [
+    "The Citizen (Tanzania)",
+    "Delnic Media (Dec. 20)",
+    "CrispNG Africa wrap (Dec. 19)"
+   ]
+  },
+  {
    "id": "japan-saga-governor-turnout-dec20",
    "region": "Asia",
    "place": "Saga, Japan",
@@ -2139,21 +2156,6 @@
    "sources": [
     "Syracuse.com / WHEC via PolicyQuant",
     "Azat TV"
-   ]
-  },
-  {
-   "id": "tanzania-eacop-first-crude-expected-dec19",
-   "region": "Africa",
-   "place": "Tanga, Tanzania",
-   "field": "Energy",
-   "date": "2026-12-19",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "Tanzania expects first Ugandan crude at EACOP terminal Dec. 20, export vessels from February (single source; expected, not confirmed)",
-    "ja": "タンザニア、ウガンダ産原油の初到着を12月20日に見込む（単一出典・見通し）"
-   },
-   "sources": [
-    "The Citizen (Tanzania)"
    ]
   },
   {
@@ -13041,9 +13043,101 @@
    ]
   }
  ],
- "edition": "2026-12-20 16:11 JST",
+ "edition": "2026-12-20 16:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "ecuador-elnino-manabi-12-dead-dec18",
+   "region": "South America",
+   "place": "Manta and San Vicente, Manabi, Ecuador",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Second El Nino mudslide in Ecuador's San Vicente kills 19, including five minors; disaster zone declared",
+    "ja": "エクアドル・サン・ビセンテで2週間で2度目の土石流、未成年5人含む19人死亡　災害区域に指定",
+    "es": "Segundo aluvion de El Nino en San Vicente, Ecuador, deja 19 muertos, cinco menores; zona de desastre"
+   },
+   "summary": {
+    "en": "Rescue teams raised the death toll to 19 on Dec. 19 after streams overflowed in San Vicente, Manabi province, in a second deadly El Nino mudslide and flood there in under two weeks, 13 days after a previous disaster; five of the dead were minors, more than 10,000 people were affected, over 3,000 homes were hit and 55 people were rescued, Ecuadorian media reported. San Vicente was declared a disaster zone and search and rescue continued amid a national El Nino emergency that has killed 74 people since Aug. 29, the risk secretariat SNGR said.",
+    "ja": "マナビ県サン・ビセンテで川が氾濫した洪水・土石流の死者は12月19日までに19人に増えた。未成年5人を含み、2週間足らずで2度目の災害で、前回から13日後の発生だった。被災者は1万人超、住宅3,000棟超が被害を受け、55人が救助されたとエクアドルメディアが伝えた。サン・ビセンテは災害区域に指定され捜索が続く。全国では8月29日以来エルニーニョ関連で74人が死亡している（リスク対策庁SNGR）。"
+   },
+   "sources": [
+    "Ecuavisa",
+    "EFE via Infobae",
+    "El Diario Ecuador",
+    "EFE via Infobae / SWI swissinfo",
+    "El Universo",
+    "SNGR",
+    "El Universo (Dec. 19-20)",
+    "Infobae / EFE (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-temm27-yokohama-joint-statement-dec20",
+   "region": "Asia",
+   "place": "Yokohama, Japan",
+   "field": "Environment / Diplomacy",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Japan, China, South Korea adopt 28-point joint statement at Yokohama environment meeting; no joint press conference",
+    "ja": "日中韓環境相会合が横浜で閉幕、28項目の共同合意文を採択　中国の大臣不参加で共同会見は中止",
+    "ko": "한중일 환경장관회의 요코하마서 폐막, 28개항 공동합의문 채택"
+   },
+   "summary": {
+    "en": "The 27th Japan-China-South Korea environment ministers' meeting (TEMM27) closed in Yokohama on Dec. 20 after adopting a 28-point joint statement reaffirming climate cooperation and reviewing the first year of the 2026-2030 joint action plan's eight priority areas, South Korea's climate ministry said. China sent international-cooperation director-general Li Yonghong instead of a minister and the planned three-country press conference was cancelled. South Korea proposed bringing joint-action results forward to 2029 and said it will add at least 10 GW of renewable capacity next year toward a 100 GW 2030 target; the 28th meeting will be in South Korea in 2027.",
+    "ja": "第27回日中韓環境相会合（TEMM27）は12月20日、横浜で閉幕し、気候協力の継続を再確認する28項目の共同合意文を採択した。2026〜2030年の第4次共同行動計画（8優先分野）の初年度の実施状況も点検した。中国は大臣ではなく李永紅・国際協力局長が出席し、予定された3か国共同記者会見は中止された。韓国は成果目標を2029年へ1年前倒しするよう提案し、来年再生可能エネルギーを10GW以上増やすと述べた。次回は2027年に韓国で開かれる。"
+   },
+   "sources": [
+    "Edaily via Naver (Dec. 20)",
+    "Segye Ilbo (Dec. 20)",
+    "Aju Press (Dec. 20)"
+   ]
+  },
+  {
+   "id": "gaza-newborn-cold-third-infant-dec19",
+   "region": "Middle East",
+   "place": "Khan Younis, Gaza",
+   "field": "Health / Humanitarian",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "33-day-old baby dies of cold in Gaza, third infant hypothermia death since November, health ministry says",
+    "ja": "ガザで生後33日の女児が寒さで死亡、11月以来乳児の低体温死3人目　保健当局",
+    "ar": "وفاة رضيعة عمرها 33 يوما من البرد في غزة، ثالث وفاة رضيع بانخفاض الحرارة منذ نوفمبر"
+   },
+   "summary": {
+    "en": "Gaza's health ministry said on Dec. 19 that 33-day-old Raja Abu Hatab died of severe cold on Friday after six days in intensive care at Nasser Medical Complex in Khan Younis, the third infant hypothermia death since November after an 11-day-old girl earlier in December and a nine-month-old boy in November. The UN says about 1.4 million of Gaza's 2.1 million residents still live in tents and makeshift shelters, exposed to winter cold and flooding.",
+    "ja": "ガザ保健当局は12月19日、生後33日のラージャ・アブ・ハタブちゃんが金曜、ハンユニスのナセル医療複合施設で6日間の集中治療の末に重度の寒さで死亡したと発表した。11月以来、乳児の低体温死は3人目で、今月初めに生後11日の女児、11月に生後9か月の男児が死亡している。国連によるとガザ住民210万人のうち約140万人が今もテントや仮設シェルターで暮らし、冬の寒さと浸水にさらされている。"
+   },
+   "sources": [
+    "AFP via Straits Times (Dec. 19-20)",
+    "AFP via Turkiye Today (Dec. 20)",
+    "The Hindu / AFP (Dec. 20)"
+   ]
+  },
+  {
+   "id": "uk-hmrc-ico-reprimand-85m-records-dec18",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Technology / Data breach",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK watchdog reprimands HMRC after hackers stole 8.5 million contact records through unpatched 2017 flaw",
+    "ja": "英データ監視機関、税務当局HMRCを戒告　2017年の未修正脆弱性から850万件の連絡記録流出"
+   },
+   "summary": {
+    "en": "Britain's Information Commission reprimanded HM Revenue & Customs on Dec. 18 over a late-2023 cyberattack that exfiltrated about 8.5 million customer contact records - names, addresses and contact times - after attackers exploited CVE-2017-10271, an Oracle WebLogic flaw disclosed in 2017 that HMRC had not patched despite a March 2023 report. The ICO found UK GDPR infringements from 2018 to December 2024 and said the breach could have been avoided; HMRC accepted the findings in full, said no tax accounts were accessed and no fraud evidence was found, and will not notify the 8.5 million people, judging the data low-risk.",
+    "ja": "英国の情報コミッションは12月18日、2023年後半のサイバー攻撃で顧客連絡記録約850万件（氏名・住所・連絡日時）が持ち出された件で、税務当局HMRCを戒告した。攻撃者は2017年公表のOracle WebLogic脆弱性CVE-2017-10271を悪用し、HMRCは2023年3月の報告後も修正していなかった。ICOは2018年から2024年12月までのUK GDPR違反を認定し、侵害は回避できたとした。HMRCは指摘を全面受容し、税務アカウントへのアクセスや詐欺の証拠はないとして、850万人への通知は行わないとしている。"
+   },
+   "sources": [
+    "ICO reprimand (Dec. 18)",
+    "The Record (Dec. 18)",
+    "City A.M. via Breach News (Dec. 19)"
+   ]
+  },
   {
    "id": "drcongo-tedros-bunia-ebola-truce-dec19",
    "region": "Africa",
@@ -19375,31 +19469,6 @@
     "New York Times via The Straits Times",
     "Ynet",
     "Times of India"
-   ]
-  },
-  {
-   "id": "ecuador-elnino-manabi-12-dead-dec18",
-   "region": "South America",
-   "place": "Manta and San Vicente, Manabi, Ecuador",
-   "field": "Disaster",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Ecuador El Nino death toll rises to 74 with 17 missing; search continues in Manabi",
-    "ja": "エクアドル、エルニーニョ豪雨の死者74人・行方不明17人　マナビで捜索続く",
-    "es": "Sube a 74 la cifra de muertos por El Niño en Ecuador, con 17 desaparecidos"
-   },
-   "summary": {
-    "en": "Ecuador's El Nino-linked floods and landslides have killed 74 people and left 17 missing, 83 injured and 265,039 affected since August, the national risk secretariat SNGR said in figures reported on Dec. 19, with 70,745 homes affected and 307 destroyed. Twelve of the deaths came on Dec. 18 in Manabi province - nine in San Vicente and three in Manta - and rescue teams searched on Dec. 19 for 17 missing, 14 of them from Friday's San Vicente landslide. A contingency bond covers 57,511 families at more than $18.4 million.",
-    "ja": "エクアドルでエルニーニョに伴う洪水・土砂災害により、8月以降の死者は74人、行方不明17人、負傷者83人、被災者は26万5,039人に上ると国家リスク庁SNGRが12月19日に報じられた集計で示した。住宅7万745棟が被害を受け307棟が全壊。死者のうち12人は18日にマナビ県で出て、サン・ビセンテで9人、マンタで3人が死亡した。19日も行方不明17人（うち14人はサン・ビセンテの土砂災害）の捜索が続いた。5万7,511世帯に総額1,840万ドル超の緊急給付が行われる。"
-   },
-   "sources": [
-    "Ecuavisa",
-    "EFE via Infobae",
-    "El Diario Ecuador",
-    "EFE via Infobae / SWI swissinfo",
-    "El Universo",
-    "SNGR"
    ]
   },
   {
