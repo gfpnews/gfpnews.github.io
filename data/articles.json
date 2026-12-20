@@ -1,6 +1,41 @@
 {
  "briefs": [
   {
+   "id": "thailand-samut-sakhon-apex-pcb-fire-dec20",
+   "region": "Asia",
+   "place": "Samut Sakhon, Thailand",
+   "field": "accident",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fire hits Apex PCB factory in Samut Sakhon; no injuries reported",
+    "ja": "タイ・サムットサーコンのApex PCB工場で火災、けが人報告なし"
+   },
+   "summary": {},
+   "sources": [
+    "Khaosod (Dec. 20)",
+    "China Times (Dec. 20)",
+    "Sin Chew Daily (Dec. 20)"
+   ]
+  },
+  {
+   "id": "india-baghpat-bus-truck-fire-dec20",
+   "region": "Asia",
+   "place": "Baghpat/Sonipat, India",
+   "field": "accident",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Bus-truck collision fire on UP-Haryana border kills 1; about 35 bus passengers aboard",
+    "ja": "UP・ハリヤナ州境でバスとトラック衝突・炎上、1人死亡　バス乗客約35人"
+   },
+   "summary": {},
+   "sources": [
+    "ThePrint / PTI (Dec. 20)",
+    "Daily Prabhat / ANI (Dec. 20)"
+   ]
+  },
+  {
    "id": "indonesia-bandung-flood-5083-dec20",
    "region": "Asia",
    "place": "Dayeuhkolot, Indonesia",
@@ -13192,9 +13227,109 @@
    ]
   }
  ],
- "edition": "2026-12-20 18:41 JST",
+ "edition": "2026-12-20 19:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "saudi-jeddah-gas-drone-coalition-dec20",
+   "region": "Middle East",
+   "place": "Jeddah, Saudi Arabia",
+   "field": "war",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Saudi-led coalition says Houthi drone struck Jeddah gas company, vows firm response",
+    "ja": "サウジ主導連合、フーシ派ドローンがジェッダのガス会社を攻撃と発表　断固対応を予告"
+   },
+   "summary": {
+    "en": "The Saudi-led coalition said a Houthi drone struck Khazeen Gas Co, an LPG storage and filling company in Jeddah, on Dec. 20 and vowed a firm response, without giving casualty or damage figures; no Houthi claim was reported. It followed coalition action on Dec. 19 against three vessels accused of smuggling supplies to Yemen's Ras Isa port and a Houthi threat against Saudi Red Sea ports.",
+    "ja": "サウジ主導連合は12月20日、フーシ派のドローンがジェッダのLPG貯蔵・充填会社Khazeen Gasを攻撃したと発表し、断固たる対応を予告した。死傷者や被害規模は示されず、フーシ派側の犯行声明は報じられていない。前日にはイエメンのラス・イーサ港への密輸容疑で船舶3隻が標的となり、フーシ派がサウジの紅海港湾への攻撃を警告していた。"
+   },
+   "sources": [
+    "Reuters (Dec. 20)",
+    "Al Jazeera (Dec. 20)"
+   ]
+  },
+  {
+   "id": "israel-tel-aviv-protest-45-arrested-dec19",
+   "region": "Middle East",
+   "place": "Tel Aviv, Israel",
+   "field": "politics",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "45 arrested, 43 police hurt in Tel Aviv protest against Eisenkot government",
+    "ja": "テルアビブのアイゼンコット政権抗議デモ、45人逮捕・警官43人負傷"
+   },
+   "summary": {
+    "en": "Thousands of Benjamin Netanyahu supporters rallied on Dec. 19 night against Prime Minister Gadi Eisenkot's government; AFP estimated 7,000-8,000 people at the start. Police said 45 people were arrested, 43 officers hurt and 34 people hospitalised, including 13 officers, after protesters blocked the Ayalon Highway for about six hours.",
+    "ja": "12月19日夜、ネタニヤフ支持者数千人がガディ・アイゼンコット政権に抗議し、AFPは開始時点で7000〜8000人と推計した。警察によると45人が逮捕され、警官43人が負傷、警官13人を含む34人が入院し、アヤロン高速道路は約6時間封鎖された。"
+   },
+   "sources": [
+    "The Times of Israel (Dec. 19-20)",
+    "Al Jazeera / AFP (Dec. 20)"
+   ]
+  },
+  {
+   "id": "serbia-prva-iskra-gru-attribution-dec19",
+   "region": "Europe",
+   "place": "Baric, Serbia",
+   "field": "security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US intelligence reportedly blames Russian GRU for Serbia factory blast that killed 16",
+    "ja": "セルビア爆薬工場爆発（死者16人）、米情報機関は露GRU関与と報道"
+   },
+   "summary": {
+    "en": "The New York Times, citing unnamed US and allied officials, reported on Dec. 19 that US intelligence believes Russia's GRU was behind the Dec. 12 Prva Iskra explosives-plant blast, which killed 16 and injured more than 1,800. Serbia has announced no cause and is seeking international investigative help; the GRU attribution is not confirmed.",
+    "ja": "ニューヨーク・タイムズは米・同盟国当局者の話として、12月12日のプリヴァ・イスクラ爆薬工場爆発（死者16人、負傷者1800人超）にロシア軍参謀本部情報総局（GRU）が関与したとの米情報機関の見方を12月19日に報じた。セルビアは原因を発表しておらず国際的な調査協力を求めており、GRU関与は確定情報ではない。"
+   },
+   "sources": [
+    "Channel News Asia (Dec. 19)",
+    "The Times (Dec. 19)"
+   ]
+  },
+  {
+   "id": "spacex-starship-flight16-double-catch-dec20",
+   "region": "North America",
+   "place": "Starbase, Texas, USA",
+   "field": "space",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "SpaceX Starship Flight 16 set for first double-catch attempt, deploying 24 Starlink satellites",
+    "ja": "SpaceXスターシップ16号機、ブースターと船体の両回収に初挑戦へ　Starlink 24基搭載"
+   },
+   "summary": {
+    "en": "A 75-minute launch window opens 21:00 UTC on Dec. 20 (06:00 JST Dec. 21) for Booster 23 and Ship 43; a booster catch is planned about 6.5 minutes after liftoff and a Ship catch after about 22.5 hours, weather and range permitting, with Dec. 21-22 as backups. The flight is to deploy 24 Starlink satellites.",
+    "ja": "打ち上げ枠は12月20日21時UTC（日本時間21日6時）から75分で、ブースター23は打ち上げ約6分半後、シップ43は約22時間半後の回収が計画されている。天候次第で21〜22日に延期可能で、Starlink衛星24基を放出する予定。"
+   },
+   "sources": [
+    "Malay Mail / AFP (Dec. 20)",
+    "Clarin (Dec. 20)"
+   ]
+  },
+  {
+   "id": "iran-bovard-oil-minister-246-dec20",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran parliament confirms Hamid Bovard as oil minister with 246 votes",
+    "ja": "イラン議会、ハミド・ボヴァルド氏を石油相に承認　賛成246票"
+   },
+   "summary": {
+    "en": "Iran's parliament confirmed acting Oil Minister Hamid Bovard on Dec. 20 by 246 votes to 10, with one abstention among 281 members present. He had served in an acting capacity since Mohsen Paknejad resigned in October, amid war with the United States and severe gas shortages.",
+    "ja": "イラン議会は12月20日、出席281人中、賛成246・反対10・棄権1で石油相代行ハミド・ボヴァルド氏を正式に承認した。同氏は10月にモフセン・パクネジャド氏が辞任して以来代行を務めており、米国との戦争と深刻なガス不足の中で就任する。"
+   },
+   "sources": [
+    "IRNA (Dec. 20)",
+    "Mehr News (Dec. 20)"
+   ]
+  },
   {
    "id": "india-indigo-1000-leap-engines-dec19",
    "region": "Asia",
