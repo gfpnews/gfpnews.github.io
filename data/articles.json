@@ -1,6 +1,54 @@
 {
  "briefs": [
   {
+   "id": "italy-budget-chamber-floor-dec20",
+   "region": "Europe",
+   "place": "Rome, Italy",
+   "field": "Politics / Economy",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Italy's 2027 budget reaches Chamber floor; confidence vote Dec. 21, final vote Dec. 22",
+    "ja": "イタリア2027年予算案、下院本会議へ　信任投票21日・最終投票22日"
+   },
+   "sources": [
+    "Informazione Scuola (Dec. 20)",
+    "Calabria Tribune (Dec. 20)"
+   ]
+  },
+  {
+   "id": "germany-afd-review-row-dobrindt-dec20",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Row over AfD-ban review group: SPD presses Dobrindt after 12-4 Bundesrat vote",
+    "ja": "AfD禁止審査の作業部会めぐり対立　州議会12対4可決後、SPDが内相に実施迫る"
+   },
+   "sources": [
+    "dpa-AFX via ARIVA (Dec. 20)",
+    "Hamburger Echo (Dec. 20)"
+   ]
+  },
+  {
+   "id": "france-limoges-wta125-doubles-dec20",
+   "region": "Europe",
+   "place": "Limoges, France",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Limoges WTA 125: Kucmova/Laboutkova win doubles 6-4, 2-6, [10-8]; singles final to third set",
+    "ja": "リモージュWTA125、ダブルスはクチュモバ／ラボウトコバ組優勝　シングルス決勝は最終セットへ"
+   },
+   "sources": [
+    "LiveTennis.it (Dec. 20)",
+    "TennisActu (Dec. 20)"
+   ]
+  },
+  {
    "id": "burkina-faso-aes-council-ouagadougou-dec20",
    "region": "Africa",
    "place": "Ouagadougou, Burkina Faso",
@@ -13726,9 +13774,151 @@
    ]
   }
  ],
- "edition": "2026-12-21 01:41 JST",
+ "edition": "2026-12-21 02:11 JST",
  "edition_date": "2026-12-21",
  "stories": [
+  {
+   "id": "israel-france-barrot-lapid-jerusalem-dec20",
+   "region": "Middle East",
+   "place": "Jerusalem, Israel",
+   "field": "Diplomacy",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France and Israel seek to mend ties as Barrot meets Lapid in Jerusalem",
+    "ja": "仏バロ外相、エルサレムでイスラエル・ラピド外相と会談し関係修復模索"
+   },
+   "summary": {
+    "en": "French Foreign Minister Jean-Noel Barrot met Israeli counterpart Yair Lapid in Jerusalem on Dec. 20 during a two-day visit, with Lapid calling France's unilateral recognition of a Palestinian state a 'mistake' while urging closer cooperation on Gaza, Lebanon and Iran. Barrot said France saw no grounds for further sanctions if the new Israeli government fully implements its commitments, and both sides agreed more humanitarian aid must reach Gaza.",
+    "ja": "フランスのバロ外相は12月20日、2日間の訪問でエルサレムにてイスラエルのラピド外相と会談し、ラピド氏は仏のパレスチナ国家一方承認を「誤り」としつつ、ガザ・レバノン・イランでの協力強化を訴えた。バロ氏は新政権が公約を完全に履行すれば追加制裁の理由はないとし、双方はガザへの人道支援増強で一致した。"
+   },
+   "sources": [
+    "Haaretz (Dec. 20)",
+    "The Times of Israel (Dec. 20)"
+   ]
+  },
+  {
+   "id": "brazil-lula-faleiro-foreign-minister-dec20",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lula names Audo Faleiro foreign minister, confirms three ministers stay for fourth term",
+    "ja": "ルラ大統領、外相にアウド・ファレイロ氏　閣僚3人の留任も確認"
+   },
+   "summary": {
+    "en": "In a Dec. 20 live broadcast, President Luiz Inacio Lula da Silva confirmed career diplomat Audo Faleiro as foreign minister, replacing Mauro Vieira, and kept Esther Dweck (Management), Luiz Marinho (Labour) and Margareth Menezes (Culture). Only 8 of a planned 40 ministries now have named heads for the term starting Jan. 5, 2027, with the rest to be announced together and the next live broadcast on Dec. 26.",
+    "ja": "ルラ大統領は12月20日のライブ配信で、職業外交官のアウド・ファレイロ氏をマウロ・ヴィエイラ氏の後任外相に指名し、エステル・ドゥエック（行政）、ルイス・マリーニョ（労働）、マルガレッチ・メネゼス（文化）の留任を確認した。2027年1月5日開始の任期で予定40省庁中、発表済みは8人で、残りは一括発表、次回ライブは12月26日とされた。"
+   },
+   "sources": [
+    "Reuters Portuguese (Dec. 20)",
+    "UOL Noticias (Dec. 20)"
+   ]
+  },
+  {
+   "id": "india-pakistan-diplomats-ferozepur-killing-dec20",
+   "region": "Asia",
+   "place": "Ferozepur-Kasur border",
+   "field": "Diplomacy / Security",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "India and Pakistan summon each other's diplomats over Dec. 17 border killing",
+    "ja": "印パ、12月17日の国境射殺めぐり互いに外交官を召喚"
+   },
+   "summary": {
+    "en": "Both countries summoned senior diplomats on Dec. 20 over a man shot dead on Dec. 17. India says an armed intruder crossed 180 metres into its territory at about 04:00 in fog and fired on a Border Security Force patrol; Pakistan says Aslam, a farmer from Nagar Amanpura, was unarmed and had not crossed the border.",
+    "ja": "両国は12月20日、17日に射殺された男性をめぐり互いに外交官を召喚した。インドは武装した侵入者が霧の中で約180メートル越境し国境警備隊に発砲したとし、パキスタンはナガル・アマンプラの農民アスラム氏は非武装で越境していないと主張している。"
+   },
+   "sources": [
+    "Channel News Asia (Dec. 20)",
+    "The Hindu (Dec. 20)",
+    "Al Jazeera (Dec. 20)"
+   ]
+  },
+  {
+   "id": "colombia-catatumbo-drone-attacks-dec20",
+   "region": "South America",
+   "place": "Catatumbo, Colombia",
+   "field": "Conflict",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Colombia orders reinforcements after 14 drone explosions in Catatumbo; 32 dead in month of attacks",
+    "ja": "コロンビア、カタトゥンボでドローン爆発14回を受け増援命令　1か月の攻撃で32人死亡"
+   },
+   "summary": {
+    "en": "President Abelardo de la Espriella ordered security reinforcements in Catatumbo on Dec. 20 after at least 14 explosive-drone detonations around Tibu, El Tarra and Santiago amid ELN-FARC dissident fighting, with at least one person wounded by shrapnel. EFE counted at least 32 dead and 164 wounded in 19 major attacks nationwide from Nov. 22 to Dec. 19, and over 850 social and humanitarian organisations sought a Christmas ceasefire.",
+    "ja": "デ・ラ・エスプリエジャ大統領は12月20日、ELNとFARC離反派の抗争が続くカタトゥンボのティブ、エル・タラ、サンティアゴ周辺で爆発ドローン少なくとも14回の爆発があり、少なくとも1人が破片で負傷したことを受け、治安増援を命じた。EFE集計では11月22日〜12月19日の主要19攻撃で少なくとも32人死亡・164人負傷し、850超の社会・人道団体がクリスマス停戦を求めた。"
+   },
+   "sources": [
+    "Semana (Dec. 20)",
+    "Caracol Radio (Dec. 20)",
+    "EFE via ABC Color (Dec. 20)"
+   ]
+  },
+  {
+   "id": "europe-handball-hungary-bronze-norway-dec20",
+   "region": "Europe",
+   "place": "Katowice, Poland",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Hungary beat Norway 41-38 after overtime to take women's Euro handball bronze",
+    "ja": "ハンドボール女子欧州選手権、ハンガリーが延長でノルウェーに41-38勝ち銅メダル"
+   },
+   "summary": {
+    "en": "Hungary defeated dethroned champions Norway 41-38 after overtime (33-33 in regulation, 19-20 at half-time) in the bronze-medal match in Katowice on Dec. 20, earning their fifth European Championship bronze and second in a row before 6,829 fans. Norway's Henny Reistad scored 13 goals to finish with a record 77 for the tournament, while Katrin Klujber led Hungary with 10; Norway missed a major-tournament medal for the first time since 2018.",
+    "ja": "12月20日カトヴィツェで、ハンガリーは女子欧州選手権3位決定戦で前回王者ノルウェーに延長41-38（60分33-33、前半19-20）で勝ち、欧州選手権通算5個目・2大会連続の銅メダルを獲得した（観客6,829人）。ノルウェーのレイスタは13得点で大会記録77得点、ハンガリーはクルイベルが10得点。ノルウェーは2018年以来初めて主要大会でメダルを逃した。"
+   },
+   "sources": [
+    "eurohandball.com / EHF (Dec. 20)",
+    "Vijesti.me (Dec. 20)"
+   ]
+  },
+  {
+   "id": "england-brighton-ipswich-4-0-dec20",
+   "region": "Europe",
+   "place": "England",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Brighton rout Ipswich 4-0 to move third; Palace draw drops Man Utd bottom before Arsenal clash",
+    "ja": "ブライトンがイプスウィッチに4-0で3位浮上　パレス引き分けでマンU最下位のままアーセナル戦へ"
+   },
+   "summary": {
+    "en": "In Sunday's early Premier League games on Dec. 20, Brighton beat Ipswich 4-0 (Diego Gomez 36', 59'; Pascal Gross 68'; Yankuba Minteh 82') to move third, Sunderland drew 2-2 with Crystal Palace, and Nottingham Forest beat Everton 2-1. Palace's point dropped Manchester United to 20th before kick-off at leaders Arsenal, a match still in progress at publication time.",
+    "ja": "12月20日のプレミアリーグ序盤戦で、ブライトンはイプスウィッチに4-0（ゴメス36分・59分、グロス68分、ミンテ82分）で勝ち3位浮上、サンダーランドはクリスタル・パレスと2-2、ノッティンガム・フォレストはエバートンに2-1で勝った。パレスの勝ち点1でマンチェスター・ユナイテッドは首位アーセナル戦前に20位へ転落した（同戦は掲載時点で進行中）。"
+   },
+   "sources": [
+    "Reuters (Dec. 20)",
+    "SuperSport (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-oamishirasato-miyoshi-mayoral-dec20",
+   "region": "Asia",
+   "place": "Chiba / Saitama, Japan",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kitada wins Oamishirasato mayoral election 10,237 to 6,675; Miyoshi incumbent re-elected",
+    "ja": "大網白里市長選、北田氏が10,237票で初当選　三芳町長は現職再選"
+   },
+   "summary": {
+    "en": "In Oamishirasato, Hirohiko Kitada defeated incumbent Masanori Kanesaka 10,237 votes to 6,675, with turnout 42.94% (17,131 of 39,895 voters), confirmed at 22:05 on Dec. 20. In Miyoshi, incumbent Isao Hayashi won with 5,681 votes against 3,786 and 2,106, on 37.70% turnout.",
+    "ja": "大網白里市長選は北田ひろひこ氏が10,237票で現職の金坂まさのり氏6,675票を破り初当選、投票率は42.94％（有権者39,895人中17,131人）、22時05分確定。三芳町長選は現職の林伊佐雄氏が5,681票で再選し、投票率は37.70％だった。"
+   },
+   "sources": [
+    "Oamishirasato City official results (Dec. 20)",
+    "Yahoo! News / Tele Tama (Dec. 20)"
+   ]
+  },
   {
    "id": "ukraine-eu-985bn-disburse-2026-dec20",
    "region": "Europe",
