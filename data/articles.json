@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "korea-cho-impeachment-legal-team-dec20",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea ruling party names 9-member legal team for chief justice impeachment trial",
+    "ja": "韓国与党、大法院長弾劾審判の弁護団9人を発表"
+   },
+   "summary": {},
+   "sources": [
+    "Yonhap News TV (Dec. 20)"
+   ]
+  },
+  {
    "id": "thailand-samut-sakhon-apex-pcb-fire-dec20",
    "region": "Asia",
    "place": "Samut Sakhon, Thailand",
@@ -13227,9 +13243,109 @@
    ]
   }
  ],
- "edition": "2026-12-20 19:11 JST",
+ "edition": "2026-12-20 19:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "lebanon-hezbollah-beirut-rally-dec20",
+   "region": "Middle East",
+   "place": "Beirut, Lebanon",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Hezbollah stages show of force in central Beirut against disarmament push",
+    "ja": "ヒズボラ、武装解除圧力に抗しベイルート中心部で大規模集会"
+   },
+   "summary": {
+    "en": "Hezbollah supporters gathered in Riad al-Solh Square near the prime minister's headquarters on Dec. 20 after nearly three weeks of protests, with leader Naim Qassem due to address them by screen. The standoff began Dec. 1 when the government referred a half-tonne explosives seizure case to Lebanon's top exceptional criminal court; authorities say more than 150 security personnel have been wounded during the protests.",
+    "ja": "ヒズボラ支持者は約3週間の抗議を経て12月20日、首相府近くのリヤド・ソル広場に集まり、指導者ナイム・カーセム氏が画面越しに演説する予定だった。対立は12月1日、政府が爆発物約0.5トンの押収事件を最高級の特別刑事裁判所に付託したことで始まり、当局によると抗議で治安要員150人以上が負傷した。"
+   },
+   "sources": [
+    "AFP / Arab News (Dec. 20)",
+    "L'Orient Today (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-christmas-storm-travel-dec20",
+   "region": "North America",
+   "place": "United States",
+   "field": "weather",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Storm heads east as US expects more than 49,000 flights on each of two Christmas travel days",
+    "ja": "嵐が米東部へ　クリスマス移動の2日間は各日4万9,000便超の見通し"
+   },
+   "summary": {
+    "en": "Forecasters warned a large storm already affecting the western United States could bring snow to northern areas and heavy rain and wind further south and east before Christmas, with timing and amounts still uncertain. About 1.2 million people in the West were under a winter-storm warning and 1.5 million under advisories; the FAA expected more than 49,000 flights on both Tuesday and Wednesday, and AAA forecast over 121 million travellers from Dec. 23 to Jan. 3.",
+    "ja": "気象当局は、米西部に影響している大きな嵐がクリスマス前に北部へ雪、南部と東部へ大雨と強風をもたらす可能性があると警告したが、時期と量には不確実性が残る。西部では約120万人が冬の嵐警報、150万人が注意報の対象で、FAAは火曜と水曜に各日4万9,000便超、AAAは12月23日から1月3日に1億2,100万人超の移動を予測している。"
+   },
+   "sources": [
+    "Al Jazeera (Dec. 20)",
+    "CNBC TV18 / AP (Dec. 20)"
+   ]
+  },
+  {
+   "id": "brazil-tax-reform-delay-proposal-dec19",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "economy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil government proposes pushing full tax-reform charges from January to March 2027",
+    "ja": "ブラジル政府、税制改革の本格課税を2027年1月から3月へ延期提案"
+   },
+   "summary": {
+    "en": "Brazil's Finance Ministry, the attorney-general's office and the IBS management committee said on Dec. 19 they would ask the Supreme Court to extend the tax reform's test period to March 1, 2027. If approved, full collection of the CBS, IBS and selective tax would start then, with existing taxes remaining through Feb. 28; until the court approves, the Jan. 1, 2027 start remains in effect.",
+    "ja": "ブラジル財務省、法務長官府、IBS管理委員会は12月19日、税制改革の試行期間を2027年3月1日まで延ばすよう最高裁に提案すると発表した。承認されればCBS、IBS、選択税の本格課税はその日から始まり現行税は2月28日まで続くが、最高裁が承認するまでは2027年1月1日開始の予定が維持される。"
+   },
+   "sources": [
+    "Ministerio da Fazenda, gov.br (Dec. 19)",
+    "Agencia Brasil (Dec. 19)"
+   ]
+  },
+  {
+   "id": "indonesia-jakarta-190mm-weather-mod-dec19",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "weather",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Jakarta floods after 190 mm of rain in two hours; city starts weather modification",
+    "ja": "ジャカルタ、2時間で190mmの雨で浸水　気象改変を開始"
+   },
+   "summary": {
+    "en": "Governor Pramono Anung said Dec. 19 rainfall reached 190 mm — in Kebayoran within 13:00-15:00 — flooding eight neighbourhood units and four road sections at 10-70 cm, receding in three to four hours. With extreme weather forecast through Dec. 21 and over 200 mm possible in North Jakarta and the Seribu Islands, the city deployed 3,800 personnel and weather-modification operations.",
+    "ja": "プラモノ知事によると12月19日の雨量は190mm（ケバヨランでは13〜15時の2時間）に達し、8地区・道路4区間が10〜70cm浸水して3〜4時間で引いた。12月21日まで異常気象が続き北ジャカルタ・セリブ諸島では200mm超も予想されるため、市は3,800人を配置し気象改変を実施している。"
+   },
+   "sources": [
+    "ANTARA (Dec. 20)",
+    "Liputan6 (Dec. 20)"
+   ]
+  },
+  {
+   "id": "india-ins-ikshak-meth-mauritius-dec20",
+   "region": "Asia",
+   "place": "Indian Ocean, off Mauritius",
+   "field": "security",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Indian Navy helps Mauritius seize about 360 kg of crystal meth worth over 500 crore rupees",
+    "ja": "インド海軍、モーリシャス沖で覚醒剤約360kg・500クローレ超相当の押収を支援"
+   },
+   "summary": {
+    "en": "INS Ikshak and a P-8I surveillance aircraft helped Mauritius National Coast Guard commandos seize about 360 kg of crystal methamphetamine from a dhow 450 nautical miles north-east of Port Louis, reports said Dec. 20. The haul was valued at over 500 crore rupees.",
+    "ja": "INS IkshakとP-8I哨戒機がモーリシャス沿岸警備隊を支援し、ポートルイス北東450海里のダウ船から覚醒剤約360kgを押収したと12月20日に報じられた。価格は500クローレ超とされる。"
+   },
+   "sources": [
+    "Education Times (Dec. 20)",
+    "NCA Academy (Dec. 20)"
+   ]
+  },
   {
    "id": "saudi-jeddah-gas-drone-coalition-dec20",
    "region": "Middle East",
