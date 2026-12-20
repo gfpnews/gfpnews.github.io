@@ -1,6 +1,86 @@
 {
  "briefs": [
   {
+   "id": "japan-hiroshima-marine-arrest-dec19",
+   "date": "2026-12-19",
+   "region": "Asia",
+   "place": "Hiroshima, Japan",
+   "field": "Crime",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US Marine, 22, from Iwakuni base arrested over laptop theft and injury at Hiroshima sex shop; partly denies charge",
+    "ja": "岩国基地の米海兵隊員（22）逮捕　広島の風俗店でPC盗み店員にけがさせた疑い、一部否認"
+   },
+   "sources": [
+    "Jiji Press (Dec. 20)",
+    "Sankei (Dec. 20)",
+    "FNN (Dec. 20)"
+   ]
+  },
+  {
+   "id": "taiwan-plan-5-vessels-no-aircraft-dec20",
+   "date": "2026-12-20",
+   "region": "Asia",
+   "place": "Around Taiwan",
+   "field": "Defence",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan reports 5 Chinese naval vessels and 1 official ship around island, no PLA aircraft in 24 hours to Dec. 20 morning",
+    "ja": "台湾国防部、中国海軍艦艇5隻と公船1隻を確認　20日朝までの24時間で軍用機なし"
+   },
+   "sources": [
+    "Taiwan Ministry of National Defense via Liberty Times (Dec. 20)",
+    "Newtalk (Dec. 20)"
+   ]
+  },
+  {
+   "id": "france-lecornu-casseurs-payeurs-february-dec19",
+   "date": "2026-12-19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France's Lecornu schedules 'rioters pay' bill for February Assembly debate; CCI denounces 100m euro budget cut",
+    "ja": "仏ルコルニュ首相、「暴徒負担」法案を2月に下院審議へ　商工会議所は1億ユーロ削減を非難",
+    "fr": "Lecornu annonce l'examen en fevrier de la loi casseurs-payeurs ; les CCI denoncent une coupe de 100 millions d'euros"
+   },
+   "sources": [
+    "Europe 1 midnight bulletin (Dec. 20)"
+   ]
+  },
+  {
+   "id": "europe-water-polo-russia-eu-sanctions-dec18",
+   "date": "2026-12-18",
+   "region": "Europe",
+   "place": "Coimbra, Portugal",
+   "field": "Sport",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Russia barred from finishing women's water polo World Cup in Portugal under new EU sanctions; top-four matches cancelled",
+    "ja": "ロシア女子水球、EU制裁でポルトガルでのワールドカップ続行不可　上位4チームの試合中止"
+   },
+   "sources": [
+    "Reuters via Straits Times (Dec. 18)",
+    "AP via Manila Bulletin (Dec. 19)"
+   ]
+  },
+  {
+   "id": "europe-football-saturday-scores-dec19",
+   "date": "2026-12-19",
+   "region": "Europe",
+   "place": "Europe",
+   "field": "Sport",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Saturday football: Liverpool 2-1 Tottenham, Man City 2-1 Hull, Juventus win 3-0 at Roma, Leverkusen 4-1 Frankfurt",
+    "ja": "欧州サッカー土曜結果：リバプール2-1トッテナム、マンC2-1ハル、ユベントスがローマに3-0、レバークーゼン4-1フランクフルト"
+   },
+   "sources": [
+    "LiveScore listings (Dec. 19)"
+   ]
+  },
+  {
    "id": "vietnam-hanoi-warehouse-fire-dec20",
    "date": "2026-12-20",
    "region": "Asia",
@@ -12638,9 +12718,158 @@
    ]
   }
  ],
- "edition": "2026-12-20 12:41 JST",
+ "edition": "2026-12-20 13:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "jordan-executes-nine-terrorism-dec20",
+   "date": "2026-12-20",
+   "region": "Middle East",
+   "place": "Swaqa prison, Jordan",
+   "field": "Justice / Security",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Jordan hangs nine terrorism convicts at dawn, including three Karak church attackers; largest mass execution since 2017",
+    "ja": "ヨルダン、テロ罪9人の死刑執行　カラク教会襲撃の3人含む　2017年以来最大規模",
+    "ar": "الأردن ينفذ حكم الإعدام شنقا بتسعة مدانين بالإرهاب بينهم منفذو هجوم كنيسة الكرك"
+   },
+   "summary": {
+    "en": "Jordan hanged nine men convicted of terrorism offences at dawn on Sunday, Dec. 20, at Swaqa Correctional and Rehabilitation Center, government spokesman Mohammad al-Momani announced, in the kingdom's largest mass execution since 15 were executed in March 2017. Three were convicted over the Oct. 23 attack on mourners at St George's Greek Orthodox Church in Hamoud village, Karak Governorate; the official statement named 10 victims, while some reports put the church toll at nine killed and 25 to 34 wounded. The others were convicted over the 2016 Rukban bombing that killed seven security personnel, the 2016 Karak Castle cell attack, a 2014 attack on security forces in Ma'an, and the killing of a police corporal in Amman this year. Sentences had become final, and victims' relatives who wished to attend were allowed to do so.",
+    "ja": "ヨルダン政府は12月20日未明、スワカ矯正施設でテロ犯罪で有罪判決を受けた9人の絞首刑を執行したと、モハンマド・アルモマニ政府報道官が発表した。2017年3月に15人が執行されて以来最大規模の集団死刑執行である。うち3人は10月23日にカラク県ハムード村の聖ゲオルギオス・ギリシャ正教会で葬儀参列者を襲撃した罪で有罪となった。公式声明は犠牲者10人の氏名を公表したが、一部報道は教会襲撃の死者を9人、負傷者を25〜34人としている。残りは治安要員7人が死亡した2016年のルクバン爆破、2016年のカラク城セル襲撃、2014年のマアンでの治安部隊襲撃、今年アンマンで警察伍長を殺害した事件の有罪者である。判決は確定しており、希望する遺族の立ち会いが認められた。"
+   },
+   "sources": [
+    "AFP via Khaleej Times (Dec. 20)",
+    "Roya News official statement (Dec. 20)",
+    "Times of Israel (Dec. 20)"
+   ]
+  },
+  {
+   "id": "ecuador-galapagos-cocaine-235t-dec19",
+   "date": "2026-12-19",
+   "region": "South America",
+   "place": "Galapagos, Ecuador",
+   "field": "Crime / Security",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ecuador seizes 2.35 tonnes of cocaine in Galapagos operation with US support; 13 detained",
+    "ja": "エクアドル、ガラパゴスでコカイン2.35トン押収　米支援作戦で13人拘束",
+    "es": "Ecuador incauta 2,35 toneladas de cocaina en Galapagos con apoyo de EE.UU.; 13 detenidos"
+   },
+   "summary": {
+    "en": "Ecuadorian security forces, coordinating with the US Department of Homeland Security's Homeland Security Investigations, seized about 2.35 tonnes (2,350 kg) of presumed cocaine in 47 bundles aboard a fishing vessel near the Galapagos Islands in Operation 'Eclipse' and detained 13 people, Interior Minister John Reimberg said on Dec. 19. One fishing vessel was intercepted and five artisanal boats retained; the vessels had sailed on Dec. 16 from the Manabi coast bound for North America. The seizure follows a Dec. 12-13 operation near Galapagos that took about 2.41 to 2.5 tonnes, bringing December seizures in the area to roughly 4.76 tonnes.",
+    "ja": "エクアドルの治安部隊は米内務安全保障省の国土安全保障捜査局（HSI）と連携し、ガラパゴス諸島近海で漁船に積まれていた推定コカイン約2.35トン（2350キロ、47包）を押収し、13人を拘束したと、ジョン・レインベルグ内相が12月19日に発表した。「エクリプセ作戦」で漁船1隻を拿捕し、小型船5隻を留置した。船団は12月16日にマナビ沿岸を出港し北米へ向かっていた。12月12〜13日にもガラパゴス近海で約2.41〜2.5トンが押収されており、同海域での12月の押収量は計約4.76トンに達した。"
+   },
+   "sources": [
+    "CNN en Espanol / EFE (Dec. 19)",
+    "El Comercio (Dec. 19)",
+    "Teleamazonas (Dec. 19)"
+   ]
+  },
+  {
+   "id": "spain-barcelona-3-0-sociedad-dec19",
+   "date": "2026-12-19",
+   "region": "Europe",
+   "place": "Barcelona, Spain",
+   "field": "Sport",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ten-man Barcelona beat Real Sociedad 3-0 for 12th straight win, go 11 points clear in LaLiga",
+    "ja": "バルセロナ、10人でレアル・ソシエダに3-0　12連勝でラ・リーガ首位を11点差に",
+    "es": "El Barcelona, con diez, vence 3-0 a la Real Sociedad: 12 victorias seguidas y 11 puntos de ventaja"
+   },
+   "summary": {
+    "en": "LaLiga leaders Barcelona beat Real Sociedad 3-0 at Camp Nou on Dec. 19 despite playing over half the match with 10 men, recording a 12th consecutive win in all competitions. Raphinha scored twice in the first five minutes, the first after 33 seconds, reaching 24 league goals; Gerard Martin was sent off in the 37th minute and Joao Cancelo added the third in the 51st. Barcelona closed 2026 with 51 points from 18 matches (17 wins), 11 points ahead of Real Madrid, who play on Sunday.",
+    "ja": "ラ・リーガ首位バルセロナは12月19日、カンプ・ノウでレアル・ソシエダを3-0で破り、公式戦12連勝を記録した。試合の半分以上を10人で戦った。ハフィーニャが開始5分以内に2得点（先制点は33秒）し、リーグ得点を24に伸ばした。ジェラール・マルティンが37分に退場し、51分にジョアン・カンセロが3点目を加えた。バルセロナは18試合51点（17勝）で2026年を終え、日曜に試合を控えるレアル・マドリードに11点差をつけた。"
+   },
+   "sources": [
+    "Reuters (Dec. 19)",
+    "FC Barcelona official (Dec. 19)",
+    "TNT Sports (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-flagg-48-mavericks-bulls-dec19",
+   "date": "2026-12-19",
+   "region": "North America",
+   "place": "Dallas, Texas, USA",
+   "field": "Sport",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Cooper Flagg scores season-high 48 as Mavericks beat Bulls 128-107 in his final game as a teenager",
+    "ja": "クーパー・フラッグが今季最多48得点　マーベリックスがブルズに128-107"
+   },
+   "summary": {
+    "en": "Cooper Flagg scored a season-high 48 points as the Dallas Mavericks beat the Chicago Bulls 128-107 on Saturday night, Dec. 19, in his final game as a teenager before turning 20 on Monday. Flagg shot 18-for-24 from the floor with eight assists and seven rebounds, three points short of his NBA high. It was his fourth 40-point game, the most by any NBA teenager, and he tied LeBron James with 20 career 30-point games as a teen. Dallas outscored Chicago 78-42 in the paint.",
+    "ja": "クーパー・フラッグが今季最多48得点を挙げ、ダラス・マーベリックスは12月19日夜、シカゴ・ブルズを128-107で破った。月曜に20歳になるフラッグにとって10代最後の試合だった。フラッグはFG18/24、8アシスト、7リバウンドで、NBA自己最多まであと3点だった。40得点試合は通算4度目でNBAの10代選手最多、30得点試合はレブロン・ジェームズと並ぶ10代通算20度目となった。ダラスはペイント内得点で78-42と圧倒した。"
+   },
+   "sources": [
+    "AP via theScore (Dec. 19)",
+    "Reuters (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-eastar-jet-chitose-battery-fire-dec20",
+   "date": "2026-12-20",
+   "region": "Asia",
+   "place": "New Chitose Airport, Hokkaido, Japan",
+   "field": "Accident / Aviation",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Mobile battery catches fire aboard Eastar Jet flight from Seoul after landing at New Chitose; no injuries",
+    "ja": "新千歳空港、ソウル発イースター航空機内でモバイルバッテリー発火　けが人なし",
+    "ko": "신치토세 공항, 서울발 이스타항공 기내에서 보조배터리 화재… 부상자 없음"
+   },
+   "summary": {
+    "en": "A mobile battery caught fire aboard Eastar Jet flight 625 from Seoul shortly after it landed at New Chitose Airport in Hokkaido at 11:35 a.m. on Dec. 20, fire authorities said. The fire was reported around 11:45 to 11:47 a.m. and quickly extinguished by people on the scene, burning the battery and part of the bag containing it. Eight fire engines were dispatched and no injuries were reported. Police and firefighters are investigating the circumstances.",
+    "ja": "12月20日午前11時35分に北海道・新千歳空港へ着陸したソウル発イースター航空625便の機内で、モバイルバッテリーから出火したと消防当局が発表した。出火の通報は午前11時45〜47分ごろで、火は関係者によりすぐに消し止められ、バッテリーとそれを入れていたかばんの一部を焼いた。消防車8台が出動し、けが人はなかった。警察と消防が詳しい状況を調べている。"
+   },
+   "sources": [
+    "HBC Hokkaido Broadcasting via TBS News Dig (Dec. 20)",
+    "Hokkaido Shimbun (Dec. 20)"
+   ]
+  },
+  {
+   "id": "myanmar-thai-27year-claim-denied-dec20",
+   "date": "2026-12-20",
+   "region": "Asia",
+   "place": "Tachileik, Shan State, Myanmar",
+   "field": "Crime / Courts",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Thailand says 18 nationals got 27-year Myanmar sentences over scam work; Tachileik officials deny any verdict",
+    "ja": "タイ「18人にミャンマーで懲役27年」発表も、タチレク当局は判決を否定"
+   },
+   "summary": {
+    "en": "Thailand's Anti-Online Scam Center said on Dec. 19 that 18 of 22 Thais arrested on Nov. 27 had been sentenced in Myanmar to 27 years each over online-scam work and sent to Taung Lay Lone Prison, presenting the terms as a warning over scam recruitment. On Dec. 20, MGR Online quoted officials in Tachileik denying any such verdict: they said 127 Thais were detained across three October-November sweeps (83 plus 22 plus 22), the first 83 face a court hearing on Dec. 23, and the two 22-person groups were still being questioned locally. The sentence claim is directly disputed and unverified.",
+    "ja": "タイのオンライン詐欺対策センターは12月19日、11月27日に逮捕されたタイ人22人のうち18人がオンライン詐欺への関与でミャンマーで懲役27年の判決を受け、タウン・レイ・ローン刑務所へ送られたと発表し、詐欺勧誘への警告とした。これに対し12月20日、MGRオンラインはタチレク当局者がそのような判決を否定したと報じた。当局者によると、10〜11月の3回の摘発で計127人のタイ人（83人＋22人＋22人）が拘束されており、最初の83人は12月23日に裁判所の審理を控え、22人ずつの2グループは現地で取り調べ中だという。判決の主張は真っ向から食い違い、未確認である。"
+   },
+   "sources": [
+    "MGR Online (Dec. 19-20)",
+    "Thai Anti-Online Scam Center via Matichon (Dec. 19)"
+   ]
+  },
+  {
+   "id": "venezuela-468-returnees-three-flights-dec19",
+   "date": "2026-12-19",
+   "region": "South America",
+   "place": "Palo Negro, Aragua, Venezuela",
+   "field": "Migration",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Venezuela receives 468 returnees from Texas on three repatriation flights in one day, officials say",
+    "ja": "ベネズエラ、テキサスから468人が帰国　1日3便の送還便は初と当局",
+    "es": "Venezuela recibe a 468 connacionales desde Texas en tres vuelos en un dia, segun autoridades"
+   },
+   "summary": {
+    "en": "Venezuela received 468 Venezuelans from Texas on Gran Mision Vuelta a la Patria flights 199, 200 and 201 at Libertador Air Base in Palo Negro, the first time three repatriation flights arrived in a single day and five in one week, programme head Mervin Maldonado said in reports published Dec. 19. He said 36,072 Venezuelans have now returned under the programme, with more than 400 officials deployed for reception. The figures come from Venezuelan official and state-linked media; no independent second source was found.",
+    "ja": "ベネズエラはテキサス州から帰国した468人を、パロ・ネグロのリベルタドール空軍基地で「グラン・ミシオン・ブエルタ・ア・ラ・パトリア」199・200・201便で受け入れた。1日に3便の送還便が到着するのは初めてで、1週間では5便となったと、計画責任者メルビン・マルドナドが12月19日報道で述べた。同計画による帰国者は計3万6072人となり、400人超の職員が受け入れに当たったという。数値はベネズエラ公式・国営系メディアによるもので、独立した第二の情報源は確認できていない。"
+   },
+   "sources": [
+    "AVN state agency (Dec. 19)",
+    "VTV (Dec. 19)",
+    "Primicia (Dec. 19)"
+   ]
+  },
   {
    "id": "turkiye-van-earthquake-m57-dec20",
    "date": "2026-12-20",
@@ -13393,14 +13622,15 @@
     "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
    },
    "summary": {
-    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm.",
-    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said.",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
     "Fukui Shimbun",
     "Japan Meteorological Agency",
-    "Kyoto Shimbun via Yahoo News"
+    "Kyoto Shimbun via Yahoo News",
+    "UTY TV Yamanashi via TBS News Dig (Dec. 20)"
    ]
   },
   {
