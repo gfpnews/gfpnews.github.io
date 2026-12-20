@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "korea-us-nuclear-talks-early-2027-dec19",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Defence / Diplomacy",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea and US to revive nuclear-submarine and enrichment talks early next year, Seoul official says",
+    "ja": "韓国と米国、原子力潜水艦・ウラン濃縮協議を来年初めに再開へ　韓国高官"
+   },
+   "sources": [
+    "Yonhap (Dec. 19)",
+    "Chosun English (Dec. 20)"
+   ]
+  },
+  {
+   "id": "iran-commander-warning-tankers-dec20",
+   "region": "Middle East",
+   "place": "Strait of Hormuz, Iran",
+   "field": "Security",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran commander warns of greater risk to US troops if war resumes; Tehran says four tankers hit mines in Hormuz",
+    "ja": "イラン司令官、戦闘再開なら米軍への危険増大と警告　ホルムズでタンカー4隻が機雷に触れたと主張"
+   },
+   "sources": [
+    "Al Jazeera live (Dec. 20)"
+   ]
+  },
+  {
    "id": "japan-hiroshima-marine-arrest-dec19",
    "date": "2026-12-19",
    "region": "Asia",
@@ -273,10 +304,12 @@
    "date": "2026-12-20",
    "tag": "ONGOING",
    "headline": {
-    "en": "Australia wicketkeeper Alex Carey leaves field for finger scans on day four of Adelaide Test",
-    "ja": "豪州ケアリー、アデレード・テスト4日目に指の検査で離脱"
+    "en": "New Zealand lead Australia by 144 at lunch on day four of Adelaide Test; Carey sent for finger scans, Starc leaves field",
+    "ja": "アデレード・テスト4日目昼、NZが144点リード　豪州ケアリーは指の検査へ、スタークも離脱"
    },
    "sources": [
+    "Reuters (Dec. 20)",
+    "ESPNcricinfo (Dec. 20)",
     "cricket.com.au"
    ]
   },
@@ -12718,9 +12751,74 @@
    ]
   }
  ],
- "edition": "2026-12-20 13:11 JST",
+ "edition": "2026-12-20 13:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "rubio-hormuz-80-percent-claim-dec20",
+   "region": "Middle East",
+   "place": "Strait of Hormuz",
+   "field": "Energy / Diplomacy",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Rubio claims Hormuz energy flows restored to 80%, only Iranian oil blocked; shipping data disputes pace",
+    "ja": "ルビオ氏「ホルムズのエネルギー輸送は80％回復、止まっているのはイラン産原油のみ」　船舶データとは隔たり",
+    "ar": "روبيو: تدفقات الطاقة عبر هرمز عادت إلى 80% والنفط الإيراني وحده المتوقف"
+   },
+   "summary": {
+    "en": "US Secretary of State Marco Rubio said in a Fox News interview aired Sunday, Dec. 20, that energy flows through the Strait of Hormuz had been restored to about 80%, with 20 to 30 oil and energy vessels moving out each night and only Iranian oil unable to leave, while acknowledging Iran still fires on shipping every night or two. The claim conflicts with independent figures cited by Roya News from maritime analytics firm Kpler, which counted only five commodity-carrying vessels transiting the strait on Saturday, Dec. 19, and with UKMTO's earlier assessment putting traffic about 80% below pre-war levels.",
+    "ja": "ルビオ米国務長官は12月20日（日曜）放送のFox Newsインタビューで、ホルムズ海峡のエネルギー輸送は約80％まで回復し、石油・エネルギー輸送船20〜30隻が毎晩通過して、出荷できないのはイラン産原油のみだと述べた。イランが1〜2晩ごとに船舶を攻撃していることは認めた。一方、Roya Newsが引用した海運分析Kplerの数値では12月19日（土曜）に海峡を通過した貨物船は5隻のみで、UKMTOの「戦前比約80％減」との評価とも隔たりがある。"
+   },
+   "sources": [
+    "Al Jazeera live (Dec. 20)",
+    "Roya News English (Dec. 20)",
+    "ANI (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-christmas-storm-travel-dec19",
+   "region": "North America",
+   "place": "United States",
+   "field": "Weather / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Christmas-week storm threatens Dec. 23 US travel as FAA expects over 49,000 flights a day",
+    "ja": "クリスマス週の嵐、12月23日の米国内移動を直撃か　FAAは1日4万9,000便超を見込む",
+    "es": "Una tormenta en la semana de Navidad amenaza los viajes del 23 de diciembre en EE. UU., con más de 49.000 vuelos diarios previstos"
+   },
+   "summary": {
+    "en": "The National Weather Service's Weather Prediction Center warned on Saturday, Dec. 19, that a storm moving from the Pacific Northwest toward the Midwest, Great Lakes and East could make Dec. 23 travel quite difficult across the eastern half of the United States, with snow in the northern Plains and upper Midwest and heavy rain and gusty winds further south and east. The FAA expects more than 49,000 flights on both Dec. 22 and Dec. 23, peaking near 50,000 on Dec. 23, while about 1.2 million people in the West were already under winter storm warnings and 1.5 million under winter weather advisories on Saturday.",
+    "ja": "米気象局の気象予測センターは12月19日（土曜）、太平洋北西部から中西部・五大湖・東部へ進む嵐により、12月23日の移動が米東半分でかなり困難になり得ると警告した。北部平原・中西部北部では雪、南部・東部では大雨と強風が見込まれる。FAAは22日・23日とも4万9,000便超、23日は約5万便と見込み、西部では19日時点で約120万人が冬の嵐警報、150万人が冬の気象注意報の対象だった。"
+   },
+   "sources": [
+    "Associated Press via CNBC TV18 (Dec. 19-20)",
+    "National Weather Service Weather Prediction Center (Dec. 19)",
+    "FAA via AP (Dec. 18)"
+   ]
+  },
+  {
+   "id": "bills-beat-bears-afc-east-dec19",
+   "region": "North America",
+   "place": "Orchard Park, New York, USA",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Allen throws four touchdowns as Bills rally past Bears 34-28 to clinch AFC East",
+    "ja": "アレンが4TD、ビルズがベアーズに34-28で逆転勝ちしAFC東地区優勝"
+   },
+   "summary": {
+    "en": "Josh Allen threw for 296 yards and four touchdowns, two to former Bear DJ Moore, as the Buffalo Bills overcame a 14-point deficit to beat the Chicago Bears 34-28 at Highmark Stadium on Saturday, Dec. 19. The win clinched the AFC East and an eighth consecutive playoff berth for Buffalo, now 12-2, while Chicago fell to 11-3 despite Caleb Williams throwing for 391 yards.",
+    "ja": "ジョシュ・アレンが296ヤード・4タッチダウン（うち2本は古巣対戦のDJムーアへ）を記録し、バッファロー・ビルズは12月19日（土曜）、14点差を跳ね返してシカゴ・ベアーズに34-28で逆転勝ちした。ビルズはAFC東地区優勝と8年連続のプレーオフ進出を決めて12勝2敗、ベアーズはケイレブ・ウィリアムズの391ヤードにもかかわらず11勝3敗となった。"
+   },
+   "sources": [
+    "USA TODAY Sports (Dec. 19)",
+    "Democrat and Chronicle (Dec. 19)",
+    "theScore (Dec. 19)"
+   ]
+  },
   {
    "id": "jordan-executes-nine-terrorism-dec20",
    "date": "2026-12-20",
@@ -13622,15 +13720,16 @@
     "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
    },
    "summary": {
-    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said.",
-    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi.",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
     "Fukui Shimbun",
     "Japan Meteorological Agency",
     "Kyoto Shimbun via Yahoo News",
-    "UTY TV Yamanashi via TBS News Dig (Dec. 20)"
+    "UTY TV Yamanashi via TBS News Dig (Dec. 20)",
+    "TV Asahi (Dec. 20)"
    ]
   },
   {
