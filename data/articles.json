@@ -1,6 +1,71 @@
 {
  "briefs": [
   {
+   "id": "mexico-ezln-searchers-march-dec19",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "About 1,500 EZLN members march in Mexico City with families of the disappeared; over 130,000 registered missing",
+    "ja": "メキシコ市でEZLN約1,500人が行方不明者家族と行進　公式登録の行方不明者は13万人超"
+   },
+   "sources": [
+    "La Jornada (Dec. 19)",
+    "El Informador (Dec. 19)",
+    "AP via La Nacion (Dec. 20)"
+   ]
+  },
+  {
+   "id": "indonesia-nataru-127m-travellers-dec19",
+   "region": "Asia",
+   "place": "Hambalang, Indonesia",
+   "field": "Society / Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia expects 127.78 million Christmas-New Year travellers, deploys 383,376 joint personnel Dec. 23-Jan. 3",
+    "ja": "インドネシア、年末年始の移動者1億2,778万人を予測　12月23日〜1月3日に合同要員38万3,376人を配置"
+   },
+   "sources": [
+    "Pos Kalbar (Dec. 20)",
+    "BeritaNow (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-christmas-storm-49000-flights-dec20",
+   "region": "North America",
+   "place": "United States",
+   "field": "Weather / Transport",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Coast-to-coast storm forecast for Dec. 23-24 as FAA expects over 49,000 flights a day at Christmas peak",
+    "ja": "米国、12月23〜24日に全土横断の嵐を予報　FAAはクリスマス期に1日4万9,000便超を予測"
+   },
+   "sources": [
+    "AP via Al Jazeera (Dec. 20)",
+    "NWS Weather Prediction Center (Dec. 20)"
+   ]
+  },
+  {
+   "id": "austria-sportgastein-ski-classics-dec20",
+   "region": "Europe",
+   "place": "Bad Gastein, Austria",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Fleten and Bruvoll win 29 km Sportgastein Criterium; Lindstrom takes Bad Gastein Tour overall",
+    "ja": "スキークラシックス29km、フレーテンとブルーヴォルが優勝　リンドストレムがツアー総合制覇"
+   },
+   "sources": [
+    "Ski Classics (Dec. 20)",
+    "ProXCskiing (Dec. 20)"
+   ]
+  },
+  {
    "id": "germany-magdeburg-memorial-2years-dec20",
    "region": "Europe",
    "place": "Magdeburg, Germany",
@@ -161,15 +226,16 @@
    "place": "Alta Badia, Italy",
    "field": "sport",
    "date": "2026-12-20",
-   "tag": "ONGOING",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Braathen leads Alta Badia giant slalom first run by 0.01 seconds over Meillard; second run pending",
-    "ja": "アルタバディア大回転、ブラーテンが1本目首位　マイラールに0.01秒差、2本目はこれから"
+    "en": "Brazil's Braathen wins Alta Badia giant slalom in 1:48.28, Meillard second at +0.17",
+    "ja": "ブラジルのブラーテン、アルタバディア大回転で優勝　1分48秒28、マイラールが0.17秒差2位"
    },
    "summary": {},
    "sources": [
-    "AP (Dec. 20)",
-    "Ski Racing Media (Dec. 20)"
+    "LaPresse (Dec. 20)",
+    "SportNews.bz (Dec. 20)",
+    "FIS result list (Dec. 20)"
    ]
   },
   {
@@ -13484,9 +13550,98 @@
    ]
   }
  ],
- "edition": "2026-12-20 22:41 JST",
+ "edition": "2026-12-20 23:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "mexico-pri-pan-coalition-163-dec19",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "Politics / Election",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Mexico's PRI and PAN register 'Mexico Deserves More' coalition for 163 of 300 deputy districts in 2027",
+    "ja": "メキシコPRIとPAN、2027年下院選へ163選挙区で連合「メキシコはもっとふさわしい」を登録",
+    "es": "PRI y PAN registran la coalición 'México Merece Más' en 163 de 300 distritos para la elección de diputados de 2027"
+   },
+   "summary": {
+    "en": "Mexico's Institutional Revolutionary Party (PRI) and National Action Party (PAN) registered the partial coalition 'Mexico Merece Mas' with the National Electoral Institute on Dec. 19 for the June 6, 2027 federal deputy election, the first coalition registered for the lower-house vote. The two parties will compete jointly in 163 of the 300 single-member districts, with PAN heading 84 and PRI 79, and run separately in the other 137. Both parties stated the aim of taking the Chamber of Deputies majority from the ruling Morena movement.",
+    "ja": "メキシコの制度的革命党（PRI）と国民行動党（PAN）は12月19日、2027年6月6日の連邦下院議員選挙に向け、部分連合「メキシコはもっとふさわしい（México Merece Más）」を国家選挙機関（INE）に登録した。下院選で登録された初の連合で、小選挙区300のうち163で共同候補を立て（PAN主導84、PRI主導79）、残り137では別々に戦う。両党は与党モレナから下院過半数を奪うことを目標に掲げた。",
+    "es": "El PRI y el PAN registraron el 19 de diciembre ante el INE la coalición parcial 'México Merece Más' para la elección federal de diputados del 6 de junio de 2027, la primera registrada para la Cámara baja. Competirán juntos en 163 de los 300 distritos uninominales (PAN encabeza 84 y PRI 79) y por separado en los 137 restantes, con el objetivo declarado de arrebatar a Morena la mayoría en la Cámara de Diputados."
+   },
+   "sources": [
+    "La Jornada (Dec. 19-20)",
+    "Excelsior (Dec. 19-20)",
+    "Expansion (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-senate-health-package-voice-vote-dec20",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics / Health",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate passes bipartisan health package by voice vote, sending it to the president before adjourning for the year",
+    "ja": "米上院、超党派の医療法案を音声投票で可決し大統領へ送付　年内会期を終了"
+   },
+   "summary": {
+    "en": "The US Senate concurred in the House text of a bipartisan health-care extenders package by voice vote in the early hours of Dec. 20, sending it to President Trump; the House had passed it 358-6 on Dec. 14. The measure extends a 2.365% Medicare physician payment increase through 2027, funds community health centers at 4.6 billion dollars for fiscal 2027, ends Medicaid pharmacy-benefit-manager spread pricing and codifies hospital price transparency. A proposed 35-dollar insulin cap was left out. The Senate then adjourned for the year.",
+    "ja": "米上院は12月20日未明、超党派の医療関連延長法案の下院案に音声投票で同意し、トランプ大統領へ送付した。下院は12月14日に358対6で可決していた。法案はメディケア医師報酬の2.365％上乗せを2027年まで延長し、地域保健センターに2027年度46億ドルを充て、メディケイドの薬剤給付管理におけるスプレッド価格を廃止し、病院価格の透明化を法制化する。提案されていたインスリン35ドル上限は盛り込まれなかった。上院はその後、年内の会期を終了した。"
+   },
+   "sources": [
+    "The Hill (Dec. 20)",
+    "Senate Finance Committee statement (Dec. 20)",
+    "Congress.gov action log (Dec. 20)"
+   ]
+  },
+  {
+   "id": "vietnam-trade-1255tn-estimate-dec20",
+   "region": "Asia",
+   "place": "Hanoi, Vietnam",
+   "field": "Economy / Trade",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam estimates 2026 trade at record 1.255 trillion dollars, up 34.9%, first time above 1 trillion",
+    "ja": "ベトナム、2026年の貿易額を過去最高1.255兆ドルと推計　34.9％増、初の1兆ドル超え",
+    "vi": "Việt Nam ước tính tổng kim ngạch thương mại 2026 đạt kỷ lục 1.255 nghìn tỷ USD, tăng 34,9%, lần đầu vượt 1 nghìn tỷ"
+   },
+   "summary": {
+    "en": "Vietnam's Ministry of Industry and Trade told its year-end conference on Dec. 20 that total 2026 trade is estimated at 1.255 trillion dollars, up 34.9% from 2025 and above 1 trillion dollars for the first time. Exports are estimated at 623-625 billion dollars, up 31.3%, and imports at 630-632 billion dollars, up 38.7%, leaving an estimated goods deficit of about 7 billion dollars. The figures are full-year estimates, not final closed totals.",
+    "ja": "ベトナム商工省は12月20日の年末会議で、2026年の貿易総額が前年比34.9％増の1.255兆ドルに達し、初めて1兆ドルを超える見通しだと発表した。輸出は31.3％増の6,230億〜6,250億ドル、輸入は38.7％増の6,300億〜6,320億ドルと推計され、財貿易赤字は約70億ドルとなる見込み。いずれも通年の推計値で、確定値ではない。",
+    "vi": "Bộ Công Thương Việt Nam cho biết tại hội nghị tổng kết ngày 20/12 rằng tổng kim ngạch xuất nhập khẩu năm 2026 ước đạt 1.255 nghìn tỷ USD, tăng 34,9% so với 2025 và lần đầu vượt 1 nghìn tỷ USD. Xuất khẩu ước đạt 623-625 tỷ USD, tăng 31,3%; nhập khẩu 630-632 tỷ USD, tăng 38,7%; thâm hụt hàng hóa ước khoảng 7 tỷ USD. Đây là số ước tính cả năm, chưa phải số liệu chốt cuối cùng."
+   },
+   "sources": [
+    "VietnamPlus (Dec. 20)",
+    "Bao Cong Thuong (Dec. 20)"
+   ]
+  },
+  {
+   "id": "china-hidden-debt-zero-2028-dec20",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy / Finance",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China repeats hard deadlines: local hidden debt to zero by end-2028, financing platforms to exit by June 2027",
+    "ja": "中国、地方の隠れ債務を2028年末までにゼロ、融資平台は2027年6月までに撤退と期限を再確認",
+    "zh": "中国重申硬期限：地方隐性债务2028年底前清零，融资平台2027年6月底前退出"
+   },
+   "summary": {
+    "en": "Han Wenxiu, a senior official of the Central Financial and Economic Affairs Commission, told the 18th China Economic Annual Conference in Beijing on Dec. 20 that local-government hidden debt must be brought to zero by the end of 2028 and local government financing platforms must exit by the end of June 2027, with new hidden debt and fake debt-resolution banned. He said 2027 fiscal policy would be more proactive and effective. The remarks came in the same speech that announced basic pensions will rise in 2027.",
+    "ja": "中央財経委員会弁公室の韓文秀副主任は12月20日、北京で開かれた第18回中国経済年会で、地方政府の隠れ債務を2028年末までにゼロとし、地方融資平台（LGFV）は2027年6月末までに撤退させる期限を再確認し、新たな隠れ債務や見せかけの債務解消を禁じると述べた。2027年の財政政策はより積極的で効果的にするとした。基本年金を2027年に引き上げると発表したのと同じ講演での発言。",
+    "zh": "中央财财经委员会办公室副主任韩文秀12月20日在北京举行的第十八届中国经济年会上重申，地方政府隐性债务须在2028年底前清零，地方融资平台须在2027年6月底前退出，并严禁新增隐性债务和虚假化债。他表示2027年财政政策将更加积极有效。此番表态与宣布2027年基本养老金上调出自同一场讲话。"
+   },
+   "sources": [
+    "Jiemian (Dec. 20)",
+    "Lianhe Zaobao (Dec. 20)",
+    "CCTV via reports (Dec. 20)"
+   ]
+  },
   {
    "id": "france-cdg-airport-tax-107-dec20",
    "region": "Europe",
@@ -13961,10 +14116,10 @@
    "place": "Saga, Japan",
    "field": "Politics / Election",
    "date": "2026-12-20",
-   "tag": "REPORTED",
+   "tag": "CONFIRMED",
    "headline": {
-    "en": "Saga governor Yamaguchi projected to win fourth term as polls close",
-    "ja": "佐賀県知事選、山口祥義氏の4選確実　投票率も大幅上昇"
+    "en": "Saga governor Yamaguchi re-elected to fourth term with 180,675 votes to Yoshida's 144,424",
+    "ja": "佐賀県知事選、山口祥義氏が4選　18万675票、吉田ゆかり氏は14万4,424票"
    },
    "sources": [
     "Saga TV (Dec. 20)",
@@ -13974,8 +14129,8 @@
     "Sankei (Dec. 20)"
    ],
    "summary": {
-    "en": "Independent incumbent Yoshinori Yamaguchi, 61, secured a fourth term in the Saga gubernatorial election on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer backed by Ishin, Sansei and Hoshu, in a conservative-split race centred on the unbuilt Saga section of the Kyushu Shinkansen Nagasaki route. Saga TV's count at 22:30 JST stood at 127,598 votes for Yamaguchi against 103,486 for Yoshida with 71.07% counted. Estimated turnout including early voting had reached 44.45% by 16:00, more than 16 points above the previous election.",
-    "ja": "無所属現職の山口祥義氏（61）が12月20日の佐賀県知事選で4選を確実にした。保守分裂の構図で、維新・参政・保守推薦の元航空自衛官・吉田ゆかり氏（52）を破った。九州新幹線長崎ルートの佐賀県区間への対応が主な争点。サガテレビの22時30分時点（開票率71.07％）では山口氏127,598票、吉田氏103,486票。期日前を含む推定投票率は16時時点で44.45％と前回を16ポイント以上上回った。"
+    "en": "Independent incumbent Yoshinori Yamaguchi, 61, won a fourth term in the Saga gubernatorial election on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer backed by Ishin, Sansei and Hoshu, in a conservative-split race centred on the unbuilt Saga section of the Kyushu Shinkansen Nagasaki route. The final count gave Yamaguchi 180,675 votes against Yoshida's 144,424. Estimated turnout including early voting had reached 44.45% by 16:00, more than 16 points above the previous election.",
+    "ja": "無所属現職の山口祥義氏（61）が12月20日の佐賀県知事選で4選を果たした。保守分裂の構図で、維新・参政・保守推薦の元航空自衛官・吉田ゆかり氏（52）を破った。九州新幹線長崎ルートの佐賀県区間への対応が主な争点。確定票は山口氏180,675票、吉田氏144,424票。期日前を含む推定投票率は16時時点で44.45％と前回を16ポイント以上上回った。"
    }
   },
   {
@@ -16166,15 +16321,17 @@
     "ja": "スーダン・ニャラの市場と避難民キャンプにドローン攻撃、少なくとも10人死亡、同盟は120人死亡と主張"
    },
    "summary": {
-    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed. Emergency Lawyers, via AFP on Dec. 20, put the football-ground toll at 13 civilians including four children; the 120 figure remains an alliance claim, and no single toll is independently confirmed.",
-    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。緊急弁護士団は12月20日、AFP経由でサッカー場の死者を子ども4人を含む民間人13人とした。120人という数字は同盟側の主張のままで、単一の死者数は独立に確認されていない。"
+    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed. Emergency Lawyers, via AFP on Dec. 20, put the football-ground toll at 13 civilians including four children; the 120 figure remains an alliance claim, and no single toll is independently confirmed. In a statement on Dec. 20, the UN humanitarian office OCHA said the Dec. 19 strikes on a market in the Derig displacement camp, a football pitch and Dumaya market reportedly killed dozens and injured hundreds, without giving an exact toll or assigning blame.",
+    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。緊急弁護士団は12月20日、AFP経由でサッカー場の死者を子ども4人を含む民間人13人とした。120人という数字は同盟側の主張のままで、単一の死者数は独立に確認されていない。国連人道問題調整事務所（OCHA）は12月20日の声明で、19日のデリグ避難民キャンプの市場、サッカー場、ドゥマヤ市場への攻撃で数十人が死亡し数百人が負傷したと伝えられているとしつつ、正確な死者数や責任の所在は示さなかった。"
    },
    "sources": [
     "Sudan Tribune via Elhasel",
     "Radio Dabanga",
     "Darfur24",
     "Sudan War Monitor",
-    "AFP via Tunisie Numerique (Dec. 20)"
+    "AFP via Tunisie Numerique (Dec. 20)",
+    "OCHA via ReliefWeb (Dec. 20)",
+    "Al Jazeera (Dec. 20)"
    ]
   },
   {
