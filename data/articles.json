@@ -1,6 +1,37 @@
 {
  "briefs": [
   {
+   "id": "india-annamalai-party-pongal-dec19",
+   "region": "Asia",
+   "place": "Tamil Nadu, India",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Annamalai says he will begin groundwork for a new political party after Pongal",
+    "ja": "アンナマライ氏、ポンガル後に新党結成の準備開始と表明"
+   },
+   "sources": [
+    "The Hindu"
+   ]
+  },
+  {
+   "id": "us-melania-epstein-lawmaker-dec19",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+    "ja": "メラニア夫人、エプスタイン文書めぐり共和党議員を「根拠なき嘘」と批判"
+   },
+   "sources": [
+    "The Hindu",
+    "Straits Times"
+   ]
+  },
+  {
    "id": "nigeria-burna-boy-taser-police-dec19",
    "region": "Africa",
    "place": "Lagos, Nigeria",
@@ -12575,9 +12606,51 @@
    ]
   }
  ],
- "edition": "2026-12-20 11:41 JST",
+ "edition": "2026-12-20 12:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "indonesia-pln-100gw-solar-dec19",
+   "region": "Asia",
+   "place": "Jakarta, Indonesia",
+   "field": "Energy",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia's PLN outlines 100 GWp solar programme, starting with 55 GWp and 154 GWh of batteries",
+    "ja": "インドネシアPLN、100GWp太陽光計画を提示　第1段階は55GWp＋蓄電池154GWh"
+   },
+   "summary": {
+    "en": "State utility PLN said on Dec. 19 the first phase of its 100 GWp solar programme will procure 55 GWp of solar and 154 GWh of battery storage, starting with the Bali and Madura systems and targeting 741 diesel-dependent grid points. Electricity-sector fuel use is about 5 billion litres a year, which the programme aims to cut; this is an announced plan, not built capacity.",
+    "ja": "国営電力PLNは12月19日、100GWp太陽光計画の第1段階として55GWpの太陽光と154GWhの蓄電池を調達し、バリ・マドゥラ系統から始め、ディーゼル依存の741地点を対象にすると発表した。電力部門の燃料使用は年約50億リットルで、削減が狙い。発表された計画であり、建設済み容量ではない。"
+   },
+   "sources": [
+    "Antara",
+    "Validnews",
+    "Berita Tambang"
+   ]
+  },
+  {
+   "id": "thailand-sirikit-crematorium-public-dec20",
+   "region": "Asia",
+   "place": "Sanam Luang, Bangkok, Thailand",
+   "field": "Society",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Thailand opens Queen Sirikit's royal crematorium to the public for three days",
+    "ja": "タイ、シリキット王太后の火葬場を3日間一般公開"
+   },
+   "summary": {
+    "en": "After royal cremation ceremonies on Dec. 15-19, Thailand opened Queen Sirikit's crematorium at Sanam Luang to the public on Dec. 20-22, from 07:00 to 23:00 in one-hour rounds of 1,000 people, with screening from 06:00. Daily News reported the first four rounds were already full on the morning of Dec. 20.",
+    "ja": "12月15〜19日の王室火葬式典の後、タイはサナームルアンにあるシリキット王太后の火葬場を12月20〜22日の7時から23時まで、1回1,000人の1時間枠で一般公開した。受付は6時から。デイリーニュースによると20日朝の時点で最初の4枠は満員だった。"
+   },
+   "sources": [
+    "Daily News (Thailand)",
+    "Siam Rath",
+    "Thairath"
+   ]
+  },
   {
    "id": "japan-us-welcomes-security-docs-663tn-dec20",
    "region": "Asia",
@@ -22890,20 +22963,20 @@
    "region": "North America",
    "place": "Los Angeles, United States",
    "field": "Culture / Film",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "'Dunesday': Avengers: Doomsday and Dune: Part Three open same day, tracking above $500m combined weekend",
-    "ja": "「デューンズデイ」開幕　アベンジャーズとデューン第3部が同日公開、週末興収5億ドル超の見通し"
+    "en": "'Avengers: Doomsday' sets North American opening-day record at $180 million",
+    "ja": "『アベンジャーズ：ドゥームズデイ』北米初日興収1.8億ドルで歴代記録"
    },
    "summary": {
-    "en": "Avengers: Doomsday and Dune: Part Three opened in US theatres on the same day, Dec. 18, a collision fans call 'Dunesday'. Tracking cited by Variety and Box Office Watch puts Doomsday at $395-425 million domestically for the opening weekend (Disney itself guides nearer $310 million) and Dune: Part Three at $85-97 million, for a combined total above $500 million that could break the $437.1 million record weekend set this summer. These are projections, not results; studio estimates are due Sunday.",
-    "ja": "『アベンジャーズ／ドゥームズデイ』と『デューン 砂の惑星PART3』が12月18日に米国で同日公開され、ファンはこの衝突を「デューンズデイ」と呼んでいる。バラエティやボックスオフィス・ウォッチの引く興行予測では、ドゥームズデイの国内初週末は3億9,500万〜4億2,500万ドル（ディズニー自社の見立ては約3億1,000万ドル）、デューン第3部は8,500万〜9,700万ドルで、合計は5億ドルを超え、今夏の記録週末4億3,710万ドルを破る可能性がある。いずれも予測であり実績ではなく、スタジオ推計は日曜に出る。"
+    "en": "Estimated opening day was $180 million across 4,020 theatres including a record $75 million in Thursday previews, with about $533 million worldwide already; the weekend was projected at $370-380 million domestic against a $360 million record, despite a B CinemaScore, the weakest for an Avengers film. Figures are estimates reported Dec. 19.",
+    "ja": "推定初日興収は4,020館で1.8億ドル、木曜プレビューは記録の7,500万ドル、世界興収はすでに約5.33億ドル。週末の国内興収は記録3.6億ドルに対し3.7〜3.8億ドルと予測されたが、シネマスコアはアベンジャーズ作品で最低のBだった。数字は12月19日報道の推定値。"
    },
    "sources": [
     "Variety",
-    "Deadline",
-    "Box Office Watch"
+    "TheWrap",
+    "Straits Times"
    ]
   },
   {
