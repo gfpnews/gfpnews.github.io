@@ -1,6 +1,42 @@
 {
  "briefs": [
   {
+   "id": "france-lille-shooting-drug-point-dec19",
+   "region": "Europe",
+   "place": "Lille, France",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Man, 20, shot dead and two wounded near Lille drug-dealing point by a school, prosecutor says",
+    "ja": "リールで20歳男性射殺、2人負傷　学校近くの麻薬取引地点",
+    "fr": "Un homme de 20 ans tue par balles et deux blesses pres d'un point de deal a Lille"
+   },
+   "summary": {},
+   "sources": [
+    "AFP via Orange (Dec. 20)",
+    "France 3 / Lille prosecutor Samuel Finielz (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-university-rugby-semifinals-dec20",
+   "region": "Asia",
+   "place": "Osaka, Japan",
+   "field": "Sport / Rugby",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Waseda blank Tenri 34-0 and Kyoto Sangyo beat Tokai 24-7 to complete Japan university rugby semifinals",
+    "ja": "早大が天理に34―0完封、京産大も東海下し大学ラグビー4強出そろう"
+   },
+   "summary": {},
+   "sources": [
+    "Sankei (Dec. 20)",
+    "NTV News (Dec. 20)",
+    "Sports Hochi (Dec. 20)"
+   ]
+  },
+  {
    "id": "brazil-teen-electrocuted-christmas-decoration-dec18",
    "region": "South America",
    "place": "Governador Celso Ramos, Brazil",
@@ -13347,9 +13383,74 @@
    ]
   }
  ],
- "edition": "2026-12-20 21:41 JST",
+ "edition": "2026-12-20 22:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "france-teens-lfi-terror-plot-dec20",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Security / Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France says two teens, 17 and 18, charged over alleged terror plot targeting LFI headquarters and politicians",
+    "ja": "フランス、17歳と18歳を起訴　LFI本部や政治家狙ったテロ計画の疑い",
+    "fr": "Deux adolescents de 17 et 18 ans mis en examen pour un projet terroriste visant le siège de LFI et des personnalités politiques"
+   },
+   "summary": {
+    "en": "Interior Minister Laurent Nunez said on Dec. 20 that two youths aged 17 and 18 were charged on Nov. 21 with terrorist criminal association and placed in pre-trial detention over an alleged violent-action plot. Targets discussed included the Paris headquarters of La France insoumise, LFI figures and politicians of other camps, and far-right-linked media, officials and judicial sources said. Le Monde reported the pair discussed sending ricin by post and that both deny the allegations; the investigation is continuing.",
+    "ja": "ローラン・ニュネス内相は12月20日、17歳と18歳の2人が11月21日にテロ目的の犯罪結社容疑で起訴され、勾留されていると明らかにした。標的にはパリの「不屈のフランス」（LFI）本部、LFI関係者や他陣営の政治家、極右系メディアが含まれていたと当局者や司法関係者は説明する。ル・モンドは、郵送でリシンを送る案が話し合われたと報じ、2人は容疑を否認している。捜査は継続中。"
+   },
+   "sources": [
+    "Le Monde (Dec. 20)",
+    "franceinfo / Laurent Nunez on France 2-France Inter (Dec. 20)",
+    "Actu17 (Dec. 20)"
+   ]
+  },
+  {
+   "id": "thailand-122-migrants-koh-kam-dec20",
+   "region": "Asia",
+   "place": "Krabi, Thailand",
+   "field": "Migration / Crime",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Thailand finds 122 Bangladeshi and Myanmar migrants on uninhabited island; trafficking probe opened",
+    "ja": "タイ無人島でバングラデシュ・ミャンマー人122人発見　人身取引捜査へ"
+   },
+   "summary": {
+    "en": "Thai border police said 42 migrants, including 18 Rohingya and 24 Bangladeshis, were found on Koh Kam off Krabi on Dec. 19 and 80 more, 57 Bangladeshis and 23 Myanmar nationals, on Dec. 20, a total of 122. They are in custody for health checks and trafficking screening. Police had found an abandoned barbed-wire camp on another island on Dec. 18 after two Bangladeshi men escaped and said more than 170 people had been held there for ransom; no suspected traffickers have been found and no charges filed.",
+    "ja": "タイ国境警察によると、クラビ沖のコーカム島で12月19日にロヒンギャ18人を含む42人、20日にバングラデシュ人57人とミャンマー人23人の計80人が見つかり、合計122人となった。全員が健康診断と人身取引被害の確認を受けている。18日には別の島で有刺鉄線に囲まれた無人の収容施設が見つかり、脱出したバングラデシュ人2人は170人超が身代金目的で拘束されていたと話した。容疑者は見つかっておらず、立件もされていない。"
+   },
+   "sources": [
+    "AFP via The Straits Times (Dec. 20)",
+    "AFP via SCMP (Dec. 20)",
+    "AFP via Arab News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "brazil-northeast-oil-beaches-dec19",
+   "region": "South America",
+   "place": "Paraiba, Pernambuco and Rio Grande do Norte, Brazil",
+   "field": "Environment",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil reports no new oil on northeast beaches in 24 hours; residues in nine municipalities, origin unknown",
+    "ja": "ブラジル北東部海岸の油、24時間で新規なし　9自治体に残留、発生源不明",
+    "pt": "Governo nao registra novas ocorrencias de oleo no litoral do Nordeste em 24 horas; residuos em nove municipios"
+   },
+   "summary": {
+    "en": "Brazil's federal government said on Dec. 19 that no new oil occurrences were recorded on northeast beaches in the previous 24 hours, while residues remained in nine municipalities across Paraiba, Rio Grande do Norte and Pernambuco. A 276 km aerial survey of the Paraiba coast and Navy searches found no new slicks. About five tonnes of oily waste were collected in Pitimbu from Dec. 14-18 and 2.1 kg in Goiana; samples were sent for laboratory analysis and the origin remains unidentified.",
+    "ja": "ブラジル連邦政府は12月19日、北東部の海岸で過去24時間に新たな油の漂着は確認されなかった一方、パライーバ、リオグランデ・ド・ノルテ、ペルナンブーコの9自治体に残留物が残っていると発表した。パライーバ海岸276キロの航空調査と海軍の捜索でも新たな油膜は見つからなかった。ピチンブーでは14〜18日に約5トン、ゴイアーナでは2.1キロの油性廃棄物が回収された。試料は分析に回され、発生源は不明。"
+   },
+   "sources": [
+    "Brazil Ministry of Environment / gov.br (Dec. 19)",
+    "Ibama / gov.br (Dec. 17)",
+    "UOL (Dec. 17)"
+   ]
+  },
   {
    "id": "vietnam-wang-huning-hanoi-visit-dec20",
    "region": "Asia",
