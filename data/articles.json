@@ -1,6 +1,91 @@
 {
  "briefs": [
   {
+   "id": "us-texas-boise-state-rose-bowl-dec19",
+   "region": "North America",
+   "place": "Austin, United States",
+   "field": "sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Texas overwhelms Boise State 44-18 to reach Rose Bowl",
+    "ja": "テキサス、ボイジーステートを44-18で破りローズボウルへ"
+   },
+   "summary": {},
+   "sources": [
+    "USA TODAY (Dec. 19)",
+    "NCAA.com (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-seahawks-eagles-25-17-dec19",
+   "region": "North America",
+   "place": "Philadelphia, United States",
+   "field": "sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Seahawks rally past Eagles 25-17; Philadelphia eliminated from playoffs",
+    "ja": "シーホークス、イーグルスに25-17で逆転勝ち　フィラデルフィアはプレーオフ敗退決定"
+   },
+   "summary": {},
+   "sources": [
+    "Democrat and Chronicle (Dec. 19)",
+    "Tome Collective (Dec. 19)"
+   ]
+  },
+  {
+   "id": "drc-minembwe-drone-claim-12-dec19",
+   "region": "Africa",
+   "place": "South Kivu, DR Congo",
+   "field": "conflict",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Armed movement claims drone strike killed 12 in eastern DR Congo, unverified",
+    "ja": "武装勢力、コンゴ東部の無人機攻撃で12人死亡と主張　未確認"
+   },
+   "summary": {},
+   "sources": [
+    "The New Times (Dec. 20)",
+    "Eastleigh Voice (Dec. 19)"
+   ]
+  },
+  {
+   "id": "germany-ice-potsdam-car-2-dead-dec19",
+   "region": "Europe",
+   "place": "Potsdam, Germany",
+   "field": "disaster",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "ICE train hits car near Potsdam, killing 2; one track reopened Dec. 20",
+    "ja": "ポツダム近郊でICEが車と衝突し2人死亡　20日に1線再開"
+   },
+   "summary": {},
+   "sources": [
+    "dpa-AFX / ARIVA (Dec. 20)",
+    "DW (Dec. 19)"
+   ]
+  },
+  {
+   "id": "germany-breitscheidplatz-10-years-dec19",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "society",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Berlin marks 10 years since Breitscheidplatz Christmas-market attack",
+    "ja": "ベルリン、ブライトシャイト広場クリスマスマーケット襲撃から10年"
+   },
+   "summary": {},
+   "sources": [
+    "Bundespraesident.de (Dec. 19)",
+    "DW (Dec. 19)"
+   ]
+  },
+  {
    "id": "korea-cho-impeachment-legal-team-dec20",
    "region": "Asia",
    "place": "Seoul, South Korea",
@@ -212,22 +297,6 @@
     "The Citizen (Tanzania)",
     "Delnic Media (Dec. 20)",
     "CrispNG Africa wrap (Dec. 19)"
-   ]
-  },
-  {
-   "id": "japan-saga-governor-turnout-dec20",
-   "region": "Asia",
-   "place": "Saga, Japan",
-   "field": "Politics / Election",
-   "date": "2026-12-20",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Saga governor election turnout reaches 44.45% by 16:00, over 16 points above last time; polls close 20:00",
-    "ja": "佐賀県知事選、午後4時時点の投票率44.45％　前回を16ポイント超上回る、午後8時締め切り"
-   },
-   "sources": [
-    "FNN (Dec. 20)",
-    "FBS (Dec. 20)"
    ]
   },
   {
@@ -13243,9 +13312,133 @@
    ]
   }
  ],
- "edition": "2026-12-20 19:41 JST",
+ "edition": "2026-12-20 20:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "ukraine-crimean-bridge-rail-halt-dec20",
+   "region": "Europe",
+   "place": "Kerch, Crimea",
+   "field": "war",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Crimean Bridge rail traffic halted again after overnight attack; Russia claims 200+ drones and missiles",
+    "ja": "クリミア大橋の鉄道が再び停止　ロシアは無人機・ミサイル200発超と主張"
+   },
+   "summary": {
+    "en": "Russia's Transport Ministry confirmed rail traffic on the Crimean Bridge was temporarily suspended for inspection after a Ukrainian drone attack on the night of Dec. 19-20, delaying four Tavria passenger trains toward Crimea. Sergei Aksyonov, the Russian-installed head of Crimea, claimed more than 200 drones and missiles were launched; Ukraine had not officially confirmed the attack and bridge damage was unclear. It was the second rail halt in two days.",
+    "ja": "ロシア運輸省は、12月19〜20日夜のウクライナ無人機攻撃を受け、クリミア大橋の鉄道運行を点検のため一時停止したと確認した。クリミア行き旅客列車4本が遅れた。ロシアが任命したクリミア首長アクショーノフ氏は無人機とミサイル200発超が発射されたと主張したが、ウクライナは公式に確認しておらず、橋の損傷は不明。鉄道停止は2日で2度目。"
+   },
+   "sources": [
+    "Kyiv Post (Dec. 20)",
+    "The Hindu / AFP (Dec. 20)",
+    "Kyiv Independent (Dec. 20)"
+   ]
+  },
+  {
+   "id": "india-sonia-gandhi-fir-order-dec19",
+   "region": "Asia",
+   "place": "New Delhi, India",
+   "field": "politics",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Delhi court orders police case against Sonia Gandhi over pre-citizenship voter-roll entries",
+    "ja": "デリー裁判所、市民権取得前の選挙人名簿記載でソニア・ガンジー氏への捜査開始を命令"
+   },
+   "summary": {
+    "en": "A Rouse Avenue court ordered Delhi Police to register a first information report and file a compliance report by Dec. 22 over Congress leader Sonia Gandhi's name appearing in the 1980 and 1983 New Delhi voter rolls, before her Indian citizenship certificate dated April 30, 1983. Police told the court the original application forms could not be found in records; the allegation is unproven and Congress calls it political.",
+    "ja": "デリーのラウス・アベニュー裁判所は、会議派指導者ソニア・ガンジー氏の名前がインド市民権証明書（1983年4月30日付）以前の1980年と1983年のニューデリー選挙人名簿に載っていた件で、デリー警察に捜査開始（FIR登録）と12月22日までの報告を命じた。警察は元の申請書類が記録に見つからないと説明。疑惑自体は未証明で、会議派は政治的だと反発している。"
+   },
+   "sources": [
+    "ETV Bharat (Dec. 20)",
+    "NewsNation TV (Dec. 19-20)"
+   ]
+  },
+  {
+   "id": "us-iowa-tennessee-cfp-25-24-dec19",
+   "region": "North America",
+   "place": "Knoxville, United States",
+   "field": "sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Iowa stuns Tennessee 25-24 in College Football Playoff first round",
+    "ja": "カレッジフットボール・プレーオフ、アイオワがテネシーを25-24で破る番狂わせ"
+   },
+   "summary": {
+    "en": "No. 11 seed Iowa led No. 6 Tennessee by 16 points, fell behind, then drove 77 yards in the closing minutes on Dec. 19. Hank Brown's 17-yard run ended with him recovering a fumble in the end zone for the winning touchdown in a 25-24 victory; Iowa next faces Notre Dame in the Cotton Bowl on Jan. 1.",
+    "ja": "第11シードのアイオワは12月19日、第6シードのテネシーに16点リードを逆転された後、終盤に77ヤードのドライブを決めた。ハンク・ブラウンの17ヤードランはエンドゾーンでのファンブルリカバリーによる決勝タッチダウンとなり25-24で勝利。次戦は1月1日のコットンボウルでノートルダムと対戦する。"
+   },
+   "sources": [
+    "NCAA.com (Dec. 20)",
+    "The Precedent Daily (Dec. 20)"
+   ]
+  },
+  {
+   "id": "hormuz-two-tankers-burn-mines-dec19",
+   "region": "Middle East",
+   "place": "Strait of Hormuz, Iran / Oman",
+   "field": "Energy / Security",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Iran says four oil tankers exploded or burned near Strait of Hormuz in one day",
+    "ja": "イラン、ホルムズ海峡付近で1日にタンカー4隻が爆発・炎上と主張"
+   },
+   "summary": {
+    "en": "The IRGC Navy said two tankers struck naval mines early on Dec. 19 on unauthorised routes and two more exploded that afternoon and evening east of the Strait of Hormuz during ship-to-ship crude transfers, bringing the day's claimed total to four. Iran named no vessels, flags, owners, crews or casualties, and the identities and cause are not independently confirmed; a red marine warning and navigation ban ran from Dec. 19 evening to Dec. 20 morning.",
+    "ja": "イラン革命防衛隊海軍によると、12月19日未明に無許可ルートのタンカー2隻が機雷に触れ、同日午後から夜にはホルムズ海峡東方で船間原油移送中の2隻が爆発し、主張上の合計は4隻となった。イランは船名・船籍・船主・乗員・死傷者を公表しておらず、身元も原因も独立に確認されていない。12月19日夜から20日朝まで赤色の海洋警報と航行禁止が出された。"
+   },
+   "sources": [
+    "ILNA (Dec. 20)",
+    "Palestine Chronicle / IRIB (Dec. 19-20)",
+    "Al Jazeera live blog (Dec. 20)"
+   ]
+  },
+  {
+   "id": "bangladesh-gopalganj-clashes-4-dead-dec19",
+   "region": "Asia",
+   "place": "Gopalganj and Madaripur, Bangladesh",
+   "field": "Politics / Unrest",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Bangladesh deploys thousands of border guards after Hasina-supporter clashes kill eight",
+    "ja": "バングラデシュ、ハシナ支持派衝突で8人死亡　国境警備隊数千人を展開"
+   },
+   "summary": {
+    "en": "Bangladesh deployed thousands of Border Guard personnel on Dec. 20 after clashes between banned Awami League supporters and security forces in Gopalganj and Madaripur left eight dead and more than 50 injured, senior police officer Pratyush Kumar Majumdar told AFP. Protesters blocked highways backing exiled former prime minister Sheikh Hasina's planned return from India by Dec. 31, and barricades went up again Sunday; earlier reports put the toll at five to seven dead, so figures are still moving.",
+    "ja": "バングラデシュは12月20日、ゴパルガンジとマダリプルで禁止政党アワミ連盟の支持者と治安部隊が衝突し8人が死亡、50人以上が負傷したことを受け、国境警備隊数千人を展開した（AFPに警察幹部が説明）。抗議者は12月31日までのハシナ前首相のインドからの帰国計画を支持して幹線道路を封鎖し、日曜もバリケードが再設置された。初期報道の死者は5〜7人で、数字はなお変動している。"
+   },
+   "sources": [
+    "AFP / Dawn (Dec. 20)",
+    "Al Jazeera / Prothom Alo (Dec. 20)",
+    "Bernama-Anadolu (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-saga-governor-turnout-dec20",
+   "region": "Asia",
+   "place": "Saga, Japan",
+   "field": "Politics / Election",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Saga governor Yamaguchi projected to win fourth term as polls close",
+    "ja": "佐賀県知事選、山口祥義氏の4選確実　投票率も大幅上昇"
+   },
+   "sources": [
+    "Saga TV (Dec. 20)",
+    "NHK (Dec. 20)",
+    "FNN (Dec. 20)"
+   ],
+   "summary": {
+    "en": "Independent incumbent Yoshinori Yamaguchi, 61, was projected certain to win a fourth term when polls closed at 20:00 JST on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer, in a conservative-split race. Estimated turnout including early voting had already reached 44.45% by 16:00, more than 16 points above the previous election four years ago; voting ran at 296 polling stations and final counts were still pending.",
+    "ja": "無所属現職の山口祥義氏（61）が12月20日20時の投票締め切り時点で4選確実と報じられた。保守分裂の構図で、新人の元航空自衛官・吉田ゆかり氏（52）を破った。期日前投票を含む推定投票率は16時時点で44.45％と4年前を16ポイント以上上回り、投票所は296か所。最終得票数は集計中。"
+   }
+  },
   {
    "id": "lebanon-hezbollah-beirut-rally-dec20",
    "region": "Middle East",
@@ -17453,29 +17646,6 @@
    ]
   },
   {
-   "id": "bangladesh-gopalganj-clashes-4-dead-dec19",
-   "region": "Asia",
-   "place": "Gopalganj and Madaripur, Bangladesh",
-   "field": "Politics / Unrest",
-   "date": "2026-12-19",
-   "tag": "ONGOING",
-   "headline": {
-    "en": "Bangladesh clashes kill at least seven, injure at least 75; Awami League claims 13 dead, unverified",
-    "ja": "バングラデシュ衝突、死者少なくとも7人・負傷者75人以上　アワミ連盟は13人死亡と主張、未確認"
-   },
-   "summary": {
-    "en": "Clashes between security forces and supporters of ousted prime minister Sheikh Hasina in Gopalganj and Madaripur on Dec. 19 killed at least seven people, Prothom Alo and The Business Standard reported in updates early Dec. 20, with hospitals confirming six deaths and at least 75 injured; the Daily Star put injuries at over 100. Border Guard Bangladesh deployed 132 platoons, 86 of them in Gopalganj. The Awami League claimed 13 dead on Facebook, unverified; earlier reports put the toll at five, then nine. Telegraph India separately put the toll at five killed and 62 injured across Gopalganj, Madaripur and Shariatpur, and reported highway blockades in Shariatpur and Padma Bridge bus services to 11 districts suspended on Dec. 19; the counts differ by source and are not merged here.",
-    "ja": "12月19日にゴパルガンジとマダリプルで起きた治安部隊とハシナ前首相支持者の衝突では、死者が少なくとも7人、負傷者が75人以上となったと地元紙が20日未明に続報した。病院確認は死者6人、負傷者100人超との報道もある。国境警備隊は132個小隊を展開。アワミ連盟は死者13人と主張するが未確認で、当初の死者5人・9人という数字は更新された。 テレグラフ・インディアは別に、ゴパルガンジ・マダリプル・シャリアトプルで死者5人・負傷者62人とし、19日にシャリアトプルで高速道路封鎖、パドマ橋経由11地区へのバス運休があったと伝えた。数字は出典で異なるため統合していない。"
-   },
-   "sources": [
-    "Prothom Alo",
-    "The Business Standard",
-    "Daily Star",
-    "Reuters/AP (earlier toll)",
-    "Telegraph India"
-   ]
-  },
-  {
    "id": "venezuela-delcy-rodriguez-immunity-miami-dec19",
    "region": "North America",
    "place": "Miami, United States",
@@ -19450,26 +19620,6 @@
    "sources": [
     "APAnews",
     "Seneweb"
-   ]
-  },
-  {
-   "id": "hormuz-two-tankers-burn-mines-dec19",
-   "region": "Middle East",
-   "place": "Strait of Hormuz, Iran / Oman",
-   "field": "Energy / Security",
-   "date": "2026-12-19",
-   "tag": "CLAIM",
-   "headline": {
-    "en": "Two oil tankers burn after hitting naval mines near Hormuz, Iran says",
-    "ja": "イラン発表、ホルムズ付近で石油タンカー2隻が機雷に触れ炎上"
-   },
-   "summary": {
-    "en": "Iran’s Revolutionary Guards said two oil tankers exploded and kept burning at dawn on Dec. 19 after hitting naval mines, one north of Oman’s Umm al-Ghanam island and one east of Hormuz. UKMTO separately put Hormuz traffic about 80% below pre-war levels and Bab al-Mandeb traffic 23% below pre-blockade levels. The tanker account is Iran’s.",
-    "ja": "イラン革命防衛隊は12月19日未明、石油タンカー2隻が機雷に触れて爆発・炎上したと発表した。1隻はオマーンのウム・アルガナム島北方、もう1隻はホルムズ東方とされる。UKMTOはホルムズ通航量が戦前比約80％減、バブ・エル・マンデブが封鎖前比23％減としている。タンカーに関する説明はイラン側の発表である。"
-   },
-   "sources": [
-    "Al Jazeera Arabic",
-    "Gulf News"
    ]
   },
   {
