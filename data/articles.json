@@ -1,6 +1,47 @@
 {
  "briefs": [
   {
+   "id": "nz-warehouse-kmart-data-breach-dec20",
+   "region": "Oceania",
+   "place": "Auckland, New Zealand",
+   "field": "Cybersecurity / Retail",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "NZ retailers Warehouse and Kmart confirm customer data accessed via third parties",
+    "ja": "NZ小売2社、第三者経由で顧客情報流出を確認"
+   },
+   "summary": {
+    "en": "The Warehouse confirmed personal information of 1,840 Marketplace customers - names, emails, phones, delivery addresses and orders, but no passwords or full payment details - was accessed and shut the portal; Kmart said reviews provider Yotpo was breached, exposing names, emails, order numbers and products. Woolworths warned NZ Everyday Rewards members' data may have been exposed in the Dec. 8 attack on its Australian parent, with 14 million records reported exposed across Australia and NZ.",
+    "ja": "ザ・ウェアハウスはマーケットプレイス顧客1,840人の氏名・メール・電話・配送先・注文情報へのアクセスを確認し、ポータルを停止した。Kマートはレビュー業者Yotpo経由で氏名・メール・注文番号等が漏れたと発表した。ウールワースは豪親会社への12月8日の攻撃でNZ会員の情報も露出の恐れがあり、豪NZで1,400万件と報じられる。"
+   },
+   "sources": [
+    "1News (Dec. 19)",
+    "B2B News NZ (Dec. 20)"
+   ]
+  },
+  {
+   "id": "macao-return-27th-anniversary-dec20",
+   "region": "Asia",
+   "place": "Macao, China",
+   "field": "Politics / Ceremony",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Macao marks 27th anniversary of return with first Chinese-style drill at flag-raising",
+    "ja": "マカオ返還27周年、升旗式に中式隊列が初登場"
+   },
+   "summary": {
+    "en": "Macao held a flag-raising at Golden Lotus Square at 08:00 on Dec. 20 for the 27th anniversary of its return to China, attended by about 670 people, with Chinese-style marching used for the first time at the anniversary ceremony since adoption in October. Chief Executive Sam Hou Fai told a reception of about 1,150 guests the SAR would pursue reforms and economic diversification, before travelling to Beijing Dec. 20-22 to report.",
+    "ja": "マカオは20日午前8時、金蓮花広場で返還27周年の升旗式を行い、約670人が出席した。10月に導入された中式隊列歩操が返還記念日の升旗式に初めて登場した。岑浩輝行政長官は約1,150人の招待客を前に改革と経済多角化を表明し、20～22日に北京で述職する。"
+   },
+   "sources": [
+    "Xinhua (Dec. 20)",
+    "China Daily HK (Dec. 20)",
+    "Wen Wei Po (Dec. 20)"
+   ]
+  },
+  {
    "id": "japan-marumori-mayoral-dec20",
    "region": "Asia",
    "place": "Marumori, Miyagi, Japan",
@@ -13790,9 +13831,71 @@
    ]
   }
  ],
- "edition": "2026-12-21 02:41 JST",
+ "edition": "2026-12-21 03:11 JST",
  "edition_date": "2026-12-21",
  "stories": [
+  {
+   "id": "chile-jobs-concern-56-kast-19-dec20",
+   "region": "South America",
+   "place": "Santiago, Chile",
+   "field": "Politics / Economy",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lack of jobs becomes Chile's top concern at 56%, Kast approval stuck at 19%",
+    "es": "Falta de empleo lidera preocupaciones con 56% y aprobacion de Kast sigue en 19%",
+    "ja": "チリ、雇用不足が最大の懸念に56%　カスト大統領支持率は19%で横ばい"
+   },
+   "summary": {
+    "en": "The Agenda Criteria poll published Sunday Dec. 20 found 56% named lack of employment among the country's top problems, up 13 points from 43% in November, overtaking cost of living at 49%; crime was third at 41%. President Jose Antonio Kast's approval held at 19% with 72% disapproval, and 60% said the government has no clear jobs plan and is improvising, up 12 points. The non-probabilistic online panel surveyed 802 adults on Dec. 17-18.",
+    "ja": "20日公表のAgenda Criteria調査で、雇用不足を国の主要問題に挙げた人は56%と11月の43%から13ポイント上昇し、生活費上昇49%を抜いて首位となった。犯罪は41%で3位。カスト大統領の支持率は19%、不支持72%で、60%が雇用創出で政府は明確な計画なく場当たり的だと答えた。調査は17～18日に成人802人を対象とした非確率オンライン調査。"
+   },
+   "sources": [
+    "BioBioChile (Dec. 20)",
+    "CNN Chile (Dec. 20)",
+    "T13 (Dec. 20)"
+   ]
+  },
+  {
+   "id": "madagascar-qmm-mandena-1800-leave-dec20",
+   "region": "Africa",
+   "place": "Mandena / Tolagnaro, Madagascar",
+   "field": "Business / Labour",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "QMM closes Madagascar offices indefinitely, puts about 1,800 staff on technical leave",
+    "ja": "マダガスカルQMM鉱山、封鎖で事務所閉鎖・約1800人休業"
+   },
+   "summary": {
+    "en": "QIT Madagascar Minerals closed its Antananarivo and Tolagnaro offices indefinitely and placed nearly 1,800 employees on technical leave after residents blocked access to the Mandena ilmenite mine since Dec. 9. RFI reported the dispute concerns use of $1.75 million from QMM's social programme; QMM, 80% owned by Rio Tinto, said it would reopen only when blockades end durably.",
+    "ja": "QIT Madagascar Mineralsは、12月9日から住民がマンデナのイルメナイト鉱山へのアクセスを封鎖しているため、アンタナナリボとトラニャロの事務所を無期限閉鎖し、約1,800人を技術休暇とした。RFIによると争点は社会プログラム資金175万ドルの使途で、リオ・ティント80％出資のQMMは封鎖の恒久的解除まで再開しないとしている。"
+   },
+   "sources": [
+    "RFI via Daily News Egypt Africa (Dec. 20)",
+    "Voice of Africans (Dec. 20)"
+   ]
+  },
+  {
+   "id": "italy-a4-crash-3-dead-9-injured-dec20",
+   "region": "Europe",
+   "place": "Desenzano-Sirmione, Italy",
+   "field": "Accident",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Three killed, nine injured in multi-vehicle crash on Italy's A4 motorway",
+    "ja": "イタリアA4高速で多重事故、3人死亡・9人負傷"
+   },
+   "summary": {
+    "en": "Three people died and nine were injured, including a child, in a crash at about 03:30 on Dec. 20 on the A4 between Desenzano and Sirmione toward Verona. A van carrying six Bulgarian citizens reportedly hit a parked truck and was then struck by a car; the motorway toward Verona was closed until 09:20.",
+    "ja": "12月20日午前3時30分ごろ、デゼンツァーノとシルミオーネ間のA4高速ヴェローナ方向で事故があり、子どもを含む9人が負傷、3人が死亡した。ブルガリア人6人を乗せたバンが駐車中のトラックに衝突し、その後乗用車に追突されたとみられる。ヴェローナ方向は午前9時20分まで閉鎖された。"
+   },
+   "sources": [
+    "ANSA via Tribuna di Treviso (Dec. 20)",
+    "Adnkronos via Corriere di Ancona (Dec. 20)"
+   ]
+  },
   {
    "id": "paraguay-floods-concepcion-25-dec20",
    "region": "South America",
@@ -14306,16 +14409,18 @@
    "date": "2026-12-20",
    "tag": "REPORTED",
    "headline": {
-    "en": "GSDF private-training death: assaults concentrated on dead 25-year-old officer over four days",
-    "ja": "陸自私的訓練死、死亡した25歳幹部に4日間暴行集中か"
+    "en": "GSDF private-training death: Defence Ministry knew of suspected traumatic shock three days after officer died",
+    "ja": "陸尉死亡3日後に「外傷性ショック死の疑い」把握　防衛省"
    },
    "summary": {
-    "en": "Assaults were concentrated over four days including nights on the 25-year-old officer who died after private training in Matsumoto, Nagano, on Sept. 19-22, possibly as sanction for a secrecy-clause breach, NHK and Jiji reported on Dec. 20. Organiser Abe Ryo, 35, is named in reports; the officer died on Sept. 24.",
-    "ja": "9月19〜22日に長野県松本市で行われた私的訓練で死亡した25歳幹部には、夜間を含む4日間に暴行が集中していたとNHKと時事通信が20日に伝えた。秘密保持条項違反への制裁だった可能性が指摘され、幹部は9月24日に死亡した。"
+    "en": "Part of the Defence Ministry learned on Sept. 27 - three days after a 25-year-old GSDF first lieutenant died on Sept. 24 - of numerous bruises and suspected traumatic shock, yet reports to Defence Minister Koizumi stayed framed as a martial-arts 'event', Yomiuri and TBS reported Dec. 20. NHK and Jiji reported assaults were concentrated over four days including nights during Sept. 19-22 private training in Matsumoto, Nagano, possibly as sanction for a secrecy-clause breach; organiser Abe Ryo, 35, is named in reports.",
+    "ja": "読売とTBSは20日、25歳の3等陸尉が9月24日に死亡した3日後の27日に、防衛省の一部が全身のあざと外傷性ショック死の疑いを把握していたと報じた。小泉防衛相への報告は格闘技「イベント」での死亡のままだった。NHKと時事は、9月19〜22日の松本での私的訓練で夜間を含む4日間に暴行が陸尉に集中していたと伝えた。"
    },
    "sources": [
     "NHK (Dec. 20)",
-    "Jiji Press (Dec. 20)"
+    "Jiji Press (Dec. 20)",
+    "Yomiuri (Dec. 20)",
+    "TBS (Dec. 20)"
    ]
   },
   {
@@ -22913,22 +23018,24 @@
    "region": "Asia",
    "place": "Seoul, South Korea",
    "field": "Politics / Economy",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "About 1,400 Bank of Korea staff rally against headquarters relocation; Lee tells them to cooperate",
-    "ja": "韓国銀行職員約1,400人が本店地方移転に反対集会、李大統領は協力を要請",
+    "en": "Lee rejects Bank of Korea staff revolt, says it could work in Daegu or Sejong",
+    "ja": "李大統領、韓国銀行の地方移転反対を一蹴　大邱・世宗でも可能と投稿",
     "ko": "한국은행 직원 약 1,400명, 본점 지방 이전 반대 집회…이 대통령 협력 요청"
    },
    "summary": {
-    "en": "About 1,400 Bank of Korea employees (union estimate, over half of roughly 2,500 total staff) rallied near Cheong Wa Dae on Dec. 18 against moving the headquarters out of Seoul, the first street rally since November 1997; the union is pushing a strike vote. President Lee Jae-myung, in the US, posted on Dec. 19 that relocation of public institutions is unavoidable for balanced development and policy independence is no exception, ahead of the government Dec. 23 second relocation plan covering some 350 institutions.",
-    "ja": "韓国銀行職員約1,400人（労組推計、全職員約2,500人の半数超）が12月18日、青瓦台近くで本店地方移転反対集会を開いた。街頭集会は1997年11月以来29年ぶりで、労組はスト投票も推進している。訪米中の李在明大統領は12月19日、公共機関移転は国土均衡発展のため不可避で政策独立性も例外にならないと投稿した。政府は12月23日に約350機関を対象とする第2次移転計画を発表予定。"
+    "en": "About 1,400 Bank of Korea employees (union estimate, over half of roughly 2,500 total staff) rallied near Cheong Wa Dae on Dec. 18 against moving the headquarters out of Seoul, the first street rally since November 1997; the union is pushing a strike vote. President Lee Jae-myung, in the US, posted on Dec. 19 that relocation of public institutions is unavoidable for balanced development and policy independence is no exception, ahead of the government Dec. 23 second relocation plan covering some 350 institutions. On Dec. 20 Lee posted on X that the Bank of Korea could work independently in Daegu or Sejong, ahead of the government's Dec. 23 second relocation plan; current law requires the head office in Seoul, and the bank estimated a Sejong move at about 1 trillion won and at least eight years.",
+    "ja": "韓国銀行職員約1,400人（労組推計、全職員約2,500人の半数超）が12月18日、青瓦台近くで本店地方移転反対集会を開いた。街頭集会は1997年11月以来29年ぶりで、労組はスト投票も推進している。訪米中の李在明大統領は12月19日、公共機関移転は国土均衡発展のため不可避で政策独立性も例外にならないと投稿した。政府は12月23日に約350機関を対象とする第2次移転計画を発表予定。李大統領は20日、韓国銀行は大邱や世宗でも独立的に業務できるとXに投稿した。現行法は本店をソウルと定め、韓国銀行は世宗移転に約1兆ウォン・最低8年と試算している。"
    },
    "sources": [
     "Kyeonggi (Dec. 18)",
     "JoongAng (Dec. 18)",
     "Edaily (Dec. 18)",
-    "Asiae (Dec. 19)"
+    "Asiae (Dec. 19)",
+    "Yonhap (Dec. 20)",
+    "Kyunghyang (Dec. 20)"
    ]
   },
   {
