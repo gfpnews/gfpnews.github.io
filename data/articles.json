@@ -1,6 +1,171 @@
 {
  "briefs": [
   {
+   "id": "germany-leipzig-dortmund-2-0-dec19",
+   "region": "Europe",
+   "place": "Leipzig, Germany",
+   "field": "Sports",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "RB Leipzig beat Borussia Dortmund 2-0 in Bundesliga matchday 14, Nkunku scoring in the 10th minute",
+    "ja": "ブンデスリーガ第14節、RBライプツィヒがドルトムントに2-0で勝利、エンクンクが10分に先制"
+   },
+   "sources": [
+    "OSNA.FM"
+   ]
+  },
+  {
+   "id": "germany-bielefeld-ice-smoke-dec19",
+   "region": "Europe",
+   "place": "Bielefeld, Germany",
+   "field": "Transport",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Smouldering fire in ICE bistro near Bielefeld: 6 treated for smoke inhalation, 380 aboard",
+    "ja": "ビーレフェルト近郊でICE食堂車から発煙、煙を吸った6人を手当て、乗客380人"
+   },
+   "sources": [
+    "Der Informant"
+   ]
+  },
+  {
+   "id": "spain-forque-awards-dec19",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Culture",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Forque Awards: 'La bola negra' best film; Bardem and Victoria Luengo win acting prizes",
+    "ja": "フォルケ賞、「ラ・ボラ・ネグラ」が最優秀作品賞、バルデムとビクトリア・ルエンゴが演技賞"
+   },
+   "sources": [
+    "La Reforma Digital"
+   ]
+  },
+  {
+   "id": "ghana-card-children-2027-dec19",
+   "region": "Africa",
+   "place": "Accra, Ghana",
+   "field": "Society",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Ghana to register children from birth to age five for Ghana Card numbers in 2027",
+    "ja": "ガーナ、2027年に出生から5歳までの子どもへガーナカード番号を登録へ"
+   },
+   "sources": [
+    "CrispNG"
+   ]
+  },
+  {
+   "id": "spain-christmas-roads-5-dead-dec19",
+   "region": "Europe",
+   "place": "Spain",
+   "field": "Transport",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Five dead on Spanish roads in first hours of Christmas traffic operation, EFE roundup says",
+    "ja": "スペイン、クリスマス交通作戦の最初の数時間で道路事故死者5人（EFE）"
+   },
+   "sources": [
+    "EFE via Infobae"
+   ]
+  },
+  {
+   "id": "india-barabanki-wedding-shooting-dec19",
+   "region": "Asia",
+   "place": "Barabanki, India",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Shots fired in Barabanki wedding procession dispute; groom among 3 injured, 2 detained",
+    "ja": "インド・バーラーバンキー結婚行列で発砲、新郎含む3人負傷・2人拘束"
+   },
+   "sources": [
+    "Times Now Navbharat"
+   ]
+  },
+  {
+   "id": "india-delhi-designer-house-shooting-dec19",
+   "region": "Asia",
+   "place": "Delhi, India",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two gunmen fire 10-12 rounds at Delhi fashion designer's house; gangster link suspected",
+    "ja": "デリーのファッションデザイナー宅に10〜12発発砲、ギャング関与疑い"
+   },
+   "sources": [
+    "Zee News Hindi"
+   ]
+  },
+  {
+   "id": "korea-iksan-factory-fire-dec20",
+   "region": "Asia",
+   "place": "Iksan, South Korea",
+   "field": "Fire",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fire at Iksan refractory-materials factory put out in about 3 hours; 39 firefighters, no casualties",
+    "ja": "韓国・益山の耐火材工場で火災、約3時間で鎮火・けが人なし"
+   },
+   "sources": [
+    "Yonhap via NewsPic"
+   ]
+  },
+  {
+   "id": "brazil-air-passengers-85m-dec19",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Travel",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Brazil expects 8.5 million air passengers through Jan. 5, Guarulhos 1.6 million and Brasilia 1.5 million",
+    "ja": "ブラジル、1月5日までに航空旅客850万人見込み　グアルーリョス160万人、ブラジリア150万人"
+   },
+   "sources": [
+    "Tourism Ministry figures via Bombou Informa"
+   ]
+  },
+  {
+   "id": "us-trailer-dumping-rates-dec19",
+   "region": "North America",
+   "place": "Washington, USA",
+   "field": "Trade",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US Commerce sets final dumping rates up to 79.92% on Mexican van trailers, 38.32-52.16% on Canadian",
+    "ja": "米商務省、メキシコ製バン型トレーラーに最大79.92％、カナダ製に38.32〜52.16％のダンピング税率"
+   },
+   "sources": [
+    "FairsOnline"
+   ]
+  },
+  {
+   "id": "nhl-finals-dec19",
+   "region": "North America",
+   "place": "USA-Canada",
+   "field": "Sports",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "NHL Dec. 19 finals: Panthers beat Flames 4-1, Devils beat Bruins 5-2",
+    "ja": "NHL19日結果：パンサーズがフレームスに4-1、デビルズがブルーインズに5-2で勝利"
+   },
+   "sources": [
+    "ESPN feed via Around Prague"
+   ]
+  },
+  {
    "id": "spain-economic-shields-decree-dec19",
    "region": "Europe",
    "place": "Madrid, Spain",
@@ -12009,9 +12174,171 @@
    ]
   }
  ],
- "edition": "2026-12-20 09:11 JST",
+ "edition": "2026-12-20 09:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "sudan-nyala-drone-markets-dec19",
+   "region": "Africa",
+   "place": "Nyala, South Darfur, Sudan",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Drone strikes on Nyala markets and displaced camp kill at least 10, alliance claims 120 dead",
+    "ja": "スーダン・ニャラの市場と避難民キャンプにドローン攻撃、少なくとも10人死亡、同盟は120人死亡と主張"
+   },
+   "summary": {
+    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed.",
+    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。"
+   },
+   "sources": [
+    "Sudan Tribune via Elhasel",
+    "Radio Dabanga",
+    "Darfur24",
+    "Sudan War Monitor"
+   ]
+  },
+  {
+   "id": "us-texas-boise-state-cfp-44-18-dec19",
+   "region": "North America",
+   "place": "Austin, Texas, USA",
+   "field": "Sports",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "No. 5 Texas beats No. 12 Boise State 44-18 in College Football Playoff first round, advances to Rose Bowl",
+    "ja": "第5シードのテキサス大、ボイシ州立大を44-18で下しカレッジフットボール・プレーオフ準々決勝へ",
+    "es": "Texas, numero 5, vence 44-18 a Boise State en la primera ronda del playoff universitario y avanza al Rose Bowl"
+   },
+   "summary": {
+    "en": "Arch Manning threw for 248 yards and three touchdowns, all to Ryan Wingo, as Texas led 24-0 at halftime and won 44-18 in Austin. Texas next faces Wake Forest in the Rose Bowl on Jan. 1.",
+    "ja": "アーチ・マニングが248ヤード、3タッチダウンパス（全てライアン・ウィンゴへ）を記録し、テキサス大は前半24-0から44-18で快勝した。次戦は1月1日のローズボウルでウェイクフォレスト大と対戦する。"
+   },
+   "sources": [
+    "USA TODAY",
+    "AP via NBC Sports"
+   ]
+  },
+  {
+   "id": "japan-kanto-snow-closures-dec20",
+   "region": "Asia",
+   "place": "Kanto-Koshin, Japan",
+   "field": "Weather",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Preventive snow closures begin 9 a.m. on Chuo and other Kanto expressways; Tokyo 23 wards face up to 5 cm snow",
+    "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
+   },
+   "summary": {
+    "en": "NEXCO Central Japan began preventive closures at 09:00 on Dec. 20, including the Chuo Expressway both ways between Takaido IC and Ichinomiya-Misaka IC, a 96.2 km section listed in advance notices. JMA warned of possible warning-level snow in Tokyo from the evening of Dec. 20 to early Dec. 21, with up to 5 cm expected in the 23 wards.",
+    "ja": "中日本高速道路は12月20日午前9時、中央道・高井戸IC〜一宮御坂IC間（事前公表96.2km）など予防的通行止めを開始した。気象庁は東京23区で最大5センチ、20日夜〜21日明け方に警報級大雪の可能性を警告している。"
+   },
+   "sources": [
+    "UTY / TBS NEWS DIG",
+    "Fukui Shimbun",
+    "Japan Meteorological Agency"
+   ]
+  },
+  {
+   "id": "israel-west-bank-230-arrested-dec19",
+   "region": "Middle East",
+   "place": "West Bank",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Israel says 230 Palestinians arrested, over 1,000 questioned in wide West Bank operation",
+    "ja": "イスラエル、ヨルダン川西岸の大規模作戦でパレスチナ人230人逮捕、1,000人超を尋問と発表",
+    "ar": "اسرائيل تقول انها اعتقلت 230 فلسطينيا واستجوبت اكثر من 1000 في عملية واسعة بالضفة الغربية"
+   },
+   "summary": {
+    "en": "The Israeli army, Shin Bet and Border Police announced a wide operation targeting Hamas and Islamic Jihad members in the West Bank, arresting 230 Palestinians and questioning more than 1,000 suspects, ElBalad reported on Dec. 19. No second source was found in this pass.",
+    "ja": "イスラエル軍、シンベト、国境警察は、ヨルダン川西岸でハマスとイスラム聖戦のメンバーを狙った大規模作戦を実施し、パレスチナ人230人を逮捕、1,000人を超える容疑者を尋問したと発表したとエルバラドが19日に報じた。第2の出典は今回確認できていない。"
+   },
+   "sources": [
+    "ElBalad"
+   ]
+  },
+  {
+   "id": "canada-alberta-cyberattack-350000-dec19",
+   "region": "North America",
+   "place": "Alberta, Canada",
+   "field": "Cyber",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Alberta government estimates about 350,000 people may be affected by recent cyberattack, CBC reports",
+    "ja": "カナダ・アルバータ州政府、サイバー攻撃の影響は約35万人と推定　CBC報道"
+   },
+   "summary": {
+    "en": "CBC reported on Dec. 19 that Alberta's government estimates about 350,000 people may have been affected by a recent cyberattack. No further detail on data types or dates was in the retrieved report.",
+    "ja": "CBCは19日、アルバータ州政府が最近のサイバー攻撃で約35万人が影響を受けた可能性があると推定していると報じた。漏れたデータの種類や時期の詳細は取得した報道にはなかった。"
+   },
+   "sources": [
+    "CBC via Newsroom America"
+   ]
+  },
+  {
+   "id": "japan-yokohama-hit-run-dec19",
+   "region": "Asia",
+   "place": "Yokohama, Japan",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Wrong-way car fatally hits 54-year-old woman walking with daughter in Yokohama, flees scene",
+    "ja": "横浜で逆走車が54歳女性をはねて逃走、娘と模試会場へ向かう途中"
+   },
+   "summary": {
+    "en": "Before 08:00 on Dec. 19, a car travelling the wrong way on a one-way street in Naka Ward struck a 54-year-old woman walking with her sixth-grade daughter to a mock-exam venue; she died and the daughter was unhurt. Police are investigating as a hit-and-run.",
+    "ja": "12月19日午前8時前、中区の一方通行を逆走した車が、小学6年の娘と模試会場へ歩いていた54歳女性をはねて逃走した。女性は死亡し娘は無事で、警察はひき逃げ事件として捜査している。"
+   },
+   "sources": [
+    "TBS NEWS DIG via Yahoo! News"
+   ]
+  },
+  {
+   "id": "indonesia-lembang-wall-collapse-dec19",
+   "region": "Asia",
+   "place": "Lembang, West Bandung, Indonesia",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Retaining wall collapses on drainage workers in Lembang, killing 1 and seriously injuring 1 of 6",
+    "ja": "インドネシア・レンバンで擁壁崩落、排水作業員1人死亡・1人重傷"
+   },
+   "summary": {
+    "en": "A retaining wall collapsed around 11:25 WIB on Dec. 19 during rain, burying drainage workers; 1 died, 1 was seriously injured and 4 survived. Police cited a collapsed section of about 30 m, while ANTARA reported about 20 m long and 2.5 m high; the cause is not yet concluded and 4 witnesses were questioned.",
+    "ja": "12月19日11時25分ごろ雨の中、擁壁が崩れて排水作業員6人を直撃し1人死亡・1人重傷・4人無事だった。崩落長は警察発表約30m、ANTARA報道約20m×高さ2.5mで、原因は未確定、目撃者4人が聴取を受けた。"
+   },
+   "sources": [
+    "ANTARA Jawa Barat via FlashNews",
+    "Polres Cimahi"
+   ]
+  },
+  {
+   "id": "indonesia-puger-boat-capsize-dec19",
+   "region": "Asia",
+   "place": "Puger, Jember, Indonesia",
+   "field": "Maritime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fishing boat capsizes off Puger; 18 of 19 crew survive, 1 missing as search resumes Dec. 20",
+    "ja": "東ジャワ・プゲル沖で漁船転覆、19人中18人救助・1人行方不明"
+   },
+   "summary": {
+    "en": "The payangan boat Bejo, carrying 19 fishermen, capsized in waves at Pelawangan Puger on Dec. 19; 18 including the skipper survived and a 26-year-old crewman remained missing. BPBD Jember said search was paused at 17:00 Saturday and scheduled to resume at 08:00 on Dec. 20.",
+    "ja": "漁船Bejo（乗員19人）が12月19日プゲル沖で波を受け転覆し、船長含む18人が救助され26歳乗員1人が行方不明となった。捜索は19日17時に中断し20日8時再開予定とBPBDが発表した。"
+   },
+   "sources": [
+    "Metro Liputan 7",
+    "BPBD Jember"
+   ]
+  },
   {
    "id": "china-harbin-sick-pig-meat-917t-dec19",
    "region": "Asia",
