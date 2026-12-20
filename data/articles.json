@@ -1,6 +1,69 @@
 {
  "briefs": [
   {
+   "id": "australia-southport-house-fire-man-dies-dec20",
+   "region": "Oceania",
+   "place": "Southport, Queensland, Australia",
+   "field": "Accident",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Man, 49, dies after Southport house explosion and fire; woman remains critical",
+    "ja": "豪ゴールドコースト住宅火災、49歳男性が死亡　女性は重体"
+   },
+   "sources": [
+    "Queensland Police (Dec. 20)",
+    "Xinhua (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-inazawa-meitetsu-woman-killed-dec20",
+   "region": "Asia",
+   "place": "Inazawa, Aichi, Japan",
+   "field": "Accident",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Woman on tracks killed by Meitetsu limited express at Osato station; about 420 aboard unhurt",
+    "ja": "名鉄大里駅で線路内の女性が特急にはねられ死亡　乗客約420人にけがなし"
+   },
+   "sources": [
+    "FNN / Tokai TV (Dec. 20)"
+   ]
+  },
+  {
+   "id": "colombia-panamericana-militarisation-dec19",
+   "region": "South America",
+   "place": "Mercaderes, Cauca, Colombia",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia orders militarisation of Pan-American Highway after armed blockade of 12-truck caravan (single outlet)",
+    "ja": "コロンビア、武装封鎖受けパンアメリカンハイウェイの軍事配備を命令（単一報道）",
+    "es": "Colombia ordena militarizar la vía Panamericana tras bloqueo armado a caravana de 12 camiones"
+   },
+   "sources": [
+    "La Nacion, Colombia (Dec. 19, single outlet)"
+   ]
+  },
+  {
+   "id": "colombia-53-heat-records-december-dec19",
+   "region": "South America",
+   "place": "Colombia",
+   "field": "Climate",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia logs 53 daily heat records in December, up to 42.2C in Tolima, Ideam says (single wire)",
+    "ja": "コロンビア、12月に日最高気温記録53件　トリマで42.2度（単一通信）",
+    "es": "Colombia registra 53 récords diarios de calor en diciembre, hasta 42,2 °C en Tolima"
+   },
+   "sources": [
+    "EFE via Infobae (Dec. 19, single wire)"
+   ]
+  },
+  {
    "id": "portland-charlotte-nba-119-108-ot-dec19",
    "region": "North America",
    "place": "Charlotte, USA",
@@ -24,11 +87,12 @@
    "date": "2026-12-20",
    "tag": "REPORTED",
    "headline": {
-    "en": "Car hits multiple pedestrians near Koshigaya Laketown station; three taken to hospital (single source)",
+    "en": "Car mounts sidewalk at Koshigaya Laketown station; three pedestrians taken to hospital, all conscious",
     "ja": "越谷レイクタウン駅近くで車が複数の歩行者をはねる　3人搬送（単一ソース）"
    },
    "sources": [
-    "NHK News (Dec. 20)"
+    "NHK News (Dec. 20)",
+    "Nippon TV News NNN (Dec. 20)"
    ]
   },
   {
@@ -351,7 +415,7 @@
    "date": "2026-12-20",
    "tag": "ONGOING",
    "headline": {
-    "en": "New Zealand lead Australia by 144 at lunch on day four of Adelaide Test; Carey sent for finger scans, Starc leaves field",
+    "en": "Adelaide Test day 4 tea: New Zealand 201-5, lead 222 over Australia; Conway 86, Carey and Starc injured",
     "ja": "アデレード・テスト4日目昼、NZが144点リード　豪州ケアリーは指の検査へ、スタークも離脱"
    },
    "sources": [
@@ -12798,9 +12862,157 @@
    ]
   }
  ],
- "edition": "2026-12-20 14:41 JST",
+ "edition": "2026-12-20 15:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "taiwan-cathay-united-bank-login-attacks-dec20",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Finance / Cyber",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Taiwan's Cathay United Bank confirms mass abnormal login attempts, shuts some authentication",
+    "ja": "台湾・国泰世華銀行、大規模な異常ログイン試行を確認　一部の本人認証を一時停止"
+   },
+   "summary": {
+    "en": "Cathay United Bank said many customers received one-time-password texts they had not requested on the morning of Dec. 20, reportedly between 09:00 and 10:00, with failed login records traced to overseas IP addresses including China, Japan, the United States, India and New Zealand. The bank said all external attempts failed, some IDs and passwords were locked, and it temporarily closed part of its identity-verification functions; the number of affected customers and any data leak were not disclosed.",
+    "ja": "台湾の国泰世華銀行は12月20日午前、多くの顧客に身に覚えのないワンタイムパスワードのSMSが届いたと発表した。報道では午前9時から10時ごろで、中国・日本・米国・インド・ニュージーランドなど海外IPからのログイン失敗記録が確認された。外部からの試行はすべて失敗し、一部のID・パスワードはロックされ、本人認証機能の一部を一時停止したという。影響した顧客数や情報漏えいの有無は公表されていない。"
+   },
+   "sources": [
+    "CNA (Dec. 20)",
+    "TVBS (Dec. 20)",
+    "UDN Economic Daily (Dec. 20)"
+   ]
+  },
+  {
+   "id": "gaza-mawasi-police-post-8-killed-dec19",
+   "region": "Middle East",
+   "place": "al-Mawasi, Khan Younis, Gaza",
+   "field": "Conflict",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Eight Palestinians killed in Gaza on Saturday, four at a police post in al-Mawasi",
+    "ja": "ガザで土曜にパレスチナ人8人死亡　アルマワシの警察拠点で4人"
+   },
+   "summary": {
+    "en": "An Israeli strike on a naval and civil police post in al-Mawasi, west of Khan Younis, killed four people on Dec. 19 — three police aides and one civilian, Gaza's Interior Ministry said — with six wounded taken to Nasser Hospital, three of them critical. The strike brought Saturday's Gaza death toll to eight, including a teenage girl killed in Maghazi. Israel said it targeted militants; Gaza's health ministry says at least 39 Palestinians have died since the Eisenkot government took office less than two weeks ago, despite the October 2025 ceasefire.",
+    "ja": "12月19日、ガザ南部ハンユニス西部のアルマワシにある海上・民生警察の拠点へのイスラエルの攻撃で4人が死亡した。ガザ内務省によると警察補助員3人と民間人1人で、負傷者6人がナセル病院に運ばれ、うち3人は重体。この日のガザの死者はマガジで殺害された10代の少女を含め8人となった。イスラエルは武装勢力を狙ったと説明。ガザ保健省は、2025年10月の停戦にもかかわらず、アイゼンコット政権発足から2週間足らずで少なくとも39人のパレスチナ人が死亡したとしている。"
+   },
+   "sources": [
+    "EFE via Swissinfo (Dec. 19)",
+    "AP via Shorouk (Dec. 19)"
+   ]
+  },
+  {
+   "id": "brazil-rio-storm-112kmh-tower-dec19",
+   "region": "South America",
+   "place": "Rio de Janeiro, Brazil",
+   "field": "Weather / Disaster",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Rio storm: 112.7 km/h gusts topple Sao Januario light tower, 73 trees fall in capital",
+    "ja": "リオで嵐、最大瞬間風速112.7km　スタジアム照明塔倒壊、倒木73本",
+    "pt": "Tempestade no Rio: rajadas de 112,7 km/h derrubam torre de iluminação de São Januário"
+   },
+   "summary": {
+    "en": "A Saturday-evening storm brought gusts of 112.7 km/h at Rio's Marambaia station at 19:00 on Dec. 19, with 206 fire-service calls in 24 hours statewide and 45 severe alerts covering 41 municipalities. In the capital 73 trees fell by 20:23, 36 of them on power lines, a floodlight tower at Vasco's Sao Januario stadium collapsed onto the Gate 9 turnstiles with no injuries, and several districts lost power.",
+    "ja": "12月19日夜、リオデジャネイロのマランバイア観測所で19時に最大瞬間風速112.7kmを記録した。州全体で24時間に消防への通報206件、41自治体に45件の厳重警戒が出された。市内では20時23分までに倒木73本（うち36本は電線に接触）、ヴァスコのサンジャヌアリオ・スタジアムでは照明塔が9番ゲートの改札に倒壊したがけが人はなく、複数の地区で停電した。"
+   },
+   "sources": [
+    "Folha de S.Paulo (Dec. 19)",
+    "UOL (Dec. 19)",
+    "G1 (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-nba-bucks-picks-fine-15m-dec19",
+   "region": "North America",
+   "place": "Milwaukee, USA",
+   "field": "Sport / Basketball",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "NBA strips Bucks of two first-round picks, fines $15 million for cap circumvention",
+    "ja": "NBA、バックスから1巡目指名権2つ剥奪・罰金1500万ドル　サラリーキャップ回避で"
+   },
+   "summary": {
+    "en": "The NBA announced on the night of Dec. 19 that the Milwaukee Bucks forfeit their 2031 and 2032 first-round draft picks and pay a $15 million fine over Gary Trent Jr.'s four-year, $64 million deal, with general manager Jon Horst suspended without pay through Aug. 31, 2027. Trent's contract is cut to one year but the full $64 million still counts against the salary cap through 2029-30; Klutch Sports was fined $750,000.",
+    "ja": "NBAは12月19日夜、ゲイリー・トレント・ジュニアの4年6400万ドル契約をめぐるサラリーキャップ回避で、ミルウォーキー・バックスの2031年と2032年の1巡目指名権を剥奪し、1500万ドルの罰金を科すと発表した。ジョン・ホーストGMは2027年8月31日まで無給の出場停止。トレントの契約は1年に短縮されるが、6400万ドル全額が2029-30シーズンまでキャップに計上される。クラッチ・スポーツにも75万ドルの罰金が科された。"
+   },
+   "sources": [
+    "NBA statement via CNN (Dec. 19)",
+    "Milwaukee Journal Sentinel (Dec. 19)",
+    "NBC Sports (Dec. 19)"
+   ]
+  },
+  {
+   "id": "ukraine-dnipro-alliance-francaise-drone-dec19",
+   "region": "Europe",
+   "place": "Dnipro, Ukraine",
+   "field": "War / Culture",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Russian drone damages Alliance francaise building in Dnipro; UNESCO counts 584 cultural sites hit",
+    "ja": "ロシアのドローン、ドニプロのアリアンス・フランセーズ損壊　文化施設被害は584件",
+    "fr": "Un drone russe endommage l’Alliance française de Dnipro"
+   },
+   "summary": {
+    "en": "A Russian drone strike overnight on Dec. 18-19 damaged the historic building housing the Alliance francaise and a contemporary art centre in Dnipro, blowing out windows while nobody was inside. France's foreign-ministry spokesman Pascal Confavreux and Ukraine's Andrii Sybiha both condemned the strike; UNESCO counts 584 damaged cultural sites in Ukraine.",
+    "ja": "12月18日夜から19日にかけてのロシアのドローン攻撃で、ウクライナ・ドニプロでアリアンス・フランセーズと現代アートセンターが入る歴史的建物が損壊し、窓が吹き飛んだ。建物内に人はなかった。フランス外務省のコンファブルー報道官とウクライナのシビハ外相がともに非難した。ユネスコによるとウクライナで損壊した文化施設は584件に上る。"
+   },
+   "sources": [
+    "Swissinfo / Keystone-ATS (Dec. 19)",
+    "Le Figaro (Dec. 19)",
+    "20 Minutes (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-kobe-sannomiya-restaurant-stabbing-dec20",
+   "region": "Asia",
+   "place": "Kobe, Japan",
+   "field": "Crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Man stabbed at Vietnamese restaurant in Kobe Sannomiya, attacker flees",
+    "ja": "神戸・三宮のベトナム料理店で男性刺される　犯人は逃走"
+   },
+   "summary": {
+    "en": "At about 02:20 on Dec. 20, a man in his 30s was stabbed in the left flank with a kitchen-knife-like weapon by a male customer at a Vietnamese restaurant about 100 metres from Hankyu Kobe-Sannomiya Station. He was taken to hospital conscious but seriously injured; the attacker left the weapon and fled, and police are investigating the case as attempted murder.",
+    "ja": "12月20日午前2時20分ごろ、阪急神戸三宮駅から約100メートルのベトナム料理店で、30代の男性が男性客に包丁のようなもので左脇腹を刺された。男性は意識がある状態で病院に運ばれたが重傷。犯人は凶器を残して逃走し、警察は殺人未遂事件として捜査している。"
+   },
+   "sources": [
+    "Yomiuri TV (Dec. 20)",
+    "Kansai TV (Dec. 20)",
+    "Sun TV (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-kitanagoya-unlicensed-teen-crash-dec19",
+   "region": "Asia",
+   "place": "Kitanagoya, Aichi, Japan",
+   "field": "Accident",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Unlicensed 14-year-old rider critical after motorcycle collides with van in Kitanagoya",
+    "ja": "北名古屋で無免許運転の中学生バイクが車と衝突　14歳が意識不明の重体"
+   },
+   "summary": {
+    "en": "Just after 22:00 on Dec. 19, a motorcycle carrying two junior-high-school boys collided head-on with a van at a signalised intersection in Kitanagoya, Aichi. The 14-year-old driver, riding without a licence, was trapped under the van and taken to hospital unconscious and in critical condition; the 15-year-old passenger and the van's occupants, including its 48-year-old driver, were unhurt. Police are examining whether either side ran a red light.",
+    "ja": "12月19日午後10時過ぎ、愛知県北名古屋市の信号交差点で、中学生2人が乗ったオートバイとワンボックスカーが出合い頭に衝突した。無免許で運転していた14歳の生徒は車の下敷きになり、意識不明の重体で搬送された。同乗の15歳と、48歳の女性運転者ら車の乗員にけがはなかった。警察はどちらかが信号無視をした可能性を含め調べている。"
+   },
+   "sources": [
+    "CBC TV (Dec. 20)",
+    "FNN (Dec. 20)",
+    "NHK (Dec. 20)"
+   ]
+  },
   {
    "id": "miami-texas-tech-cfp-35-33-2ot-dec19",
    "region": "North America",
