@@ -1,6 +1,107 @@
 {
  "briefs": [
   {
+   "id": "germany-magdeburg-memorial-2years-dec20",
+   "region": "Europe",
+   "place": "Magdeburg, Germany",
+   "field": "Society",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Magdeburg marks two years since Christmas-market attack that killed 6 and injured over 300",
+    "ja": "マグデブルク、クリスマスマーケット襲撃から2年　死者6人・負傷300人超を追悼"
+   },
+   "summary": {},
+   "sources": [
+    "DW (Dec. 20)",
+    "dpa (Dec. 20)",
+    "City of Magdeburg (Dec. 20)"
+   ]
+  },
+  {
+   "id": "spain-gijon-storm-diane-evs-dec20",
+   "region": "Europe",
+   "place": "Gijon, Spain",
+   "field": "Weather / Disaster",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Storm Diane damages over 300 electric cars at Gijon port; Asturias logs 272 incidents, 12.6-metre waves",
+    "ja": "嵐ディアーヌ、ヒホン港で電気自動車300台超損傷　アストゥリアスで272件、波高12.6メートル"
+   },
+   "summary": {},
+   "sources": [
+    "EFE via Infobae (Dec. 20)"
+   ]
+  },
+  {
+   "id": "switzerland-stmoritz-womens-gs-cancelled-dec20",
+   "region": "Europe",
+   "place": "St. Moritz, Switzerland",
+   "field": "Sport / Skiing",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Women's World Cup giant slalom at St. Moritz cancelled by heavy snow, second straight lost day",
+    "ja": "サンモリッツ女子W杯大回転、大雪で中止　2日連続の順延"
+   },
+   "summary": {},
+   "sources": [
+    "AP (Dec. 20)",
+    "AFP (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-tennis-uchida-alljapan-dec20",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Sport / Tennis",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kaito Uchida beats Hikaru Shiraishi 7-6, 7-6 for first All-Japan men's singles tennis title",
+    "ja": "テニス全日本選手権、内田海智が白石光を7-6、7-6で破り初優勝"
+   },
+   "summary": {},
+   "sources": [
+    "Nikkei / Kyodo (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-icehockey-nikko-title-dec20",
+   "region": "Asia",
+   "place": "Nagano, Japan",
+   "field": "Sport / Ice Hockey",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Tochigi Nikko beat RE Hokkaido 4-2 for All-Japan ice hockey title, ninth overall",
+    "ja": "アイスホッケー全日本、栃木日光がRE北海道に4-2で優勝　通算9回目"
+   },
+   "summary": {},
+   "sources": [
+    "Kyodo via Okinawa Times (Dec. 20)",
+    "Sanyo Shimbun (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-womens-handball-kumamoto-dec20",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Sport / Handball",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Kumamoto BP beat Aranmare Toyama 23-21 for Japan women's handball title, first in nine years",
+    "ja": "女子ハンドボール日本選手権、熊本BPがアランマーレ富山に23-21で9年ぶり優勝"
+   },
+   "summary": {},
+   "sources": [
+    "Sankei (Dec. 20)",
+    "Kumamoto Nichinichi (Dec. 20)"
+   ]
+  },
+  {
    "id": "france-lille-shooting-drug-point-dec19",
    "region": "Europe",
    "place": "Lille, France",
@@ -13383,9 +13484,91 @@
    ]
   }
  ],
- "edition": "2026-12-20 22:11 JST",
+ "edition": "2026-12-20 22:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "france-cdg-airport-tax-107-dec20",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Transport / Economy",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France sets 1.07-euro tax on each Paris CDG passenger to help repay express-train loan",
+    "ja": "フランス、パリCDG空港の乗客1人あたり1.07ユーロ課税　高速鉄道ローン返済へ",
+    "fr": "La France instaure une taxe de 1,07 euro par passager a Paris-CDG pour rembourser le pret du train express"
+   },
+   "summary": {
+    "en": "A ministerial order published in France's official gazette on Dec. 20 sets a tax of 1.07 euros on every passenger arriving at or departing from Paris Charles de Gaulle airport, excluding connecting travellers. The levy will help the state repay a 2.2-billion-euro loan for the CDG Express, a 2.6-billion-euro dedicated railway from Gare de l'Est scheduled to start on March 28, 2027, cutting the airport trip to 20 minutes from about 40. A return ticket will cost 28 euros.",
+    "ja": "12月20日にフランス官報に掲載された省令で、パリ・シャルル・ド・ゴール空港の到着・出発客1人あたり1.07ユーロの税が定められた（乗り継ぎ客は除く）。税収は、2027年3月28日開業予定のCDGエクスプレス（総工費26億ユーロ、パリ東駅から20分、現行約40分）に対する国の22億ユーロの融資返済に充てられる。往復運賃は28ユーロ。"
+   },
+   "sources": [
+    "AFP (Dec. 20)",
+    "Journal officiel order (Dec. 20)",
+    "The Straits Times (Dec. 20)"
+   ]
+  },
+  {
+   "id": "latvia-rheinmetall-shell-plant-end-dec18",
+   "region": "Europe",
+   "place": "Riga, Latvia",
+   "field": "Defence / Industry",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Latvia plans to end 275-million-euro Rheinmetall shell-plant project before Christmas",
+    "ja": "ラトビア、ラインンメタルとの2億7500万ユーロ砲弾工場計画をクリスマス前に中止へ"
+   },
+   "summary": {
+    "en": "Latvia's Defence Ministry plans to ask the government before Christmas to end a joint artillery-shell plant project with Germany's Rheinmetall, state secretary Airis Rikveilis told Re:Baltica on Dec. 18. The sides failed to agree on production volumes, long-term plans and company management. The 275-million-euro venture, 51% Rheinmetall and 49% Latvia's State Defence Corporation under a September 2025 memorandum, was to start construction in spring 2026 and production about a year later; Rikveilis said the state had not spent a cent.",
+    "ja": "ラトビア国防省は、ドイツのラインンメタルとの砲弾工場共同計画の中止をクリスマス前に政府へ求める方針で、リクヴェイリス次官が12月18日にRe:Balticaへ明らかにした。生産量や長期計画、経営で合意できなかったという。2025年9月の覚書に基づく2億7500万ユーロの事業（ラインンメタル51％、ラトビア国有防衛公社49％）は2026年春着工、約1年後の生産開始予定だった。国費は未支出とされる。"
+   },
+   "sources": [
+    "Re:Baltica (Dec. 18)",
+    "Xinhua (Dec. 18)"
+   ]
+  },
+  {
+   "id": "india-womens-u19-asia-cup-final-dec20",
+   "region": "Asia",
+   "place": "Dubai, UAE",
+   "field": "Sport / Cricket",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India retain Women's U19 Asia Cup, beating Sri Lanka by 65 runs in Dubai final",
+    "ja": "インド、女子U19アジア杯連覇　決勝でスリランカに65ラン差"
+   },
+   "summary": {
+    "en": "India defended the Women's Under-19 Asia Cup title on Dec. 20 in Dubai, scoring 172 for 4 with Ira Jadhav's 50 and Deeya Yadav's 40 in an 88-run opening stand, then holding Sri Lanka to 107 for 9. Maitri Maniar took 2 for 11 and Uma Kashvi 2 for 14 in the 65-run win, India's second straight title.",
+    "ja": "インドは12月20日、ドバイで女子U19アジア杯を連覇した。イラ・ジャダフの50ラン、ディーヤ・ヤダフの40ランで88ランのオープニングスタンドを築き172対4、スリランカを107対9に抑えて65ラン差で勝った。"
+   },
+   "sources": [
+    "The Hindu / PTI (Dec. 20)",
+    "IANS (Dec. 20)"
+   ]
+  },
+  {
+   "id": "china-basic-pensions-raise-2027-dec20",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy / Welfare",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China says basic pensions will rise in 2027, tilted toward lower-benefit groups",
+    "ja": "中国、2027年に基礎年金引き上げへ　低給付層に重点"
+   },
+   "summary": {
+    "en": "Han Wenxiu, deputy director of China's Central Financial Office, said at the 18th China Economic Annual Conference in Beijing on Dec. 20 that basic pension benefits will be raised in 2027 with a tilt toward groups receiving lower benefits, alongside more proactive fiscal policy. No increase amount was given.",
+    "ja": "中国中央財経委員会弁公室の韓文秀副主任は12月20日、北京の第18回中国経済年会で、2027年に基礎年金を引き上げ、低給付層に重点配分すると述べた。より積極的な財政政策も示したが、引き上げ幅は示されなかった。"
+   },
+   "sources": [
+    "Xinhua (Dec. 20)",
+    "CCTV via People's Financial News (Dec. 20)"
+   ]
+  },
   {
    "id": "france-teens-lfi-terror-plot-dec20",
    "region": "Europe",
@@ -13786,11 +13969,13 @@
    "sources": [
     "Saga TV (Dec. 20)",
     "NHK (Dec. 20)",
-    "FNN (Dec. 20)"
+    "FNN (Dec. 20)",
+    "Nikkei (Dec. 20)",
+    "Sankei (Dec. 20)"
    ],
    "summary": {
-    "en": "Independent incumbent Yoshinori Yamaguchi, 61, was projected certain to win a fourth term when polls closed at 20:00 JST on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer, in a conservative-split race. By 21:30 Saga TV counted 63,442 votes for Yamaguchi against 49,257 for Yoshida, with counting continuing. Estimated turnout including early voting had already reached 44.45% by 16:00, more than 16 points above the previous election four years ago; voting ran at 296 polling stations.",
-    "ja": "無所属現職の山口祥義氏（61）が12月20日20時の投票締め切り時点で4選確実と報じられた。保守分裂の構図で、新人の元航空自衛官・吉田ゆかり氏（52）を破った。サガテレビの21時30分時点の集計では山口氏63,442票、吉田氏49,257票で、開票は続いている。期日前投票を含む推定投票率は16時時点で44.45％と4年前を16ポイント以上上回り、投票所は296か所。"
+    "en": "Independent incumbent Yoshinori Yamaguchi, 61, secured a fourth term in the Saga gubernatorial election on Dec. 20, defeating newcomer Yukari Yoshida, 52, a former Air Self-Defense Force officer backed by Ishin, Sansei and Hoshu, in a conservative-split race centred on the unbuilt Saga section of the Kyushu Shinkansen Nagasaki route. Saga TV's count at 22:30 JST stood at 127,598 votes for Yamaguchi against 103,486 for Yoshida with 71.07% counted. Estimated turnout including early voting had reached 44.45% by 16:00, more than 16 points above the previous election.",
+    "ja": "無所属現職の山口祥義氏（61）が12月20日の佐賀県知事選で4選を確実にした。保守分裂の構図で、維新・参政・保守推薦の元航空自衛官・吉田ゆかり氏（52）を破った。九州新幹線長崎ルートの佐賀県区間への対応が主な争点。サガテレビの22時30分時点（開票率71.07％）では山口氏127,598票、吉田氏103,486票。期日前を含む推定投票率は16時時点で44.45％と前回を16ポイント以上上回った。"
    }
   },
   {
@@ -16149,22 +16334,20 @@
    "region": "Asia",
    "place": "Harbin, China",
    "field": "Food safety",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "China summons Harbin officials over sick-pig meat case; 917.4 tons of carcasses shipped, report says",
-    "ja": "中国、病豚肉事件でハルビン市幹部を召喚　死骸917.4トン出荷との報道",
+    "en": "60 face criminal measures in Harbin sick-pig slaughter case; 15 arrests approved, 5 officials detained",
+    "ja": "ハルビン病死豚処理事件、60人に刑事措置　逮捕承認15人、幹部5人留置",
     "zh": "中国就病死猪肉事件约谈哈尔滨市负责人；报道称917.4吨猪尸体被运出"
    },
    "summary": {
-    "en": "Four national bodies - the market regulator, the State Council food-safety office, the Ministry of Public Security and the Ministry of Agriculture - on Dec. 19 ordered Harbin to investigate illegal slaughter and sale of meat from sick or dying pigs and severely punish those responsible. Earlier reporting by The Paper said at least 917.4 metric tons of pig carcasses were shipped from the implicated slaughterhouse between Aug. 18 and Dec. 1; authorities have not confirmed how much came from sick animals. A related Weibo hashtag drew more than 14 million views on Saturday.",
-    "ja": "市場監督総局、国務院食品安全弁公室、公安部、農業農村部の4部門は12月19日、病気や瀕死の豚の違法な屠畜・販売についてハルビン市に調査と厳重処罰を命じた。澎湃新聞の先行報道では、問題の屠畜場から8月18日〜12月1日に少なくとも917.4トンの豚の死骸が出荷されたとされるが、うち病豚由来の量は当局が確認していない。関連する微博ハッシュタグは土曜に1400万回超閲覧された。"
+    "en": "Heilongjiang province escalated the Harbin sick-pig slaughter probe on Dec. 20: 60 people were placed under criminal compulsory measures, prosecutors approved 15 arrests, and 5 officials were put under liuzhi detention. The case, in which 917.4 tons of carcasses were reportedly shipped, surfaced in media on Dec. 11 and has been overseen by the State Council food-safety office since Dec. 18-19.",
+    "ja": "黒竜江省は12月20日、ハルビンの病死豚違法処理事件の捜査を拡大し、60人に刑事強制措置、15人の逮捕を承認、幹部5人を留置した。917.4トンの死骸が出荷されたと報じられた事件は12月11日に表面化し、18〜19日から国務院食品安全弁公室が監督している。"
    },
    "sources": [
-    "Xinhua",
-    "AFP via Free Malaysia Today",
-    "Reuters via AsiaOne",
-    "The Paper"
+    "China Daily (Dec. 20)",
+    "CCTV Harbin (Dec. 20)"
    ]
   },
   {
@@ -17071,22 +17254,20 @@
    "region": "Asia",
    "place": "Pyongyang, North Korea",
    "field": "Politics",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Kim Jong Un chairs enlarged party plenary to set North Korea's 2027 direction",
-    "ja": "金正恩氏、党拡大総会を主宰し北朝鮮の2027年の方向性を協議"
+    "en": "Kim Jong Un sets 2027 priorities at party plenary; military and nuclear measures not yet disclosed",
+    "ja": "金正恩氏、党全員会議で2027年の方針　軍事・核措置は未公表"
    },
    "summary": {
-    "en": "North Korea convened the third enlarged plenary meeting of the ninth Workers' Party Central Committee on Dec. 18 with Kim Jong Un presiding, Yonhap reported via KCNA on Dec. 19, with Reuters and SBS carrying the same account. The agenda covered a review of 2026 policy, the party and state orientation for 2027, party discipline, disability protection, the role of law-enforcement bodies and the 2027 state budget; no decisions had been published in the reports found. Pyongyang also ratified a friendship and cooperation treaty with Belarus on Dec. 18. On the second day, Dec. 19, Kim gave an \"important speech\" setting 2027 work direction and a 2027 state-budget review group was formed; KCNA gave no detail and did not say whether he addressed the nuclear arsenal or foreign affairs (Yonhap/Reuters, Dec. 20).",
-    "ja": "北朝鮮は12月18日、金正恩氏主宰で朝鮮労働党第9期中央委員会第3回拡大総会を開いたと、聯合ニュースが19日にKCNAを引用して伝え、ロイターとSBSも同内容を報じた。議題は2026年政策の総括、2027年の党・国家の方向性、党規律、障害者保護、法執行機関の役割、2027年国家予算で、決定内容は確認できた報道では未公表。平壌は18日にベラルーシとの友好協力条約も批准した。"
+    "en": "North Korea's state media reported on Dec. 20 that Kim Jong Un gave an 'important speech' on 2027 work orientation on the second day of the 3rd Enlarged Plenary of the 9th Workers' Party Central Committee, and a group was formed to review the 2027 budget. Despite nuclear-posture measures being on the agenda, state media made no mention yet of military or foreign policy.",
+    "ja": "北朝鮮メディアは12月20日、朝鮮労働党第9期中央委員会第3回拡大総会2日目に金正恩氏が2027年の事業方向について「重要な演説」を行い、2027年予算審査組が設けられたと報じた。核態勢に関する措置が議題とされる中、軍事・対外政策への言及はまだない。"
    },
    "sources": [
-    "Yonhap citing KCNA",
-    "Reuters via Straits Times",
-    "SBS",
-    "Yonhap (Dec. 20)",
-    "Reuters (Dec. 20)"
+    "Yonhap citing KCNA (Dec. 20)",
+    "Reuters (Dec. 20)",
+    "AFP (Dec. 20)"
    ]
   },
   {
@@ -20312,20 +20493,21 @@
    "region": "Europe",
    "place": "Rome, Italy",
    "field": "Politics / Economy",
-   "date": "2026-12-19",
-   "tag": "REPORTED",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Italy budget clears committee overnight with Quota 64 pensions and reopened building amnesty; final vote Dec. 22",
-    "ja": "イタリア予算案、委員会を夜通し通過　64歳早期年金と建築特赦再開、最終採決は22日",
+    "en": "Italy 26-billion-euro budget bill reaches Chamber floor; final approval due by Dec. 31",
+    "ja": "イタリア、260億ユーロ予算案が下院本会議へ　12月31日までの成立目指す",
     "it": "Manovra, la notte degli emendamenti: dal condono a Quota 64"
    },
    "summary": {
-    "en": "The Chamber Budget Committee finished amendments overnight on Dec. 18-19 and mandated rapporteurs; general debate is set for Dec. 20 at 16:00, with the final vote expected on the evening of Dec. 22. An experimental Quota 64 would allow retirement for those reaching by Dec. 31, 2026 age 64 with 39 contribution years for men and 38 for women; a separate amendment reopens pending building-amnesty applications from 1985, 1994 and 2003, with interest to be declared by Dec. 31, 2027. The Quota 64 and amnesty detail rests so far on one strong source.",
-    "ja": "下院予算委員会は18日夜から19日未明に修正審議を終えた。20日16時から本会議討論、22日夜に最終採決の見通し。実験的「Quota 64」は2026年末までに64歳かつ保険料拠出39年（男性）／38年（女性）で早期退職を認めるもので、1985・1994・2003年の建築特赦の未処理申請も2027年末までの申告で再開される。Quota 64と特赦の詳細は現時点で有力1ソースによる。"
+    "en": "Italy's roughly 26-billion-euro budget bill reached the Chamber of Deputies floor on Dec. 20 after Budget Committee approval, with a confidence vote expected and final approval due by Dec. 31. Reported measures include cutting the Irpef rate to 33% on incomes up to 55,000 euros, up to 100 euros a month for mothers, Quota 64 pensions, and 630 million euros added for the Messina Bridge.",
+    "ja": "イタリアの約260億ユーロの予算案は12月20日、予算委員会の承認を経て下院本会議に上程された。信任投票が見込まれ、12月31日までの最終承認を目指す。所得税率の33％への引き下げ（5万5000ユーロまで）、母親への月最大100ユーロ、Quota 64年金、メッシーナ橋への6億3000万ユーロ追加などが含まれる。"
    },
    "sources": [
-    "Quotidiano La Voce",
-    "ANSA"
+    "ANSA (Dec. 20)",
+    "Fanpage (Dec. 20)",
+    "Agenzia Nova (Dec. 20)"
    ]
   },
   {
@@ -26415,19 +26597,20 @@
    "region": "Oceania",
    "place": "Adelaide, Australia",
    "field": "Sport",
-   "date": "2026-12-17",
-   "tag": "CONFIRMED",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
    "headline": {
-    "en": "Latham and Conway set record opening stand as New Zealand reach 240-4 in Adelaide Test",
-    "ja": "レーサムとコンウェイが記録的なオープニングパートナーシップ、NZはアデレードで240-4"
+    "en": "New Zealand set injury-hit Australia 351 to win Adelaide Test; hosts 9-0 at stumps on day four",
+    "ja": "アデレード・テスト、NZがオーストラリアに351点の目標　4日目終了時9-0"
    },
    "summary": {
-    "en": "New Zealand closed day one of the second Test against Australia at Adelaide Oval on 240-4 on Dec. 17, after Tom Latham (82) and Devon Conway (61) put on 134, New Zealand's best-ever opening partnership in a Test against Australia, AFP reported. Mitchell Starc took 2-46 but limped off late; Australia are already without Pat Cummins and Josh Hazlewood, and New Zealand have not won a Test in Australia since 2011.",
-    "ja": "ニュージーランドは12月17日、アデレード・オーバルでのオーストラリアとの第2テスト初日を240-4で終えた。トム・レーサム（82）とデボン・コンウェイ（61）が134点を挙げ、対オーストラリアのテストにおけるNZ史上最高のオープニングパートナーシップとなったとAFPが報じた。ミッチェル・スタークは2-46を記録したが終盤に足を引きずって退場。オーストラリアはすでにパット・カミンズとジョシュ・ヘイズルウッドを欠いており、NZは2011年以来オーストラリアでテストに勝っていない。"
+    "en": "New Zealand declared at 329 for 8 on day four of the Adelaide Test on Dec. 20, Devon Conway scoring 86 and Glenn Phillips 65, setting Australia 351 to win; the hosts reached 9 without loss at stumps, needing 342 more on the final day, above Adelaide Oval's record chase of 315 from 1902. Alex Carey (finger) and Mitchell Starc (hamstring) were both sent for hospital scans.",
+    "ja": "ニュージーランドは12月20日のアデレード・テスト4日目、コンウェイ86点、フィリップス65点で329対8で宣言し、オーストラリアに351点の目標を設定した。オーストラリアは終了時9対0で、最終日に342点が必要。アデレード・オーバルの最高追撃記録315点（1902年）を上回る。ケアリー（指）とスターク（太もも裏）は病院で検査を受けた。"
    },
    "sources": [
-    "AFP via The Daily Star",
-    "Cricket World"
+    "cricket.com.au (Dec. 20)",
+    "Fox Sports (Dec. 20)",
+    "AFP (Dec. 20)"
    ]
   },
   {
