@@ -1,6 +1,38 @@
 {
  "briefs": [
   {
+   "id": "germany-insa-poll-afd-29-dec20",
+   "region": "Europe",
+   "place": "Germany",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "INSA poll: AfD holds 29% lead over Union at 20% days before Christmas (single aggregator)",
+    "ja": "独世論調査、AfD29％で首位維持　CDU/CSUは20％",
+    "de": "AfD mit neun Prozentpunkten Vorsprung vor der Union"
+   },
+   "sources": [
+    "INSA/Bild via DieBewertung (Dec. 20, single source)"
+   ]
+  },
+  {
+   "id": "china-pension-raise-2027-dec20",
+   "region": "Asia",
+   "place": "Beijing, China",
+   "field": "Economy",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "China to raise basic pensions for residents and retirees in 2027, amount unstated (single source)",
+    "ja": "中国、2027年に住民・退職者の基礎年金を引き上げへ（金額未公表）",
+    "zh": "中国2027年将提高城乡居民和退休人员基本养老金"
+   },
+   "sources": [
+    "China Daily (Dec. 20, single source)"
+   ]
+  },
+  {
    "id": "tanzania-eacop-first-crude-expected-dec19",
    "region": "Africa",
    "place": "Tanga, Tanzania",
@@ -627,13 +659,14 @@
    "date": "2026-12-20",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 4 tea: New Zealand 201-5, lead 222 over Australia; Conway 86, Carey and Starc injured",
-    "ja": "アデレード・テスト4日目昼、NZが144点リード　豪州ケアリーは指の検査へ、スタークも離脱"
+    "en": "Adelaide Test day 4: New Zealand declare at 329-8, setting Australia 351 to win",
+    "ja": "アデレード・テスト4日目、NZが329-8で宣言　豪州の勝利目標は351点"
    },
    "sources": [
     "Reuters (Dec. 20)",
     "ESPNcricinfo (Dec. 20)",
-    "cricket.com.au"
+    "cricket.com.au",
+    "NZ Herald (Dec. 20)"
    ]
   },
   {
@@ -13043,9 +13076,115 @@
    ]
   }
  ],
- "edition": "2026-12-20 16:41 JST",
+ "edition": "2026-12-20 17:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "us-senate-college-sports-act-71-27-dec20",
+   "region": "North America",
+   "place": "Washington, USA",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate passes Protect College Sports Act 71-27, sending NCAA overhaul to Trump",
+    "ja": "米上院、大学スポーツ改革法案を71対27で可決　トランプ氏へ送付"
+   },
+   "summary": {
+    "en": "The Senate gave final congressional approval early on Dec. 20, by 71 votes to 27, to a sweeping college-sports overhaul granting the NCAA a limited antitrust exemption to set national rules on athlete pay, transfers and eligibility. International athletes would be capped at 20% of a roster from 2029, eligibility would generally run five years with one penalty-free transfer, and schools would spend an added $27.5 million a year to retain athletes, $5 million of it tied to non-revenue sports. The bill, whose House version passed Dec. 15, now goes to President Trump, who has supported it.",
+    "ja": "米上院は12月20日未明、大学スポーツの包括改革法案を71対27で最終可決した。NCAAに限定的な独占禁止法の適用除外を与え、選手報酬・移籍・出場資格の全国統一ルール作りを認める。外国人選手は2029年から登録枠の20％上限、出場資格は原則5年で無罰移籍は1回まで、大学は選手引き留めに年2,750万ドル追加支出し、うち500万ドルは非収益競技向け。下院版は15日に可決済みで、法案は支持を表明してきたトランプ大統領へ送られる。"
+   },
+   "sources": [
+    "Reuters (Dec. 20)",
+    "AP (Dec. 20)",
+    "ESPN",
+    "USA Today"
+   ]
+  },
+  {
+   "id": "france-hospitals-triple-epidemic-dec20",
+   "region": "Europe",
+   "place": "France",
+   "field": "Health",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "France's emergency services saturated as flu, Covid and bronchiolitis circulate together",
+    "ja": "フランス、インフル・コロナ・細気管支炎の三重流行で救急が飽和",
+    "fr": "Urgences en crise : grippe, Covid et bronchiolite aggravent la situation hospitalière"
+   },
+   "summary": {
+    "en": "French hospitals reported saturated emergency departments on Dec. 20 as influenza, Covid and bronchiolitis circulated simultaneously at the start of the Christmas holidays. SAMU call centres in Ile-de-France were handling roughly 30% more calls on average, calls to the emergency number in Saint-Brieuc had risen from 800 a day in 2023 to 1,400, and respiratory admissions in Montauban were up 15-20% over about ten days. Sante publique France placed metropolitan France on flu epidemic alert, with the flu peak still expected in two to three weeks, and doctors warned holiday GP closures would push more patients to hospitals.",
+    "ja": "フランスでは12月20日、クリスマス休暇入りにインフルエンザ、コロナ、細気管支炎が同時流行し、救急外来が飽和していると病院側が訴えた。イル・ド・フランスのSAMU（救急コールセンター）は平均約30％増の電話に対応し、サン・ブリユーでは救急番号への電話が2023年の1日800件から1,400件に増え、モントーバンでは呼吸器疾患の入院が約10日で15〜20％増えた。公衆衛生庁は本土にインフル流行警報を出し、ピークはなお2〜3週間後とみられる。"
+   },
+   "sources": [
+    "Europe 1 (Dec. 20)",
+    "Sante publique France via press roundup (Dec. 20)"
+   ]
+  },
+  {
+   "id": "russia-crimea-bridge-488-drones-claim-dec20",
+   "region": "Europe",
+   "place": "Crimea bridge, Russia/Ukraine",
+   "field": "Conflict",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Russia claims 488 Ukrainian drones downed overnight as renewed attack closes Crimea bridge",
+    "ja": "ロシア、ウクライナ無人機488機撃墜とクリミア橋攻撃を主張"
+   },
+   "summary": {
+    "en": "Russian officials said on Dec. 20 that Ukraine launched a new large missile-and-drone attack on the Crimea bridge, forcing its closure two days after a previous strike after which rail traffic had resumed within hours. Moscow's Defence Ministry claimed air defences downed 488 Ukrainian drones overnight across the Arkhangelsk, Belgorod, Bryansk, Voronezh and Rostov regions, Krasnodar territory, Crimea, and the Azov and Black seas. These figures are Russian claims and were not independently verified in the reporting checked.",
+    "ja": "ロシア当局は12月20日、ウクライナがクリミア橋に大規模なミサイル・無人機攻撃を再び仕掛け、橋が閉鎖されたと発表した。前回攻撃の2日後で、前回は数時間で鉄道運行が再開していた。ロシア国防省は、アルハンゲリスク、ベルゴロド、ブリャンスク、ボロネジ、ロストフ各州、クラスノダール地方、クリミア、アゾフ海・黒海上空で一晩にウクライナ無人機488機を撃墜したと主張した。これらはロシア側の主張で、確認した報道では独立検証されていない。"
+   },
+   "sources": [
+    "Russian Defence Ministry via Waey (Dec. 20)",
+    "RTL (Dec. 20)"
+   ]
+  },
+  {
+   "id": "korea-telemedicine-institutionalised-dec20",
+   "region": "Asia",
+   "place": "South Korea",
+   "field": "Health",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Korea to institutionalise telemedicine from Dec. 24, removing prescription-day limit for return patients",
+    "ja": "韓国、24日から遠隔診療を制度化　再診の処方日数制限を撤廃",
+    "ko": "한국, 24일부터 원격진료 제도화…재진 처방일수 제한 폐지"
+   },
+   "summary": {
+    "en": "South Korea's Ministry of Health and Welfare released detailed telemedicine implementation standards on Dec. 20 ahead of the system becoming a permanent, legally based service on Dec. 24. The prescription-day limit for return (follow-up) patients will be abolished under the new standards, Korean outlets reported citing the ministry release.",
+    "ja": "韓国の保健福祉部は12月20日、遠隔診療が24日から恒常的で法に基づく制度になるのに先立ち、詳細な実施基準を公表した。新基準では再診患者への処方日数制限が撤廃される。韓国メディアが同部の発表を引用して伝えた。"
+   },
+   "sources": [
+    "Ministry of Health and Welfare via Newsis (Dec. 20)",
+    "Financial News (Dec. 20)",
+    "HitNews (Dec. 20)"
+   ]
+  },
+  {
+   "id": "japan-hamada-father-son-sea-rescue-dec20",
+   "region": "Asia",
+   "place": "Hamada, Shimane, Japan",
+   "field": "Society",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Father, 54, and son, 11, rescued by helicopter after falling into sea while fishing in Hamada",
+    "ja": "浜田市で釣り中の54歳父と11歳子が海に転落、ヘリで救助　容体不明"
+   },
+   "summary": {
+    "en": "A 54-year-old father and his 11-year-old son fell into the sea while fishing at Hamada, Shimane, on Dec. 20; police relayed the mother's emergency call to the coast guard at 14:41. The pair, wearing life jackets, were found drifting about 100 metres off the Shimofu River mouth and both were winched up by helicopter by 16:40 and taken to hospital, about two hours after the call. Their condition was not reported.",
+    "ja": "島根県浜田市で12月20日、釣りをしていた54歳の父親と11歳の息子が海に転落し、母親の110番通報が14時41分に海上保安部へ伝えられた。救命胴衣を着けた2人は下府川河口沖約100メートルで漂流しているところを確認され、16時40分までにヘリコプターで吊り上げ救助され病院へ搬送された。通報から約2時間後で、容体は伝えられていない。"
+   },
+   "sources": [
+    "Nihonkai TV / NNN (Dec. 20)",
+    "BSS San-in Broadcasting (Dec. 20)",
+    "47NEWS (Dec. 20)"
+   ]
+  },
   {
    "id": "ecuador-elnino-manabi-12-dead-dec18",
    "region": "South America",
@@ -14648,12 +14787,12 @@
    "date": "2026-12-20",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Preventive snow closures begin 9 a.m. on Chuo and other Kanto expressways; Tokyo 23 wards face up to 5 cm snow",
-    "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
+    "en": "Karuizawa sees December-record 21 cm snow in 12 hours; Kanto expressway closures may last into Dec. 21",
+    "ja": "軽井沢12時間で21センチ、12月の観測史上1位　関東の高速通行止めは21日まで続く恐れ"
    },
    "summary": {
-    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00. ANA cancelled 10 domestic flights centred on Haneda by about 14:00 on Dec. 20, affecting about 2,300 people, and central Tokyo had fallen to 3.5C by 14:00 as cold air strengthened.",
-    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。 全日空は20日午後2時ごろまでに羽田発着を中心に国内線10便の欠航を決め、約2,300人に影響が出た。都心の気温は同午後2時に3.5度まで下がった。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00. ANA cancelled 10 domestic flights centred on Haneda by about 14:00 on Dec. 20, affecting about 2,300 people, and central Tokyo had fallen to 3.5C by 14:00 as cold air strengthened. By 15:00 on Dec. 20 Karuizawa had 21 cm of snow and Suwa 8 cm, and the JMA issued heavy-snow warnings for Nagano and, after 16:00, Tochigi; Karuizawa's 21 cm in 12 hours was a December record, and Mito saw its first snow. NEXCO Central Japan warned at 15:00 that preventive closures on six expressways and nine sections might take a long time to lift and could continue into Dec. 21, with snow stronger than forecast in Nagano and Yamanashi.",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。 全日空は20日午後2時ごろまでに羽田発着を中心に国内線10便の欠航を決め、約2,300人に影響が出た。都心の気温は同午後2時に3.5度まで下がった。20日15時時点で軽井沢21センチ、諏訪8センチの積雪となり、気象庁は長野県に続き16時すぎに栃木県にも大雪警報を発表した。軽井沢の12時間21センチは12月として観測史上1位で、水戸では初雪を観測した。ネクスコ中日本は15時、高速6路線9区間の予防的通行止め解除まで長時間を要し、21日まで続く可能性があると警告した。長野・山梨では降雪が予想より強まっている。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
@@ -14666,7 +14805,9 @@
     "UTY via TBS News Dig (Dec. 20)",
     "Kyoto Shimbun (Dec. 20)",
     "Asahi Shimbun (Dec. 20)",
-    "Japan Weather Association tenki.jp (Dec. 20)"
+    "Japan Weather Association tenki.jp (Dec. 20)",
+    "JMA via KHB (Dec. 20)",
+    "Kyoto Shimbun / NEXCO Central Japan (Dec. 20)"
    ]
   },
   {
@@ -19761,20 +19902,23 @@
    "region": "Europe",
    "place": "Galicia, Asturias and Cantabria, Spain",
    "field": "Weather",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Storm Diane waves now feared up to 12 metres on Spain's northern coast as buoys pass 9 metres",
-    "ja": "嵐ダイアン、スペイン北部沿岸で波高12メートル級の恐れ　ブイは既に9メートル超"
+    "en": "Storm Diane: measured waves pass 13 metres off Galicia, maximum near 19 metres, almost all Spain on alert",
+    "ja": "嵐ダイアン、ガリシア沖で波高13メートル超・最大19メートル級　スペインほぼ全土に警報",
+    "es": "Toda España menos Canarias y Navarra, bajo aviso por Diane, que ha dejado una ola de casi 19 metros"
    },
    "summary": {
-    "en": "AEMET warned on Dec. 19 that Diane's extraordinary sea state on the Galician and Cantabrian coasts could reach significant wave heights of up to 12 metres, up from the earlier 8-10 metre forecast, with buoys at Vilano-Sisargas and Estaca de Bares already above 9 metres at midday. Red alerts cover Galicia, Asturias and Cantabria, with warnings in every part of Spain except the Canary Islands and Navarra, gusts to 110 km/h and 20cm+ of snow above 1,000m.",
-    "ja": "スペイン気象庁AEMETは19日、ガリシア・カンタブリア沿岸でダイアンの波高が当初の8〜10メートル予想から最大12メートル級に達する恐れがあると警告した。ブイは正午時点で既に9メートルを超えた。ガリシア、アストゥリアス、カンタブリアに赤色警報、カナリア諸島とナバラを除く全土に何らかの警報が出ている。"
+    "en": "AEMET warned on Dec. 19 that Diane's extraordinary sea state on the Galician and Cantabrian coasts could reach significant wave heights of up to 12 metres, up from the earlier 8-10 metre forecast, with buoys at Vilano-Sisargas and Estaca de Bares already above 9 metres at midday. Red alerts cover Galicia, Asturias and Cantabria, with warnings in every part of Spain except the Canary Islands and Navarra, gusts to 110 km/h and 20cm+ of snow above 1,000m. Buoys later measured significant wave heights of 13.1 metres at Estaca de Bares and 12.2 metres at Villano-Sisargas, 11 metres at Cabo de Penas, with a maximum wave near 19 metres reported; red coastal alerts covered Galicia, Asturias, Cantabria and the Basque Country, gusts reached 90-110 km/h with 120 km/h forecast locally in A Coruna, and warnings covered 15 autonomous communities plus Ceuta and Melilla.",
+    "ja": "スペイン気象庁AEMETは19日、ガリシア・カンタブリア沿岸でダイアンの波高が当初の8〜10メートル予想から最大12メートル級に達する恐れがあると警告した。ブイは正午時点で既に9メートルを超えた。ガリシア、アストゥリアス、カンタブリアに赤色警報、カナリア諸島とナバラを除く全土に何らかの警報が出ている。その後ブイはエスタカ・デ・バレスで有義波高13.1メートル、ビジャーノ・シサルガスで12.2メートル、カボ・デ・ペニャスで11メートルを観測し、最大波高は19メートル近くに達したと報じられた。ガリシア、アストゥリアス、カンタブリア、バスク州沿岸に赤色警報、突風は時速90〜110キロ、ア・コルーニャでは局地的に120キロ予想で、15自治州とセウタ、メリリャに何らかの警報が出た。"
    },
    "sources": [
     "El Pais",
     "Proteccion Civil / AEMET",
-    "El Pais / AEMET"
+    "El Pais / AEMET",
+    "El Pais / AEMET (Dec. 19-20)",
+    "Cadena SER (Dec. 19)"
    ]
   },
   {
@@ -28591,17 +28735,18 @@
    "date": "2026-12-16",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Pennsylvania measles deaths rise to 11, cases reach 1,961 across 46 counties",
-    "ja": "ペンシルベニア州のはしか死者11人に、感染者は46郡で1,961人"
+    "en": "Pennsylvania measles cases rise to 1,978, up 17; deaths stand at 11",
+    "ja": "米ペンシルベニア州のはしか感染者1,978人に増加　死者は11人"
    },
    "summary": {
-    "en": "Pennsylvania's Department of Health confirmed on Dec. 16 two more measles-associated deaths, unvaccinated residents of Lancaster and Mifflin counties, bringing the state's 2026 toll to 11. Confirmed cases stand at 1,961 across 46 counties, up 31 since the Dec. 14 update, with 432 hospitalizations. Reuters noted Pennsylvania is among the worst-hit states in the national outbreak.",
-    "ja": "ペンシルベニア州保健局は12月16日、ランカスター郡とミフリン郡のワクチン未接種住民2人がはしか関連で死亡したと確認し、2026年の州内死者は11人となった。確定感染者は46郡で1,961人と12月14日時点から31人増え、入院は432人。Reutersは同州が全国的な流行で最も被害の大きい州の一つだと伝えた。"
+    "en": "Pennsylvania's Department of Health confirmed on Dec. 16 two more measles-associated deaths, unvaccinated residents of Lancaster and Mifflin counties, bringing the state's 2026 toll to 11. Confirmed cases stand at 1,961 across 46 counties, up 31 since the Dec. 14 update, with 432 hospitalizations. Reuters noted Pennsylvania is among the worst-hit states in the national outbreak. The state health department reported 1,978 cases on Dec. 18, up 17 from the previous update, Reuters reported on Dec. 20.",
+    "ja": "ペンシルベニア州保健局は12月16日、ランカスター郡とミフリン郡のワクチン未接種住民2人がはしか関連で死亡したと確認し、2026年の州内死者は11人となった。確定感染者は46郡で1,961人と12月14日時点から31人増え、入院は432人。Reutersは同州が全国的な流行で最も被害の大きい州の一つだと伝えた。州保健局は18日、感染者が前回更新から17人増えて1,978人になったと発表した（ロイターが20日に報道）。"
    },
    "sources": [
     "Pennsylvania Department of Health",
     "Reuters",
-    "CIDRAP"
+    "CIDRAP",
+    "Reuters (Dec. 20)"
    ]
   },
   {
