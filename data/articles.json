@@ -1,6 +1,54 @@
 {
  "briefs": [
   {
+   "id": "japan-kyoto-strangling-attempt-arrest-dec20",
+   "region": "Asia",
+   "place": "Kyoto, Japan",
+   "field": "Crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Kyoto man, 31, arrested on suspicion of strangling cohabiting woman, 58; she survived",
+    "ja": "京都、同居女性（58）の首絞めた疑いで31歳男逮捕　女性は命に別状なし"
+   },
+   "sources": [
+    "ABC News (Dec. 20)",
+    "Kyoto Shimbun via Yahoo! News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "italy-orange-weather-alert-4-regions-dec20",
+   "region": "Europe",
+   "place": "Italy",
+   "field": "Weather",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Italy puts four regions on orange weather alert for Sunday, 11 on yellow, as Diane's rain spreads",
+    "ja": "イタリア、日曜に4州でオレンジ警報・11州で黄色警報　嵐ディアーヌの雨拡大",
+    "it": "Allerta arancione in quattro regioni e gialla in undici per domenica 20 dicembre"
+   },
+   "sources": [
+    "Protezione Civile via ilmeteo.net (Dec. 20)",
+    "MeteoLive (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-trump-eisenkot-meeting-tuesday-reported-dec20",
+   "region": "Middle East",
+   "place": "Washington, USA",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Trump-Eisenkot first meeting reported for Tuesday at Mar-a-Lago; no official confirmation (Axios chain)",
+    "ja": "トランプ氏とアイゼンコット氏の初会談、火曜にマールアラーゴでと報道　公式確認なし"
+   },
+   "sources": [
+    "Axios via Al-Bayan (Dec. 20, single-origin chain)"
+   ]
+  },
+  {
    "id": "germany-insa-poll-afd-29-dec20",
    "region": "Europe",
    "place": "Germany",
@@ -659,14 +707,16 @@
    "date": "2026-12-20",
    "tag": "ONGOING",
    "headline": {
-    "en": "Adelaide Test day 4: New Zealand declare at 329-8, setting Australia 351 to win",
-    "ja": "アデレード・テスト4日目、NZが329-8で宣言　豪州の勝利目標は351点"
+    "en": "Adelaide Test day 4 close: Australia 9-0 chasing 351 after NZ declare 329-8; Carey and Starc sent for scans",
+    "ja": "アデレード・テスト4日目終了、豪州9-0で351追う　NZは329-8で宣言、ケアリーとスタークは検査へ"
    },
    "sources": [
     "Reuters (Dec. 20)",
     "ESPNcricinfo (Dec. 20)",
     "cricket.com.au",
-    "NZ Herald (Dec. 20)"
+    "NZ Herald (Dec. 20)",
+    "cricket.com.au (Dec. 20)",
+    "ICC (Dec. 20)"
    ]
   },
   {
@@ -13076,9 +13126,98 @@
    ]
   }
  ],
- "edition": "2026-12-20 17:11 JST",
+ "edition": "2026-12-20 17:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "india-surat-warehouse-fire-9-dead-dec20",
+   "region": "Asia",
+   "place": "Surat, India",
+   "field": "Disaster",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nine workers suffocate in Surat furniture-warehouse fire; some outlets report 11 injured",
+    "ja": "インド・スラートの家具倉庫火災、労働者9人死亡　負傷11人との報道も",
+    "hi": "सूरत फर्नीचर गोदाम में आग, नौ मजदूरों की मौत"
+   },
+   "summary": {
+    "en": "A fire reported at 07:58 IST on Dec. 20 at Vovla Furniture in the RJD Textile Park at Ichhapore, Surat, killed nine workers who had been sleeping on the second floor; they were pulled out unconscious and confirmed dead at New Civil Hospital. Some outlets reported 11 injured. The cause was not established in the first reports.",
+    "ja": "12月20日午前7時58分（インド時間）、スラート市イッチャポール地区の繊維団地内にある家具店倉庫で火災が発生し、2階で寝ていた労働者9人が意識不明で救出されたが、搬送先の病院で死亡が確認された。負傷者11人と報じる媒体もある。出火原因は初期報道では明らかになっていない。"
+   },
+   "sources": [
+    "The Hindu (Dec. 20)",
+    "Economic Times (Dec. 20)",
+    "New Indian Express/PTI (Dec. 20)",
+    "IANS Hindi (Dec. 20)"
+   ]
+  },
+  {
+   "id": "ukraine-russia-311-drones-overnight-dec20",
+   "region": "Europe",
+   "place": "Ukraine",
+   "field": "War",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ukraine says Russia launched 311 drones overnight, 230 downed or jammed by morning",
+    "ja": "ウクライナ、ロシアが夜間にドローン311機発射と発表　230機を撃墜・妨害",
+    "uk": "Росія запустила 311 дронів за ніч, 230 збито або подавлено — Повітряні сили"
+   },
+   "summary": {
+    "en": "Ukraine's Air Force said Russia launched 311 Shahed, Gerbera and Parodiya drones overnight on Dec. 19-20, including 125 jet-powered, and that 230, including 110 jet-powered, had been shot down or jammed by 07:30 Kyiv time, with hits at 12 locations, debris at five and up to 60 still airborne when the tally was published. In Kharkiv's Osnovianskyi district, seven strikes damaged more than 50 private homes and injured 12 people including five children, local reports said; the Zaporizhzhia Saturday-evening toll rose to three dead and 25 injured.",
+    "ja": "ウクライナ空軍は12月19日夜から20日にかけてロシアがジェット推進型125機を含むドローン311機を発射し、キーウ時間午前7時30分までにジェット型110機を含む230機を撃墜または電子妨害したと発表した。12か所に着弾、5か所に破片が落下し、発表時点で最大60機がなお飛行中だった。ハルキウでは7回の攻撃で住宅50棟超が損傷し子ども5人を含む12人が負傷、ザポリージャの土曜夕の死傷者は死者3人・負傷25人に増えたと地元が報じた。"
+   },
+   "sources": [
+    "Ukrainian Air Force via Ukrainska Pravda (Dec. 20)",
+    "RBC-Ukraine (Dec. 20)",
+    "LB.ua (Dec. 20)"
+   ]
+  },
+  {
+   "id": "france-igpn-457-police-inquiries-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "France's police watchdog counts 457 judicial inquiries into officers since mid-September protests",
+    "ja": "仏警察監察、9月中旬以降の抗議で警官対象の司法調査457件",
+    "fr": "L'IGPN compte 457 enquêtes judiciaires visant des policiers depuis la mi-septembre"
+   },
+   "summary": {
+    "en": "IGPN director Stephane Hardouin told Le Monde in an interview published Dec. 19 that 457 judicial investigations involving police officers have been opened since the student and social protest movement began in mid-September: 237 handled directly by the IGPN and 220 by local ethics units under its authority, already above the 450 inquiries from the much longer gilets jaunes sequence. Of the IGPN's own files, 39 concern permanent, mutilating or perforating injuries; identified victims include 169 minors, 226 adults and 61 people of unrecorded age.",
+    "ja": "仏警察監察機関IGPNのアルドゥアン長官は12月19日付ル・モンドのインタビューで、9月中旬に始まった学生・社会抗議運動以降、警官を対象とする司法調査が457件開かれたと明らかにした。IGPN直接担当237件、傘下の地方倫理部門担当220件で、はるかに長かった黄色いベスト運動時の450件をすでに上回る。IGPN担当分うち39件は後遺症・切断・貫通を伴う重傷事案で、被害者は未成年169人、成人226人、年齢不明61人。"
+   },
+   "sources": [
+    "Le Monde (Dec. 19)",
+    "franceinfo (Dec. 19)",
+    "BFMTV (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-osaka-gurishita-honeytrap-4-arrested-dec20",
+   "region": "Asia",
+   "place": "Osaka, Japan",
+   "field": "Crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Osaka police arrest four aged 16-25 over alleged 'honey trap' robbery of man lured via SNS",
+    "ja": "大阪府警、「美人局」で男性から金奪った疑いで16〜25歳の男女4人逮捕"
+   },
+   "summary": {
+    "en": "Osaka prefectural police announced on Dec. 20 the arrest of four people aged 16 to 25, including a 16-year-old girl, on suspicion of robbery causing injury and kidnapping for profit. Police say the group lured a 29-year-old company employee via SNS to a hotel in Namba, Osaka, in the early hours of Dec. 1, threatened him, beat him with fists and an extendable baton-like object, and stole a bag containing a smartphone and 18,000 yen in cash, leaving him lightly injured. One of the four told police they had met under Dotonbori's Glico sign, the 'Guri-shita' hangout; pleas have not been disclosed.",
+    "ja": "大阪府警は12月20日、16歳の少女を含む16〜25歳の男女4人を強盗傷害と営利略取の疑いで逮捕したと発表した。4人は12月1日未明、SNSで誘い出した会社員男性（29）を大阪・難波のホテルに呼び出し脅迫した上、特殊警棒のようなものや拳で暴行し、スマートフォンと現金1万8000円入りのバッグを奪って軽傷を負わせた疑い。うち1人は道頓堀グリコ看板下の通称「グリ下」で知り合った仲間と話しており、認否は明らかにされていない。"
+   },
+   "sources": [
+    "Sankei (Dec. 20)",
+    "YTV/NTV News (Dec. 20)",
+    "FNN (Dec. 20)",
+    "MBS (Dec. 20)"
+   ]
+  },
   {
    "id": "us-senate-college-sports-act-71-27-dec20",
    "region": "North America",
@@ -14748,14 +14887,15 @@
     "ja": "スーダン・ニャラの市場と避難民キャンプにドローン攻撃、少なくとも10人死亡、同盟は120人死亡と主張"
    },
    "summary": {
-    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed.",
-    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。"
+    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed. Emergency Lawyers, via AFP on Dec. 20, put the football-ground toll at 13 civilians including four children; the 120 figure remains an alliance claim, and no single toll is independently confirmed.",
+    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。緊急弁護士団は12月20日、AFP経由でサッカー場の死者を子ども4人を含む民間人13人とした。120人という数字は同盟側の主張のままで、単一の死者数は独立に確認されていない。"
    },
    "sources": [
     "Sudan Tribune via Elhasel",
     "Radio Dabanga",
     "Darfur24",
-    "Sudan War Monitor"
+    "Sudan War Monitor",
+    "AFP via Tunisie Numerique (Dec. 20)"
    ]
   },
   {
