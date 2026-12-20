@@ -1,6 +1,89 @@
 {
  "briefs": [
   {
+   "id": "japan-saga-governor-turnout-dec20",
+   "region": "Asia",
+   "place": "Saga, Japan",
+   "field": "Politics / Election",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Saga governor election turnout reaches 40.25% by 14:00, over 15 points above last time; polls close 20:00",
+    "ja": "佐賀県知事選、午後2時時点の投票率40.25％　前回同時刻を15ポイント超上回る、午後8時締め切り"
+   },
+   "sources": [
+    "FNN (Dec. 20)",
+    "FBS (Dec. 20)"
+   ]
+  },
+  {
+   "id": "cuba-east-quake-m48-dec19",
+   "region": "North America",
+   "place": "Eastern Cuba",
+   "field": "Disaster / Earthquake",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Magnitude 4.8 quake shakes eastern Cuba on Dec. 19 evening; no damage or injuries in preliminary reports",
+    "ja": "キューバ東部でM4.8の地震、19日夜　初期報告では被害・けが人なし",
+    "es": "Sismo de magnitud 4,8 sacude el oriente de Cuba la noche del 19; sin danos ni heridos en informes preliminares"
+   },
+   "sources": [
+    "Canal del Sol (Dec. 19)",
+    "Cuba roundup citing USGS (Dec. 19)"
+   ]
+  },
+  {
+   "id": "brazil-northeast-oil-stains-dec19",
+   "region": "South America",
+   "place": "Paraiba, Rio Grande do Norte and Pernambuco coast, Brazil",
+   "field": "Environment",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil reports no new Northeast oil occurrences in 24 hours; records stand in nine municipalities",
+    "ja": "ブラジル北東部沿岸の油汚染、24時間で新たな発生なし　確認は9自治体",
+    "pt": "Governo nao registra novas ocorrencias de oleo no litoral do Nordeste em 24 horas; registros em nove municipios"
+   },
+   "sources": [
+    "gov.br / MMA (Dec. 19)",
+    "Radio Agencia Nacional (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-itoigawa-landslide-evacuation-dec20",
+   "region": "Asia",
+   "place": "Itoigawa, Niigata, Japan",
+   "field": "Disaster / Landslide",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Landslide blocks road in Itoigawa, Niigata; evacuation order for 36 households, 64 people, no injuries reported",
+    "ja": "新潟・糸魚川市歌地区で土砂崩れ、市道ふさぐ　36世帯64人に避難指示、けが人なし"
+   },
+   "sources": [
+    "FNN / NST (Dec. 20)",
+    "BSN via Yahoo (Dec. 20)",
+    "47NEWS (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-shizuoka-cyclist-critical-dec19",
+   "region": "Asia",
+   "place": "Shizuoka, Japan",
+   "field": "Accident",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Boy, 14, critical and unconscious after taxi hits his bicycle at Shizuoka crossing on Dec. 19 night",
+    "ja": "静岡市葵区で自転車の14歳男子中学生がタクシーにはねられ意識不明の重体、19日夜"
+   },
+   "sources": [
+    "FNN (Dec. 20)",
+    "Daiichi-TV / NNN (Dec. 20)"
+   ]
+  },
+  {
    "id": "japan-iyo-ehime-crossing-crash-dec20",
    "region": "Asia",
    "place": "Iyo, Ehime, Japan",
@@ -12584,22 +12667,6 @@
    ]
   },
   {
-   "id": "ecuador-elnino-emergency",
-   "region": "Americas",
-   "place": "Ecuador",
-   "date": "2026-12-15",
-   "tag": "OFFICIAL",
-   "headline": {
-    "en": "Ecuador 90-day national El Nino emergency: 63 dead, 234,838 affected",
-    "ja": "エクアドル、エルニーニョで90日間の国家緊急事態　63人死亡、23万4,838人に影響"
-   },
-   "sources": [
-    "EFE via Swissinfo",
-    "Infobae",
-    "La Republica EC"
-   ]
-  },
-  {
    "id": "mexico-us-tariff-talks",
    "region": "Americas",
    "place": "Mexico / United States",
@@ -12974,9 +13041,177 @@
    ]
   }
  ],
- "edition": "2026-12-20 15:41 JST",
+ "edition": "2026-12-20 16:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "drcongo-tedros-bunia-ebola-truce-dec19",
+   "region": "Africa",
+   "place": "Bunia, Ituri, DR Congo",
+   "field": "Health / Ebola",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "WHO chief reaches Bunia, says Ebola is controlled where there is no fighting and persists in conflict zones",
+    "ja": "WHO事務局長がブニア入り「戦闘のない地域ではエボラ制圧、紛争地では継続」　6か月以上の停戦訴え",
+    "fr": "Le chef de l'OMS a Bunia : Ebola maitrise hors des zones de conflit, persistant la ou l'on se bat",
+    "es": "El jefe de la OMS llega a Bunia: el ebola esta controlado donde no hay combates y persiste en zonas de conflicto"
+   },
+   "summary": {
+    "en": "WHO Director-General Tedros Adhanom Ghebreyesus arrived in Bunia on Dec. 19, his third visit to Congo since the Bundibugyo-virus Ebola outbreak was declared in May, and called on all sides to pause fighting and open humanitarian corridors. He said insecurity is the biggest obstacle to ending the fastest-growing Ebola outbreak on record, with more than 130 attacks on health facilities reported; the disease has killed about half of more than 13,000 people infected and has spread to eight provinces. He urged the UN Security Council to secure truces of at least six months; no truce had been confirmed.",
+    "ja": "WHOのテドロス事務局長は12月19日、5月にブンディブギョ型エボラ流行が宣言されてから3度目のコンゴ訪問でブニア入りし、全当事者に戦闘停止と人道回廊の開放を訴えた。治安悪化が、記録上最速で拡大する流行を終わらせる最大の障害だとし、医療施設への攻撃は130件超、感染者1万3,000人超の約半数が死亡、8州に広がっていると述べた。国連安保理には6か月以上の停戦確保を求めたが、停戦の合意は確認されていない。"
+   },
+   "sources": [
+    "AP via Korea Herald (Dec. 19-20)",
+    "AP via Manila Times (Dec. 20)",
+    "AsiaOne (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-senate-confirms-103-nominees-dec20",
+   "region": "North America",
+   "place": "Washington, USA",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate confirms 103 Trump nominees 50-47 in overnight vote before January majority flip",
+    "ja": "米上院、深夜投票でトランプ氏指名103人を50対47で承認　1月の多数派交代前に",
+    "es": "El Senado de EE. UU. confirma a 103 nominados de Trump por 50-47 en votacion nocturna"
+   },
+   "summary": {
+    "en": "The US Senate voted 50-47 just after midnight on Dec. 20 to confirm a package of 103 Trump nominees, including the CFPB director, two SEC members, five US attorneys, about 24 ambassadors and the National Counterterrorism Center director, ahead of Democrats taking a 56-44 Senate majority in January.",
+    "ja": "米上院は12月20日深夜過ぎ、トランプ大統領が指名した103人を50対47で一括承認した。消費者金融保護局（CFPB）局長、証券取引委員会（SEC）委員2人、連邦検事5人、大使約24人、国家テロ対策センター長官らが含まれる。1月に民主党が56対44で上院多数派となるのを前にした投票だった。"
+   },
+   "sources": [
+    "AP (Dec. 20)",
+    "PolicyQuant, S. Res. 979 detail (Dec. 20)"
+   ]
+  },
+  {
+   "id": "ecuador-elnino-emergency",
+   "region": "South America",
+   "place": "Ecuador",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Ecuador El Nino toll reaches 74 dead, 17 missing; 265,039 people impacted",
+    "ja": "エクアドル、エルニーニョ被害の死者74人・不明17人に　影響26万5,039人",
+    "es": "Ecuador: el fenomeno de El Nino deja 74 muertos y 17 desaparecidos; 265.039 personas afectadas"
+   },
+   "sources": [
+    "Infobae / EFE (Dec. 19)",
+    "El Universo (Dec. 19)"
+   ],
+   "field": "Disaster / El Nino",
+   "summary": {
+    "en": "Ecuador's disaster risk secretariat put the El Nino toll at 74 dead and 17 missing as of Dec. 18, reported Dec. 19, since the Aug. 29 red alert, with 265,039 people impacted, 141,887 directly affected, 70,745 homes affected and 307 destroyed. A contingency bonus was enabled for 57,511 families, worth more than 18.4 million US dollars, and the search for the 17 missing continued on Saturday.",
+    "ja": "エクアドルの災害リスク事務局によると、8月29日の警戒発令以降のエルニーニョ被害は12月18日時点で死者74人、不明17人となり、12月19日に報じられた。影響を受けた人は26万5,039人、直接の被災者は14万1,887人、住宅被害は7万745棟、うち307棟が全壊した。5万7,511世帯に総額1,840万米ドル超の支援金が用意され、不明17人の捜索が土曜も続いた。"
+   }
+  },
+  {
+   "id": "japan-asahi-hai-sehzade-dec20",
+   "region": "Asia",
+   "place": "Hanshin Racecourse, Japan",
+   "field": "Sport / Horse racing",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Sehzade wins Asahi Hai Futurity Stakes by two lengths in 1:33.7; 13th favourite Deep Remember second",
+    "ja": "朝日杯FSはシェフザーデが2馬身差快勝、1分33秒7　13番人気ディープリメンバー2着で3連単29万3,130円"
+   },
+   "summary": {
+    "en": "Second favourite Sehzade, ridden by Mirai Iwata, won the 78th Asahi Hai Futurity Stakes (G1, 2-year-olds, turf 1,600 m, 18 runners) at Hanshin on Dec. 20 in 1:33.7 on soft ground, two lengths clear of 13th favourite Deep Remember, with seventh favourite Karen Hou a nose back in third and favourite Blood Barrows 13th. The trifecta paid 293,130 yen; it was Sehzade's second win in three starts and a first G1 title for horse, jockey and trainer Kenji Nonaka in this race.",
+    "ja": "12月20日の阪神競馬場で行われた第78回朝日杯フューチュリティステークス（GⅠ、2歳、芝1600メートル、18頭立て、稍重）は、2番人気シェフザーデ（岩田望来騎手）が1分33秒7で2馬身差の快勝を収めた。2着は13番人気ディープリメンバー、ハナ差の3着に7番人気カレンハウ、1番人気ブラッドバローズは13着。3連単は29万3,130円。シェフザーデは3戦2勝でGⅠ初制覇、野中賢二調教師と岩田騎手も同レース初制覇となった。"
+   },
+   "sources": [
+    "Sanspo (Dec. 20 16:02)",
+    "Nikkan Gendai (Dec. 20)",
+    "Hochi Umatoku (Dec. 20)"
+   ]
+  },
+  {
+   "id": "korea-seoul-gwangjin-hall-fire-dec20",
+   "region": "Asia",
+   "place": "Gwangjin-gu, Seoul, South Korea",
+   "field": "Fire / Accident",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Fire at Seoul Gwangjin Culture and Arts Hall injures six, three taken to hospital",
+    "ja": "ソウル・広津文化芸術会館で火災、6人負傷し3人搬送　午前10時45分に鎮火",
+    "ko": "서울 광진문화예술회관 화재로 6명 부상, 3명 병원 이송"
+   },
+   "summary": {
+    "en": "A fire reported at about 08:37 on Dec. 20 at the Gwangjin Culture and Arts Hall in Jayang-dong, Seoul, injured six people, three of whom were taken to hospital, including a man in his 60s with breathing difficulty and a woman cleaner in her 50s with impaired consciousness. The main blaze was knocked down by 08:54 and fully extinguished at 10:45; the fire is believed to have started in a first-floor ceiling or piloti area and the cause is under investigation.",
+    "ja": "12月20日午前8時37分ごろ、ソウル市広津区紫陽洞の広津文化芸術会館で火災が発生し、6人が負傷、うち3人が病院に搬送された。60代男性が呼吸困難、50代女性清掃員が意識障害、40代女性が煙を吸ったという。火は午前8時54分にほぼ消し止められ、10時45分に完全に鎮火した。1階天井付近から出火したとみられ、原因を調べている。"
+   },
+   "sources": [
+    "Newsis via Naver (Dec. 20)",
+    "Yonhap (Dec. 20)"
+   ]
+  },
+  {
+   "id": "philippines-cpp-npa-holiday-ceasefire-dec20",
+   "region": "Asia",
+   "place": "Philippines",
+   "field": "Security",
+   "date": "2026-12-20",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Philippine communist rebels declare four-day unilateral holiday ceasefire; government reaction awaited",
+    "ja": "フィリピン共産党・新人民軍、年末年始に計4日間の一方的停戦を宣言　政府の反応は未確認"
+   },
+   "summary": {
+    "en": "The Communist Party of the Philippines and its armed wing the New People's Army said on Dec. 20 they will cease offensive operations from Dec. 25-26 and again from Dec. 31 to Jan. 1, 2027, marking the CPP's 58th anniversary on Dec. 26, while staying on active defence. The declaration is the group's own claim and compliance is unverified; Philippine military and defence officials' reaction had not been reported in the initial coverage.",
+    "ja": "フィリピン共産党とその武装組織・新人民軍は12月20日、12月25〜26日と12月31日〜2027年1月1日の計4日間、攻撃作戦を停止すると宣言した。12月26日の党創設58周年を記念するもので、防衛態勢は維持するという。これは組織側の主張で、履行は未確認。フィリピン軍・国防当局の反応は初期報道では伝えられていない。"
+   },
+   "sources": [
+    "GMA News (Dec. 20)",
+    "Kodao (Dec. 20)"
+   ]
+  },
+  {
+   "id": "germany-berlin-christmas-market-detention-dec19",
+   "region": "Europe",
+   "place": "Berlin, Germany",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Berlin police preventively detain 23-year-old over suspected Christmas-market plot; concrete plan unproven",
+    "ja": "ベルリン警察、クリスマスマーケット襲撃計画の疑いで23歳を予防拘束　具体的計画は未立証",
+    "de": "Berliner Polizei nimmt 23-Jaehrigen wegen Verdachts auf Anschlagsplan auf Weihnachtsmarkt in Praeventivgewahrsam"
+   },
+   "summary": {
+    "en": "Berlin police preventively detained a 23-year-old man on Dec. 19, the 10th anniversary of the 2016 Breitscheidplatz Christmas-market attack that killed 13, after he allegedly breached a ban on entering Christmas markets by visiting markets in Spandau and elsewhere. Custody of up to seven days was ordered and his phone is being examined; police confirmed the detention and ban breach, while a concrete attack plot remains unproven in the reporting.",
+    "ja": "ベルリン警察は12月19日、13人が死亡した2016年ブライトシャイト広場クリスマスマーケット襲撃から10年の日に、23歳の男を予防拘束した。男はクリスマスマーケットへの立ち入り禁止に違反してシュパンダウなどの市場を訪れた疑いがある。最大7日間の拘束が命じられ、携帯電話を調べている。警察は拘束と禁止違反を確認したが、具体的な襲撃計画は報道では立証されていない。"
+   },
+   "sources": [
+    "Sueddeutsche Zeitung / dpa (Dec. 19)",
+    "NZZ / dpa (Dec. 19)"
+   ]
+  },
+  {
+   "id": "uk-uniphyllin-recall-class1-dec18",
+   "region": "Europe",
+   "place": "United Kingdom",
+   "field": "Health / Medicine safety",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "UK escalates Uniphyllin asthma medicine recall to Class 1 after two reported deaths; causal link not established",
+    "ja": "英、喘息薬ユニフィリンの回収を最上位クラス1に格上げ　死亡報告2件、因果関係は未確認"
+   },
+   "summary": {
+    "en": "Britain's MHRA escalated the recall of two batches of Uniphyllin 200 mg prolonged-release tablets (10029464 and 10029465) to a Class 1 recall and National Patient Safety Alert on Dec. 18, after receiving five Yellow Card reports on Dec. 17 concerning patients prescribed or supplied theophylline, two involving fatalities. The regulator said there is insufficient evidence to establish whether the deaths were associated with the medicine or the quality defect, in which stability testing found faster-than-expected drug release; about 17,236 packs of the batches had been sold to pharmacies.",
+    "ja": "英医薬品・医療製品規制庁（MHRA）は12月18日、喘息薬ユニフィリン200mg徐放錠の2ロット（10029464、10029465）の回収を最上位のクラス1回収と国家患者安全警報に格上げした。12月17日に有効成分テオフィリンを処方・供給された患者に関する報告5件を受け、そのうち2件は死亡例だった。同庁は、死亡と薬剤や品質欠陥（想定より速い成分放出）との関連を立証する証拠は不十分だとしている。対象ロットは約1万7,236箱が薬局に販売されていた。"
+   },
+   "sources": [
+    "MHRA / GOV.UK (Dec. 18)",
+    "The Pharmacist (Dec. 19)"
+   ]
+  },
   {
    "id": "france-credit-mutuel-arkea-hacking-220m-dec19",
    "region": "Europe",
@@ -16871,16 +17106,17 @@
    "date": "2026-12-19",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Two killed as ICE train hits car at level crossing near Potsdam; about 120 on train unhurt",
-    "ja": "ポツダム近郊でICE列車が踏切の車と衝突、2人死亡　乗客約120人は無事"
+    "en": "Two killed as ICE train hits car near Potsdam; one Berlin-Hanover track reopened Dec. 20",
+    "ja": "ポツダム近郊でICE列車が車と衝突し2人死亡　ベルリン〜ハノーファー線の1線が20日に再開"
    },
    "summary": {
-    "en": "ICE 655 from Bonn to Berlin hit a car at a level crossing between Potsdam and Werder around midnight on Dec. 18-19; both occupants of the car died. None of the roughly 120 people on the train were injured, though the power car derailed and a key east-west route was blocked during pre-Christmas travel.",
-    "ja": "ボン発ベルリン行きICE655列車が12月18日深夜から19日にかけて、ポツダムとヴェルダーの間の踏切で車と衝突し、車の2人が死亡した。列車の約120人にけがはなかったが、動力車が脱線し、クリスマス前の東西主要路線が遮断された。"
+    "en": "ICE 655 from Bonn to Berlin hit a car at a level crossing between Potsdam and Werder around midnight on Dec. 18-19; both occupants of the car died. None of the roughly 120 people on the train were injured, though the power car derailed and a key east-west route was blocked during pre-Christmas travel. The derailed locomotive was re-railed on Saturday evening and one of the two Berlin-Hanover tracks reopened by Dec. 20, with Berlin-bound trains still diverted and delays of a few minutes reported.",
+    "ja": "ボン発ベルリン行きICE655列車が12月18日深夜から19日にかけて、ポツダムとヴェルダーの間の踏切で車と衝突し、車の2人が死亡した。列車の約120人にけがはなかったが、動力車が脱線し、クリスマス前の東西主要路線が遮断された。脱線した機関車は土曜夕方に復旧され、12月20日までにベルリン〜ハノーファー間の2線のうち1線が再開した。ベルリン方面は引き続き迂回運転で、数分の遅れが出ているという。"
    },
    "sources": [
     "Süddeutsche Zeitung (dpa)",
-    "NZZ (dpa)"
+    "NZZ (dpa)",
+    "Keystone-SDA / dpa (Dec. 20)"
    ]
   },
   {
@@ -26977,24 +27213,22 @@
    "region": "Americas",
    "place": "Ascension, Huancavelica, Peru",
    "field": "Disaster",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "tag": "ONGOING",
    "headline": {
-    "en": "Peru Huancavelica landslide toll rises to 21 dead, 13 missing; 60-day emergency declared",
-    "ja": "ペルー・ワンカベリカ土砂災害、死者21人に　13人不明、60日間の非常事態宣言",
-    "es": "Suben a 19 los muertos por deslizamiento en Huancavelica, Perú; 15 desaparecidos y 9 heridos"
+    "en": "Peru Huancavelica landslide deaths rise to 22, including eight minors; search continues",
+    "ja": "ペルー・ワンカベリカ土砂災害、死者22人に　未成年8人含む、捜索続く",
+    "es": "Suben a 22 los muertos por el deslizamiento en Huancavelica, Peru, entre ellos ocho menores"
    },
    "summary": {
-    "en": "The toll from the Dec. 16 mud-and-rock slide at Quinta Boliviana, Ascension, rose to 21 dead on Dec. 18, with 13 missing (COER figure; one report says 11), 9 injured, 190 people left homeless and 132 affected; 40 homes were destroyed and 40 declared uninhabitable. The government declared a 60-day state of emergency in Ascension by Supreme Decree 160-2026-PCM.",
-    "ja": "12月16日にアセンシオン地区キンタ・ボリビアーナで起きた土砂災害の死者は12月18日に21人、不明13人（COER発表、11人とする報道もあり）、負傷9人、住居を失った人190人、被災132人となった。住宅40棟が全壊、40棟が居住不能。政府は最高政令160-2026-PCMで60日間の非常事態を宣言した。"
+    "en": "The death toll from the Dec. 16 landslide at Quinta Boliviana, Ascension, Huancavelica, rose to 22, including eight minors, in an update reported Dec. 19, with several people still missing and search work continuing. Indeci counted 34 homes destroyed, five uninhabitable and 65 affected, with 250 metres of local road cut; a 60-day emergency was declared on Dec. 17. Missing-person counts differ between outlets, so no single missing figure is stated here.",
+    "ja": "12月16日にワンカベリカ県アセンシオン地区キンタ・ボリビアーナで起きた土砂災害の死者は、12月19日の更新で未成年8人を含む22人となり、複数の不明者の捜索が続いている。国家防災庁（Indeci）によると住宅34棟が全壊、5棟が居住不能、65棟が被害を受け、地方道250メートルが寸断された。12月17日に60日間の非常事態が宣言されている。不明者数は報道により異なるため、ここでは単一の数字を示さない。"
    },
    "sources": [
+    "La Republica (Dec. 19)",
+    "El Comercio (Dec. 19)",
     "EFE via ABC Color",
-    "EFE via Infobae",
-    "RPP (Dec. 18)",
-    "Andina (Dec. 18)",
-    "EFE via Swissinfo (Dec. 18)",
-    "Reuters (Dec. 18)"
+    "EFE via Infobae"
    ]
   },
   {
