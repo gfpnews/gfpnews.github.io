@@ -1,6 +1,150 @@
 {
  "briefs": [
   {
+   "id": "tsa-gateside-suspended-dec19",
+   "region": "North America",
+   "place": "United States",
+   "field": "Transport",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "TSA suspends Gateside program letting non-ticketed visitors reach gates, ahead of Christmas travel peak",
+    "ja": "米TSA、搭乗券なしで搭乗口まで入れる「ゲートサイド」をクリスマス繁忙期前に停止"
+   },
+   "sources": [
+    "Nexstar",
+    "Men's Journal"
+   ]
+  },
+  {
+   "id": "puebla-tapanko-raid-dec19",
+   "region": "North America",
+   "place": "Cuautlancingo, Puebla, Mexico",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Puebla prosecutors detain 16 men in raid on Tapanko nightclub, seize 441 bags of suspected drugs",
+    "ja": "メキシコ・プエブラ州、ナイトクラブ手入れで男16人拘束　薬物疑い441袋押収"
+   },
+   "sources": [
+    "Infobae",
+    "Milenio"
+   ]
+  },
+  {
+   "id": "dunedin-acid-spill-dec20",
+   "region": "Oceania",
+   "place": "Dunedin, New Zealand",
+   "field": "Accident/Environment",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "600-700 litres of sulphuric acid spill from truck closes part of State Highway 1 in Dunedin, no injuries",
+    "ja": "ダニーデンで硫酸600〜700リットル流出、国道1号一部閉鎖　負傷者なし"
+   },
+   "sources": [
+    "RNZ",
+    "1News"
+   ]
+  },
+  {
+   "id": "thailand-local-elections-dec20",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Elections",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Thailand holds local elections in 18 places on Sunday, voting 8 a.m.-5 p.m.",
+    "ja": "タイ、全国18カ所で地方選挙　日曜午前8時〜午後5時に投票"
+   },
+   "sources": [
+    "Siam Rath",
+    "Election Commission Kalasin"
+   ]
+  },
+  {
+   "id": "belgium-art-forgery-seizures-dec18",
+   "region": "Europe",
+   "place": "Liege, Belgium",
+   "field": "Culture/Crime",
+   "date": "2026-12-18",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Belgium seizes 5,500-6,500 artworks in suspected Picasso, Monet and Dali forgery network probe",
+    "ja": "ベルギー、ピカソ・モネ・ダリ等の贋作ネットワーク捜査で5,500〜6,500点を押収"
+   },
+   "sources": [
+    "Al Jazeera",
+    "EuroCrime"
+   ]
+  },
+  {
+   "id": "france-marital-duty-law-dec17",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Law/Society",
+   "date": "2026-12-17",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France definitively adopts law stating marriage creates no obligation to have sex; Assembly backed it 420-0",
+    "ja": "フランス「結婚は性行為の義務を生まない」法を最終採択　下院420対0"
+   },
+   "sources": [
+    "AFP/GMA Network",
+    "Firstpost"
+   ]
+  },
+  {
+   "id": "nz-tauranga-meth-223kg-dec19",
+   "region": "Oceania",
+   "place": "Tauranga, New Zealand",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "NZ Customs seizes 223 kg of methamphetamine worth NZ$66 million at Tauranga, a day after record 781 kg bust",
+    "ja": "NZ税関、タウランガで覚醒剤223kg（6,600万NZドル相当）押収　前日の記録的781kgに続き"
+   },
+   "sources": [
+    "1News",
+    "NZ Police/Customs"
+   ]
+  },
+  {
+   "id": "syria-undof-83-condemnation-dec20",
+   "region": "Middle East",
+   "place": "Syria",
+   "field": "Diplomacy",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Syria welcomes condemnation by 83 countries and organisations after 4 UNDOF peacekeepers killed near Mount Hermon",
+    "ja": "シリア、UNDOF平和維持要員4人死亡への83か国・機関の非難を歓迎"
+   },
+   "sources": [
+    "SANA/Al-Madina",
+    "Sky News Arabia"
+   ]
+  },
+  {
+   "id": "africa-cdc-ebola-13423-dec19",
+   "region": "Africa",
+   "place": "DR Congo / Kenya",
+   "field": "Health",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Africa CDC: Ebola outbreak passes 13,400 confirmed cases and 6,714 deaths at seven-month mark; Kenya eyes Dec. 23 all-clear",
+    "ja": "アフリカCDC「エボラ確認13,423人・死者6,714人」7か月経過　ケニアは12月23日に終息宣言見通し"
+   },
+   "sources": [
+    "The Eastleigh Voice",
+    "Kenyan Mirror"
+   ]
+  },
+  {
    "id": "germany-leipzig-dortmund-2-0-dec19",
    "region": "Europe",
    "place": "Leipzig, Germany",
@@ -12174,9 +12318,271 @@
    ]
   }
  ],
- "edition": "2026-12-20 09:41 JST",
+ "edition": "2026-12-20 10:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "hormuz-weather-closure-dec19",
+   "region": "Middle East",
+   "place": "Strait of Hormuz, Iran",
+   "field": "Energy/Transport",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran closes Strait of Hormuz to shipping until Sunday morning over 60 km/h winds and waves above 2.5 m",
+    "ja": "イラン、ホルムズ海峡を日曜朝まで閉鎖　風速60km・波高2.5m超の予報"
+   },
+   "summary": {
+    "en": "Hormozgan province authorities ordered the strait closed to maritime traffic from Saturday evening Dec. 19 until Sunday morning Dec. 20 under red and orange maritime warnings, IRNA and Mehr reported. Small boats and large-tonnage vessels are barred and port arrivals and departures suspended, with winds of about 60 km/h and waves above 2.5 m forecast.",
+    "ja": "イラン・ホルモズガーン州当局は12月19日夕から20日朝までホルムズ海峡の航行を禁止した。IRNAとメフル通信が伝えた。小型船から大型船まで対象で港湾の出入りも停止し、風速約60km、波高2.5m超が予報されている。"
+   },
+   "sources": [
+    "Anadolu Agency",
+    "Reuters",
+    "APA"
+   ]
+  },
+  {
+   "id": "australia-home-affairs-cyber-dec20",
+   "region": "Oceania",
+   "place": "Australia",
+   "field": "Technology/Security",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Australia's Home Affairs department takes services offline in cyber incident as attacks hit more than 60 organisations",
+    "ja": "豪内務省、サイバー事案で一部サービス停止　被害は60組織超に拡大"
+   },
+   "summary": {
+    "en": "The Department of Home Affairs said Sunday morning it was responding to a cyber incident affecting a limited number of non-core online services and had taken some forms and portals offline as a precaution. More than 60 Australian organisations have been affected in recent weeks; Aldi confirmed a Saturday incident in internal and supplier systems with no customer data affected, while Kmart told customers Friday their names, emails, order numbers and purchases were accessed via third-party platform Yotpo.",
+    "ja": "豪内務省は日曜朝、非中核のオンラインサービスに影響するサイバー事案に対応し、予防措置として一部のフォームとポータルを停止したと発表した。過去数週間で被害は60組織超。Aldiは土曜に内部・仕入先システムの事案を確認し顧客データへの影響はないとし、Kmartは金曜、第三者基盤Yotpo経由で氏名・メール・注文番号・購入履歴がアクセスされたと顧客に通知した。"
+   },
+   "sources": [
+    "The Guardian",
+    "AAP"
+   ]
+  },
+  {
+   "id": "seahawks-eagles-25-17-dec19",
+   "region": "North America",
+   "place": "Philadelphia, USA",
+   "field": "Sports",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Seahawks rally from 17-9 down to beat Eagles 25-17, improve to 9-5 and eliminate Philadelphia from playoffs",
+    "ja": "シーホークス、17-9から逆転しイーグルスに25-17勝利　フィラデルフィアはプレーオフ敗退決定"
+   },
+   "summary": {
+    "en": "Sam Darnold threw second-half touchdown passes to Jaxon Smith-Njigba (15 yards) and Cooper Kupp (4 yards) as Seattle scored the final 16 points. DeVonta Smith's 73-yard touchdown had given Philadelphia a 17-9 third-quarter lead; the Eagles fell to 4-10.",
+    "ja": "サム・ダーノルドが後半にジャクソン・スミス＝ンジグバ（15ヤード）とクーパー・カップ（4ヤード）へTDパスを通し、シアトルが最後の16点を奪った。デボンタ・スミスの73ヤードTDで第3Qに17-9とリードしたフィラデルフィアは4勝10敗で敗退が決まった。"
+   },
+   "sources": [
+    "theScore/AP",
+    "NBC Sports"
+   ]
+  },
+  {
+   "id": "us-drug-boat-survivors-dec19",
+   "region": "North America",
+   "place": "Eastern Pacific, off Colombia",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Three people survive US strike on alleged drug boat in eastern Pacific, rescued by commercial ship Polar Chile",
+    "ja": "東太平洋で米軍が攻撃した麻薬密輸疑いの船から3人生存　商船ポーラー・チリが救助"
+   },
+   "summary": {
+    "en": "US Southern Command said Joint Task Force Western Hemisphere struck a low-profile vessel on established narco-trafficking routes on Dec. 18 and notified the Coast Guard for search and rescue. The Polar Chile found the three in stable condition; they were transferred to Coast Guard cutter Spencer for coordination with Colombia, nationalities unconfirmed.",
+    "ja": "米南方軍は12月18日、既知の麻薬密輸ルートを航行していた低姿勢船を攻撃し、沿岸警備隊に捜索救助を要請したと発表した。商船ポーラー・チリが安定した状態の3人を発見し、沿岸警備隊カッター「スペンサー」へ移送、コロンビアと調整中。国籍は未確認。"
+   },
+   "sources": [
+    "The Straits Times",
+    "Washington Examiner"
+   ]
+  },
+  {
+   "id": "sonora-bus-crash-dec19",
+   "region": "North America",
+   "place": "Hermosillo-Guaymas, Sonora, Mexico",
+   "field": "Disaster/Transport",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bus overturns on Hermosillo-Guaymas highway killing 5, including a child, injuring about 36 of 44 passengers",
+    "ja": "メキシコ・ソノラ州でバス横転、子ども含む5人死亡　乗客44人中約36人負傷"
+   },
+   "summary": {
+    "en": "An Ejecutivos Nayar bus travelling Tijuana-Tepic overturned at km 157 of federal highway Mexico 15, about 30 km north of Guaymas, on Saturday morning. Early counts rose from 4 dead and 25 injured to 5 dead and about 36 injured; a tyre blowout was reported but the cause remains under investigation.",
+    "ja": "ティフアナ発テピク行きのバスが土曜午前、連邦道メキシコ15号線157キロ地点、グアイマス北約30キロで横転した。死者は大人4人と子ども1人の計5人、負傷者は約36人（初期報道は25人）。タイヤ破裂が伝えられるが原因は調査中。"
+   },
+   "sources": [
+    "La Jornada",
+    "Quinto Poder"
+   ]
+  },
+  {
+   "id": "river-plate-trofeo-campeones-dec19",
+   "region": "South America",
+   "place": "Cordoba, Argentina",
+   "field": "Sports",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "River Plate rout Belgrano 4-0 in Cordoba to win Trofeo de Campeones, their 74th title",
+    "ja": "リーベル・プレート、ベルグラーノに4-0大勝しトロフェオ・デ・カンペオーネス優勝　通算74冠目"
+   },
+   "summary": {
+    "en": "Sebastian Driussi (32'), Thiago Almada (53'), Gonzalo Montiel (61') and Angel Correa (77') scored at Estadio Mario Alberto Kempes in the final between the Apertura and Clausura winners. It was River's second title in seven days under Leonardo Ponzio.",
+    "ja": "エスタディオ・マリオ・アルベルト・ケンペスでドリウッシ（32分）、アルマダ（53分）、モンティエル（61分）、コレア（77分）が得点した。レオナルド・ポンシオ監督の下で7日間で2冠目となった。"
+   },
+   "sources": [
+    "ESPN",
+    "La Nacion"
+   ]
+  },
+  {
+   "id": "once-caldas-copa-colombia-dec19",
+   "region": "South America",
+   "place": "Manizales, Colombia",
+   "field": "Sports",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Once Caldas beat America de Cali 1-0, win Copa Colombia final 4-3 on penalties for first cup title",
+    "ja": "オンセ・カルダス、アメリカ・デ・カリに1-0、PK戦4-3でコパ・コロンビア初優勝"
+   },
+   "summary": {
+    "en": "Dayro Moreno scored at 45+2' at Palogrande to level the aggregate 1-1 after America's 1-0 first-leg win, and Juan Pablo Patino converted the decisive penalty in a 4-3 shootout, ending a 16-year title drought.",
+    "ja": "パログランデでダイロ・モレノが45+2分に得点し合計1-1に戻した。PK戦はパティーニョが決勝弾を決め4-3。16年間の無冠に終止符を打った。"
+   },
+   "sources": [
+    "Noticias Caracol",
+    "El Espectador"
+   ]
+  },
+  {
+   "id": "vietnam-fake-shipper-scam-dec19",
+   "region": "Asia",
+   "place": "Son La, Vietnam",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Vietnam police say fake-shipper scam ring arrested 29, stole hundreds of billions of dong from thousands",
+    "ja": "ベトナム警察、配達員装う詐欺組織29人逮捕　被害は数千人・数千億ドン規模"
+   },
+   "summary": {
+    "en": "Son La police announced Dec. 19 they had broken up a ring impersonating delivery workers, arresting 29 suspects led by three brothers who had previously worked for scam groups in Cambodia. Thousands of victims nationwide lost an estimated hundreds of billions of dong; searches seized over 6.7 billion dong, 1 car and 107 phones.",
+    "ja": "ソンラ省警察は12月19日、配達員を装う詐欺組織を摘発し、カンボジアの詐欺集団で働いていた三兄弟を中心とする29人を逮捕したと発表した。全国で数千人が被害に遭い被害総額は数千億ドン規模と推定され、67億ドン超、車1台、携帯電話107台を押収した。"
+   },
+   "sources": [
+    "Tuoi Tre",
+    "VOV"
+   ]
+  },
+  {
+   "id": "indonesia-papua-rp12t-dec19",
+   "region": "Asia",
+   "place": "Jakarta / Papua, Indonesia",
+   "field": "Politics/Recovery",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Indonesia allocates Rp1.2 trillion to repair hospitals, schools and homes in five Papua provinces",
+    "ja": "インドネシア、パプア5州の病院・学校・住宅復旧に1.2兆ルピア"
+   },
+   "summary": {
+    "en": "Vice President Andi Amran Sulaiman said after a Dec. 19 meeting in Jakarta that Rp1.2 trillion is allocated to recover damaged hospitals, schools, homes and other facilities across five Papua provinces, with a further Rp1.9 trillion for roads across six provinces. Reports note it is not yet clarified how the figure relates to an earlier Rp796 billion recovery allocation.",
+    "ja": "アンディ・アムラン・スライマン副大統領は12月19日、パプア5州の病院・学校・住宅等の復旧に1.2兆ルピア、6州の道路向けに1.9兆ルピアを割り当てると述べた。先行する7,960億ルピアとの関係は未説明と報じられている。"
+   },
+   "sources": [
+    "Validnews",
+    "AFU.id"
+   ]
+  },
+  {
+   "id": "philippines-vp-senator-dec20",
+   "region": "Asia",
+   "place": "Manila, Philippines",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Senators say Marcos likely to name a senator as new Philippine VP, possibly sworn in Dec. 23",
+    "ja": "フィリピン新副大統領に上院議員か　23日就任の可能性、上院議員ら"
+   },
+   "summary": {
+    "en": "Senators Panfilo Lacson and JV Ejercito said Dec. 19 that President Ferdinand Marcos Jr. is considering a senator to succeed ousted Vice President Sara Duterte, with a nominee potentially confirmed and sworn in on Dec. 23 alongside ratification of the proposed P7.2 trillion 2027 budget. No nominee has been announced.",
+    "ja": "ラクソン、エヘルシト両上院議員は12月19日、マルコス大統領が罷免されたサラ・ドゥテルテ副大統領の後任に上院議員を検討しており、2027年予算案7.2兆ペソの批准と同じ12月23日に承認・就任する可能性があると述べた。候補者は未発表。"
+   },
+   "sources": [
+    "OneNews.PH",
+    "The Manila Times"
+   ]
+  },
+  {
+   "id": "west-bengal-draft-roll-dec19",
+   "region": "Asia",
+   "place": "West Bengal, India",
+   "field": "Elections",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "West Bengal draft electoral roll for 2027 lists 68,579,109 electors",
+    "ja": "西ベンガル州、2027年選挙人名簿案に6,857万9,109人"
+   },
+   "summary": {
+    "en": "The Election Commission released West Bengal's draft roll on Dec. 19 listing 68,579,109 electors: 35,085,391 men, 33,492,493 women and 1,225 third-gender voters. South 24 Parganas has the most at 7.622 million; the draft is not final and corrections remain possible.",
+    "ja": "選挙委員会は12月19日、西ベンガル州の選挙人名簿案を公表し、登録者は6,857万9,109人（男性3,508万5,391人、女性3,349万2,493人、第三の性1,225人）。最多は南24パルガナス地区の762万2,000人で、名簿案は確定ではない。"
+   },
+   "sources": [
+    "Times of India",
+    "Today News Hours"
+   ]
+  },
+  {
+   "id": "earthshot-sydney-2027-dec19",
+   "region": "Oceania",
+   "place": "Sydney, Australia",
+   "field": "Environment",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sydney named 2027 Earthshot Prize host, first time in Australia; five winners to get 1 million pounds each",
+    "ja": "2027年アースショット賞、シドニー開催決定　豪州初、受賞5件に各100万ポンド"
+   },
+   "summary": {
+    "en": "Prince William announced Dec. 19 that Sydney will host the 2027 Earthshot Prize, its first edition in Australia after London, Boston, Singapore, Cape Town, Rio de Janeiro and Mumbai. Five winners will receive 1 million pounds each to scale environmental solutions, with a focus on Australia, New Zealand and the Pacific Islands.",
+    "ja": "ウィリアム王子は12月19日、2027年アースショット賞をシドニーで開催すると発表した。豪州では初で、受賞5件に各100万ポンドが贈られ、豪州・NZ・太平洋島嶼に焦点が当たる。"
+   },
+   "sources": [
+    "The Earthshot Prize",
+    "Reuters"
+   ]
+  },
+  {
+   "id": "gerasimov-nato-300k-claim-dec19",
+   "region": "Europe",
+   "place": "Moscow, Russia",
+   "field": "Conflict",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Russia's Gerasimov claims NATO could mass 300,000 troops near Russia in a month, 800,000 in six, without evidence",
+    "ja": "ロシア参謀総長「NATOは1か月で30万人、6か月で80万人集結可能」根拠示さず"
+   },
+   "summary": {
+    "en": "Chief of the General Staff Valery Gerasimov told foreign military attaches on Dec. 18 that NATO could concentrate up to 300,000 troops near Russia's western borders within one month and up to 800,000 within six months, and claimed Britain and other NATO states are developing measures to blockade Kaliningrad. He provided no evidence; ISW assessed the statements may lay groundwork for future Russian aggression, an assessment rather than a finding.",
+    "ja": "ロシア軍参謀総長ゲラシモフは12月18日、NATOはロシア西部国境付近に1か月で最大30万人、6か月で最大80万人を集結でき、英国などがカリーニングラード封鎖策を検討していると主張した。根拠は示されておらず、ISWの評価は確定事実ではない。"
+   },
+   "sources": [
+    "Today.Az/DW",
+    "Mezha/ISW",
+    "FOR.GE"
+   ]
+  },
   {
    "id": "sudan-nyala-drone-markets-dec19",
    "region": "Africa",
