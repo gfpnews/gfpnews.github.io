@@ -1,6 +1,39 @@
 {
  "briefs": [
   {
+   "id": "indonesia-bandung-flood-5083-dec20",
+   "region": "Asia",
+   "place": "Dayeuhkolot, Indonesia",
+   "field": "disaster",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Bandung flooding affects 5,083 people from 2,836 households in Dayeuhkolot (single outlet)",
+    "ja": "バンドゥン洪水、ダユフコロットで2836世帯5083人に影響（単一媒体）"
+   },
+   "summary": {},
+   "sources": [
+    "ANTARA / BPBD Bandung (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-nba-lakers-hawks-dec19-finals",
+   "region": "North America",
+   "place": "Denver / Atlanta, United States",
+   "field": "sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "NBA Dec. 19 late finals: Lakers beat Nuggets 114-106, Hawks beat Magic 99-91",
+    "ja": "NBA12月19日、レイカーズがナゲッツに114対106、ホークスがマジックに99対91"
+   },
+   "summary": {},
+   "sources": [
+    "The State (Dec. 19)",
+    "Footipedia scores (Dec. 19)"
+   ]
+  },
+  {
    "id": "china-anhui-snow-water-routes-closed-dec20",
    "region": "Asia",
    "place": "Anhui, China",
@@ -13159,9 +13192,132 @@
    ]
   }
  ],
- "edition": "2026-12-20 18:11 JST",
+ "edition": "2026-12-20 18:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "india-indigo-1000-leap-engines-dec19",
+   "region": "Asia",
+   "place": "India",
+   "field": "business",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "IndiGo board approves record order for more than 1,000 LEAP-1A engines for 510 Airbus jets",
+    "ja": "インディゴ取締役会、エアバス510機向けLEAP-1Aエンジン1000基超の記録的発注を承認",
+    "hi": "इंडिगो बोर्ड ने 510 एयरबस विमानों के लिए 1,000 से अधिक LEAP-1A इंजनों के रिकॉर्ड ऑर्डर को मंजूरी दी"
+   },
+   "summary": {
+    "en": "InterGlobe Aviation said its board on Dec. 19 approved executing CFM agreements to buy more than 1,000 LEAP-1A engines for 510 Airbus A320neo-family aircraft, the largest single LEAP order ever, plus a dedicated engine maintenance facility in Bengaluru. The financial value was not disclosed.",
+    "ja": "インディゴを運営するインターグローブ・アビエーションは、12月19日の取締役会で、エアバスA320neo系510機向けにLEAP-1Aエンジン1000基超を購入するCFMとの契約締結を承認したと発表した。LEAP単一発注としては過去最大で、ベンガルールに専用エンジン整備施設も設ける。金額は非公表。"
+   },
+   "sources": [
+    "Economic Times (Dec. 19-20)",
+    "CNBC-TV18 (Dec. 19-20)",
+    "Business Today (Dec. 19-20)"
+   ]
+  },
+  {
+   "id": "brazil-lula-christmas-pardon-excludes-bolsonaro-dec20",
+   "region": "South America",
+   "place": "Brasilia, Brazil",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Lula Christmas pardon to again exclude Bolsonaro and Jan. 8 convicts, now also gang members",
+    "ja": "ルーラ大統領のクリスマス恩赦、ボルソナロ氏と1月8日事件受刑者を再び除外　ギャング構成員も追加",
+    "pt": "Indulto de Natal de Lula deve excluir novamente Bolsonaro e condenados do 8 de Janeiro, e agora também faccionados"
+   },
+   "summary": {
+    "en": "Folha de S.Paulo reported on Dec. 20 that Brazil will publish the Christmas indult in coming days on 2025 terms, excluding those convicted over the Jan. 8, 2023 attacks and the 2022 coup plot, including former president Jair Bolsonaro, and adding bars on ultraviolent criminal organisations, militias and paramilitaries under the Anti-Faction Law. The pardon can reach non-violent sentences of up to eight years after a required fraction is served; the decree itself is not yet published.",
+    "ja": "フォーリャ・デ・サンパウロは12月20日、ブラジル政府が近くクリスマス恩赦を2025年と同条件で公布し、2023年1月8日の襲撃と2022年のクーデター計画の受刑者（ボルソナロ前大統領を含む）を除外し、反派閥法に基づき凶悪犯罪組織・民兵・準軍事組織も新たに除外すると報じた。恩赦は非暴力犯罪で刑期8年以下、所定割合を服役した場合が対象。政令自体は未公布。"
+   },
+   "sources": [
+    "Folha de S.Paulo via UOL (Dec. 20)"
+   ]
+  },
+  {
+   "id": "mexico-city-motorcyclist-six-pedestrians-dec19",
+   "region": "North America",
+   "place": "Mexico City, Mexico",
+   "field": "accident",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Motorcyclist, 26, dies after hitting six pedestrians in Mexico City; girl, 9, among injured",
+    "ja": "メキシコ市でバイクが歩行者6人をはね、26歳運転者が死亡　9歳女児ら負傷",
+    "es": "Motociclista de 26 años muere tras atropellar a seis peatones en Ciudad de México; una niña de 9 entre los heridos"
+   },
+   "summary": {
+    "en": "A speeding delivery motorcyclist lost control at Avenida 608 and Avenida 412 in Gustavo A. Madero on Dec. 19, hitting six people including a nine-year-old girl and women aged 23, 27 and 37, then died striking a post, city security officials said. The crowd had gathered during a roughly three-hour Metro Line B suspension, restored at 19:25.",
+    "ja": "メキシコ市グスタボ・A・マデロ区で12月19日、速度を出した配達バイクが制御を失い、9歳女児や23・27・37歳の女性ら6人をはね、運転者の26歳男性は柱に衝突して死亡したと市治安当局が発表した。現場には約3時間の地下鉄B線運休（19時25分復旧）で人が集まっていた。"
+   },
+   "sources": [
+    "La Jornada (Dec. 19)",
+    "La Razon de Mexico (Dec. 19)"
+   ]
+  },
+  {
+   "id": "canada-qatar-free-trade-consultation-dec19",
+   "region": "North America",
+   "place": "Ottawa, Canada",
+   "field": "trade",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Canada opens public consultation on potential Qatar free-trade deal, submissions to Jan. 18",
+    "ja": "カナダ、カタールとの自由貿易協定の可能性で意見公募開始　1月18日まで"
+   },
+   "summary": {
+    "en": "Global Affairs Canada opened a public consultation on Dec. 19 on a potential Canada-Qatar comprehensive economic partnership agreement, running to Jan. 18, 2027. Canada-Qatar merchandise trade was C$355 million in 2025 and a foreign-investment protection agreement was signed on Nov. 24; no tariffs change yet.",
+    "ja": "カナダ外務省は12月19日、カタールとの包括的経済連携協定の可能性について2027年1月18日までの意見公募を開始した。2025年のカナダ・カタール物品貿易は3億5500万カナダドルで、11月24日には投資保護協定が署名された。関税の変更はまだない。"
+   },
+   "sources": [
+    "Global Affairs Canada (Dec. 19)",
+    "Canada Gazette notice (Dec. 19)"
+   ]
+  },
+  {
+   "id": "gaza-two-killed-deir-al-balah-dec20",
+   "region": "Middle East",
+   "place": "Deir al-Balah, Gaza",
+   "field": "war",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two Palestinians killed south of Deir al-Balah on Dec. 20; third dies of Saturday wounds",
+    "ja": "ガザ中部デイル・アルバラフ南方で20日にパレスチナ人2人死亡　土曜の負傷者1人も死亡",
+    "ar": "مقتل فلسطينيين جنوب دير البلح في 20 ديسمبر ووفاة ثالث متأثرا بجراح السبت"
+   },
+   "summary": {
+    "en": "Medical sources told WAFA and Anadolu that two Palestinians were killed near Abu Holi, south of Deir al-Balah, early on Dec. 20 and another person was wounded retrieving bodies, while Osama Kamal Siam, 33, died in Gaza City of wounds from a strike the previous day. The reports are distinct from the Dec. 19 Khan Younis toll carried earlier.",
+    "ja": "医療関係者はWAFAとアナドル通信に対し、12月20日未明にデイル・アルバラフ南方のアブ・ホリ付近でパレスチナ人2人が死亡し、遺体収容中に1人が負傷したと語った。ガザ市では前日の攻撃で負傷した33歳の男性が死亡した。前日のハンユニスの死者数とは別の事案。"
+   },
+   "sources": [
+    "WAFA (Dec. 20)",
+    "Anadolu (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-jeffries-first-100-hours-agenda-dec19",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Jeffries unveils first-100-hours agenda: reverse Medicaid cuts, end Iran war, repeal Trump tariffs",
+    "ja": "ジェフリーズ氏、最初の100時間の計画発表　メディケイド削減撤回・イラン戦争終結・関税撤廃"
+   },
+   "summary": {
+    "en": "House Democratic leader Hakeem Jeffries, set to become speaker when the new Congress convenes on Jan. 3, laid out a 15-point plan on a private Dec. 18 caucus call reported Dec. 18-19: the first 100 hours on reversing Medicaid cuts, ending the Iran war and repealing Trump tariffs, the first month on health-care credits, a stock-trading ban and an AI bill of rights, and 100 days including SNAP reversal and a $35 insulin cap.",
+    "ja": "1月3日の新議会で下院議長就任が見込まれる民主党のジェフリーズ院内総務は、12月18日の非公開議員総会で15項目の計画を示したと報じられた。最初の100時間でメディケイド削減の撤回、イラン戦争の終結、トランプ関税の撤廃、最初の1か月で医療税額控除や株式取引禁止、AI権利章典、100日でSNAP削減撤回とインスリン月35ドル上限などを掲げる。"
+   },
+   "sources": [
+    "Associated Press (Dec. 18-19)"
+   ]
+  },
   {
    "id": "us-senate-blocks-ndaa-fisa-renewed-dec20",
    "region": "North America",
@@ -15067,12 +15223,12 @@
    "date": "2026-12-20",
    "tag": "OFFICIAL",
    "headline": {
-    "en": "Karuizawa sees December-record 21 cm snow in 12 hours; Kanto expressway closures may last into Dec. 21",
-    "ja": "軽井沢12時間で21センチ、12月の観測史上1位　関東の高速通行止めは21日まで続く恐れ"
+    "en": "Tokyo sees first snow 14 days early as Karuizawa reaches December-record 24 cm in 12 hours",
+    "ja": "東京都心で平年より14日早い初雪　軽井沢は12時間24センチで12月の記録"
    },
    "summary": {
-    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00. ANA cancelled 10 domestic flights centred on Haneda by about 14:00 on Dec. 20, affecting about 2,300 people, and central Tokyo had fallen to 3.5C by 14:00 as cold air strengthened. By 15:00 on Dec. 20 Karuizawa had 21 cm of snow and Suwa 8 cm, and the JMA issued heavy-snow warnings for Nagano and, after 16:00, Tochigi; Karuizawa's 21 cm in 12 hours was a December record, and Mito saw its first snow. NEXCO Central Japan warned at 15:00 that preventive closures on six expressways and nine sections might take a long time to lift and could continue into Dec. 21, with snow stronger than forecast in Nagano and Yamanashi.",
-    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。 全日空は20日午後2時ごろまでに羽田発着を中心に国内線10便の欠航を決め、約2,300人に影響が出た。都心の気温は同午後2時に3.5度まで下がった。20日15時時点で軽井沢21センチ、諏訪8センチの積雪となり、気象庁は長野県に続き16時すぎに栃木県にも大雪警報を発表した。軽井沢の12時間21センチは12月として観測史上1位で、水戸では初雪を観測した。ネクスコ中日本は15時、高速6路線9区間の予防的通行止め解除まで長時間を要し、21日まで続く可能性があると警告した。長野・山梨では降雪が予想より強まっている。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00. ANA cancelled 10 domestic flights centred on Haneda by about 14:00 on Dec. 20, affecting about 2,300 people, and central Tokyo had fallen to 3.5C by 14:00 as cold air strengthened. By 15:00 on Dec. 20 Karuizawa had 21 cm of snow and Suwa 8 cm, and the JMA issued heavy-snow warnings for Nagano and, after 16:00, Tochigi; Karuizawa's 21 cm in 12 hours was a December record, and Mito saw its first snow. NEXCO Central Japan warned at 15:00 that preventive closures on six expressways and nine sections might take a long time to lift and could continue into Dec. 21, with snow stronger than forecast in Nagano and Yamanashi. The JMA observed the first snow in central Tokyo just after 17:30 on Dec. 20, 14 days earlier than normal and the first December first-snow since 2024; by then Karuizawa had reached 24 cm in 12 hours, a December record, and heavy-snow warnings covered Nagano and Tochigi, with up to 8 cm forecast in southern Kanto lowlands and 20 cm in the mountains in the 24 hours to the evening of Dec. 21 (Asahi/Kyodo/KBC, Dec. 20).",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。 全日空は20日午後2時ごろまでに羽田発着を中心に国内線10便の欠航を決め、約2,300人に影響が出た。都心の気温は同午後2時に3.5度まで下がった。20日15時時点で軽井沢21センチ、諏訪8センチの積雪となり、気象庁は長野県に続き16時すぎに栃木県にも大雪警報を発表した。軽井沢の12時間21センチは12月として観測史上1位で、水戸では初雪を観測した。ネクスコ中日本は15時、高速6路線9区間の予防的通行止め解除まで長時間を要し、21日まで続く可能性があると警告した。長野・山梨では降雪が予想より強まっている。 気象庁は20日17時半すぎ、東京都心で平年より14日早い初雪を観測したと発表した。12月の初雪は2024年以来2年ぶり。軽井沢の12時間降雪量は24センチに達し12月の記録となり、長野・栃木に大雪警報、21日夕までの24時間予想は関東南部平地8センチ、山地20センチ（朝日・共同・KBC、12月20日）。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
@@ -15087,7 +15243,9 @@
     "Asahi Shimbun (Dec. 20)",
     "Japan Weather Association tenki.jp (Dec. 20)",
     "JMA via KHB (Dec. 20)",
-    "Kyoto Shimbun / NEXCO Central Japan (Dec. 20)"
+    "Kyoto Shimbun / NEXCO Central Japan (Dec. 20)",
+    "Asahi Shimbun (Dec. 20)",
+    "Kyodo via 47NEWS (Dec. 20)"
    ]
   },
   {
@@ -15865,12 +16023,13 @@
     "ja": "ディアスカネル大統領「約70年で最も深刻な脅威」、米国の干渉を拒否"
    },
    "summary": {
-    "en": "Closing a National Assembly plenary on Dec. 19, President Miguel Diaz-Canel said the most serious threats in almost 70 years of revolution hang over Cuba and that there is no basis for any US aggression. Havana says it does not want confrontation and remains willing to resolve differences through dialogue, days after Washington sanctioned 11 Cuban entities and five people.",
+    "en": "Closing a National Assembly plenary on Dec. 19, President Miguel Diaz-Canel said the most serious threats in almost 70 years of revolution hang over Cuba and that there is no basis for any US aggression. Havana says it does not want confrontation and remains willing to resolve differences through dialogue, days after Washington sanctioned 11 Cuban entities and five people. Diaz-Canel added on Dec. 19 that any attacker would find \"hell on Earth\", that Havana does not want military confrontation and remains willing to dialogue, while Trump predicted on Dec. 18 something \"very dramatic and positive\" in Cuba within two years (AFP, Dec. 19).",
     "ja": "キューバのディアスカネル大統領は12月19日、国民議会本会議の閉会にあたり、革命以来約70年で最も深刻な脅威に直面していると警告し、米国のいかなる侵略にも根拠はないと述べた。対話による解決の用意はあるとしつつ、他国の「後見」は受け入れないと強調した。"
    },
    "sources": [
     "teleSUR / Cubadebate",
-    "La Jornada"
+    "La Jornada",
+    "AFP via Straits Times (Dec. 19)"
    ]
   },
   {
