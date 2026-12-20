@@ -1,6 +1,41 @@
 {
  "briefs": [
   {
+   "id": "brazil-teen-electrocuted-christmas-decoration-dec18",
+   "region": "South America",
+   "place": "Governador Celso Ramos, Brazil",
+   "field": "society",
+   "date": "2026-12-18",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Boy, 16, electrocuted by Christmas decoration in Santa Catarina; city says contractor handled safety",
+    "ja": "ブラジル南部で16歳がクリスマス装飾で感電死　市は安全は請負業者の責任と説明",
+    "pt": "Adolescente de 16 anos morre eletrocutado em decoração de Natal em SC; prefeitura diz que segurança era de empresa contratada"
+   },
+   "summary": {},
+   "sources": [
+    "g1/Globo via OrbSignal (Dec. 19)",
+    "Conexao em Pauta (Dec. 19)"
+   ]
+  },
+  {
+   "id": "braathen-alta-badia-first-run-lead-dec20",
+   "region": "Europe",
+   "place": "Alta Badia, Italy",
+   "field": "sport",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Braathen leads Alta Badia giant slalom first run by 0.01 seconds over Meillard; second run pending",
+    "ja": "アルタバディア大回転、ブラーテンが1本目首位　マイラールに0.01秒差、2本目はこれから"
+   },
+   "summary": {},
+   "sources": [
+    "AP (Dec. 20)",
+    "Ski Racing Media (Dec. 20)"
+   ]
+  },
+  {
    "id": "us-texas-boise-state-rose-bowl-dec19",
    "region": "North America",
    "place": "Austin, United States",
@@ -13312,9 +13347,96 @@
    ]
   }
  ],
- "edition": "2026-12-20 20:11 JST",
+ "edition": "2026-12-20 20:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "guinea-first-senate-election-dec20",
+   "region": "Africa",
+   "place": "Conakry, Guinea",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Guinea holds first senatorial elections in its history, choosing 54 of 81 senators indirectly",
+    "ja": "ギニアで史上初の上院選挙　81議席中54議席を間接選挙で選出",
+    "fr": "La Guinée tient les premières élections sénatoriales de son histoire, 54 des 81 sénateurs élus au suffrage indirect"
+   },
+   "summary": {
+    "en": "Guinea voted on Dec. 20 in the first senatorial elections in its history, for the upper house created by the September 2025 constitution. Councillors from 375 communes and 424 regional councillors elect 54 of the 81 senators indirectly from 141 validated candidates at 46 polling stations in eight centres, voting 07:00-18:00 local time; the other 27, including at least four from the diaspora, will be appointed by President Mamadi Doumbouya. Senators serve renewable six-year terms, and provisional results are expected by about Dec. 26.",
+    "ja": "ギニアは12月20日、2025年9月の憲法で新設された上院の、史上初の選挙を実施した。375コミューンの議員と424人の地域議員が、8センター46投票所で7時から18時まで投票し、承認された候補141人から81議席中54議席を間接選挙で選ぶ。残り27議席（ディアスポラ出身少なくとも4人を含む）はドゥンブヤ大統領が任命する。任期は更新可能な6年で、暫定結果は26日ごろまでに発表される見通し。",
+    "fr": "La Guinée a voté le 20 décembre lors des premières élections sénatoriales de son histoire, pour la chambre haute créée par la Constitution de septembre 2025. Les conseillers des 375 communes et 424 conseillers régionaux élisent indirectement 54 des 81 sénateurs parmi 141 candidats validés, dans 46 bureaux répartis en huit centres, de 7h à 18h; les 27 autres, dont au moins quatre de la diaspora, seront nommés par le président Mamadi Doumbouya."
+   },
+   "sources": [
+    "GuineeLive (Dec. 20)",
+    "L'Express Guinee (Dec. 20)",
+    "EFE via Infobae (Dec. 20)"
+   ]
+  },
+  {
+   "id": "iran-bans-gta-vi-dec19",
+   "region": "Middle East",
+   "place": "Tehran, Iran",
+   "field": "culture",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Iran bans GTA VI sale and distribution over violence and nudity, regulator says",
+    "ja": "イラン、暴力と裸体を理由に『GTA VI』の販売・配布を禁止"
+   },
+   "summary": {
+    "en": "Iranian judicial authorities have banned the release and distribution of Grand Theft Auto VI through websites and retailers, the National Foundation for Computer Games said on Dec. 19. Deputy director Reza Ahmadi said the Committee for Determining Instances of Criminal Content acted over repeated depictions of intense violence, nudity, sexual content, drug and alcohol use and criminal activity. A provincial prosecutor had earlier ordered police to act against shops selling the PlayStation 5 Ultimate Edition; enforcement may be complicated by digital storefronts.",
+    "ja": "イランの司法当局は『グランド・セフト・オートVI』のウェブサイトや小売店を通じた発売・配布を禁止したと、コンピュータゲーム財団が12月19日に発表した。アフマディ副局長によると、犯罪的コンテンツ判定委員会が、激しい暴力、裸体、性的内容、薬物・飲酒、犯罪行為の繰り返しの描写を理由に決定した。州検察は先にPS5アルティメット版を売る店への取締りを警察に命じており、デジタル販売での執行は複雑になる可能性がある。"
+   },
+   "sources": [
+    "AFP via Channel NewsAsia (Dec. 20)",
+    "AFP via Arab News (Dec. 20)",
+    "Gulf News (Dec. 20)"
+   ]
+  },
+  {
+   "id": "us-caribbean-boat-strike-4-killed-dec19",
+   "region": "North America",
+   "place": "Caribbean Sea",
+   "field": "security",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US strike kills four on alleged drug boat in Caribbean; campaign toll reaches at least 257",
+    "ja": "米軍、カリブ海で麻薬密輸疑いの船を攻撃し4人死亡　作戦の死者は少なくとも257人に",
+    "es": "EE. UU. mata a cuatro personas en un ataque a una lancha en el Caribe; la campaña suma al menos 257 muertos"
+   },
+   "summary": {
+    "en": "The US military killed four people in a strike on Dec. 19 on a small boat in the Caribbean Sea that Southern Command said was operating on established narco-trafficking routes, AP and EFE reported. It followed a Dec. 18 strike in the eastern Pacific that left three survivors, rescued by the commercial ship Polar Chile and transferred to Coast Guard cutter Spencer for coordination with Colombia. Saturday's attack brought deaths in the boat-strike campaign, begun in September 2025, to at least 257.",
+    "ja": "米軍は12月19日、カリブ海で既知の麻薬密輸ルートを航行していたと南方軍が説明する小型船を攻撃し、4人を殺害したとAPとEFEが伝えた。前日18日の東太平洋攻撃では3人が生存し、商船ポーラー・チリに救助され、沿岸警備隊カッター「スペンサー」へ移送されてコロンビアと調整中。2025年9月に始まったボート攻撃作戦の死者は少なくとも257人になった。",
+    "es": "Las Fuerzas Armadas de EE. UU. mataron el 19 de diciembre a cuatro personas en un ataque a una lancha en el Caribe que, según el Comando Sur, operaba en rutas establecidas de narcotráfico, informaron AP y EFE. El ataque eleva a al menos 257 los muertos de la campaña iniciada en septiembre de 2025."
+   },
+   "sources": [
+    "AP via Military.com (Dec. 19)",
+    "Al Jazeera (Dec. 19)",
+    "EFE via Swissinfo (Dec. 20)"
+   ]
+  },
+  {
+   "id": "anthropic-2-trillion-close-dec18",
+   "region": "North America",
+   "place": "New York, United States",
+   "field": "economy",
+   "date": "2026-12-18",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Anthropic closes above $2 trillion market value for first time, up 12.8% to $155.07",
+    "ja": "アンソロピック、時価総額2兆ドル超で初の終値　12.8％高の155.07ドル"
+   },
+   "summary": {
+    "en": "Anthropic shares jumped 12.8% on Dec. 18 to a record close of $155.07, lifting its market capitalisation to about $2.07 trillion on 13.37 billion shares outstanding and making it only the eighth US company to close above $2 trillion, Dow Jones Market Data reported. The stock is up about 87% from its $83 November IPO price after six straight gains, ahead of joining the Nasdaq-100 before the Dec. 21 open.",
+    "ja": "アンソロピック株は12月18日に12.8％上昇し、過去最高の155.07ドルで引けた。発行済み株式133.7億株ベースの時価総額は約2.07兆ドルとなり、2兆ドル超で引けた米国企業として史上8社目になったとダウ・ジョーンズ・マーケットデータが伝えた。11月のIPO価格83ドルからは約87％高で6連騰、12月21日の寄り付き前にナスダック100に組み入れられる。"
+   },
+   "sources": [
+    "Dow Jones Market Data via Morningstar/MarketWatch (Dec. 18)",
+    "StockAnalysis / CNBC (Dec. 18)"
+   ]
+  },
   {
    "id": "ukraine-crimean-bridge-rail-halt-dec20",
    "region": "Europe",
