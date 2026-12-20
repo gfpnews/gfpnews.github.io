@@ -1,6 +1,39 @@
 {
  "briefs": [
   {
+   "id": "china-anhui-snow-water-routes-closed-dec20",
+   "region": "Asia",
+   "place": "Anhui, China",
+   "field": "weather",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Snow shuts all 29 water-passenger routes in Anhui; 131 ports, 11 locks closed (single source chain)",
+    "ja": "安徽省、降雪で水上旅客航路29路線すべて運休　港131・閘門11閉鎖（単一系統）",
+    "zh": "受降雪影响 安徽29条水上客运航线全部关停"
+   },
+   "summary": {},
+   "sources": [
+    "CCTV News via Guangzhou Daily (Dec. 20)"
+   ]
+  },
+  {
+   "id": "indonesia-kaltim-graft-governor-brother-dec20",
+   "region": "Asia",
+   "place": "Samarinda, Indonesia",
+   "field": "crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "East Kalimantan governor's brother named suspect in Rp150 billion medical-equipment graft case (single named outlet)",
+    "ja": "東カリマンタン知事の弟、1500億ルピア医療機器汚職事件で容疑者に（単一媒体）"
+   },
+   "summary": {},
+   "sources": [
+    "CNN Indonesia (Dec. 20)"
+   ]
+  },
+  {
    "id": "japan-kyoto-strangling-attempt-arrest-dec20",
    "region": "Asia",
    "place": "Kyoto, Japan",
@@ -105,8 +138,8 @@
    "date": "2026-12-20",
    "tag": "ONGOING",
    "headline": {
-    "en": "Saga governor election turnout reaches 40.25% by 14:00, over 15 points above last time; polls close 20:00",
-    "ja": "佐賀県知事選、午後2時時点の投票率40.25％　前回同時刻を15ポイント超上回る、午後8時締め切り"
+    "en": "Saga governor election turnout reaches 44.45% by 16:00, over 16 points above last time; polls close 20:00",
+    "ja": "佐賀県知事選、午後4時時点の投票率44.45％　前回を16ポイント超上回る、午後8時締め切り"
    },
    "sources": [
     "FNN (Dec. 20)",
@@ -13126,9 +13159,116 @@
    ]
   }
  ],
- "edition": "2026-12-20 17:41 JST",
+ "edition": "2026-12-20 18:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "us-senate-blocks-ndaa-fisa-renewed-dec20",
+   "region": "North America",
+   "place": "Washington, United States",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "US Senate blocks $1.15 trillion defense bill 56-42 but renews FISA surveillance 73-25",
+    "ja": "米上院、1.15兆ドルの国防法案を56対42で阻止　FISA監視は73対25で更新",
+    "es": "El Senado de EE. UU. bloquea el proyecto de defensa de 1,15 billones por 56-42 y renueva la vigilancia FISA por 73-25"
+   },
+   "summary": {
+    "en": "The Senate voted 56-42 on Dec. 20, four short of the 60 needed, to block consideration of the $1.15 trillion National Defense Authorization Act before Democrats take control of Congress on Jan. 3. In the same session it voted 73-25 to reauthorize Section 702 of FISA, which the House had approved the previous week.",
+    "ja": "米上院は12月20日、1月3日に民主党が議会の主導権を握る前に、1.15兆ドルの国防権限法案の審議を56対42（必要な60票に4票不足）で阻止した。同日、外国情報監視法（FISA）第702条の再承認は73対25で可決された。"
+   },
+   "sources": [
+    "Reuters (Dec. 20)",
+    "The Hill (Dec. 20)"
+   ]
+  },
+  {
+   "id": "spain-pp-vox-cortes-control-deal-dec20",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "PP and Vox near deal to control Spain's Cortes ahead of Dec. 23 constitution",
+    "ja": "スペイン国民党とVox、12月23日の国会構成を前に両院支配で合意間近",
+    "es": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes"
+   },
+   "summary": {
+    "en": "El Pais reported on Dec. 20 that the PP and Vox have practically settled the agreement for the Congress and Senate Mesas and expect to reach the Dec. 23 constitution of the Cortes with the pact closed, after 7.5 years of Socialist presidency of Congress. Their 186 deputies can elect the Congress president and four of the other eight Mesa posts against a coordinated opposition of 164 votes; the government programme remains unsettled and no pact is signed yet.",
+    "ja": "エル・パイスは12月20日、国民党（PP）とVoxが下院・上院の議会運営委員会（メサ）の配分でほぼ合意し、12月23日の国会構成までに協定をまとめる見通しだと報じた。両党の186議席で下院議長とメサの他8ポスト中4つを獲得でき、野党側は164票。政権綱領は未定で、協定は未署名。"
+   },
+   "sources": [
+    "El Pais (Dec. 20)",
+    "EFE (Dec. 19-20)"
+   ]
+  },
+  {
+   "id": "korea-assembly-9-lawyer-team-jo-heede-dec20",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "politics",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "South Korea Assembly names 9-lawyer team for chief justice impeachment trial",
+    "ja": "韓国国会、大法院長弾劾審判の代理人団9人を発表",
+    "ko": "조희대 탄핵 국회 대리인단에 한동수·서상범 등 9명"
+   },
+   "summary": {
+    "en": "The National Assembly on Dec. 20 announced its nine-member legal team, led by Han Dong-soo, for the unprecedented impeachment trial of Supreme Court Chief Justice Jo Hee-de, completing both sides' lineups; Jo's side has four lawyers. The DP-led legislature passed the impeachment on Dec. 10 on six grounds, and the Constitutional Court has until June 8 next year to decide.",
+    "ja": "韓国国会は12月20日、曺喜大（チョ・ヒデ）大法院長の弾劾審判に向け、韓東洙氏を団長とする代理人団9人を発表した。曺氏側は弁護士4人。共に民主党主導の国会は12月10日に6つの事由で弾劾を可決し、憲法裁判所の決定期限は来年6月8日まで。"
+   },
+   "sources": [
+    "Yonhap (Dec. 20)",
+    "Korea Times (Dec. 20)"
+   ]
+  },
+  {
+   "id": "icrc-315000-missing-ukraine-war-dec19",
+   "region": "Europe",
+   "place": "Ukraine / Russia",
+   "field": "humanitarian",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "ICRC: 315,000 people registered missing in Russia-Ukraine war, most since World War II",
+    "ja": "ICRC、ロシア・ウクライナ戦争の行方不明登録31万5000人　第2次大戦以降最多",
+    "de": "IKRK: 315.000 Vermisste im Russland-Ukraine-Krieg registriert, so viele wie seit dem Zweiten Weltkrieg nicht"
+   },
+   "summary": {
+    "en": "ICRC President Mirjana Spoljaric Egger said on Dec. 19 that 315,000 people from both sides were registered missing by end-November, up from 274,000 at end-August, with about 10,000 new cases a month. Most are likely military personnel, numbers are roughly equal on both sides, and the ICRC has been unable to visit Ukrainian prisoners of war in Russia since late 2024.",
+    "ja": "赤十字国際委員会（ICRC）のスポリャリッチ・エッガー総裁は12月19日、11月末時点で両陣営合わせて31万5000人が行方不明として登録され、8月末の27万4000人から増え、月約1万件の新規登録があると述べた。大半は軍人とみられ、ICRCは2024年末以降ロシア国内のウクライナ人捕虜を訪問できていない。"
+   },
+   "sources": [
+    "RND via DW (Dec. 19)",
+    "LIGA.net (Dec. 19)",
+    "LB.ua (Dec. 19)"
+   ]
+  },
+  {
+   "id": "australia-picklum-back-to-back-surf-title-dec19",
+   "region": "Oceania",
+   "place": "Banzai Pipeline, Hawaii",
+   "field": "sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Australia's Picklum beats Moore 8.93-3.40 at Pipeline for back-to-back world surfing titles",
+    "ja": "豪ピックラム、パイプラインでムーアに8.93対3.40　サーフィン世界王座2連覇",
+    "pt": "Australiana Picklum vence Moore por 8,93 a 3,40 em Pipeline e conquista o bicampeonato mundial de surfe"
+   },
+   "summary": {
+    "en": "Molly Picklum, 24, beat five-time champion Carissa Moore 8.93 to 3.40 in the Pipe Masters final on Dec. 19, becoming the first woman crowned world champion at Pipeline and the 10th to win back-to-back titles. It was her first Pipe Masters win and sixth Championship Tour victory; Brazil's Gabriel Medina took his fourth men's title the same day.",
+    "ja": "24歳のモリー・ピックラムは12月19日のパイプマスターズ決勝で5度王者のカリッサ・ムーアを8.93対3.40で破り、パイプラインで世界王者に輝いた初の女性となり、2連覇を達成した。パイプマスターズ初優勝、CT通算6勝目。男子はブラジルのガブリエル・メディーナが4度目の王座を獲得した。"
+   },
+   "sources": [
+    "World Surf League (Dec. 19)",
+    "Channel News Asia / Reuters (Dec. 19)",
+    "Surfer (Dec. 19)"
+   ]
+  },
   {
    "id": "india-surat-warehouse-fire-9-dead-dec20",
    "region": "Asia",
@@ -15959,12 +16099,14 @@
     "ja": "インド・マハーラーシュトラ銀行口座から約9億2000万ルピー流出、クリケット協会口座も"
    },
    "summary": {
-    "en": "Pune police commissioner Amitesh Kumar said cyber fraudsters exploited online-banking vulnerabilities between Dec. 14 and 17 to siphon about 920 million rupees from Bank of Maharashtra accounts: 880 million from a Maharashtra government rural-roads scheme account and 35 million from the Board of Control for Cricket in India account, with one report putting the total at 925.4 million. A first information report was registered early on Dec. 19. The bank confirmed a cybersecurity incident to exchanges and said no material impact is expected, but has not confirmed the loss figure, NDTV and Mid-Day reported via PTI.",
+    "en": "Pune police commissioner Amitesh Kumar said cyber fraudsters exploited online-banking vulnerabilities between Dec. 14 and 17 to siphon about 920 million rupees from Bank of Maharashtra accounts: 880 million from a Maharashtra government rural-roads scheme account and 35 million from the Board of Control for Cricket in India account, with one report putting the total at 925.4 million. A first information report was registered early on Dec. 19. The bank confirmed a cybersecurity incident to exchanges and said no material impact is expected, but has not confirmed the loss figure, NDTV and Mid-Day reported via PTI. On Dec. 20 the BCCI said the bank had reversed the entire 39.2 million rupees debited from its account and its funds were secure; police had put the BCCI-linked amount at about 35 million rupees, a discrepancy between the two figures.",
     "ja": "プネーのアミテシュ・クマール警察本部長によると、サイバー犯罪者は12月14〜17日にオンラインバンキングの脆弱性を突き、マハーラーシュトラ銀行の口座から約9億2000万ルピーを流出させた。州政府の農村道路事業口座から8億8000万ルピー、インド・クリケット管理委員会の口座から3500万ルピーで、総額9億2540万ルピーとする報道もある。被害届は19日未明に受理された。同行は取引所にサイバーセキュリティ事案を確認し、重大な影響はない見通しとしたが、損失額は確認していないとNDTVとミッドデーがPTI経由で伝えた。"
    },
    "sources": [
     "NDTV / NDTV Profit (PTI)",
-    "Mid-Day (PTI)"
+    "Mid-Day (PTI)",
+    "CNBC-TV18 (Dec. 20)",
+    "Economic Times (Dec. 19)"
    ]
   },
   {
@@ -15979,13 +16121,15 @@
     "ja": "金正恩氏、党拡大総会を主宰し北朝鮮の2027年の方向性を協議"
    },
    "summary": {
-    "en": "North Korea convened the third enlarged plenary meeting of the ninth Workers' Party Central Committee on Dec. 18 with Kim Jong Un presiding, Yonhap reported via KCNA on Dec. 19, with Reuters and SBS carrying the same account. The agenda covered a review of 2026 policy, the party and state orientation for 2027, party discipline, disability protection, the role of law-enforcement bodies and the 2027 state budget; no decisions had been published in the reports found. Pyongyang also ratified a friendship and cooperation treaty with Belarus on Dec. 18.",
+    "en": "North Korea convened the third enlarged plenary meeting of the ninth Workers' Party Central Committee on Dec. 18 with Kim Jong Un presiding, Yonhap reported via KCNA on Dec. 19, with Reuters and SBS carrying the same account. The agenda covered a review of 2026 policy, the party and state orientation for 2027, party discipline, disability protection, the role of law-enforcement bodies and the 2027 state budget; no decisions had been published in the reports found. Pyongyang also ratified a friendship and cooperation treaty with Belarus on Dec. 18. On the second day, Dec. 19, Kim gave an \"important speech\" setting 2027 work direction and a 2027 state-budget review group was formed; KCNA gave no detail and did not say whether he addressed the nuclear arsenal or foreign affairs (Yonhap/Reuters, Dec. 20).",
     "ja": "北朝鮮は12月18日、金正恩氏主宰で朝鮮労働党第9期中央委員会第3回拡大総会を開いたと、聯合ニュースが19日にKCNAを引用して伝え、ロイターとSBSも同内容を報じた。議題は2026年政策の総括、2027年の党・国家の方向性、党規律、障害者保護、法執行機関の役割、2027年国家予算で、決定内容は確認できた報道では未公表。平壌は18日にベラルーシとの友好協力条約も批准した。"
    },
    "sources": [
     "Yonhap citing KCNA",
     "Reuters via Straits Times",
-    "SBS"
+    "SBS",
+    "Yonhap (Dec. 20)",
+    "Reuters (Dec. 20)"
    ]
   },
   {
