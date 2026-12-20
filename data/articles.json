@@ -1,6 +1,96 @@
 {
  "briefs": [
   {
+   "id": "europe-metop-sgb1-launch-dec22",
+   "region": "Europe",
+   "place": "French Guiana",
+   "field": "Science / Weather",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Europe's Metop-SGB1 weather satellite launch postponed again, to Dec. 22",
+    "ja": "欧州気象衛星Metop-SGB1、打ち上げ再延期で12月22日に"
+   },
+   "sources": [
+    "EUMETSAT via EFE / swissinfo"
+   ]
+  },
+  {
+   "id": "spain-madrid-shooting-22yo-dec19",
+   "region": "Europe",
+   "place": "Madrid, Spain",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Man, 22, seriously wounded in suspected shooting in Madrid; five treated",
+    "ja": "マドリードで銃撃疑い、22歳男性重傷・計5人手当て"
+   },
+   "sources": [
+    "Emergencias Madrid via EFE"
+   ]
+  },
+  {
+   "id": "nigeria-measles-119-dead-dec20",
+   "region": "Africa",
+   "place": "Nigeria",
+   "field": "Health",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Measles killed 119, infected 8,000 in Nigeria in 10 months, report says",
+    "ja": "ナイジェリアで麻疹、10か月で119人死亡・8,000人感染と報告"
+   },
+   "sources": [
+    "Punch"
+   ]
+  },
+  {
+   "id": "fiji-election-referendum-feb3-dec20",
+   "region": "Oceania",
+   "place": "Suva, Fiji",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Fiji sets Feb. 3 for election and first national referendum",
+    "ja": "フィジー、2月3日に総選挙と初の国民投票へ"
+   },
+   "sources": [
+    "FijiVillage"
+   ]
+  },
+  {
+   "id": "spacex-falcon9-amazon-leo-24-dec19",
+   "region": "North America",
+   "place": "Cape Canaveral, Florida, USA",
+   "field": "Science / Space",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "SpaceX Falcon 9 launches 24 satellites for Amazon's Leo internet network",
+    "ja": "SpaceXファルコン9、アマゾンのLeo向け衛星24基を打ち上げ"
+   },
+   "sources": [
+    "Plaintext Today digest"
+   ]
+  },
+  {
+   "id": "india-women-odi-130-run-south-africa-dec19",
+   "region": "Asia",
+   "place": "South Africa",
+   "field": "Sport / Cricket",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "India seal women's ODI series with 130-run win over South Africa, lead 2-0",
+    "ja": "インド女子、130点差で南アフリカに勝ちODIシリーズ制覇"
+   },
+   "sources": [
+    "News9Live"
+   ]
+  },
+  {
    "id": "tsa-gateside-suspended-dec19",
    "region": "North America",
    "place": "United States",
@@ -12318,9 +12408,131 @@
    ]
   }
  ],
- "edition": "2026-12-20 10:41 JST",
+ "edition": "2026-12-20 11:11 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "israel-tel-aviv-rally-riot-43-police-dec19",
+   "region": "Middle East",
+   "place": "Tel Aviv, Israel",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Anti-Eisenkot rally in Tel Aviv turns to riot: 43 police hurt, 45 arrested",
+    "ja": "テルアビブの反アイゼンコット集会が暴動化、警察43人負傷・45人逮捕"
+   },
+   "summary": {
+    "en": "Thousands rallied Saturday night against Prime Minister Gadi Eisenkot after a call by opposition leader Benjamin Netanyahu; rioters blocked the Ayalon Highway for six hours and torched a police car. Police figures cited Sunday were 43 officers injured, 13 hospitalized, and 45 arrests; Magen David Adom said 34 people were taken to hospital.",
+    "ja": "ネタニヤフ野党党首の呼びかけで数千人がアイゼンコット首相に抗議し、一部がアヤロン高速道を6時間封鎖して警察車両に放火した。警察発表では警官43人負傷（13人入院）、45人逮捕で、病院搬送は34人とされた。"
+   },
+   "sources": [
+    "Times of Israel",
+    "Jerusalem Post",
+    "Ynet"
+   ]
+  },
+  {
+   "id": "india-asansol-mine-toll-50-dec19",
+   "region": "Asia",
+   "place": "Asansol, West Bengal, India",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "India coal-mine blast toll reaches 50, about eight still missing",
+    "ja": "インド炭鉱爆発、死者50人に　約8人が依然行方不明"
+   },
+   "summary": {
+    "en": "Rescuers said Saturday they had located 50 bodies at the Chinakuri No. 3 colliery near Asansol, six days after the explosion, with about eight of roughly 60 initially missing workers still unaccounted for. Floodwater and toxic gas pockets are slowing access, and Army divers have joined the recovery.",
+    "ja": "アサンソル近郊のチナクリ第3炭鉱で19日、遺体50体が確認され、当初約60人とされた行方不明者のうち約8人が依然見つかっていない。坑内の浸水と有毒ガスが到達を妨げ、陸軍ダイバーも投入された。"
+   },
+   "sources": [
+    "Reuters",
+    "Business Today"
+   ]
+  },
+  {
+   "id": "un-caretaker-catherine-pollard-dec20",
+   "region": "Global",
+   "place": "United Nations, New York, USA",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "UN Security Council agrees caretaker leader Catherine Pollard after 11 failed votes",
+    "ja": "国連安保理、11回の投票不成立を経て暫定首長にキャサリン・ポラード氏で合意"
+   },
+   "summary": {
+    "en": "After 11 failed votes since July to choose a successor to Antonio Guterres, the UN Security Council agreed on senior UN official Catherine Pollard as a proposed caretaker leader, according to Dec. 20 reports.",
+    "ja": "グテーレス事務総長の後任選出で7月以降11回の投票が不成立だった国連安全保障理事会は、暫定首長として国連高官キャサリン・ポラード氏で合意したと20日に報じられた。"
+   },
+   "sources": [
+    "Plaintext Today digest",
+    "EdexLive"
+   ]
+  },
+  {
+   "id": "vietnam-can-tho-house-fire-5-dead-dec19",
+   "region": "Asia",
+   "place": "Can Tho, Vietnam",
+   "field": "Disaster",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Five of one family, including pregnant woman, killed in Can Tho house fire",
+    "ja": "ベトナム・カントーの住宅火災で一家5人死亡、妊婦も"
+   },
+   "summary": {
+    "en": "A fire around 00:30 on Dec. 19 in Trung Nhut ward killed five members of one family, including a pregnant daughter-in-law; all five bodies were recovered by about 12:30. Seven adjoining houses of six households were affected, losses were estimated at about VND 7.47 billion, and the prime minister ordered an urgent investigation.",
+    "ja": "19日午前0時30分ごろチュンニュット区の火災で妊婦を含む一家5人が死亡し、正午過ぎまでに全員の遺体が収容された。隣接7棟・6世帯が被災し被害は約74億7000万ドン、首相が緊急調査を指示した。"
+   },
+   "sources": [
+    "Dan Tri",
+    "VOV",
+    "VietnamNet"
+   ]
+  },
+  {
+   "id": "taiwan-us-export-control-10-firms-dec20",
+   "region": "Asia",
+   "place": "Taipei, Taiwan",
+   "field": "Economy / Technology",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "10 Taiwan firms and 2 individuals added to new US export-control list of 47 entities",
+    "ja": "米輸出規制リストに台湾10企業・2個人　対象は計47事業者"
+   },
+   "summary": {
+    "en": "The US Commerce Department's new export-control wave listed 47 entities, including 10 Taiwan companies and 2 individuals, among them listed firm Te-Chin Technology. Taiwan's Ministry of Economic Affairs said some had already been indicted locally and pledged cooperation against illicit transshipment.",
+    "ja": "米商務省の新たな輸出規制で47事業者が対象となり、台湾からは上場企業の德晉科技を含む10企業と2個人が含まれた。台湾経済部は一部が既に起訴されているとし、迂回輸出の取り締まりで協力するとした。"
+   },
+   "sources": [
+    "CNA (Central News Agency)",
+    "China Times"
+   ]
+  },
+  {
+   "id": "brazil-copacabana-ad-plane-crash-dec19",
+   "region": "South America",
+   "place": "Rio de Janeiro, Brazil",
+   "field": "Accident / Aviation",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Advertising plane crashes into sea off Copacabana; 28-year-old pilot swims ashore",
+    "ja": "コパカバーナ沖に広告機が墜落、28歳パイロットは泳いで生還"
+   },
+   "summary": {
+    "en": "A single-engine advertising plane fell into the sea between Praia do Diabo and Copacabana Fort around noon on Dec. 19; its sole occupant, a 28-year-old pilot, swam ashore and was released without serious injury. Brazil's CENIPA is investigating.",
+    "ja": "19日正午ごろリオデジャネイロのコパカバーナ沖に広告用小型機が墜落した。唯一の搭乗者である28歳パイロットは泳いで岸に上がり重傷はなかった。原因は調査中。"
+   },
+   "sources": [
+    "UOL Noticias",
+    "Corpo de Bombeiros do Rio de Janeiro"
+   ]
+  },
   {
    "id": "hormuz-weather-closure-dec19",
    "region": "Middle East",
