@@ -1,6 +1,22 @@
 {
  "briefs": [
   {
+   "id": "japan-marumori-mayoral-dec20",
+   "region": "Asia",
+   "place": "Marumori, Miyagi, Japan",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ex-councillor Otsuki wins Marumori mayoral race 2,545 votes, first contested election in 16 years, record-low 62.93% turnout",
+    "ja": "丸森町長選、元町議の大槻正儀氏が2,545票で初当選 16年ぶり選挙戦、投票率は過去最低62.93％"
+   },
+   "sources": [
+    "Miyagi TV via Yahoo! News (Dec. 20)",
+    "NEWSjp / Kyodo (Dec. 20)"
+   ]
+  },
+  {
    "id": "italy-budget-chamber-floor-dec20",
    "region": "Europe",
    "place": "Rome, Italy",
@@ -40,12 +56,12 @@
    "date": "2026-12-20",
    "tag": "CONFIRMED",
    "headline": {
-    "en": "Limoges WTA 125: Kucmova/Laboutkova win doubles 6-4, 2-6, [10-8]; singles final to third set",
-    "ja": "リモージュWTA125、ダブルスはクチュモバ／ラボウトコバ組優勝　シングルス決勝は最終セットへ"
+    "en": "Limoges WTA 125: Alexandrova beats Garland 7-6(7-5), 4-6, 6-3 for singles title; Kucmova/Laboutkova win doubles",
+    "ja": "リモージュWTA125、アレクサンドロワがガーランドを7-6、4-6、6-3で破り単打優勝 ダブルスはクチュモバ／ラボウトコバ組"
    },
    "sources": [
-    "LiveTennis.it (Dec. 20)",
-    "TennisActu (Dec. 20)"
+    "Sportradar final record (Dec. 20)",
+    "LiveTennis.it (Dec. 20)"
    ]
   },
   {
@@ -13774,9 +13790,114 @@
    ]
   }
  ],
- "edition": "2026-12-21 02:11 JST",
+ "edition": "2026-12-21 02:41 JST",
  "edition_date": "2026-12-21",
  "stories": [
+  {
+   "id": "paraguay-floods-concepcion-25-dec20",
+   "region": "South America",
+   "place": "Concepcion / Asuncion, Paraguay",
+   "field": "Disaster",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Paraguay floods reach Concepcion as death toll rises to 25 and 34,593 families are displaced",
+    "ja": "パラグアイ洪水、コンセプシオンへ拡大 死者25人、3万4593世帯が避難",
+    "es": "Las inundaciones en Paraguay llegan a Concepcion: 25 muertos y 34.593 familias desplazadas"
+   },
+   "summary": {
+    "en": "El Nino-linked flooding spread on Dec. 20 to northern Concepcion, where the Paraguay River reached 9.04 metres, above the area's 1992 mark of 8.66 metres. The nationwide death toll rose to 25 after a man's body was found in Pedro Juan Caballero, while 34,593 families had been displaced, including 10,593 in Asuncion. In the capital the river stood at 8.26 metres and 55,905 people were reported in 152 shelters.",
+    "ja": "エルニーニョに伴う洪水は20日、北部のコンセプシオンへ拡大し、パラグアイ川は1992年の8.66メートルを超える9.04メートルに達した。全国の死者はペドロ・フアン・カバジェーロで男性の遺体が見つかり25人となり、避難世帯は3万4593世帯、うち首都アスンシオンが1万593世帯。首都では水位8.26メートル、5万5905人が152か所の避難所にいる。"
+   },
+   "sources": [
+    "EFE via El Comercio Peru (Dec. 20)",
+    "El Litoral (Dec. 19-20)",
+    "ADN Sur (Dec. 19-20)"
+   ]
+  },
+  {
+   "id": "somalia-uae-somaliland-envoy-dec20",
+   "region": "Africa",
+   "place": "Mogadishu / Hargeisa",
+   "field": "Diplomacy",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Somalia demands UAE withdraw newly appointed representative to Somaliland",
+    "ja": "ソマリア、UAEにソマリランド代表の撤回を要求"
+   },
+   "summary": {
+    "en": "Somalia's foreign ministry condemned the UAE's appointment of Mohammed Saif Abdulrahman Al Mehairi as its representative in Hargeisa and demanded its immediate withdrawal, calling it unlawful and a violation of the UN Charter and the African Union Constitutive Act. Al Mehairi presented credentials to Somaliland's president on Dec. 17. Mogadishu had ordered the UAE ambassador to leave within 72 hours on Nov. 19 and cancelled commercial, port and security agreements with Abu Dhabi in January 2026; no public UAE response was reported.",
+    "ja": "ソマリア外務省は、UAEがモハメド・サイフ・アブドルラフマン・アル・メハイリ氏をハルゲイサ代表に任命したことを違法とし、国連憲章とアフリカ連合設立議定書に反するとして即時撤回を要求した。同氏は12月17日にソマリランド大統領へ信任状を呈示していた。モガディシュは11月19日にUAE大使へ72時間以内の退去を命じ、2026年1月に商業・港湾・安全保障協定を破棄しており、UAE側の公的反応は報じられていない。"
+   },
+   "sources": [
+    "Voice of Nigeria (Dec. 20)",
+    "SONNA (Dec. 20)"
+   ]
+  },
+  {
+   "id": "brazil-tourism-revenue-record-101bn-dec20",
+   "region": "South America",
+   "place": "Brazil",
+   "field": "Economy / Tourism",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Brazil earns record $10.1 billion from international visitors in January-November",
+    "ja": "ブラジル、1〜11月の外国人旅行者支出が過去最高101億ドル",
+    "pt": "Brasil recebe recorde de US$ 10,1 bilhoes de visitantes internacionais de janeiro a novembro"
+   },
+   "summary": {
+    "en": "International visitors spent $10.1 billion in Brazil from January through November 2026, up 7.88% from $9.4 billion a year earlier and the highest total for the period. Brazil received 8,269,124 international tourists, already above the 8.1 million target set for 2027, while November alone brought 674,699 arrivals and $842 million in spending. The figures were compiled from Central Bank, Tourism Ministry, Embratur and Federal Police data released Dec. 19.",
+    "ja": "2026年1〜11月にブラジルを訪れた外国人旅行者の支出は101億ドルとなり、前年同期の94億ドルから7.88％増えて同期間の過去最高となった。外国人旅行者は826万9124人で2027年目標の810万人をすでに上回り、11月単月では67万4699人が訪れ支出は8億4200万ドル。数値は12月19日公表の中央銀行・観光省・Embratur・連邦警察データによる。"
+   },
+   "sources": [
+    "Embratur (Dec. 2026)",
+    "Brazil Ministry of Tourism via gov.br (Dec. 19)",
+    "Agencia Brasil (Dec. 19)"
+   ]
+  },
+  {
+   "id": "us-flu-10m-illnesses-cdc-dec20",
+   "region": "North America",
+   "place": "United States",
+   "field": "Health",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "CDC estimates at least 10 million US flu illnesses and 25 child deaths this season",
+    "ja": "米CDC、今季インフルエンザ感染少なくとも1000万人、子どもの死者25人"
+   },
+   "summary": {
+    "en": "The CDC's Dec. 18 FluView report estimated at least 10 million flu illnesses, 140,000 hospitalisations and 7,800 deaths in the United States through the week ending Dec. 12, including 25 child deaths. Hospitals reported 20,340 laboratory-confirmed flu admissions that week, or 6.0 per 100,000 people, down slightly from 22,607 the previous week. The agency said the figures were preliminary and postponed the next weekly report until Dec. 29 because of the federal holidays.",
+    "ja": "米CDCが18日に発表したFluViewによると、12月12日までの週までに米国のインフルエンザ感染は少なくとも1000万人、入院14万人、死者7800人と推計され、子どもの死者は25人。同週の検査確認済み入院は2万340人、人口10万人当たり6.0人で、前週の2万2607人からやや減少した。数値は暫定値で、次回週報は連邦祝日のため29日に延期された。"
+   },
+   "sources": [
+    "CDC FluView Week 49 (released Dec. 18)",
+    "Houston Standard (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-akune-mayoral-evoting-dec20",
+   "region": "Asia",
+   "place": "Akune, Kagoshima, Japan",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Ex-deputy mayor Matsuzaki wins Akune mayoral election held with Kagoshima's first tablet e-voting",
+    "ja": "阿久根市長選、元副市長の松崎裕介氏が初当選 鹿児島県内初の電子投票"
+   },
+   "summary": {
+    "en": "Former deputy mayor Yusuke Matsuzaki (65), an independent newcomer, won the Dec. 20 Akune mayoral election with 5,651 votes, ahead of Junichi Shiraishi on 2,909 and Hisaharu Watanabe on 769, succeeding a four-term incumbent who retired — the first change of mayor in 16 years. Turnout was 62.56%, down 4.24 points from four years earlier, in the first tablet-based electronic vote in Kagoshima Prefecture; counting began about 20 minutes late for a reason not yet explained.",
+    "ja": "阿久根市長選は20日投開票され、無所属新人で元副市長の松崎裕介氏（65）が5,651票で、白石純一氏2,909票、渡辺久治氏769票を破り初当選した。4期の現職引退により16年ぶりの市長交代。投票率は62.56％で前回を4.24ポイント下回り、鹿児島県内初のタブレット電子投票が導入された。開票開始は予定より約20分遅れ、原因は未公表。"
+   },
+   "sources": [
+    "FNN Prime Online (Dec. 20)",
+    "Nikkei / Kyodo (Dec. 20)",
+    "Minami-Nippon Shimbun via 373news (Dec. 20)"
+   ]
+  },
   {
    "id": "israel-france-barrot-lapid-jerusalem-dec20",
    "region": "Middle East",
@@ -25237,25 +25358,21 @@
    "region": "North America",
    "place": "Cuba",
    "field": "Politics",
-   "date": "2026-12-15",
+   "date": "2026-12-20",
    "tag": "REPORTED",
    "headline": {
-    "en": "Only 29 of 709 announced Christmas-pardon prisoners released in Cuba by Dec. 17, rights groups say",
-    "ja": "キューバのクリスマス恩赦709人、17日までに釈放は29人だけと人権団体",
-    "es": "Solo 29 de los 709 presos del indulto navideno han sido liberados en Cuba hasta el 17, segun ONG"
+    "en": "Pope Leo XIV welcomes Cuba releases as NGOs verify only about 31-33 political prisoners among 709 pardons",
+    "ja": "キューバ恩赦709人、政治犯の釈放確認は31〜33人 ローマ教皇は歓迎",
+    "es": "El papa Leon XIV celebra las liberaciones en Cuba; ONG verifican solo 31-33 presos politicos entre 709 indultos"
    },
    "summary": {
-    "en": "Havana said the 709 sentenced prisoners will be released before completing their terms, citing good conduct, time served and health, and that the decision was communicated to the Holy See amid contacts with Pope Leo XIV. Authorities gave no names, offences or release date and did not say whether prisoners of conscience are included; a Spain-based Cuban rights observatory reported first political-prisoner releases on Tuesday night, still largely unverified. Cuba says more than 11,000 prisoners have benefited from early-release processes since 2011. By Dec. 17, the Cuban Observatory for Human Rights and Justicia 11J had confirmed only 29 releases of the 709 announced on Dec. 15, while Prisoners Defenders counted 33 (4.65%); no official list of names had been published.",
-    "ja": "キューバ政府は刑期満了前の709人を恩赦すると発表し、教皇レオ14世との連絡の中でバチカン側へ伝えたと説明した。対象者の氏名・罪名・釈放日、良心の囚人が含まれるかは公表されていない。スペイン拠点の人権団体は15日夜に政治犯の初期釈放情報を受け取ったとしたが、大半は未確認。 12月17日までにキューバ人権監視団とJusticia 11Jが確認した釈放は、15日に発表された709人のうち29人だけだった。Prisoners Defendersの集計は33人（4.65％）で、公式の名簿は公表されていない。"
+    "en": "Cuba's Christmas pardon formally covers 709 sentenced people, but independent organisations had verified only about 31 political-prisoner releases by Dec. 18, with Prisoners Defenders putting the figure at 33, or 4.65% of the total. EFE interviewed Sulmira Martinez and Emilio Roman on Dec. 20 after their Dec. 15 releases; NGOs reported known releases had stalled after Dec. 18. Pope Leo XIV expressed satisfaction with the releases after the Dec. 20 Angelus, according to Vatican News reporting.",
+    "ja": "キューバのクリスマス恩赦は709人を対象とするが、独立団体が確認した政治犯の釈放は18日時点で約31人、Prisoners Defendersは33人、全体の4.65％と発表した。EFEは20日、15日に釈放された2人に取材し、NGOは18日以降新たな釈放確認が止まったとしている。レオ14世は20日のアンジェラス後、釈放への満足を表明したと報じられた。"
    },
    "sources": [
-    "EFE via Swissinfo",
-    "Radio Habana (state media)",
-    "Milenio",
-    "Infobae",
-    "El Pais (Dec. 17)",
-    "Infobae/EFE (Dec. 17)",
-    "Justicia 11J"
+    "EFE via Mi Diario (Dec. 20)",
+    "CubaFull citing Vatican News / Prisoners Defenders (Dec. 20)",
+    "EFE via Infobae (Dec. 16)"
    ]
   },
   {
@@ -26848,20 +26965,20 @@
    "region": "North America",
    "place": "Los Angeles, United States",
    "field": "Culture / Film",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tag": "REPORTED",
    "headline": {
-    "en": "'Avengers: Doomsday' sets North American opening-day record at $180 million",
-    "ja": "『アベンジャーズ：ドゥームズデイ』北米初日興収1.8億ドルで歴代記録"
+    "en": "'Avengers: Doomsday' and 'Dune: Part Three' combine for $443 million North American weekend",
+    "ja": "『アベンジャーズ：ドゥームズデイ』と『デューン3』、北米週末興収合計4億4300万ドル"
    },
    "summary": {
-    "en": "Estimated opening day was $180 million across 4,020 theatres including a record $75 million in Thursday previews, with about $533 million worldwide already; the weekend was projected at $370-380 million domestic against a $360 million record, despite a B CinemaScore, the weakest for an Avengers film. Figures are estimates reported Dec. 19.",
-    "ja": "推定初日興収は4,020館で1.8億ドル、木曜プレビューは記録の7,500万ドル、世界興収はすでに約5.33億ドル。週末の国内興収は記録3.6億ドルに対し3.7〜3.8億ドルと予測されたが、シネマスコアはアベンジャーズ作品で最低のBだった。数字は12月19日報道の推定値。"
+    "en": "Sunday estimates put Avengers: Doomsday at $365 million in the United States and Canada and $975 million worldwide, while Dune: Part Three opened with $78 million domestically and $181 million worldwide. Their combined $443 million North American total was described by Reuters as a single-weekend milestone. The figures remain estimates and could change with Monday actuals.",
+    "ja": "日曜時点の推計では『アベンジャーズ：ドゥームズデイ』が米国・カナダで3億6500万ドル、世界で9億7500万ドル、『デューン 砂の惑星PART3』は北米7800万ドル、世界1億8100万ドルで公開された。両作合計の北米興収4億4300万ドルは単一週末の記録的水準と報じられている。いずれも推計値で月曜の確定値で変わる可能性がある。"
    },
    "sources": [
-    "Variety",
-    "TheWrap",
-    "Straits Times"
+    "Reuters (Dec. 20)",
+    "TheWrap (Dec. 20)",
+    "JoBlo (Dec. 20)"
    ]
   },
   {
