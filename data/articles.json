@@ -1,6 +1,46 @@
 {
  "briefs": [
   {
+   "id": "hokkaido-tour-bus-fire-40-unhurt-dec20",
+   "region": "Asia",
+   "place": "Iwamizawa, Hokkaido, Japan",
+   "field": "Accident",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Tour bus burns on Hokkaido expressway, about 40 aboard escape unhurt",
+    "ja": "道央道で観光バス全焼、乗員乗客約40人は無事避難"
+   },
+   "summary": {
+    "en": "A tour bus caught fire and burned out near the Iwamizawa service area on the Doo Expressway at about 17:55 on Dec. 20; the fire was extinguished about 50 minutes later. About 40 passengers and crew evacuated unhurt, Hokkaido Shimbun and STV reported.",
+    "ja": "北海道新聞とSTVによると12月20日17時55分ごろ、道央道岩見沢SA付近で観光バスが出火し全焼、約50分後に鎮火した。乗員乗客約40人は避難し負傷者はなかった。"
+   },
+   "sources": [
+    "Hokkaido Shimbun (Dec. 20)",
+    "STV via Yahoo (Dec. 20)"
+   ]
+  },
+  {
+   "id": "melbourne-heatwave-41c-dec22-forecast",
+   "region": "Oceania",
+   "place": "Melbourne / Adelaide, Australia",
+   "field": "Weather",
+   "date": "2026-12-21",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Pre-Christmas heatwave to push Melbourne toward 41C, fire danger rises",
+    "ja": "豪メルボルン、クリスマス前に41度予想　火災危険も上昇"
+   },
+   "summary": {
+    "en": "Australia's Bureau of Meteorology forecast central Melbourne to reach about 41C on Dec. 22, with northern suburbs above 40C and gusts to 70 km/h raising fire danger. Adelaide faces 39-40C on Dec. 21-22 with a severe heatwave warning for parts of South Australia, before a cold front later in the week.",
+    "ja": "豪気象局は12月22日にメルボルン中心部で約41度、北部郊外で40度超、突風70km/hで火災危険が上昇すると予想。アデレードは21〜22日に39〜40度で、南オーストラリア州一部に深刻な熱波警報が出ている。"
+   },
+   "sources": [
+    "ABC via Zot (Dec. 21)",
+    "NextNews / BOM (Dec. 21)"
+   ]
+  },
+  {
    "id": "nz-warehouse-kmart-data-breach-dec20",
    "region": "Oceania",
    "place": "Auckland, New Zealand",
@@ -13831,9 +13871,93 @@
    ]
   }
  ],
- "edition": "2026-12-21 03:11 JST",
+ "edition": "2026-12-21 03:41 JST",
  "edition_date": "2026-12-21",
  "stories": [
+  {
+   "id": "korea-anklet-man-dead-sofa-sale-dec20",
+   "region": "Asia",
+   "place": "Seoul / Uiwang, South Korea",
+   "field": "Crime",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Man on electronic anklet found dead after threatening woman in secondhand sofa sale",
+    "ko": "전자발찌 남성, 중고 소파 거래 여성 위협 후 숨진 채 발견",
+    "ja": "韓国、電子足輪の男が中古ソファ取引で女性を脅迫後に死亡発見"
+   },
+   "summary": {
+    "en": "A man in his 40s wearing an electronic anklet allegedly posed as a secondhand sofa buyer, threatened a woman in her 20s with a weapon and assaulted her at her home in Seoul's Gwanak district at about 14:22 on Dec. 20, then fled. He was found dead about an hour later in Uiwang, Gyeonggi province; the woman's life is not in danger, YTN and SBS reported.",
+    "ja": "YTNとSBSによると12月20日14時22分ごろ、電子足輪を着けた40代の男が中古ソファの購入者を装い、ソウル冠岳区の20代女性宅で凶器で脅迫・暴行して逃走した。約1時間後に京畿道儀旺で死亡しているのが発見された。女性は命に別状はないという。"
+   },
+   "sources": [
+    "YTN (Dec. 20)",
+    "SBS (Dec. 20)"
+   ]
+  },
+  {
+   "id": "france-ricin-plot-teens-lfi-dec20",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Security",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Two teenagers charged over alleged ricin plot targeting LFI headquarters",
+    "fr": "Deux adolescents mis en examen pour un projet d'attentat a la ricine visant le siege de LFI",
+    "ja": "仏、リシンを使った極左本部襲撃計画の疑いで少年2人を起訴"
+   },
+   "summary": {
+    "en": "A 17-year-old and an 18-year-old are in custody in France charged with criminal conspiracy for a terrorist purpose over an alleged ricin attack plot targeting, among others, the Paris headquarters of La France Insoumise, Le Monde reported Dec. 20; the charges date to Nov. 21. Searches reportedly seized a bag of ricin powder, a 3D printer for firearms, a handgun and fake police armbands. The 17-year-old allegedly fired an air gun at RAID officers during arrest, injuring no one; both deny the charges.",
+    "ja": "ル・モンドは12月20日、17歳と18歳の2人が、極左政党「不服従のフランス」（LFI）本部などを標的としたリシン襲撃計画の疑いでテロ目的の犯罪結社罪に問われ勾留中だと報じた。起訴は11月21日付。捜索ではリシン粉末の袋、銃器製造用3Dプリンター、拳銃、偽警察腕章が押収されたという。17歳は逮捕時に特殊部隊RAIDへ空気銃を発砲したが負傷者はなく、両名とも否認している。"
+   },
+   "sources": [
+    "Le Monde (Dec. 20)",
+    "Le Temps / AFP (Dec. 20)"
+   ]
+  },
+  {
+   "id": "arsenal-manutd-3-2-bottom-christmas-dec20",
+   "region": "Europe",
+   "place": "London, United Kingdom",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Arsenal beat Manchester United 3-2, leaving United bottom at Christmas",
+    "ja": "アーセナルがマンUを3-2で下す　ユナイテッドはクリスマス時点で最下位"
+   },
+   "summary": {
+    "en": "Arsenal beat Manchester United 3-2 in London on Dec. 20, with goals from Tzolis in the 7th minute, Hincapie in the 32nd and Havertz in the 49th, against a Bruno Fernandes penalty at 45+4 and another goal in the 53rd. Arsenal restored a six-point lead at the top, while United sit bottom of the Premier League at Christmas for the first time since 1936.",
+    "ja": "12月20日ロンドンでアーセナルがマンチェスター・ユナイテッドを3-2で破った。7分ツォリス、32分インカピエ、49分ハフェルツの得点に対し、ユナイテッドは45+4分のブルーノ・フェルナンデスのPKと53分の得点にとどまった。アーセナルは首位で6ポイント差を回復し、ユナイテッドは1936年以来初めてクリスマス時点で最下位となった。"
+   },
+   "sources": [
+    "Sky Sports (Dec. 20)",
+    "Al Jazeera (Dec. 20)"
+   ]
+  },
+  {
+   "id": "france-germany-handball-euro-final-28-18-dec20",
+   "region": "Europe",
+   "place": "Katowice, Poland",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "France beat Germany 28-18 to win women's European handball title",
+    "fr": "La France bat l'Allemagne 28-18 et remporte l'Euro feminin de handball",
+    "de": "Frankreich schlagt Deutschland 28:18 und gewinnt Handball-EM der Frauen",
+    "ja": "女子ハンド欧州選手権、フランスがドイツを28-18で破り優勝"
+   },
+   "summary": {
+    "en": "France led 14-6 at half-time and beat Germany 28-18 in Katowice on Dec. 20 to win the women's European handball championship for the second time since 2018. The title also secured direct qualification for the Los Angeles 2028 Olympics and the 2027 world championship. Germany had reached the final with eight straight wins but missed a first European crown.",
+    "ja": "12月20日にカトヴィツェで行われた女子ハンドボール欧州選手権決勝で、フランスが前半14-6とリードしドイツを28-18で破って2018年以来2度目の優勝を果たした。ロサンゼルス2028五輪と2027年世界選手権への直接出場権も獲得。ドイツは8連勝で決勝に進んだが初優勝はならなかった。"
+   },
+   "sources": [
+    "HuffPost FR (Dec. 20)",
+    "Suddeutsche Zeitung (Dec. 20)"
+   ]
+  },
   {
    "id": "chile-jobs-concern-56-kast-19-dec20",
    "region": "South America",
@@ -17310,15 +17434,15 @@
    "region": "Africa",
    "place": "Nyala, South Darfur, Sudan",
    "field": "War",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tag": "CLAIM",
    "headline": {
-    "en": "Drone strikes on Nyala markets and displaced camp kill at least 10, alliance claims 120 dead",
-    "ja": "スーダン・ニャラの市場と避難民キャンプにドローン攻撃、少なくとも10人死亡、同盟は120人死亡と主張"
+    "en": "Drone strikes on Nyala camp and markets kill at least 13, alliance claims 120 dead",
+    "ja": "スーダン・ニャラ空爆、避難民キャンプで13人死亡　連合は120人死亡と主張"
    },
    "summary": {
-    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed. Emergency Lawyers, via AFP on Dec. 20, put the football-ground toll at 13 civilians including four children; the 120 figure remains an alliance claim, and no single toll is independently confirmed. In a statement on Dec. 20, the UN humanitarian office OCHA said the Dec. 19 strikes on a market in the Derig displacement camp, a football pitch and Dumaya market reportedly killed dozens and injured hundreds, without giving an exact toll or assigning blame.",
-    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。緊急弁護士団は12月20日、AFP経由でサッカー場の死者を子ども4人を含む民間人13人とした。120人という数字は同盟側の主張のままで、単一の死者数は独立に確認されていない。国連人道問題調整事務所（OCHA）は12月20日の声明で、19日のデリグ避難民キャンプの市場、サッカー場、ドゥマヤ市場への攻撃で数十人が死亡し数百人が負傷したと伝えられているとしつつ、正確な死者数や責任の所在は示さなかった。"
+    "en": "Witnesses told Sudan Tribune a strike on a football pitch in Dreij displaced camp killed 10 civilians including 4 children and injured 6. The Tasis alliance gave a preliminary toll of 80 killed and at least 130 injured at Al-Mawasir market plus 40 killed at Dumaya night market, blaming the Sudanese Armed Forces; tolls are unreconciled and not independently confirmed. Emergency Lawyers, via AFP on Dec. 20, put the football-ground toll at 13 civilians including four children; the 120 figure remains an alliance claim, and no single toll is independently confirmed. In a statement on Dec. 20, the UN humanitarian office OCHA said the Dec. 19 strikes on a market in the Derig displacement camp, a football pitch and Dumaya market reportedly killed dozens and injured hundreds, without giving an exact toll or assigning blame. On Dec. 20 the Emergency Lawyers group put the Dreij camp football-pitch toll at 13 dead including four children, while the RSF-aligned Tasis alliance claimed 120 dead across the camp and markets; UN OCHA said dozens were killed and hundreds injured. The army did not comment.",
+    "ja": "目撃者はスーダン・トリビューンに、ドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む市民10人が死亡、6人が負傷したと語った。タシス同盟はアル・マワシール市場で80人死亡・少なくとも130人負傷、ドゥマヤ夜市で40人死亡との暫定集計を示しスーダン軍の責任としたが、死者数は一致しておらず独立確認はない。緊急弁護士団は12月20日、AFP経由でサッカー場の死者を子ども4人を含む民間人13人とした。120人という数字は同盟側の主張のままで、単一の死者数は独立に確認されていない。国連人道問題調整事務所（OCHA）は12月20日の声明で、19日のデリグ避難民キャンプの市場、サッカー場、ドゥマヤ市場への攻撃で数十人が死亡し数百人が負傷したと伝えられているとしつつ、正確な死者数や責任の所在は示さなかった。20日、Emergency Lawyersはドレイジ避難民キャンプのサッカー場への攻撃で子ども4人を含む13人が死亡したと発表。RSF側連合Tasisはキャンプと市場合わせて120人死亡と主張し、国連OCHAは数十人死亡・数百人負傷とした。軍は無コメント。"
    },
    "sources": [
     "Sudan Tribune via Elhasel",
@@ -17327,7 +17451,8 @@
     "Sudan War Monitor",
     "AFP via Tunisie Numerique (Dec. 20)",
     "OCHA via ReliefWeb (Dec. 20)",
-    "Al Jazeera (Dec. 20)"
+    "Al Jazeera (Dec. 20)",
+    "The National (Dec. 20)"
    ]
   },
   {
