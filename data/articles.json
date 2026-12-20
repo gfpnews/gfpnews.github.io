@@ -1,6 +1,173 @@
 {
  "briefs": [
   {
+   "id": "nigeria-burna-boy-taser-police-dec19",
+   "region": "Africa",
+   "place": "Lagos, Nigeria",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Lagos police say Burna Boy aide held a taser, not a gun, in viral video",
+    "ja": "ラゴス警察「バーナ・ボーイ側近が持っていたのは銃でなくスタンガン」"
+   },
+   "sources": [
+    "Lagos State Police Command via Notjustok",
+    "ThisDay"
+   ]
+  },
+  {
+   "id": "japan-fc-tokyo-19-unbeaten-dec19",
+   "region": "Asia",
+   "place": "Naka, Japan",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "FC Tokyo extend club-record unbeaten run to 19, move 7 points clear atop J.League",
+    "ja": "FC東京、クラブ記録19試合無敗でJリーグ首位を7ポイント差に拡大"
+   },
+   "sources": [
+    "Kyodo News"
+   ]
+  },
+  {
+   "id": "japan-maruyama-ski-jump-win-dec19",
+   "region": "Europe",
+   "place": "Engelberg, Switzerland",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Japan's Maruyama wins ski jumping World Cup in Engelberg with 284.7 points, her 7th career win",
+    "ja": "丸山希、エンゲルベルクで284.7点の今季初優勝　通算7勝目"
+   },
+   "sources": [
+    "Japanese press reports"
+   ]
+  },
+  {
+   "id": "portugal-storm-repairs-88m-dec20",
+   "region": "Europe",
+   "place": "Nelas, Portugal",
+   "field": "Disaster",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Portugal storm repairs pass 88 million euros across 91 municipalities",
+    "ja": "ポルトガル、嵐被害の復旧費が91自治体で8,800万ユーロ超に"
+   },
+   "sources": [
+    "Ministry of Environment and Energy communique via The Portugal Brief"
+   ]
+  },
+  {
+   "id": "cotedivoire-cocoa-audit-demand-dec19",
+   "region": "Africa",
+   "place": "Abidjan, Cote d'Ivoire",
+   "field": "Economy",
+   "date": "2026-12-19",
+   "tag": "CLAIM",
+   "headline": {
+    "en": "Cote d'Ivoire cocoa groups demand audit of 100,000-tonne stock operation worth 269.46 billion CFA francs",
+    "ja": "コートジボワール可可団体、10万トン在庫処理（2,694.6億CFAフラン）の監査要求"
+   },
+   "sources": [
+    "KOACI (single source)"
+   ]
+  },
+  {
+   "id": "south-africa-festive-crackdown-18000-dec19",
+   "region": "Africa",
+   "place": "South Africa",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Africa festive crackdown: 18,000 arrested in seven days, over 400 shebeens closed",
+    "ja": "南アフリカ年末取締り、7日間で18,000人逮捕・違法酒場400店超閉鎖"
+   },
+   "sources": [
+    "eNCA via weekly review (single synthesis)"
+   ]
+  },
+  {
+   "id": "mexico-america-femenil-4-2-nine-players-dec19",
+   "region": "North America",
+   "place": "Monterrey, Mexico",
+   "field": "Sport",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "America Femenil, down to nine players, come back from 2-0 to beat Rayadas 4-2 in final first leg",
+    "ja": "9人になったアメリカ・フェメニル、0-2から逆転し決勝第1戦4-2勝利"
+   },
+   "sources": [
+    "La Jornada"
+   ]
+  },
+  {
+   "id": "ukraine-kerch-explosions-dec20",
+   "region": "Europe",
+   "place": "Kerch, Crimea",
+   "field": "War",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Explosions reported near Crimean Bridge overnight Dec. 20; damage unverified",
+    "ja": "12月20日未明、クリミア橋付近で爆発報告　損傷は未確認"
+   },
+   "sources": [
+    "Kyiv Independent",
+    "ASTRA"
+   ]
+  },
+  {
+   "id": "australia-carey-finger-scans-adelaide-dec20",
+   "region": "Oceania",
+   "place": "Adelaide, Australia",
+   "field": "Sport",
+   "date": "2026-12-20",
+   "tag": "ONGOING",
+   "headline": {
+    "en": "Australia wicketkeeper Alex Carey leaves field for finger scans on day four of Adelaide Test",
+    "ja": "豪州ケアリー、アデレード・テスト4日目に指の検査で離脱"
+   },
+   "sources": [
+    "cricket.com.au"
+   ]
+  },
+  {
+   "id": "bahamas-own-sanctions-drug-network-dec19",
+   "region": "Caribbean",
+   "place": "Bahamas",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Bahamas to sanction 17 people and 6 companies in US-designated drug network, PM says",
+    "ja": "バハマ首相、米指定の麻薬網17人・6社に自国制裁へ"
+   },
+   "sources": [
+    "Bahamas Night Briefing (single aggregator)"
+   ]
+  },
+  {
+   "id": "cotedivoire-pdci-thiam-rally-dec19",
+   "region": "Africa",
+   "place": "Daoukro, Cote d'Ivoire",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "PDCI rallies behind Thiam in Daoukro after court annuls his re-election as party head",
+    "ja": "コートジボワールPDCI、党首再選無効判決後もティアム支持集会"
+   },
+   "sources": [
+    "RFI Afrique"
+   ]
+  },
+  {
    "id": "europe-metop-sgb1-launch-dec22",
    "region": "Europe",
    "place": "French Guiana",
@@ -12408,9 +12575,130 @@
    ]
   }
  ],
- "edition": "2026-12-20 11:11 JST",
+ "edition": "2026-12-20 11:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "japan-us-welcomes-security-docs-663tn-dec20",
+   "region": "Asia",
+   "place": "Tokyo, Japan",
+   "field": "Defence",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "US welcomes Japan's revised security documents and 66.3 trillion yen five-year defence plan",
+    "ja": "米政府、日本の安保3文書改定と5年で66.3兆円の防衛計画を歓迎"
+   },
+   "summary": {
+    "en": "The US State Department on Dec. 20 welcomed Japan's approval of revisions to its three national security documents, which outline defence spending of about 66.3 trillion yen, roughly 410 billion dollars, over five years starting in fiscal 2027. Japanese media, opposition parties and unions voiced criticism the same morning.",
+    "ja": "米国務省は12月20日、日本の安全保障関連3文書の改定承認を歓迎した。2027年度から5年間で約66.3兆円（約4100億ドル）の防衛支出が示されている。同日朝には国内メディアや野党、労組からの批判も報じられた。"
+   },
+   "sources": [
+    "NHK World-Japan",
+    "Xinhua"
+   ]
+  },
+  {
+   "id": "colombia-economic-rescue-law-102-40-dec19",
+   "region": "South America",
+   "place": "Bogota, Colombia",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Colombia's Chamber passes Economic Rescue Law 102-40, reviving wealth tax through 2030",
+    "ja": "コロンビア下院、経済救済法を102対40で可決　富裕税を2030年まで復活"
+   },
+   "summary": {
+    "en": "Colombia's Chamber approved the Economic Rescue Law early Saturday by 102 votes to 40, after Senate approval by 56 to 24. It revives a wealth tax on patrimonies above 4,000 million pesos, about 1.16 million dollars, through 2030, and now goes to conciliation with re-votes set for Monday, Dec. 21.",
+    "ja": "コロンビア下院は土曜未明、経済救済法を102対40で可決した。上院は56対24で承認済み。40億ペソ（約116万ドル）超の資産への富裕税を2030年まで復活させる内容で、12月21日の再投票に向け調整に入る。"
+   },
+   "sources": [
+    "EFE via ABC Color",
+    "Blu Radio"
+   ]
+  },
+  {
+   "id": "mexico-sheinbaum-yaqui-land-7039ha-dec19",
+   "region": "North America",
+   "place": "Potam, Sonora, Mexico",
+   "field": "Politics",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Sheinbaum restitutes 7,039.84 hectares to Yaqui people, taking territory to 509,164 hectares",
+    "ja": "シェインバウム大統領、ヤキ族に7,039.84ヘクタールを返還　領地は509,164ヘクタールに"
+   },
+   "summary": {
+    "en": "President Claudia Sheinbaum signed a decree in Potam, Guaymas, restituting 7,039.84 hectares to the Yaqui people, taking their territory to 509,164 hectares against 491,000 hectares under Lazaro Cardenas. Investment under the Plan de Justicia totals 19,107 million pesos; the three Cajeme plots are 1,207, 2,588 and 3,243 hectares.",
+    "ja": "シェインバウム大統領はグアイマス市ポタムで、ヤキ族へ7,039.84ヘクタールを返還する政令に署名した。領地はカルデナス時代の491,000ヘクタールから509,164ヘクタールに拡大する。「正義計画」の投資総額は191億700万ペソ。"
+   },
+   "sources": [
+    "Presidencia gob.mx",
+    "El Economista",
+    "La Jornada"
+   ]
+  },
+  {
+   "id": "ukraine-zaporizhzhia-strikes-3-dead-20-injured-dec19",
+   "region": "Europe",
+   "place": "Zaporizhzhia, Ukraine",
+   "field": "War",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia, Ukraine says",
+    "ja": "ロシア軍の空爆でザポリージャで3人死亡・20人負傷とウクライナ発表"
+   },
+   "summary": {
+    "en": "Russian airstrikes on Zaporizhzhia on Dec. 19 killed three people and injured 20, Ukraine's Interior Ministry reported on Dec. 20, separate from an overnight attack the same day that killed one person and injured three, including a five-year-old child.",
+    "ja": "ウクライナ内務省は12月20日、19日のザポリージャへのロシア軍空爆で3人が死亡、20人が負傷したと発表した。同日未明には5歳児を含む3人負傷・1人死亡の攻撃も別にあった。"
+   },
+   "sources": [
+    "Kyiv Independent citing Interior Ministry",
+    "State Emergency Service"
+   ]
+  },
+  {
+   "id": "korea-dp-legal-team-cho-impeachment-dec20",
+   "region": "Asia",
+   "place": "Seoul, South Korea",
+   "field": "Politics",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "South Korea ruling party names 9-member legal team for chief justice impeachment",
+    "ja": "韓国与党、最高裁長官弾劾の弁護団9人を発表　学生抗議も拡大"
+   },
+   "summary": {
+    "en": "The Democratic Party on Dec. 20 announced a nine-member legal team for the impeachment of Chief Justice Cho Hee-dae, while student assemblies protesting the impeachment spread from Chonnam and Pusan National universities to Chung-Ang University, President Lee Jae-myung's alma mater.",
+    "ja": "共に民主党は12月20日、曺喜大最高裁長官の弾劾に向けた弁護団9人を発表した。弾劾に反対する学生集会は全南大・釜山大から、李在明大統領の母校・中央大へも広がっている。"
+   },
+   "sources": [
+    "Yonhap News TV",
+    "Newsis"
+   ]
+  },
+  {
+   "id": "mexico-donato-guerra-mayor-prison-dec19",
+   "region": "North America",
+   "place": "Donato Guerra, Estado de Mexico, Mexico",
+   "field": "Crime",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Donato Guerra mayor ordered into preventive prison over 181.2 million pesos",
+    "ja": "メキシコ・ドナトゲラ市長、1億8,120万ペソ巡り予防拘禁命令"
+   },
+   "summary": {
+    "en": "Maria del Carmen Albarran, mayor of Donato Guerra in Estado de Mexico, was detained by the FGR and ordered into preventive prison for alleged embezzlement; federal audit complaints cite irregularities in 181.2 million pesos of 2024 federal funds.",
+    "ja": "メキシコ州ドナトゲラのアルバラン市長が横領容疑で連邦検察に拘束され、予防拘禁が命じられた。連邦監査では2024年の連邦資金1億8,120万ペソの不正が指摘されている。"
+   },
+   "sources": [
+    "Infobae",
+    "La Jornada"
+   ]
+  },
   {
    "id": "israel-tel-aviv-rally-riot-43-police-dec19",
    "region": "Middle East",
@@ -12850,13 +13138,14 @@
     "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
    },
    "summary": {
-    "en": "NEXCO Central Japan began preventive closures at 09:00 on Dec. 20, including the Chuo Expressway both ways between Takaido IC and Ichinomiya-Misaka IC, a 96.2 km section listed in advance notices. JMA warned of possible warning-level snow in Tokyo from the evening of Dec. 20 to early Dec. 21, with up to 5 cm expected in the 23 wards.",
-    "ja": "中日本高速道路は12月20日午前9時、中央道・高井戸IC〜一宮御坂IC間（事前公表96.2km）など予防的通行止めを開始した。気象庁は東京23区で最大5センチ、20日夜〜21日明け方に警報級大雪の可能性を警告している。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm.",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
     "Fukui Shimbun",
-    "Japan Meteorological Agency"
+    "Japan Meteorological Agency",
+    "Kyoto Shimbun via Yahoo News"
    ]
   },
   {
