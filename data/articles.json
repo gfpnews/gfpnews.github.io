@@ -1,6 +1,118 @@
 {
  "briefs": [
   {
+   "id": "japan-iyo-ehime-crossing-crash-dec20",
+   "region": "Asia",
+   "place": "Iyo, Ehime, Japan",
+   "field": "Accident",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Driver, 60, killed as limited express hits car at no-barrier crossing in Iyo, Ehime; about 70 aboard unhurt",
+    "ja": "愛媛・伊予市の遮断機なし踏切で特急と軽乗用車衝突、60歳運転手死亡　乗客ら約70人にけがなし"
+   },
+   "sources": [
+    "Kyodo via 47NEWS (Dec. 20)",
+    "FNN / TV Ehime (Dec. 20)"
+   ]
+  },
+  {
+   "id": "mexico-cold-front-14-snow-dec20",
+   "region": "North America",
+   "place": "Northern and western Mexico",
+   "field": "Weather",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Mexico forecasts snow in mountain areas of five states and -15C in Durango and Chihuahua highlands Dec. 20-22",
+    "ja": "メキシコ、5州の山地で降雪予報　ドゥランゴ・チワワ高地はマイナス15度も",
+    "es": "Frente frio 14: nieve en zonas serranas de cinco estados y hasta -15 grados en Durango y Chihuahua"
+   },
+   "sources": [
+    "SMN / Conagua via Heraldo de Mexico (Dec. 20)",
+    "Infobae (Dec. 20)"
+   ]
+  },
+  {
+   "id": "vietnam-bac-kan-cao-bang-expressway-dec20",
+   "region": "Asia",
+   "place": "Cao Bang, Vietnam",
+   "field": "Infrastructure",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Vietnam breaks ground on 82.5 km Bac Kan-Cao Bang expressway, 29.3 trillion dong, targeted for 2029",
+    "ja": "ベトナム、バクカン―カオバン高速道路82.5キロ着工　事業費29.3兆ドン、2029年完成目標"
+   },
+   "sources": [
+    "VOH (Dec. 20)",
+    "VietnamPlus (Dec. 20)"
+   ]
+  },
+  {
+   "id": "south-africa-eastern-cape-initiation-deaths-dec19",
+   "region": "Africa",
+   "place": "Eastern Cape, South Africa",
+   "field": "Health / Society",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "South Africa parliament briefed on 23 initiation-related deaths in Eastern Cape this season; another report says 24",
+    "ja": "南ア東ケープ州、成人儀礼関連の死者23人と議会に報告　24人との報道も"
+   },
+   "sources": [
+    "Parliament of South Africa (Dec. 19)",
+    "SABC via CrispNG (Dec. 20)"
+   ]
+  },
+  {
+   "id": "usa-van-dyke-polymarket-wire-fraud-dec19",
+   "region": "North America",
+   "place": "United States",
+   "field": "Courts / Military",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "US soldier convicted of wire fraud over about $400,000 in Polymarket bets tied to Maduro capture plans, reports say",
+    "ja": "米兵、ベネズエラ大統領拘束計画巡る約40万ドルの予測市場賭博で詐欺有罪と報道"
+   },
+   "sources": [
+    "Reuters summary via Devdiscourse (Dec. 19)",
+    "NPR via Wholemind (Dec. 19)"
+   ]
+  },
+  {
+   "id": "colombia-christmas-highway-deployment-dec20",
+   "region": "South America",
+   "place": "Colombia",
+   "field": "Security / Travel",
+   "date": "2026-12-20",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Colombia to deploy 12,800 personnel on highways for Christmas and New Year within 183,000-police plan (single outlet)",
+    "ja": "コロンビア、年末年始に高速道路へ1万2,800人配置　警察18万3,000人計画の一環（単独報道）",
+    "es": "Colombia desplegara 12.800 uniformados en carreteras durante Navidad y Ano Nuevo"
+   },
+   "sources": [
+    "Infobae / Presidencia (Dec. 20)"
+   ]
+  },
+  {
+   "id": "thailand-nida-poll-q4-dec20",
+   "region": "Asia",
+   "place": "Thailand",
+   "field": "Politics / Poll",
+   "date": "2026-12-20",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "NIDA Poll: People's Party leader Natthaphong leads preferred PM at 27.40%, Anutin fifth at 10.24% (single source)",
+    "ja": "タイNIDA世論調査、首相候補で国民党ナタポン氏が27.40%で首位、アヌティン首相は10.24%で5位（単独ソース）"
+   },
+   "sources": [
+    "issue.red / NIDA Poll (Dec. 20)"
+   ]
+  },
+  {
    "id": "australia-southport-house-fire-man-dies-dec20",
    "region": "Oceania",
    "place": "Southport, Queensland, Australia",
@@ -12862,9 +12974,132 @@
    ]
   }
  ],
- "edition": "2026-12-20 15:11 JST",
+ "edition": "2026-12-20 15:41 JST",
  "edition_date": "2026-12-20",
  "stories": [
+  {
+   "id": "france-credit-mutuel-arkea-hacking-220m-dec19",
+   "region": "Europe",
+   "place": "Paris, France",
+   "field": "Cybercrime / Banking",
+   "date": "2026-12-19",
+   "tag": "OFFICIAL",
+   "headline": {
+    "en": "Paris prosecutor puts Credit Mutuel Arkea hacking losses at about 220 million euros; nine under investigation",
+    "ja": "仏クレディ・ミュチュエル・アルケア不正アクセス被害、約2億2,000万ユーロに　9人を捜査対象に",
+    "fr": "Piratage du Credit Mutuel Arkea : le prejudice estime a environ 220 millions d'euros, neuf mises en examen"
+   },
+   "summary": {
+    "en": "The Paris prosecutor said on Dec. 19 that losses from the hacking and theft case involving Credit Mutuel Arkea are now estimated at about 220 million euros, up from about 100 million euros first estimated. Nine people have been placed under formal investigation and five are in pre-trial detention over acts dated from July 1 to Dec. 15, 2026, with B4Finance, Arkea Capital and Credit Mutuel Arkea named as victims.",
+    "ja": "パリ検察は12月19日、クレディ・ミュチュエル・アルケアを巡る不正アクセス・窃盗事件の被害額が、当初見積もりの約1億ユーロから約2億2,000万ユーロに膨らんだと発表した。2026年7月1日から12月15日までの行為について9人が正式捜査対象となり、うち5人が未決拘禁されている。被害先としてB4Finance、アルケア・キャピタル、クレディ・ミュチュエル・アルケアが挙げられた。"
+   },
+   "sources": [
+    "AFP via Blick (Dec. 19)",
+    "Le Nouvel Echo (Dec. 19)"
+   ]
+  },
+  {
+   "id": "albania-tirana-protest-day203-molotov-dec19",
+   "region": "Europe",
+   "place": "Tirana, Albania",
+   "field": "Politics / Protest",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Albania protesters throw Molotov cocktails at ruling party HQ on 203rd day of anti-government rallies",
+    "ja": "アルバニア反政府デモ203日目、与党本部に火炎瓶　入口が炎上"
+   },
+   "summary": {
+    "en": "Demonstrators demanding Prime Minister Edi Rama's resignation threw Molotov cocktails at the Socialist Party headquarters in Tirana on Dec. 19, the 203rd consecutive day of anti-government protests, setting its entrance on fire. Police used tear gas, pepper spray and water cannon; no official injury count was given in the reports.",
+    "ja": "アルバニアの首都ティラナで12月19日、ラマ首相の辞任を求める反政府デモが203日連続となり、デモ参加者が与党・社会党本部に火炎瓶を投げて入口が炎上した。警察は催涙ガスや放水で対応した。公式の負傷者数は報道で示されていない。"
+   },
+   "sources": [
+    "Exit News (Dec. 19)",
+    "Euronews via UNN (Dec. 19)"
+   ]
+  },
+  {
+   "id": "colombia-drone-attacks-arenal-campo-dos-dec19",
+   "region": "South America",
+   "place": "Arenal, Bolivar and Campo Dos, Tibu, Colombia",
+   "field": "Security",
+   "date": "2026-12-19",
+   "tag": "REPORTED",
+   "headline": {
+    "en": "Drone explosives hit Colombian police station in Arenal, wounding one officer; 14 explosions reported in Campo Dos",
+    "ja": "コロンビアで警察署にドローン爆発物、警官1人負傷　別地点でも爆発14回",
+    "es": "Drones con explosivos atacan estacion de policia en Arenal, Bolivar; un uniformado herido y 14 explosiones en Campo Dos"
+   },
+   "summary": {
+    "en": "Explosives dropped by drone hit the police station in Arenal, Bolivar, on Dec. 19 in the fifth similar attack reported in 2026, wounding one officer with shrapnel. The same night, 14 drone explosions were reported in Campo Dos, Tibu, with no injuries in preliminary accounts; no group had been officially blamed in the reports.",
+    "ja": "コロンビア北部ボリーバル県アレナルで12月19日、ドローンから落とされた爆発物が警察署を直撃し、警官1人が破片で負傷した。同様の攻撃は2026年に入って5回目とされる。同夜、ティブのカンポ・ドスでもドローンによる爆発14回が報じられ、初期報道では負傷者はいない。犯行声明や当局による特定は報じられていない。"
+   },
+   "sources": [
+    "Infobae / Caracol Radio (Dec. 19)",
+    "Noticias Caracol (Dec. 19)",
+    "Minuto30 (Dec. 19)"
+   ]
+  },
+  {
+   "id": "usa-texas-44-18-boise-state-cfp-dec19",
+   "region": "North America",
+   "place": "Austin, Texas, USA",
+   "field": "Sport / College football",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "No. 5 Texas beats No. 12 Boise State 44-18 in CFP first round; Rose Bowl vs Wake Forest next",
+    "ja": "カレッジフットボール・プレーオフ、テキサス大がボイシ州立大に44-18で勝利"
+   },
+   "summary": {
+    "en": "Fifth-seeded Texas beat No. 12 Boise State 44-18 in the College Football Playoff first round on Dec. 19 after leading 24-0 at halftime, with Arch Manning reported at 22-of-31 for 248 yards and three touchdowns. Texas advances to the Rose Bowl against No. 4 Wake Forest on Jan. 1.",
+    "ja": "カレッジフットボール・プレーオフ1回戦で、第5シードのテキサス大が12月19日、前半24-0とリードして第12シードのボイシ州立大を44-18で破った。QBアーチ・マニングは22/31成功、248ヤード、3タッチダウンと報じられた。テキサス大は1月1日のローズボウルで第4シードのウェイクフォレスト大と対戦する。"
+   },
+   "sources": [
+    "NCAA.com (Dec. 19)",
+    "USA TODAY (Dec. 19)"
+   ]
+  },
+  {
+   "id": "japan-nagano-higashi-girls-ekiden-record-dec20",
+   "region": "Asia",
+   "place": "Kyoto, Japan",
+   "field": "Sport / Ekiden",
+   "date": "2026-12-20",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Nagano Higashi wins national high-school girls' ekiden in meet-record 1:05:57, first record in 30 years",
+    "ja": "全国高校女子駅伝、長野東が大会記録1時間5分57秒で3連覇　30年ぶり記録更新"
+   },
+   "summary": {
+    "en": "Nagano Higashi won the 38th national high-school girls' ekiden in Kyoto on Dec. 20, covering five legs over 21.0975 km in a meet-record 1:05:57 and breaking Saitama Sakae's 1996 mark of 1:06:26 after 30 years. It was the school's third straight title and fourth overall, only the second school to three-peat; Osaka Kun'ei was second and Kamimura Gakuen third.",
+    "ja": "京都で12月20日に行われた第38回全国高校女子駅伝（5区間21.0975キロ）で、長野東が1時間5分57秒の大会新記録で優勝し、3連覇と通算4回目の優勝を果たした。1996年の埼玉栄の記録1時間6分26秒を30年ぶりに更新した。3連覇は史上2校目。2位は大阪薫英、3位は神村学園だった。"
+   },
+   "sources": [
+    "Nikkan Sports (Dec. 20)",
+    "Sankei Shimbun (Dec. 20)"
+   ]
+  },
+  {
+   "id": "egypt-world-squash-team-titles-dec19",
+   "region": "Africa",
+   "place": "Cheongju, South Korea",
+   "field": "Sport / Squash",
+   "date": "2026-12-19",
+   "tag": "CONFIRMED",
+   "headline": {
+    "en": "Egypt sweeps World Squash Team titles, beating Malaysia and France 2-0 for fifth straight crowns",
+    "ja": "世界スカッシュ団体戦、エジプトが男女とも5連覇　決勝はいずれも2-0"
+   },
+   "summary": {
+    "en": "Egypt won both World Squash Team Championship titles in Cheongju on Dec. 19, the women beating Malaysia 2-0 and the men beating France 2-0, a fifth consecutive title for both teams. It was the women's seventh crown overall and the men's eighth, equalling Australia's men's record; 28 federations competed.",
+    "ja": "韓国・清州で12月19日、世界スカッシュ団体選手権の決勝が行われ、エジプトが女子はマレーシア、男子はフランスをいずれも2-0で破り、男女とも5連覇を果たした。女子は通算7回目、男子は通算8回目でオーストラリアの男子最多記録に並んだ。28連盟が参加した。"
+   },
+   "sources": [
+    "World Squash (Dec. 19)",
+    "Xinhua (Dec. 19)"
+   ]
+  },
   {
    "id": "taiwan-cathay-united-bank-login-attacks-dec20",
    "region": "Asia",
@@ -12894,16 +13129,18 @@
    "date": "2026-12-19",
    "tag": "REPORTED",
    "headline": {
-    "en": "Eight Palestinians killed in Gaza on Saturday, four at a police post in al-Mawasi",
-    "ja": "ガザで土曜にパレスチナ人8人死亡　アルマワシの警察拠点で4人"
+    "en": "Saturday Gaza toll put at 10 to 11 in later reports, four at Khan Younis police post; counts differ",
+    "ja": "ガザ土曜の死者、後続報道で10〜11人に　ハンユニス警察拠点で4人、集計に食い違い"
    },
    "summary": {
-    "en": "An Israeli strike on a naval and civil police post in al-Mawasi, west of Khan Younis, killed four people on Dec. 19 — three police aides and one civilian, Gaza's Interior Ministry said — with six wounded taken to Nasser Hospital, three of them critical. The strike brought Saturday's Gaza death toll to eight, including a teenage girl killed in Maghazi. Israel said it targeted militants; Gaza's health ministry says at least 39 Palestinians have died since the Eisenkot government took office less than two weeks ago, despite the October 2025 ceasefire.",
-    "ja": "12月19日、ガザ南部ハンユニス西部のアルマワシにある海上・民生警察の拠点へのイスラエルの攻撃で4人が死亡した。ガザ内務省によると警察補助員3人と民間人1人で、負傷者6人がナセル病院に運ばれ、うち3人は重体。この日のガザの死者はマガジで殺害された10代の少女を含め8人となった。イスラエルは武装勢力を狙ったと説明。ガザ保健省は、2025年10月の停戦にもかかわらず、アイゼンコット政権発足から2週間足らずで少なくとも39人のパレスチナ人が死亡したとしている。"
+    "en": "An Israeli strike on a naval and civil police post in al-Mawasi, west of Khan Younis, killed four people on Dec. 19 — three police aides and one civilian, Gaza's Interior Ministry said — with six wounded taken to Nasser Hospital, three of them critical. The strike brought Saturday's Gaza death toll to eight, including a teenage girl killed in Maghazi. Israel said it targeted militants; Gaza's health ministry says at least 39 Palestinians have died since the Eisenkot government took office less than two weeks ago, despite the October 2025 ceasefire. Later reports put Saturday's toll higher: Sky News Arabia and WAFA said 10 killed including four Hamas police in Khan Younis, while The Hindu said 11, nine in strikes and two by tank or gunfire; the counts had not been reconciled.",
+    "ja": "12月19日、ガザ南部ハンユニス西部のアルマワシにある海上・民生警察の拠点へのイスラエルの攻撃で4人が死亡した。ガザ内務省によると警察補助員3人と民間人1人で、負傷者6人がナセル病院に運ばれ、うち3人は重体。この日のガザの死者はマガジで殺害された10代の少女を含め8人となった。イスラエルは武装勢力を狙ったと説明。ガザ保健省は、2025年10月の停戦にもかかわらず、アイゼンコット政権発足から2週間足らずで少なくとも39人のパレスチナ人が死亡したとしている。 その後の報道では土曜の死者はさらに多く、スカイニュース・アラビアとWAFAはハンユニスのハマス警察4人を含む10人、ヒンドゥー紙は空爆9人と戦車・銃撃2人の計11人としており、集計は一致していない。"
    },
    "sources": [
     "EFE via Swissinfo (Dec. 19)",
-    "AP via Shorouk (Dec. 19)"
+    "AP via Shorouk (Dec. 19)",
+    "Sky News Arabia / WAFA (Dec. 19-20)",
+    "The Hindu (Dec. 20)"
    ]
   },
   {
@@ -14086,8 +14323,8 @@
     "ja": "大雪で中央道など予防的通行止め開始、東京23区は最大5センチ降雪予想"
    },
    "summary": {
-    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00.",
-    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。"
+    "en": "Preventive closures covered six expressways and nine sections from 09:00 on Dec. 20, including the Chuo Expressway between Takaido IC and Ichinomiya-Misaka IC, with further Chuo, Nagano and Chubu-Odan sections closed from 10:00 and no reopening time set. JMA forecast up to 30 cm in Koshin and about 5 cm in central Tokyo, which would be the capital's first December snow accumulation in 22 years if it reaches 1 cm. At 11:00 the closures expanded to the Chuo Expressway between Tsuru IC and Kawaguchiko IC in both directions, NEXCO Central Japan said. JR East cancelled 11 Azusa and 7 Kaiji limited expresses, with forecast 24-hour snowfall to 06:00 on Dec. 21 of up to 5 cm in Tokyo's 23 wards, 20 cm in western Tama and 30 cm in Yamanashi. The Japan Meteorological Agency issued a heavy-snow warning for Nagano just after noon on Dec. 20; Karuizawa had 16 cm and Suwa 5 cm by 13:00, both season highs, and the Higashi-Fujigoko Road was fully closed preventively from 12:30, while JR East planned to suspend the Ome Line between Ome and Okutama from about 18:00. ANA cancelled 10 domestic flights centred on Haneda by about 14:00 on Dec. 20, affecting about 2,300 people, and central Tokyo had fallen to 3.5C by 14:00 as cold air strengthened.",
+    "ja": "12月20日午前9時から中央道・首都高など6高速9区間で予防的通行止めが始まり、午前10時からは中央道甲府昭和IC―伊那ICなども追加された。解除見通しは未定。気象庁は甲信で最大30cm、東京23区で5cmの降雪を予想し、1cm以上積もれば東京では22年ぶりの12月積雪となる。午前11時には中央道・都留IC―河口湖IC間（上下）も通行止めに追加されたと中日本高速道路が発表した。JR東日本は特急「あずさ」11本と「かいじ」7本を運休し、21日午前6時までの24時間予想降雪量は東京23区5cm、多摩西部20cm、山梨県30cmとされた。 気象庁は20日正午すぎに長野県へ大雪警報を発表し、13時までに軽井沢で16センチ、諏訪で5センチと今季最大の積雪となった。東富士五湖道路は12時30分から全線で予防的通行止めとなり、JR青梅線は18時ごろから青梅―奥多摩間で運転見合わせの予定。 全日空は20日午後2時ごろまでに羽田発着を中心に国内線10便の欠航を決め、約2,300人に影響が出た。都心の気温は同午後2時に3.5度まで下がった。"
    },
    "sources": [
     "UTY / TBS NEWS DIG",
@@ -14098,7 +14335,9 @@
     "TV Asahi (Dec. 20)",
     "KHB / JMA (Dec. 20)",
     "UTY via TBS News Dig (Dec. 20)",
-    "Kyoto Shimbun (Dec. 20)"
+    "Kyoto Shimbun (Dec. 20)",
+    "Asahi Shimbun (Dec. 20)",
+    "Japan Weather Association tenki.jp (Dec. 20)"
    ]
   },
   {
@@ -17199,12 +17438,14 @@
     "ja": "ザンビア高裁、野党指導者ムンドゥビレ氏に保釈認めるも拘束続く　出廷なし1,136時間超"
    },
    "summary": {
-    "en": "The Lusaka High Court on Friday granted constitutional bail of 50,000 kwacha (about $2,300) each to opposition leader Brian Mundubile, running mate Makebi Zulu and co-accused in a treason case, finding they had been held more than 1,136 hours without being brought before court against a 24-hour statutory period. The pair remain in custody because bail was denied in a separate sedition case, adjourned to Jan. 7, 2027; the written ruling was not yet published.",
-    "ja": "ルサカ高等裁判所は18日、反逆罪の野党指導者ムンドゥビレ氏らに各5万クワチャ（約2,300ドル）の憲法上の保釈を認めた。法定24時間に対し1,136時間超も出廷させられていなかったと判断した。ただし別件の扇動罪では保釈が却下され審理は2027年1月7日に延期されたため拘束は続く。"
+    "en": "The Lusaka High Court on Friday granted constitutional bail of 50,000 kwacha (about $2,300) each to opposition leader Brian Mundubile, running mate Makebi Zulu and co-accused in a treason case, finding they had been held more than 1,136 hours without being brought before court against a 24-hour statutory period. The pair remain in custody because bail was denied in a separate sedition case, adjourned to Jan. 7, 2027; the written ruling was not yet published. On Dec. 19 the state secured a stay of the bail order, with an appeal hearing set for Dec. 29; reports differ on the number of co-accused.",
+    "ja": "ルサカ高等裁判所は18日、反逆罪の野党指導者ムンドゥビレ氏らに各5万クワチャ（約2,300ドル）の憲法上の保釈を認めた。法定24時間に対し1,136時間超も出廷させられていなかったと判断した。ただし別件の扇動罪では保釈が却下され審理は2027年1月7日に延期されたため拘束は続く。 19日には国側が保釈命令の執行停止を認められ、控訴審理は29日に設定された。共同被告の人数は報道で食い違う。"
    },
    "sources": [
     "AFP via Modern Ghana",
-    "Daily Nation Zambia"
+    "Daily Nation Zambia",
+    "ZNBC (Dec. 19)",
+    "Zambian Observer (Dec. 19)"
    ]
   },
   {
@@ -26869,16 +27110,16 @@
    "region": "Asia",
    "place": "India",
    "field": "Disaster",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tag": "ONGOING",
    "headline": {
-    "en": "Chinakuri mine: 34 of 42 bodies recovered; three more accused surrender, held reach six",
-    "ja": "アサンソル炭鉱事故、死者42人のうち34遺体収容　取締役ら3人出頭で拘束計6人",
+    "en": "Chinakuri mine: 35 bodies brought to surface by Dec. 20, Army divers join search; located toll still disputed",
+    "ja": "アサンソル炭鉱事故、遺体35体を地上へ　陸軍ダイバーも捜索参加、死者数集計に食い違い",
     "hi": "पश्चिम बंगाल की चिनाकुरी खदान में 15 और शव मिले, मृतक संख्या 33; 29 अब भी फंसे होने की आशंका"
    },
    "summary": {
-    "en": "Rescuers had recovered 34 of 42 located bodies by Dec. 19 morning at the Chinakuri coal mine in Asansol, and search operations continued. Three accused including a company director surrendered on Dec. 19, bringing those held to six, Indian media reported; the confirmed toll remained 42. Reuters separately reported on Dec. 19 that 50 bodies had been located with about eight workers missing; that figure had not been reconciled with the official 42 located in The Hindu's Dec. 19 evening live report.",
-    "ja": "アサンソルのチナクリ炭鉱では19日朝までに死者42人のうち34遺体が収容され、捜索が続いた。取締役を含む容疑者3人が19日に出頭し、拘束は計6人になったとインドメディアが伝えた。確認済み死者数は42人のまま。なおロイターは19日、遺体50体が確認され約8人が行方不明と報じたが、同日夜のヒンドゥー紙ライブ報道の公式確認42体とは食い違いが解消されていない。"
+    "en": "Rescuers had recovered 34 of 42 located bodies by Dec. 19 morning at the Chinakuri coal mine in Asansol, and search operations continued. Three accused including a company director surrendered on Dec. 19, bringing those held to six, Indian media reported; the confirmed toll remained 42. Reuters separately reported on Dec. 19 that 50 bodies had been located with about eight workers missing; that figure had not been reconciled with the official 42 located in The Hindu's Dec. 19 evening live report. By Dec. 20 one more body had been brought to the surface, taking recoveries to 35, and Army divers joined the search of flooded tunnels in what officials called the last leg of the operation, with little hope of survivors a week after the Dec. 13 blast.",
+    "ja": "アサンソルのチナクリ炭鉱では19日朝までに死者42人のうち34遺体が収容され、捜索が続いた。取締役を含む容疑者3人が19日に出頭し、拘束は計6人になったとインドメディアが伝えた。確認済み死者数は42人のまま。なおロイターは19日、遺体50体が確認され約8人が行方不明と報じたが、同日夜のヒンドゥー紙ライブ報道の公式確認42体とは食い違いが解消されていない。 20日までにさらに1遺体が地上に運ばれ収容は35体となり、浸水した坑道の捜索に陸軍ダイバーが加わった。当局は作戦の最終段階とし、13日の爆発から1週間で生存の望みは薄いとしている。"
    },
    "sources": [
     "PTI via The Week",
@@ -26898,7 +27139,9 @@
     "News18 (Dec. 19)",
     "Hindustan Times live (Dec. 19)",
     "The Statesman / ECL",
-    "NDTV Hindi"
+    "NDTV Hindi",
+    "Reuters (Dec. 20)",
+    "PTI via Moneycontrol (Dec. 20)"
    ]
   },
   {
